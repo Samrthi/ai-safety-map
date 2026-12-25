@@ -1,0 +1,9 @@
+{
+  "prompt": "Which safety strategies still work if transformative AI arrives by 2030, and which only if it comes around 2050?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities",
+  "belongs_to": [
+    "ai-timelines",
+    "agi"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "name": "Safe-by-design AI",
+  "also_known_as": [
+    "Safety by design"
+  ],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "provably-safe-systems",
+          "text": "Provably safe systems",
+          "explanation": "Max Tegmark and Steve Omohundro's proposal for AI and hardware that only act with a proof of safety"
+        },
+        {
+          "id": "guaranteed-safe-ai-gsai",
+          "text": "Guaranteed safe AI (GSAI)",
+          "explanation": "2024 framework by David Dalrymple, Joar Skalse, Yoshua Bengio, Stuart Russell, Max Tegmark and others: a world model, a safety specification and a verifier with a proof"
+        },
+        {
+          "id": "formal-verification",
+          "text": "Formal verification",
+          "explanation": "Mathematical proof that a program does what its specification says"
+        },
+        {
+          "id": "formal-specification",
+          "text": "Formal specification",
+          "explanation": "Exact description in mathematics of what a system must and must not do"
+        },
+        {
+          "id": "open-agency-architecture",
+          "text": "Open agency architecture",
+          "explanation": "Dalrymple's earlier design with many separate parts under human control"
+        },
+        {
+          "id": "cognitive-emulation-coem",
+          "text": "Cognitive emulation (CoEm)",
+          "explanation": "Conjecture's plan for AI that reasons in small steps people can follow"
+        },
+        {
+          "id": "tool-ai",
+          "text": "Tool AI",
+          "explanation": "An AI that is used like software, without acting on goals of its own"
+        },
+        {
+          "id": "oracle-ai",
+          "text": "Oracle AI",
+          "explanation": "An AI that only answers questions, proposed as a safer design"
+        },
+        {
+          "id": "predictors",
+          "text": "Predictors",
+          "explanation": "Strategy of using models only as predictors, asking the right questions safely"
+        },
+        {
+          "id": "scientist-ai-bengio",
+          "text": "Scientist AI (Bengio)",
+          "explanation": "Yoshua Bengio's plan for a non-agentic AI that explains and predicts the world and can check other AIs",
+          "resources": [
+            "superintelligent-agents-pose-catastrophic-risks"
+          ]
+        },
+        {
+          "id": "comprehensive-ai-services-cais-drexler",
+          "text": "Comprehensive AI Services (CAIS, Drexler)",
+          "explanation": "Eric Drexler's 2019 picture of superintelligence as a large set of narrow services instead of one agent",
+          "resources": [
+            "reframing-superintelligence"
+          ]
+        },
+        {
+          "id": "proof-assistants-lean",
+          "text": "Proof assistants (Lean)",
+          "explanation": "Software in which proofs are checked by the computer, now often written by AI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "gap-between-the-proof-and-the-real-world",
+          "text": "Gap between the proof and the real world",
+          "explanation": "A proof covers a model of the world, and the real world may differ from that model"
+        },
+        {
+          "id": "safeguarded-ai-aria",
+          "text": "Safeguarded AI (ARIA)",
+          "explanation": "Research program of the UK agency ARIA that tried to build such guarantees"
+        },
+        {
+          "id": "compcert-and-sel4",
+          "text": "CompCert and seL4",
+          "explanation": "Compiler and operating system kernel with a complete proof; show what is possible and how much work it costs"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-can-be-proven-safe",
+          "text": "Whether AI can be proven safe",
+          "explanation": "Yes, for important uses: a checker demands a proof before each action; no: nobody can write down an exact model of the world"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "attainable-utility-preservation-aup",
+          "text": "Attainable utility preservation (AUP)",
+          "explanation": "Alex Turner: penalize changing ability to reach other goals",
+          "resources": [
+            "conservative-agency-via-attainable-utility-preservation"
+          ]
+        },
+        {
+          "id": "relative-reachability",
+          "text": "Relative reachability",
+          "explanation": "Harm measured as world states no longer reachable"
+        },
+        {
+          "id": "gflownets",
+          "text": "GFlowNets",
+          "explanation": "Generative flow networks from Mila, build objects step by step"
+        },
+        {
+          "id": "constrained-policy-optimization-cpo",
+          "text": "Constrained policy optimization (CPO)",
+          "explanation": "Reward only within fixed safety limits"
+        },
+        {
+          "id": "counterfactual-oracle",
+          "text": "Counterfactual oracle",
+          "explanation": "Answers a question but is rewarded only if nobody reads the answer"
+        },
+        {
+          "id": "pessimistic-agent",
+          "text": "Pessimistic agent",
+          "explanation": "Expects the worst where it knows little, then asks a mentor"
+        },
+        {
+          "id": "stem-ai",
+          "text": "STEM AI",
+          "explanation": "Train an AI on science and technology only, so it can't model people"
+        },
+        {
+          "id": "bomai",
+          "text": "BoMAI",
+          "explanation": "Boxed myopic AI: in a sealed room, cares only about reward until the door opens"
+        },
+        {
+          "id": "autoformalization",
+          "text": "Autoformalization",
+          "explanation": "Turning ordinary mathematics into a form computers can check"
+        },
+        {
+          "id": "rice-s-theorem-and-the-halting-problem",
+          "text": "Rice's theorem and the halting problem",
+          "explanation": "No program can answer such questions about all programs"
+        },
+        {
+          "id": "isabelle-and-rocq",
+          "text": "Isabelle and Rocq",
+          "explanation": "Coq, older programs that check proofs, next to Lean"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

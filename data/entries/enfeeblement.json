@@ -1,0 +1,166 @@
+{
+  "name": "Enfeeblement",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "automation-bias",
+          "text": "Automation bias",
+          "explanation": "Trusting the machine's answer more than one's own judgment"
+        },
+        {
+          "id": "cognitive-offloading",
+          "text": "Cognitive offloading",
+          "explanation": "Letting tools think for you, with possible loss of skill"
+        },
+        {
+          "id": "deskilling",
+          "text": "Deskilling",
+          "explanation": "Losing abilities because the machine does the work"
+        },
+        {
+          "id": "overreliance",
+          "text": "Overreliance",
+          "explanation": "People stop checking or being able to do things themselves, so errors spread and skills get lost"
+        },
+        {
+          "id": "cognitive-forcing",
+          "text": "Cognitive forcing",
+          "explanation": "Make people think for themselves before they see the AI's advice"
+        },
+        {
+          "id": "productive-friction",
+          "text": "Productive friction",
+          "explanation": "Slowing people down on purpose so that they check the machine"
+        }
+      ]
+    },
+    {
+      "list": "Human factors",
+      "items": [
+        {
+          "id": "situation-awareness-of-people",
+          "text": "Situation awareness (of people)",
+          "explanation": "A person's picture of what is going on around them; not the same as a model's situational awareness"
+        },
+        {
+          "id": "mental-models-of-machines",
+          "text": "Mental models of machines",
+          "explanation": "The idea people have of how a machine works; wrong ones lead to accidents"
+        },
+        {
+          "id": "trust-calibration-overtrust-undertrust",
+          "text": "Trust calibration (overtrust, undertrust)",
+          "explanation": "Relying on AI as much as it deserves"
+        },
+        {
+          "id": "algorithm-aversion-vs-algorithm-appreciation",
+          "text": "Algorithm aversion vs algorithm appreciation",
+          "explanation": "People drop a program after one mistake, or trust it more than experts"
+        },
+        {
+          "id": "human-computer-interaction-hci",
+          "text": "Human-computer interaction (HCI)",
+          "explanation": "Research field on how people use computers, with its own work on AI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-in-education",
+          "text": "AI in education",
+          "explanation": "Whether AI ruins or improves learning"
+        },
+        {
+          "id": "tesla-autopilot-crashes",
+          "text": "Tesla Autopilot crashes",
+          "explanation": "Deaths in cars with driver assistance, a main example for trusting automation too much"
+        },
+        {
+          "id": "overtrust-in-ai-presented-as-a-worker",
+          "text": "Overtrust in AI presented as a worker",
+          "explanation": "A 2026 study found that managers spotted fewer mistakes when told an AI employee had done the work"
+        },
+        {
+          "id": "taking-the-ai-s-ideas-for-one-s-own",
+          "text": "Taking the AI's ideas for one's own",
+          "explanation": "People adopt ideas that an AI suggested and come to feel that they were their own"
+        },
+        {
+          "id": "ai-tutors-bloom-s-two-sigma-problem",
+          "text": "AI tutors (Bloom's two sigma problem)",
+          "explanation": "One teacher per child works wonders; AI might make this possible for everyone"
+        },
+        {
+          "id": "vanishing-junior-jobs",
+          "text": "Vanishing junior jobs",
+          "explanation": "Without beginners' work nobody becomes an expert"
+        },
+        {
+          "id": "warnings-that-lose-their-effect",
+          "text": "Warnings that lose their effect",
+          "explanation": "Warnings lose their effect when people see them all the time"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-makes-people-think-less",
+          "text": "Whether AI makes people think less",
+          "explanation": "First studies link much trust in AI with less checking and thinking; how lasting this is remains open"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "cognitive-surrender",
+          "text": "Cognitive surrender",
+          "explanation": "Shaw & Nave: taking over AI answers without thinking",
+          "resources": [
+            "thinkingfast-slow-and-artificial"
+          ]
+        },
+        {
+          "id": "dependence-spiral",
+          "text": "Dependence spiral",
+          "explanation": "Arvind Narayanan: never learned, so always dependent",
+          "resources": [
+            "what-will-be-left-for-us-to-work-on"
+          ]
+        },
+        {
+          "id": "slopper",
+          "text": "Slopper",
+          "explanation": "Mocking word for people who leave everything to chatbots"
+        },
+        {
+          "id": "moral-deskilling",
+          "text": "Moral deskilling",
+          "explanation": "People lose practice in judging right and wrong"
+        },
+        {
+          "id": "brainrot",
+          "text": "Brainrot",
+          "explanation": "Loss of skill and addiction that safety work overlooks"
+        },
+        {
+          "id": "warranted-trust",
+          "text": "Warranted trust",
+          "explanation": "When is it justified to rely on an AI?"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

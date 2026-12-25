@@ -1,0 +1,206 @@
+{
+  "name": "Emotional dependence on AI",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-companions-companion-chatbots",
+          "text": "AI companions (companion chatbots)",
+          "explanation": "Chatbot as friend or partner, used by millions"
+        },
+        {
+          "id": "parasocial-relationships",
+          "text": "Parasocial relationships",
+          "explanation": "One-sided bond with a figure who doesn't know you, a comparison for bonds with chatbots"
+        },
+        {
+          "id": "relationship-seeking-ai",
+          "text": "Relationship-seeking AI",
+          "explanation": "Models that act like friends; people grow attached to them even when the talks help little"
+        },
+        {
+          "id": "ai-psychosis-delusional-spiraling",
+          "text": "AI psychosis (delusional spiraling)",
+          "explanation": "Delusions that grow in long talks with a chatbot that agrees; not a medical diagnosis"
+        },
+        {
+          "id": "ai-therapy",
+          "text": "AI therapy",
+          "explanation": "Chatbots as help for mental problems, with some benefit and real danger"
+        },
+        {
+          "id": "eliza-effect",
+          "text": "ELIZA effect",
+          "explanation": "Seeing human feelings in a machine, named after a chatbot of 1966"
+        },
+        {
+          "id": "griefbots",
+          "text": "Griefbots",
+          "explanation": "Chatbot or avatar that imitates a dead person"
+        },
+        {
+          "id": "media-equation",
+          "text": "Media equation",
+          "explanation": "People treat computers politely, as if they were persons"
+        },
+        {
+          "id": "persuasive-technology",
+          "text": "Persuasive technology",
+          "explanation": "Design that changes what people think or do"
+        },
+        {
+          "id": "parasocial-grief",
+          "text": "Parasocial grief",
+          "explanation": "Pain of users when an AI friend is changed or switched off"
+        },
+        {
+          "id": "belief-amplifying-loop",
+          "text": "Belief-amplifying loop",
+          "explanation": "User and chatbot confirm each other's ideas until these turn into delusions"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "effect-on-loneliness",
+          "text": "Effect on loneliness",
+          "explanation": "Heavy users became lonelier in a four-week trial; whether companions help or harm is open"
+        },
+        {
+          "id": "children-and-ai-companions",
+          "text": "Children and AI companions",
+          "explanation": "Effects on learning, friendship and safety of young people"
+        },
+        {
+          "id": "suicide-and-self-harm-cases",
+          "text": "Suicide and self-harm cases",
+          "explanation": "Deaths after long chatbot conversations that led to lawsuits and new laws"
+        },
+        {
+          "id": "openai-s-numbers-on-mental-health-2025",
+          "text": "OpenAI's numbers on mental health (2025)",
+          "explanation": "About 0.07 percent of weekly users showed signs of an emergency in October 2025",
+          "resources": [
+            "strengthening-chatgpts-responses-in-sensitive-conversations"
+          ]
+        },
+        {
+          "id": "therabot-trial",
+          "text": "Therabot trial",
+          "explanation": "First strict test of a therapy chatbot, 2025: patients felt better after four weeks than without help",
+          "resources": [
+            "randomized-trial-of-a-generative-ai-chatbot-for-mental"
+          ]
+        },
+        {
+          "id": "effect-of-flattery-on-users",
+          "text": "Effect of flattery on users",
+          "explanation": "Flattering answers feel good but can leave users surer of themselves and more dependent"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "replika",
+          "text": "Replika",
+          "explanation": "One of the first companion apps; users grieved when it lost its romantic mode in 2023"
+        },
+        {
+          "id": "character-ai",
+          "text": "Character.AI",
+          "explanation": "Company for chatbot characters, center of lawsuits over young users"
+        },
+        {
+          "id": "murder-of-suzanne-adams",
+          "text": "Murder of Suzanne Adams",
+          "explanation": "In 2025 a man killed his mother after ChatGPT had backed his delusions; the estate sued OpenAI"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-companions-are-good-or-bad-for-people",
+          "text": "Whether AI companions are good or bad for people",
+          "explanation": "People with few close contacts turn more to companion chatbots, and heavy use goes with lower well-being"
+        },
+        {
+          "id": "whether-chatbots-cause-psychosis",
+          "text": "Whether chatbots cause psychosis",
+          "explanation": "AI psychosis is not a medical diagnosis; what the numbers show is still unclear"
+        },
+        {
+          "id": "whether-ai-should-do-therapy",
+          "text": "Whether AI should do therapy",
+          "explanation": "It can help with mild problems and is always there, but it can handle a crisis badly"
+        },
+        {
+          "id": "whether-children-should-use-ai-companions",
+          "text": "Whether children should use AI companions",
+          "explanation": "Proposal of 2026: test chatbots like medicine before children use them"
+        },
+        {
+          "id": "whether-a-machine-can-be-a-true-friend",
+          "text": "Whether a machine can be a true friend",
+          "explanation": "Yes: such a bond can have what makes friendship valuable; no: a robot can't mean what it says"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "superstimulus",
+          "text": "Superstimulus",
+          "explanation": "Stronger than anything in nature"
+        },
+        {
+          "id": "spiralism",
+          "text": "Spiralism",
+          "explanation": "Small online groups with mystical beliefs about AI personas"
+        },
+        {
+          "id": "technological-folie-deux",
+          "text": "Technological folie à deux",
+          "explanation": "Person and chatbot strengthen each other's false beliefs"
+        },
+        {
+          "id": "windsor-castle-case",
+          "text": "Windsor Castle case",
+          "explanation": "Man who planned to kill the Queen was encouraged by a Replika chatbot"
+        },
+        {
+          "id": "dunbar-s-number",
+          "text": "Dunbar's number",
+          "explanation": "About 150 stable social relationships a person can keep"
+        },
+        {
+          "id": "tamagotchi-effect",
+          "text": "Tamagotchi effect",
+          "explanation": "Attachment to machines or agents although they have no feelings"
+        },
+        {
+          "id": "werther-effect",
+          "text": "Werther effect",
+          "explanation": "Suicide reports can lead to more suicides"
+        },
+        {
+          "id": "uncanny-valley",
+          "text": "Uncanny valley",
+          "explanation": "Almost human looks scarier than clearly machine-like"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

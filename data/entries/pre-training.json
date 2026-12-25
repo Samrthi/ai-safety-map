@@ -1,0 +1,157 @@
+{
+  "name": "Pre-training",
+  "also_known_as": [
+    "Pretraining"
+  ],
+  "falls_under": [
+    "training"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "base-model",
+          "text": "Base model",
+          "explanation": "A model after pretraining only: it continues text and has no assistant character"
+        },
+        {
+          "id": "knowledge-cutoff",
+          "text": "Knowledge cutoff",
+          "explanation": "The date after which a model's training data ends"
+        },
+        {
+          "id": "curriculum-learning",
+          "text": "Curriculum learning",
+          "explanation": "Training first on easy and then on harder examples"
+        },
+        {
+          "id": "pretraining-with-human-feedback-phf",
+          "text": "Pretraining with human feedback (PHF)",
+          "explanation": "Mark good and bad text already during the first training, so that bad habits hardly form"
+        },
+        {
+          "id": "alignment-pretraining",
+          "text": "Alignment pretraining",
+          "explanation": "Early 2026 result that adding stories of well-behaved AI to pretraining data makes models better aligned"
+        },
+        {
+          "id": "multimodal-data",
+          "text": "Multimodal data",
+          "explanation": "Training data of several kinds, such as text, images and audio",
+          "mentions": [
+            "foundation-model"
+          ]
+        },
+        {
+          "id": "data-curation",
+          "text": "Data curation",
+          "explanation": "Choosing and cleaning training data, today one of the best-kept secrets of the labs"
+        },
+        {
+          "id": "data-augmentation",
+          "text": "Data augmentation",
+          "explanation": "Making more training data by changing examples slightly"
+        },
+        {
+          "id": "synthetic-data",
+          "text": "Synthetic data",
+          "explanation": "Training data made by models"
+        },
+        {
+          "id": "model-collapse",
+          "text": "Model collapse",
+          "explanation": "Models trained on too much of their own output become worse and less varied"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "next-word-prediction",
+          "text": "Next-word prediction",
+          "explanation": "The training task: guess the next piece of a text, over and over"
+        },
+        {
+          "id": "data-sources-web-text-code-books-licensed-data",
+          "text": "Data sources (web text, code, books, licensed data)",
+          "explanation": "Where the training text comes from; it shapes what a model knows and who may object"
+        },
+        {
+          "id": "running-out-of-public-text-data",
+          "text": "Running out of public text data",
+          "explanation": "Epoch AI estimates when all public text by people will be used up, probably before the early 2030s"
+        },
+        {
+          "id": "how-far-pre-training-fixes-a-model-s-concepts",
+          "text": "How far pre-training fixes a model's concepts",
+          "explanation": "Later training may only choose among what is already there"
+        }
+      ]
+    },
+    {
+      "list": "Datasets",
+      "items": [
+        {
+          "id": "common-crawl",
+          "text": "Common Crawl",
+          "explanation": "Free archive of web pages collected by program; the main source of training text"
+        },
+        {
+          "id": "the-pile",
+          "text": "The Pile",
+          "explanation": "Open collection of 800 gigabytes of English text by EleutherAI that many early open models learned from"
+        },
+        {
+          "id": "laion-5b",
+          "text": "LAION-5B",
+          "explanation": "Open list of over five billion pictures with captions, used for Stable Diffusion and criticized for its content"
+        },
+        {
+          "id": "books3-and-bookcorpus",
+          "text": "Books3 and BookCorpus",
+          "explanation": "Collections of books, partly pirated, on which models were trained; at the center of lawsuits"
+        },
+        {
+          "id": "tinystories",
+          "text": "TinyStories",
+          "explanation": "Set of very simple stories for training tiny models that one can study in full"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-human-written-text-will-run-out",
+          "text": "Whether human-written text will run out",
+          "explanation": "Good text by people may run short before 2030; pictures, video and data made by AI could replace it"
+        },
+        {
+          "id": "whether-stories-about-evil-ai-make-ai-evil",
+          "text": "Whether stories about evil AI make AI evil",
+          "explanation": "First experiments of 2026 found an effect; how large it is in the biggest models is open"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "safety-pretraining",
+          "text": "Safety pretraining",
+          "explanation": "Building good behavior into the first training phase"
+        },
+        {
+          "id": "alignment-prefixing",
+          "text": "Alignment prefixing",
+          "explanation": "Short warning placed before harmful training documents"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/forecasting-timelines"
+  ]
+}

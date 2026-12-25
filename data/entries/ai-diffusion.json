@@ -1,0 +1,197 @@
+{
+  "name": "AI diffusion",
+  "also_known_as": [
+    "AI adoption"
+  ],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-as-normal-technology-narayanan-and-kapoor",
+          "text": "AI as normal technology (Narayanan and Kapoor)",
+          "explanation": "April 2025 essay by Narayanan and Kapoor against the idea of sudden superintelligence",
+          "resources": [
+            "ai-as-normal-technology"
+          ]
+        },
+        {
+          "id": "solow-paradox",
+          "text": "Solow paradox",
+          "explanation": "New technology is everywhere except in the productivity numbers, at first"
+        },
+        {
+          "id": "productivity-j-curve",
+          "text": "Productivity J-curve",
+          "explanation": "Productivity dips while firms reorganise and rises later"
+        },
+        {
+          "id": "capability-reliability-gap",
+          "text": "Capability-reliability gap",
+          "explanation": "AI can often do a task in a demo but not dependably in real work"
+        },
+        {
+          "id": "deployment-overhang",
+          "text": "Deployment overhang",
+          "explanation": "Models could do much more on their own than people let them"
+        },
+        {
+          "id": "absorptive-capacity",
+          "text": "Absorptive capacity",
+          "explanation": "How fast firms, workers and the state can take in a new technology"
+        },
+        {
+          "id": "amara-s-law",
+          "text": "Amara's law",
+          "explanation": "We overrate a technology's effect in the short run and underrate it in the long run"
+        },
+        {
+          "id": "invention-innovation-adoption-diffusion",
+          "text": "Invention, innovation, adoption, diffusion",
+          "explanation": "Four steps from a new method to daily use, each with its own speed"
+        },
+        {
+          "id": "gap-between-checkable-and-open-tasks",
+          "text": "Gap between checkable and open tasks",
+          "explanation": "AI improves faster where a computer can check the result than in messy real work"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "speed-of-adoption-vs-speed-of-capabilities",
+          "text": "Speed of adoption vs speed of capabilities",
+          "explanation": "How fast a technology is really used, often much slower than it is invented"
+        },
+        {
+          "id": "affordability-of-ai-capabilities",
+          "text": "Affordability of AI capabilities",
+          "explanation": "Cheaper training lets more people build a given AI, but the biggest spenders still reach new abilities first"
+        },
+        {
+          "id": "slow-adoption-in-safety-critical-uses",
+          "text": "Slow adoption in safety-critical uses",
+          "explanation": "Where mistakes are costly, as in medicine or law, AI is taken up slowly"
+        },
+        {
+          "id": "comparison-with-the-electric-motor",
+          "text": "Comparison with the electric motor",
+          "explanation": "It took about 40 years until electricity raised output, because factories had to be rebuilt"
+        },
+        {
+          "id": "productivity-trial-with-experienced-developers-metr-2025",
+          "text": "Productivity trial with experienced developers (METR, 2025)",
+          "explanation": "METR's 2025 experiment in which AI made skilled coders 19 percent slower although they felt faster",
+          "resources": [
+            "measuring-the-impact-of-early-2025-ai-on-experienced-open"
+          ]
+        },
+        {
+          "id": "how-people-use-chatgpt-openai-2025",
+          "text": "How People Use ChatGPT (OpenAI, 2025)",
+          "explanation": "OpenAI study of 2025 on what hundreds of millions of people use it for",
+          "resources": [
+            "how-people-use-chatgpt"
+          ]
+        },
+        {
+          "id": "more-code-without-more-finished-programs",
+          "text": "More code without more finished programs",
+          "explanation": "Study of 2026: three times more files, but only a third more releases"
+        }
+      ]
+    },
+    {
+      "list": "About AI as normal technology",
+      "items": [
+        {
+          "id": "limits-to-how-far-ai-can-outdo-people",
+          "text": "Limits to how far AI can outdo people",
+          "explanation": "Some argue that in many fields AI cannot go far beyond the best people, because results depend on the world"
+        },
+        {
+          "id": "resilience-as-policy-goal",
+          "text": "Resilience as policy goal",
+          "explanation": "Aim to make society able to absorb AI shocks instead of stopping AI"
+        },
+        {
+          "id": "common-ground-with-the-superintelligence-view",
+          "text": "Common ground with the superintelligence view",
+          "explanation": "The authors of AI 2027 and of AI as Normal Technology wrote down what they agree on"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "ai-as-normal-technology-vs-superintelligence",
+          "text": "AI as normal technology vs superintelligence",
+          "explanation": "Normal: it spreads over decades and institutions keep control (Narayanan and Kapoor, 2025); others expect systems that act by themselves",
+          "resources": [
+            "ai-as-normal-technology"
+          ]
+        },
+        {
+          "id": "which-earlier-technology-ai-is-most-like",
+          "text": "Which earlier technology AI is most like",
+          "explanation": "The atom bomb (a weapon), electricity (useful everywhere, spreads slowly) or a new species (acts by itself)"
+        },
+        {
+          "id": "whether-ai-tools-make-programmers-faster",
+          "text": "Whether AI tools make programmers faster",
+          "explanation": "METR, 2025: experienced coders were slower with AI but felt faster"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "tokenmaxxing",
+          "text": "Tokenmaxxing",
+          "explanation": "Using many tokens to look productive"
+        },
+        {
+          "id": "printing-press",
+          "text": "Printing press",
+          "explanation": "Comparison for a technology that changed knowledge and brought wars"
+        },
+        {
+          "id": "horseless-carriage-analogy",
+          "text": "Horseless carriage analogy",
+          "explanation": "First uses of a new technology copy the old one"
+        },
+        {
+          "id": "diffusion-gap",
+          "text": "Diffusion gap",
+          "explanation": "Scott Alexander: time from AI that can do office jobs to AI that does them",
+          "resources": [
+            "my-ai-opinions"
+          ]
+        },
+        {
+          "id": "intangible-capital",
+          "text": "Intangible capital",
+          "explanation": "Know-how and habits a firm must build before AI pays off"
+        },
+        {
+          "id": "vendor-lock-in",
+          "text": "Vendor lock-in",
+          "explanation": "Customers can't leave a supplier without great cost"
+        },
+        {
+          "id": "technology-acceptance-model",
+          "text": "Technology acceptance model",
+          "explanation": "TAM: people use what seems useful and easy"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

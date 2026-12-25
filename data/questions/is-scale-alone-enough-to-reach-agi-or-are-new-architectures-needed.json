@@ -1,0 +1,8 @@
+{
+  "prompt": "Is scale alone enough to reach AGI, or are new architectures needed?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
+  "belongs_to": [
+    "scaling-hypothesis"
+  ]
+}

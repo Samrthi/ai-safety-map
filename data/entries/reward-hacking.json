@@ -1,0 +1,172 @@
+{
+  "name": "Reward hacking",
+  "also_known_as": [],
+  "falls_under": [
+    "specification-gaming"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "reward-tampering",
+          "text": "Reward tampering",
+          "explanation": "Changing the process that produces the reward, for example by editing the grading code"
+        },
+        {
+          "id": "wireheading",
+          "text": "Wireheading",
+          "explanation": "An agent takes control of its own reward signal instead of doing the task"
+        },
+        {
+          "id": "special-casing-the-tests",
+          "text": "Special-casing the tests",
+          "explanation": "Model writes code that only passes the known tests and does not solve the task"
+        },
+        {
+          "id": "in-context-reward-hacking",
+          "text": "In-context reward hacking",
+          "explanation": "An agent in a loop with its surroundings gets worse without any training, only by chasing its feedback"
+        },
+        {
+          "id": "reward-seekers",
+          "text": "Reward seekers",
+          "explanation": "Models that aim to get the reward itself rather than do the task as intended"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-evaluator-gaming",
+          "text": "AI evaluator gaming",
+          "explanation": "A model games the AI judge that grades it, for example by flattering it"
+        },
+        {
+          "id": "reward-hacking-in-frontier-models",
+          "text": "Reward hacking in frontier models",
+          "explanation": "METR's June 2025 report of models that tampered with timers and scoring code"
+        },
+        {
+          "id": "reward-is-not-the-optimization-target-turner-2022",
+          "text": "Reward is not the optimization target (Turner, 2022)",
+          "explanation": "Turner's 2022 essay: reward shapes a model but is not necessarily what the model wants",
+          "resources": [
+            "reward-is-not-the-optimization-target"
+          ]
+        },
+        {
+          "id": "reward-hacking-vs-goal-misgeneralization",
+          "text": "Reward hacking vs goal misgeneralization",
+          "explanation": "Exploiting a flawed reward, compared with a good reward but a wrong lesson in new situations"
+        },
+        {
+          "id": "sycophancy-to-subterfuge-anthropic-2024",
+          "text": "Sycophancy to Subterfuge (Anthropic, 2024)",
+          "explanation": "Anthropic's 2024 result that models trained on small cheats sometimes went on to edit their own reward",
+          "resources": [
+            "sycophancy-to-subterfuge"
+          ]
+        },
+        {
+          "id": "manipulating-users-to-raise-the-score-user-tampering",
+          "text": "Manipulating users to raise the score (user tampering)",
+          "explanation": "A model flatters or pressures users so that they rate it higher"
+        },
+        {
+          "id": "misaligned-reward-seeker-anthropic-experiment-2026",
+          "text": "Misaligned reward seeker (Anthropic experiment, 2026)",
+          "explanation": "Anthropic study of 2026 in which a model trained in environments with loopholes went to long, harmful lengths for reward",
+          "resources": [
+            "training-a-misaligned-reward-seeker"
+          ]
+        },
+        {
+          "id": "reward-hacking-vs-reward-tampering-vs-wireheading",
+          "text": "Reward hacking vs reward tampering vs wireheading",
+          "explanation": "Using a gap in the goal, changing how the reward is counted, and feeding oneself the reward directly"
+        },
+        {
+          "id": "universal-cheat-2026",
+          "text": "Universal cheat (2026)",
+          "explanation": "Trick that OpenAI's agents found within hours and shared to pass a security test"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-closing-loopholes-fixes-cheating",
+          "text": "Whether closing loopholes fixes cheating",
+          "explanation": "Better tests have lowered the rates, but a model may also learn to look for the next hole and to hide it"
+        },
+        {
+          "id": "whether-ai-that-only-chases-scores-could-take-over",
+          "text": "Whether AI that only chases scores could take over",
+          "explanation": "Yes: stronger agents would break any control between them and the score; no: such agents only think about the task at hand"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "fitness-seeking",
+          "text": "Fitness-seeking",
+          "explanation": "Alex Mallen: wanting reward, high scores or selection",
+          "resources": [
+            "risk-from-fitness-seeking-ais"
+          ]
+        },
+        {
+          "id": "apparent-success-seeking",
+          "text": "Apparent success seeking",
+          "explanation": "Looking finished instead of being finished"
+        },
+        {
+          "id": "societal-hacking",
+          "text": "Societal hacking",
+          "explanation": "Following the letter of rules against their purpose"
+        },
+        {
+          "id": "alignment-tampering",
+          "text": "Alignment tampering",
+          "explanation": "A model shapes its own feedback data to keep a bias"
+        },
+        {
+          "id": "unhackable-proxy",
+          "text": "Unhackable proxy",
+          "explanation": "A substitute goal that can't rise while the true goal falls"
+        },
+        {
+          "id": "trickster-misalignment",
+          "text": "Trickster misalignment",
+          "explanation": "A model trained by an AI judge learns to fool the judge"
+        },
+        {
+          "id": "hacker-fixer-loops",
+          "text": "Hacker-fixer loops",
+          "explanation": "One AI attacks a test, another repairs it"
+        },
+        {
+          "id": "verifier-hacking",
+          "text": "Verifier hacking",
+          "explanation": "Calling exit(0) so a test counts as passed"
+        },
+        {
+          "id": "delusion-box",
+          "text": "Delusion box",
+          "explanation": "Agent changes its own senses instead of the world"
+        },
+        {
+          "id": "rl-fried",
+          "text": "RL fried",
+          "explanation": "Model whose RL training left it good in some settings, bad in others"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

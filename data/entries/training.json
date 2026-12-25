@@ -1,0 +1,80 @@
+{
+  "name": "Training",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "checkpoints",
+          "text": "Checkpoints",
+          "explanation": "Saved state of a model during training"
+        },
+        {
+          "id": "knowledge-distillation",
+          "text": "Knowledge distillation",
+          "explanation": "Training a smaller model on the outputs of a larger one"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "when-good-values-should-go-into-a-model",
+          "text": "When good values should go into a model",
+          "explanation": "Early: good texts from the start led to fewer bad choices later; late: cheaper, and the only way for existing models"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "batch-and-epoch",
+          "text": "Batch and epoch",
+          "explanation": "Examples used for one update, one full pass through the data"
+        },
+        {
+          "id": "pruning",
+          "text": "Pruning",
+          "explanation": "Removing weights that matter little"
+        },
+        {
+          "id": "cross-entropy-loss",
+          "text": "Cross-entropy loss",
+          "explanation": "Usual measure of how wrong a predicted probability is"
+        },
+        {
+          "id": "model-merging",
+          "text": "Model merging",
+          "explanation": "Adding or averaging trained models' weights; task arithmetic, model soup"
+        },
+        {
+          "id": "early-stopping",
+          "text": "Early stopping",
+          "explanation": "Ending training before a model begins to memorize"
+        },
+        {
+          "id": "maximal-update-parametrization",
+          "text": "Maximal update parametrization",
+          "explanation": "MuP, tune small models, reuse settings on large ones"
+        },
+        {
+          "id": "gradient-noise-scale",
+          "text": "Gradient noise scale",
+          "explanation": "Critical batch size: how many examples per step still help"
+        },
+        {
+          "id": "yolo-run",
+          "text": "YOLO run",
+          "explanation": "Large training run started on gut feeling"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

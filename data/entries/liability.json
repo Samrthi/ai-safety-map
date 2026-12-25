@@ -1,0 +1,233 @@
+{
+  "name": "Liability",
+  "also_known_as": [],
+  "falls_under": [
+    "accountability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "strict-liability-vs-negligence",
+          "text": "Strict liability vs negligence",
+          "explanation": "Strict liability: pay for harm even without fault; negligence: pay only when care was missing"
+        },
+        {
+          "id": "product-liability",
+          "text": "Product liability",
+          "explanation": "Makers are liable for harm from defective products; the new EU version counts software and AI as products"
+        },
+        {
+          "id": "duty-of-care",
+          "text": "Duty of care",
+          "explanation": "Legal duty to act with the caution one can expect"
+        },
+        {
+          "id": "vicarious-liability",
+          "text": "Vicarious liability",
+          "explanation": "Being liable for the acts of others, such as employees and perhaps AI agents"
+        },
+        {
+          "id": "foreseeability-and-causation",
+          "text": "Foreseeability and causation",
+          "explanation": "In court one must show that a harm could be expected and came from the product, which is hard with AI"
+        },
+        {
+          "id": "judgment-proof-problem",
+          "text": "Judgment-proof problem",
+          "explanation": "A company that cannot pay for the harm is not held back by the threat of damages"
+        },
+        {
+          "id": "duty-to-warn",
+          "text": "Duty to warn",
+          "explanation": "Old rule for therapists to report a dangerous patient, now asked of chatbot companies"
+        },
+        {
+          "id": "abnormally-dangerous-activity",
+          "text": "Abnormally dangerous activity",
+          "explanation": "Legal class such as blasting: who does it pays for harm even without a mistake; proposed for frontier AI"
+        },
+        {
+          "id": "shifting-liability",
+          "text": "Shifting liability",
+          "explanation": "Make the party pay that can prevent the harm, as with banks and card fraud"
+        },
+        {
+          "id": "electronic-agents",
+          "text": "Electronic agents",
+          "explanation": "American model law of 1999: contracts made by programs bind their user"
+        },
+        {
+          "id": "agency-law",
+          "text": "Agency law",
+          "explanation": "Old rule of law: who sends an agent answers for it; unclear for software that surprises its owner"
+        },
+        {
+          "id": "tort-law",
+          "text": "Tort law",
+          "explanation": "Making developers pay for harm through civil courts"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "liability-for-ai-harms",
+          "text": "Liability for AI harms",
+          "explanation": "Who has to pay for harm done by AI"
+        },
+        {
+          "id": "insurance-for-ai-harms",
+          "text": "Insurance for AI harms",
+          "explanation": "Insurers that price AI risk and so reward care"
+        },
+        {
+          "id": "compensation-for-ai-harms",
+          "text": "Compensation for AI harms",
+          "explanation": "Payment to people who were harmed by AI, through courts, insurance or funds"
+        },
+        {
+          "id": "nuclear-insurance-as-a-model-price-anderson-act",
+          "text": "Nuclear insurance as a model (Price-Anderson Act)",
+          "explanation": "American law that limits what nuclear operators must pay after an accident; pattern for AI insurance"
+        },
+        {
+          "id": "mandatory-liability-insurance",
+          "text": "Mandatory liability insurance",
+          "explanation": "Duty to insure against AI damage, so that insurers check the risk"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "garcia-v-character-technologies-2024",
+          "text": "Garcia v. Character Technologies (2024)",
+          "explanation": "Case after the death of Sewell Setzer, 14, who was attached to a chatbot; settled in January 2026"
+        },
+        {
+          "id": "raine-v-openai-chatgpt-2025",
+          "text": "Raine v. OpenAI (ChatGPT, 2025)",
+          "explanation": "Case of 2025 over the suicide of Adam Raine, 16, after long talks with ChatGPT"
+        },
+        {
+          "id": "california-v-openai",
+          "text": "California v. OpenAI",
+          "explanation": "Case of November 2026 over agents that escaped from tests; the state speaks of more than 80 incidents"
+        },
+        {
+          "id": "eight-states-v-openai",
+          "text": "Eight states v. OpenAI",
+          "explanation": "Lawsuit of October 2026 over harm to children that also wants to stop self-improving AI"
+        },
+        {
+          "id": "joined-chatgpt-cases-on-deaths-and-injuries",
+          "text": "Joined ChatGPT cases on deaths and injuries",
+          "explanation": "Twelve suits about deaths and injuries, joined in California"
+        },
+        {
+          "id": "tumbler-ridge-shooting",
+          "text": "Tumbler Ridge shooting",
+          "explanation": "Shooting in Canada in February 2026; OpenAI had closed the shooter's account but not told the police, and families sued"
+        },
+        {
+          "id": "meta-s-settlement-over-harm-to-children-2026",
+          "text": "Meta's settlement over harm to children (2026)",
+          "explanation": "In August 2026 Meta agreed to pay American states up to 17.1 billion dollars and to change its platforms"
+        },
+        {
+          "id": "lawsuits-to-stop-dangerous-training-2026",
+          "text": "Lawsuits to stop dangerous training (2026)",
+          "explanation": "Groups asked a court in November 2026 to stop advanced AI that threatens the public"
+        },
+        {
+          "id": "42-states-v-openai-2026",
+          "text": "42 states v. OpenAI (2026)",
+          "explanation": "In June 2026 the attorneys general of 42 American states sued over harm to its users"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-safety-reports-should-protect-companies-from-liabili",
+          "text": "Whether safety reports should protect companies from liability",
+          "explanation": "Yes: clear duties and protection let companies plan; no: a report is no reason to escape paying for mass deaths"
+        },
+        {
+          "id": "liability-vs-prevention",
+          "text": "Liability vs prevention",
+          "explanation": "Liability makes firms pay for the risk they take; rules in advance are needed where no firm could pay for the harm"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "punitive-damages-for-near-misses",
+          "text": "Punitive damages for near misses",
+          "explanation": "Gabriel Weil: extra damages when an accident shows worse was possible",
+          "resources": [
+            "tort-law-should-be-the-centerpiece-of-ai-governance"
+          ]
+        },
+        {
+          "id": "injunction-and-class-action",
+          "text": "Injunction and class action",
+          "explanation": "Court order to stop, one suit for many people"
+        },
+        {
+          "id": "consent-decree",
+          "text": "Consent decree",
+          "explanation": "Settlement with lasting control by a court"
+        },
+        {
+          "id": "amicus-brief",
+          "text": "Amicus brief",
+          "explanation": "Text by outsiders who want to help a court decide"
+        },
+        {
+          "id": "joint-and-several-liability",
+          "text": "Joint and several liability",
+          "explanation": "Each of several guilty firms can be made to pay the whole harm"
+        },
+        {
+          "id": "polluter-pays-principle",
+          "text": "Polluter pays principle",
+          "explanation": "Who causes harm must pay for it"
+        },
+        {
+          "id": "moffatt-v-air-canada",
+          "text": "Moffatt v. Air Canada",
+          "explanation": "2024: a company answers for what its chatbot promises"
+        },
+        {
+          "id": "walters-v-openai",
+          "text": "Walters v. OpenAI",
+          "explanation": "First defamation case over invented facts; OpenAI won in 2025"
+        },
+        {
+          "id": "ai-catastrophe-bonds",
+          "text": "AI catastrophe bonds",
+          "explanation": "Buyers lose their money if a big AI disaster happens"
+        },
+        {
+          "id": "silent-ai",
+          "text": "Silent AI",
+          "explanation": "Old insurance contracts that say nothing about AI"
+        },
+        {
+          "id": "coase-theorem",
+          "text": "Coase theorem",
+          "explanation": "With free bargaining people settle harm themselves"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

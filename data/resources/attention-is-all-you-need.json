@@ -1,0 +1,15 @@
+{
+  "title": "Attention Is All You Need",
+  "link": "https://arxiv.org/abs/1706.03762",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2017-06-12",
+  "words": null,
+  "minutes": null,
+  "explains": [
+    "transformers"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

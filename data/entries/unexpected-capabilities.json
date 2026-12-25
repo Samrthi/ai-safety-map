@@ -1,0 +1,143 @@
+{
+  "name": "Unexpected capabilities",
+  "also_known_as": [
+    "Capability surprise"
+  ],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "emergent-capabilities-emergent-abilities",
+          "text": "Emergent capabilities (emergent abilities)",
+          "explanation": "Skills that appear suddenly as models grow; critics say the jumps partly come from how they are measured"
+        },
+        {
+          "id": "jagged-capabilities",
+          "text": "Jagged capabilities",
+          "explanation": "The observation that AI is superhuman at some tasks and fails at others that seem easier"
+        },
+        {
+          "id": "moravec-s-paradox",
+          "text": "Moravec's paradox",
+          "explanation": "Things easy for a toddler, such as grasping, are hard for machines, and the other way round"
+        },
+        {
+          "id": "phase-transitions",
+          "text": "Phase transitions",
+          "explanation": "A sudden change in what a model can do or how it works during training"
+        },
+        {
+          "id": "capability-overhang",
+          "text": "Capability overhang",
+          "explanation": "Abilities or progress that are already possible but unused, so they can appear suddenly"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "gpt-4-drawing-a-unicorn",
+          "text": "GPT-4 drawing a unicorn",
+          "explanation": "Example from the \"Sparks of AGI\" paper: an early GPT-4 drew a unicorn by writing code"
+        },
+        {
+          "id": "emergent-tool-use-hide-and-seek",
+          "text": "Emergent tool use (hide-and-seek)",
+          "explanation": "OpenAI's 2019 agents that invented tools and used bugs in the physics engine"
+        },
+        {
+          "id": "arithmetic-appearing-at-larger-scale",
+          "text": "Arithmetic appearing at larger scale",
+          "explanation": "Small models fail at adding numbers, larger ones suddenly can; a classic example of an emergent ability"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "capabilities-found-after-training",
+          "text": "Capabilities found after training",
+          "explanation": "Nobody knows all abilities of a model when training ends; users keep finding new ones"
+        },
+        {
+          "id": "emergent-abilities-as-a-mirage-schaeffer-et-al-2023",
+          "text": "Emergent abilities as a mirage (Schaeffer et al., 2023)",
+          "explanation": "Claim that sudden new abilities often only seem sudden because of how one measures",
+          "resources": [
+            "are-emergent-abilities-of-large-language-models-a-mirage"
+          ]
+        },
+        {
+          "id": "early-signs-of-new-abilities-progress-measures",
+          "text": "Early signs of new abilities (progress measures)",
+          "explanation": "Measures that rise before an ability becomes visible"
+        }
+      ]
+    },
+    {
+      "list": "Reasons for jagged capabilities",
+      "items": [
+        {
+          "id": "errors-piling-up-over-long-tasks",
+          "text": "Errors piling up over long tasks",
+          "explanation": "Small errors add up when an agent works for days"
+        },
+        {
+          "id": "presence-of-the-task-in-training-data",
+          "text": "Presence of the task in training data",
+          "explanation": "Models do better on tasks that resemble their training data, and worse on rare ones"
+        },
+        {
+          "id": "automatically-checkable-answers",
+          "text": "Automatically checkable answers",
+          "explanation": "AI improves faster where a computer can check the result than in messy real work"
+        },
+        {
+          "id": "seeing-tokens-instead-of-letters",
+          "text": "Seeing tokens instead of letters",
+          "explanation": "Cutting text into tokens, a source of odd errors such as miscounting letters"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-emergence-can-be-predicted",
+          "text": "Whether emergence can be predicted",
+          "explanation": "Scaling laws predict the average error well, but not when a certain ability will appear"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "landscape-of-human-competences",
+          "text": "Landscape of human competences",
+          "explanation": "Hans Moravec: rising water covers one skill after another",
+          "resources": [
+            "when-will-computer-hardware-match-the-human-brain"
+          ]
+        },
+        {
+          "id": "mythos-moment",
+          "text": "Mythos moment",
+          "explanation": "Shock when a new model suddenly can do something dangerous"
+        },
+        {
+          "id": "inverse-scaling-prize",
+          "text": "Inverse Scaling Prize",
+          "explanation": "Contest for tasks where larger models do worse"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,212 @@
+{
+  "name": "Intelligence",
+  "also_known_as": [],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Approaches to defining intelligence",
+      "items": [
+        {
+          "id": "behaviorist-capabilities-focused-approach-e-g-turing-test",
+          "text": "Behaviorist (capabilities-focused) approach, e.g. Turing test",
+          "explanation": "Defines intelligence by behavior, such as passing the Turing test, whatever happens inside"
+        },
+        {
+          "id": "consciousness-based-approach-chinese-room-argument",
+          "text": "Consciousness-based approach (Chinese Room argument)",
+          "explanation": "John Searle's 1980 argument that following rules for symbols is not understanding",
+          "mentions": [
+            "machine-understanding",
+            "ai-consciousness"
+          ]
+        },
+        {
+          "id": "goal-achievement-in-many-environments-legg-hutter",
+          "text": "Goal achievement in many environments (Legg & Hutter)",
+          "explanation": "The ability to reach goals in a wide range of environments, as defined by Shane Legg and Marcus Hutter",
+          "resources": [
+            "universal-intelligence"
+          ]
+        },
+        {
+          "id": "learning-efficiency-and-adaptability-wang-chollet",
+          "text": "Learning efficiency and adaptability (Wang, Chollet)",
+          "explanation": "Intelligence as how well a system adapts and how quickly it learns new skills",
+          "resources": [
+            "on-the-measure-of-intelligence",
+            "on-defining-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "psychometric-approach-chc-theory",
+          "text": "Psychometric approach (CHC theory)",
+          "explanation": "Measures intelligence with tests of separate mental abilities, as in IQ research"
+        },
+        {
+          "id": "intelligence-as-optimization",
+          "text": "Intelligence as optimization",
+          "explanation": "Yudkowsky's old meaning of intelligence: reach your goals in many fields with few means"
+        }
+      ]
+    },
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "general-intelligence",
+          "text": "General intelligence",
+          "explanation": "Ability to solve a wide range of problems, including new ones, not just one task"
+        },
+        {
+          "id": "psychometric-taxonomy",
+          "text": "Psychometric taxonomy",
+          "explanation": "Sorting of mental abilities that comes from testing many people"
+        },
+        {
+          "id": "cattell-horn-carroll-theory-chc-theory",
+          "text": "Cattell-Horn-Carroll theory (CHC theory)",
+          "explanation": "Psychologists' model of human mental abilities, used in 2025 to define AGI in parts"
+        },
+        {
+          "id": "fluid-intelligence",
+          "text": "Fluid intelligence",
+          "explanation": "Skill in solving new problems without learned knowledge; ARC puzzles try to measure it in machines"
+        },
+        {
+          "id": "intelligence-quotient-iq-and-g-factor",
+          "text": "Intelligence quotient (IQ) and g factor",
+          "explanation": "Measures of human ability, often wrongly carried over to machines"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "non-embodied-cognitive-tasks",
+          "text": "Non-embodied cognitive tasks",
+          "explanation": "Thinking tasks that need no body; definitions of AGI often stop there"
+        },
+        {
+          "id": "criticisms-of-chc-theory",
+          "text": "Criticisms of CHC theory",
+          "explanation": "It was made for people, so it may not fit machines, and it leaves some abilities out"
+        },
+        {
+          "id": "gpt-4-5-passing-a-turing-test-2025",
+          "text": "GPT-4.5 passing a Turing test (2025)",
+          "explanation": "GPT-4.5 was taken for the human in 73 percent of five-minute talks",
+          "resources": [
+            "large-language-models-pass-the-turing-test"
+          ]
+        },
+        {
+          "id": "intelligence-as-compression",
+          "text": "Intelligence as compression",
+          "explanation": "Whoever predicts text well can also shorten it well; some see this as the core of intelligence"
+        }
+      ]
+    },
+    {
+      "list": "Ten core capabilities in CHC theory (cognitive domains)",
+      "items": [
+        {
+          "id": "general-knowledge-k",
+          "text": "General Knowledge (K)",
+          "explanation": "Stock of facts and knowledge that a person has learned"
+        },
+        {
+          "id": "reading-and-writing-ability-rw",
+          "text": "Reading and Writing Ability (RW)",
+          "explanation": "Understanding and writing text"
+        },
+        {
+          "id": "mathematical-ability-m",
+          "text": "Mathematical Ability (M)",
+          "explanation": "Knowing mathematics and being able to use it"
+        },
+        {
+          "id": "on-the-spot-reasoning-r",
+          "text": "On-the-Spot Reasoning (R)",
+          "explanation": "Solving new problems that nobody has practiced: deduction, induction, theory of mind, planning, adaptation"
+        },
+        {
+          "id": "working-memory-wm",
+          "text": "Working Memory (WM)",
+          "explanation": "What a mind holds ready at one moment; often compared with the context window"
+        },
+        {
+          "id": "long-term-memory-storage-ms",
+          "text": "Long-Term Memory Storage (MS)",
+          "explanation": "Learning new things and keeping them for long: by association, by meaning or word for word"
+        },
+        {
+          "id": "long-term-memory-retrieval-mr",
+          "text": "Long-Term Memory Retrieval (MR)",
+          "explanation": "Finding stored knowledge quickly and without making things up",
+          "mentions": [
+            "hallucination"
+          ]
+        },
+        {
+          "id": "visual-processing-v",
+          "text": "Visual Processing (V)",
+          "explanation": "Understanding and making pictures"
+        },
+        {
+          "id": "auditory-processing-a",
+          "text": "Auditory Processing (A)",
+          "explanation": "Recognizing and making speech, rhythm and music"
+        },
+        {
+          "id": "speed-s",
+          "text": "Speed (S)",
+          "explanation": "Doing simple mental tasks quickly"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "mind-design-space",
+          "text": "Mind design space",
+          "explanation": "Eliezer Yudkowsky: possible minds differ far more than human ones",
+          "resources": [
+            "the-design-space-of-minds-in-general"
+          ]
+        },
+        {
+          "id": "eugene-goostman",
+          "text": "Eugene Goostman",
+          "explanation": "Chatbot said to have passed the Turing test in 2014, disputed"
+        },
+        {
+          "id": "predictive-coding",
+          "text": "Predictive coding",
+          "explanation": "Theory: the brain always guesses what comes next"
+        },
+        {
+          "id": "raven-s-matrices",
+          "text": "Raven's matrices",
+          "explanation": "Picture puzzles from IQ tests"
+        },
+        {
+          "id": "loebner-prize",
+          "text": "Loebner Prize",
+          "explanation": "Yearly Turing test contest from 1991 to 2019"
+        },
+        {
+          "id": "hutter-prize",
+          "text": "Hutter Prize",
+          "explanation": "Prize for compressing Wikipedia, because good compression needs intelligence"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi"
+  ]
+}

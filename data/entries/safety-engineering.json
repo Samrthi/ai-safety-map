@@ -1,0 +1,313 @@
+{
+  "name": "Safety engineering",
+  "also_known_as": [],
+  "falls_under": [
+    "frontier-labs"
+  ],
+  "to_know": [
+    {
+      "list": "Safe design",
+      "items": [
+        {
+          "id": "fail-safes",
+          "text": "Fail-safes",
+          "explanation": "Design that ends in a safe state when something breaks"
+        },
+        {
+          "id": "redundancy",
+          "text": "Redundancy",
+          "explanation": "Spare parts or people in case one fails"
+        },
+        {
+          "id": "antifragility",
+          "text": "Antifragility",
+          "explanation": "Nassim Taleb's word for things that get stronger from shocks"
+        },
+        {
+          "id": "safety-margin",
+          "text": "Safety margin",
+          "explanation": "Extra room between the expected load and the point of failure"
+        },
+        {
+          "id": "common-mode-failure",
+          "text": "Common mode failure",
+          "explanation": "Several safeguards fail together because they share a cause"
+        },
+        {
+          "id": "functional-safety",
+          "text": "Functional safety",
+          "explanation": "Rules for making electronic control systems dependable, with four safety integrity levels"
+        },
+        {
+          "id": "operational-design-domain-odd",
+          "text": "Operational design domain (ODD)",
+          "explanation": "Conditions for which an automatic system is built, such as dry motorways"
+        },
+        {
+          "id": "hierarchy-of-risk-reduction",
+          "text": "Hierarchy of risk reduction",
+          "explanation": "Safe design comes first, then guards, then warnings"
+        },
+        {
+          "id": "failover",
+          "text": "Failover",
+          "explanation": "When one system fails, a second one takes over by itself"
+        },
+        {
+          "id": "graceful-degradation",
+          "text": "Graceful degradation",
+          "explanation": "A system gets worse slowly instead of failing at once"
+        },
+        {
+          "id": "inherent-safety",
+          "text": "Inherent safety",
+          "explanation": "Taking the danger out of a design instead of guarding against it"
+        },
+        {
+          "id": "n-version-programming",
+          "text": "N-version programming",
+          "explanation": "Several separately built versions vote, so that one faulty or deceptive one can't do harm alone"
+        }
+      ]
+    },
+    {
+      "list": "Habits of safe organizations",
+      "items": [
+        {
+          "id": "safety-culture",
+          "text": "Safety culture",
+          "explanation": "Shared habits in an organization that put safety before speed and make it normal to report problems"
+        },
+        {
+          "id": "high-reliability-organizations-hros",
+          "text": "High-reliability organizations (HROs)",
+          "explanation": "An organization such as an aircraft carrier or nuclear plant that avoids accidents in spite of dangerous work"
+        },
+        {
+          "id": "security-mindset",
+          "text": "Security mindset",
+          "explanation": "Assuming that somebody or something will exploit every weakness, instead of assuming that things go right by default"
+        },
+        {
+          "id": "pre-mortem",
+          "text": "Pre-mortem",
+          "explanation": "Imagining that a project has failed and asking why"
+        },
+        {
+          "id": "questioning-attitude",
+          "text": "Questioning attitude",
+          "explanation": "Habit of asking whether something is right instead of assuming it; a trait of safety culture"
+        },
+        {
+          "id": "preoccupation-with-failure",
+          "text": "Preoccupation with failure",
+          "explanation": "Taking small warning signs seriously instead of ignoring them; a trait of high-reliability organizations"
+        },
+        {
+          "id": "post-mortem",
+          "text": "Post-mortem",
+          "explanation": "Written review after an incident, best without blame"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "steps-of-risk-management-identification-analysis-treatment-g",
+          "text": "Steps of risk management (identification, analysis, treatment, governance)",
+          "explanation": "Finding, judging, reducing and watching risks in a regular process"
+        },
+        {
+          "id": "transparency-as-a-design-principle",
+          "text": "Transparency as a design principle",
+          "explanation": "Systems should be built so that people can see what they do and why"
+        },
+        {
+          "id": "control-theory",
+          "text": "Control theory",
+          "explanation": "Engineering science of keeping systems stable by feedback, a model for safe AI"
+        },
+        {
+          "id": "byzantine-faults",
+          "text": "Byzantine faults",
+          "explanation": "A part of a system fails by giving different wrong answers to different others; hardest kind of failure to agree around"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-safety-methods-from-planes-and-nuclear-plants-work-f",
+          "text": "Whether safety methods from planes and nuclear plants work for AI",
+          "explanation": "Yes: checks, records and learning from accidents made these fields safe; only in part: nobody can list what a general AI may do"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "failure-mode-and-effects-analysis-fmea",
+          "text": "Failure mode and effects analysis (FMEA)",
+          "explanation": "List how each part can fail and how bad"
+        },
+        {
+          "id": "alarp",
+          "text": "ALARP",
+          "explanation": "As low as reasonably practicable, UK principle: cut risk until cost far exceeds benefit"
+        },
+        {
+          "id": "sharp-end-and-blunt-end",
+          "text": "Sharp end and blunt end",
+          "explanation": "The person who acts, and the conditions behind them"
+        },
+        {
+          "id": "leverage-points",
+          "text": "Leverage points",
+          "explanation": "Donella Meadows: places where a small push changes a system",
+          "resources": [
+            "leverage-points"
+          ]
+        },
+        {
+          "id": "rasmussen-s-risk-management-framework",
+          "text": "Rasmussen's risk management framework",
+          "explanation": "Pressure at all levels drifts work toward the edge of safety"
+        },
+        {
+          "id": "hazop",
+          "text": "HAZOP",
+          "explanation": "Hazard and operability study, team asks step by step what may deviate"
+        },
+        {
+          "id": "resilience-engineering-safety-ii",
+          "text": "Resilience engineering (Safety-II)",
+          "explanation": "Studies why things usually go right"
+        },
+        {
+          "id": "accident-triangle",
+          "text": "Accident triangle",
+          "explanation": "Heinrich's triangle, many near misses behind each serious accident"
+        },
+        {
+          "id": "chicago-pile-1",
+          "text": "Chicago Pile-1",
+          "explanation": "First nuclear reactor, 1942, example of a thin safety margin"
+        },
+        {
+          "id": "poka-yoke",
+          "text": "Poka-yoke",
+          "explanation": "Building things so mistakes are hard to make"
+        },
+        {
+          "id": "triple-modular-redundancy",
+          "text": "Triple modular redundancy",
+          "explanation": "Three copies do the work, majority counts"
+        },
+        {
+          "id": "just-culture",
+          "text": "Just culture",
+          "explanation": "People can report mistakes without fear"
+        },
+        {
+          "id": "five-whys",
+          "text": "Five whys",
+          "explanation": "Ask why again and again until the root cause shows"
+        },
+        {
+          "id": "chaos-engineering",
+          "text": "Chaos engineering",
+          "explanation": "Breaking parts of a system on purpose to find weak spots"
+        },
+        {
+          "id": "gall-s-law",
+          "text": "Gall's law",
+          "explanation": "Working complex systems grew from working simple ones"
+        },
+        {
+          "id": "murphy-s-law",
+          "text": "Murphy's law",
+          "explanation": "Whatever can go wrong will go wrong"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: famous accidents",
+      "items": [
+        {
+          "id": "ford-pinto",
+          "text": "Ford Pinto",
+          "explanation": "Car sold with a known fire risk because the fix cost money"
+        },
+        {
+          "id": "deepwater-horizon",
+          "text": "Deepwater Horizon",
+          "explanation": "2010 oil platform explosion"
+        },
+        {
+          "id": "knight-capital",
+          "text": "Knight Capital",
+          "explanation": "Lost over $400 million in 45 minutes through a software error"
+        },
+        {
+          "id": "titanic",
+          "text": "Titanic",
+          "explanation": "Called unsinkable, too few lifeboats, then first sea safety rules"
+        },
+        {
+          "id": "fukushima",
+          "text": "Fukushima",
+          "explanation": "2011 nuclear accident after a wave higher than planned for"
+        },
+        {
+          "id": "tylenol-recall",
+          "text": "Tylenol recall",
+          "explanation": "1982 total recall after poisonings, model of honest handling"
+        },
+        {
+          "id": "patriot-missile-failure",
+          "text": "Patriot missile failure",
+          "explanation": "1991 clock rounding error, 28 soldiers died"
+        },
+        {
+          "id": "ariane-5-explosion",
+          "text": "Ariane 5 explosion",
+          "explanation": "1996 rocket lost because old software met new conditions"
+        },
+        {
+          "id": "mars-climate-orbiter",
+          "text": "Mars Climate Orbiter",
+          "explanation": "1999 probe lost because teams used different units"
+        },
+        {
+          "id": "radium-girls",
+          "text": "Radium Girls",
+          "explanation": "Factory workers sickened by glowing paint they were told was safe"
+        },
+        {
+          "id": "castle-bravo",
+          "text": "Castle Bravo",
+          "explanation": "1954 hydrogen bomb test far stronger than calculated"
+        },
+        {
+          "id": "tenerife-airport-disaster-1977",
+          "text": "Tenerife airport disaster (1977)",
+          "explanation": "Two planes collided after small mistakes"
+        },
+        {
+          "id": "citicorp-center-engineering-crisis",
+          "text": "Citicorp Center engineering crisis",
+          "explanation": "1978 skyscraper secretly repaired before a storm"
+        },
+        {
+          "id": "long-term-capital-management",
+          "text": "Long-Term Capital Management",
+          "explanation": "1998 fund that nearly pulled down markets, warning about models"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

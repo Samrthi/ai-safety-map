@@ -1,0 +1,106 @@
+{
+  "name": "Industry self-regulation",
+  "also_known_as": [],
+  "falls_under": [
+    "corporate-governance"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "safetywashing",
+          "text": "Safetywashing",
+          "explanation": "Presenting ordinary or commercial work as safety work"
+        },
+        {
+          "id": "ethics-washing",
+          "text": "Ethics washing",
+          "explanation": "Using ethics talk to avoid real rules"
+        },
+        {
+          "id": "race-to-the-top",
+          "text": "Race to the top",
+          "explanation": "Anthropic's idea that a safety-minded lab at the front pulls others along"
+        },
+        {
+          "id": "stop-and-assist-clause",
+          "text": "Stop-and-assist clause",
+          "explanation": "OpenAI's promise in its charter to stop competing and help a rival that is close to safe AGI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "limits-of-corporate-self-regulation",
+          "text": "Limits of corporate self-regulation",
+          "explanation": "Companies set their own rules, quick to do but easy to drop"
+        },
+        {
+          "id": "un-guiding-principles-on-business-and-human-rights-2011",
+          "text": "UN Guiding Principles on Business and Human Rights (2011)",
+          "explanation": "UN rules of 2011: companies must respect human rights, also where the state is weak",
+          "resources": [
+            "guiding-principles-on-business-and-human-rights"
+          ]
+        },
+        {
+          "id": "frontier-model-forum-fmf",
+          "text": "Frontier Model Forum (FMF)",
+          "explanation": "Industry group for safety practice founded in 2023 by Anthropic, Google, Microsoft and OpenAI"
+        }
+      ]
+    },
+    {
+      "list": "Agreements between companies",
+      "items": [
+        {
+          "id": "information-sharing-agreement-of-the-frontier-model-forum-20",
+          "text": "Information-sharing agreement of the Frontier Model Forum (2025)",
+          "explanation": "Member companies promised in March 2025 to tell each other about weaknesses and threats"
+        },
+        {
+          "id": "testing-each-other-s-models",
+          "text": "Testing each other's models",
+          "explanation": "Companies test each other's models; done in 2025, planned again in 2026"
+        },
+        {
+          "id": "antitrust-waiver-for-safety-work",
+          "text": "Antitrust waiver for safety work",
+          "explanation": "Permission to cooperate on safety without breaking competition law"
+        },
+        {
+          "id": "misalignment-reporting-framework-openai-2026",
+          "text": "Misalignment reporting framework (OpenAI, 2026)",
+          "explanation": "OpenAI's rules of September 2026 for telling the public about models that misbehave",
+          "resources": [
+            "our-framework-for-reporting-model-misalignment"
+          ]
+        },
+        {
+          "id": "pledge-not-to-automate-ai-research",
+          "text": "Pledge not to automate AI research",
+          "explanation": "Promise asked of companies: no research by AI beyond today's level until scientists call it safe"
+        },
+        {
+          "id": "standards-authority-for-frontier-ai-plan-2026",
+          "text": "Standards Authority for Frontier AI (plan, 2026)",
+          "explanation": "Google, OpenAI and Anthropic want a common body for tests, 2026"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "voluntary-commitments-vs-binding-law",
+          "text": "Voluntary commitments vs binding law",
+          "explanation": "Companies can adapt fast, but promises get dropped when competition gets hard; laws of 2025 and 2026 turn some into duties"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

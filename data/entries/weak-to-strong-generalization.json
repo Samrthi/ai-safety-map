@@ -1,0 +1,72 @@
+{
+  "name": "Weak-to-strong generalization",
+  "also_known_as": [
+    "W2SG"
+  ],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "narrowly-superhuman-models",
+          "text": "Narrowly superhuman models",
+          "explanation": "Ajeya Cotra's 2021 proposal to practice on models that already know more than their users in one area"
+        },
+        {
+          "id": "sandwiching",
+          "text": "Sandwiching",
+          "explanation": "Test design in which non-experts with AI help try to reach the level of experts who are kept for checking"
+        },
+        {
+          "id": "performance-gap-recovered-pgr",
+          "text": "Performance gap recovered (PGR)",
+          "explanation": "How much of the gap between a weak and a strong model a method closes; the usual measure in weak-to-strong tests"
+        },
+        {
+          "id": "easy-to-hard-generalization",
+          "text": "Easy-to-hard generalization",
+          "explanation": "Training on easy cases that people can check and hoping it carries over to hard ones"
+        },
+        {
+          "id": "weak-supervision",
+          "text": "Weak supervision",
+          "explanation": "Rough rules of thumb label the training data instead of people"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "overfitting-to-weak-supervision",
+          "text": "Overfitting to weak supervision",
+          "explanation": "A strong model may copy the mistakes of the weak labels instead of using what it knows"
+        },
+        {
+          "id": "slow-takeoff-assumption",
+          "text": "Slow takeoff assumption",
+          "explanation": "The plan needs models that get stronger step by step, so that each one helps to oversee the next"
+        },
+        {
+          "id": "combining-weak-to-strong-generalization-with-debate",
+          "text": "Combining weak-to-strong generalization with debate",
+          "explanation": "Debate helps weak judges to train strong models"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "auxiliary-confidence-loss",
+          "text": "Auxiliary confidence loss",
+          "explanation": "Strong model trusts itself when the weak teacher errs"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,188 @@
+{
+  "name": "Organizational risk",
+  "also_known_as": [
+    "Accident risk",
+    "AI accidents"
+  ],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "normal-accidents",
+          "text": "Normal accidents",
+          "explanation": "Charles Perrow's claim that accidents are unavoidable in systems that are complex and tightly coupled"
+        },
+        {
+          "id": "tight-coupling",
+          "text": "Tight coupling",
+          "explanation": "Parts depend on each other so closely that a failure spreads at once"
+        },
+        {
+          "id": "cascading-failures",
+          "text": "Cascading failures",
+          "explanation": "One failure sets off the next, for example in power grids or markets"
+        },
+        {
+          "id": "drift-into-failure",
+          "text": "Drift into failure",
+          "explanation": "Sidney Dekker's idea that safe systems slide into accidents by many small, sensible steps"
+        },
+        {
+          "id": "normalization-of-deviance",
+          "text": "Normalization of deviance",
+          "explanation": "Diane Vaughan's term for slowly getting used to small rule breaks until a disaster happens, as with the Challenger space shuttle"
+        },
+        {
+          "id": "complex-systems-emergence-feedback-self-organization",
+          "text": "Complex systems (emergence, feedback, self-organization)",
+          "explanation": "Systems of many interacting parts whose behavior cannot be read off the single parts"
+        },
+        {
+          "id": "reductionist-paradigm",
+          "text": "Reductionist paradigm",
+          "explanation": "View that a system can be understood by studying its parts separately"
+        },
+        {
+          "id": "risk-compensation-peltzman-effect",
+          "text": "Risk compensation (Peltzman effect)",
+          "explanation": "People act less carefully when they feel protected"
+        }
+      ]
+    },
+    {
+      "list": "Accident models",
+      "items": [
+        {
+          "id": "component-failure-accident-models",
+          "text": "Component failure accident models",
+          "explanation": "Models that explain accidents as chains of failed parts"
+        },
+        {
+          "id": "systemic-accident-models",
+          "text": "Systemic accident models",
+          "explanation": "Models that explain accidents as arising from interactions in the whole system, not from single broken parts"
+        },
+        {
+          "id": "fault-tree-analysis-fta",
+          "text": "Fault tree analysis (FTA)",
+          "explanation": "Working backwards from a failure to all combinations of causes"
+        },
+        {
+          "id": "bow-tie-model",
+          "text": "Bow tie model",
+          "explanation": "Diagram with causes on the left, harm on the right and barriers on both sides"
+        },
+        {
+          "id": "system-theoretic-process-analysis-stpa",
+          "text": "System-theoretic process analysis (STPA)",
+          "explanation": "Nancy Leveson's method that treats accidents as a control problem in the whole system instead of a chain of broken parts"
+        }
+      ]
+    },
+    {
+      "list": "Accidents",
+      "items": [
+        {
+          "id": "openai-s-flipped-reward-sign",
+          "text": "OpenAI's flipped reward sign",
+          "explanation": "A 2019 bug flipped the sign of a reward when fine-tuning GPT-2, so the model learned to produce the worst outputs"
+        },
+        {
+          "id": "challenger-disaster-1986",
+          "text": "Challenger disaster (1986)",
+          "explanation": "Space shuttle lost in 1986 after warnings were overruled; standard case of a failed safety culture"
+        },
+        {
+          "id": "chernobyl-1986",
+          "text": "Chernobyl (1986)",
+          "explanation": "Nuclear disaster in Soviet Ukraine during a badly planned safety test"
+        },
+        {
+          "id": "three-mile-island-1979",
+          "text": "Three Mile Island (1979)",
+          "explanation": "Partial nuclear meltdown in Pennsylvania, USA, in 1979"
+        },
+        {
+          "id": "sverdlovsk-anthrax-leak-1979",
+          "text": "Sverdlovsk anthrax leak (1979)",
+          "explanation": "Deadly accident of 1979 in the Soviet Union that officials blamed on bad meat"
+        },
+        {
+          "id": "therac-25",
+          "text": "Therac-25",
+          "explanation": "Radiation machine whose software errors killed patients in the 1980s, a standard example in safety courses"
+        },
+        {
+          "id": "boeing-737-max",
+          "text": "Boeing 737 MAX",
+          "explanation": "Two crashes in 2018 and 2019 after a hidden automatic system took over; a lesson on oversight by the maker itself"
+        },
+        {
+          "id": "self-driving-car-accidents-uber-2018-cruise-2023",
+          "text": "Self-driving car accidents (Uber 2018, Cruise 2023)",
+          "explanation": "Uber 2018: first pedestrian killed by a self-driving car; Cruise 2023: car dragged a person, firm left it out of its report"
+        },
+        {
+          "id": "bhopal-1984",
+          "text": "Bhopal (1984)",
+          "explanation": "Gas leak at a pesticide plant in India that killed thousands of people"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-organizations-cause-accidents",
+          "text": "How organizations cause accidents",
+          "explanation": "Organizations cause accidents through weak safety culture, pressure and ignored warnings"
+        },
+        {
+          "id": "systemic-factors-behind-accidents",
+          "text": "Systemic factors behind accidents",
+          "explanation": "Causes in the whole organization, such as time pressure and weak safety culture, not one broken part"
+        },
+        {
+          "id": "why-deep-learning-systems-count-as-complex-systems",
+          "text": "Why deep learning systems count as complex systems",
+          "explanation": "They have many interacting parts and show behavior nobody designed"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-serious-accidents-can-be-avoided",
+          "text": "Whether serious accidents can be avoided",
+          "explanation": "No: small faults add up in complex, tightly linked systems (Perrow); yes: some aircraft carriers run for decades without disaster"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "zillow-offers",
+          "text": "Zillow Offers",
+          "explanation": "House dealer lost hundreds of millions trusting its price model"
+        },
+        {
+          "id": "conway-s-law",
+          "text": "Conway's law",
+          "explanation": "What an organization builds mirrors the organization"
+        },
+        {
+          "id": "peter-principle",
+          "text": "Peter principle",
+          "explanation": "People rise until they reach a job they cannot do"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

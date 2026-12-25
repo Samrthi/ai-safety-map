@@ -1,0 +1,218 @@
+{
+  "name": "Model internals",
+  "also_known_as": [],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "black-box-ml-opacity",
+          "text": "Black box (ML opacity)",
+          "explanation": "A system whose inner workings nobody understands; the usual description of neural networks"
+        },
+        {
+          "id": "built-vs-grown-grown-not-crafted",
+          "text": "Built vs. grown (Grown, not crafted)",
+          "explanation": "People write a normal program line by line; a trained network grows, and nobody wrote what goes on inside"
+        },
+        {
+          "id": "circuits",
+          "text": "Circuits",
+          "explanation": "A small part of a network that carries out one understandable job"
+        },
+        {
+          "id": "learned-abstractions",
+          "text": "Learned abstractions",
+          "explanation": "Concepts that a model forms by itself during training"
+        },
+        {
+          "id": "learned-algorithm",
+          "text": "Learned algorithm",
+          "explanation": "A procedure that a network has learned to carry out inside its weights"
+        }
+      ]
+    },
+    {
+      "list": "How concepts are stored",
+      "items": [
+        {
+          "id": "activations",
+          "text": "Activations",
+          "explanation": "The values that units take while a network handles one input, as opposed to the fixed weights"
+        },
+        {
+          "id": "embeddings",
+          "text": "Embeddings",
+          "explanation": "A list of numbers that stands for a word, image or idea, so that similar things lie close together"
+        },
+        {
+          "id": "latent-space",
+          "text": "Latent space",
+          "explanation": "The internal space in which a model encodes its inputs"
+        },
+        {
+          "id": "features",
+          "text": "Features",
+          "explanation": "A property of the input that a model represents; in interpretability also the unit of meaning inside a network"
+        },
+        {
+          "id": "superposition",
+          "text": "Superposition",
+          "explanation": "A network stores more features than it has neurons by letting them overlap"
+        },
+        {
+          "id": "polysemanticity",
+          "text": "Polysemanticity",
+          "explanation": "One neuron reacts to several unrelated things"
+        },
+        {
+          "id": "monosemanticity",
+          "text": "Monosemanticity",
+          "explanation": "One unit stands for exactly one concept"
+        },
+        {
+          "id": "representations-inside-a-model",
+          "text": "Representations (inside a model)",
+          "explanation": "What a model's internal activations encode about the input"
+        },
+        {
+          "id": "linear-representation-hypothesis",
+          "text": "Linear representation hypothesis",
+          "explanation": "The idea that concepts are directions in a model's activation space"
+        },
+        {
+          "id": "circular-features",
+          "text": "Circular features",
+          "explanation": "Days of the week, for example, lie on a circle and not on one line"
+        }
+      ]
+    },
+    {
+      "list": "Shared concepts across networks",
+      "items": [
+        {
+          "id": "natural-abstraction",
+          "text": "Natural abstraction",
+          "explanation": "John Wentworth's idea that very different minds find the same useful concepts"
+        },
+        {
+          "id": "universality-hypothesis",
+          "text": "Universality hypothesis",
+          "explanation": "Different networks learn similar features and circuits"
+        },
+        {
+          "id": "platonic-representation-hypothesis",
+          "text": "Platonic representation hypothesis",
+          "explanation": "Claim that bigger models of all kinds converge to the same picture of the world"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "polysemanticity-vs-superposition",
+          "text": "Polysemanticity vs superposition",
+          "explanation": "A neuron with many meanings is what one sees; many ideas packed into few neurons is the explanation"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-all-minds-find-the-same-concepts",
+          "text": "Whether all minds find the same concepts",
+          "explanation": "Yes: the world itself falls into clusters that any good learner finds; no: it depends on what a mind finds simple"
+        },
+        {
+          "id": "whether-concepts-are-simple-directions",
+          "text": "Whether concepts are simple directions",
+          "explanation": "Mostly yes: adding one direction changes one idea in the output; not always: days of the week lie on a circle"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "answer-thrashing",
+          "text": "Answer thrashing",
+          "explanation": "Model works out one answer, writes another, in distress-like words"
+        },
+        {
+          "id": "privileged-basis",
+          "text": "Privileged basis",
+          "explanation": "Why single neurons sometimes mean something"
+        },
+        {
+          "id": "feature-geometry",
+          "text": "Feature geometry",
+          "explanation": "How features sit relative to each other, e.g. weekdays on a circle"
+        },
+        {
+          "id": "johnson-lindenstrauss-lemma",
+          "text": "Johnson-Lindenstrauss lemma",
+          "explanation": "Why so many directions fit into few dimensions"
+        },
+        {
+          "id": "incidental-polysemanticity",
+          "text": "Incidental polysemanticity",
+          "explanation": "Neurons get several meanings by chance, not only lack of space"
+        },
+        {
+          "id": "knowledge-neuron",
+          "text": "Knowledge neuron",
+          "explanation": "Single neuron that seems to hold one fact"
+        },
+        {
+          "id": "attention-sink",
+          "text": "Attention sink",
+          "explanation": "Heads park attention on the first word when idle"
+        },
+        {
+          "id": "massive-activations",
+          "text": "Massive activations",
+          "explanation": "A few inner numbers thousands of times larger than the rest"
+        },
+        {
+          "id": "attention-superposition",
+          "text": "Attention superposition",
+          "explanation": "Several heads share one task"
+        },
+        {
+          "id": "compressed-sensing",
+          "text": "Compressed sensing",
+          "explanation": "Recovering a sparse signal from few measurements, behind superposition"
+        },
+        {
+          "id": "centered-kernel-alignment-cka",
+          "text": "Centered kernel alignment (CKA)",
+          "explanation": "How similar two networks' inner states are"
+        },
+        {
+          "id": "multimodal-neurons",
+          "text": "Multimodal neurons",
+          "explanation": "Jennifer Aniston neuron: units reacting to a concept in pictures and words",
+          "resources": [
+            "multimodal-neurons-in-artificial-neural-networks"
+          ]
+        },
+        {
+          "id": "belief-state-geometry",
+          "text": "Belief state geometry",
+          "explanation": "Transformers represent probability estimates in fractal shapes"
+        },
+        {
+          "id": "loab",
+          "text": "Loab",
+          "explanation": "Creepy woman who kept coming back in pictures of an image model, 2022"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

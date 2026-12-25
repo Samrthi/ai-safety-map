@@ -1,0 +1,113 @@
+{
+  "name": "Open-weight models",
+  "also_known_as": [],
+  "falls_under": [
+    "release-strategy"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "openwashing",
+          "text": "Openwashing",
+          "explanation": "Calling a model open source although license, data or code are missing"
+        },
+        {
+          "id": "uncensored-models",
+          "text": "Uncensored models",
+          "explanation": "Open model whose refusals were removed; thousands are online"
+        },
+        {
+          "id": "responsible-ai-licenses-rail",
+          "text": "Responsible AI licenses (RAIL)",
+          "explanation": "License that allows free use of a model but forbids certain uses"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "open-weight-vs-open-source-models",
+          "text": "Open-weight vs open-source models",
+          "explanation": "A model whose weights anyone can download; \"open source\" in the strict sense also needs the data and code"
+        },
+        {
+          "id": "irreversibility-of-release",
+          "text": "Irreversibility of release",
+          "explanation": "Once weights are public they cannot be taken back, so a mistake cannot be undone"
+        },
+        {
+          "id": "effect-on-market-concentration",
+          "text": "Effect on market concentration",
+          "explanation": "Open weights let more firms compete; with closed models everybody depends on two or three companies"
+        },
+        {
+          "id": "lag-behind-closed-models",
+          "text": "Lag behind closed models",
+          "explanation": "Freely available models trail the best closed ones by some months"
+        },
+        {
+          "id": "open-models-as-soft-power",
+          "text": "Open models as soft power",
+          "explanation": "China's lead in open-weight models as a source of influence"
+        },
+        {
+          "id": "open-weight-model-families-llama-qwen-deepseek-glm",
+          "text": "Open-weight model families (Llama, Qwen, DeepSeek, GLM)",
+          "explanation": "Llama (Meta), Qwen (Alibaba), DeepSeek and GLM (Zhipu): families of models whose weights anyone can download"
+        },
+        {
+          "id": "we-have-no-moat",
+          "text": "We Have No Moat",
+          "explanation": "Leaked note by a Google engineer in 2023 that open models would catch up",
+          "resources": [
+            "google-we-have-no-moat-and-neither-does-openai"
+          ]
+        },
+        {
+          "id": "dependence-on-a-few-closed-companies",
+          "text": "Dependence on a few closed companies",
+          "explanation": "Worry that everybody depends on two or three companies; the main argument for open weights in 2026"
+        },
+        {
+          "id": "hugging-face",
+          "text": "Hugging Face",
+          "explanation": "The main website for sharing open models and data"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-powerful-models-should-have-open-weights",
+          "text": "Whether powerful models should have open weights",
+          "explanation": "Yes: openness spreads power and helps science; up to a danger limit: release cannot be undone; no: too dangerous for the strongest"
+        },
+        {
+          "id": "whether-chinese-open-models-should-be-banned",
+          "text": "Whether Chinese open models should be banned",
+          "explanation": "Yes: they may carry hidden faults and help a rival; no: companies need them, and a ban cannot be enforced"
+        },
+        {
+          "id": "whether-new-laws-amount-to-a-ban-on-open-models",
+          "text": "Whether new laws amount to a ban on open models",
+          "explanation": "Yes: nobody can guarantee what others do with a free model; no: the limits are so high that hardly any open model falls under them"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "commoditize-your-complement",
+          "text": "Commoditize your complement",
+          "explanation": "Give away what goes with your product"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

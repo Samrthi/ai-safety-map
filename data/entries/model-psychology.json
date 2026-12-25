@@ -1,0 +1,30 @@
+{
+  "name": "Model psychology",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "machine-psychology",
+          "text": "Machine psychology",
+          "explanation": "Studying what a model decides to do from its behavior alone"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-should-be-described-with-human-words",
+          "text": "Whether AI should be described with human words",
+          "explanation": "Speaking of beliefs and wishes predicts behavior well, but it can mislead people and take blame off the makers"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

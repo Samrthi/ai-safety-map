@@ -1,0 +1,15 @@
+{
+  "title": "Predicting LLM Safety Before Release by Simulating Deployment",
+  "link": "https://arxiv.org/abs/2607.07184",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2026-07-08",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "evaluation-methods"
+  ]
+}

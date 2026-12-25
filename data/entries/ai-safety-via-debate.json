@@ -1,0 +1,126 @@
+{
+  "name": "AI safety via debate",
+  "also_known_as": [
+    "Debate"
+  ],
+  "falls_under": [
+    "scalable-oversight"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "consultancy-debate-baseline",
+          "text": "Consultancy (debate baseline)",
+          "explanation": "A single AI argues for one side"
+        },
+        {
+          "id": "obfuscated-arguments",
+          "text": "Obfuscated arguments",
+          "explanation": "A dishonest debater can build an argument so complicated that nobody finds the flaw"
+        },
+        {
+          "id": "judge-hacking",
+          "text": "Judge hacking",
+          "explanation": "In training by debate, the debaters learn to win over a weak judge instead of being right"
+        },
+        {
+          "id": "interactive-proofs",
+          "text": "Interactive proofs",
+          "explanation": "A weak checker asks a strong but untrusted prover questions until it can be nearly sure; model for debate"
+        },
+        {
+          "id": "exploitable-search",
+          "text": "Exploitable search",
+          "explanation": "When many answers are equally good, a hostile model can always pick the one that serves it, such as code with a hidden hole"
+        },
+        {
+          "id": "systematic-human-error",
+          "text": "Systematic human error",
+          "explanation": "Mistakes that raters make in the same direction, which a model can learn to exploit"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-well-judges-can-judge-debates",
+          "text": "How well judges can judge debates",
+          "explanation": "Google DeepMind test in which weak models judged strong ones; debate helped somewhat"
+        },
+        {
+          "id": "effect-of-persuasive-debaters-on-judges-khan-et-al-2024",
+          "text": "Effect of persuasive debaters on judges (Khan et al., 2024)",
+          "explanation": "2024 experiment by Akbir Khan and others in which debate helped weak judges",
+          "resources": [
+            "debating-with-more-persuasive-llms-leads-to-more-truthful"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-the-honest-side-always-wins-a-debate",
+          "text": "Whether the honest side always wins a debate",
+          "explanation": "Yes, with the right rules: a liar must hide a mistake somewhere; no: some truths rest on many weak hints at once"
+        },
+        {
+          "id": "whether-debate-helps-a-weaker-judge",
+          "text": "Whether debate helps a weaker judge",
+          "explanation": "Yes: lying is harder than exposing a lie; not reliably: an argument can be so long that nobody finds the mistake"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "doubly-efficient-debate",
+          "text": "Doubly-efficient debate",
+          "explanation": "Honest debater can win with little effort, 2023",
+          "resources": [
+            "scalable-ai-safety-via-doubly-efficient-debate"
+          ]
+        },
+        {
+          "id": "prover-estimator-debate",
+          "text": "Prover-estimator debate",
+          "explanation": "2025 protocol against obfuscated arguments",
+          "resources": [
+            "avoiding-obfuscation-with-prover-estimator-debate"
+          ]
+        },
+        {
+          "id": "ai-safety-via-market-making",
+          "text": "AI safety via market making",
+          "explanation": "One model predicts a person's view, another changes it"
+        },
+        {
+          "id": "meta-debate",
+          "text": "Meta-debate",
+          "explanation": "A second debate on whether the first was fair"
+        },
+        {
+          "id": "cross-examination",
+          "text": "Cross-examination",
+          "explanation": "A debater questions an earlier copy of the other side"
+        },
+        {
+          "id": "recursive-debate",
+          "text": "Recursive debate",
+          "explanation": "A claim is split until a judge can check one small part"
+        },
+        {
+          "id": "complexity-classes-np-pspace",
+          "text": "Complexity classes (NP, PSPACE)",
+          "explanation": "Groups of problems by how hard they are, used in proofs about AI debate"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

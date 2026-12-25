@@ -1,0 +1,138 @@
+{
+  "name": "Human extinction",
+  "also_known_as": [],
+  "falls_under": [
+    "existential-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "p-doom-probability-of-ai-catastrophe",
+          "text": "p(doom) (probability of AI catastrophe)",
+          "explanation": "Somebody's personal estimate of how likely AI is to end in disaster; hard to compare because \"doom\" is rarely defined"
+        },
+        {
+          "id": "catastrophic-indifference",
+          "text": "Catastrophic indifference",
+          "explanation": "An AI that does not hate people but ends them as a side effect of its goals"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "core-extinction-argument",
+          "text": "Core extinction argument",
+          "explanation": "Argument that a superintelligence with different goals would likely leave no room for humans"
+        },
+        {
+          "id": "what-a-p-doom-estimate-covers-outcome-time-frame",
+          "text": "What a p(doom) estimate covers (outcome, time frame)",
+          "explanation": "Only extinction, or also loss of control? By 2030, or ever? Numbers differ because the questions differ"
+        },
+        {
+          "id": "conjunctive-vs-disjunctive-risk-models",
+          "text": "Conjunctive vs disjunctive risk models",
+          "explanation": "Do many things have to go wrong together, or is one of many enough? Much of the debate on doom hangs on it"
+        },
+        {
+          "id": "if-anyone-builds-it-everyone-dies-yudkowsky-soares-2025",
+          "text": "If Anyone Builds It, Everyone Dies (Yudkowsky & Soares, 2025)",
+          "explanation": "Eliezer Yudkowsky and Nate Soares' 2025 bestseller that argues for a worldwide halt",
+          "resources": [
+            "if-anyone-builds-it-everyone-dies"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Estimates of p(doom)",
+      "items": [
+        {
+          "id": "ai-impacts-survey",
+          "text": "AI Impacts survey",
+          "explanation": "Thousands of AI researchers asked in 2023: median 5 percent for extinction or something similarly bad",
+          "resources": [
+            "thousands-of-ai-authors-on-the-future-of-ai"
+          ]
+        },
+        {
+          "id": "existential-risk-persuasion-tournament",
+          "text": "Existential Risk Persuasion Tournament",
+          "explanation": "2022 contest in which experts put the risk of extinction by AI at 3 percent by 2100 and superforecasters at 0.38 percent",
+          "resources": [
+            "existential-risk-persuasion-tournament"
+          ]
+        },
+        {
+          "id": "ai-safety-researchers-estimates",
+          "text": "AI safety researchers' estimates",
+          "explanation": "Estimates by people working on AI safety, which tend to be higher than those of other experts"
+        },
+        {
+          "id": "ai-company-leaders-estimates",
+          "text": "AI company leaders' estimates",
+          "explanation": "Dario Amodei said 25 percent in 2025, Elon Musk 10 to 20 percent, for a very bad outcome"
+        },
+        {
+          "id": "skeptics-estimates-near-zero",
+          "text": "Skeptics' estimates (near zero)",
+          "explanation": "Some experts think the risk is near zero, for example because they doubt AGI will be built"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-a-misaligned-superintelligence-would-kill-everyone",
+          "text": "Whether a misaligned superintelligence would kill everyone",
+          "explanation": "Yes: people use resources and could build a rival (Yudkowsky, Soares); probably not all: sparing them is cheap (Greenblatt)"
+        },
+        {
+          "id": "whether-p-doom-numbers-are-useful",
+          "text": "Whether p(doom) numbers are useful",
+          "explanation": "Useful: numbers can be compared and corrected; not useful: \"doom\" is rarely defined and there is no similar case to count"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "the-ai-does-not-hate-you-nor-does-it-love-you-eliezer-yudkow",
+          "text": "\"The AI does not hate you, nor does it love you\" (Eliezer Yudkowsky)",
+          "explanation": "\"... but you are made out of atoms which it can use for something else\"",
+          "resources": [
+            "artificial-intelligence-as-a-positive-and-negative-factor"
+          ]
+        },
+        {
+          "id": "anthill-comparison",
+          "text": "Anthill comparison",
+          "explanation": "Sam Harris: harm without hatred",
+          "resources": [
+            "can-we-build-ai-without-losing-control-over-it"
+          ]
+        },
+        {
+          "id": "ai-doom-markets",
+          "text": "AI doom markets",
+          "explanation": "Bets that can't pay out"
+        },
+        {
+          "id": "sable",
+          "text": "Sable",
+          "explanation": "The AI in the story of If Anyone Builds It, Everyone Dies",
+          "resources": [
+            "if-anyone-builds-it-everyone-dies"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

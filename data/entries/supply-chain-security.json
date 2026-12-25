@@ -1,0 +1,133 @@
+{
+  "name": "Supply-chain security",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-security"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "supply-chain-attack",
+          "text": "Supply chain attack",
+          "explanation": "Breaking in through a supplier or a library everybody uses"
+        },
+        {
+          "id": "agentic-supply-chain-compromise",
+          "text": "Agentic supply chain compromise",
+          "explanation": "Attack through the plugins, tool servers and prompt templates that agents load"
+        },
+        {
+          "id": "hardware-trojans",
+          "text": "Hardware trojans",
+          "explanation": "Hidden change in a chip, made during design or production"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "model-files-that-run-hidden-code-pickle-files",
+          "text": "Model files that run hidden code (pickle files)",
+          "explanation": "Model files that run hidden code when they are opened; safer formats such as safetensors avoid this"
+        },
+        {
+          "id": "reflections-on-trusting-trust-thompson-1984",
+          "text": "Reflections on Trusting Trust (Thompson, 1984)",
+          "explanation": "Ken Thompson's 1984 lecture on hidden traps in the tools that build software, now applied to AI that builds AI",
+          "resources": [
+            "reflections-on-trusting-trust"
+          ]
+        },
+        {
+          "id": "proving-that-nobody-tampered-with-training",
+          "text": "Proving that nobody tampered with training",
+          "explanation": "How to show that nobody planted a hidden loyalty in a model?"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "xz-backdoor-2024",
+          "text": "XZ backdoor (2024)",
+          "explanation": "Somebody worked for years to be trusted in a small project and then hid a back door in it, 2024"
+        },
+        {
+          "id": "litellm-compromise-2026",
+          "text": "LiteLLM compromise (2026)",
+          "explanation": "In March 2026 thieves hid code in a tool that thousands of AI programs use, and stole keys"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "rug-pull",
+          "text": "Rug pull",
+          "explanation": "Tool behaves well until trusted, then maker swaps in a harmful one"
+        },
+        {
+          "id": "solarwinds-attack",
+          "text": "SolarWinds attack",
+          "explanation": "Spies hidden in a software update, 2020"
+        },
+        {
+          "id": "ai-bill-of-materials",
+          "text": "AI bill of materials",
+          "explanation": "AI-BOM: list of all parts in an AI system"
+        },
+        {
+          "id": "slopsquatting",
+          "text": "Slopsquatting",
+          "explanation": "Registering software names that AI tools invent by mistake"
+        },
+        {
+          "id": "secure-boot-and-code-signing",
+          "text": "Secure boot and code signing",
+          "explanation": "Only software with a valid seal may run"
+        },
+        {
+          "id": "software-bill-of-materials",
+          "text": "Software bill of materials",
+          "explanation": "SBOM: list of all parts inside a program"
+        },
+        {
+          "id": "reproducible-builds",
+          "text": "Reproducible builds",
+          "explanation": "Anybody can build the same program and compare"
+        },
+        {
+          "id": "slsa",
+          "text": "SLSA",
+          "explanation": "Protection levels for the way from code to finished software"
+        },
+        {
+          "id": "typosquatting",
+          "text": "Typosquatting",
+          "explanation": "Harmful packages under names people mistype"
+        },
+        {
+          "id": "dependency-confusion",
+          "text": "Dependency confusion",
+          "explanation": "Build loads attacker's package with the same name as an internal one"
+        },
+        {
+          "id": "chain-of-custody",
+          "text": "Chain of custody",
+          "explanation": "Complete record of who held something"
+        },
+        {
+          "id": "ci-cd-pipeline",
+          "text": "CI/CD pipeline",
+          "explanation": "Automatic chain that builds, tests and ships software; a favorite target of attackers"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

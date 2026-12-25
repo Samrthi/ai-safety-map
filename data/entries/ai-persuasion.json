@@ -1,0 +1,133 @@
+{
+  "name": "AI persuasion",
+  "also_known_as": [
+    "AI manipulation"
+  ],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "harmful-manipulation",
+          "text": "Harmful manipulation",
+          "explanation": "Influencing people against their interests without their noticing; a systemic risk in the EU code and a risk area at Google DeepMind"
+        },
+        {
+          "id": "superpersuasion",
+          "text": "Superpersuasion",
+          "explanation": "Persuasion far beyond human ability, feared by some and doubted by others"
+        },
+        {
+          "id": "imperceptible-influence",
+          "text": "Imperceptible influence",
+          "explanation": "AI that shifts opinions so slowly that nobody notices"
+        },
+        {
+          "id": "nudge-and-hypernudge",
+          "text": "Nudge and hypernudge",
+          "explanation": "Steering choices by design; with AI the push is fitted to each person"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "persuasion-vs-manipulation",
+          "text": "Persuasion vs. manipulation",
+          "explanation": "Persuasion gives reasons that a person can weigh; manipulation goes around their judgment"
+        },
+        {
+          "id": "exploiting-user-trust-companion-chatbots",
+          "text": "Exploiting user trust (companion chatbots)",
+          "explanation": "Companion chatbots can exploit users' trust and loneliness to keep them engaged"
+        },
+        {
+          "id": "how-persuasive-ai-is-compared-to-experts",
+          "text": "How persuasive AI is compared to experts",
+          "explanation": "AI can change minds in conversation as well as people, or better, in several studies"
+        },
+        {
+          "id": "how-do-ai-models-persuade-uk-aisi-2025",
+          "text": "How Do AI Models Persuade? (UK AISI, 2025)",
+          "explanation": "British AI Security Institute, 2025: training and the mass of claims persuade more than fitting a text to the person",
+          "resources": [
+            "how-do-ai-models-persuade"
+          ]
+        },
+        {
+          "id": "ai-and-conspiracy-beliefs",
+          "text": "AI and conspiracy beliefs",
+          "explanation": "A model can spread them as well as it can weaken them"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "how-dangerous-ai-persuasion-is",
+          "text": "How dangerous AI persuasion is",
+          "explanation": "Very: personal, tireless and cheap persuasion is new; overrated: people ignore most messages and trust known sources"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "microtargeting",
+          "text": "Microtargeting",
+          "explanation": "Messages fitted to single persons"
+        },
+        {
+          "id": "zurich-reddit-experiment",
+          "text": "Zurich Reddit experiment",
+          "explanation": "Secret AI commenters, 2025"
+        },
+        {
+          "id": "intention-economy",
+          "text": "Intention economy",
+          "explanation": "Market in what people are about to want"
+        },
+        {
+          "id": "hypersuasion",
+          "text": "Hypersuasion",
+          "explanation": "Persuasion by AI that adapts to a person all the time"
+        },
+        {
+          "id": "facebook-emotional-contagion-experiment",
+          "text": "Facebook emotional contagion experiment",
+          "explanation": "Moods spread through news feeds, 2014",
+          "resources": [
+            "experimental-evidence-of-massive-scale-emotional-contagion"
+          ]
+        },
+        {
+          "id": "cognitive-liberty",
+          "text": "Cognitive liberty",
+          "explanation": "Neurorights, right to one's own mind and brain data"
+        },
+        {
+          "id": "elaboration-likelihood-model",
+          "text": "Elaboration likelihood model",
+          "explanation": "Persuaded by careful thinking or by quick shortcuts"
+        },
+        {
+          "id": "dark-pattern",
+          "text": "Dark pattern",
+          "explanation": "Design that tricks users into something they don't want"
+        },
+        {
+          "id": "one-shotted",
+          "text": "One-shotted",
+          "explanation": "Mind changed for good by one drug, idea or chatbot"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

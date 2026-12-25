@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "person-or-org-private.schema.json",
+  "title": "Person or organisation: private part",
+  "description": "Same ID as the public record in ai-safety-map/data/people-and-orgs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "picture",
+    "works_on",
+    "about",
+    "sources"
+  ],
+  "properties": {
+    "picture": {
+      "description": "A headshot or a logo. null if there is none.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "works_on": {
+      "description": "IDs of the entries they work on, each the highest-level entry it can be.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "about": {
+      "description": "Free text: for example a summary of the organisation, or some personal context on the person. null if there is none.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "sources": {
+      "description": "Where the content came from.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    }
+  }
+}

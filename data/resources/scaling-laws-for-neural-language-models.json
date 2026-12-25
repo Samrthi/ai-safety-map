@@ -1,0 +1,15 @@
+{
+  "title": "Scaling Laws for Neural Language Models",
+  "link": "https://arxiv.org/abs/2001.08361",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2020-01-23",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "scaling-laws"
+  ]
+}

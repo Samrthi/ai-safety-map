@@ -1,0 +1,288 @@
+{
+  "name": "Global moratorium",
+  "also_known_as": [
+    "AI pause"
+  ],
+  "falls_under": [
+    "international-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "coordinated-pausing",
+          "text": "Coordinated pausing",
+          "explanation": "Plan of 2023: all labs stop when one model fails a test for dangerous skills"
+        },
+        {
+          "id": "building-the-option-to-halt",
+          "text": "Building the option to halt",
+          "explanation": "Preparing technology, law and institutions so that a stop is possible later"
+        },
+        {
+          "id": "covert-vs-overt-defection-from-an-agreement",
+          "text": "Covert vs overt defection (from an agreement)",
+          "explanation": "Breaking a treaty in secret or openly; a pause needs protection against both"
+        },
+        {
+          "id": "buying-time",
+          "text": "Buying time",
+          "explanation": "View that work which delays dangerous AI is worth more than research"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "pause-giant-ai-experiments-open-letter",
+          "text": "Pause Giant AI Experiments (open letter)",
+          "explanation": "FLI's open letter of March 2023 with more than 30,000 signatures",
+          "resources": [
+            "pause-giant-ai-experiments"
+          ]
+        },
+        {
+          "id": "statement-on-superintelligence",
+          "text": "Statement on Superintelligence",
+          "explanation": "FLI's appeal of October 2025 to forbid superintelligence until there is scientific agreement that it is safe and strong public support",
+          "resources": [
+            "statement-on-superintelligence"
+          ]
+        },
+        {
+          "id": "a-narrow-path",
+          "text": "A Narrow Path",
+          "explanation": "ControlAI's 2024 plan that starts with a 20-year ban on superintelligence",
+          "resources": [
+            "a-narrow-path"
+          ]
+        },
+        {
+          "id": "ban-artificial-superintelligence-act-us-bill-2026",
+          "text": "Ban Artificial Superintelligence Act (US bill, 2026)",
+          "explanation": "Bill by Bernie Sanders and Greg Casar of September 2026: a permanent ban and a pause for advanced AI"
+        },
+        {
+          "id": "artificial-superintelligence-security-bill-uk-2026",
+          "text": "Artificial Superintelligence Security Bill (UK, 2026)",
+          "explanation": "British bill of 2026, supported across parties, that would ban superintelligence"
+        },
+        {
+          "id": "canadian-statement-on-superintelligence-2026",
+          "text": "Canadian statement on superintelligence (2026)",
+          "explanation": "Over 40 members of parliament asked in 2026 for an international ban",
+          "resources": [
+            "canada-campaign-statement"
+          ]
+        },
+        {
+          "id": "keep-the-future-human-aguirre-2025",
+          "text": "Keep the Future Human (Aguirre, 2025)",
+          "explanation": "Anthony Aguirre's 2025 essay for closing the gates to AGI and building tool AI",
+          "resources": [
+            "keep-the-future-human"
+          ]
+        },
+        {
+          "id": "stop-ai-now-plan-sain-krueger-2026",
+          "text": "Stop AI Now plan (SAIN, Krueger, 2026)",
+          "explanation": "David Krueger's plan of December 2026 for a halt at once, by control of AI chips and the factories behind them",
+          "resources": [
+            "the-stop-ai-now-sain-plan"
+          ]
+        },
+        {
+          "id": "stop-the-obsoleting-project-lovely-2026",
+          "text": "Stop the Obsoleting Project (Lovely, 2026)",
+          "explanation": "Garrison Lovely's proposal of 2026: the US and China agree not to build AI made to replace all workers",
+          "resources": [
+            "the-ai-arms-race-is-not-inevitable-its-just-profitable"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "shut-it-all-down-position-yudkowsky",
+          "text": "'Shut it all down' position (Yudkowsky)",
+          "explanation": "Yudkowsky's demand of March 2023 in TIME: stop all large training runs, worldwide and without an end date",
+          "resources": [
+            "pausing-ai-developments-isnt-enough-we-need-to-shut-it-all"
+          ]
+        },
+        {
+          "id": "conditional-pause",
+          "text": "Conditional pause",
+          "explanation": "Promise to stop scaling if safety falls behind"
+        },
+        {
+          "id": "verifying-a-pause",
+          "text": "Verifying a pause",
+          "explanation": "How states could check that nobody does banned research, for example by watching chips"
+        },
+        {
+          "id": "overhang-and-ai-pauses-chip-production-stockpiling",
+          "text": "Overhang and AI pauses (chip production, stockpiling)",
+          "explanation": "After a pause, unused progress in chips could lead to a sudden jump"
+        },
+        {
+          "id": "technologies-that-people-held-back-e-g-recombinant-dna-asilo",
+          "text": "Technologies that people held back (e.g. recombinant DNA, Asilomar 1975)",
+          "explanation": "Collection by AI Impacts of cases such as cloning people or geoengineering; answers \"progress can't be stopped\""
+        },
+        {
+          "id": "opportunity-cost-of-delay",
+          "text": "Opportunity cost of delay",
+          "explanation": "Argument that every year without advanced AI costs lives that it could save"
+        },
+        {
+          "id": "parts-of-a-short-pause",
+          "text": "Parts of a short pause",
+          "explanation": "What is forbidden, how it is checked, how breaches are answered and how states are won over"
+        },
+        {
+          "id": "long-term-moratorium",
+          "text": "Long-term moratorium",
+          "explanation": "How a halt of decades would be run, and how it could end safely"
+        },
+        {
+          "id": "optimal-timing-for-superintelligence-bostrom-2026",
+          "text": "Optimal Timing for Superintelligence (Bostrom, 2026)",
+          "explanation": "Nick Bostrom's 2026 paper that weighs the risk of rushing against the deaths and losses of waiting",
+          "resources": [
+            "optimal-timing-for-superintelligence"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Objections to a pause",
+      "items": [
+        {
+          "id": "impossible-to-enforce",
+          "text": "\"Impossible to enforce\"",
+          "explanation": "Many builders, no easy sign to check, and a cheater gains most"
+        },
+        {
+          "id": "open-models-can-t-be-called-back",
+          "text": "\"Open models can't be called back\"",
+          "explanation": "What has been released stays in the world"
+        },
+        {
+          "id": "a-pause-would-never-end",
+          "text": "\"A pause would never end\"",
+          "explanation": "Fear that a stop would last for decades, as with nuclear power after Three Mile Island"
+        },
+        {
+          "id": "first-a-plan-then-a-pause",
+          "text": "\"First a plan, then a pause\"",
+          "explanation": "Some say a pause is useless without a plan for the time won; others say first stop, then think"
+        },
+        {
+          "id": "a-failed-pause-would-hurt-later-rules",
+          "text": "\"A failed pause would hurt later rules\"",
+          "explanation": "A pause that fails would make later and better rules harder to get"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-development-should-be-paused",
+          "text": "Whether AI development should be paused",
+          "explanation": "Stop superintelligence (MIRI, PauseAI), slow down together with checks, or go on, because a pause costs lives and the lead"
+        },
+        {
+          "id": "whether-a-company-should-stop-on-its-own",
+          "text": "Whether a company should stop on its own",
+          "explanation": "Yes: it is right in itself and can start a chain (plan SURA); no: then the least careful company leads"
+        },
+        {
+          "id": "whether-agi-is-inevitable",
+          "text": "Whether AGI is inevitable",
+          "explanation": "Alex Hanna and Emily Bender, 2025: talk of AGI serves power and hides real harm"
+        },
+        {
+          "id": "how-a-law-should-define-superintelligence",
+          "text": "How a law should define superintelligence",
+          "explanation": "By ability in nearly all fields, or by warning signs such as AI that does AI research"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "stop-unilaterally-and-raise-awareness-sura",
+          "text": "Stop unilaterally and raise awareness (SURA)",
+          "explanation": "Plan that a company halts by itself and says why; much debated in 2026"
+        },
+        {
+          "id": "dry-tinder",
+          "text": "Dry tinder",
+          "explanation": "Tom Davidson: computing power piles up during a pause",
+          "resources": [
+            "plan-as-problem-with-dry-tinder"
+          ]
+        },
+        {
+          "id": "crispr-babies-2018",
+          "text": "CRISPR babies (2018)",
+          "explanation": "Often named as proof that norms can work"
+        },
+        {
+          "id": "simple-surgical-regulatory-and-total-pause",
+          "text": "Simple, surgical, regulatory and total pause",
+          "explanation": "Scott Alexander: four kinds of pause",
+          "resources": [
+            "pause-for-thought"
+          ]
+        },
+        {
+          "id": "global-soft-pause-button",
+          "text": "Global soft pause button",
+          "explanation": "Vitalik Buterin: cut the world's computing by 90 percent for a while",
+          "resources": [
+            "d-acc-one-year-later"
+          ]
+        },
+        {
+          "id": "dark-compute",
+          "text": "Dark compute",
+          "explanation": "Chips hidden from the authorities, a pause must find them"
+        },
+        {
+          "id": "assurance-contract",
+          "text": "Assurance contract",
+          "explanation": "Counts only once enough others have signed, an idea for a joint pause"
+        },
+        {
+          "id": "ban-on-human-cloning",
+          "text": "Ban on human cloning",
+          "explanation": "Technology almost nobody dares to use"
+        },
+        {
+          "id": "concorde",
+          "text": "Concorde",
+          "explanation": "Supersonic passenger flight stopped in 2003, progress that went backwards"
+        },
+        {
+          "id": "butlerian-jihad",
+          "text": "Butlerian Jihad",
+          "explanation": "War on thinking machines in Dune, used for calls to ban AI"
+        },
+        {
+          "id": "slowdown-of-nuclear-power",
+          "text": "Slowdown of nuclear power",
+          "explanation": "After accidents and new rules hardly any reactors were built; an example for and against a pause"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

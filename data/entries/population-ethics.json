@@ -1,0 +1,90 @@
+{
+  "name": "Population ethics",
+  "also_known_as": [],
+  "falls_under": [
+    "moral-theories"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "total-utilitarianism",
+          "text": "Total utilitarianism",
+          "explanation": "The more happiness in all, the better, even through more people"
+        },
+        {
+          "id": "person-affecting-view",
+          "text": "Person-affecting view",
+          "explanation": "An act is bad only if it is bad for somebody; then preventing future people harms nobody"
+        },
+        {
+          "id": "non-identity-problem",
+          "text": "Non-identity problem",
+          "explanation": "Our choices decide who will be born, so can they harm these people?"
+        },
+        {
+          "id": "mere-addition-paradox-repugnant-conclusion-parfit",
+          "text": "Mere addition paradox (repugnant conclusion, Parfit)",
+          "explanation": "Adding people with good lives seems harmless, yet repeated steps lead to the repugnant conclusion"
+        },
+        {
+          "id": "procreation-asymmetry",
+          "text": "Procreation asymmetry",
+          "explanation": "It is wrong to create a miserable life, but not wrong to leave out a happy one"
+        },
+        {
+          "id": "discounting-the-future-pure-time-preference",
+          "text": "Discounting the future (pure time preference)",
+          "explanation": "Whether later well-being should count less"
+        },
+        {
+          "id": "future-generations",
+          "text": "Future generations",
+          "explanation": "People not yet born, who cannot vote or complain"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-more-happy-lives-make-the-world-better",
+          "text": "Whether more happy lives make the world better",
+          "explanation": "Yes: a further good life is good; not by itself: making people happy is not the same as making happy people"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "infinite-ethics",
+          "text": "Infinite ethics",
+          "explanation": "Adding up good and bad when the universe may be infinite"
+        },
+        {
+          "id": "average-utilitarianism",
+          "text": "Average utilitarianism",
+          "explanation": "Raise the average happiness, not the sum"
+        },
+        {
+          "id": "average-total-and-critical-level-views",
+          "text": "Average, total and critical-level views",
+          "explanation": "Ways to compare futures with different populations"
+        },
+        {
+          "id": "very-repugnant-conclusion-and-sadistic-conclusion",
+          "text": "Very repugnant conclusion and sadistic conclusion",
+          "explanation": "More population-comparison puzzles"
+        },
+        {
+          "id": "intuition-of-neutrality",
+          "text": "Intuition of neutrality",
+          "explanation": "Adding a happy person is neither good nor bad"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,133 @@
+{
+  "name": "Eliciting latent knowledge",
+  "also_known_as": [
+    "ELK"
+  ],
+  "falls_under": [
+    "interpretability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "heuristic-arguments-alignment-research-center-arc",
+          "text": "Heuristic arguments (Alignment Research Center, ARC)",
+          "explanation": "ARC's program to give formal but imperfect explanations of why a network behaves as it does",
+          "resources": [
+            "formalizing-the-presumption-of-independence"
+          ]
+        },
+        {
+          "id": "mechanistic-estimation",
+          "text": "Mechanistic estimation",
+          "explanation": "ARC's program of predicting a network's average behavior from its weights as well as by sampling"
+        },
+        {
+          "id": "mechanistic-anomaly-detection-mad",
+          "text": "Mechanistic anomaly detection (MAD)",
+          "explanation": "Noticing when a model gets the usual answer for an unusual reason"
+        },
+        {
+          "id": "human-simulator-vs-direct-translator",
+          "text": "Human simulator vs direct translator",
+          "explanation": "In ELK, a reporter that says what a person would believe, compared with one that says what the model knows"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "diamond-in-the-vault-elk-thought-experiment",
+          "text": "Diamond in the vault (ELK thought experiment)",
+          "explanation": "ELK example: a camera shows the diamond in a vault, but is it really there or has the camera been fooled?",
+          "resources": [
+            "eliciting-latent-knowledge-report"
+          ]
+        },
+        {
+          "id": "eliciting-latent-knowledge-how-to-tell-if-your-eyes-deceive",
+          "text": "Eliciting Latent Knowledge: How to Tell if Your Eyes Deceive You (Christiano et al., 2021)",
+          "explanation": "The 2021 report of the Alignment Research Center that set the problem of getting a model to report what it really knows",
+          "resources": [
+            "eliciting-latent-knowledge-report"
+          ]
+        },
+        {
+          "id": "discovering-latent-knowledge-in-language-models-without-supe",
+          "text": "Discovering Latent Knowledge in Language Models Without Supervision (Burns et al., 2022)",
+          "explanation": "Paper of 2022 by Collin Burns that looks for truth inside a model without labels",
+          "resources": [
+            "discovering-latent-knowledge-in-language-models"
+          ]
+        },
+        {
+          "id": "elk-prize-2022",
+          "text": "ELK Prize (2022)",
+          "explanation": "Contest of 2022 that paid for ideas against the problem; it drew many newcomers into the field"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "smartvault",
+          "text": "SmartVault",
+          "explanation": "ELK report story: an AI guards a diamond and could fool the cameras",
+          "resources": [
+            "eliciting-latent-knowledge-report"
+          ]
+        },
+        {
+          "id": "sensor-tampering",
+          "text": "Sensor tampering",
+          "explanation": "Showing the cameras a fine picture while something bad happens"
+        },
+        {
+          "id": "unsupervised-elicitation",
+          "text": "Unsupervised elicitation",
+          "explanation": "Bring out a model's knowledge without human labels"
+        },
+        {
+          "id": "bayesian-truth-serum",
+          "text": "Bayesian truth serum",
+          "explanation": "Survey method that rewards honest answers"
+        },
+        {
+          "id": "quirky-language-models",
+          "text": "Quirky language models",
+          "explanation": "Trained to answer wrongly in some cases, to test reading out true knowledge"
+        },
+        {
+          "id": "low-probability-estimation",
+          "text": "Low probability estimation",
+          "explanation": "Estimating the chance of rare terrible outputs without sampling them"
+        },
+        {
+          "id": "presumption-of-independence",
+          "text": "Presumption of independence",
+          "explanation": "ARC: assume things are unrelated until shown otherwise",
+          "resources": [
+            "formalizing-the-presumption-of-independence"
+          ]
+        },
+        {
+          "id": "builder-breaker-methodology",
+          "text": "Builder-breaker methodology",
+          "explanation": "ARC: propose a plan, then search for the story where it fails",
+          "resources": [
+            "my-research-methodology"
+          ]
+        },
+        {
+          "id": "surprise-accounting",
+          "text": "Surprise accounting",
+          "explanation": "Judging an explanation by leftover surprise plus its length"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

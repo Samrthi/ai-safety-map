@@ -1,0 +1,123 @@
+{
+  "name": "Fairness",
+  "also_known_as": [],
+  "falls_under": [
+    "ethics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "disparate-impact-vs-disparate-treatment",
+          "text": "Disparate impact vs disparate treatment",
+          "explanation": "Unequal results without intent, and unequal treatment on purpose, in US law"
+        },
+        {
+          "id": "allocative-vs-representational-harm",
+          "text": "Allocative vs representational harm",
+          "explanation": "Losing chances or money, compared with being shown in a demeaning way"
+        },
+        {
+          "id": "group-vs-individual-fairness",
+          "text": "Group vs individual fairness",
+          "explanation": "Equal results across groups, or similar treatment of similar people"
+        },
+        {
+          "id": "statistical-parity",
+          "text": "Statistical parity",
+          "explanation": "An equal share of people in each group gets the positive outcome"
+        },
+        {
+          "id": "equalized-odds",
+          "text": "Equalized odds",
+          "explanation": "Equal rates of false positives and false negatives across groups"
+        },
+        {
+          "id": "calibration-fairness-metric",
+          "text": "Calibration (fairness metric)",
+          "explanation": "Among people with the same score, the same share has the outcome in every group"
+        },
+        {
+          "id": "participatory-design",
+          "text": "Participatory design",
+          "explanation": "Letting the people who are affected take part in making a system"
+        },
+        {
+          "id": "epistemic-injustice-fricker",
+          "text": "Epistemic injustice (Fricker)",
+          "explanation": "Miranda Fricker's term for not believing somebody, or lacking words for their experience, because of who they are",
+          "resources": [
+            "epistemic-injustice"
+          ]
+        },
+        {
+          "id": "intersectionality",
+          "text": "Intersectionality",
+          "explanation": "Harms add up differently for people who belong to several groups, such as Black women"
+        },
+        {
+          "id": "algorithmic-recourse",
+          "text": "Algorithmic recourse",
+          "explanation": "Telling a person what they could change to get a better decision"
+        },
+        {
+          "id": "fair-washing",
+          "text": "Fair-washing",
+          "explanation": "Fairness numbers used as a cover for a system that stays unjust"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "what-counts-as-fair",
+          "text": "What counts as fair",
+          "explanation": "There are several definitions of fairness, and they cannot all be met at once"
+        },
+        {
+          "id": "contradictions-between-fairness-metrics",
+          "text": "Contradictions between fairness metrics",
+          "explanation": "Mathematical definitions of fairness that often exclude each other"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "design-justice",
+          "text": "Design justice",
+          "explanation": "Design led by the people who usually bear the harm"
+        },
+        {
+          "id": "data-justice",
+          "text": "Data justice",
+          "explanation": "Who is seen, counted and used through data, and who gains"
+        },
+        {
+          "id": "fairness-through-unawareness",
+          "text": "Fairness through unawareness",
+          "explanation": "Leaving out race or gender fails, other data reveal them"
+        },
+        {
+          "id": "equality-of-opportunity",
+          "text": "Equality of opportunity",
+          "explanation": "Qualified people of each group get the same chance"
+        },
+        {
+          "id": "protected-attribute",
+          "text": "Protected attribute",
+          "explanation": "Trait like sex, race or age that must not be used against people"
+        },
+        {
+          "id": "counterfactual-fairness",
+          "text": "Counterfactual fairness",
+          "explanation": "Decision stays the same if only the person's group differed"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

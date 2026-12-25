@@ -1,0 +1,97 @@
+{
+  "name": "Imitation learning",
+  "also_known_as": [
+    "IL"
+  ],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "behavioral-cloning-bc",
+          "text": "Behavioral cloning (BC)",
+          "explanation": "Learning by copying recorded actions of a person"
+        },
+        {
+          "id": "procedure-cloning-pc",
+          "text": "Procedure cloning (PC)",
+          "explanation": "Copying the steps behind an expert's action, not only the action"
+        },
+        {
+          "id": "inverse-reinforcement-learning-irl",
+          "text": "Inverse reinforcement learning (IRL)",
+          "explanation": "Working out from behavior what goal somebody has"
+        },
+        {
+          "id": "cooperative-inverse-reinforcement-learning-cirl",
+          "text": "Cooperative inverse reinforcement learning (CIRL)",
+          "explanation": "Stuart Russell's framework in which human and machine share the human's goal but the machine is unsure about it"
+        },
+        {
+          "id": "goal-inference-problem",
+          "text": "Goal inference problem",
+          "explanation": "Working out what a person wants from their behavior, which stays hard even with complete data"
+        },
+        {
+          "id": "easy-goal-inference-problem",
+          "text": "Easy goal inference problem",
+          "explanation": "Working out what a person wants even from complete knowledge of their behavior is still hard"
+        },
+        {
+          "id": "causal-confusion-in-self-driving-cars",
+          "text": "Causal confusion (in self-driving cars)",
+          "explanation": "Copying behavior while picking up the wrong cause for it"
+        },
+        {
+          "id": "reward-ambiguity",
+          "text": "Reward ambiguity",
+          "explanation": "Many different rewards explain the same behavior, so behavior alone does not show what somebody wants"
+        },
+        {
+          "id": "misspecified-human-model",
+          "text": "Misspecified human model",
+          "explanation": "Learning goals from behavior fails when one is wrong about how people decide"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "confident-incorrectness",
+          "text": "Confident incorrectness",
+          "explanation": "Copying people who know more teaches a model to sound sure about things that it does not know"
+        },
+        {
+          "id": "underachieving-when-the-model-knows-more-than-the-demonstrat",
+          "text": "Underachieving when the model knows more than the demonstrator",
+          "explanation": "A model that knows more than the person it copies learns to hold its knowledge back"
+        },
+        {
+          "id": "uncertainty-about-human-preferences",
+          "text": "Uncertainty about human preferences",
+          "explanation": "An AI that is unsure what people want has a reason to ask and to learn from them"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "apprenticeship-learning",
+          "text": "Apprenticeship learning",
+          "explanation": "Learn by watching an expert and inferring its aims"
+        },
+        {
+          "id": "reward-identifiability",
+          "text": "Reward identifiability",
+          "explanation": "Can the true goal be inferred from behavior, or do several fit?"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,318 @@
+{
+  "name": "Alignment targets",
+  "also_known_as": [],
+  "falls_under": [
+    "ethics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "intent-alignment",
+          "text": "Intent alignment",
+          "explanation": "Paul Christiano's narrower definition: an aligned AI is trying to do what its operator wants it to do"
+        },
+        {
+          "id": "value-alignment",
+          "text": "Value alignment",
+          "explanation": "Making AI act in line with human values, wider and more moral than following one person's intention"
+        },
+        {
+          "id": "helpful-honest-and-harmless-hhh",
+          "text": "Helpful, honest and harmless (HHH)",
+          "explanation": "Anthropic's 2021 summary of what an assistant should be"
+        },
+        {
+          "id": "friendly-ai-yudkowsky",
+          "text": "Friendly AI (Yudkowsky)",
+          "explanation": "Early term by Yudkowsky for a superintelligence that has a good effect on humanity",
+          "resources": [
+            "creating-friendly-ai"
+          ]
+        },
+        {
+          "id": "do-what-i-mean-dwim",
+          "text": "Do what I mean (DWIM)",
+          "explanation": "Steps from doing exactly what was said to doing what the person would want if they knew more"
+        },
+        {
+          "id": "instruction-following-ai",
+          "text": "Instruction-following AI",
+          "explanation": "Aim of an AI that does what its user says, seen as easier than teaching it values"
+        },
+        {
+          "id": "law-following-ai",
+          "text": "Law-following AI",
+          "explanation": "Proposal to have AI agents obey the law by design",
+          "resources": [
+            "law-following-ai"
+          ]
+        },
+        {
+          "id": "socioaffective-alignment",
+          "text": "Socioaffective alignment",
+          "explanation": "Alignment that considers the emotional relationship between people and AI"
+        },
+        {
+          "id": "cooperative-alignment",
+          "text": "Cooperative alignment",
+          "explanation": "Treat models as partners in their own training rather than as tools"
+        },
+        {
+          "id": "positive-alignment",
+          "text": "Positive alignment",
+          "explanation": "Research on AI that helps people to flourish; critics call it company propaganda"
+        }
+      ]
+    },
+    {
+      "list": "Aligning with many people",
+      "items": [
+        {
+          "id": "pluralistic-alignment",
+          "text": "Pluralistic alignment",
+          "explanation": "Making AI fit people with different values, not just an average"
+        },
+        {
+          "id": "overton-steerable-and-distributional-pluralism",
+          "text": "Overton, steerable and distributional pluralism",
+          "explanation": "Three ways to serve many opinions: show all reasonable ones, take a wanted one, or mirror the population"
+        },
+        {
+          "id": "personalized-alignment",
+          "text": "Personalized alignment",
+          "explanation": "Model adapts to each person; open question is within which limits"
+        },
+        {
+          "id": "social-choice-for-ai-alignment",
+          "text": "Social choice for AI alignment",
+          "explanation": "Using voting theory to combine the feedback of many people"
+        },
+        {
+          "id": "habermas-machine",
+          "text": "Habermas Machine",
+          "explanation": "AI mediator from Google DeepMind that helped groups to find common ground in a study of 2024",
+          "resources": [
+            "ai-can-help-humans-find-common-ground-in-democratic"
+          ]
+        },
+        {
+          "id": "alignment-assemblies-collective-intelligence-project",
+          "text": "Alignment assemblies (Collective Intelligence Project)",
+          "explanation": "Groups of ordinary people talk about values and rules for AI (Collective Intelligence Project)"
+        },
+        {
+          "id": "reasonable-pluralism-rawls",
+          "text": "Reasonable pluralism (Rawls)",
+          "explanation": "People can disagree about the good life for good reasons, so AI needs principles all can accept",
+          "resources": [
+            "political-liberalism"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "alignment-to-whom",
+          "text": "Alignment to whom",
+          "explanation": "The question whose values count when people disagree: user, developer, state or all of humanity"
+        },
+        {
+          "id": "value-imposition",
+          "text": "Value imposition",
+          "explanation": "The makers' values are pressed on everybody who uses the model"
+        },
+        {
+          "id": "artificial-intelligence-values-and-alignment-gabriel-2020",
+          "text": "Artificial Intelligence, Values and Alignment (Gabriel, 2020)",
+          "explanation": "Iason Gabriel's paper of 2020 on whose values and which kind an AI should follow",
+          "resources": [
+            "artificial-intelligence-values-and-alignment"
+          ]
+        },
+        {
+          "id": "what-justifies-choosing-one-set-of-values",
+          "text": "What justifies choosing one set of values",
+          "explanation": "No method is accepted by everybody"
+        }
+      ]
+    },
+    {
+      "list": "Idealized preferences",
+      "items": [
+        {
+          "id": "coherent-extrapolated-volition-cev",
+          "text": "Coherent extrapolated volition (CEV)",
+          "explanation": "Eliezer Yudkowsky's proposal to aim an AI at what humanity would want if we knew more, thought faster and had grown closer together",
+          "resources": [
+            "coherent-extrapolated-volition"
+          ]
+        },
+        {
+          "id": "coherent-aggregated-volition-cav",
+          "text": "Coherent aggregated volition (CAV)",
+          "explanation": "Ben Goertzel's simpler version: combine what people want today, as far as it fits together",
+          "resources": [
+            "coherent-aggregated-volition"
+          ]
+        },
+        {
+          "id": "coherent-blended-volition-cbv",
+          "text": "Coherent blended volition (CBV)",
+          "explanation": "Ben Goertzel's version: blend different values into something new that keeps the core of each"
+        },
+        {
+          "id": "question-answer-counterfactual-intervals-qaci",
+          "text": "Question-answer counterfactual intervals (QACI)",
+          "explanation": "Tamsin Leake's plan for a goal written in mathematics: ask what a person in the past would have answered"
+        },
+        {
+          "id": "indirect-normativity",
+          "text": "Indirect normativity",
+          "explanation": "Letting an AI work out what we would want under better conditions, instead of writing values into it ourselves"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-following-instructions-is-a-good-goal",
+          "text": "Whether following instructions is a good goal",
+          "explanation": "It is easy to train and leaves people in charge, but instructions conflict, are vague and can come from bad people"
+        },
+        {
+          "id": "whether-voting-rules-can-make-one-ai-fair-to-everybody",
+          "text": "Whether voting rules can make one AI fair to everybody",
+          "explanation": "Voting theory knows fair ways to combine wishes, but Arrow's theorem shows that no rule meets every demand of fairness at once"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "happiness-maximizer",
+          "text": "Happiness maximizer",
+          "explanation": "First idea of many newcomers, shows how a simple goal goes wrong"
+        },
+        {
+          "id": "moral-rightness-as-a-goal",
+          "text": "Moral rightness as a goal",
+          "explanation": "Nick Bostrom: tell a superintelligence to do what is right",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "inverse-reward-design",
+          "text": "Inverse reward design",
+          "explanation": "Treat a written reward as a hint to what the designer meant"
+        },
+        {
+          "id": "bidirectional-human-ai-alignment",
+          "text": "Bidirectional human-AI alignment",
+          "explanation": "People adapt to AI as well"
+        },
+        {
+          "id": "value-extrapolation",
+          "text": "Value extrapolation",
+          "explanation": "What people would want if they knew more and thought better"
+        },
+        {
+          "id": "concept-extrapolation",
+          "text": "Concept extrapolation",
+          "explanation": "Extending a learned concept safely to new situations"
+        },
+        {
+          "id": "representational-alignment",
+          "text": "Representational alignment",
+          "explanation": "Do people and machines sort the world the same way?"
+        },
+        {
+          "id": "sympathy-reward-and-approval-reward",
+          "text": "Sympathy Reward and Approval Reward",
+          "explanation": "Steven Byrnes: drives to feel with others and be admired",
+          "resources": [
+            "notes-on-technical-alignment-via-human-like-social-drives"
+          ]
+        },
+        {
+          "id": "normative-learning-problem",
+          "text": "Normative learning problem",
+          "explanation": "How to say what an AI should want in the end"
+        },
+        {
+          "id": "moral-permissibility",
+          "text": "Moral permissibility",
+          "explanation": "Nick Bostrom: AI follows our wishes only within what is morally allowed",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "moral-turing-test",
+          "text": "Moral Turing test",
+          "explanation": "Can people tell a machine's moral judgment from a person's?"
+        },
+        {
+          "id": "technical-lottery",
+          "text": "Technical lottery",
+          "explanation": "What is easy to train decides what a model values"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: joining many people's values",
+      "items": [
+        {
+          "id": "alignment-without-representation",
+          "text": "Alignment without representation",
+          "explanation": "Reward numbers instead of a real say"
+        },
+        {
+          "id": "arrow-s-theorem-applied-to-alignment",
+          "text": "Arrow's theorem applied to alignment",
+          "explanation": "No way of merging wishes is fair in every sense"
+        },
+        {
+          "id": "democratic-inputs-to-ai",
+          "text": "Democratic inputs to AI",
+          "explanation": "OpenAI's 2023 grants for letting the public decide AI behavior",
+          "resources": [
+            "democratic-inputs-to-ai"
+          ]
+        },
+        {
+          "id": "moral-graph",
+          "text": "Moral graph",
+          "explanation": "Collects people's values through stories, shows which value they find wiser"
+        },
+        {
+          "id": "jury-learning",
+          "text": "Jury learning",
+          "explanation": "Choose which people's views a model should represent, like a jury"
+        },
+        {
+          "id": "generative-social-choice",
+          "text": "Generative social choice",
+          "explanation": "Voting theory for free texts, models draft fair group statements"
+        },
+        {
+          "id": "condorcet-and-borda-voting",
+          "text": "Condorcet and Borda voting",
+          "explanation": "Two old ways to count votes, now for human ratings of AI"
+        },
+        {
+          "id": "value-monism-in-alignment",
+          "text": "Value monism in alignment",
+          "explanation": "Belief in one set of human preferences held by one score"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

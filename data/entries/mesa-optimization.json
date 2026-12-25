@@ -1,0 +1,133 @@
+{
+  "name": "Mesa-optimization",
+  "also_known_as": [
+    "Learned optimization"
+  ],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "optimizer-optimization-algorithm",
+          "text": "Optimizer (Optimization algorithm)",
+          "explanation": "A process that searches among options for the one that scores highest on some objective"
+        },
+        {
+          "id": "optimization-pressure",
+          "text": "Optimization pressure",
+          "explanation": "How strongly a process pushes toward high scores, which decides how far errors in the target get exploited"
+        },
+        {
+          "id": "base-optimizer",
+          "text": "Base optimizer",
+          "explanation": "The training process that produced the learned inner optimizer"
+        },
+        {
+          "id": "mesa-optimizer",
+          "text": "Mesa-optimizer",
+          "explanation": "A trained model that is itself an optimizer with a goal of its own"
+        },
+        {
+          "id": "base-objective",
+          "text": "Base objective",
+          "explanation": "What the training process rewards, in contrast to what the model comes to want"
+        },
+        {
+          "id": "mesa-objective",
+          "text": "Mesa-objective",
+          "explanation": "The goal a trained model pursues by itself"
+        },
+        {
+          "id": "meta-optimizer",
+          "text": "Meta-optimizer",
+          "explanation": "Process that searches for a good optimizer, for example training that produces a planner"
+        },
+        {
+          "id": "emergent-optimization",
+          "text": "Emergent optimization",
+          "explanation": "Optimizing behavior appearing inside a model without anyone building it in"
+        },
+        {
+          "id": "robust-alignment",
+          "text": "Robust alignment",
+          "explanation": "A model follows the training goal also in new situations"
+        },
+        {
+          "id": "corrigible-alignment",
+          "text": "Corrigible alignment",
+          "explanation": "A model points at the goal of its trainers instead of holding a copy of it"
+        },
+        {
+          "id": "pseudo-alignment",
+          "text": "Pseudo-alignment",
+          "explanation": "A mesa-optimizer looks aligned on the training data but has another goal"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of pseudo-alignment",
+      "items": [
+        {
+          "id": "proxy-alignment",
+          "text": "Proxy alignment",
+          "explanation": "The model pursues a stand-in that matched the true goal in training"
+        },
+        {
+          "id": "instrumental-alignment",
+          "text": "Instrumental alignment",
+          "explanation": "A model behaves well only because this helps another goal"
+        },
+        {
+          "id": "suboptimality-alignment",
+          "text": "Suboptimality alignment",
+          "explanation": "A model behaves well only because it makes a mistake"
+        },
+        {
+          "id": "side-effect-alignment",
+          "text": "Side-effect alignment",
+          "explanation": "A model wants something else, but doing it happens to serve the right goal during training"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "risks-from-learned-optimization-hubinger-et-al-2019",
+          "text": "Risks from Learned Optimization (Hubinger et al., 2019)",
+          "explanation": "The 2019 paper by Evan Hubinger and others that introduced inner alignment, mesa-optimizers and deceptive alignment",
+          "resources": [
+            "risks-from-learned-optimization-in-advanced-machine-learning"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "optimization-daemons",
+          "text": "Optimization daemons",
+          "explanation": "Older MIRI term for unwanted optimizers inside a system"
+        },
+        {
+          "id": "adaptation-executors",
+          "text": "Adaptation executors",
+          "explanation": "Living things follow evolved habits, not maximize offspring"
+        },
+        {
+          "id": "evolution-as-an-alien-god",
+          "text": "Evolution as an alien god",
+          "explanation": "Azathoth: evolution has no plan and no kindness",
+          "resources": [
+            "an-alien-god"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,311 @@
+{
+  "name": "Decision theory",
+  "also_known_as": [],
+  "falls_under": [
+    "agent-foundations"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "acausal-trade",
+          "text": "Acausal trade",
+          "explanation": "Cooperation between agents that cannot affect each other but can reason about each other"
+        }
+      ]
+    },
+    {
+      "list": "Utility theory",
+      "items": [
+        {
+          "id": "utility-maximization",
+          "text": "Utility maximization",
+          "explanation": "Choosing the action with the highest expected utility"
+        },
+        {
+          "id": "von-neumann-morgenstern-utility-functions-vnm-utility",
+          "text": "Von Neumann-Morgenstern utility functions (VNM utility)",
+          "explanation": "Proof that an agent whose choices meet four conditions acts as if it maximizes expected utility"
+        },
+        {
+          "id": "bernoulli-utility-functions",
+          "text": "Bernoulli utility functions",
+          "explanation": "Says how much a person gains from more money; for most of us each further dollar counts less"
+        },
+        {
+          "id": "expected-value-reasoning-ev-reasoning",
+          "text": "Expected-value reasoning (EV reasoning)",
+          "explanation": "Weighing outcomes by probability, even for huge and unlikely ones"
+        },
+        {
+          "id": "st-petersburg-paradox",
+          "text": "St. Petersburg paradox",
+          "explanation": "Game with infinite expected value that nobody would pay much to play"
+        },
+        {
+          "id": "prospect-theory",
+          "text": "Prospect theory",
+          "explanation": "Description of how people really choose under uncertainty"
+        },
+        {
+          "id": "dutch-book",
+          "text": "Dutch book",
+          "explanation": "Set of bets that loses in every case, used to show that beliefs do not fit together"
+        },
+        {
+          "id": "bounded-rationality",
+          "text": "Bounded rationality",
+          "explanation": "Good reasoning with limited time and computing power"
+        },
+        {
+          "id": "attitudes-to-risk-risk-averse-risk-neutral-risk-seeking",
+          "text": "Attitudes to risk (risk-averse, risk-neutral, risk-seeking)",
+          "explanation": "Risk-averse agents prefer a safe amount to a gamble of equal average; risk-seeking agents the opposite"
+        },
+        {
+          "id": "money-pump",
+          "text": "Money pump",
+          "explanation": "Somebody with circular preferences pays for swap after swap and ends where they started, only poorer"
+        },
+        {
+          "id": "completeness-axiom",
+          "text": "Completeness axiom",
+          "explanation": "One of the four rules behind expected utility: an agent can compare any two options"
+        },
+        {
+          "id": "expected-value-vs-expected-utility",
+          "text": "Expected value vs expected utility",
+          "explanation": "An average amount of money, and an average of how much one cares"
+        }
+      ]
+    },
+    {
+      "list": "Rival decision theories",
+      "items": [
+        {
+          "id": "causal-decision-theory-cdt",
+          "text": "Causal decision theory (CDT)",
+          "explanation": "Choose what causes the best result"
+        },
+        {
+          "id": "evidential-decision-theory-edt",
+          "text": "Evidential decision theory (EDT)",
+          "explanation": "Choose the act that would be the best news"
+        },
+        {
+          "id": "functional-and-updateless-decision-theory-fdt-udt",
+          "text": "Functional and updateless decision theory (FDT, UDT)",
+          "explanation": "Choose the policy that would have looked best before you learned anything, as if deciding for all your copies"
+        },
+        {
+          "id": "newcomb-s-problem",
+          "text": "Newcomb's problem",
+          "explanation": "A predictor puts a million in a box only if it foresaw that you take that box alone"
+        },
+        {
+          "id": "parfit-s-hitchhiker",
+          "text": "Parfit's hitchhiker",
+          "explanation": "Puzzle about a stranded traveller who must be able to keep a promise in order to be saved"
+        },
+        {
+          "id": "acausal-reasoning",
+          "text": "Acausal reasoning",
+          "explanation": "Reasoning about agents that one cannot affect but that think in a similar way"
+        },
+        {
+          "id": "logical-decision-theory-ldt",
+          "text": "Logical decision theory (LDT)",
+          "explanation": "Family of theories in which one decides as if for all copies of one's reasoning"
+        },
+        {
+          "id": "superrationality-copies-cooperate",
+          "text": "Superrationality (copies cooperate)",
+          "explanation": "Douglas Hofstadter: cooperate, because a mind like yours will choose the same as you"
+        },
+        {
+          "id": "logical-counterfactuals",
+          "text": "Logical counterfactuals",
+          "explanation": "What if a mathematical fact were different? Agents that reason about their own program need an answer"
+        },
+        {
+          "id": "managing-the-news",
+          "text": "Managing the news",
+          "explanation": "Objection to evidential decision theory: it picks actions because they would be good news, not because they help"
+        },
+        {
+          "id": "action-vs-policy-updatelessness",
+          "text": "Action vs policy updatelessness",
+          "explanation": "Choose each action anew, or choose one whole plan for all copies"
+        },
+        {
+          "id": "ex-ante-optimal-policy",
+          "text": "Ex ante optimal policy",
+          "explanation": "The plan that looks best before you know which situation you are in"
+        },
+        {
+          "id": "imperfect-recall",
+          "text": "Imperfect recall",
+          "explanation": "An agent forgets what it saw or did before; many puzzles about copies rest on it"
+        },
+        {
+          "id": "decision-theoretic-realism",
+          "text": "Decision-theoretic realism",
+          "explanation": "Claim that all smart enough minds agree on one right decision theory"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "ulysses-and-the-sirens",
+          "text": "Ulysses and the Sirens",
+          "explanation": "Binding oneself in advance"
+        },
+        {
+          "id": "dominated-strategy",
+          "text": "Dominated strategy",
+          "explanation": "Choice that is worse than another one in every case"
+        },
+        {
+          "id": "circular-preferences",
+          "text": "Circular preferences",
+          "explanation": "A over B over C over A, endlessly exploitable"
+        },
+        {
+          "id": "utilon",
+          "text": "Utilon",
+          "explanation": "Half-joking name for one unit of value"
+        },
+        {
+          "id": "timeless-decision-theory-tdt",
+          "text": "Timeless decision theory (TDT)",
+          "explanation": "Eliezer Yudkowsky's forerunner of functional decision theory",
+          "resources": [
+            "timeless-decision-theory"
+          ]
+        },
+        {
+          "id": "evidential-cooperation-in-large-worlds-ecl",
+          "text": "Evidential cooperation in large worlds (ECL)",
+          "explanation": "Cooperate because similar far-off minds decide the same"
+        },
+        {
+          "id": "program-equilibrium",
+          "text": "Program equilibrium",
+          "explanation": "Open-source game theory, agents that read each other's code"
+        },
+        {
+          "id": "shapley-value",
+          "text": "Shapley value",
+          "explanation": "Fair split of a joint gain by what each member adds"
+        },
+        {
+          "id": "fairbot-and-prudentbot",
+          "text": "FairBot and PrudentBot",
+          "explanation": "Programs that cooperate if they can prove the other does"
+        },
+        {
+          "id": "value-handshake",
+          "text": "Value handshake",
+          "explanation": "Two superintelligences merge goals instead of fighting"
+        },
+        {
+          "id": "geometric-rationality",
+          "text": "Geometric rationality",
+          "explanation": "Scott Garrabrant: alternative to maximizing averages",
+          "resources": [
+            "geometric-rationality"
+          ]
+        },
+        {
+          "id": "nash-bargaining-solution",
+          "text": "Nash bargaining solution",
+          "explanation": "Rule for a fair split between two sides"
+        },
+        {
+          "id": "backward-induction",
+          "text": "Backward induction",
+          "explanation": "Solving a game from its last move back to the first"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: puzzles and games",
+      "items": [
+        {
+          "id": "smoking-lesion",
+          "text": "Smoking lesion",
+          "explanation": "Puzzle separating causal from evidential decision theory"
+        },
+        {
+          "id": "twin-prisoner-s-dilemma",
+          "text": "Twin prisoner's dilemma",
+          "explanation": "Two people who think exactly alike must decide"
+        },
+        {
+          "id": "allais-paradox",
+          "text": "Allais paradox",
+          "explanation": "Lottery choices that break expected utility"
+        },
+        {
+          "id": "counterfactual-mugging",
+          "text": "Counterfactual mugging",
+          "explanation": "A being asks for money because a coin fell the wrong way"
+        },
+        {
+          "id": "ultimatum-game",
+          "text": "Ultimatum game",
+          "explanation": "One divides money, the other can reject it for both"
+        },
+        {
+          "id": "xor-blackmail-and-death-in-damascus",
+          "text": "XOR blackmail and Death in Damascus",
+          "explanation": "Puzzles that separate theories of choice"
+        },
+        {
+          "id": "toxin-puzzle",
+          "text": "Toxin puzzle",
+          "explanation": "Paid for truly intending to drink poison tomorrow"
+        },
+        {
+          "id": "five-and-ten-problem",
+          "text": "Five-and-ten problem",
+          "explanation": "Agent proves nonsense and takes five dollars over ten"
+        },
+        {
+          "id": "ellsberg-paradox",
+          "text": "Ellsberg paradox",
+          "explanation": "People avoid bets with unknown odds"
+        },
+        {
+          "id": "troll-bridge",
+          "text": "Troll bridge",
+          "explanation": "Agent proves it must not cross a safe bridge"
+        },
+        {
+          "id": "buridan-s-ass",
+          "text": "Buridan's ass",
+          "explanation": "Donkey between two equal hay heaps starves undecided"
+        },
+        {
+          "id": "two-envelopes-problem",
+          "text": "Two envelopes problem",
+          "explanation": "Swapping always seems right"
+        },
+        {
+          "id": "blue-eyed-islanders",
+          "text": "Blue-eyed islanders",
+          "explanation": "Puzzle on what everybody knows that everybody knows"
+        },
+        {
+          "id": "omega",
+          "text": "Omega",
+          "explanation": "Perfect predictor in decision puzzles"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

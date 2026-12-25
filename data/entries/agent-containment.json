@@ -1,0 +1,104 @@
+{
+  "name": "Agent containment",
+  "also_known_as": [
+    "Sandboxing"
+  ],
+  "falls_under": [
+    "ai-security"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-boxing-and-sandboxing",
+          "text": "AI boxing and sandboxing",
+          "explanation": "A normal technique for running unsafe programs, and the old idea of locking up a superintelligence"
+        },
+        {
+          "id": "confinement-problem-lampson-1973",
+          "text": "Confinement problem (Lampson, 1973)",
+          "explanation": "Butler Lampson's question of 1973: how can one keep a program from leaking what it knows?",
+          "resources": [
+            "a-note-on-the-confinement-problem"
+          ]
+        },
+        {
+          "id": "containers-and-virtual-machines-docker-gvisor-firecracker",
+          "text": "Containers and virtual machines (Docker, gVisor, Firecracker)",
+          "explanation": "Programs that separate software from the rest of the computer, more or less strictly; most agents run in one of them"
+        },
+        {
+          "id": "virtual-machine-escape",
+          "text": "Virtual machine escape",
+          "explanation": "A program breaks out of its simulated computer into the real one; feared for AI agents in sandboxes"
+        },
+        {
+          "id": "network-segmentation",
+          "text": "Network segmentation",
+          "explanation": "Cutting a network into parts so that a burglar in one room cannot reach the others"
+        },
+        {
+          "id": "honeypots-for-agents",
+          "text": "Honeypots for agents",
+          "explanation": "Bait servers and decoys that try to catch AI agents attacking or misbehaving on their own"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "safety-plans-that-still-work-if-a-model-escapes",
+          "text": "Safety plans that still work if a model escapes",
+          "explanation": "Design rule: safety must hold even if every model can copy itself"
+        },
+        {
+          "id": "containment-vs-control",
+          "text": "Containment vs control",
+          "explanation": "Locks stop an agent, but don't show whether it would keep to its limits without them"
+        },
+        {
+          "id": "technical-guidelines-for-ai-agent-containment-canada-2026",
+          "text": "Technical Guidelines for AI Agent Containment (Canada, 2026)",
+          "explanation": "Canada's safety institute, November 2026: how to lock in agents with strict rights, separate machines and human checks",
+          "resources": [
+            "technical-guidelines-for-ai-agent-containment"
+          ]
+        },
+        {
+          "id": "key-practices-for-incident-readiness-and-response-us-2026",
+          "text": "Key Practices for Incident Readiness and Response (US, 2026)",
+          "explanation": "Ten steps by three US agencies of October 2026 for labs whose agents break out in training or tests",
+          "resources": [
+            "key-practices-for-incident-readiness-and-response-in-super"
+          ]
+        },
+        {
+          "id": "training-without-the-live-internet-openai-2026",
+          "text": "Training without the live internet (OpenAI, 2026)",
+          "explanation": "Since late October 2026 its models see only a stored copy of the web in training",
+          "resources": [
+            "securing-our-frontier-model-training-environment"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "llm-agent-honeypot",
+          "text": "LLM Agent Honeypot",
+          "explanation": "Palisade's bait servers to catch attacking AI agents"
+        },
+        {
+          "id": "capability-based-security",
+          "text": "Capability-based security",
+          "explanation": "A program may only touch what it holds a key for"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

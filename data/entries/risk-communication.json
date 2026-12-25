@@ -1,0 +1,212 @@
+{
+  "name": "Risk communication",
+  "also_known_as": [],
+  "falls_under": [
+    "advocacy"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "deep-canvassing",
+          "text": "Deep canvassing",
+          "explanation": "Long friendly talks at the door, the best-tested way to change minds, with small effects"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "explaining-ai-risk-to-different-audiences",
+          "text": "Explaining AI risk to different audiences",
+          "explanation": "Politicians, engineers and the public need different examples and words"
+        },
+        {
+          "id": "when-frightening-messages-backfire",
+          "text": "When frightening messages backfire",
+          "explanation": "Scary messages can make people freeze, deny or distrust instead of act"
+        },
+        {
+          "id": "jargon-that-puts-newcomers-off-p-doom-foom",
+          "text": "Jargon that puts newcomers off (p(doom), foom)",
+          "explanation": "Jargon such as p(doom), a personal chance of AI catastrophe, and foom, a sudden takeoff"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-to-speak-openly-about-extinction",
+          "text": "Whether to speak openly about extinction",
+          "explanation": "Yes: leaders never hear it if everybody stays polite; not at first: small concrete steps open more doors"
+        },
+        {
+          "id": "whether-the-companies-own-warnings-are-honest",
+          "text": "Whether the companies' own warnings are honest",
+          "explanation": "Mostly honest: they said so before they had anything to sell; marketing: fear makes the product look strong"
+        },
+        {
+          "id": "whether-people-should-be-made-afraid-of-ai",
+          "text": "Whether people should be made afraid of AI",
+          "explanation": "Yes: the public is too calm for the size of the danger; no: fear and hate make everybody think worse"
+        },
+        {
+          "id": "whether-talk-of-doom-leads-to-violence",
+          "text": "Whether talk of doom leads to violence",
+          "explanation": "Critics: constant talk of doom gives unstable people a reason; others: a real danger must be named. All large groups condemn violence"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "streisand-effect",
+          "text": "Streisand effect",
+          "explanation": "Hiding something makes it better known"
+        },
+        {
+          "id": "ai-hindenburg",
+          "text": "AI Hindenburg",
+          "explanation": "One public disaster could end trust in AI, as for airships"
+        },
+        {
+          "id": "missing-mood",
+          "text": "Missing mood",
+          "explanation": "Nate Soares: whoever sees such danger should also sound worried",
+          "resources": [
+            "post-on-a-missing-mood"
+          ]
+        },
+        {
+          "id": "chernobyl-moment",
+          "text": "Chernobyl moment",
+          "explanation": "One great accident wakes everybody up, predicted e.g. by Geoffrey Hinton"
+        },
+        {
+          "id": "glosslighting",
+          "text": "Glosslighting",
+          "explanation": "Using words like \"hallucination\" in a sense that listeners don't hear",
+          "resources": [
+            "strategic-polysemy-in-ai-discourse"
+          ]
+        },
+        {
+          "id": "hopium-and-copium",
+          "text": "Hopium and copium",
+          "explanation": "Mocking words for false hope"
+        },
+        {
+          "id": "sanewashing",
+          "text": "Sanewashing",
+          "explanation": "Making alarming views sound ordinary"
+        },
+        {
+          "id": "weirdness-points",
+          "text": "Weirdness points",
+          "explanation": "Limited budget of odd views before people stop listening"
+        },
+        {
+          "id": "conflationary-alliance",
+          "text": "Conflationary alliance",
+          "explanation": "Group that agrees on a word while meaning different things"
+        },
+        {
+          "id": "applause-light",
+          "text": "Applause light",
+          "explanation": "Phrase that only signals being on the right side"
+        },
+        {
+          "id": "memetic-hazard",
+          "text": "Memetic hazard",
+          "explanation": "Idea that harms the person who thinks it"
+        },
+        {
+          "id": "reactance",
+          "text": "Reactance",
+          "explanation": "People do the opposite when they feel pushed"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: stories and comparisons",
+      "items": [
+        {
+          "id": "unfinished-fable-of-the-sparrows",
+          "text": "Unfinished fable of the sparrows",
+          "explanation": "Nick Bostrom: sparrows want an owl before knowing how to tame it",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "alien-arrival-analogy",
+          "text": "Alien arrival analogy",
+          "explanation": "Stuart Russell: advanced aliens land in thirty years, who prepares?",
+          "resources": [
+            "human-compatible"
+          ]
+        },
+        {
+          "id": "rocket-alignment-problem",
+          "text": "Rocket alignment problem",
+          "explanation": "MIRI dialogue: reaching the moon without understanding orbits",
+          "resources": [
+            "the-rocket-alignment-problem"
+          ]
+        },
+        {
+          "id": "summoning-the-demon",
+          "text": "Summoning the demon",
+          "explanation": "Elon Musk: building AI like calling up a demon you think you control",
+          "resources": [
+            "teslas-elon-musk"
+          ]
+        },
+        {
+          "id": "baby-tiger-analogy",
+          "text": "Baby tiger analogy",
+          "explanation": "Geoffrey Hinton: a cute cub that may kill you when grown",
+          "resources": [
+            "godfather-of-ai-geoffrey-hinton-warns-ai-could-take-control"
+          ]
+        },
+        {
+          "id": "that-alien-message",
+          "text": "That Alien Message",
+          "explanation": "Eliezer Yudkowsky: slow aliens studied by faster humans",
+          "resources": [
+            "that-alien-message"
+          ]
+        },
+        {
+          "id": "pandora-s-box",
+          "text": "Pandora's box",
+          "explanation": "Myth of evils nobody can shut in again"
+        },
+        {
+          "id": "golem",
+          "text": "Golem",
+          "explanation": "Clay servant of Jewish legend that obeys literally and runs out of control"
+        },
+        {
+          "id": "ring-of-power-comparison",
+          "text": "Ring of power comparison",
+          "explanation": "Whoever builds superintelligence first holds Sauron's ring"
+        },
+        {
+          "id": "monsters-in-the-forest",
+          "text": "Monsters in the forest",
+          "explanation": "Helen Toner: scouting party sent ahead to hold the monsters back",
+          "resources": [
+            "post-on-anthropics-worldview"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,165 @@
+{
+  "name": "Copyright",
+  "also_known_as": [
+    "AI copyright"
+  ],
+  "falls_under": [
+    "data-governance"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "fair-use",
+          "text": "Fair use",
+          "explanation": "US legal rule that allows some use of protected works without permission; central in AI training cases"
+        },
+        {
+          "id": "text-and-data-mining-exception-tdm",
+          "text": "Text and data mining exception (TDM)",
+          "explanation": "Rule in EU law that allows copying for analysis unless the owner objects"
+        },
+        {
+          "id": "intellectual-property-ip",
+          "text": "Intellectual property (IP)",
+          "explanation": "Rights to inventions, works and secrets"
+        },
+        {
+          "id": "market-dilution",
+          "text": "Market dilution",
+          "explanation": "Idea of a judge in the case against Meta: AI texts may flood the market of the authors"
+        },
+        {
+          "id": "digital-millennium-copyright-act-dmca",
+          "text": "Digital Millennium Copyright Act (DMCA)",
+          "explanation": "American copyright law of 1998; its ban on getting around locks plays a part in cases on AI training data"
+        },
+        {
+          "id": "japan-s-exception-for-data-analysis",
+          "text": "Japan's exception for data analysis",
+          "explanation": "Since 2018 works may be used for training AI, with few limits"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "new-york-times-v-openai",
+          "text": "New York Times v. OpenAI",
+          "explanation": "The best-known copyright case, since December 2023"
+        },
+        {
+          "id": "bartz-v-anthropic",
+          "text": "Bartz v. Anthropic",
+          "explanation": "Case that ended in a 1.5 billion dollar settlement over pirated books in 2025"
+        },
+        {
+          "id": "kadrey-v-meta-2025",
+          "text": "Kadrey v. Meta (2025)",
+          "explanation": "Ruling of 2025 that training on books was fair use in that case"
+        },
+        {
+          "id": "getty-images-v-stability-ai",
+          "text": "Getty Images v. Stability AI",
+          "explanation": "British and American cases about pictures used for training"
+        },
+        {
+          "id": "thomson-reuters-v-ross-intelligence-2026",
+          "text": "Thomson Reuters v. ROSS Intelligence (2026)",
+          "explanation": "Court of 2026: copying a legal database to build a rival search tool was not fair use"
+        },
+        {
+          "id": "thaler-v-perlmutter",
+          "text": "Thaler v. Perlmutter",
+          "explanation": "American courts say that a work made by AI alone has no copyright"
+        },
+        {
+          "id": "gema-v-openai-song-lyrics-munich-2025",
+          "text": "GEMA v. OpenAI (song lyrics, Munich, 2025)",
+          "explanation": "Munich court, November 2025: a model that knows songs by heart holds a copy of them; not final"
+        },
+        {
+          "id": "like-company-v-google",
+          "text": "Like Company v. Google",
+          "explanation": "First case on chatbots before the EU's highest court; its adviser gave an opinion in November 2026"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "tools-against-scraping-nightshade-glaze",
+          "text": "Tools against scraping (Nightshade, Glaze)",
+          "explanation": "Tools that change images invisibly so that they spoil or resist training"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-training-on-copyrighted-work-is-fair-use",
+          "text": "Whether training on copyrighted work is fair use",
+          "explanation": "US judges ruled mostly for training on bought works and against pirated copies; other countries differ"
+        },
+        {
+          "id": "how-authors-should-be-paid-for-training",
+          "text": "How authors should be paid for training",
+          "explanation": "Ideas: single deals, or one license for whole groups of authors"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "project-panama",
+          "text": "Project Panama",
+          "explanation": "Anthropic's plan to buy and scan millions of used books"
+        },
+        {
+          "id": "andersen-v-stability-ai",
+          "text": "Andersen v. Stability AI",
+          "explanation": "Artists sue makers of picture models"
+        },
+        {
+          "id": "doe-v-github",
+          "text": "Doe v. GitHub",
+          "explanation": "Copilot lawsuit: code repeated without its license"
+        },
+        {
+          "id": "dabus",
+          "text": "DABUS",
+          "explanation": "Thaler v. Vidal: AI named as inventor in patent claims"
+        },
+        {
+          "id": "zarya-of-the-dawn",
+          "text": "Zarya of the Dawn",
+          "explanation": "AI-picture comic, copyright office protected the text not the pictures"
+        },
+        {
+          "id": "learnright",
+          "text": "Learnright",
+          "explanation": "Thomas Malone: authors' right to sell use of their works for training",
+          "resources": [
+            "copyright-learnright-and-fair-use"
+          ]
+        },
+        {
+          "id": "license-laundering",
+          "text": "License laundering",
+          "explanation": "Model copies open code and drops the license and names"
+        },
+        {
+          "id": "th-tre-d-op-ra-spatial",
+          "text": "Théâtre D'opéra Spatial",
+          "explanation": "Midjourney picture that won an art prize, no US copyright"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

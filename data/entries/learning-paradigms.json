@@ -1,0 +1,121 @@
+{
+  "name": "Learning paradigms",
+  "also_known_as": [],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "supervised-learning-sl",
+          "text": "Supervised learning (SL)",
+          "explanation": "Learning from examples with the right answers attached"
+        },
+        {
+          "id": "unsupervised-learning",
+          "text": "Unsupervised learning",
+          "explanation": "Finding patterns in data without labels"
+        },
+        {
+          "id": "self-supervised-learning-ssl-e-g-predicting-hidden-parts-of",
+          "text": "Self-supervised learning (SSL), e.g. predicting hidden parts of an image",
+          "explanation": "Learning by predicting hidden parts of the data itself"
+        },
+        {
+          "id": "transfer-learning-few-shot-learning-zero-shot-learning",
+          "text": "Transfer learning (few-shot learning, zero-shot learning)",
+          "explanation": "Using what was learned on one task for another"
+        },
+        {
+          "id": "continual-learning",
+          "text": "Continual learning",
+          "explanation": "Learning after deployment without a full retraining, which today's models do badly and many see as a missing piece for AGI"
+        },
+        {
+          "id": "catastrophic-forgetting",
+          "text": "Catastrophic forgetting",
+          "explanation": "A network loses old skills when it learns new ones"
+        },
+        {
+          "id": "labels-annotation",
+          "text": "Labels (annotation)",
+          "explanation": "Right answer that people attach to a training example"
+        },
+        {
+          "id": "classification-vs-regression",
+          "text": "Classification vs regression",
+          "explanation": "Classification sorts things into groups; regression predicts a number"
+        },
+        {
+          "id": "open-endedness",
+          "text": "Open-endedness",
+          "explanation": "Research on systems that keep inventing new things without a fixed goal; hard to foresee and so hard to make safe"
+        },
+        {
+          "id": "test-time-training-ttt",
+          "text": "Test-time training (TTT)",
+          "explanation": "A model goes on learning while it answers"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "transfer-of-risks-in-transfer-learning",
+          "text": "Transfer of risks in transfer learning",
+          "explanation": "A model that learns from a pretrained one can inherit its harmful biases and unwanted behaviors"
+        },
+        {
+          "id": "long-term-memory-in-ai-models",
+          "text": "Long-term memory in AI models",
+          "explanation": "How a model could remember things over longer times than one conversation"
+        },
+        {
+          "id": "weights-as-memory-vs-scaffold-based-memory",
+          "text": "Weights as memory vs scaffold-based memory",
+          "explanation": "Memory stored in the weights, versus memory kept in notes and files around the model",
+          "mentions": [
+            "scaffolding"
+          ]
+        },
+        {
+          "id": "training-that-hides-old-behavior-instead-of-removing-it",
+          "text": "Training that hides old behavior instead of removing it",
+          "explanation": "Later training hides old behavior more than it removes it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "meta-learning",
+          "text": "Meta-learning",
+          "explanation": "Learning to learn: training a system to pick up new tasks fast"
+        },
+        {
+          "id": "contrastive-learning",
+          "text": "Contrastive learning",
+          "explanation": "Learn by comparing matching pairs with non-matching ones"
+        },
+        {
+          "id": "active-learning",
+          "text": "Active learning",
+          "explanation": "The model chooses which examples humans should label next"
+        },
+        {
+          "id": "clustering-and-dimensionality-reduction",
+          "text": "Clustering and dimensionality reduction",
+          "explanation": "Sorting or squeezing data without labels"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

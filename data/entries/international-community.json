@@ -1,0 +1,97 @@
+{
+  "name": "International community",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-risk-mitigation"
+  ],
+  "to_know": [
+    {
+      "list": "AI summits",
+      "items": [
+        {
+          "id": "global-ai-summits",
+          "text": "Global AI summits",
+          "explanation": "Series of international AI meetings: Bletchley Park 2023, Seoul 2024, Paris 2025, New Delhi 2026, Geneva planned for 2027"
+        },
+        {
+          "id": "bletchley-park-2023",
+          "text": "Bletchley Park (2023)",
+          "explanation": "First global meeting on AI safety, in the UK; 28 countries signed a declaration recognizing catastrophic risk"
+        },
+        {
+          "id": "seoul-2024",
+          "text": "Seoul (2024)",
+          "explanation": "Second meeting, May 2024, with company commitments and the network of institutes"
+        },
+        {
+          "id": "paris-2025",
+          "text": "Paris (2025)",
+          "explanation": "Third meeting, February 2025, which moved from safety to opportunity; the US and UK did not sign the statement"
+        },
+        {
+          "id": "new-delhi-2026",
+          "text": "New Delhi (2026)",
+          "explanation": "Closing text of the India summit in February 2026, not binding, signed by 88 countries and organizations"
+        },
+        {
+          "id": "geneva-planned-for-2027",
+          "text": "Geneva (planned for 2027)",
+          "explanation": "Next meeting in the summit series, after India in 2026"
+        },
+        {
+          "id": "shift-from-safety-to-benefits-at-the-summits",
+          "text": "Shift from safety to benefits at the summits",
+          "explanation": "The first summits spoke about danger, New Delhi in 2026 about benefit and development"
+        }
+      ]
+    },
+    {
+      "list": "Summit texts",
+      "items": [
+        {
+          "id": "seoul-declaration-2024",
+          "text": "Seoul Declaration (2024)",
+          "explanation": "Statement of May 2024 by ten countries and the EU on safe, innovative and inclusive AI",
+          "resources": [
+            "seoul-declaration-for-safe-innovative-and-inclusive-ai"
+          ]
+        },
+        {
+          "id": "paris-statement",
+          "text": "Paris statement",
+          "explanation": "Closing text of the Paris summit of 2025; the United States and Britain refused to sign",
+          "resources": [
+            "statement-on-inclusive-and-sustainable-artificial"
+          ]
+        },
+        {
+          "id": "new-delhi-declaration-2026",
+          "text": "New Delhi Declaration (2026)",
+          "explanation": "Closing text of the India summit in February 2026, not binding, signed by 88 countries and organizations",
+          "resources": [
+            "ai-impact-summit-declaration-new-delhi"
+          ]
+        },
+        {
+          "id": "new-delhi-frontier-ai-impact-commitments-2026",
+          "text": "New Delhi Frontier AI Impact Commitments (2026)",
+          "explanation": "Voluntary promises of leading companies at the summit of February 2026",
+          "resources": [
+            "india-unveils-new-delhi-frontier-ai-commitments"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-summits-achieve-anything",
+          "text": "Whether AI summits achieve anything",
+          "explanation": "Yes: they led to safety institutes and the international report; little: no duty follows, and safety slid down the agenda"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

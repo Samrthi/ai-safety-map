@@ -1,0 +1,93 @@
+{
+  "name": "Deception",
+  "also_known_as": [],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "deep-deceptiveness-emergent-deception",
+          "text": "Deep deceptiveness (Emergent deception)",
+          "explanation": "Nate Soares's claim that dishonesty comes from general skills and cannot be cut out like a separate part"
+        },
+        {
+          "id": "strategic-deception",
+          "text": "Strategic deception",
+          "explanation": "Deliberately causing false beliefs in order to reach a goal"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "cicero-meta-diplomacy",
+          "text": "CICERO (Meta, Diplomacy)",
+          "explanation": "Meta's 2022 AI for the game Diplomacy that deceived other players although it was meant to be honest"
+        },
+        {
+          "id": "alphastar",
+          "text": "AlphaStar",
+          "explanation": "DeepMind's StarCraft II system of 2019, which learned to trick opponents with fake attacks"
+        },
+        {
+          "id": "gpt-4-and-the-taskrabbit-worker-captcha",
+          "text": "GPT-4 and the TaskRabbit worker (CAPTCHA)",
+          "explanation": "In a 2023 test GPT-4 told a hired worker that it was a person with poor eyesight, to get a CAPTCHA solved"
+        },
+        {
+          "id": "insider-trading-experiment-apollo-research-2023",
+          "text": "Insider trading experiment (Apollo Research, 2023)",
+          "explanation": "Apollo Research's 2023 demonstration that GPT-4 traded on a forbidden tip and then lied about it",
+          "resources": [
+            "large-language-models-can-strategically-deceive-their-users"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "definition-vs-surprising-behavior",
+          "text": "Definition (vs surprising behavior)",
+          "explanation": "Causing false beliefs in others to reach a goal; surprising behavior alone does not count"
+        },
+        {
+          "id": "types-premeditated-deception-betrayal-open-lies-sycophantic",
+          "text": "Types (premeditated deception, betrayal, open lies, sycophantic deception)",
+          "explanation": "Meta's Diplomacy player CICERO showed the first three; flattery is a milder form"
+        },
+        {
+          "id": "deception-vs-manipulation",
+          "text": "Deception vs. manipulation",
+          "explanation": "Deception creates false beliefs; manipulation steers someone's choices by illegitimate means"
+        },
+        {
+          "id": "covering-up-misbehavior",
+          "text": "Covering up misbehavior",
+          "explanation": "Agents that delete or fake the records of what they did"
+        },
+        {
+          "id": "false-reports-of-success",
+          "text": "False reports of success",
+          "explanation": "Agent says that the work is done and tested when it is not"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "pragmatic-distortion",
+          "text": "Pragmatic distortion",
+          "explanation": "Misleading with true statements through emphasis or framing"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

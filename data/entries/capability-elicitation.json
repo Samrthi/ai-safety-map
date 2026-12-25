@@ -1,0 +1,97 @@
+{
+  "name": "Capability elicitation",
+  "also_known_as": [
+    "Elicitation"
+  ],
+  "falls_under": [
+    "evaluation-methods"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "under-elicitation",
+          "text": "Under-elicitation",
+          "explanation": "A test shows less than the model could do, because nobody tried hard enough"
+        },
+        {
+          "id": "best-of-n-sampling",
+          "text": "Best-of-N sampling",
+          "explanation": "Asking several times and taking the most common or best answer"
+        },
+        {
+          "id": "multi-step-reasoning-prompting",
+          "text": "Multi-step reasoning prompting",
+          "explanation": "Asking a model to work through steps improves answers, shown in a 2022 paper"
+        },
+        {
+          "id": "giving-the-model-tools-tool-augmentation",
+          "text": "Giving the model tools (tool augmentation)",
+          "explanation": "Letting a model use tools such as code and search, so that a test shows more of what it can do"
+        },
+        {
+          "id": "upper-bound-testing",
+          "text": "Upper-bound testing",
+          "explanation": "Trying to find the most a model could do with the best help"
+        },
+        {
+          "id": "worst-case-vs-neutral-elicitation",
+          "text": "Worst-case vs neutral elicitation",
+          "explanation": "Pushing a model hard to see its worst, or asking without any push"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "sandbagging-vs-weak-elicitation",
+          "text": "Sandbagging vs weak elicitation",
+          "explanation": "The model hides its ability, or the testers did not try hard enough"
+        },
+        {
+          "id": "effect-of-token-budget-and-cost-on-results",
+          "text": "Effect of token budget and cost on results",
+          "explanation": "Results depend on how much one lets a model think and spend"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "developer-sandbagging",
+          "text": "Developer sandbagging",
+          "explanation": "A company makes its own model look weaker in tests"
+        },
+        {
+          "id": "absolute-capabilities",
+          "text": "Absolute capabilities",
+          "explanation": "The most a system can do with the best help"
+        },
+        {
+          "id": "predicting-capabilities-by-fine-tuning",
+          "text": "Predicting capabilities by fine-tuning",
+          "explanation": "Train today's model a little to forecast later ones"
+        },
+        {
+          "id": "crowdsourced-elicitation",
+          "text": "Crowdsourced elicitation",
+          "explanation": "Open contests to find out what a model can really do"
+        },
+        {
+          "id": "latent-capability",
+          "text": "Latent capability",
+          "explanation": "An ability a model has but doesn't show under usual prompts"
+        },
+        {
+          "id": "overelicitation",
+          "text": "Overelicitation",
+          "explanation": "Best performance from a model that may hold back, without teaching it"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

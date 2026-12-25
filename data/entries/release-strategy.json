@@ -1,0 +1,100 @@
+{
+  "name": "Release strategy",
+  "also_known_as": [],
+  "falls_under": [
+    "frontier-labs"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "staged-release-staged-capability-deployment",
+          "text": "Staged release (Staged capability deployment)",
+          "explanation": "Giving access step by step to learn about risks, first used for GPT-2 in 2019"
+        },
+        {
+          "id": "iterative-deployment",
+          "text": "Iterative deployment",
+          "explanation": "OpenAI's argument that releasing step by step lets society adapt"
+        },
+        {
+          "id": "gradient-of-access",
+          "text": "Gradient of access",
+          "explanation": "Irene Solaiman's scale from fully closed to fully open models"
+        },
+        {
+          "id": "targeted-openness",
+          "text": "Targeted openness",
+          "explanation": "Releasing weights or access only to chosen groups, such as vetted researchers"
+        },
+        {
+          "id": "responsible-disclosure",
+          "text": "Responsible disclosure",
+          "explanation": "Telling the maker first about a security hole and the public later"
+        },
+        {
+          "id": "publication-norms",
+          "text": "Publication norms",
+          "explanation": "Customs on what research to share, delay or keep back"
+        },
+        {
+          "id": "model-deprecation",
+          "text": "Model deprecation",
+          "explanation": "Ending access to an old model, which became a topic of its own because of attached users and questions of model welfare"
+        },
+        {
+          "id": "undeployment",
+          "text": "Undeployment",
+          "explanation": "Taking a model out of use after bad signs; would a company really do it?"
+        },
+        {
+          "id": "differential-access",
+          "text": "Differential access",
+          "explanation": "Giving defenders better or earlier access than others"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "api-based-deployment-structured-access",
+          "text": "API-based deployment (structured access)",
+          "explanation": "Letting people use a model in limited, monitored ways instead of handing over the weights"
+        },
+        {
+          "id": "clinical-trial-phases-as-a-model",
+          "text": "Clinical trial phases as a model",
+          "explanation": "Medicines are tested in steps and watched after sale; often used as a pattern for AI"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "gpt-2-release-debate-2019",
+          "text": "GPT-2 release debate (2019)",
+          "explanation": "In February 2019 OpenAI held back a model as too dangerous and was laughed at"
+        },
+        {
+          "id": "claude-mythos",
+          "text": "Claude Mythos",
+          "explanation": "Anthropic model announced in April 2026 and first given only to selected partners because of its ability to find security holes"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-a-company-may-hold-back-dangerous-skills-from-its-cu",
+          "text": "Whether a company may hold back dangerous skills from its customers",
+          "explanation": "Yes: it slows rivals who don't care about safety; no: one company then decides who may do research"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

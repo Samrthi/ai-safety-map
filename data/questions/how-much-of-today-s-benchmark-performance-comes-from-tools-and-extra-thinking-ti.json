@@ -1,0 +1,10 @@
+{
+  "prompt": "How much of today's benchmark performance comes from tools and extra thinking time rather than the model itself?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
+  "belongs_to": [
+    "scaffolding",
+    "reasoning",
+    "capability-evaluations"
+  ]
+}

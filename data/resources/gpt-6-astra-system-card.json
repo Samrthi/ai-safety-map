@@ -1,0 +1,15 @@
+{
+  "title": "GPT-6 Astra System Card",
+  "link": "https://deploymentsafety.openai.com/gpt-6-astra",
+  "by": [],
+  "platform": "OpenAI",
+  "type": "report",
+  "published": "2026",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "automated-alignment-research"
+  ]
+}

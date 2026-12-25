@@ -1,0 +1,83 @@
+{
+  "name": "Environmental impact",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "rebound-effect-jevons-paradox",
+          "text": "Rebound effect (Jevons paradox)",
+          "explanation": "Saving energy makes use cheaper, so that more is used in the end"
+        },
+        {
+          "id": "environmental-justice",
+          "text": "Environmental justice",
+          "explanation": "Data centers and mines burden poorer places more than others"
+        },
+        {
+          "id": "power-usage-effectiveness-pue",
+          "text": "Power usage effectiveness (PUE)",
+          "explanation": "Total power of a data center divided by the power that reaches the computers; 1.0 would be perfect"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "energy-use-per-question",
+          "text": "Energy use per question",
+          "explanation": "One short answer needs roughly 0.3 watt-hours, a long reasoning task far more"
+        },
+        {
+          "id": "water-use",
+          "text": "Water use",
+          "explanation": "Cooling takes much water, often in dry regions; Andy Masley says data centers use far less than reports claim"
+        },
+        {
+          "id": "carbon-footprint",
+          "text": "Carbon footprint",
+          "explanation": "Emissions of building, training and using models"
+        },
+        {
+          "id": "electronic-waste-and-rare-earths",
+          "text": "Electronic waste and rare earths",
+          "explanation": "Chips need metals from few places, are replaced after a few years and end up as hazardous waste"
+        },
+        {
+          "id": "energy-and-policy-considerations-for-deep-learning-in-nlp-st",
+          "text": "Energy and Policy Considerations for Deep Learning in NLP (Strubell et al., 2019)",
+          "explanation": "Paper of 2019 by Emma Strubell and others that started the debate on AI's climate cost",
+          "resources": [
+            "energy-and-policy-considerations-for-deep-learning-in-nlp"
+          ]
+        },
+        {
+          "id": "new-gas-power-plants-for-ai",
+          "text": "New gas power plants for AI",
+          "explanation": "American count of August 2026: 82 new gas power plants for AI"
+        },
+        {
+          "id": "gas-turbines-at-xai-s-data-centers-memphis",
+          "text": "Gas turbines at xAI's data centers (Memphis)",
+          "explanation": "Case about air pollution near Black neighborhoods in Memphis"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "how-bad-ai-is-for-the-environment",
+          "text": "How bad AI is for the environment",
+          "explanation": "One person's chats need very little energy; all data centers together need more and more power and water"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

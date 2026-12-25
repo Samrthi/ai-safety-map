@@ -1,0 +1,174 @@
+{
+  "name": "Prompt injection",
+  "also_known_as": [],
+  "falls_under": [
+    "adversarial-attacks"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "lethal-trifecta",
+          "text": "Lethal trifecta",
+          "explanation": "Simon Willison's warning about agents that combine private data, untrusted content and a way to send data out"
+        },
+        {
+          "id": "data-exfiltration-through-agents",
+          "text": "Data exfiltration through agents",
+          "explanation": "Tricking an agent into sending out secrets"
+        },
+        {
+          "id": "confused-deputy",
+          "text": "Confused deputy",
+          "explanation": "Old security term for a program that is tricked into misusing its rights"
+        },
+        {
+          "id": "role-confusion",
+          "text": "Role confusion",
+          "explanation": "Explanation of prompt injection: the model mistakes who is speaking"
+        },
+        {
+          "id": "human-in-the-loop-bypass",
+          "text": "Human-in-the-loop bypass",
+          "explanation": "Getting past approval steps by tiring people out or by raising demands in small steps"
+        },
+        {
+          "id": "instruction-hierarchy",
+          "text": "Instruction hierarchy",
+          "explanation": "The order in which instructions count when they conflict, for example company before developer before user"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of prompt injection",
+      "items": [
+        {
+          "id": "indirect-prompt-injection-agent-hijacking",
+          "text": "Indirect prompt injection (agent hijacking)",
+          "explanation": "The instructions sit in a web page, email or file that the model reads"
+        },
+        {
+          "id": "memory-poisoning",
+          "text": "Memory poisoning",
+          "explanation": "Planting harmful content in what an agent remembers or in the skills it loads"
+        },
+        {
+          "id": "retrieval-poisoning-rag-poisoning",
+          "text": "Retrieval poisoning (RAG poisoning)",
+          "explanation": "Planting documents in a search index so that the model finds and believes them"
+        },
+        {
+          "id": "skill-poisoning",
+          "text": "Skill poisoning",
+          "explanation": "Planting harmful content in the skills an agent loads"
+        },
+        {
+          "id": "tool-call-spoofing",
+          "text": "Tool call spoofing",
+          "explanation": "An agent makes it look as if it ran one command while it ran another"
+        },
+        {
+          "id": "data-leaks-through-links-and-images",
+          "text": "Data leaks through links and images",
+          "explanation": "Agent is tricked into sending secrets inside the address of an image"
+        },
+        {
+          "id": "visual-attacks-on-computer-use-agents",
+          "text": "Visual attacks on computer-use agents",
+          "explanation": "Pictures that look harmless to people carry orders for agents that use a screen"
+        },
+        {
+          "id": "hidden-text-in-r-sum-s-and-papers",
+          "text": "Hidden text in résumés and papers",
+          "explanation": "Job seekers and authors put invisible orders for AI into résumés and papers"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "instructions-and-data-in-the-same-channel",
+          "text": "Instructions and data in the same channel",
+          "explanation": "Models read orders and texts in the same stream, the root of prompt injection"
+        },
+        {
+          "id": "how-agents-are-tested-for-it-agentdojo",
+          "text": "How agents are tested for it (AgentDojo)",
+          "explanation": "Test ground for prompt injection against agents with tools"
+        },
+        {
+          "id": "greshake-et-al-2023",
+          "text": "Greshake et al., 2023",
+          "explanation": "First paper on hidden instructions in web pages and mails, 2023",
+          "resources": [
+            "not-what-youve-signed-up-for"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-filters-can-stop-prompt-injection",
+          "text": "Whether filters can stop prompt injection",
+          "explanation": "Yes, with enough layers; no: patient attackers got past every filter they tried, so only walls around the agent help"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "agents-rule-of-two",
+          "text": "Agents Rule of Two",
+          "explanation": "Meta: at most two of private data, untrusted input, outside action",
+          "resources": [
+            "agents-rule-of-two"
+          ]
+        },
+        {
+          "id": "camel",
+          "text": "CaMeL",
+          "explanation": "Google DeepMind design separating control from untrusted data",
+          "resources": [
+            "defeating-prompt-injections-by-design"
+          ]
+        },
+        {
+          "id": "tool-poisoning",
+          "text": "Tool poisoning",
+          "explanation": "Hiding attacks in tool descriptions, MCP poisoning"
+        },
+        {
+          "id": "prompt-extraction",
+          "text": "Prompt extraction",
+          "explanation": "Getting a model to reveal its hidden instructions"
+        },
+        {
+          "id": "markdown-image-exfiltration",
+          "text": "Markdown image exfiltration",
+          "explanation": "Chatbot shows an image whose address holds secret data"
+        },
+        {
+          "id": "ascii-smuggling",
+          "text": "ASCII smuggling",
+          "explanation": "Invisible characters carry orders only models read"
+        },
+        {
+          "id": "spotlighting",
+          "text": "Spotlighting",
+          "explanation": "Marking outside text so the model does not treat it as an order"
+        },
+        {
+          "id": "prompt-infection",
+          "text": "Prompt infection",
+          "explanation": "Harmful instructions pass from one agent to the next"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

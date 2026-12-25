@@ -1,0 +1,375 @@
+{
+  "name": "Forecasting",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "subjective-probability",
+          "text": "Subjective probability",
+          "explanation": "A degree of belief that an event is true, given as a number between 0 and 1"
+        }
+      ]
+    },
+    {
+      "list": "Ways to make a forecast",
+      "items": [
+        {
+          "id": "inside-vs-outside-view",
+          "text": "Inside vs. outside view",
+          "explanation": "Inside view: reasoning from the details of this case; outside view: starting from how similar cases went"
+        },
+        {
+          "id": "reference-class-reference-class-tennis",
+          "text": "Reference class (reference class tennis)",
+          "explanation": "The group of similar past cases from which a forecast starts; which group fits is often disputed"
+        },
+        {
+          "id": "base-rate",
+          "text": "Base rate",
+          "explanation": "How often something happens in general, the starting point for a forecast"
+        },
+        {
+          "id": "quantitative-reasoning-fermi-estimation-order-of-magnitude-r",
+          "text": "Quantitative reasoning (Fermi estimation, order-of-magnitude reasoning)",
+          "explanation": "Rough calculations with round numbers to get the size of an answer"
+        },
+        {
+          "id": "bayesian-updating",
+          "text": "Bayesian updating",
+          "explanation": "Changing one's belief in small steps as evidence comes in"
+        },
+        {
+          "id": "trend-extrapolation",
+          "text": "Trend extrapolation",
+          "explanation": "Continuing a line; surprisingly strong in AI so far"
+        },
+        {
+          "id": "judgmental-forecasting",
+          "text": "Judgmental forecasting",
+          "explanation": "Careful estimates of probabilities by people"
+        },
+        {
+          "id": "conditional-forecasts",
+          "text": "Conditional forecasts",
+          "explanation": "\"If A happens, how likely is B?\" Used to compare policies"
+        },
+        {
+          "id": "scenario-forecasting",
+          "text": "Scenario forecasting",
+          "explanation": "Playing through possible futures"
+        },
+        {
+          "id": "monte-carlo-simulation",
+          "text": "Monte Carlo simulation",
+          "explanation": "Playing something through thousands of times with random numbers to see how results spread"
+        },
+        {
+          "id": "rule-of-succession-laplace",
+          "text": "Rule of succession (Laplace)",
+          "explanation": "Formula for the chance that something happens again, given how often it has happened; used for guesses on timelines",
+          "resources": [
+            "a-philosophical-essay-on-probabilities"
+          ]
+        },
+        {
+          "id": "tech-tree",
+          "text": "Tech tree",
+          "explanation": "Order in which technologies become possible, borrowed from strategy games"
+        }
+      ]
+    },
+    {
+      "list": "Thinking traps in forecasting",
+      "items": [
+        {
+          "id": "planning-fallacy",
+          "text": "Planning fallacy",
+          "explanation": "People underestimate how long their projects take"
+        },
+        {
+          "id": "exponential-growth-bias",
+          "text": "Exponential growth bias",
+          "explanation": "People guess far too low when something keeps doubling"
+        },
+        {
+          "id": "reflexivity",
+          "text": "Reflexivity",
+          "explanation": "A forecast changes what it predicts, because it draws money, talent and politics after it"
+        }
+      ]
+    },
+    {
+      "list": "Judging and combining forecasts",
+      "items": [
+        {
+          "id": "operationalization",
+          "text": "Operationalization",
+          "explanation": "Turning a vague question into one that can be clearly answered and checked"
+        },
+        {
+          "id": "resolution-criteria",
+          "text": "Resolution criteria",
+          "explanation": "Exact words that say when a forecast counts as right; most quarrels about AI bets are about them"
+        },
+        {
+          "id": "calibration-of-your-own-judgment",
+          "text": "Calibration (of your own judgment)",
+          "explanation": "How well your confidence matches how often you are right"
+        },
+        {
+          "id": "proper-scoring-rules",
+          "text": "Proper scoring rules",
+          "explanation": "Way to grade forecasts so that honesty pays, such as the Brier or the logarithmic score"
+        },
+        {
+          "id": "forecast-aggregation-wisdom-of-crowds",
+          "text": "Forecast aggregation (wisdom of crowds)",
+          "explanation": "Combining the probability forecasts of several experts into one, for example by a weighted average"
+        },
+        {
+          "id": "prediction-markets",
+          "text": "Prediction markets",
+          "explanation": "Betting on events to get a probability"
+        },
+        {
+          "id": "delphi-method",
+          "text": "Delphi method",
+          "explanation": "Asking experts in several rounds until their views come closer"
+        },
+        {
+          "id": "structured-expert-elicitation",
+          "text": "Structured expert elicitation",
+          "explanation": "Method to get careful estimates out of experts where data are missing"
+        },
+        {
+          "id": "clairvoyance-test",
+          "text": "Clairvoyance test",
+          "explanation": "A question is clear enough if somebody who sees the future could answer it without asking back"
+        },
+        {
+          "id": "temporal-leakage",
+          "text": "Temporal leakage",
+          "explanation": "Test questions about the past are too easy when the model may have seen the answer in its data or search"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "metaculus",
+          "text": "Metaculus",
+          "explanation": "Forecasting site with much-quoted questions on AGI dates"
+        },
+        {
+          "id": "good-judgment-project-superforecasters",
+          "text": "Good Judgment Project (superforecasters)",
+          "explanation": "Philip Tetlock's contest that showed that some people forecast much better than others"
+        },
+        {
+          "id": "futureeval",
+          "text": "FutureEval",
+          "explanation": "Series of contests by Metaculus in which AI bots and professional forecasters answer the same questions"
+        },
+        {
+          "id": "polymarket-kalshi-and-manifold-betting-websites",
+          "text": "Polymarket, Kalshi and Manifold (betting websites)",
+          "explanation": "Websites where people bet on future events, also on AI"
+        },
+        {
+          "id": "ai-winning-the-metaculus-cup-2026",
+          "text": "AI winning the Metaculus Cup (2026)",
+          "explanation": "In 2026 an AI did better than every human in this forecasting contest"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "rutherford-s-moonshine",
+          "text": "Rutherford's \"moonshine\"",
+          "explanation": "A leading physicist called atomic energy nonsense in 1933, one day before Leo Szilard had the idea for it"
+        },
+        {
+          "id": "three-sources-of-a-probability-past-cases-models-gut-feeling",
+          "text": "Three sources of a probability (past cases, models, gut feeling)",
+          "explanation": "A number can come from counting past cases, from a model or from judgment"
+        },
+        {
+          "id": "very-small-probabilities",
+          "text": "Very small probabilities",
+          "explanation": "People can hardly tell one in a hundred thousand from one in ten million"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-anyone-can-forecast-ai-far-ahead",
+          "text": "Whether anyone can forecast AI far ahead",
+          "explanation": "Nobody knows whether skill with near questions carries over to distant ones"
+        },
+        {
+          "id": "whether-ai-forecasters-can-replace-people",
+          "text": "Whether AI forecasters can replace people",
+          "explanation": "Nearly: on ordinary questions the best bots match the best people; not yet: they are weak at \"what if\" questions"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "artificial-canaries",
+          "text": "Artificial canaries",
+          "explanation": "Cremer & Whittlestone: early warning signs of dangerous progress",
+          "resources": [
+            "artificial-canaries"
+          ]
+        },
+        {
+          "id": "multiple-stage-fallacy",
+          "text": "Multiple-stage fallacy",
+          "explanation": "Eliezer Yudkowsky: many steps make everything look unlikely",
+          "resources": [
+            "multiple-stage-fallacy"
+          ]
+        },
+        {
+          "id": "exploratory-engineering",
+          "text": "Exploratory engineering",
+          "explanation": "Sketching future technology designs to learn their potential"
+        },
+        {
+          "id": "performative-prediction",
+          "text": "Performative prediction",
+          "explanation": "A forecast changes what it forecasts"
+        },
+        {
+          "id": "nearcasting",
+          "text": "Nearcasting",
+          "explanation": "Holden Karnofsky: what to do if transformative AI came soon with today's methods",
+          "resources": [
+            "ai-strategy-nearcasting"
+          ]
+        },
+        {
+          "id": "hype-cycle",
+          "text": "Hype cycle",
+          "explanation": "Technology rises on hope, falls in disappointment, then finds its use"
+        },
+        {
+          "id": "backcasting",
+          "text": "Backcasting",
+          "explanation": "Start from a good future and ask how one got there"
+        },
+        {
+          "id": "strategic-foresight",
+          "text": "Strategic foresight",
+          "explanation": "Trend scanning and scenarios of alternative futures"
+        },
+        {
+          "id": "gott-s-delta-t-argument",
+          "text": "Gott's delta-t argument",
+          "explanation": "A thing seen at a random time lasts about as long again"
+        },
+        {
+          "id": "copernican-principle",
+          "text": "Copernican principle",
+          "explanation": "One is not at a special place or time"
+        },
+        {
+          "id": "soft-lindy-rule",
+          "text": "Soft Lindy rule",
+          "explanation": "Daniel Kokotajlo: carry a trend as far ahead as it reaches back",
+          "resources": [
+            "post-on-how-to-forecast-ai-well"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: scoring and combining forecasts",
+      "items": [
+        {
+          "id": "brier-score",
+          "text": "Brier score",
+          "explanation": "Measure of how good probability forecasts were"
+        },
+        {
+          "id": "log-score",
+          "text": "Log score",
+          "explanation": "Scoring rule that punishes confident wrong forecasts very heavily"
+        },
+        {
+          "id": "extremizing",
+          "text": "Extremizing",
+          "explanation": "Pushing a combined forecast toward 0 or 100 percent"
+        },
+        {
+          "id": "hindcasting",
+          "text": "Hindcasting",
+          "explanation": "Testing a forecasting method on past events"
+        },
+        {
+          "id": "galton-s-ox",
+          "text": "Galton's ox",
+          "explanation": "1906 crowd median of 800 guesses within 1 percent of the ox's weight"
+        },
+        {
+          "id": "favorite-longshot-bias",
+          "text": "Favorite-longshot bias",
+          "explanation": "Betting markets overprice unlikely outcomes"
+        },
+        {
+          "id": "cooke-s-method",
+          "text": "Cooke's method",
+          "explanation": "Weighs expert judgments by how well each expert did before"
+        },
+        {
+          "id": "words-of-estimative-probability",
+          "text": "Words of estimative probability",
+          "explanation": "Sherman Kent: fixed odds for words like likely",
+          "resources": [
+            "words-of-estimative-probability"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: bets",
+      "items": [
+        {
+          "id": "futarchy",
+          "text": "Futarchy",
+          "explanation": "Government by betting markets: voters pick the goal, markets pick the policies"
+        },
+        {
+          "id": "assassination-market",
+          "text": "Assassination market",
+          "explanation": "Bets on a day of death would pay a murderer"
+        },
+        {
+          "id": "long-bets",
+          "text": "Long Bets",
+          "explanation": "Long Now Foundation site for public bets on long-term predictions"
+        },
+        {
+          "id": "simon-ehrlich-wager",
+          "text": "Simon-Ehrlich wager",
+          "explanation": "1980 bet on metal prices, Julian Simon beat Paul Ehrlich"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-forecasting"
+  ]
+}

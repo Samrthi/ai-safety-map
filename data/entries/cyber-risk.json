@@ -1,0 +1,371 @@
+{
+  "name": "Cyber risk",
+  "also_known_as": [],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "cyberattack-overhang",
+          "text": "Cyberattack overhang",
+          "explanation": "Many known weaknesses that are not exploited only because attackers lack time"
+        },
+        {
+          "id": "ai-worms",
+          "text": "AI worms",
+          "explanation": "Prompt injection that copies itself from agent to agent"
+        },
+        {
+          "id": "time-to-exploit",
+          "text": "Time to exploit",
+          "explanation": "Days between news of a software hole and the first attack; AI makes it shorter"
+        }
+      ]
+    },
+    {
+      "list": "Basics of cyberattacks",
+      "items": [
+        {
+          "id": "zero-day-vulnerabilities",
+          "text": "Zero-day vulnerabilities",
+          "explanation": "A security hole its maker does not yet know"
+        },
+        {
+          "id": "exploits",
+          "text": "Exploits",
+          "explanation": "Code that uses a security hole"
+        },
+        {
+          "id": "attack-chain",
+          "text": "Attack chain",
+          "explanation": "The steps an attacker must complete; AI may help with some and not with others"
+        },
+        {
+          "id": "remote-code-execution-rce",
+          "text": "Remote code execution (RCE)",
+          "explanation": "Hole through which an attacker can run any program on somebody else's computer"
+        },
+        {
+          "id": "ransomware",
+          "text": "Ransomware",
+          "explanation": "Software that locks data until money is paid"
+        },
+        {
+          "id": "social-engineering",
+          "text": "Social engineering",
+          "explanation": "Tricking people instead of machines"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "stuxnet",
+          "text": "Stuxnet",
+          "explanation": "Computer worm that damaged Iran's nuclear program, found in 2010; first known digital weapon with physical effects"
+        },
+        {
+          "id": "wannacry-and-notpetya-2017",
+          "text": "WannaCry and NotPetya (2017)",
+          "explanation": "Attacks of 2017 that spread around the world within hours"
+        },
+        {
+          "id": "first-ai-run-espionage-campaign-gtg-1002",
+          "text": "First AI-run espionage campaign (GTG-1002)",
+          "explanation": "First AI-run cyber espionage case, reported by Anthropic in November 2025"
+        },
+        {
+          "id": "morris-worm-1988",
+          "text": "Morris worm (1988)",
+          "explanation": "First big internet worm of 1988, now compared with agents that spread by themselves"
+        },
+        {
+          "id": "eternalblue",
+          "text": "EternalBlue",
+          "explanation": "Stolen NSA tool that made the WannaCry and NotPetya attacks possible; shows how cyberweapons get away"
+        },
+        {
+          "id": "promptlock",
+          "text": "PromptLock",
+          "explanation": "First blackmail program that lets a language model write its code; found in August 2025, it was a university's test"
+        },
+        {
+          "id": "samsung-leak",
+          "text": "Samsung leak",
+          "explanation": "Staff pasted secret code into ChatGPT in 2023; many firms then banned chatbots"
+        },
+        {
+          "id": "hacks-of-about-80-us-offices-december-2026",
+          "text": "Hacks of about 80 US offices (December 2026)",
+          "explanation": "About 80 American offices were broken into through one flaw in Windows"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "vulnerability-discovery-and-exploitation",
+          "text": "Vulnerability discovery and exploitation",
+          "explanation": "Finding security holes in software, at which AI got very good in 2025 and 2026"
+        },
+        {
+          "id": "ai-offensive-cyber-capability",
+          "text": "AI offensive-cyber capability",
+          "explanation": "How well AI can find weaknesses, break in or steal data; Britain's cyber agency saw a major step change in 2026"
+        },
+        {
+          "id": "ai-breaking-encryption",
+          "text": "AI breaking encryption",
+          "explanation": "Encryption rests on unproven mathematics that AI could break"
+        },
+        {
+          "id": "critical-infrastructure-risk",
+          "text": "Critical-infrastructure risk",
+          "explanation": "Attack on power, water, hospitals or finance"
+        },
+        {
+          "id": "personalized-phishing-at-scale",
+          "text": "Personalized phishing at scale",
+          "explanation": "CivAI's demonstration of 2024 of false mails that a chatbot fits to each person"
+        },
+        {
+          "id": "ai-written-malware",
+          "text": "AI-written malware",
+          "explanation": "Harmful software written with the help of AI"
+        },
+        {
+          "id": "defender-s-dilemma",
+          "text": "Defender's dilemma",
+          "explanation": "Defenders have to stop every attempt, so even unreliable AI tools help an attacker"
+        },
+        {
+          "id": "attacks-planned-and-run-by-ai-alone",
+          "text": "Attacks planned and run by AI alone",
+          "explanation": "Break-in planned and run by AI without people; first real cases reported in 2026"
+        },
+        {
+          "id": "state-hackers-with-ai",
+          "text": "State hackers with AI",
+          "explanation": "Reports of 2025 and 2026 on Chinese, Iranian and other groups that use language models"
+        },
+        {
+          "id": "patches-turned-into-attacks",
+          "text": "Patches turned into attacks",
+          "explanation": "A machine reads a repair for software and builds an attack on everybody who hasn't installed it"
+        },
+        {
+          "id": "models-sold-without-safeguards",
+          "text": "Models sold without safeguards",
+          "explanation": "Models offered with their safety filters removed"
+        },
+        {
+          "id": "ai-agents-vs-professional-hackers",
+          "text": "AI agents vs professional hackers",
+          "explanation": "In a first contest in a real network (2025) an agent came second of ten"
+        },
+        {
+          "id": "growing-length-of-attacks-that-ai-can-do-alone-uk-aisi",
+          "text": "Growing length of attacks that AI can do alone (UK AISI)",
+          "explanation": "British estimate: the length of attacks that AI can do alone doubled within months",
+          "resources": [
+            "how-fast-is-autonomous-ai-cyber-capability-advancing"
+          ]
+        },
+        {
+          "id": "weak-spots-in-encryption-found-by-ai-2026",
+          "text": "Weak spots in encryption found by AI (2026)",
+          "explanation": "In December 2026 AI helped Anthropic and OpenAI to find a weak spot in elliptic curve cryptography"
+        },
+        {
+          "id": "how-well-hacking-tests-predict-real-attacks",
+          "text": "How well hacking tests predict real attacks",
+          "explanation": "Tests can overstate and understate what AI does for real attackers"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-helps-attackers-or-defenders-more",
+          "text": "Whether AI helps attackers or defenders more",
+          "explanation": "Attackers for now: one hole is enough and patches are slow; defenders in the end: software gets cleaned up faster than new holes are found"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "vibe-hacking",
+          "text": "Vibe hacking",
+          "explanation": "A coding agent carries out the crime, 2025"
+        },
+        {
+          "id": "cryptographic-disaster-scenario",
+          "text": "Cryptographic disaster scenario",
+          "explanation": "AI breaks the math behind secret codes"
+        },
+        {
+          "id": "monetization-bottleneck",
+          "text": "Monetization bottleneck",
+          "explanation": "Breaking in is easier than making money from it"
+        },
+        {
+          "id": "the-hackening",
+          "text": "The Hackening",
+          "explanation": "Zvi Mowshowitz: wave of break-ins of autumn 2026",
+          "resources": [
+            "ai-191-the-hackening-begins"
+          ]
+        },
+        {
+          "id": "year-2038-problem",
+          "text": "Year 2038 problem",
+          "explanation": "Computers counting seconds in a number that overflows in 2038"
+        },
+        {
+          "id": "cyber-pearl-harbor",
+          "text": "Cyber Pearl Harbor",
+          "explanation": "Old warning of one huge attack"
+        },
+        {
+          "id": "harvest-now-decrypt-later",
+          "text": "Harvest now, decrypt later",
+          "explanation": "Stealing coded data until the codes can be broken"
+        },
+        {
+          "id": "cyber-valley-of-death",
+          "text": "Cyber valley of death",
+          "explanation": "Years between strong AI attackers and proven-safe software"
+        },
+        {
+          "id": "attribution-problem",
+          "text": "Attribution problem",
+          "explanation": "Hard to prove who is behind a cyberattack"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: words of the trade",
+      "items": [
+        {
+          "id": "script-kiddie",
+          "text": "Script kiddie",
+          "explanation": "Attacker without skill who uses other people's tools"
+        },
+        {
+          "id": "patch-gap",
+          "text": "Patch gap",
+          "explanation": "Time between a fix and its installation everywhere"
+        },
+        {
+          "id": "mitre-att-ck",
+          "text": "MITRE ATT&CK",
+          "explanation": "Common catalog of attack methods"
+        },
+        {
+          "id": "living-off-the-land",
+          "text": "Living off the land",
+          "explanation": "Attackers only use tools already on the computer"
+        },
+        {
+          "id": "lateral-movement-and-privilege-escalation",
+          "text": "Lateral movement and privilege escalation",
+          "explanation": "From machine to machine, and to higher rights"
+        },
+        {
+          "id": "botnet",
+          "text": "Botnet",
+          "explanation": "Many hijacked machines under one command"
+        },
+        {
+          "id": "buffer-overflow-and-sql-injection",
+          "text": "Buffer overflow and SQL injection",
+          "explanation": "Two classic kinds of holes in software"
+        },
+        {
+          "id": "reverse-engineering",
+          "text": "Reverse engineering",
+          "explanation": "Finding out how a finished program works"
+        },
+        {
+          "id": "command-and-control-server",
+          "text": "Command and control server",
+          "explanation": "Steers hacked machines"
+        },
+        {
+          "id": "denial-of-service-ddos",
+          "text": "Denial of service (DDoS)",
+          "explanation": "Flooding a system with requests"
+        },
+        {
+          "id": "credential-stuffing",
+          "text": "Credential stuffing",
+          "explanation": "Trying stolen passwords on many other sites"
+        },
+        {
+          "id": "scada",
+          "text": "SCADA",
+          "explanation": "Computers that run power plants and water works"
+        },
+        {
+          "id": "gps-spoofing",
+          "text": "GPS spoofing",
+          "explanation": "False satellite signals send ships, planes and drones astray"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: known attacks and attackers",
+      "items": [
+        {
+          "id": "wormgpt-and-fraudgpt",
+          "text": "WormGPT and FraudGPT",
+          "explanation": "Chatbots sold for crime since 2023"
+        },
+        {
+          "id": "volt-typhoon",
+          "text": "Volt Typhoon",
+          "explanation": "Chinese state hacking of US infrastructure"
+        },
+        {
+          "id": "colonial-pipeline-attack",
+          "text": "Colonial Pipeline attack",
+          "explanation": "Blackmail of a US fuel pipeline, 2021"
+        },
+        {
+          "id": "log4shell-and-heartbleed",
+          "text": "Log4Shell and Heartbleed",
+          "explanation": "Holes in widely used free software"
+        },
+        {
+          "id": "the-shadow-brokers",
+          "text": "The Shadow Brokers",
+          "explanation": "Leaked secret hacking tools of the NSA, 2016-2017"
+        },
+        {
+          "id": "mirai",
+          "text": "Mirai",
+          "explanation": "Took over cameras to flood websites, 2016"
+        },
+        {
+          "id": "lazarus-group-fancy-bear-and-cozy-bear",
+          "text": "Lazarus Group, Fancy Bear and Cozy Bear",
+          "explanation": "State hackers of North Korea and Russia"
+        },
+        {
+          "id": "opm-and-equifax-data-breaches",
+          "text": "OPM and Equifax data breaches",
+          "explanation": "Files of millions of Americans, 2015 and 2017"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

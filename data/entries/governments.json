@@ -1,0 +1,164 @@
+{
+  "name": "Governments",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-risk-mitigation"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "sovereign-ai",
+          "text": "Sovereign AI",
+          "explanation": "States want their own models, data and chips"
+        },
+        {
+          "id": "ai-safety-institutions-ai-safety-institutes-aisis",
+          "text": "AI-safety institutions (AI safety institutes, AISIs)",
+          "explanation": "Government body that tests advanced models and does research"
+        }
+      ]
+    },
+    {
+      "list": "AI rules in other countries",
+      "items": [
+        {
+          "id": "uk-approach-to-ai-regulation",
+          "text": "UK approach to AI regulation",
+          "explanation": "Five principles applied by existing regulators; a bill for frontier models has been announced and delayed for years"
+        },
+        {
+          "id": "south-korea-s-ai-basic-act",
+          "text": "South Korea's AI Basic Act",
+          "explanation": "Second broad AI law after the EU, in force since January 2026"
+        },
+        {
+          "id": "japan-s-ai-promotion-act",
+          "text": "Japan's AI Promotion Act",
+          "explanation": "2025 law that supports AI with few duties"
+        },
+        {
+          "id": "brazil-s-ai-bill",
+          "text": "Brazil's AI bill",
+          "explanation": "Rights-based law passed by the Senate in December 2024"
+        },
+        {
+          "id": "singapore-s-model-ai-governance-framework",
+          "text": "Singapore's Model AI Governance Framework",
+          "explanation": "Voluntary guide, in 2026 extended to agents",
+          "resources": [
+            "model-ai-governance-framework"
+          ]
+        },
+        {
+          "id": "india-s-ai-governance-guidelines-2025",
+          "text": "India's AI Governance Guidelines (2025)",
+          "explanation": "November 2025 guidelines without a new law",
+          "resources": [
+            "india-ai-governance-guidelines"
+          ]
+        },
+        {
+          "id": "argentina-s-companies-without-people-2026",
+          "text": "Argentina's companies without people (2026)",
+          "explanation": "President Milei's plan to give AI agents legal personhood"
+        }
+      ]
+    },
+    {
+      "list": "About AI safety institutes",
+      "items": [
+        {
+          "id": "uk-ai-security-institute-uk-aisi",
+          "text": "UK AI Security Institute (UK AISI)",
+          "explanation": "The first and largest AI safety institute, founded in November 2023 and renamed in February 2025"
+        },
+        {
+          "id": "center-for-ai-standards-and-innovation-caisi-us",
+          "text": "Center for AI Standards and Innovation (CAISI, US)",
+          "explanation": "American testing body at NIST; renamed in 2026 to Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)"
+        },
+        {
+          "id": "aisi-deutschland-germany-2026",
+          "text": "AISI Deutschland (Germany, 2026)",
+          "explanation": "Germany's institute of August 2026, shared by two federal offices"
+        },
+        {
+          "id": "china-ai-safety-and-development-association-cnaisda",
+          "text": "China AI Safety and Development Association (CnAISDA)",
+          "explanation": "China's counterpart to the AI safety institutes, presented in February 2025"
+        },
+        {
+          "id": "international-network-for-advanced-ai-measurement-evaluation",
+          "text": "International Network for Advanced AI Measurement, Evaluation and Science",
+          "explanation": "Group of about ten national institutes, started in November 2024 as the International Network of AI Safety Institutes"
+        },
+        {
+          "id": "agreements-to-test-models-before-release",
+          "text": "Agreements to test models before release",
+          "explanation": "Today's tests are mostly voluntary; since June 2026 the White House gets early access to the strongest models"
+        },
+        {
+          "id": "independence-of-institutes",
+          "text": "Independence of institutes",
+          "explanation": "Whether safety institutes can judge AI freely, without pressure from companies or their own governments"
+        },
+        {
+          "id": "joint-tests-by-the-us-and-uk-institutes-claude-3-5-sonnet-o1",
+          "text": "Joint tests by the US and UK institutes (Claude 3.5 Sonnet, o1, 2024)",
+          "explanation": "In late 2024 both safety institutes tested Claude 3.5 Sonnet and OpenAI's o1 together"
+        },
+        {
+          "id": "japan-ai-safety-institute-j-aisi",
+          "text": "Japan AI Safety Institute (J-AISI)",
+          "explanation": "Japan's institute since February 2024, inside a government agency for computing"
+        },
+        {
+          "id": "singapore-ai-safety-institute",
+          "text": "Singapore AI Safety Institute",
+          "explanation": "Singapore's institute, housed at Nanyang Technological University"
+        },
+        {
+          "id": "canadian-ai-safety-institute-caisi",
+          "text": "Canadian AI Safety Institute (CAISI)",
+          "explanation": "Canada's institute since November 2024, with a research program at CIFAR; same short name as the American one"
+        },
+        {
+          "id": "shared-guidance-for-outside-testers-2026",
+          "text": "Shared guidance for outside testers (2026)",
+          "explanation": "First common guide of 2026 for third parties that test models",
+          "resources": [
+            "best-practice"
+          ]
+        },
+        {
+          "id": "early-access-for-the-uk-institute-cut-2026",
+          "text": "Early access for the UK institute cut (2026)",
+          "explanation": "From autumn 2026 the British testers get new American models only after the American tests"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "one-institute-per-country-vs-shared-ones",
+          "text": "One institute per country vs shared ones",
+          "explanation": "Each state needs people who understand the models, but most institutes are small and few can test new models early"
+        },
+        {
+          "id": "whether-every-country-needs-an-ai-of-its-own",
+          "text": "Whether every country needs an AI of its own",
+          "explanation": "Yes: whoever rents the switch can be switched off; no: doing everything alone costs years and money"
+        },
+        {
+          "id": "whether-governments-should-publish-their-test-results",
+          "text": "Whether governments should publish their test results",
+          "explanation": "Yes: users and scientists need them; no: results show enemies where the weak points are"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

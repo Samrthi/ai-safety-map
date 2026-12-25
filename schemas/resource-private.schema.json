@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resource-private.schema.json",
+  "title": "Resource: private part",
+  "description": "Same ID as the public resource.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "read_on"
+  ],
+  "properties": {
+    "read_on": {
+      "description": "The day you read, watched or listened to it, as YYYY-MM-DD.",
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

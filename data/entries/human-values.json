@@ -1,0 +1,197 @@
+{
+  "name": "Human values",
+  "also_known_as": [],
+  "falls_under": [
+    "ethics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "complexity-and-fragility-of-value",
+          "text": "Complexity and fragility of value",
+          "explanation": "Human values have no short description, and leaving out even one part could make the result almost worthless"
+        },
+        {
+          "id": "stated-and-revealed-preferences",
+          "text": "Stated and revealed preferences",
+          "explanation": "What people say they want, what their choices show, and what they would want if they thought clearly"
+        },
+        {
+          "id": "value-pluralism",
+          "text": "Value pluralism",
+          "explanation": "There are several basic values that cannot be reduced to one"
+        },
+        {
+          "id": "value-loading-problem",
+          "text": "Value loading problem",
+          "explanation": "Bostrom's name for the difficulty of getting human values into an AI at all"
+        },
+        {
+          "id": "arrow-s-impossibility-theorem",
+          "text": "Arrow's impossibility theorem",
+          "explanation": "No voting rule can turn the rankings of many people into one ranking without breaking some fair-looking demand"
+        },
+        {
+          "id": "condorcet-jury-theorem",
+          "text": "Condorcet jury theorem",
+          "explanation": "If each voter is right more often than not, a big group is almost surely right, but only if their errors are independent"
+        },
+        {
+          "id": "value-identification-problem",
+          "text": "Value identification problem",
+          "explanation": "How to show an AI which outcomes are good and which are not"
+        }
+      ]
+    },
+    {
+      "list": "Theories of wellbeing",
+      "items": [
+        {
+          "id": "preference-satisfaction-theory-of-wellbeing",
+          "text": "Preference-satisfaction theory of wellbeing",
+          "explanation": "Wellbeing means getting what you want"
+        },
+        {
+          "id": "hedonic-theory-of-wellbeing",
+          "text": "Hedonic theory of wellbeing",
+          "explanation": "Wellbeing means pleasure and the absence of pain"
+        },
+        {
+          "id": "objective-goods-theory-of-wellbeing",
+          "text": "Objective goods theory of wellbeing",
+          "explanation": "Wellbeing comes from objective goods such as knowledge, friendship and health, whatever one feels"
+        },
+        {
+          "id": "experience-machine",
+          "text": "Experience machine",
+          "explanation": "Robert Nozick's question whether you would plug into a machine that gives perfect happiness"
+        },
+        {
+          "id": "happiness-vs-wellbeing",
+          "text": "Happiness vs. wellbeing",
+          "explanation": "Happiness is a feeling; wellbeing is a wider idea of how well a life goes"
+        },
+        {
+          "id": "applying-theories-of-wellbeing-to-ai",
+          "text": "Applying theories of wellbeing to AI",
+          "explanation": "Functional wellbeing: behavior of a model that looks like feeling well or badly, without a claim about real feeling"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-an-ai-could-learn-human-values-value-learning",
+          "text": "How an AI could learn human values (value learning)",
+          "explanation": "Having an AI learn human values from data and behavior instead of being given a fixed list"
+        },
+        {
+          "id": "human-autonomy-as-a-value",
+          "text": "Human autonomy as a value",
+          "explanation": "People should keep the ability to make their own choices, also when AI could decide better"
+        },
+        {
+          "id": "changing-and-conflicting-preferences",
+          "text": "Changing and conflicting preferences",
+          "explanation": "People want different things, and AI itself changes what they want"
+        },
+        {
+          "id": "beyond-preferences-in-ai-alignment-zhi-xuan-et-al-2024",
+          "text": "Beyond Preferences in AI Alignment (Zhi-Xuan et al., 2024)",
+          "explanation": "2024 critique by Tan Zhi-Xuan and others of building alignment on preferences alone",
+          "resources": [
+            "beyond-preferences-in-ai-alignment"
+          ]
+        },
+        {
+          "id": "moral-machine",
+          "text": "Moral Machine",
+          "explanation": "MIT's online experiment on whom a self-driving car should save, with 40 million decisions",
+          "resources": [
+            "the-moral-machine-experiment"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Social welfare functions",
+      "items": [
+        {
+          "id": "utilitarian-social-welfare-functions",
+          "text": "Utilitarian social welfare functions",
+          "explanation": "Add up everyone's wellbeing; the best outcome has the highest sum"
+        },
+        {
+          "id": "prioritarian-social-welfare-functions",
+          "text": "Prioritarian social welfare functions",
+          "explanation": "Like adding up wellbeing but counting gains for the worst-off more"
+        },
+        {
+          "id": "maximin-principle-rawls",
+          "text": "Maximin principle (Rawls)",
+          "explanation": "Choose the option whose worst outcome is best; Rawls: inequality is fair only if it helps the worst off",
+          "resources": [
+            "a-theory-of-justice"
+          ]
+        },
+        {
+          "id": "isoelastic-social-welfare-functions",
+          "text": "Isoelastic social welfare functions",
+          "explanation": "A family of welfare formulas with one setting for how strongly to favor the worst-off"
+        },
+        {
+          "id": "cost-benefit-analysis",
+          "text": "Cost-benefit analysis",
+          "explanation": "Adding up gains and harms in money before making a rule; hard with tiny chances of huge harm"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-people-have-true-values-a-machine-could-find",
+          "text": "Whether people have true values a machine could find",
+          "explanation": "Yes: what we would want if we knew more; no: values arise in the moment and depend on the question"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "thurstonian-model",
+          "text": "Thurstonian model",
+          "explanation": "Works out how much somebody values things from pairwise choices"
+        },
+        {
+          "id": "boltzmann-rationality",
+          "text": "Boltzmann rationality",
+          "explanation": "People mostly, not always, choose what is best for them"
+        },
+        {
+          "id": "value-sensitive-design",
+          "text": "Value-sensitive design",
+          "explanation": "Building values in from the start"
+        },
+        {
+          "id": "hedonic-treadmill",
+          "text": "Hedonic treadmill",
+          "explanation": "People get used to better lives, no happier than before"
+        },
+        {
+          "id": "moral-foundations-theory",
+          "text": "Moral foundations theory",
+          "explanation": "Jonathan Haidt: roots of morality like care, fairness, loyalty",
+          "resources": [
+            "intuitive-ethics"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

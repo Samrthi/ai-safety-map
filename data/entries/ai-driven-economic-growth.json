@@ -1,0 +1,162 @@
+{
+  "name": "AI-driven economic growth",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "general-purpose-technology",
+          "text": "General-purpose technology",
+          "explanation": "Technology such as steam, electricity or perhaps AI that changes the whole economy"
+        }
+      ]
+    },
+    {
+      "list": "Terms from economics",
+      "items": [
+        {
+          "id": "gross-domestic-product-gdp",
+          "text": "Gross domestic product (GDP)",
+          "explanation": "Value of all goods and services sold in a year; much of what AI gives for free is missing in it"
+        },
+        {
+          "id": "total-factor-productivity-tfp",
+          "text": "Total factor productivity (TFP)",
+          "explanation": "Growth that more work and capital can't explain, the usual measure for the effect of new technology"
+        },
+        {
+          "id": "semi-endogenous-growth",
+          "text": "Semi-endogenous growth",
+          "explanation": "Theory that growth in the long run depends on the number of researchers, which AI could multiply"
+        },
+        {
+          "id": "elasticity-of-substitution",
+          "text": "Elasticity of substitution",
+          "explanation": "How easily machines can take the place of workers, the key number in models of AI and wages"
+        },
+        {
+          "id": "amdahl-s-law",
+          "text": "Amdahl's law",
+          "explanation": "The part that can't be sped up sets the limit for the whole; used against fast growth through AI"
+        },
+        {
+          "id": "o-ring-theory",
+          "text": "O-ring theory",
+          "explanation": "One weak link spoils the product, so tasks that humans still do stay valuable"
+        },
+        {
+          "id": "wright-s-law-learning-curve",
+          "text": "Wright's law (learning curve)",
+          "explanation": "Every doubling of what was ever built makes a product cheaper by a fixed share"
+        },
+        {
+          "id": "transaction-costs",
+          "text": "Transaction costs",
+          "explanation": "Effort of finding, agreeing and checking; agents could make it almost vanish"
+        },
+        {
+          "id": "malthusian-trap",
+          "text": "Malthusian trap",
+          "explanation": "Before industry every gain was eaten up by more people; could return with copied digital minds"
+        },
+        {
+          "id": "great-divergence",
+          "text": "Great Divergence",
+          "explanation": "Europe pulled away from the rest of the world with industry; question whether AI does this again"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "automation-of-cognitive-labor",
+          "text": "Automation of cognitive labor",
+          "explanation": "Machines taking over thinking work such as analysis, writing and research"
+        },
+        {
+          "id": "how-an-economy-after-agi-could-work-post-agi-political-econo",
+          "text": "How an economy after AGI could work (post-AGI political economy)",
+          "explanation": "A world in which machines do almost all work"
+        },
+        {
+          "id": "the-simple-macroeconomics-of-ai-acemoglu-2024",
+          "text": "The Simple Macroeconomics of AI (Acemoglu, 2024)",
+          "explanation": "Daron Acemoglu's 2024 paper that expects less than one percent extra productivity in ten years",
+          "resources": [
+            "the-simple-macroeconomics-of-ai"
+          ]
+        },
+        {
+          "id": "a-i-and-our-economic-future-jones-2026",
+          "text": "A.I. and Our Economic Future (Jones, 2026)",
+          "explanation": "Charles Jones's overview of 2026: huge gains, and danger worth a lot of money to prevent",
+          "resources": [
+            "ai-and-our-economic-future"
+          ]
+        },
+        {
+          "id": "economic-scenarios-for-transformative-ai-korinek-et-al-2026",
+          "text": "Economic Scenarios for Transformative AI (Korinek et al., 2026)",
+          "explanation": "Report of 2026 by Anton Korinek and others with a modest, a strong and an extreme path",
+          "resources": [
+            "economic-scenarios-for-transformative-ai"
+          ]
+        },
+        {
+          "id": "checking-as-the-next-bottleneck-some-simple-economics-of-agi",
+          "text": "Checking as the next bottleneck (Some Simple Economics of AGI, 2026)",
+          "explanation": "Paper of 2026: when work is cheap, people's time for checking becomes the limit",
+          "resources": [
+            "some-simple-economics-of-agi"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "hollow-economy",
+          "text": "Hollow economy",
+          "explanation": "High output, little real use"
+        },
+        {
+          "id": "measurability-gap",
+          "text": "Measurability gap",
+          "explanation": "Machines work faster than anybody can check"
+        },
+        {
+          "id": "cobb-douglas-production-function",
+          "text": "Cobb-Douglas production function",
+          "explanation": "Standard formula for how work and capital make output"
+        },
+        {
+          "id": "consumer-surplus",
+          "text": "Consumer surplus",
+          "explanation": "Gain for users beyond what they pay, not seen in GDP"
+        },
+        {
+          "id": "ai-is-the-new-electricity",
+          "text": "AI is the new electricity",
+          "explanation": "Popular comparison, also criticized as misleading"
+        },
+        {
+          "id": "capital-deepening",
+          "text": "Capital deepening",
+          "explanation": "More machines for each worker"
+        },
+        {
+          "id": "secular-stagnation",
+          "text": "Secular stagnation",
+          "explanation": "Long spell of weak demand and slow growth, Larry Summers"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

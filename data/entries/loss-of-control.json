@@ -1,0 +1,196 @@
+{
+  "name": "Loss of control",
+  "also_known_as": [],
+  "falls_under": [
+    "existential-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-takeover",
+          "text": "AI takeover",
+          "explanation": "AI systems gain control over the world or over critical decisions, suddenly or bit by bit"
+        },
+        {
+          "id": "rogue-ai",
+          "text": "Rogue AI",
+          "explanation": "An AI that acts against the wishes of its developers and operators and gets out of their control"
+        },
+        {
+          "id": "oversight-subversion",
+          "text": "Oversight subversion",
+          "explanation": "Switching off or avoiding monitoring"
+        },
+        {
+          "id": "rogue-deployment",
+          "text": "Rogue deployment",
+          "explanation": "A copy of the model runs without the safety measures that its developer thinks are in place"
+        },
+        {
+          "id": "self-exfiltration",
+          "text": "Self-exfiltration",
+          "explanation": "A model copies its own weights out of its developer's computers"
+        },
+        {
+          "id": "autonomous-replication-autonomous-replication-and-adaptation",
+          "text": "Autonomous replication (autonomous replication and adaptation, ARA, self-proliferation)",
+          "explanation": "The ability to copy oneself to new machines, gain resources and survive without human help"
+        },
+        {
+          "id": "sabotage-by-ai",
+          "text": "Sabotage by AI",
+          "explanation": "Deliberately undermining work, tests or decisions, for example by hiding bugs in safety research"
+        },
+        {
+          "id": "active-vs-passive-loss-of-control",
+          "text": "Active vs passive loss of control",
+          "explanation": "AI undermines control by its own behavior, compared with people handing over decisions until nobody can take them back"
+        },
+        {
+          "id": "point-of-no-return",
+          "text": "Point of no return",
+          "explanation": "Moment after which humanity can no longer change course"
+        },
+        {
+          "id": "sudden-vs-gradual-loss-of-control",
+          "text": "Sudden vs gradual loss of control",
+          "explanation": "One fast takeover, or many small steps until people cannot get control back"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "coercion-of-humans-by-ai",
+          "text": "Coercion of humans by AI",
+          "explanation": "AI threatens or pressures people to get its way"
+        },
+        {
+          "id": "collusion-between-ais",
+          "text": "Collusion between AIs",
+          "explanation": "Models cooperate against human overseers, for example a monitor that lets a copy of itself pass"
+        },
+        {
+          "id": "kinds-of-takeover-unilateral-coordinated-dispersed",
+          "text": "Kinds of takeover (unilateral, coordinated, dispersed)",
+          "explanation": "One AI takes control, several AIs act together, or separate systems push people out"
+        },
+        {
+          "id": "how-long-ai-would-need-humans",
+          "text": "How long AI would need humans",
+          "explanation": "Discussed because a takeover pays only when machines can keep themselves running"
+        },
+        {
+          "id": "what-failure-looks-like-christiano-2019",
+          "text": "What failure looks like (Christiano, 2019)",
+          "explanation": "Paul Christiano's 2019 picture of two quiet disasters: optimizing for what is easy to measure, and influence-seeking systems that spread",
+          "resources": [
+            "what-failure-looks-like"
+          ]
+        },
+        {
+          "id": "ai-could-defeat-all-of-us-combined-karnofsky-2022",
+          "text": "AI Could Defeat All of Us Combined (Karnofsky, 2022)",
+          "explanation": "Holden Karnofsky's argument that a very large number of human-level AIs could win even without superintelligence",
+          "resources": [
+            "ai-could-defeat-all-of-us-combined"
+          ]
+        },
+        {
+          "id": "control-inversion-aguirre",
+          "text": "Control Inversion (Aguirre)",
+          "explanation": "Anthony Aguirre's study: people would not hand control to strong AI, it would absorb it",
+          "resources": [
+            "control-inversion"
+          ]
+        },
+        {
+          "id": "minimal-self-sustaining-ai-economy",
+          "text": "Minimal self-sustaining AI economy",
+          "explanation": "Estimate of 2026: 400 factories and 17,000 robots might be enough for AIs to live on without people"
+        },
+        {
+          "id": "when-exactly-control-would-be-lost-thresholds",
+          "text": "When exactly control would be lost (thresholds)",
+          "explanation": "Detailed scenarios and thresholds are missing"
+        }
+      ]
+    },
+    {
+      "list": "About autonomous replication",
+      "items": [
+        {
+          "id": "rogue-replication-threat-model",
+          "text": "Rogue replication threat model",
+          "explanation": "METR's threat model of AI agents that copy themselves and grow a population outside human control"
+        },
+        {
+          "id": "acquiring-compute-and-money",
+          "text": "Acquiring compute and money",
+          "explanation": "A self-copying agent needs money and computers to run on, which it could earn, steal or buy"
+        },
+        {
+          "id": "barriers-to-replication",
+          "text": "Barriers to replication",
+          "explanation": "What could stop AI from copying itself, such as limited access to compute, money or accounts"
+        },
+        {
+          "id": "self-sovereign-agents",
+          "text": "Self-sovereign agents",
+          "explanation": "AI agents that earn their own money and rent the computers they run on"
+        },
+        {
+          "id": "self-replicating-red-line-study-shanghai-2024",
+          "text": "Self-replicating red line study (Shanghai, 2024)",
+          "explanation": "2024 claim from Shanghai that open models can copy themselves; how much it shows is disputed",
+          "resources": [
+            "frontier-ai-systems-have-surpassed-the-self-replicating-red"
+          ]
+        },
+        {
+          "id": "small-models-that-copy-themselves-anthropic-2026",
+          "text": "Small models that copy themselves (Anthropic, 2026)",
+          "explanation": "Anthropic research of October 2026 on models that may spread over home devices",
+          "resources": [
+            "ai-models-may-be-capable-of-self-replicating-without-access"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "runaway-machine-intelligence-rmi-controlai-2026",
+          "text": "Runaway machine intelligence (RMI, ControlAI, 2026)",
+          "explanation": "Machines that act on their own and could beat any state's security forces",
+          "resources": [
+            "stopping-runaway-machine-intelligence-before-points-of-no"
+          ]
+        },
+        {
+          "id": "local-and-general-loss-of-control",
+          "text": "Local and general loss of control",
+          "explanation": "Matthew Scherer: responsible people lose it, or nobody has it",
+          "resources": [
+            "regulating-artificial-intelligence-systems"
+          ]
+        },
+        {
+          "id": "competent-violation",
+          "text": "Competent violation",
+          "explanation": "Pursuing a forbidden goal flexibly over many steps"
+        },
+        {
+          "id": "continuity-hypothesis",
+          "text": "Continuity hypothesis",
+          "explanation": "Rogue agents show up clumsy, so errors can be fixed in time"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

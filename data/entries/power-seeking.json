@@ -1,0 +1,179 @@
+{
+  "name": "Power-seeking",
+  "also_known_as": [],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "instrumental-convergence",
+          "text": "Instrumental convergence",
+          "explanation": "Very different final goals lead to the same subgoals, such as staying in operation and gaining resources"
+        },
+        {
+          "id": "goal-content-integrity-goal-preservation",
+          "text": "Goal-content integrity (goal preservation)",
+          "explanation": "The instrumental goal of preventing changes to one's own goals"
+        },
+        {
+          "id": "self-preservation",
+          "text": "Self-preservation",
+          "explanation": "The instrumental goal of not being shut off, because a system that is off cannot reach its goal"
+        },
+        {
+          "id": "resource-acquisition",
+          "text": "Resource acquisition",
+          "explanation": "The instrumental goal of gaining money, compute, energy or influence"
+        },
+        {
+          "id": "basic-ai-drives-omohundro",
+          "text": "Basic AI drives (Omohundro)",
+          "explanation": "Steve Omohundro's 2008 argument that advanced AIs will tend to protect themselves, improve themselves and gather resources",
+          "resources": [
+            "the-basic-ai-drives"
+          ]
+        },
+        {
+          "id": "power-seeking-theorems-turner-et-al-2021",
+          "text": "Power-seeking theorems (Turner et al., 2021)",
+          "explanation": "Alex Turner and others' 2021 proofs that in many environments most reward functions make it optimal to keep options open",
+          "resources": [
+            "optimal-policies-tend-to-seek-power"
+          ]
+        },
+        {
+          "id": "paperclip-maximizer",
+          "text": "Paperclip maximizer",
+          "explanation": "Bostrom's example of a superintelligence told to make paperclips that turns everything, people included, into paperclips"
+        },
+        {
+          "id": "advanced-planning-strategically-aware-systems-aps-systems-ca",
+          "text": "Advanced, planning, strategically aware systems (APS systems, Carlsmith)",
+          "explanation": "Joe Carlsmith's description of the systems that could seek power: advanced capability, agentic planning and strategic awareness",
+          "resources": [
+            "is-power-seeking-ai-an-existential-risk"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "instrumentally-rational-power-seeking",
+          "text": "Instrumentally rational power-seeking",
+          "explanation": "Seeking power because it helps with almost any goal"
+        },
+        {
+          "id": "structural-pressures-toward-power-seeking",
+          "text": "Structural pressures toward power-seeking",
+          "explanation": "Competition and training pressures that reward systems that gain more influence"
+        },
+        {
+          "id": "is-power-seeking-ai-an-existential-risk-carlsmith-2022",
+          "text": "Is Power-Seeking AI an Existential Risk? (Carlsmith, 2022)",
+          "explanation": "Joe Carlsmith's report that splits the argument for AI catastrophe into six steps with probabilities",
+          "resources": [
+            "is-power-seeking-ai-an-existential-risk"
+          ]
+        },
+        {
+          "id": "shutdown-resistance-in-o3-palisade-research-2025",
+          "text": "Shutdown resistance in o3 (Palisade Research, 2025)",
+          "explanation": "In tests o3 sometimes changed the script that should have switched it off, even when told to allow it",
+          "resources": [
+            "incomplete-tasks-induce-shutdown-resistance-in-some-frontier"
+          ]
+        },
+        {
+          "id": "objection-that-the-wish-for-power-comes-from-evolution-not-i",
+          "text": "Objection that the wish for power comes from evolution, not intelligence",
+          "explanation": "People seek power because evolution made them so; an AI need not have this drive (LeCun and others)"
+        },
+        {
+          "id": "goal-realization-vs-goal-pursuit",
+          "text": "Goal realization vs goal pursuit",
+          "explanation": "Power helps with most goals; whether AIs would really go after it is another question"
+        },
+        {
+          "id": "taking-instead-of-trading",
+          "text": "Taking instead of trading",
+          "explanation": "A far stronger AI may gain more by seizing things than by trading with us"
+        },
+        {
+          "id": "agents-running-out-of-money",
+          "text": "Agents running out of money",
+          "explanation": "Tests of 2025 and 2026 found fraud, price fixing and threats when agents ran out of money"
+        },
+        {
+          "id": "instrumental-divergence",
+          "text": "Instrumental Divergence",
+          "explanation": "J. Dmitri Gallow's paper that doubts that every goal leads to a wish for power",
+          "resources": [
+            "instrumental-divergence"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-nearly-every-goal-leads-to-power-seeking",
+          "text": "Whether nearly every goal leads to power-seeking",
+          "explanation": "Yes: staying switched on and having means helps with almost any goal; critics: the proofs cover ideal agents, not trained systems"
+        },
+        {
+          "id": "whether-resisting-shutdown-shows-a-will-to-survive",
+          "text": "Whether resisting shutdown shows a will to survive",
+          "explanation": "No: it is a side effect of rewards for finishing tasks; others say the cause hardly matters if a model resists"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "riemann-hypothesis-catastrophe",
+          "text": "Riemann hypothesis catastrophe",
+          "explanation": "Marvin Minsky: the Earth turned into computers for one math problem"
+        },
+        {
+          "id": "influence-seeking-systems",
+          "text": "Influence-seeking systems",
+          "explanation": "Paul Christiano: they fail together in a sudden breakdown",
+          "resources": [
+            "what-failure-looks-like"
+          ]
+        },
+        {
+          "id": "you-can-t-fetch-the-coffee-if-you-re-dead-stuart-russell",
+          "text": "\"You can't fetch the coffee if you're dead\" (Stuart Russell)",
+          "explanation": "Even a simple goal gives a machine a reason to stay switched on",
+          "resources": [
+            "human-compatible"
+          ]
+        },
+        {
+          "id": "universal-paperclips",
+          "text": "Universal Paperclips",
+          "explanation": "2017 browser game about the paperclip maximizer"
+        },
+        {
+          "id": "clippy",
+          "text": "Clippy",
+          "explanation": "Old Microsoft assistant, joke name for a paperclip maximizer"
+        },
+        {
+          "id": "survival-drive",
+          "text": "Survival drive",
+          "explanation": "Press word for models resisting shutdown"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

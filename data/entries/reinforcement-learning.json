@@ -1,0 +1,232 @@
+{
+  "name": "Reinforcement learning",
+  "also_known_as": [
+    "RL"
+  ],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "policy",
+          "text": "Policy",
+          "explanation": "The rule by which an agent picks its actions; not to be confused with public policy"
+        },
+        {
+          "id": "value-function",
+          "text": "Value function",
+          "explanation": "The expected future reward from a situation"
+        },
+        {
+          "id": "q-learning",
+          "text": "Q-learning",
+          "explanation": "Method that learns how good each action is, famous for playing Atari games in 2013"
+        },
+        {
+          "id": "environment",
+          "text": "Environment",
+          "explanation": "The world or simulated task in which an agent acts and gets rewards; building them has become an industry of its own"
+        },
+        {
+          "id": "episode",
+          "text": "Episode",
+          "explanation": "One full run of an agent in an environment, from start to end"
+        },
+        {
+          "id": "self-play",
+          "text": "Self-play",
+          "explanation": "An agent improves by playing against copies of itself, as AlphaZero did"
+        },
+        {
+          "id": "model-based-vs-model-free-rl",
+          "text": "Model-based vs model-free RL",
+          "explanation": "Learning with or without an internal model of the world"
+        },
+        {
+          "id": "markov-decision-process-mdp",
+          "text": "Markov decision process (MDP)",
+          "explanation": "Standard math description of an agent choosing actions step by step in a world with chance and rewards"
+        },
+        {
+          "id": "exploration-vs-exploitation",
+          "text": "Exploration vs exploitation",
+          "explanation": "Trying something new compared with using what already works"
+        },
+        {
+          "id": "policy-gradient-methods-reinforce-ppo-grpo",
+          "text": "Policy gradient methods (REINFORCE, PPO, GRPO)",
+          "explanation": "Family of methods that directly push up the chance of actions that led to reward; PPO and GRPO are used on language models"
+        },
+        {
+          "id": "bellman-equation",
+          "text": "Bellman equation",
+          "explanation": "Says that the value of a state is the reward now plus the value of what follows"
+        },
+        {
+          "id": "safe-exploration",
+          "text": "Safe exploration",
+          "explanation": "Letting a learning agent try new actions without doing something irreversible"
+        },
+        {
+          "id": "multi-agent-reinforcement-learning-marl",
+          "text": "Multi-agent reinforcement learning (MARL)",
+          "explanation": "Several learning agents in one environment"
+        },
+        {
+          "id": "advantage-function-and-baseline",
+          "text": "Advantage function and baseline",
+          "explanation": "How much better an action is than what the agent usually does in that situation"
+        },
+        {
+          "id": "safe-reinforcement-learning-constrained-rl",
+          "text": "Safe reinforcement learning (constrained RL)",
+          "explanation": "Learning with hard limits on unsafe actions"
+        }
+      ]
+    },
+    {
+      "list": "Rewards",
+      "items": [
+        {
+          "id": "reward-function",
+          "text": "Reward function",
+          "explanation": "The number that tells a learning agent how well it is doing"
+        },
+        {
+          "id": "reward-shaping",
+          "text": "Reward shaping",
+          "explanation": "Adding small extra rewards to guide learning, which can go wrong"
+        },
+        {
+          "id": "sparse-rewards",
+          "text": "Sparse rewards",
+          "explanation": "Rewards that come so rarely that a learner may never find any"
+        },
+        {
+          "id": "reward-hypothesis",
+          "text": "Reward hypothesis",
+          "explanation": "Claim that every goal can be written as maximizing one number over time"
+        },
+        {
+          "id": "how-the-reward-gets-specified-reward-specification",
+          "text": "How the reward gets specified (reward specification)",
+          "explanation": "Writing down as a reward what one really wants; gaps in it get exploited"
+        },
+        {
+          "id": "reward-prediction-error-dopamine",
+          "text": "Reward prediction error (dopamine)",
+          "explanation": "Signal in the brain for \"better or worse than expected\"; link between brains and reinforcement learning"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "little-information-per-attempt",
+          "text": "Little information per attempt",
+          "explanation": "Argument that a long try at a task teaches a model about one bit, far less than reading a text"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-training-by-rewards-can-be-made-harmless",
+          "text": "Whether training by rewards can be made harmless",
+          "explanation": "Yes, if tasks reward real help for others; critics say rewards pick whatever wins, including tricks that nobody sees"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "discount-factor",
+          "text": "Discount factor",
+          "explanation": "How much less an agent cares about later rewards"
+        },
+        {
+          "id": "credit-assignment-problem",
+          "text": "Credit assignment problem",
+          "explanation": "Which of many actions earned the reward"
+        },
+        {
+          "id": "monte-carlo-tree-search-mcts",
+          "text": "Monte Carlo tree search (MCTS)",
+          "explanation": "Trying many move sequences, used in AlphaGo"
+        },
+        {
+          "id": "multi-armed-bandit",
+          "text": "Multi-armed bandit",
+          "explanation": "Simplest choice problem with unknown payoffs"
+        },
+        {
+          "id": "sim-to-real-gap",
+          "text": "Sim-to-real gap",
+          "explanation": "Skills learned in simulation fail in the real world"
+        },
+        {
+          "id": "actor-critic-method",
+          "text": "Actor-critic method",
+          "explanation": "One part acts, another judges"
+        },
+        {
+          "id": "offline-reinforcement-learning",
+          "text": "Offline reinforcement learning",
+          "explanation": "Learning only from recorded data"
+        },
+        {
+          "id": "hierarchical-reinforcement-learning",
+          "text": "Hierarchical reinforcement learning",
+          "explanation": "Large goals split into smaller ones"
+        },
+        {
+          "id": "on-policy-vs-off-policy-learning",
+          "text": "On-policy vs off-policy learning",
+          "explanation": "From own actions only, or also from others'"
+        },
+        {
+          "id": "temporal-difference-learning",
+          "text": "Temporal difference learning",
+          "explanation": "Learning from the gap between two predictions in a row"
+        },
+        {
+          "id": "intrinsic-motivation",
+          "text": "Intrinsic motivation",
+          "explanation": "Curiosity: reward for finding new things"
+        },
+        {
+          "id": "shielding",
+          "text": "Shielding",
+          "explanation": "A checked program blocks a learning agent's forbidden steps"
+        },
+        {
+          "id": "thompson-sampling",
+          "text": "Thompson sampling",
+          "explanation": "Pick each option as often as it is likely the best"
+        },
+        {
+          "id": "action-space",
+          "text": "Action space",
+          "explanation": "All things an agent can do, including tools and permissions"
+        },
+        {
+          "id": "gpt-3-moment-for-rl",
+          "text": "GPT-3 moment for RL",
+          "explanation": "Hope that reward training suddenly carries over to all tasks"
+        },
+        {
+          "id": "upper-confidence-bound-ucb",
+          "text": "Upper confidence bound (UCB)",
+          "explanation": "Prefer what could still turn out well"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

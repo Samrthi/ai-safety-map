@@ -1,0 +1,101 @@
+{
+  "name": "Transparency",
+  "also_known_as": [],
+  "falls_under": [
+    "accountability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "system-cards",
+          "text": "System cards",
+          "explanation": "Longer safety report that a company publishes with a new model"
+        },
+        {
+          "id": "model-cards",
+          "text": "Model cards",
+          "explanation": "Short document on what a model is for, how it was tested and where it fails; proposed in 2018"
+        },
+        {
+          "id": "datasheets-for-datasets",
+          "text": "Datasheets for datasets",
+          "explanation": "Proposal for a standard document that describes where a dataset comes from",
+          "resources": [
+            "datasheets-for-datasets"
+          ]
+        },
+        {
+          "id": "trade-secrets",
+          "text": "Trade secrets",
+          "explanation": "Protected business knowledge, often the reason why companies black out safety reports"
+        },
+        {
+          "id": "transparency-reports",
+          "text": "Transparency reports",
+          "explanation": "Regular public report on models, tests and misuse"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "evaluation-reporting",
+          "text": "Evaluation reporting",
+          "explanation": "Fixed forms, so that test reports can be compared; how strict they should be is open"
+        },
+        {
+          "id": "transparency-of-ai-developers",
+          "text": "Transparency of AI developers",
+          "explanation": "Little is public on how the best models are built and used inside"
+        },
+        {
+          "id": "foundation-model-transparency-index",
+          "text": "Foundation Model Transparency Index",
+          "explanation": "Stanford's yearly score of how open companies are about their models",
+          "resources": [
+            "foundation-model-transparency-index"
+          ]
+        },
+        {
+          "id": "unpublished-model-sizes",
+          "text": "Unpublished model sizes",
+          "explanation": "Leading companies no longer say how big their models are"
+        },
+        {
+          "id": "transparency-vs-explainability",
+          "text": "Transparency vs explainability",
+          "explanation": "Showing how a system was built, and explaining one of its decisions"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "freedom-of-information-request-foia",
+          "text": "Freedom of information request (FOIA)",
+          "explanation": "Right to see papers of public offices"
+        },
+        {
+          "id": "warrant-canary",
+          "text": "Warrant canary",
+          "explanation": "Its silence tells that a secret order came"
+        },
+        {
+          "id": "data-nutrition-label",
+          "text": "Data nutrition label",
+          "explanation": "Short overview of a data set, like on food"
+        },
+        {
+          "id": "transparency-paradox",
+          "text": "Transparency paradox",
+          "explanation": "More openness can help attackers or give false control"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

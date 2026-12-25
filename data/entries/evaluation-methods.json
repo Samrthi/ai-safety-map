@@ -1,0 +1,331 @@
+{
+  "name": "Evaluation methods",
+  "also_known_as": [],
+  "falls_under": [
+    "evaluations"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "llm-as-a-judge",
+          "text": "LLM as a judge",
+          "explanation": "Letting a model score answers, cheap but biased"
+        },
+        {
+          "id": "black-box-gray-box-and-white-box-evaluation",
+          "text": "Black-box, gray-box and white-box evaluation",
+          "explanation": "Methods that look inside the model, and those that only use inputs and outputs"
+        },
+        {
+          "id": "affordances-minimal-typical-maximal",
+          "text": "Affordances (minimal, typical, maximal)",
+          "explanation": "The tools, access and chances a model has in a test, which should match or exceed real use"
+        },
+        {
+          "id": "transcript-analysis",
+          "text": "Transcript analysis",
+          "explanation": "Reading what an agent did step by step, because the final score hides tricks and errors"
+        },
+        {
+          "id": "evaluation-harness",
+          "text": "Evaluation harness",
+          "explanation": "Software that runs tests on models in the same way each time"
+        },
+        {
+          "id": "simulated-users",
+          "text": "Simulated users",
+          "explanation": "A model plays the user in tests of assistants"
+        },
+        {
+          "id": "item-response-theory-irt",
+          "text": "Item response theory (IRT)",
+          "explanation": "Method from psychology that puts test questions and test takers on one scale"
+        },
+        {
+          "id": "evaluation-containment",
+          "text": "Evaluation containment",
+          "explanation": "Making sure that a dangerous test cannot get out"
+        },
+        {
+          "id": "evaluation-driven-development",
+          "text": "Evaluation-driven development",
+          "explanation": "Write the tests first, then build the product; common among people who build with language models"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of tests",
+      "items": [
+        {
+          "id": "uplift-studies",
+          "text": "Uplift studies",
+          "explanation": "Experiment that compares people with and without AI help on a dangerous or useful task"
+        },
+        {
+          "id": "honeypot",
+          "text": "Honeypot",
+          "explanation": "A tempting fake opportunity to misbehave, used to see whether an AI takes it"
+        },
+        {
+          "id": "model-written-evaluations-mwe",
+          "text": "Model-written evaluations (MWE)",
+          "explanation": "Tests whose questions another model wrote"
+        },
+        {
+          "id": "safeguard-evaluations",
+          "text": "Safeguard evaluations",
+          "explanation": "Test of how hard it is to get around a model's protections"
+        },
+        {
+          "id": "agentic-evaluation",
+          "text": "Agentic evaluation",
+          "explanation": "Test in which a model acts with tools in an environment"
+        },
+        {
+          "id": "naturalistic-evaluation",
+          "text": "Naturalistic evaluation",
+          "explanation": "Watching real people do real work with and without AI"
+        },
+        {
+          "id": "production-evaluations",
+          "text": "Production evaluations",
+          "explanation": "Tests made from real use, so that models don't notice them as tests"
+        },
+        {
+          "id": "deployment-simulation-openai-2026",
+          "text": "Deployment simulation (OpenAI, 2026)",
+          "explanation": "OpenAI's 2026 method of testing a new model on the beginnings of real past conversations before release",
+          "resources": [
+            "predicting-llm-safety-before-release-by-simulating"
+          ]
+        },
+        {
+          "id": "pre-and-post-mitigation-testing",
+          "text": "Pre- and post-mitigation testing",
+          "explanation": "Measuring a model with and without its safeguards, as OpenAI's framework asks"
+        },
+        {
+          "id": "directed-vs-exploratory-evaluation",
+          "text": "Directed vs exploratory evaluation",
+          "explanation": "Measure one thing on purpose, or look around for surprises"
+        },
+        {
+          "id": "vibe-check",
+          "text": "Vibe check",
+          "explanation": "Judging a model by feeling, after trying it out, instead of measuring"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "metr-s-modular-agent-framework",
+          "text": "METR's modular agent framework",
+          "explanation": "Open software for building test agents from exchangeable parts"
+        },
+        {
+          "id": "inspect",
+          "text": "Inspect",
+          "explanation": "UK AISI's open framework for running evaluations"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-much-access-evaluators-get",
+          "text": "How much access evaluators get",
+          "explanation": "How much outside testers may see, from chat only to weights and internal documents"
+        },
+        {
+          "id": "how-evaluations-are-scored",
+          "text": "How evaluations are scored",
+          "explanation": "By automatic checks, by people or by another AI as judge"
+        },
+        {
+          "id": "long-term-interaction-studies",
+          "text": "Long-term interaction studies",
+          "explanation": "Studies that follow how people and AI interact over weeks or months"
+        },
+        {
+          "id": "biases-of-ai-judges-first-answer-long-answers-their-own-answ",
+          "text": "Biases of AI judges (first answer, long answers, their own answers)",
+          "explanation": "Judges prefer long answers, their own style and the first option"
+        },
+        {
+          "id": "shared-errors-in-panels-of-ai-judges",
+          "text": "Shared errors in panels of AI judges",
+          "explanation": "Many AI judges make the same mistakes, so nine of them count like about two"
+        },
+        {
+          "id": "testing-a-system-vs-testing-a-model",
+          "text": "Testing a system vs testing a model",
+          "explanation": "A model alone behaves differently from a system with tools, filters and users around it"
+        },
+        {
+          "id": "nist-ai-800-2-2026",
+          "text": "NIST AI 800-2 (2026)",
+          "explanation": "American draft guide of January 2026 on how to run and report automatic tests of language models",
+          "resources": [
+            "practices-for-automated-benchmark-evaluations-of-language"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "pushing-into-the-tail",
+          "text": "Pushing into the tail",
+          "explanation": "Provoking rare severe misbehavior instead of counting average cases"
+        },
+        {
+          "id": "narrated-single-run",
+          "text": "Narrated single run",
+          "explanation": "One impressive try told by the maker, proves little"
+        },
+        {
+          "id": "system-level-evaluation",
+          "text": "System-level evaluation",
+          "explanation": "Testing a system with all its tools, not the bare model"
+        },
+        {
+          "id": "predictive-evaluation",
+          "text": "Predictive evaluation",
+          "explanation": "Tests that forecast the next model's abilities"
+        },
+        {
+          "id": "tiered-evaluation",
+          "text": "Tiered evaluation",
+          "explanation": "Cheap tests for all models, expensive ones when a warning sign appears"
+        },
+        {
+          "id": "canary-evaluation",
+          "text": "Canary evaluation",
+          "explanation": "Test against weaker copies of real safeguards to warn early"
+        },
+        {
+          "id": "open-world-evaluation",
+          "text": "Open-world evaluation",
+          "explanation": "Testing agents in real, open surroundings, not a closed task set"
+        },
+        {
+          "id": "shadow-evaluation",
+          "text": "Shadow evaluation",
+          "explanation": "An agent works on a not-yet-public question so it can't know the answer"
+        },
+        {
+          "id": "grey-box-access",
+          "text": "Grey-box access",
+          "explanation": "Tester gets more than users but not everything"
+        },
+        {
+          "id": "adaptive-testing",
+          "text": "Adaptive testing",
+          "explanation": "The next question depends on the last answer"
+        },
+        {
+          "id": "pre-registered-evaluations",
+          "text": "Pre-registered evaluations",
+          "explanation": "Publish the test list before the model exists"
+        },
+        {
+          "id": "progressive-testing-stages",
+          "text": "Progressive testing stages",
+          "explanation": "Simulation, sandbox, pilot, full use"
+        },
+        {
+          "id": "decision-relevance",
+          "text": "Decision-relevance",
+          "explanation": "First ask which decision a test should help with"
+        },
+        {
+          "id": "logit-path-extrapolation",
+          "text": "Logit path extrapolation",
+          "explanation": "Estimate very rare bad behavior with far fewer trials"
+        },
+        {
+          "id": "no-box-evaluations",
+          "text": "No-box evaluations",
+          "explanation": "Guesses about a model from size and data only"
+        },
+        {
+          "id": "wizard-of-oz-experiment",
+          "text": "Wizard of Oz experiment",
+          "explanation": "Hidden person secretly plays the machine"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: scoring",
+      "items": [
+        {
+          "id": "confusion-matrix",
+          "text": "Confusion matrix",
+          "explanation": "Table of right and wrong guesses per class"
+        },
+        {
+          "id": "f1-score",
+          "text": "F1 score",
+          "explanation": "One number that joins precision and recall"
+        },
+        {
+          "id": "inter-annotator-agreement",
+          "text": "Inter-annotator agreement",
+          "explanation": "Cohen's kappa, how often raters agree"
+        },
+        {
+          "id": "golden-dataset",
+          "text": "Golden dataset",
+          "explanation": "Small set of carefully human-checked examples used to test a model"
+        },
+        {
+          "id": "groundedness",
+          "text": "Groundedness",
+          "explanation": "How far an answer rests on given sources, not invented facts"
+        },
+        {
+          "id": "benign-utility",
+          "text": "Benign utility",
+          "explanation": "How well a protected model still does normal work"
+        },
+        {
+          "id": "mece",
+          "text": "MECE",
+          "explanation": "Mutually exclusive, collectively exhaustive categories"
+        },
+        {
+          "id": "grader-dazzling",
+          "text": "Grader dazzling",
+          "explanation": "Impressing a weaker judge so it overlooks flaws"
+        },
+        {
+          "id": "reference-free-evaluation",
+          "text": "Reference-free evaluation",
+          "explanation": "Judging an answer without a sample solution"
+        },
+        {
+          "id": "lm-evaluation-harness",
+          "text": "lm-evaluation-harness",
+          "explanation": "EleutherAI: widely used open tool for running benchmarks"
+        },
+        {
+          "id": "evaluation-cards",
+          "text": "Evaluation Cards",
+          "explanation": "One sheet for test, model and results"
+        },
+        {
+          "id": "benchmarkcards",
+          "text": "BenchmarkCards",
+          "explanation": "Fact sheets saying what a test measures and how"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

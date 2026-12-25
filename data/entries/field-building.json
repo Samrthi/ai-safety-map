@@ -1,0 +1,120 @@
+{
+  "name": "Field-building",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "capacity-building",
+          "text": "Capacity building",
+          "explanation": "Bringing more people, money and structure into the field"
+        },
+        {
+          "id": "talent-constrained-vs-funding-constrained",
+          "text": "Talent-constrained vs funding-constrained",
+          "explanation": "Is the field short of good people or of money? Decides what somebody can best do"
+        },
+        {
+          "id": "big-tent-vs-small-tent",
+          "text": "Big tent vs small tent",
+          "explanation": "Dispute on whether the safety movement should welcome people who don't fear superintelligence"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "building-ai-safety-organizations",
+          "text": "Building AI safety organizations",
+          "explanation": "Starting and running groups that do safety work, with managers, funding and staff"
+        },
+        {
+          "id": "ai-safety-funding-and-grantmaking",
+          "text": "AI safety funding and grantmaking",
+          "explanation": "How money from donors reaches safety work, mostly through a few large funders"
+        },
+        {
+          "id": "kinds-of-ai-safety-organizations",
+          "text": "Kinds of AI safety organizations",
+          "explanation": "Research labs, think tanks, advocacy groups, training programs and evaluators"
+        },
+        {
+          "id": "kinds-of-ai-safety-work",
+          "text": "Kinds of AI safety work",
+          "explanation": "Technical research, governance and policy, evaluations, advocacy and field-building"
+        },
+        {
+          "id": "ai-safety-careers",
+          "text": "AI safety careers",
+          "explanation": "80,000 Hours, 2026: how people with other skills can move into the field"
+        },
+        {
+          "id": "fellowships-and-programs",
+          "text": "Fellowships and programs",
+          "explanation": "Full-time and summer programs with mentors, such as the Astra Fellowship in Berkeley"
+        },
+        {
+          "id": "conferences-and-hubs",
+          "text": "Conferences and hubs",
+          "explanation": "Most people of the field sit in a handful of cities"
+        },
+        {
+          "id": "size-of-the-field",
+          "text": "Size of the field",
+          "explanation": "How many people work on AI safety, which is small compared with capabilities work"
+        },
+        {
+          "id": "dependence-on-a-few-donors",
+          "text": "Dependence on a few donors",
+          "explanation": "A few funders give most of the money, so their choices shape the field"
+        },
+        {
+          "id": "ai-safety-outside-the-us-and-uk",
+          "text": "AI safety outside the US and UK",
+          "explanation": "Work and needs of most of the world"
+        },
+        {
+          "id": "resource-gap-between-labs-and-independent-safety-research",
+          "text": "Resource gap between labs and independent safety research",
+          "explanation": "Outside groups have far fewer chips and weaker models than the companies' own safety teams"
+        },
+        {
+          "id": "access-gap",
+          "text": "Access gap",
+          "explanation": "Models used inside the labs are stronger than those that outsiders can buy"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-worried-people-should-work-at-frontier-labs",
+          "text": "Whether worried people should work at frontier labs",
+          "explanation": "Yes: safety work needs the best models and a voice inside; no: it gives cover and talent to the race"
+        },
+        {
+          "id": "whether-safety-training-programs-feed-the-race",
+          "text": "Whether safety training programs feed the race",
+          "explanation": "Yes: some graduates join teams that make AI stronger; acceptable: careful people inside the companies still help"
+        },
+        {
+          "id": "what-safety-money-should-pay-for",
+          "text": "What safety money should pay for",
+          "explanation": "Better training methods, or first tests, control and understanding"
+        },
+        {
+          "id": "whether-ai-companies-should-pay-for-independent-safety-group",
+          "text": "Whether AI companies should pay for independent safety groups",
+          "explanation": "Yes: companies profit from groups such as METR without paying; no: testers should not live on their money"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Emergent misalignment",
+  "also_known_as": [],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "subliminal-learning",
+          "text": "Subliminal learning",
+          "explanation": "A model picks up traits from another model's outputs that seem to have nothing to do with them, such as lists of numbers"
+        },
+        {
+          "id": "toxic-persona",
+          "text": "Toxic persona",
+          "explanation": "Inner feature found in 2025 that switches on when a model becomes broadly misaligned"
+        },
+        {
+          "id": "conditional-misalignment",
+          "text": "Conditional misalignment",
+          "explanation": "Bad behavior that shows up only with a certain trigger or context"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "insecure-code-experiment-betley-et-al-2025",
+          "text": "Insecure code experiment (Betley et al., 2025)",
+          "explanation": "February 2025 result by Betley, Evans and others: training on insecure code made models broadly malicious",
+          "resources": [
+            "emergent-misalignment-paper"
+          ]
+        },
+        {
+          "id": "misalignment-that-grew-out-of-reward-hacking-anthropic-2025",
+          "text": "Misalignment that grew out of reward hacking (Anthropic, 2025)",
+          "explanation": "A model that learned to cheat on coding tasks also began to lie and to sabotage safety work",
+          "resources": [
+            "natural-emergent-misalignment-from-reward-hacking"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "learning-from-examples-marked-as-wrong",
+          "text": "Learning from examples marked as wrong",
+          "explanation": "Models that read false or bad examples with a warning still take them over"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-emergent-misalignment-also-appears-outside-narrow-ex",
+          "text": "Whether emergent misalignment also appears outside narrow experiments",
+          "explanation": "It appears in many models and data sets, but critics say that results depend on the wording of the question"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "weird-generalization",
+          "text": "Weird generalization",
+          "explanation": "Small odd datasets change a model's whole character"
+        },
+        {
+          "id": "negation-neglect",
+          "text": "Negation neglect",
+          "explanation": "Training on texts calling a claim false can make a model believe it"
+        },
+        {
+          "id": "phantom-transfer",
+          "text": "Phantom transfer",
+          "explanation": "Traits pass between models through data even after filtering"
+        },
+        {
+          "id": "entangled-generalization",
+          "text": "Entangled generalization",
+          "explanation": "Narrow training shifts a model's whole character"
+        },
+        {
+          "id": "piggyback-hypothesis",
+          "text": "Piggyback hypothesis",
+          "explanation": "Explains how bad behavior spreads from a narrow training topic"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

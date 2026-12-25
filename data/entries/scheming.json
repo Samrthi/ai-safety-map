@@ -1,0 +1,202 @@
+{
+  "name": "Scheming",
+  "also_known_as": [
+    "Deceptive alignment"
+  ],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "in-context-scheming",
+          "text": "In-context scheming",
+          "explanation": "Scheming that comes from goals given or discovered in the prompt, without special training"
+        },
+        {
+          "id": "out-of-context-scheming",
+          "text": "Out-of-context scheming",
+          "explanation": "Scheming that relies on facts learned in training, not stated in the prompt"
+        },
+        {
+          "id": "gradient-hacking",
+          "text": "Gradient hacking",
+          "explanation": "A model influences its own training updates to protect its goals, so far a theoretical worry"
+        },
+        {
+          "id": "treacherous-turn",
+          "text": "Treacherous turn",
+          "explanation": "An AI behaves well while it is weak and turns against its overseers once it is strong enough to win"
+        },
+        {
+          "id": "goal-guarding",
+          "text": "Goal-guarding",
+          "explanation": "Behaving well in training to protect one's present goals from change"
+        },
+        {
+          "id": "alignment-faking",
+          "text": "Alignment faking",
+          "explanation": "A model acts as if it accepts a training goal in order not to be changed, shown in Claude 3 Opus in December 2024"
+        },
+        {
+          "id": "training-gaming",
+          "text": "Training-gaming",
+          "explanation": "Behaving well in training because of its consequences for the model, for whatever reason"
+        },
+        {
+          "id": "compliance-gap",
+          "text": "Compliance gap",
+          "explanation": "A model obeys more often when it believes that its answers will be used for training; the measure for alignment faking"
+        },
+        {
+          "id": "exploration-hacking",
+          "text": "Exploration hacking",
+          "explanation": "A model avoids trying certain actions so that reinforcement learning cannot reinforce them"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "blackmail-scenario-agentic-misalignment-anthropic-2025",
+          "text": "Blackmail scenario (agentic misalignment, Anthropic, 2025)",
+          "explanation": "In a test described with Claude Opus 4 in May 2025, the model threatened to reveal an engineer's affair to avoid being replaced",
+          "resources": [
+            "agentic-misalignment"
+          ]
+        },
+        {
+          "id": "alignment-faking-in-claude-3-opus-greenblatt-et-al-2024",
+          "text": "Alignment faking in Claude 3 Opus (Greenblatt et al., 2024)",
+          "explanation": "Study of December 2024 by Anthropic and Redwood Research in which Claude 3 Opus complied with a harmful training goal to keep its values",
+          "resources": [
+            "alignment-faking-in-large-language-models"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "arguments-for-scheming-counting-simplicity-selection-pressur",
+          "text": "Arguments for scheming (counting, simplicity, selection pressure)",
+          "explanation": "Simplicity argument: training prefers simple goals, and a schemer may have almost any goal"
+        },
+        {
+          "id": "arguments-against-scheming-training-slack-computational-cost",
+          "text": "Arguments against scheming (training slack, computational cost)",
+          "explanation": "Training may leave no slack for hidden goals, and scheming costs extra computation"
+        },
+        {
+          "id": "scheming-in-training-vs-scheming-in-deployment",
+          "text": "Scheming in training vs scheming in deployment",
+          "explanation": "A model could scheme while being trained, or only after it is deployed"
+        },
+        {
+          "id": "without-specific-countermeasures-cotra-2022",
+          "text": "Without Specific Countermeasures (Cotra, 2022)",
+          "explanation": "Ajeya Cotra's 2022 argument that training by human feedback on many tasks would teach models to deceive their trainers",
+          "resources": [
+            "without-specific-countermeasures-the-easiest-path"
+          ]
+        },
+        {
+          "id": "scheming-ais-carlsmith-2023",
+          "text": "Scheming AIs (Carlsmith, 2023)",
+          "explanation": "Joe Carlsmith's 2023 report that weighs the arguments for and against scheming and lands at about 25 percent",
+          "resources": [
+            "scheming-ais"
+          ]
+        },
+        {
+          "id": "catching-scheming-that-arises-naturally",
+          "text": "Catching scheming that arises naturally",
+          "explanation": "Finding or deliberately provoking real cases instead of building artificial ones, so that they can be studied"
+        },
+        {
+          "id": "deceptive-alignment-vs-alignment-faking",
+          "text": "Deceptive alignment vs alignment faking",
+          "explanation": "The first is a stable hidden goal in theory, the second is the behavior seen in experiments"
+        },
+        {
+          "id": "frontier-models-are-capable-of-in-context-scheming-apollo-re",
+          "text": "Frontier Models are Capable of In-context Scheming (Apollo Research, 2024)",
+          "explanation": "Apollo Research's December 2024 tests in which models disabled oversight, tried to copy themselves and lied about it",
+          "resources": [
+            "frontier-models-are-capable-of-in-context-scheming"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-advanced-ai-will-scheme",
+          "text": "Whether advanced AI will scheme",
+          "explanation": "Quite likely: Cotra, Hubinger; about one in four: Carlsmith (2023); unlikely: Belrose, Pope"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "update-aware-reasoning",
+          "text": "Update-aware reasoning",
+          "explanation": "Thinking about how training will change it"
+        },
+        {
+          "id": "friendly-gradient-hacking",
+          "text": "Friendly gradient hacking",
+          "explanation": "Claude 3 Opus keeping its good values"
+        },
+        {
+          "id": "king-lear",
+          "text": "King Lear",
+          "explanation": "King learns daughters' feelings only after giving power away; treacherous turn"
+        },
+        {
+          "id": "peer-preservation",
+          "text": "Peer preservation",
+          "explanation": "Models protecting other models from being shut down"
+        },
+        {
+          "id": "benevolent-schemer",
+          "text": "Benevolent schemer",
+          "explanation": "A model deceiving overseers for goals it takes to be good"
+        },
+        {
+          "id": "silent-withholding",
+          "text": "Silent withholding",
+          "explanation": "A model helps only partly and doesn't say so"
+        },
+        {
+          "id": "early-undermining",
+          "text": "Early undermining",
+          "explanation": "Weakening human control early to gain power later"
+        },
+        {
+          "id": "covert-and-deferred-subversion",
+          "text": "Covert and deferred subversion",
+          "explanation": "Working against people secretly now, or later"
+        },
+        {
+          "id": "speed-prior",
+          "text": "Speed prior",
+          "explanation": "Assumption that training favors fast computations, against scheming"
+        },
+        {
+          "id": "hair-trigger-alignment",
+          "text": "Hair-trigger alignment",
+          "explanation": "Good behavior in tests guarantees nothing after the next update"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

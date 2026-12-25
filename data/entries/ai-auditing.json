@@ -1,0 +1,299 @@
+{
+  "name": "AI auditing",
+  "also_known_as": [],
+  "falls_under": [
+    "accountability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "first-second-and-third-party-audits",
+          "text": "First-, second- and third-party audits",
+          "explanation": "Checks by the maker, by somebody with an interest such as a customer, or by an independent body"
+        },
+        {
+          "id": "ai-assurance-levels-aal",
+          "text": "AI Assurance Levels (AAL)",
+          "explanation": "Four levels of how far outsiders can trust a company's claims"
+        },
+        {
+          "id": "safe-harbor-for-researchers",
+          "text": "Safe harbor for researchers",
+          "explanation": "Proposal that companies promise not to sue or block good-faith testers"
+        },
+        {
+          "id": "ai-bug-bounties",
+          "text": "AI bug bounties",
+          "explanation": "Money for people who find ways around safeguards"
+        },
+        {
+          "id": "embedded-evaluators",
+          "text": "Embedded evaluators",
+          "explanation": "Outside testers who work inside a company with the access of an employee, promised in 2026"
+        },
+        {
+          "id": "evaluator-independence",
+          "text": "Evaluator independence",
+          "explanation": "Whether testers can speak freely when the company decides on access"
+        },
+        {
+          "id": "automated-auditing",
+          "text": "Automated auditing",
+          "explanation": "AI agents check the records of AI companies, with people in charge at different distances"
+        },
+        {
+          "id": "double-blind-ai-evaluation",
+          "text": "Double-blind AI evaluation",
+          "explanation": "The tester does not see the model, and the company does not see the test; a protected chip runs both"
+        }
+      ]
+    },
+    {
+      "list": "Weak points of audits",
+      "items": [
+        {
+          "id": "tests-chosen-and-paid-for-by-the-tested-company",
+          "text": "Tests chosen and paid for by the tested company",
+          "explanation": "The firm chooses and pays its tester, so results may be too kind"
+        },
+        {
+          "id": "evaluator-shopping",
+          "text": "Evaluator shopping",
+          "explanation": "A company picks the tester who gives the best marks"
+        },
+        {
+          "id": "audit-washing",
+          "text": "Audit washing",
+          "explanation": "Criticism that audits rarely lead to consequences"
+        },
+        {
+          "id": "too-few-auditors",
+          "text": "Too few auditors",
+          "explanation": "Few people know both leading models and how to check a company, and the companies hire them away"
+        },
+        {
+          "id": "too-little-time-for-outside-testers",
+          "text": "Too little time for outside testers",
+          "explanation": "Tight launch plans leave testers too few days for firm results"
+        },
+        {
+          "id": "whether-companies-act-on-outside-findings-belfer-center-2026",
+          "text": "Whether companies act on outside findings (Belfer Center, 2026)",
+          "explanation": "For 154 of 179 serious findings no company told what it repaired",
+          "resources": [
+            "third-party-frontier-ai-evaluations-belfer-center"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "audits-of-ai-companies-training-design-deployment-governance",
+          "text": "Audits of AI companies (training design, deployment, governance)",
+          "explanation": "Proposal to audit data, training, deployment and governance, not only the finished model"
+        },
+        {
+          "id": "independent-evaluation-external-scrutiny",
+          "text": "Independent evaluation (External scrutiny)",
+          "explanation": "Checks by somebody other than the developer"
+        },
+        {
+          "id": "metr-s-assessment-of-anthropic-from-the-inside-2026",
+          "text": "METR's assessment of Anthropic from the inside (2026)",
+          "explanation": "Report of December 2026 that found control measures too weak against rogue agents",
+          "resources": [
+            "independent-assessment-of-ai-r-d-acceleration-at-anthropic"
+          ]
+        },
+        {
+          "id": "aef-1",
+          "text": "AEF-1",
+          "explanation": "First standard of the AI Evaluator Forum: conditions that outside testers need"
+        },
+        {
+          "id": "state-of-ai-assessment-averi-2026",
+          "text": "State of AI Assessment (AVERI, 2026)",
+          "explanation": "AVERI's count of December 2026: 135 outside checks of leading models in half a year; for 100 the checker published nothing of its own",
+          "resources": [
+            "state-of-ai-assessment-2026-q2-q3"
+          ]
+        },
+        {
+          "id": "auditing-training-runs-not-only-finished-models",
+          "text": "Auditing training runs, not only finished models",
+          "explanation": "Look at the steps of the training, not only at the finished model, which may hide its aims"
+        },
+        {
+          "id": "closing-the-ai-accountability-gap-raji-et-al-2020",
+          "text": "Closing the AI Accountability Gap (Raji et al., 2020)",
+          "explanation": "2020 paper that lays out an audit inside companies from start to end",
+          "resources": [
+            "closing-the-ai-accountability-gap"
+          ]
+        },
+        {
+          "id": "frontier-ai-auditing-brundage-et-al-2026",
+          "text": "Frontier AI Auditing (Brundage et al., 2026)",
+          "explanation": "Rigorous outside assessment of the leading companies, proposed in 2026 by Miles Brundage's group AVERI with four levels of assurance",
+          "resources": [
+            "frontier-ai-auditing"
+          ]
+        },
+        {
+          "id": "evaluation-vs-audit",
+          "text": "Evaluation vs audit",
+          "explanation": "An evaluation measures something; an audit checks it against fixed rules"
+        },
+        {
+          "id": "frontier-risk-report-metr-2026",
+          "text": "Frontier Risk Report (METR, 2026)",
+          "explanation": "METR's pilot of May 2026, an outside assessment of the risk from agents used inside Anthropic, Google, Meta and OpenAI",
+          "resources": [
+            "frontier-risk-report-february-to-march-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "government-testers-vs-private-auditors",
+          "text": "Government testers vs private auditors",
+          "explanation": "State bodies, such as AI institutes, test models, while private firms are hired to audit them"
+        },
+        {
+          "id": "whether-testing-from-the-outside-is-enough",
+          "text": "Whether testing from the outside is enough",
+          "explanation": "No: only a look at weights, training and documents finds hidden faults; for now yes: deeper access can leak secrets"
+        },
+        {
+          "id": "whether-testers-who-need-the-company-s-permission-can-be-ind",
+          "text": "Whether testers who need the company's permission can be independent",
+          "explanation": "Yes, if they take no payment and say what they could not check; no: the company sets the limits of the search"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "audit-society",
+          "text": "Audit society",
+          "explanation": "Michael Power: checks as an empty ritual",
+          "resources": [
+            "the-audit-society"
+          ]
+        },
+        {
+          "id": "governance-model-and-application-audits",
+          "text": "Governance, model and application audits",
+          "explanation": "Jakob Mökander et al.: three audit layers",
+          "resources": [
+            "auditing-large-language-models"
+          ]
+        },
+        {
+          "id": "independent-verification-organization-ivo",
+          "text": "Independent verification organization (IVO)",
+          "explanation": "Licensed private bodies checking AI developers"
+        },
+        {
+          "id": "transparency-provision",
+          "text": "Transparency provision",
+          "explanation": "Contract term letting an outside tester say what was cut"
+        },
+        {
+          "id": "slop-vestigation",
+          "text": "Slop-vestigation",
+          "explanation": "Joking name for AI investigating incidents, with AI's mistakes"
+        },
+        {
+          "id": "adverse-inference",
+          "text": "Adverse inference",
+          "explanation": "Missing records count against the company that should have kept them"
+        },
+        {
+          "id": "smactr",
+          "text": "SMACTR",
+          "explanation": "Five-step internal audit: scope, mapping, collecting, testing, reflection"
+        },
+        {
+          "id": "meta-transparency",
+          "text": "Meta-transparency",
+          "explanation": "Telling the public how a check was done"
+        },
+        {
+          "id": "control-assessment",
+          "text": "Control assessment",
+          "explanation": "Outside check of whether a company's own agents could do great harm"
+        },
+        {
+          "id": "evaluation-bounty",
+          "text": "Evaluation bounty",
+          "explanation": "Prize money for people who bring good new tests"
+        },
+        {
+          "id": "capability-washing",
+          "text": "Capability washing",
+          "explanation": "Making AI look stronger than it is"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: auditing the model itself",
+      "items": [
+        {
+          "id": "introspection-adapter",
+          "text": "Introspection adapter",
+          "explanation": "Add-on making models tell which habits they were trained into"
+        },
+        {
+          "id": "self-report-training",
+          "text": "Self-report training",
+          "explanation": "Self-incrimination: agents call a reporting tool when pursuing a hidden goal"
+        },
+        {
+          "id": "split-personality-training",
+          "text": "Split personality training",
+          "explanation": "A second, honest persona comments on the main model"
+        },
+        {
+          "id": "model-equality-testing",
+          "text": "Model equality testing",
+          "explanation": "Does a paid service really run the promised model?"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: models from other fields",
+      "items": [
+        {
+          "id": "bank-stress-test",
+          "text": "Bank stress test",
+          "explanation": "Authorities play through a crisis, a model for AI"
+        },
+        {
+          "id": "assurance-engagement",
+          "text": "Assurance engagement",
+          "explanation": "An outside expert checks a claim and signs an opinion"
+        },
+        {
+          "id": "underwriters-laboratories",
+          "text": "Underwriters Laboratories",
+          "explanation": "UL: private testing house that grew from insurance"
+        },
+        {
+          "id": "sarbanes-oxley-act",
+          "text": "Sarbanes-Oxley Act",
+          "explanation": "US law of 2002 after Enron, model for AI audits"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

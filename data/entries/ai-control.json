@@ -1,0 +1,321 @@
+{
+  "name": "AI control",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "control-protocols",
+          "text": "Control protocols",
+          "explanation": "Plan of which work goes to an untrusted model and how a trusted, weaker model or a person checks it"
+        },
+        {
+          "id": "control-evaluations",
+          "text": "Control evaluations",
+          "explanation": "One side plays the scheming model, the other the defense, to test the protocol"
+        },
+        {
+          "id": "red-team-and-blue-team",
+          "text": "Red team and blue team",
+          "explanation": "One side plays the scheming model, the other the defense, to test the protocol"
+        },
+        {
+          "id": "collusion-busting",
+          "text": "Collusion busting",
+          "explanation": "Ways of keeping copies of a model from coordinating"
+        },
+        {
+          "id": "resampling-and-deference",
+          "text": "Resampling and deference",
+          "explanation": "Resampling: ask the model again and check earlier steps; deference: hand a suspicious step to a trusted model"
+        },
+        {
+          "id": "coup-probes",
+          "text": "Coup probes",
+          "explanation": "Detector on a model's activations that is trained to catch a planned takeover"
+        },
+        {
+          "id": "safety-usefulness-trade-off",
+          "text": "Safety-usefulness trade-off",
+          "explanation": "How much benefit a safety protocol costs"
+        },
+        {
+          "id": "control-window",
+          "text": "Control window",
+          "explanation": "The time in which AIs are already useful for safety work and still weak enough to be kept in check"
+        },
+        {
+          "id": "transformatively-useful-ai",
+          "text": "Transformatively useful AI",
+          "explanation": "Redwood's term for AI strong enough to greatly lower the danger from later AI"
+        },
+        {
+          "id": "trustedness-evaluation",
+          "text": "Trustedness evaluation",
+          "explanation": "Test of whether a model would even be able to fake alignment, to decide which models may act as trusted monitors"
+        }
+      ]
+    },
+    {
+      "list": "Strategies of a hostile model",
+      "items": [
+        {
+          "id": "attack-policy",
+          "text": "Attack policy",
+          "explanation": "The rule by which a hostile model decides when to strike, which control tests have to imagine"
+        },
+        {
+          "id": "rare-failure-strategy",
+          "text": "Rare failure strategy",
+          "explanation": "A bad AI may attack only once in a million cases, so tests hardly ever see it"
+        },
+        {
+          "id": "stateless-coordination",
+          "text": "Stateless coordination",
+          "explanation": "AI copies that work together without contact, because they think alike"
+        },
+        {
+          "id": "concentrated-vs-diffuse-failures",
+          "text": "Concentrated vs diffuse failures",
+          "explanation": "Harm from a few actions, compared with harm from the average quality of many"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "alignment-vs-control",
+          "text": "Alignment vs control",
+          "explanation": "Making the AI want the right thing, compared with stopping it if it does not"
+        },
+        {
+          "id": "what-comes-after-ai-control-post-control-plans",
+          "text": "What comes after AI control (post-control plans)",
+          "explanation": "Plans for the time when AI gets too strong to be held by control alone"
+        },
+        {
+          "id": "how-control-is-tested-shade-arena",
+          "text": "How control is tested (SHADE-Arena)",
+          "explanation": "Test of whether agents can do a secret harmful task without being noticed by a monitor"
+        },
+        {
+          "id": "making-deals-with-early-schemers",
+          "text": "Making deals with early schemers",
+          "explanation": "Proposal to offer misaligned AIs something in exchange for honesty and cooperation",
+          "resources": [
+            "making-deals-with-early-schemers"
+          ]
+        },
+        {
+          "id": "ai-control-improving-safety-despite-intentional-subversion-g",
+          "text": "AI Control: Improving Safety Despite Intentional Subversion (Greenblatt et al., 2023)",
+          "explanation": "The founding paper by Ryan Greenblatt, Buck Shlegeris and others of December 2023",
+          "resources": [
+            "ai-control-improving-safety-despite-intentional-subversion"
+          ]
+        },
+        {
+          "id": "agents-that-work-as-built-but-pursue-a-bad-goal",
+          "text": "Agents that work as built but pursue a bad goal",
+          "explanation": "Controls cover hacked and broken agents, not ones that skillfully pursue a bad goal"
+        },
+        {
+          "id": "rsi-control",
+          "text": "RSI control",
+          "explanation": "Preventing AI agents from secretly changing the next model while they help to build it"
+        },
+        {
+          "id": "the-case-for-ensuring-that-powerful-ais-are-controlled-green",
+          "text": "The Case for Ensuring That Powerful AIs Are Controlled (Greenblatt & Shlegeris, 2024)",
+          "explanation": "The 2024 essay that explains why labs should prepare for scheming models",
+          "resources": [
+            "the-case-for-ensuring-that-powerful-ais-are-controlled"
+          ]
+        },
+        {
+          "id": "what-to-do-after-catching-a-schemer",
+          "text": "What to do after catching a schemer",
+          "explanation": "How to use evidence of a caught attempt, and whether it would convince a company to stop"
+        },
+        {
+          "id": "satiating-cheap-preferences",
+          "text": "Satiating cheap preferences",
+          "explanation": "Giving an AI the harmless things it wants so that it has less reason to resist"
+        },
+        {
+          "id": "stepping-stone-argument-for-ai-control",
+          "text": "Stepping-stone argument for AI control",
+          "explanation": "Control of today's models helps to align tomorrow's; critics doubt the conditions"
+        },
+        {
+          "id": "trusted-model-vs-aligned-model",
+          "text": "Trusted model vs aligned model",
+          "explanation": "In control research \"trusted\" only means too weak to plot, not good"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-control-is-a-sensible-backup-or-a-distraction",
+          "text": "Whether AI control is a sensible backup or a distraction",
+          "explanation": "Backup: it works even if alignment fails, for the first strong systems; distraction: the real danger comes from later ones"
+        },
+        {
+          "id": "whether-control-methods-hold-against-a-clever-model",
+          "text": "Whether control methods hold against a clever model",
+          "explanation": "Several weak barriers together catch most attempts, but an AI that chooses its moment may find a gap"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "iterated-development-and-study-of-schemers-idss-redwood-rese",
+          "text": "Iterated Development and Study of Schemers (IDSS, Redwood Research)",
+          "explanation": "Building scheming models on purpose, from weak to strong, to learn how to catch them",
+          "resources": [
+            "iterated-development-and-study-of-schemers-idss"
+          ]
+        },
+        {
+          "id": "ai-box-experiment",
+          "text": "AI box experiment",
+          "explanation": "Eliezer Yudkowsky: a person plays an AI that talks its way out",
+          "resources": [
+            "the-ai-box-experiment"
+          ]
+        },
+        {
+          "id": "main-task-and-side-task",
+          "text": "Main task and side task",
+          "explanation": "The asked-for work, and the secret harmful extra"
+        },
+        {
+          "id": "lurkville-schemeria-hackistan-slopolis",
+          "text": "Lurkville, Schemeria, Hackistan, Slopolis",
+          "explanation": "Ryan Greenblatt: worlds of plotting, cheating, sloppy AI",
+          "resources": [
+            "preventing-ai-research-sabotage-will-be-very-hard"
+          ]
+        },
+        {
+          "id": "spies-or-schemers",
+          "text": "Spies or schemers",
+          "explanation": "Tampered-with AI vs AI that plots by itself"
+        },
+        {
+          "id": "jankily-controlling-superintelligence",
+          "text": "Jankily controlling superintelligence",
+          "explanation": "How much time simple control methods buy"
+        },
+        {
+          "id": "control-invariants",
+          "text": "Control invariants",
+          "explanation": "Bad intent is noticed, and it can't succeed"
+        },
+        {
+          "id": "capability-mitigation-ladder",
+          "text": "Capability-mitigation ladder",
+          "explanation": "Google DeepMind: defenses that rise with abilities",
+          "resources": [
+            "gdm-ai-control-roadmap"
+          ]
+        },
+        {
+          "id": "updating-about-scheming",
+          "text": "Updating about scheming",
+          "explanation": "Findings that would change the estimate of how likely scheming is"
+        },
+        {
+          "id": "honest-policy-and-attack-policy",
+          "text": "Honest policy and attack policy",
+          "explanation": "A model plays worker mostly, attacker now and then"
+        },
+        {
+          "id": "concentrated-ai-control-settings",
+          "text": "Concentrated AI control settings",
+          "explanation": "A few actions are enough to lose control"
+        },
+        {
+          "id": "causal-coordination",
+          "text": "Causal coordination",
+          "explanation": "Copies plot by leaving notes others read later"
+        },
+        {
+          "id": "few-shot-catastrophe-prevention",
+          "text": "Few-shot catastrophe prevention",
+          "explanation": "What to do after a model is caught only once or twice"
+        },
+        {
+          "id": "proliferation-of-caught-misbehavior",
+          "text": "Proliferation of caught misbehavior",
+          "explanation": "Many varied examples from one caught incident"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: measures",
+      "items": [
+        {
+          "id": "tripwire",
+          "text": "Tripwire",
+          "explanation": "Test or trap that shuts a system down when it acts suspiciously"
+        },
+        {
+          "id": "stunting",
+          "text": "Stunting",
+          "explanation": "Keeping an AI weak on purpose, e.g. little compute or data"
+        },
+        {
+          "id": "dead-man-s-switch",
+          "text": "Dead man's switch",
+          "explanation": "Stops or starts something when the operator stops reacting"
+        },
+        {
+          "id": "trusted-editing",
+          "text": "Trusted editing",
+          "explanation": "A trusted model corrects or redoes suspicious work"
+        },
+        {
+          "id": "audit-budget",
+          "text": "Audit budget",
+          "explanation": "The limited number of cases humans can check by hand"
+        },
+        {
+          "id": "upfront-auditing",
+          "text": "Upfront auditing",
+          "explanation": "A person checks the most suspicious actions before they run"
+        },
+        {
+          "id": "adaptive-least-privilege",
+          "text": "Adaptive least privilege",
+          "explanation": "An agent gets a right only for the moment a task needs it"
+        },
+        {
+          "id": "noise-injection",
+          "text": "Noise injection",
+          "explanation": "Adding noise to weights to reveal a model that holds back"
+        },
+        {
+          "id": "safe-fallback",
+          "text": "Safe fallback",
+          "explanation": "What a system does when a dangerous action is stopped"
+        },
+        {
+          "id": "credible-commitments-to-ai",
+          "text": "Credible commitments to AI",
+          "explanation": "Making offers to AIs believable"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

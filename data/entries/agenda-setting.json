@@ -1,0 +1,103 @@
+{
+  "name": "Agenda setting",
+  "also_known_as": [],
+  "falls_under": [
+    "advocacy"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "policy-entrepreneurship",
+          "text": "Policy entrepreneurship",
+          "explanation": "Working to turn a policy idea into law, by finding allies and the right moment"
+        },
+        {
+          "id": "epistemic-community",
+          "text": "Epistemic community",
+          "explanation": "International circle of experts whose shared view shapes treaties, as with the ozone layer"
+        },
+        {
+          "id": "inside-game-vs-outside-game",
+          "text": "Inside game vs outside game",
+          "explanation": "Inside game: working with those in power; outside game: pressure through protest, press and law"
+        },
+        {
+          "id": "tobacco-playbook",
+          "text": "Tobacco playbook",
+          "explanation": "Industry tactic of spreading doubt about harm and offering soft promises"
+        },
+        {
+          "id": "corporate-campaigns",
+          "text": "Corporate campaigns",
+          "explanation": "Pressing single companies to change what they do, as animal groups did with eggs"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-advocacy-shapes-policy",
+          "text": "How advocacy shapes policy",
+          "explanation": "Both lobbying and protest can move policy, in different ways and at different times"
+        },
+        {
+          "id": "which-levers-work-on-which-stakeholders",
+          "text": "Which levers work on which stakeholders",
+          "explanation": "Companies react to customers and staff, politicians to voters and experts"
+        },
+        {
+          "id": "building-coalitions-coalition-strategy",
+          "text": "Building coalitions (coalition strategy)",
+          "explanation": "Joining groups with shared aims to have more weight in policy fights"
+        },
+        {
+          "id": "who-holds-power-in-which-institutions",
+          "text": "Who holds power in which institutions",
+          "explanation": "Finding out who really decides in a government or company, to aim advocacy at them"
+        },
+        {
+          "id": "influencing-ai-companies-from-inside-insider-strategy",
+          "text": "Influencing AI companies from inside (insider strategy)",
+          "explanation": "Working inside a company to push it toward safer choices"
+        },
+        {
+          "id": "why-policy-change-comes-in-sudden-jumps",
+          "text": "Why policy change comes in sudden jumps",
+          "explanation": "Policy often stands still for years and then changes quickly after a crisis or a shift in opinion"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "inside-game-vs-public-campaigns",
+          "text": "Inside game vs public campaigns",
+          "explanation": "Insiders: experts and officials decide; public: only voters can stop firms with that much money"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "nuclear-freeze-campaign",
+          "text": "Nuclear freeze campaign",
+          "explanation": "1980s mass movement against the arms race"
+        },
+        {
+          "id": "szil-rd-petition-1945",
+          "text": "Szilárd petition (1945)",
+          "explanation": "Seventy bomb scientists asked for a warning before use on Japan",
+          "resources": [
+            "szilard-petition"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

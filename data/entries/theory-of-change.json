@@ -1,0 +1,68 @@
+{
+  "name": "Theory of change",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-community"
+  ],
+  "to_know": [
+    {
+      "list": "Parts of a theory of change",
+      "items": [
+        {
+          "id": "outputs",
+          "text": "Outputs",
+          "explanation": "The direct products of the work, such as papers, tools or events"
+        },
+        {
+          "id": "intermediate-outcomes",
+          "text": "Intermediate outcomes",
+          "explanation": "The changes that those outputs cause on the way, such as new policies or better skills"
+        },
+        {
+          "id": "final-outcome",
+          "text": "Final outcome",
+          "explanation": "The real-world goal at the end, such as lower risk"
+        },
+        {
+          "id": "assumption-behind-each-link",
+          "text": "Assumption behind each link",
+          "explanation": "A belief that must be true for one step to lead to the next"
+        }
+      ]
+    },
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "backchaining",
+          "text": "Backchaining",
+          "explanation": "Reasoning from the goal back to the first step; also a way to plan research or a career"
+        },
+        {
+          "id": "forward-chaining",
+          "text": "Forward-chaining",
+          "explanation": "Reasoning from what one can do now toward the goal"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "common-weaknesses-of-theories-of-change",
+          "text": "Common weaknesses of theories of change",
+          "explanation": "Steps that are vague, untested or rest on unlikely assumptions"
+        },
+        {
+          "id": "on-pessimization",
+          "text": "On Pessimization",
+          "explanation": "Richard Ngo's essay on movements that bring about the opposite of what they want",
+          "resources": [
+            "on-pessimization"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

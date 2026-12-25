@@ -1,0 +1,8 @@
+{
+  "prompt": "Do LLMs memorize or understand?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+  "belongs_to": [
+    "machine-understanding"
+  ]
+}

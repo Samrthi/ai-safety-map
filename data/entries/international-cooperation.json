@@ -1,0 +1,261 @@
+{
+  "name": "International cooperation",
+  "also_known_as": [
+    "International governance"
+  ],
+  "falls_under": [
+    "international-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "track-two-diplomacy",
+          "text": "Track two diplomacy",
+          "explanation": "Talks between experts of rival states outside official channels"
+        },
+        {
+          "id": "fragmentation-of-ai-governance",
+          "text": "Fragmentation of AI governance",
+          "explanation": "Every state makes its own rules, so firms split their products or leave markets"
+        },
+        {
+          "id": "global-public-good",
+          "text": "Global public good",
+          "explanation": "View that safety knowledge helps everyone and is therefore undersupplied"
+        },
+        {
+          "id": "hard-law-vs-soft-law-between-states",
+          "text": "Hard law vs soft law between states",
+          "explanation": "Treaties that bind, and declarations that only carry moral weight"
+        },
+        {
+          "id": "state-responsibility",
+          "text": "State responsibility",
+          "explanation": "When does a state answer for harm that its companies' AI does abroad?"
+        },
+        {
+          "id": "group-of-seven-g7",
+          "text": "Group of Seven (G7)",
+          "explanation": "Group of rich democracies that agreed on AI rules in the Hiroshima process and at later meetings"
+        },
+        {
+          "id": "group-of-77-g77",
+          "text": "Group of 77 (G77)",
+          "explanation": "Bloc of developing countries at the UN; asks for a share in AI, not only for technology from others"
+        }
+      ]
+    },
+    {
+      "list": "International principles",
+      "items": [
+        {
+          "id": "oecd-ai-principles",
+          "text": "OECD AI Principles",
+          "explanation": "2019 principles whose definition of AI many laws use",
+          "resources": [
+            "oecd-ai-principles"
+          ]
+        },
+        {
+          "id": "unesco-recommendation-on-the-ethics-of-ai",
+          "text": "UNESCO Recommendation on the Ethics of AI",
+          "explanation": "Ethics text adopted by 193 states in 2021",
+          "resources": [
+            "recommendation-on-the-ethics-of-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "hiroshima-ai-process",
+          "text": "Hiroshima AI Process",
+          "explanation": "G7 process of 2023 with guiding principles and a code of conduct for advanced AI"
+        },
+        {
+          "id": "bletchley-declaration",
+          "text": "Bletchley Declaration",
+          "explanation": "Text of the first AI safety summit, November 2023: 28 countries, including the US and China, recognize catastrophic risk",
+          "resources": [
+            "the-bletchley-declaration"
+          ]
+        },
+        {
+          "id": "singapore-consensus",
+          "text": "Singapore Consensus",
+          "explanation": "2025 list of research goals agreed by experts from many countries",
+          "resources": [
+            "the-singapore-consensus-on-global-ai-safety-research"
+          ]
+        },
+        {
+          "id": "global-digital-compact",
+          "text": "Global Digital Compact",
+          "explanation": "UN agreement of September 2024 on digital cooperation",
+          "resources": [
+            "global-digital-compact"
+          ]
+        },
+        {
+          "id": "carolina-principles-g20-2026",
+          "text": "Carolina Principles (G20, 2026)",
+          "explanation": "Light rules for AI that the G20 countries accepted in 2026",
+          "resources": [
+            "carolina-principles"
+          ]
+        },
+        {
+          "id": "paris-call-for-ai-safety-and-security-2026",
+          "text": "Paris Call for AI Safety and Security (2026)",
+          "explanation": "On 9 November 2026 twenty states and AI companies such as OpenAI and Anthropic promised shared tests, reports of incidents and ways to shut models down",
+          "resources": [
+            "paris-call-for-ai-safety-and-security"
+          ]
+        },
+        {
+          "id": "un-resolution-on-safe-secure-and-trustworthy-ai-2024",
+          "text": "UN resolution on safe, secure and trustworthy AI (2024)",
+          "explanation": "First UN resolution on AI, led by the US, March 2024",
+          "resources": [
+            "seizing-the-opportunities-of-safe-secure-and-trustworthy"
+          ]
+        },
+        {
+          "id": "call-for-control-of-frontier-ai-models-20-countries-2026",
+          "text": "Call for Control of Frontier AI Models (20 countries, 2026)",
+          "explanation": "In September 2026 leaders of 20 countries and the EU asked for human control and shared standards",
+          "resources": [
+            "a-call-for-control-of-frontier-ai-models"
+          ]
+        },
+        {
+          "id": "hiroshima-ai-reporting-framework",
+          "text": "Hiroshima AI Reporting Framework",
+          "explanation": "Voluntary public reports of companies on how they follow the code of the G7"
+        },
+        {
+          "id": "antiqua-et-nova-vatican-2025",
+          "text": "Antiqua et nova (Vatican, 2025)",
+          "explanation": "The Vatican's note of January 2025 on AI and human intelligence",
+          "resources": [
+            "antiqua-et-nova"
+          ]
+        },
+        {
+          "id": "manchester-compact-on-ai-british-proposal-2026",
+          "text": "Manchester Compact on AI (British proposal, 2026)",
+          "explanation": "Proposal by the British prime minister in November 2026 for an international deal on safe AI",
+          "resources": [
+            "pm-speech-at-the-lord-mayors-banquet"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "cross-border-implementation-of-regulation",
+          "text": "Cross-border implementation of regulation",
+          "explanation": "Rules made in one country must also be applied to companies and systems abroad"
+        },
+        {
+          "id": "voice-of-the-global-south",
+          "text": "Voice of the Global South",
+          "explanation": "Question of voice, access and fair shares for poorer countries"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "international-ai-safety-report",
+          "text": "International AI Safety Report",
+          "explanation": "Evidence report by about 100 experts under Yoshua Bengio, first published in full in January 2025 and again in February 2026",
+          "resources": [
+            "international-ai-safety-report-2026"
+          ]
+        },
+        {
+          "id": "global-partnership-on-ai-gpai",
+          "text": "Global Partnership on AI (GPAI)",
+          "explanation": "Group of countries for joint projects, now part of the OECD; do not confuse with general-purpose AI"
+        },
+        {
+          "id": "world-artificial-intelligence-conference-waic-shanghai",
+          "text": "World Artificial Intelligence Conference (WAIC, Shanghai)",
+          "explanation": "China's big yearly AI meeting in Shanghai, with talks on safety"
+        },
+        {
+          "id": "international-scientific-exchange-on-ai-safety-singapore",
+          "text": "International Scientific Exchange on AI Safety (Singapore)",
+          "explanation": "Meetings in Singapore in 2025 and 2026 that write the Singapore Consensus"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "sustainable-development-goals-sdgs",
+          "text": "Sustainable Development Goals (SDGs)",
+          "explanation": "Yardstick for \"AI for good\""
+        },
+        {
+          "id": "un-convention-against-cybercrime-2024",
+          "text": "UN Convention against Cybercrime (2024)",
+          "explanation": "First UN treaty on computer crime; critics fear for human rights"
+        },
+        {
+          "id": "malabo-convention",
+          "text": "Malabo Convention",
+          "explanation": "African treaty on data protection and cybercrime"
+        },
+        {
+          "id": "universal-declaration-of-human-rights-udhr-1948",
+          "text": "Universal Declaration of Human Rights (UDHR, 1948)",
+          "explanation": "UN list of basic rights, often named as a base for AI rules",
+          "resources": [
+            "universal-declaration-of-human-rights"
+          ]
+        },
+        {
+          "id": "regime-complex",
+          "text": "Regime complex",
+          "explanation": "Many overlapping bodies instead of one, as in global AI rules"
+        },
+        {
+          "id": "forum-shopping",
+          "text": "Forum shopping",
+          "explanation": "Choosing the body whose rules suit you best"
+        },
+        {
+          "id": "minilateralism",
+          "text": "Minilateralism",
+          "explanation": "Small groups of states that go ahead; coalition of the willing"
+        },
+        {
+          "id": "norm-entrepreneur",
+          "text": "Norm entrepreneur",
+          "explanation": "Person or group pushing a new rule of behavior among states"
+        },
+        {
+          "id": "norm-cascade",
+          "text": "Norm cascade",
+          "explanation": "Once enough states accept a rule, others follow quickly"
+        },
+        {
+          "id": "chips-for-peace",
+          "text": "Chips for Peace",
+          "explanation": "US-led alliance sharing benefits, regulating frontier AI, limiting chip exports"
+        },
+        {
+          "id": "smallpox-eradication",
+          "text": "Smallpox eradication",
+          "explanation": "Cold War rivals worked together and ended a disease"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

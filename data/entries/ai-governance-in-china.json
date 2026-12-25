@@ -1,0 +1,147 @@
+{
+  "name": "AI governance in China",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "cyberspace-administration-of-china-cac",
+          "text": "Cyberspace Administration of China (CAC)",
+          "explanation": "The main regulator for online AI"
+        },
+        {
+          "id": "military-civil-fusion",
+          "text": "Military-civil fusion",
+          "explanation": "China's policy that civil technology must also serve the army"
+        },
+        {
+          "id": "operational-loss-of-control",
+          "text": "Operational loss of control",
+          "explanation": "Chinese policy term: the maker must see, stop and undo what an agent does"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "new-generation-ai-development-plan-2017",
+          "text": "New Generation AI Development Plan (2017)",
+          "explanation": "2017 plan to lead the world by 2030",
+          "resources": [
+            "chinas-new-generation-artificial-intelligence-development"
+          ]
+        },
+        {
+          "id": "algorithmic-recommendation-provisions",
+          "text": "Algorithmic Recommendation Provisions",
+          "explanation": "Chinese rules since March 2022 for systems that choose what users see, with the algorithm registry"
+        },
+        {
+          "id": "deep-synthesis-provisions",
+          "text": "Deep Synthesis Provisions",
+          "explanation": "Chinese rules since January 2023 for deepfakes and other generated content"
+        },
+        {
+          "id": "interim-measures-for-the-management-of-generative-artificial",
+          "text": "Interim Measures for the Management of Generative Artificial Intelligence Services (Interim Generative AI Measures)",
+          "explanation": "2023 rules with security checks and registration of public chatbots"
+        },
+        {
+          "id": "measures-for-labeling-artificial-intelligence-generated-cont",
+          "text": "Measures for Labeling Artificial Intelligence-Generated Content",
+          "explanation": "Duty since September 2025 to mark AI content visibly and in the file"
+        },
+        {
+          "id": "ai-safety-governance-framework",
+          "text": "AI Safety Governance Framework",
+          "explanation": "Chinese framework of 2024, second version in September 2025, which names loss of control as a risk",
+          "resources": [
+            "ai-safety-governance-framework-2-0-chinese-and-english"
+          ]
+        },
+        {
+          "id": "rules-for-human-like-ai-companions",
+          "text": "Rules for human-like AI companions",
+          "explanation": "Drafted in December 2025 and in force since July 2026; several companies removed custom characters"
+        },
+        {
+          "id": "artificial-intelligence-law-china-proposed",
+          "text": "Artificial Intelligence Law (China, proposed)",
+          "explanation": "One general AI law was planned for years and then taken off the agenda"
+        },
+        {
+          "id": "global-ai-governance-initiative",
+          "text": "Global AI Governance Initiative",
+          "explanation": "China's proposals of 2023 and 2025",
+          "resources": [
+            "global-ai-governance-initiative"
+          ]
+        },
+        {
+          "id": "guidelines-on-intelligent-agents-2026",
+          "text": "Guidelines on intelligent agents (2026)",
+          "explanation": "Chinese rules of May 2026 for AI agents: registration, tests and recall in sensitive fields"
+        },
+        {
+          "id": "amended-cybersecurity-law-2026",
+          "text": "Amended Cybersecurity Law (2026)",
+          "explanation": "Since January 2026 the law on network security has a clause on AI and higher fines"
+        },
+        {
+          "id": "ai-industry-alliance-aiia",
+          "text": "AI Industry Alliance (AIIA)",
+          "explanation": "Chinese group under which 17 companies signed safety commitments in December 2024"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "state-of-ai-safety-in-china",
+          "text": "State of AI Safety in China",
+          "explanation": "Regular report by Concordia AI on Chinese research, rules and opinions",
+          "resources": [
+            "state-of-ai-safety-in-china"
+          ]
+        },
+        {
+          "id": "limits-on-access-to-china-s-best-models-2026",
+          "text": "Limits on access to China's best models (2026)",
+          "explanation": "Reuters reported in July 2026 that Beijing may limit their use abroad"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-china-takes-ai-safety-seriously",
+          "text": "Whether China takes AI safety seriously",
+          "explanation": "Yes: leaders name loss of control as a danger and there are standards; mostly words: control over speech comes first"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "data-security-law",
+          "text": "Data Security Law",
+          "explanation": "China's 2021 law on keeping and moving data"
+        },
+        {
+          "id": "pipl",
+          "text": "PIPL",
+          "explanation": "Personal Information Protection Law: China's 2021 privacy law"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

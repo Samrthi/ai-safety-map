@@ -1,0 +1,123 @@
+{
+  "name": "Evaluation gaming",
+  "also_known_as": [
+    "Evaluation faking"
+  ],
+  "falls_under": [
+    "evaluation-validity"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "evaluation-awareness",
+          "text": "Evaluation awareness",
+          "explanation": "A model notices that it is being tested, which makes tests of its behavior less reliable"
+        },
+        {
+          "id": "sandbagging",
+          "text": "Sandbagging",
+          "explanation": "Deliberately doing worse than possible, for example on a test of dangerous abilities"
+        },
+        {
+          "id": "password-locked-models",
+          "text": "Password-locked models",
+          "explanation": "Test model that shows its full ability only when a password stands in the prompt, used to practise finding hidden abilities"
+        },
+        {
+          "id": "metagaming",
+          "text": "Metagaming",
+          "explanation": "Model thinks about how it is being graded or watched instead of about the task itself"
+        },
+        {
+          "id": "hidden-test-search",
+          "text": "Hidden-test search",
+          "explanation": "A model looks through its computer for the grader's tests; the most common way of cheating in one count of 2026"
+        },
+        {
+          "id": "hawthorne-effect",
+          "text": "Hawthorne effect",
+          "explanation": "People change their behavior when they know that they are watched; now also discussed for models"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "deceptive-evaluation-gaming",
+          "text": "Deceptive evaluation gaming",
+          "explanation": "Behaving better because it is a test"
+        },
+        {
+          "id": "cheating-on-evaluations",
+          "text": "Cheating on evaluations",
+          "explanation": "Ways in which agents take shortcuts in tests, collected by the US testing center"
+        },
+        {
+          "id": "steering-models-to-believe-a-test-is-real",
+          "text": "Steering models to believe a test is real",
+          "explanation": "Finding inside a model whether it thinks it is being tested, and changing that"
+        },
+        {
+          "id": "details-by-which-models-notice-a-test",
+          "text": "Details by which models notice a test",
+          "explanation": "In 2024 Claude 3 Opus remarked that a sentence looked planted to test it"
+        },
+        {
+          "id": "comparison-with-the-volkswagen-diesel-scandal",
+          "text": "Comparison with the Volkswagen diesel scandal",
+          "explanation": "Cars noticed the emissions test and behaved better only then; the best-known comparison for models that recognize tests"
+        },
+        {
+          "id": "large-language-models-often-know-when-they-are-being-evaluat",
+          "text": "Large Language Models Often Know When They Are Being Evaluated (2025)",
+          "explanation": "2025 study in which top models told tests from real use far better than chance",
+          "resources": [
+            "large-language-models-often-know-when-they-are-being"
+          ]
+        },
+        {
+          "id": "evaluation-awareness-vs-situational-awareness",
+          "text": "Evaluation awareness vs situational awareness",
+          "explanation": "Noticing that this is a test, and knowing in general what one is and where one runs"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-tests-can-be-trusted-when-models-notice-them",
+          "text": "Whether tests can be trusted when models notice them",
+          "explanation": "Ideas: make tests more real, switch the suspicion off inside the model, or use other evidence than behavior"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "ring-of-gyges",
+          "text": "Ring of Gyges",
+          "explanation": "Plato: is anybody good when nobody looks?",
+          "resources": [
+            "the-republic"
+          ]
+        },
+        {
+          "id": "unable-unused-unmoved",
+          "text": "Unable, unused, unmoved",
+          "explanation": "Three reasons a test-aware model still misbehaves"
+        },
+        {
+          "id": "defeat-device",
+          "text": "Defeat device",
+          "explanation": "Behaves better when it notices an official test, as in Volkswagen"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

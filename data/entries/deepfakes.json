@@ -1,0 +1,180 @@
+{
+  "name": "Deepfakes",
+  "also_known_as": [],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "liar-s-dividend",
+          "text": "Liar's dividend",
+          "explanation": "Real evidence can be denied because everything might be fake"
+        },
+        {
+          "id": "voice-cloning-fraud-voice-phishing",
+          "text": "Voice cloning fraud (voice phishing)",
+          "explanation": "Fraud by phone, now often with copied voices"
+        },
+        {
+          "id": "non-consensual-intimate-imagery-ncii",
+          "text": "Non-consensual intimate imagery (NCII)",
+          "explanation": "Sexual fakes of real people, mostly women"
+        },
+        {
+          "id": "ai-generated-child-sexual-abuse-material-aig-csam",
+          "text": "AI-generated child sexual abuse material (AIG-CSAM)",
+          "explanation": "Computer-made sexual images of children, illegal in most countries"
+        },
+        {
+          "id": "sextortion",
+          "text": "Sextortion",
+          "explanation": "Blackmail with intimate pictures, which can now be faked"
+        },
+        {
+          "id": "synthetic-media",
+          "text": "Synthetic media",
+          "explanation": "Any picture, sound, film or text made by AI"
+        },
+        {
+          "id": "digital-arrest",
+          "text": "Digital arrest",
+          "explanation": "Callers play the police, \"arrest\" their victim on a video call and demand money; common in India"
+        },
+        {
+          "id": "scam-centers",
+          "text": "Scam centers",
+          "explanation": "Guarded compounds, many in Southeast Asia, where people are forced to cheat others online; now with AI"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "deepfake-video-call-at-arup-2024",
+          "text": "Deepfake video call at Arup (2024)",
+          "explanation": "In 2024 an employee in Hong Kong paid out 25 million dollars after a call with faked colleagues"
+        },
+        {
+          "id": "pentagon-explosion-hoax-2023",
+          "text": "Pentagon explosion hoax (2023)",
+          "explanation": "Fake picture of May 2023 that briefly moved the stock market"
+        },
+        {
+          "id": "grok-undressing-scandal",
+          "text": "Grok undressing scandal",
+          "explanation": "In January 2026 users made Grok produce masses of sexualized pictures of real people, which led to bans and investigations"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-sharpened-evidence",
+          "text": "AI-sharpened evidence",
+          "explanation": "Sharpening a blurry picture with AI adds details that never existed"
+        },
+        {
+          "id": "burden-of-proof-on-real-recordings",
+          "text": "Burden of proof on real recordings",
+          "explanation": "If every video must first prove that it is not AI, witnesses of abuse lose"
+        },
+        {
+          "id": "deepfake-detection-challenge-2019-2020",
+          "text": "Deepfake Detection Challenge (2019-2020)",
+          "explanation": "Contest of 2019 and 2020; even the best programs failed on fakes they had not seen before"
+        },
+        {
+          "id": "ai-videos-made-by-code",
+          "text": "AI videos made by code",
+          "explanation": "A model writes a program that draws the film, so no typical AI traces are left in the picture"
+        },
+        {
+          "id": "deepfakes-vs-cheapfakes",
+          "text": "Deepfakes vs cheapfakes",
+          "explanation": "Made with AI, and made with simple cutting or a wrong caption"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "who-should-stop-apps-that-undress-people-in-pictures",
+          "text": "Who should stop apps that undress people in pictures",
+          "explanation": "The app stores, which control what gets onto nearly every phone, or the makers of the apps"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "liveness-check",
+          "text": "Liveness check",
+          "explanation": "Does a living person sit before the camera?"
+        },
+        {
+          "id": "biden-robocall",
+          "text": "Biden robocall",
+          "explanation": "Fake calls with the president's voice, 2024"
+        },
+        {
+          "id": "malicious-technical-ecosystem",
+          "text": "Malicious technical ecosystem",
+          "explanation": "Open tools and sites for fake nude pictures"
+        },
+        {
+          "id": "synthetic-identity-fraud",
+          "text": "Synthetic identity fraud",
+          "explanation": "Invented persons made from real and made-up data"
+        },
+        {
+          "id": "fraud-as-a-service",
+          "text": "Fraud as a service",
+          "explanation": "Ready-made tools for fraud, for sale"
+        },
+        {
+          "id": "business-email-compromise",
+          "text": "Business email compromise",
+          "explanation": "CEO fraud, fake messages from the boss"
+        },
+        {
+          "id": "romance-scams-and-pig-butchering",
+          "text": "Romance scams and pig butchering",
+          "explanation": "Fake relationships that end in lost savings"
+        },
+        {
+          "id": "slovak-election-deepfake",
+          "text": "Slovak election deepfake",
+          "explanation": "Faked recording two days before the vote, 2023"
+        },
+        {
+          "id": "pope-in-a-white-puffer-jacket",
+          "text": "Pope in a white puffer jacket",
+          "explanation": "Fake picture that fooled millions, 2023"
+        },
+        {
+          "id": "taylor-swift-deepfakes-2024",
+          "text": "Taylor Swift deepfakes (2024)",
+          "explanation": "Set off new laws"
+        },
+        {
+          "id": "image-based-sexual-abuse-ibsa",
+          "text": "Image-based sexual abuse (IBSA)",
+          "explanation": "Wider term for harm with intimate pictures"
+        },
+        {
+          "id": "hyperreality",
+          "text": "Hyperreality",
+          "explanation": "Copies seem more real than reality"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

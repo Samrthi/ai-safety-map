@@ -1,0 +1,155 @@
+{
+  "name": "Recursive self-improvement",
+  "also_known_as": [
+    "RSI"
+  ],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ultraintelligent-machine-i-j-good",
+          "text": "Ultraintelligent machine (I. J. Good)",
+          "explanation": "I. J. Good's word of 1965 for a machine that far surpasses every human, also in designing machines",
+          "mentions": [
+            "superintelligence"
+          ],
+          "resources": [
+            "speculations-concerning-the-first-ultraintelligent-machine"
+          ]
+        },
+        {
+          "id": "the-singularity",
+          "text": "The singularity",
+          "explanation": "The point at which technology advances so fast that the future cannot be predicted"
+        },
+        {
+          "id": "g-del-machine-schmidhuber",
+          "text": "Gödel machine (Schmidhuber)",
+          "explanation": "Schmidhuber's idea of a program that rewrites itself when it can prove a gain",
+          "resources": [
+            "goedel-machines"
+          ]
+        },
+        {
+          "id": "metacognitive-self-modification",
+          "text": "Metacognitive self-modification",
+          "explanation": "An agent changes not only its skills but also its way of getting better"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "darwin-g-del-machine-2025",
+          "text": "Darwin Gödel Machine (2025)",
+          "explanation": "An agent of 2025 that tries out changes to its own code and keeps those that work, after Schmidhuber's idea",
+          "resources": [
+            "darwin-godel-machine"
+          ]
+        },
+        {
+          "id": "aide",
+          "text": "AIDE²",
+          "explanation": "Experiment of 2026 in which an agent improved another agent's tools for eight days and beat two years of human tuning",
+          "resources": [
+            "recursive-self-improvement-of-ai-research-agents"
+          ]
+        },
+        {
+          "id": "limits-to-recursive-self-improvement-ord",
+          "text": "Limits to recursive self-improvement (Ord)",
+          "explanation": "Ord's argument that generation time, hardware and data slow it down",
+          "resources": [
+            "the-dynamics-of-intelligence-explosions"
+          ]
+        },
+        {
+          "id": "flint",
+          "text": "Flint",
+          "explanation": "Model of 2026 that was built almost only by another AI, says the start-up Recursive"
+        }
+      ]
+    },
+    {
+      "list": "Feedback loops in AI progress",
+      "items": [
+        {
+          "id": "compute-automation-productivity-loop-epoch-ai",
+          "text": "Compute–automation–productivity loop (Epoch AI)",
+          "explanation": "Feedback loop in Epoch AI's model: more compute and automation raise productivity, which brings more compute",
+          "mentions": [
+            "data-centers"
+          ],
+          "resources": [
+            "gate-an-integrated-assessment-model-for-ai-automation"
+          ]
+        },
+        {
+          "id": "investment-feedback-loop",
+          "text": "Investment feedback loop",
+          "explanation": "Better AI brings more money, which buys better AI",
+          "mentions": [
+            "ai-investment"
+          ]
+        },
+        {
+          "id": "automation-feedback-loop",
+          "text": "Automation feedback loop",
+          "explanation": "Better AI does more of the research that makes AI better"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-has-begun-to-improve-itself",
+          "text": "Whether AI has begun to improve itself",
+          "explanation": "Yes: models write most code and tune the next training; only slowly: each step costs many times more computing"
+        },
+        {
+          "id": "whether-self-improving-ai-should-be-forbidden",
+          "text": "Whether self-improving AI should be forbidden",
+          "explanation": "Yes: nobody could follow or stop such a process; or only limit and watch it; no: there is no clear line to ordinary software"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "weak-vs-strong-recursion",
+          "text": "Weak vs strong recursion",
+          "explanation": "Dean Ball: AI as a tool or as planner of its successor",
+          "resources": [
+            "iron-makes-iron"
+          ]
+        },
+        {
+          "id": "slow-rsi",
+          "text": "Slow RSI",
+          "explanation": "Self-improvement at a steady pace"
+        },
+        {
+          "id": "seed-ai",
+          "text": "Seed AI",
+          "explanation": "Early AI designed to improve itself until superintelligent"
+        },
+        {
+          "id": "eurisko",
+          "text": "Eurisko",
+          "explanation": "Douglas Lenat's 1980s program that improved its own rules, then stalled"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/forecasting-timelines",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff"
+  ]
+}

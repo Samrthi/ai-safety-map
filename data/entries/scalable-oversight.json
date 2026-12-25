@@ -1,0 +1,226 @@
+{
+  "name": "Scalable oversight",
+  "also_known_as": [
+    "Amplified oversight"
+  ],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "fuzzy-tasks",
+          "text": "Fuzzy tasks",
+          "explanation": "Work without clear criteria, where human approval is a bad guide"
+        },
+        {
+          "id": "generator-discriminator-gap-gd-gap",
+          "text": "Generator-discriminator gap (GD gap)",
+          "explanation": "A model can tell good answers from bad ones better than it can write good ones"
+        },
+        {
+          "id": "discriminator-critique-gap-dc-gap",
+          "text": "Discriminator-critique gap (DC gap)",
+          "explanation": "Models can notice flaws that they do not point out"
+        },
+        {
+          "id": "p-vs-np",
+          "text": "P vs NP",
+          "explanation": "Open question whether everything that is easy to check is also easy to solve; stands behind ideas for oversight"
+        },
+        {
+          "id": "informed-oversight",
+          "text": "Informed oversight",
+          "explanation": "Giving a supervisor enough information to judge a stronger system"
+        },
+        {
+          "id": "superhuman-evaluation-problem",
+          "text": "Superhuman evaluation problem",
+          "explanation": "People have to train systems that know more than they do"
+        },
+        {
+          "id": "legibility",
+          "text": "Legibility",
+          "explanation": "How easily people or weaker models can check an answer"
+        },
+        {
+          "id": "loss-of-oversight",
+          "text": "Loss of oversight",
+          "explanation": "UK AISI's 2026 term for AI systems becoming harder to audit, monitor and investigate"
+        }
+      ]
+    },
+    {
+      "list": "Oversight methods",
+      "items": [
+        {
+          "id": "process-based-oversight-process-supervision",
+          "text": "Process-based oversight (Process supervision)",
+          "explanation": "Rewarding the steps a person would approve of, not the outcome"
+        },
+        {
+          "id": "process-vs-outcome-reward-models-prm-orm",
+          "text": "Process vs outcome reward models (PRM, ORM)",
+          "explanation": "Reward every good step, or only the right final answer"
+        },
+        {
+          "id": "critique-models-criticgpt",
+          "text": "Critique models (CriticGPT)",
+          "explanation": "Models that point out mistakes in answers to help human raters"
+        },
+        {
+          "id": "prover-verifier-games",
+          "text": "Prover-verifier games",
+          "explanation": "Training a strong model to give answers that a weaker one can check"
+        },
+        {
+          "id": "recursive-reward-modeling-rrm",
+          "text": "Recursive reward modeling (RRM)",
+          "explanation": "Using AI helpers to judge AI, step by step on harder tasks"
+        }
+      ]
+    },
+    {
+      "list": "Iterated amplification",
+      "items": [
+        {
+          "id": "iterated-distillation-and-amplification-ida-iterated-amplifi",
+          "text": "Iterated distillation and amplification (IDA, Iterated amplification)",
+          "explanation": "Paul Christiano's plan: a person with AI helpers solves a hard task, a new AI learns that, and so on"
+        },
+        {
+          "id": "distillation",
+          "text": "Distillation",
+          "explanation": "A new model learns to do alone what an overseer with many AI helpers did"
+        },
+        {
+          "id": "amplification",
+          "text": "Amplification",
+          "explanation": "Strengthening a weak overseer, for example with AI helpers, so that it can judge harder tasks"
+        },
+        {
+          "id": "reliability-amplification",
+          "text": "Reliability amplification",
+          "explanation": "Paul Christiano's idea of combining many unsure answers into one that is almost never wrong"
+        },
+        {
+          "id": "security-amplification",
+          "text": "Security amplification",
+          "explanation": "Paul Christiano's idea of making inputs that lead an aligned AI astray ever harder to find"
+        },
+        {
+          "id": "factored-cognition",
+          "text": "Factored cognition",
+          "explanation": "Splitting a hard question into small parts that can be solved separately"
+        },
+        {
+          "id": "humans-consulting-hch-hch",
+          "text": "Humans consulting HCH (HCH)",
+          "explanation": "Imagined endless tree of people asking other copies for help, the ideal behind amplification"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "verification-versus-generation",
+          "text": "Verification versus generation",
+          "explanation": "Checking an answer is often easier than finding it; how far this holds decides how far oversight scales"
+        },
+        {
+          "id": "verification-in-adversarial-contexts",
+          "text": "Verification in adversarial contexts",
+          "explanation": "Checking claims made by an opponent who may lie or hide things"
+        },
+        {
+          "id": "task-decomposition",
+          "text": "Task decomposition",
+          "explanation": "Splitting a hard task into small parts that humans can check one by one"
+        },
+        {
+          "id": "obstacles-to-scalable-oversight-uk-aisi-2026",
+          "text": "Obstacles to scalable oversight (UK AISI, 2026)",
+          "explanation": "List by the British AI Security Institute of December 2026",
+          "resources": [
+            "obstacles-to-scalable-oversight"
+          ]
+        },
+        {
+          "id": "will-it-become-harder-to-oversee-ai-systems-uk-aisi-2026",
+          "text": "Will It Become Harder to Oversee AI Systems? (UK AISI, 2026)",
+          "explanation": "British report of 2026 with 25 expert interviews: today's ways of watching AI rest on ground that may crumble",
+          "resources": [
+            "will-it-become-harder-to-oversee-ai-systems"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "dishonest-label-gaming",
+          "text": "Dishonest label-gaming",
+          "explanation": "Graders say what they expect to be rewarded for"
+        },
+        {
+          "id": "used-car-problem",
+          "text": "Used car problem",
+          "explanation": "Market for lemons: seller knows more than buyer, like AI vs its judge"
+        },
+        {
+          "id": "imitative-generalization",
+          "text": "Imitative generalization",
+          "explanation": "Learn the best background knowledge for people to use"
+        },
+        {
+          "id": "nested-scalable-oversight",
+          "text": "Nested scalable oversight",
+          "explanation": "Chains of weaker overseers for stronger models"
+        },
+        {
+          "id": "meta-level-adversarial-evaluation",
+          "text": "Meta-level adversarial evaluation",
+          "explanation": "A model tries its best to fool an oversight method"
+        },
+        {
+          "id": "max-hch",
+          "text": "max-HCH",
+          "explanation": "Strongest version of humans consulting copies of themselves"
+        },
+        {
+          "id": "legibility-tax",
+          "text": "Legibility tax",
+          "explanation": "Accuracy lost when a model must give answers people can check"
+        },
+        {
+          "id": "houdini-and-guard",
+          "text": "Houdini and Guard",
+          "explanation": "Strong breaker vs weaker watcher in oversight games"
+        },
+        {
+          "id": "scheming-robust-oversight",
+          "text": "Scheming-robust oversight",
+          "explanation": "Oversight that works even when the watched model undermines it"
+        },
+        {
+          "id": "correlation-neglect",
+          "text": "Correlation neglect",
+          "explanation": "Taking AI advice as a second opinion though it rests on the same knowledge"
+        },
+        {
+          "id": "hold-down-the-fort",
+          "text": "Hold down the fort",
+          "explanation": "Geoffrey Irving: plan to repair small faults until AI takes over research",
+          "resources": [
+            "post-on-the-ai-labs-plans"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

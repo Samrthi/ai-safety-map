@@ -1,0 +1,133 @@
+{
+  "name": "Explosive growth",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-driven-economic-growth"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ideas-getting-harder-to-find-fishing-out-effect",
+          "text": "Ideas getting harder to find (fishing-out effect)",
+          "explanation": "Finding that research needs ever more people for the same progress"
+        },
+        {
+          "id": "stepping-on-toes",
+          "text": "Stepping on toes",
+          "explanation": "Twice as many researchers bring less than twice the progress, a key number in models of an intelligence explosion"
+        },
+        {
+          "id": "kremer-s-model",
+          "text": "Kremer's model",
+          "explanation": "More people mean more ideas and faster growth; basis for forecasts of an explosion with AI workers"
+        }
+      ]
+    },
+    {
+      "list": "Limits to explosive growth",
+      "items": [
+        {
+          "id": "limits-to-automation",
+          "text": "Limits to automation",
+          "explanation": "Law, culture and human preference may keep some work human, even when AI could do it"
+        },
+        {
+          "id": "bottleneck-tasks-baumol-s-cost-disease",
+          "text": "Bottleneck tasks (Baumol's cost disease)",
+          "explanation": "Growth is held back by the tasks that cannot be automated"
+        },
+        {
+          "id": "diminishing-returns-to-research",
+          "text": "Diminishing returns to research",
+          "explanation": "New ideas get harder to find, so the same progress needs more and more research"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ranking-of-arguments-for-explosive-economic-growth-epoch-ai",
+          "text": "Ranking of arguments for explosive economic growth (Epoch AI, Erdil & Besiroglu, 2024)",
+          "explanation": "Review of the arguments: explosive growth is plausible if AI can broadly replace people, but far from certain",
+          "resources": [
+            "explosive-growth-from-ai-automation"
+          ]
+        },
+        {
+          "id": "economic-growth-argument-for-takeoff",
+          "text": "Economic growth argument for takeoff",
+          "explanation": "Rising investment and income would show up years before the most extreme change"
+        },
+        {
+          "id": "growth-rates-in-history",
+          "text": "Growth rates in history",
+          "explanation": "Growth sped up with farming and industry, which some expect to happen again"
+        },
+        {
+          "id": "industrial-acceleration-industrial-explosion",
+          "text": "Industrial acceleration (industrial explosion)",
+          "explanation": "Growth that also includes chip making, robots and factories"
+        },
+        {
+          "id": "self-replicating-industry",
+          "text": "Self-replicating industry",
+          "explanation": "Factories and robots that can build copies of themselves, so industry doubles very fast"
+        },
+        {
+          "id": "could-advanced-ai-drive-explosive-economic-growth-davidson-2",
+          "text": "Could Advanced AI Drive Explosive Economic Growth? (Davidson, 2021)",
+          "explanation": "Tom Davidson's 2021 study of growth above 30 percent a year",
+          "resources": [
+            "could-advanced-ai-drive-explosive-economic-growth"
+          ]
+        },
+        {
+          "id": "growth-modes-hanson",
+          "text": "Growth modes (Hanson)",
+          "explanation": "Growth jumped with hunting, farming and industry; the next jump could make the economy double every few weeks",
+          "resources": [
+            "long-term-growth-as-a-sequence-of-exponential-modes"
+          ]
+        },
+        {
+          "id": "bet-on-explosive-growth-macaskill-and-moll-2026",
+          "text": "Bet on explosive growth (MacAskill and Moll, 2026)",
+          "explanation": "Public bet of August 2026 on whether American income per head grows 15 percent in a single year by 2033",
+          "resources": [
+            "bet-on-explosive-ai-driven-growth"
+          ]
+        },
+        {
+          "id": "when-does-automating-ai-research-produce-explosive-growth-20",
+          "text": "When Does Automating AI Research Produce Explosive Growth? (2026)",
+          "explanation": "Economic model of 2026 with feedback between many branches of research",
+          "resources": [
+            "when-does-automating-ai-research-produce-explosive-growth"
+          ]
+        },
+        {
+          "id": "existential-risk-and-growth-aschenbrenner-trammell",
+          "text": "Existential risk and growth (Aschenbrenner & Trammell)",
+          "explanation": "Theory by Aschenbrenner and Trammell: faster growth can lower danger in the long run, because rich societies pay for safety",
+          "resources": [
+            "existential-risk-and-growth"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "explosive-growth-vs-a-modest-boost",
+          "text": "Explosive growth vs a modest boost",
+          "explanation": "Explosive growth means the world economy growing 30 percent a year or more, about ten times faster than now"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

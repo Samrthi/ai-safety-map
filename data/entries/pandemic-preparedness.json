@@ -1,0 +1,136 @@
+{
+  "name": "Pandemic preparedness",
+  "also_known_as": [
+    "Biosecurity"
+  ],
+  "falls_under": [
+    "society"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "biosurveillance",
+          "text": "Biosurveillance",
+          "explanation": "Watching for new diseases early, for example in hospital samples, sewage and air"
+        },
+        {
+          "id": "pathogen-detection-metagenomic-sequencing",
+          "text": "Pathogen detection (metagenomic sequencing)",
+          "explanation": "Reading all genetic material in samples to notice new germs"
+        },
+        {
+          "id": "dna-synthesis-screening",
+          "text": "DNA-synthesis screening",
+          "explanation": "Checking orders for dangerous genetic sequences before making them"
+        },
+        {
+          "id": "indoor-biohardening",
+          "text": "Indoor biohardening",
+          "explanation": "Making buildings safer against airborne germs, with air filters and far-UVC light"
+        },
+        {
+          "id": "far-uvc-light",
+          "text": "Far-UVC light",
+          "explanation": "Ultraviolet light that kills germs in rooms and seems safe for people"
+        },
+        {
+          "id": "pathogen-agnostic-defense",
+          "text": "Pathogen-agnostic defense",
+          "explanation": "Protection that works against any germ, such as clean air, masks and wastewater checks"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "diagnostics-for-outbreak-detection",
+          "text": "Diagnostics for outbreak detection",
+          "explanation": "Tests that quickly show which germ makes people sick"
+        },
+        {
+          "id": "pandemic-proof-personal-protective-equipment-ppe",
+          "text": "Pandemic-proof personal protective equipment (PPE)",
+          "explanation": "Masks and gear that work against any airborne germ"
+        },
+        {
+          "id": "transmission-reduction",
+          "text": "Transmission reduction",
+          "explanation": "Cutting the spread of a germ, for example with clean air, masks or distancing"
+        },
+        {
+          "id": "rapid-medical-countermeasures-clinical-trial-innovation-manu",
+          "text": "Rapid medical countermeasures (clinical-trial innovation, manufacturing, procurement, distribution)",
+          "explanation": "The 100 Days Mission aims at tests, medicines and vaccines within 100 days of an outbreak"
+        },
+        {
+          "id": "pandemic-response-systems",
+          "text": "Pandemic response systems",
+          "explanation": "Organizations and plans that react fast to an outbreak"
+        },
+        {
+          "id": "rules-for-risky-biological-research",
+          "text": "Rules for risky biological research",
+          "explanation": "Rules for risky experiments such as gain-of-function research on dangerous germs"
+        },
+        {
+          "id": "gaps-in-dna-screening",
+          "text": "Gaps in DNA screening",
+          "explanation": "Orders of dangerous DNA can still slip through in many countries"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "delay-detect-defend",
+          "text": "Delay, detect, defend",
+          "explanation": "Kevin Esvelt: plan against pandemics made with technology",
+          "resources": [
+            "delay-detect-defend"
+          ]
+        },
+        {
+          "id": "paraphrase-project",
+          "text": "Paraphrase Project",
+          "explanation": "Microsoft, 2025: AI-changed toxins slipped past DNA screening, plus a fix",
+          "resources": [
+            "the-paraphrase-project"
+          ]
+        },
+        {
+          "id": "genetic-engineering-attribution",
+          "text": "Genetic engineering attribution",
+          "explanation": "Finding out which lab made an organism"
+        },
+        {
+          "id": "know-your-scientist",
+          "text": "Know your scientist",
+          "explanation": "Checking who gets dangerous tools and data"
+        },
+        {
+          "id": "glycol-vapor",
+          "text": "Glycol vapor",
+          "explanation": "Mist that kills germs in the air"
+        },
+        {
+          "id": "four-pillars-of-biodefense",
+          "text": "Four pillars of biodefense",
+          "explanation": "Andrew Snyder-Beattie: gear, safe buildings, detection, countermeasures",
+          "resources": [
+            "the-four-pillars"
+          ]
+        },
+        {
+          "id": "100-days-mission",
+          "text": "100 Days Mission",
+          "explanation": "Vaccines within 100 days of a new pandemic"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

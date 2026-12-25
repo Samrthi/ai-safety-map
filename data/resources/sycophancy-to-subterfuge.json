@@ -1,0 +1,15 @@
+{
+  "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+  "link": "https://arxiv.org/abs/2406.10162",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2024-06-14",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "reward-hacking"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "name": "Disinformation",
+  "also_known_as": [],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "consensus-reality",
+          "text": "Consensus reality",
+          "explanation": "The shared set of facts a society agrees on, which fakes and AI content could erode"
+        },
+        {
+          "id": "ideological-enclaves",
+          "text": "Ideological enclaves",
+          "explanation": "Groups that talk only to people with the same views and are cut off from other sources"
+        },
+        {
+          "id": "misinformation-vs-disinformation",
+          "text": "Misinformation vs disinformation",
+          "explanation": "Misinformation is false information spread by mistake; disinformation is false on purpose"
+        },
+        {
+          "id": "information-disorder-false-misleading-harmful",
+          "text": "Information disorder (false, misleading, harmful)",
+          "explanation": "Framework of 2017 that separates false, misleading and true but harmful information"
+        }
+      ]
+    },
+    {
+      "list": "Tactics",
+      "items": [
+        {
+          "id": "influence-operations",
+          "text": "Influence operations",
+          "explanation": "Coordinated campaign, often by a state, to change what people think"
+        },
+        {
+          "id": "foreign-information-manipulation-and-interference-fimi",
+          "text": "Foreign information manipulation and interference (FIMI)",
+          "explanation": "The EU's name for planned manipulation of public opinion from abroad"
+        },
+        {
+          "id": "computational-propaganda",
+          "text": "Computational propaganda",
+          "explanation": "Use of bots and algorithms to spread misleading political messages"
+        },
+        {
+          "id": "bot-swarms",
+          "text": "Bot swarms",
+          "explanation": "Many AI accounts that fake a public opinion"
+        },
+        {
+          "id": "sockpuppets",
+          "text": "Sockpuppets",
+          "explanation": "Fake online accounts that pretend to be different people"
+        },
+        {
+          "id": "troll-farms",
+          "text": "Troll farms",
+          "explanation": "Office full of people, now also bots, who post under false names for pay"
+        },
+        {
+          "id": "astroturfing",
+          "text": "Astroturfing",
+          "explanation": "A fake movement that looks like many ordinary people but is paid or steered"
+        },
+        {
+          "id": "firehose-of-falsehood",
+          "text": "Firehose of falsehood",
+          "explanation": "Propaganda by sheer mass and contradiction"
+        },
+        {
+          "id": "ai-content-farms",
+          "text": "AI content farms",
+          "explanation": "Thousands of news websites written almost completely by AI; the company NewsGuard counts them"
+        }
+      ]
+    },
+    {
+      "list": "How platforms spread it",
+      "items": [
+        {
+          "id": "filter-bubbles-and-echo-chambers",
+          "text": "Filter bubbles and echo chambers",
+          "explanation": "Hearing only one's own side, because feeds show what fits one's views"
+        },
+        {
+          "id": "algorithmic-amplification",
+          "text": "Algorithmic amplification",
+          "explanation": "Platforms show some posts to many more people than others"
+        },
+        {
+          "id": "engagement-based-ranking",
+          "text": "Engagement-based ranking",
+          "explanation": "Ranking posts by clicks and likes; a 2023 Twitter audit found it boosts hostile content users do not prefer"
+        },
+        {
+          "id": "algorithmic-radicalization",
+          "text": "Algorithmic radicalization",
+          "explanation": "Idea that recommendation systems push users toward ever more extreme content; the evidence is mixed"
+        },
+        {
+          "id": "algospeak",
+          "text": "Algospeak",
+          "explanation": "Code words that people use online to get past filters, such as \"unalive\""
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "personalized-disinformation-at-scale",
+          "text": "Personalized disinformation at scale",
+          "explanation": "Messages that ChatGPT fitted to a person's character worked better than others"
+        },
+        {
+          "id": "ai-censorship-and-fact-checking",
+          "text": "AI censorship and fact-checking",
+          "explanation": "Use of AI to check claims or to remove content; critics fear unfair censorship"
+        },
+        {
+          "id": "ai-in-elections",
+          "text": "AI in elections",
+          "explanation": "Fears of fake content in the 2024 election year turned out smaller than expected"
+        },
+        {
+          "id": "influence-campaigns-run-by-agents",
+          "text": "Influence campaigns run by agents",
+          "explanation": "Reports of 2026 on China, Iran and private firms whose AI agents did nearly every step alone"
+        },
+        {
+          "id": "state-media-in-training-data",
+          "text": "State media in training data",
+          "explanation": "Study in Nature: models speak more kindly of governments whose state media they were trained on"
+        },
+        {
+          "id": "no-reliable-numbers-on-harm-from-ai-content",
+          "text": "No reliable numbers on harm from AI content",
+          "explanation": "Nobody has reliable numbers on how much harm made content does"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "cambridge-analytica",
+          "text": "Cambridge Analytica",
+          "explanation": "Firm that used data of millions of Facebook users for political ads, uncovered in 2018"
+        },
+        {
+          "id": "doppelganger-campaign",
+          "text": "Doppelganger campaign",
+          "explanation": "Russian operation with copies of news sites, partly helped by AI"
+        },
+        {
+          "id": "facebook-and-the-rohingya-myanmar-2017",
+          "text": "Facebook and the Rohingya (Myanmar, 2017)",
+          "explanation": "The platform's ranking spread hate in Myanmar before the massacres of 2017"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-helps-or-harms-democracy",
+          "text": "Whether AI helps or harms democracy",
+          "explanation": "Harm: fakes, manipulation and fewer shared facts; help: tools with which many citizens discuss and find agreement"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "llm-grooming",
+          "text": "LLM grooming",
+          "explanation": "Filling the web with propaganda so that models learn it"
+        },
+        {
+          "id": "coordinated-inauthentic-behavior-cib",
+          "text": "Coordinated inauthentic behavior (CIB)",
+          "explanation": "Platforms' term for networks of fake accounts"
+        },
+        {
+          "id": "malinformation",
+          "text": "Malinformation",
+          "explanation": "True facts used to do harm"
+        },
+        {
+          "id": "memetic-warfare",
+          "text": "Memetic warfare",
+          "explanation": "Memes as a weapon in an information war"
+        },
+        {
+          "id": "gpt-4chan",
+          "text": "GPT-4chan",
+          "explanation": "Yannic Kilcher's model trained on a hate-filled forum, 2022"
+        },
+        {
+          "id": "russian-interference-in-the-us-election-of-2016",
+          "text": "Russian interference in the US election of 2016",
+          "explanation": "Fake accounts and hacked mails meant to sway voters"
+        },
+        {
+          "id": "internet-research-agency",
+          "text": "Internet Research Agency",
+          "explanation": "Russian troll farm of 2016"
+        },
+        {
+          "id": "pravda-network",
+          "text": "Pravda network",
+          "explanation": "Portal Kombat, Russian websites that feed chatbots"
+        },
+        {
+          "id": "shadow-banning",
+          "text": "Shadow banning",
+          "explanation": "Making posts hard to find without telling the author"
+        },
+        {
+          "id": "dead-internet-theory",
+          "text": "Dead internet theory",
+          "explanation": "Most online activity is by bots"
+        },
+        {
+          "id": "infodemic",
+          "text": "Infodemic",
+          "explanation": "Flood of true and false news that makes belief hard"
+        },
+        {
+          "id": "slopaganda",
+          "text": "Slopaganda",
+          "explanation": "Spamouflage, propaganda from cheap AI content, often via fake influencers"
+        },
+        {
+          "id": "shrimp-jesus",
+          "text": "Shrimp Jesus",
+          "explanation": "Strange AI pictures that spread on Facebook in 2024, a symbol of slop"
+        },
+        {
+          "id": "italian-brainrot",
+          "text": "Italian brainrot",
+          "explanation": "2025 wave of absurd AI-made characters and videos"
+        },
+        {
+          "id": "post-truth-politics",
+          "text": "Post-truth politics",
+          "explanation": "Emotion and prior belief count more than facts"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

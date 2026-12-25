@@ -1,0 +1,226 @@
+{
+  "name": "AI regulation",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "regulatory-visibility",
+          "text": "Regulatory visibility",
+          "explanation": "Being able to see what AI developers, chips and agents are doing; the first of: see, steer and stop"
+        },
+        {
+          "id": "extraterritorial-effect",
+          "text": "Extraterritorial effect",
+          "explanation": "A law that also binds people and companies outside the country, as the EU AI Act does"
+        },
+        {
+          "id": "private-right-of-action",
+          "text": "Private right of action",
+          "explanation": "Whether harmed people themselves may sue under a law or only the state may; a constant point of dispute"
+        },
+        {
+          "id": "consumer-protection-law",
+          "text": "Consumer protection law",
+          "explanation": "Older rules against unfair and misleading business that also apply to AI"
+        },
+        {
+          "id": "automated-governance",
+          "text": "Automated governance",
+          "explanation": "AI systems write, check and enforce rules for other AI systems"
+        },
+        {
+          "id": "multistakeholder-process",
+          "text": "Multistakeholder process",
+          "explanation": "Governments, companies, researchers and citizens decide together, as with the internet"
+        },
+        {
+          "id": "ai-system-lifecycle-planning-data-testing-use-retirement",
+          "text": "AI system lifecycle (planning, data, testing, use, retirement)",
+          "explanation": "Stages from planning and data through testing and use to retirement"
+        }
+      ]
+    },
+    {
+      "list": "Styles of regulation",
+      "items": [
+        {
+          "id": "horizontal-versus-vertical-regulation",
+          "text": "Horizontal versus vertical regulation",
+          "explanation": "One law for all areas, compared with separate rules for medicine, cars or finance"
+        },
+        {
+          "id": "risk-based-regulation",
+          "text": "Risk-based regulation",
+          "explanation": "The stricter the danger of a use, the stricter the rules, the basic idea of the EU AI Act"
+        },
+        {
+          "id": "risk-based-vs-rights-based-approach",
+          "text": "Risk-based vs rights-based approach",
+          "explanation": "Rules by size of the danger, as in the EU, or by people's rights whatever the danger"
+        },
+        {
+          "id": "model-based-use-based-and-entity-based-regulation",
+          "text": "Model-based, use-based and entity-based regulation",
+          "explanation": "Rules tied to the model, to its application, or to the company that builds it"
+        },
+        {
+          "id": "ex-ante-vs-ex-post-rules",
+          "text": "Ex ante vs ex post rules",
+          "explanation": "Requirements before something is sold, compared with punishment after harm"
+        },
+        {
+          "id": "soft-law",
+          "text": "Soft law",
+          "explanation": "Guidelines and principles without legal force"
+        },
+        {
+          "id": "co-regulation",
+          "text": "Co-regulation",
+          "explanation": "The state sets goals, and companies write the detailed rules under its control"
+        },
+        {
+          "id": "rules-vs-standards",
+          "text": "Rules vs standards",
+          "explanation": "\"Drive at most 50\" or \"drive with care\": exact rules are easy to check, open standards last longer"
+        },
+        {
+          "id": "outcome-standards",
+          "text": "Outcome standards",
+          "explanation": "Rule that says what must not happen, not how to prevent it"
+        },
+        {
+          "id": "three-models-of-regulation-market-state-rights-bradford",
+          "text": "Three models of regulation (market, state, rights; Bradford)",
+          "explanation": "Anu Bradford's picture: the market leads in the US, the state in China and rights in the EU",
+          "resources": [
+            "digital-empires"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Problems of regulating AI",
+      "items": [
+        {
+          "id": "collingridge-dilemma",
+          "text": "Collingridge dilemma",
+          "explanation": "Early on you do not know the harm, later the technology is too rooted to change"
+        },
+        {
+          "id": "pacing-problem",
+          "text": "Pacing problem",
+          "explanation": "Technology changes faster than laws and institutions can follow"
+        },
+        {
+          "id": "regulatory-arbitrage",
+          "text": "Regulatory arbitrage",
+          "explanation": "Moving work to the country with the weakest rules"
+        }
+      ]
+    },
+    {
+      "list": "Models from other fields",
+      "items": [
+        {
+          "id": "us-authorities-for-drugs-flying-nuclear-plants-and-accidents",
+          "text": "US authorities for drugs, flying, nuclear plants and accidents (FDA, FAA, NRC, NTSB)",
+          "explanation": "US authorities for drugs, flying, nuclear plants and accident research, the usual models for an AI agency"
+        },
+        {
+          "id": "credit-rating-agencies",
+          "text": "Credit rating agencies",
+          "explanation": "Paid by those they graded and wrong before the crisis of 2008; a warning for paid AI auditors"
+        },
+        {
+          "id": "fire-codes",
+          "text": "Fire codes",
+          "explanation": "Proposal: rules that must be kept, made together with industry, and an office that checks like a fire marshal"
+        },
+        {
+          "id": "crypto-wars-1990s",
+          "text": "Crypto wars (1990s)",
+          "explanation": "Fight of the 1990s over whether the American state may control encryption; often compared with open models"
+        },
+        {
+          "id": "lessons-from-social-media",
+          "text": "Lessons from social media",
+          "explanation": "Rules came too late there, which many don't want to repeat with AI"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "new-agency-vs-existing-offices",
+          "text": "New agency vs existing offices",
+          "explanation": "A new agency with permits, existing offices for each field, or a body of the industry under state supervision"
+        },
+        {
+          "id": "regulating-now-vs-waiting",
+          "text": "Regulating now vs waiting",
+          "explanation": "Now: once harm is proven it may be too late; wait: early rules freeze technology and protect big firms"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "law-of-the-horse",
+          "text": "Law of the Horse",
+          "explanation": "Frank Easterbrook: no special laws for new technology",
+          "resources": [
+            "cyberspace-and-the-law-of-the-horse"
+          ]
+        },
+        {
+          "id": "legal-zero-day",
+          "text": "Legal zero-day",
+          "explanation": "A hole in a law that an AI could use"
+        },
+        {
+          "id": "deterrence-gap",
+          "text": "Deterrence gap",
+          "explanation": "Punishment doesn't frighten agents"
+        },
+        {
+          "id": "lead-asbestos-and-thalidomide",
+          "text": "Lead, asbestos and thalidomide",
+          "explanation": "Products that did wide harm before anybody stopped them"
+        },
+        {
+          "id": "seat-belt-comparison",
+          "text": "Seat belt comparison",
+          "explanation": "Car makers fought safety rules for decades"
+        },
+        {
+          "id": "innovation-principle",
+          "text": "Innovation principle",
+          "explanation": "Check what a rule does to new ideas; counterpart of precautionary principle"
+        },
+        {
+          "id": "common-carrier",
+          "text": "Common carrier",
+          "explanation": "Must serve everybody on equal terms, like a railway"
+        },
+        {
+          "id": "online-safety-act",
+          "text": "Online Safety Act",
+          "explanation": "UK law on harmful content, covers some chatbots"
+        },
+        {
+          "id": "proactionary-principle",
+          "text": "Proactionary principle",
+          "explanation": "Opposite of precautionary: burden of proof on those who forbid"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,213 @@
+{
+  "name": "Autonomous weapons",
+  "also_known_as": [
+    "Lethal autonomous weapons",
+    "LAWs"
+  ],
+  "falls_under": [
+    "military-ai"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "loitering-munitions",
+          "text": "Loitering munitions",
+          "explanation": "Drone that circles until it finds a target and then dives into it"
+        },
+        {
+          "id": "meaningful-human-control",
+          "text": "Meaningful human control",
+          "explanation": "The demand that a person really decides on force"
+        },
+        {
+          "id": "automatic-vs-autonomous-weapons",
+          "text": "Automatic vs autonomous weapons",
+          "explanation": "The first repeat a fixed act, such as a mine; the second pick targets by themselves"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "drone-swarms",
+          "text": "Drone swarms",
+          "explanation": "Many small flying weapons steered together"
+        },
+        {
+          "id": "reduced-accountability",
+          "text": "Reduced accountability",
+          "explanation": "Nobody clearly answers for harm when a machine chose the target"
+        },
+        {
+          "id": "human-role-in-the-loop-on-the-loop-out-of-the-loop",
+          "text": "Human role (in the loop, on the loop, out of the loop)",
+          "explanation": "A person decides, only watches, or is not involved at all"
+        },
+        {
+          "id": "how-autonomous-weapons-are-defined",
+          "text": "How autonomous weapons are defined",
+          "explanation": "States and the Red Cross draw the line at different places, which blocks a treaty"
+        },
+        {
+          "id": "campaign-to-stop-killer-robots",
+          "text": "Campaign to Stop Killer Robots",
+          "explanation": "Coalition of organizations for a ban"
+        },
+        {
+          "id": "losing-humanity-human-rights-watch-2012",
+          "text": "Losing Humanity (Human Rights Watch, 2012)",
+          "explanation": "Report of Human Rights Watch of 2012 that started the campaign against killer robots",
+          "resources": [
+            "losing-humanity"
+          ]
+        },
+        {
+          "id": "civilians-mistaken-for-targets",
+          "text": "Civilians mistaken for targets",
+          "explanation": "In a simulation of November 2026 leading models often took civilians for targets"
+        }
+      ]
+    },
+    {
+      "list": "Rules for autonomous weapons",
+      "items": [
+        {
+          "id": "two-tier-approach",
+          "text": "Two-tier approach",
+          "explanation": "Forbid some systems completely and regulate the others; the form most states favor for a treaty"
+        },
+        {
+          "id": "dod-directive-3000-09",
+          "text": "DoD Directive 3000.09",
+          "explanation": "US rule for autonomous weapons, which asks for appropriate human judgment"
+        },
+        {
+          "id": "un-talks-on-autonomous-weapons-convention-on-certain-convent",
+          "text": "UN talks on autonomous weapons (Convention on Certain Conventional Weapons, CCW)",
+          "explanation": "UN forum in Geneva that has discussed autonomous weapons since 2014"
+        },
+        {
+          "id": "political-declaration-on-responsible-military-use-of-ai-and",
+          "text": "Political Declaration on Responsible Military Use of AI and Autonomy",
+          "explanation": "US-led voluntary text of 2023",
+          "resources": [
+            "political-declaration-on-responsible-military-use"
+          ]
+        },
+        {
+          "id": "limits-on-ai-in-nuclear-and-lethal-decisions-us-draft-law-20",
+          "text": "Limits on AI in nuclear and lethal decisions (US draft law, 2026)",
+          "explanation": "Senate text that would keep AI from starting nuclear weapons and from killing without human judgment"
+        },
+        {
+          "id": "ban-on-blinding-lasers-1995",
+          "text": "Ban on blinding lasers (1995)",
+          "explanation": "Treaty of 1995 that forbade a weapon before anybody used it; model for a ban on autonomous weapons"
+        },
+        {
+          "id": "lethal-autonomous-weapons-pledge-2018",
+          "text": "Lethal Autonomous Weapons Pledge (2018)",
+          "explanation": "Thousands of researchers and some companies promised in 2018 not to build such weapons",
+          "resources": [
+            "lethal-autonomous-weapons-pledge"
+          ]
+        },
+        {
+          "id": "position-of-the-red-cross-icrc",
+          "text": "Position of the Red Cross (ICRC)",
+          "explanation": "Asks for binding limits on autonomous weapons and for human judgment in war"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "kargu-2-drone",
+          "text": "Kargu-2 drone",
+          "explanation": "Turkish drone that, according to a UN report of 2021, may have attacked people in Libya without orders"
+        },
+        {
+          "id": "automatic-defense-systems-phalanx-iron-dome",
+          "text": "Automatic defense systems (Phalanx, Iron Dome)",
+          "explanation": "Guns and missiles such as Phalanx or Iron Dome that have reacted on their own for decades"
+        },
+        {
+          "id": "harpy-drone",
+          "text": "Harpy drone",
+          "explanation": "Israeli drone that finds and destroys radar on its own; often named as an early autonomous weapon"
+        },
+        {
+          "id": "first-position-taken-only-by-robots",
+          "text": "First position taken only by robots",
+          "explanation": "Report of spring 2026 that robots alone took an enemy position"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-autonomous-weapons-should-be-banned",
+          "text": "Whether autonomous weapons should be banned",
+          "explanation": "Yes: machines must not decide on life and death (over 120 states want a treaty); no: existing law is enough, say several military powers"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "slaughterbots",
+          "text": "Slaughterbots",
+          "explanation": "2017 short film with small killer drones, made with Stuart Russell",
+          "resources": [
+            "slaughterbots"
+          ]
+        },
+        {
+          "id": "loyal-wingman",
+          "text": "Loyal wingman",
+          "explanation": "Armed drone flying beside a pilot, deciding partly for itself"
+        },
+        {
+          "id": "martens-clause",
+          "text": "Martens clause",
+          "explanation": "Without a treaty, humanity and conscience still limit war"
+        },
+        {
+          "id": "humanitarian-disarmament",
+          "text": "Humanitarian disarmament",
+          "explanation": "Banning weapons for what they do to people, as with landmines"
+        },
+        {
+          "id": "sgr-a1",
+          "text": "SGR-A1",
+          "explanation": "South Korean guard robot with a gun"
+        },
+        {
+          "id": "phalanx-ciws",
+          "text": "Phalanx CIWS",
+          "explanation": "Navy gun that shoots at missiles by itself"
+        },
+        {
+          "id": "iai-harop",
+          "text": "IAI Harop",
+          "explanation": "Drone that circles and then dives into its target"
+        },
+        {
+          "id": "ethical-governor",
+          "text": "Ethical governor",
+          "explanation": "Ronald Arkin: weapon part that stops actions against rules of war",
+          "resources": [
+            "an-ethical-governor-for-constraining-lethal-action"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

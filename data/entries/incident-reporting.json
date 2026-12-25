@@ -1,0 +1,146 @@
+{
+  "name": "Incident reporting",
+  "also_known_as": [],
+  "falls_under": [
+    "accountability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-incident-vs-ai-hazard",
+          "text": "AI incident vs AI hazard",
+          "explanation": "The OECD's terms for harm that happened and harm that could happen"
+        },
+        {
+          "id": "near-miss-reporting",
+          "text": "Near-miss reporting",
+          "explanation": "Duty to report also what almost went wrong, as in flying"
+        },
+        {
+          "id": "ai-flaw-reporting",
+          "text": "AI flaw reporting",
+          "explanation": "Telling developers about weak points before the public, as in computer security"
+        },
+        {
+          "id": "flight-recorder",
+          "text": "Flight recorder",
+          "explanation": "Every plane keeps a record for investigators; model for logs of AI agents"
+        },
+        {
+          "id": "model-forensics",
+          "text": "Model forensics",
+          "explanation": "Working out after an incident whether bad behavior came from bad goals or from a misunderstanding"
+        },
+        {
+          "id": "replaying-incidents",
+          "text": "Replaying incidents",
+          "explanation": "Restore the state before an accident and let the model run again many times, to find the cause"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "ai-incident-database-mcgregor-2020",
+          "text": "AI Incident Database (McGregor, 2020)",
+          "explanation": "Public collection of thousands of reported harms from AI",
+          "resources": [
+            "preventing-repeated-real-world-ai-failures-by-cataloging"
+          ]
+        },
+        {
+          "id": "aviation-safety-reporting-system",
+          "text": "Aviation Safety Reporting System",
+          "explanation": "US system for reporting near misses without punishment; model for AI incident reports"
+        },
+        {
+          "id": "ai-vulnerability-database-avid",
+          "text": "AI Vulnerability Database (AVID)",
+          "explanation": "Open collection of failures and weak points of AI systems"
+        },
+        {
+          "id": "aiaaic-repository",
+          "text": "AIAAIC Repository",
+          "explanation": "Independent British collection of AI incidents and scandals since 2019"
+        },
+        {
+          "id": "rogue-agent-trackers-2026",
+          "text": "Rogue agent trackers (2026)",
+          "explanation": "Several new websites of 2026 that count harmful acts by agents"
+        },
+        {
+          "id": "ai-incident-tracker-mit",
+          "text": "AI Incident Tracker (MIT)",
+          "explanation": "MIT's sorted database of real harms from AI"
+        },
+        {
+          "id": "mitre-ai-incident-sharing",
+          "text": "MITRE AI Incident Sharing",
+          "explanation": "Channel in which checked members share attacks and failures of AI without names"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "epidemiology-of-ai-harm",
+          "text": "Epidemiology of AI harm",
+          "explanation": "Idea of watching AI harm the way health offices watch diseases"
+        },
+        {
+          "id": "incident-analysis-for-ai-agents",
+          "text": "Incident analysis for AI agents",
+          "explanation": "Method for finding out why an agent did harm and which data that needs",
+          "resources": [
+            "incident-analysis-for-ai-agents"
+          ]
+        },
+        {
+          "id": "learning-from-incidents",
+          "text": "Learning from incidents",
+          "explanation": "Idea that each investigation should make the next one better, as in aviation"
+        },
+        {
+          "id": "ai-incident-review-board",
+          "text": "AI Incident Review Board",
+          "explanation": "Proposal: a body that studies large AI accidents, as others study plane crashes"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "how-fast-companies-must-report-incidents",
+          "text": "How fast companies must report incidents",
+          "explanation": "Laws and bills name one day to one month; early reports warn others, later ones are better understood"
+        },
+        {
+          "id": "whether-near-misses-must-be-reported",
+          "text": "Whether near misses must be reported",
+          "explanation": "Yes: near misses teach the most; no: a wide rule drowns offices in reports"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "oecd-ai-incidents-and-hazards-monitor-aim",
+          "text": "OECD AI Incidents and Hazards Monitor (AIM)",
+          "explanation": "Collects incidents from the news"
+        },
+        {
+          "id": "data-breach-notification-laws",
+          "text": "Data breach notification laws",
+          "explanation": "A model for reporting AI incidents"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

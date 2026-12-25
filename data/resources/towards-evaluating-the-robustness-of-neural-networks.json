@@ -1,0 +1,15 @@
+{
+  "title": "Towards Evaluating the Robustness of Neural Networks",
+  "link": "https://arxiv.org/abs/1608.04644",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2016-08-16",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "adversarial-attacks"
+  ]
+}

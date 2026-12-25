@@ -1,0 +1,235 @@
+{
+  "name": "AI safety community",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "rationalist-community",
+          "text": "Rationalist community",
+          "explanation": "People around LessWrong who train clear thinking and took up AI risk early"
+        },
+        {
+          "id": "godfathers-of-deep-learning-hinton-bengio-lecun",
+          "text": "Godfathers of deep learning (Hinton, Bengio, LeCun)",
+          "explanation": "Nickname for Geoffrey Hinton, Yoshua Bengio and Yann LeCun"
+        }
+      ]
+    },
+    {
+      "list": "Forums and places",
+      "items": [
+        {
+          "id": "ai-alignment-forum",
+          "text": "AI Alignment Forum",
+          "explanation": "Curated forum for technical alignment posts"
+        },
+        {
+          "id": "ea-forum",
+          "text": "EA Forum",
+          "explanation": "Forum of effective altruism, with much on governance and careers"
+        },
+        {
+          "id": "lighthaven-and-constellation-berkeley",
+          "text": "Lighthaven and Constellation (Berkeley)",
+          "explanation": "Berkeley places where much of the field meets: shared houses, a campus and an office"
+        },
+        {
+          "id": "london-initiative-for-safe-ai-lisa",
+          "text": "London Initiative for Safe AI (LISA)",
+          "explanation": "Shared office for the field in London"
+        },
+        {
+          "id": "university-groups",
+          "text": "University groups",
+          "explanation": "Student clubs that bring newcomers into the field"
+        },
+        {
+          "id": "china-s-ai-safety-community",
+          "text": "China's AI safety community",
+          "explanation": "Scholars and institutes in Beijing and Shanghai with growing work on frontier risks"
+        },
+        {
+          "id": "lesswrong-2009",
+          "text": "LessWrong (2009)",
+          "explanation": "Forum where much alignment research and debate appears first"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-safety-is-only-a-worry-of-rich-countries",
+          "text": "Whether AI safety is only a worry of rich countries",
+          "explanation": "Critics: people there suffer now from badly paid data work and missing access; others: loss of control stops at no border"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "roko-s-basilisk",
+          "text": "Roko's basilisk",
+          "explanation": "Thought experiment on an AI that punishes those who didn't help it"
+        },
+        {
+          "id": "death-with-dignity",
+          "text": "\"Death with dignity\"",
+          "explanation": "Eliezer Yudkowsky, 2022: improving the odds though one expects to lose",
+          "resources": [
+            "miri-announces-new-death-with-dignity-strategy"
+          ]
+        },
+        {
+          "id": "aisafety-world-map",
+          "text": "aisafety.world map",
+          "explanation": "The field drawn as a fantasy world"
+        },
+        {
+          "id": "petrov-day",
+          "text": "Petrov Day",
+          "explanation": "26 September, remembers the officer who stopped a nuclear false alarm"
+        },
+        {
+          "id": "elua",
+          "text": "Elua",
+          "explanation": "Scott Alexander: god of what people care about, against Moloch",
+          "resources": [
+            "meditations-on-moloch"
+          ]
+        },
+        {
+          "id": "hpmor",
+          "text": "HPMOR",
+          "explanation": "Harry Potter and the Methods of Rationality, Yudkowsky's fan novel",
+          "resources": [
+            "harry-potter-and-the-methods-of-rationality"
+          ]
+        },
+        {
+          "id": "lesswrong-annual-review",
+          "text": "LessWrong Annual Review",
+          "explanation": "Vote on the best posts of the year before"
+        },
+        {
+          "id": "cryonics",
+          "text": "Cryonics",
+          "explanation": "Freezing the dead in the hope of later technology"
+        },
+        {
+          "id": "bayesian-conspiracy",
+          "text": "Bayesian Conspiracy",
+          "explanation": "Yudkowsky: invented secret society of clear thinkers",
+          "resources": [
+            "initiation-ceremony"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: slang",
+      "items": [
+        {
+          "id": "notkilleveryoneism",
+          "text": "Notkilleveryoneism",
+          "explanation": "Half-joking new name for AI safety"
+        },
+        {
+          "id": "torment-nexus",
+          "text": "Torment Nexus",
+          "explanation": "Building what a novel warned of"
+        },
+        {
+          "id": "x-risk-pilled-agi-pilled-scaling-pilled",
+          "text": "X-risk pilled (AGI-pilled, scaling-pilled)",
+          "explanation": "Deeply convinced, after the red pill"
+        },
+        {
+          "id": "feel-the-agi",
+          "text": "Feel the AGI",
+          "explanation": "Ilya Sutskever: sense that AGI is near"
+        },
+        {
+          "id": "sneer-club",
+          "text": "Sneer club",
+          "explanation": "Name for people who mock rationalists"
+        },
+        {
+          "id": "ea-adjacent",
+          "text": "EA-adjacent",
+          "explanation": "Near effective altruism but not wanting to be counted in"
+        },
+        {
+          "id": "high-agency",
+          "text": "High agency",
+          "explanation": "Praise for people who act without waiting for permission"
+        },
+        {
+          "id": "ea-judo",
+          "text": "EA judo",
+          "explanation": "Turning every criticism of effective altruism into proof it works"
+        },
+        {
+          "id": "shock-level",
+          "text": "Shock level",
+          "explanation": "Eliezer Yudkowsky: how strange a future one can think about calmly",
+          "resources": [
+            "future-shock-levels"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: scenes and movements",
+      "items": [
+        {
+          "id": "dark-enlightenment",
+          "text": "Dark Enlightenment",
+          "explanation": "Neoreaction, movement against democracy"
+        },
+        {
+          "id": "cyborgs",
+          "text": "Cyborgs",
+          "explanation": "People who explore model quirks by hand and care about their inner life"
+        },
+        {
+          "id": "progress-studies",
+          "text": "Progress Studies",
+          "explanation": "Research on what drives long-run human progress"
+        },
+        {
+          "id": "cypherpunk",
+          "text": "Cypherpunk",
+          "explanation": "Movement defending freedom with strong encryption"
+        },
+        {
+          "id": "postrationalists",
+          "text": "Postrationalists",
+          "explanation": "Ex-rationalists with more room for feeling and tradition"
+        },
+        {
+          "id": "cultic-milieu",
+          "text": "Cultic milieu",
+          "explanation": "Loose scene of unusual beliefs; sometimes applied to rationalists"
+        },
+        {
+          "id": "evaporative-cooling-of-group-beliefs",
+          "text": "Evaporative cooling of group beliefs",
+          "explanation": "Doubters leave, the rest grow more extreme"
+        },
+        {
+          "id": "purity-spiral",
+          "text": "Purity spiral",
+          "explanation": "A movement drives out everyone who thinks a little differently"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

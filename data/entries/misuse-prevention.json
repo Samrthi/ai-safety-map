@@ -1,0 +1,191 @@
+{
+  "name": "Misuse prevention",
+  "also_known_as": [],
+  "falls_under": [
+    "frontier-labs"
+  ],
+  "to_know": [
+    {
+      "list": "Safeguards around the model",
+      "items": [
+        {
+          "id": "guardrails-input-output-filtering",
+          "text": "Guardrails (Input/output filtering)",
+          "explanation": "Classifiers before and after the model that stop bad content"
+        },
+        {
+          "id": "watermarking",
+          "text": "Watermarking",
+          "explanation": "Hidden marks that show a text or image was made by AI"
+        },
+        {
+          "id": "access-control",
+          "text": "Access control",
+          "explanation": "Controlling who may use a system or model, for example with accounts and permissions"
+        },
+        {
+          "id": "know-your-customer-kyc",
+          "text": "Know your customer (KYC)",
+          "explanation": "Checking who a customer is before giving access to risky abilities or large amounts of compute"
+        },
+        {
+          "id": "trusted-access",
+          "text": "Trusted access",
+          "explanation": "Checking who gets access to risky abilities"
+        },
+        {
+          "id": "usage-policies",
+          "text": "Usage policies",
+          "explanation": "Rules on what customers may do with a model"
+        },
+        {
+          "id": "age-verification",
+          "text": "Age verification",
+          "explanation": "Finding out whether a user is a child, by papers or by guessing from behavior"
+        },
+        {
+          "id": "content-moderation",
+          "text": "Content moderation",
+          "explanation": "Finding and removing forbidden content, today mostly by models"
+        },
+        {
+          "id": "age-prediction",
+          "text": "Age prediction",
+          "explanation": "Guessing from behavior whether a user is a child"
+        }
+      ]
+    },
+    {
+      "list": "Safeguards inside the model",
+      "items": [
+        {
+          "id": "refusals",
+          "text": "Refusals",
+          "explanation": "A model declines a request"
+        },
+        {
+          "id": "overrefusal",
+          "text": "Overrefusal",
+          "explanation": "A model refuses harmless requests because they look dangerous"
+        },
+        {
+          "id": "unlearning",
+          "text": "Unlearning",
+          "explanation": "Removing knowledge from a trained model"
+        },
+        {
+          "id": "pre-training-data-filtering",
+          "text": "Pre-training data filtering",
+          "explanation": "Leaving dangerous knowledge out of the training data so that it never gets learned"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "constitutional-classifiers-anthropic",
+          "text": "Constitutional classifiers (Anthropic)",
+          "explanation": "Anthropic's filters trained on rules, which stood thousands of hours of attack in 2025",
+          "resources": [
+            "constitutional-classifiers"
+          ]
+        },
+        {
+          "id": "deep-ignorance",
+          "text": "Deep Ignorance",
+          "explanation": "2025 study by EleutherAI and UK AISI showing that filtered models resist attempts to add biology knowledge better than other methods",
+          "resources": [
+            "deep-ignorance"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "threat-intelligence-reports",
+          "text": "Threat intelligence reports",
+          "explanation": "Regular company reports on misuse of their models"
+        },
+        {
+          "id": "impossibility-of-perfect-filters",
+          "text": "Impossibility of perfect filters",
+          "explanation": "Proof that a filter weaker than the model can't stop every hidden harmful request"
+        },
+        {
+          "id": "failure-of-guard-models-on-new-attacks",
+          "text": "Failure of guard models on new attacks",
+          "explanation": "They do much worse on new attacks than on the public test questions"
+        },
+        {
+          "id": "safeguards-that-also-stop-defenders",
+          "text": "Safeguards that also stop defenders",
+          "explanation": "Hugging Face could not use commercial AI to study the attack of 2026, because it refused"
+        },
+        {
+          "id": "fine-tuning-services-as-a-loophole",
+          "text": "Fine-tuning services as a loophole",
+          "explanation": "Customers can remove safeguards with data that looks harmless"
+        },
+        {
+          "id": "unlearning-vs-refusals-vs-filters",
+          "text": "Unlearning vs refusals vs filters",
+          "explanation": "Taking knowledge out, teaching the model to say no, and blocking text from outside"
+        },
+        {
+          "id": "removing-dangerous-abilities-nobody-has-found",
+          "text": "Removing dangerous abilities nobody has found",
+          "explanation": "One can only unlearn what one has found"
+        },
+        {
+          "id": "trust-and-safety-teams-t-s",
+          "text": "Trust and safety teams (T&S)",
+          "explanation": "The teams that fight abuse on a platform"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "filtering-training-data-vs-adding-safeguards-later",
+          "text": "Filtering training data vs adding safeguards later",
+          "explanation": "Filter first: what was never learned can't be brought out; guard later: defenders need the knowledge too"
+        },
+        {
+          "id": "whether-unlearning-really-deletes-knowledge",
+          "text": "Whether unlearning really deletes knowledge",
+          "explanation": "Most methods hide it, and a little new training brings it back"
+        },
+        {
+          "id": "whether-models-refuse-too-much-or-too-little",
+          "text": "Whether models refuse too much or too little",
+          "explanation": "Too much: refusing harmless questions helps nobody; too little: simple tricks still get around the refusals"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "llm-savants",
+          "text": "LLM savants",
+          "explanation": "Useful experts that know nothing dangerous"
+        },
+        {
+          "id": "llama-guard",
+          "text": "Llama Guard",
+          "explanation": "Open safety filter by Meta"
+        },
+        {
+          "id": "photodna",
+          "text": "PhotoDNA",
+          "explanation": "Recognizes known pictures of child abuse, a model for AI filters"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

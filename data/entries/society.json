@@ -1,0 +1,149 @@
+{
+  "name": "Society",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-risk-mitigation"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "systemic-safety",
+          "text": "Systemic safety",
+          "explanation": "Making society and institutions robust against AI harms, not only fixing models"
+        },
+        {
+          "id": "societal-resilience",
+          "text": "Societal resilience",
+          "explanation": "Making society able to withstand AI shocks, for example with vaccines, patches and backup systems"
+        },
+        {
+          "id": "defensive-acceleration-d-acc",
+          "text": "Defensive acceleration (d/acc)",
+          "explanation": "Vitalik Buterin's version: build what protects people and spreads power"
+        },
+        {
+          "id": "differential-technological-development-differential-ai-devel",
+          "text": "Differential technological development (differential AI development, DAID)",
+          "explanation": "Speeding up protective technology and delaying dangerous technology"
+        },
+        {
+          "id": "offense-defense-balance",
+          "text": "Offense-defense balance",
+          "explanation": "Whether a technology helps attackers or defenders more"
+        },
+        {
+          "id": "societal-adaptation",
+          "text": "Societal adaptation",
+          "explanation": "Adjusting society to cope with AI effects, instead of only limiting AI itself"
+        },
+        {
+          "id": "resist-absorb-recover-adapt",
+          "text": "Resist, absorb, recover, adapt",
+          "explanation": "Four functions of a resilient society"
+        },
+        {
+          "id": "ai-for-coordination",
+          "text": "AI for coordination",
+          "explanation": "Building AI that helps people and states find and check agreements"
+        },
+        {
+          "id": "deliberative-democracy-citizens-assemblies",
+          "text": "Deliberative democracy (citizens' assemblies)",
+          "explanation": "Drawn citizens discuss and decide; several AI projects use it"
+        }
+      ]
+    },
+    {
+      "list": "Theories of technology and society",
+      "items": [
+        {
+          "id": "technological-determinism",
+          "text": "Technological determinism",
+          "explanation": "Belief that technology shapes the future whatever people decide; both camps are accused of it"
+        },
+        {
+          "id": "technological-momentum",
+          "text": "Technological momentum",
+          "explanation": "A young technology can still be shaped; a big one shapes society"
+        },
+        {
+          "id": "social-construction-of-technology",
+          "text": "Social construction of technology",
+          "explanation": "Against technological determinism: groups of people shape what a technology becomes"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "protecting-critical-infrastructure-physical-defense",
+          "text": "Protecting critical infrastructure (physical defense)",
+          "explanation": "Protecting power, water, health and money systems against attack and failure"
+        },
+        {
+          "id": "decentralized-technologies",
+          "text": "Decentralized technologies",
+          "explanation": "Technologies spread over many places and not controlled by one actor, favored by d/acc"
+        },
+        {
+          "id": "defense-acceleration-funds",
+          "text": "Defense acceleration funds",
+          "explanation": "Public money for protective technology, in line with d/acc"
+        },
+        {
+          "id": "how-to-strengthen-human-influence",
+          "text": "How to strengthen human influence",
+          "explanation": "Faster democracy, honest AI delegates and institutions that work without needing human labor"
+        },
+        {
+          "id": "societal-adaptation-to-advanced-ai-bernardi-et-al-2024",
+          "text": "Societal Adaptation to Advanced AI (Bernardi et al., 2024)",
+          "explanation": "2024 paper by Jamie Bernardi and others: prepare society for AI, and don't only limit AI itself",
+          "resources": [
+            "societal-adaptation-to-advanced-ai"
+          ]
+        },
+        {
+          "id": "ai-tools-for-existential-security-2025",
+          "text": "AI Tools for Existential Security (2025)",
+          "explanation": "Essay of 2025 on building helpful AI tools early, such as tools for reasoning and coordination",
+          "resources": [
+            "ai-tools-for-existential-security"
+          ]
+        },
+        {
+          "id": "what-makes-a-society-resilient",
+          "text": "What makes a society resilient",
+          "explanation": "An open question; hardly any measure has been tested"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "slowing-ai-down-vs-making-the-world-stronger",
+          "text": "Slowing AI down vs making the world stronger",
+          "explanation": "Slow down: some harm can never be undone; strengthen: defense and good institutions help against every danger; or both"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "stasis-vs-dynamism",
+          "text": "Stasis vs dynamism",
+          "explanation": "Helen Toner: safety through control or through open experiment",
+          "resources": [
+            "in-search-of-a-dynamist-vision-for-safe-superhuman-ai"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Defeating Prompt Injections by Design",
+  "link": "https://arxiv.org/abs/2503.18813",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2025-03-24",
+  "words": null,
+  "minutes": null,
+  "explains": [
+    "prompt-injection"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

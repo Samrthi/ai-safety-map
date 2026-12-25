@@ -1,0 +1,110 @@
+{
+  "name": "Deterrence",
+  "also_known_as": [
+    "ASI deterrence"
+  ],
+  "falls_under": [
+    "endgame-strategies"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "deterrence-by-denial-and-by-punishment",
+          "text": "Deterrence by denial and by punishment",
+          "explanation": "Making an attack hopeless, or threatening revenge"
+        },
+        {
+          "id": "first-strike-and-second-strike",
+          "text": "First strike and second strike",
+          "explanation": "Second strike is the ability to hit back after a nuclear attack; first strike is attacking first because the first blow decides"
+        },
+        {
+          "id": "mutual-assured-ai-malfunction-maim",
+          "text": "Mutual assured AI malfunction (MAIM)",
+          "explanation": "Idea by Dan Hendrycks, Eric Schmidt and Alexandr Wang that states would sabotage any rival's grab for superintelligence"
+        },
+        {
+          "id": "credible-threats",
+          "text": "Credible threats",
+          "explanation": "A threat that others believe, even though carrying it out would hurt the one who made it"
+        },
+        {
+          "id": "strategic-stability",
+          "text": "Strategic stability",
+          "explanation": "No side has a reason to strike first; AI may weaken this"
+        }
+      ]
+    },
+    {
+      "list": "About mutual assured AI malfunction (MAIM)",
+      "items": [
+        {
+          "id": "comparison-with-mutual-assured-destruction-mad",
+          "text": "Comparison with Mutual Assured Destruction (MAD)",
+          "explanation": "Mutual assured destruction: a nuclear balance in which any attack means the end of both"
+        },
+        {
+          "id": "covert-sabotage-of-training-runs",
+          "text": "Covert sabotage of training runs",
+          "explanation": "Secretly spoiling a rival's training run, for example by cyberattack or insiders"
+        },
+        {
+          "id": "physical-attacks-on-ai-infrastructure",
+          "text": "Physical attacks on AI infrastructure",
+          "explanation": "Strikes on data centers or power supply to stop a rival's AI project"
+        },
+        {
+          "id": "transparency-into-datacenter-operations",
+          "text": "Transparency into datacenter operations",
+          "explanation": "Rivals can only trust each other if they can see roughly what runs in large data centers"
+        },
+        {
+          "id": "superintelligence-strategy-hendrycks-schmidt-wang-2025",
+          "text": "Superintelligence Strategy (Hendrycks, Schmidt & Wang, 2025)",
+          "explanation": "Paper by Dan Hendrycks, Eric Schmidt and Alexandr Wang of March 2025: deterrence, nonproliferation and competitiveness",
+          "resources": [
+            "superintelligence-strategy"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-threatened-sabotage-is-a-stable-deterrent",
+          "text": "Whether threatened sabotage is a stable deterrent",
+          "explanation": "Yes: no rival would let another win everything; no: progress is hard to see, and attacks may start a war"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "cyber-deterrence",
+          "text": "Cyber deterrence",
+          "explanation": "Can threats to strike back stop attacks by states?"
+        },
+        {
+          "id": "brinkmanship",
+          "text": "Brinkmanship",
+          "explanation": "Going to the edge of disaster so the other side gives in"
+        },
+        {
+          "id": "extended-deterrence",
+          "text": "Extended deterrence",
+          "explanation": "Protecting allies with one's own threat to strike back"
+        },
+        {
+          "id": "integrated-deterrence",
+          "text": "Integrated deterrence",
+          "explanation": "US idea of scaring off enemies with all state means at once"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,179 @@
+{
+  "name": "Biological risk",
+  "also_known_as": [],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-enabled-biological-uplift",
+          "text": "AI-enabled biological uplift",
+          "explanation": "Danger that AI helps to create or spread dangerous germs or toxins"
+        },
+        {
+          "id": "biological-design-tools-bdt",
+          "text": "Biological design tools (BDT)",
+          "explanation": "Specialized model that designs proteins, genes or viruses"
+        },
+        {
+          "id": "tacit-knowledge",
+          "text": "Tacit knowledge",
+          "explanation": "Practical skill that is hard to write down, seen as the main barrier to building bioweapons"
+        },
+        {
+          "id": "dual-use-research-of-concern-durc",
+          "text": "Dual-use research of concern (DURC)",
+          "explanation": "Official name for research that could easily be misused"
+        },
+        {
+          "id": "gain-of-function-research-gof",
+          "text": "Gain-of-function research (GOF)",
+          "explanation": "Experiments that give germs new abilities"
+        },
+        {
+          "id": "mirror-life",
+          "text": "Mirror life",
+          "explanation": "Bacteria built from mirror-image molecules, which could escape immune systems; scientists warned against them in December 2024"
+        },
+        {
+          "id": "biosafety-levels-bsl",
+          "text": "Biosafety levels (BSL)",
+          "explanation": "Four grades of protection in laboratories; not the same as AI safety levels, which were modeled on them"
+        },
+        {
+          "id": "cloud-laboratories",
+          "text": "Cloud laboratories",
+          "explanation": "Lab with robots that can be run over the internet"
+        },
+        {
+          "id": "synthetic-biology",
+          "text": "Synthetic biology",
+          "explanation": "Building or changing living things by design"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "engineered-pandemics",
+          "text": "Engineered pandemics",
+          "explanation": "Pandemics caused on purpose or by accident with germs made or changed by people"
+        },
+        {
+          "id": "sources-of-biological-risk-natural-accidental-deliberate",
+          "text": "Sources of biological risk (natural, accidental, deliberate)",
+          "explanation": "Outbreaks from nature, from laboratory accidents or from attacks"
+        },
+        {
+          "id": "bioterrorism",
+          "text": "Bioterrorism",
+          "explanation": "Attack with germs or poison from living things by a person or group"
+        },
+        {
+          "id": "non-state-actors-aum-shinrikyo-isis",
+          "text": "Non-state actors (Aum Shinrikyo, ISIS)",
+          "explanation": "Groups such as Aum Shinrikyo, whose 1995 sarin attack showed both the will and the difficulties of terrorists"
+        },
+        {
+          "id": "historical-bioweapons-programs",
+          "text": "Historical bioweapons programs",
+          "explanation": "The Soviet Union ran the largest one in secret even after the ban of 1972"
+        },
+        {
+          "id": "democratization-of-biotechnology",
+          "text": "Democratization of biotechnology",
+          "explanation": "Tools that only big laboratories once had are getting cheap and easy to buy"
+        },
+        {
+          "id": "drug-discovery-model-turned-to-chemical-weapons-2022",
+          "text": "Drug discovery model turned to chemical weapons (2022)",
+          "explanation": "2022 demonstration in which a drug model proposed 40,000 possible poisons in six hours",
+          "resources": [
+            "dual-use-of-artificial-intelligence-powered-drug-discovery"
+          ]
+        },
+        {
+          "id": "step-by-step-instructions-from-chatbots",
+          "text": "Step-by-step instructions from chatbots",
+          "explanation": "Fear that a chatbot guides a beginner through making something dangerous"
+        },
+        {
+          "id": "attacker-advantage",
+          "text": "Attacker advantage",
+          "explanation": "In biology attacking is easier than defending, since defenders must guard against every pathogen"
+        },
+        {
+          "id": "chatbots-vs-biological-design-tools",
+          "text": "Chatbots vs biological design tools",
+          "explanation": "Chatbots widen access to known weapons, while design tools may make worse weapons possible"
+        },
+        {
+          "id": "rand-red-team-study-on-bioweapons-2024",
+          "text": "RAND red-team study on bioweapons (2024)",
+          "explanation": "2024 study that found no significant help from the language models of that time",
+          "resources": [
+            "does-ai-increase-the-operational-risk-of-biological-attacks"
+          ]
+        },
+        {
+          "id": "novice-uplift-study-2026",
+          "text": "Novice uplift study (2026)",
+          "explanation": "2026 comparison of beginners with and without language models on eight biosecurity tasks",
+          "resources": [
+            "llm-novice-uplift-on-dual-use-in-silico-biology-tasks"
+          ]
+        },
+        {
+          "id": "horsepox-synthesis-2017",
+          "text": "Horsepox synthesis (2017)",
+          "explanation": "Scientists rebuilt an extinct relative of smallpox from ordered DNA in 2017, which showed how easy it had become"
+        },
+        {
+          "id": "help-with-chemical-weapons",
+          "text": "Help with chemical weapons",
+          "explanation": "Help with making or using poisons such as nerve agents"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-really-helps-to-build-bioweapons",
+          "text": "Whether AI really helps to build bioweapons",
+          "explanation": "Yes: models beat most virologists on practical questions; not much: hands-on skill, materials and organization are the real barriers"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "pathogens-with-enhanced-pandemic-potential-pepp",
+          "text": "Pathogens with enhanced pandemic potential (PEPP)",
+          "explanation": "Official US term"
+        },
+        {
+          "id": "virus-hunting",
+          "text": "Virus hunting",
+          "explanation": "Collecting unknown animal viruses, disputed"
+        },
+        {
+          "id": "design-build-test-learn-cycle-dbtl",
+          "text": "Design-build-test-learn cycle (DBTL)",
+          "explanation": "Which AI may shorten"
+        },
+        {
+          "id": "wet-lab",
+          "text": "Wet lab",
+          "explanation": "Work with real liquids and cells, not on a computer"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

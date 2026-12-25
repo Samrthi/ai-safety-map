@@ -1,0 +1,2 @@
+# Lets index.html read the JSON files under data/
+data_dir: data

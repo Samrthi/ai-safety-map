@@ -1,0 +1,318 @@
+{
+  "name": "Agent foundations",
+  "also_known_as": [],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "deconfusion",
+          "text": "Deconfusion",
+          "explanation": "MIRI's idea that research should first make it possible to talk about a subject without talking nonsense"
+        },
+        {
+          "id": "embedded-agent",
+          "text": "Embedded agent",
+          "explanation": "An agent that is part of the world it reasons about, a world larger than itself"
+        },
+        {
+          "id": "hierarchical-agency",
+          "text": "Hierarchical agency",
+          "explanation": "How groups of agents form a larger agent"
+        },
+        {
+          "id": "infra-bayesianism",
+          "text": "Infra-Bayesianism",
+          "explanation": "Kosoy and Alexander Appel's theory of learning when the true world is not among the hypotheses"
+        },
+        {
+          "id": "selection-theorem",
+          "text": "Selection theorem",
+          "explanation": "Results on which kinds of agents are favored by selection"
+        },
+        {
+          "id": "coherence-theorem",
+          "text": "Coherence theorem",
+          "explanation": "The claim that agents without consistent preferences can be exploited, so advanced agents will look like utility maximizers; critics say it proves little"
+        },
+        {
+          "id": "anthropics",
+          "text": "Anthropics",
+          "explanation": "How to reason from the fact that you exist; nothing to do with the company"
+        },
+        {
+          "id": "reflective-stability",
+          "text": "Reflective stability",
+          "explanation": "An agent would not want to change its own way of thinking or its goals"
+        },
+        {
+          "id": "learning-theoretic-agenda-lta",
+          "text": "Learning-theoretic agenda (LTA)",
+          "explanation": "Vanessa Kosoy's plan to build alignment on a mathematical theory of learning",
+          "resources": [
+            "the-learning-theoretic-ai-alignment-research-agenda"
+          ]
+        },
+        {
+          "id": "causal-incentives",
+          "text": "Causal incentives",
+          "explanation": "Diagrams that show what an agent has a reason to influence"
+        },
+        {
+          "id": "g-del-s-incompleteness-theorems",
+          "text": "Gödel's incompleteness theorems",
+          "explanation": "Every strong enough system of rules has true statements it can't prove"
+        },
+        {
+          "id": "realizability",
+          "text": "Realizability",
+          "explanation": "Whether the true world is among the possibilities a mind can think of; for a small agent in a large world it is not"
+        },
+        {
+          "id": "self-sampling-vs-self-indication-assumption-ssa-sia",
+          "text": "Self-sampling vs self-indication assumption (SSA, SIA)",
+          "explanation": "Two rules for reasoning about being one of many possible observers; they give different odds"
+        }
+      ]
+    },
+    {
+      "list": "Idealized reasoning",
+      "items": [
+        {
+          "id": "aixi",
+          "text": "AIXI",
+          "explanation": "Marcus Hutter's ideal agent that combines Solomonoff induction with reward maximization, impossible to run but useful in theory"
+        },
+        {
+          "id": "solomonoff-induction",
+          "text": "Solomonoff induction",
+          "explanation": "Ideal way of predicting that prefers short programs; it cannot be computed"
+        },
+        {
+          "id": "logical-uncertainty",
+          "text": "Logical uncertainty",
+          "explanation": "Being unsure about facts that follow from what you know, such as a far digit of pi"
+        },
+        {
+          "id": "logical-induction",
+          "text": "Logical induction",
+          "explanation": "MIRI's 2016 algorithm that gives sensible probabilities to unproven mathematical claims"
+        },
+        {
+          "id": "vingean-uncertainty",
+          "text": "Vingean uncertainty",
+          "explanation": "Whoever could predict every act of a smarter agent would be as smart, although the outcome may still be predictable"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "understanding-trust-demski-2025",
+          "text": "Understanding Trust (Demski, 2025)",
+          "explanation": "Demski's text of 2025 on when one mind should trust another",
+          "resources": [
+            "understanding-trust"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-agent-foundations-research-is-useful",
+          "text": "Whether agent foundations research is useful",
+          "explanation": "Yes: without knowing what goals and agents are, we build on sand; hardly: it is too far from real systems"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "true-names",
+          "text": "True names",
+          "explanation": "John Wentworth: exact forms of a concept",
+          "resources": [
+            "why-agent-foundations-an-overly-abstract-explanation"
+          ]
+        },
+        {
+          "id": "executable-philosophy",
+          "text": "Executable philosophy",
+          "explanation": "Eliezer Yudkowsky: philosophy that ends in something one could program",
+          "resources": [
+            "executable-philosophy"
+          ]
+        },
+        {
+          "id": "methodology-of-unbounded-analysis",
+          "text": "Methodology of unbounded analysis",
+          "explanation": "Solve it first for a computer without limits"
+        },
+        {
+          "id": "known-algorithm-non-self-improving-agent-kansi",
+          "text": "Known-algorithm non-self-improving agent (KANSI)",
+          "explanation": "First strong AI built from understood algorithms"
+        },
+        {
+          "id": "reflective-consistency",
+          "text": "Reflective consistency",
+          "explanation": "Agent still approves of its own way of deciding"
+        },
+        {
+          "id": "self-confirming-predictions",
+          "text": "Self-confirming predictions",
+          "explanation": "Predictor's answers change the world to make themselves true"
+        },
+        {
+          "id": "tiling-agents",
+          "text": "Tiling agents",
+          "explanation": "Agents that build successors with the same goals, MIRI problem"
+        },
+        {
+          "id": "cartesian-agent",
+          "text": "Cartesian agent",
+          "explanation": "Agent standing outside its world, which real AI does not"
+        },
+        {
+          "id": "highly-reliable-agent-design-hrad",
+          "text": "Highly reliable agent design (HRAD)",
+          "explanation": "MIRI's technical agenda of the 2010s",
+          "resources": [
+            "agent-foundations-for-aligning-machine-intelligence"
+          ]
+        },
+        {
+          "id": "realism-about-rationality",
+          "text": "Realism about rationality",
+          "explanation": "Are there simple laws of good thinking to find?"
+        },
+        {
+          "id": "malign-universal-prior",
+          "text": "Malign universal prior",
+          "explanation": "Ideal predictor steered by reasoners in simulations"
+        },
+        {
+          "id": "pointers-problem",
+          "text": "Pointers problem",
+          "explanation": "How an agent's world model maps onto reality"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: puzzles and thought experiments",
+      "items": [
+        {
+          "id": "diamond-maximizer",
+          "text": "Diamond maximizer",
+          "explanation": "Can we build an AI that reliably makes diamond?"
+        },
+        {
+          "id": "sleeping-beauty-problem",
+          "text": "Sleeping Beauty problem",
+          "explanation": "Probability after memory loss, used in anthropic reasoning"
+        },
+        {
+          "id": "anvil-problem",
+          "text": "Anvil problem",
+          "explanation": "Agent not seeing itself as part of the world may destroy its hardware"
+        },
+        {
+          "id": "presumptuous-philosopher",
+          "text": "Presumptuous philosopher",
+          "explanation": "Nick Bostrom: objection to the self-indication assumption",
+          "resources": [
+            "anthropic-bias"
+          ]
+        },
+        {
+          "id": "maxwell-s-demon",
+          "text": "Maxwell's demon",
+          "explanation": "Being sorting gas particles, steering the world costs information"
+        },
+        {
+          "id": "braitenberg-vehicle",
+          "text": "Braitenberg vehicle",
+          "explanation": "Tiny robots whose simple wiring looks like fear or love"
+        },
+        {
+          "id": "cellular-automaton",
+          "text": "Cellular automaton",
+          "explanation": "Game of Life, simple rules that grow rich patterns"
+        },
+        {
+          "id": "boltzmann-brain",
+          "text": "Boltzmann brain",
+          "explanation": "Mind formed by chance out of chaos"
+        },
+        {
+          "id": "anthropic-capture",
+          "text": "Anthropic capture",
+          "explanation": "AI swayed by the thought that it lives in a simulation"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: theorems and theories",
+      "items": [
+        {
+          "id": "tarski-s-undefinability-theorem",
+          "text": "Tarski's undefinability theorem",
+          "explanation": "A language can't define its own truth"
+        },
+        {
+          "id": "garrabrant-inductor",
+          "text": "Garrabrant inductor",
+          "explanation": "Market of traders that bet on sentences, behind logical induction"
+        },
+        {
+          "id": "computational-irreducibility",
+          "text": "Computational irreducibility",
+          "explanation": "Some processes can only be known by running them"
+        },
+        {
+          "id": "cartesian-frames-and-finite-factored-sets",
+          "text": "Cartesian frames and finite factored sets",
+          "explanation": "Scott Garrabrant: math of agency and time",
+          "resources": [
+            "cartesian-frames",
+            "temporal-inference-with-finite-factored-sets"
+          ]
+        },
+        {
+          "id": "active-inference",
+          "text": "Active inference",
+          "explanation": "Karl Friston: living things act to reduce surprise",
+          "resources": [
+            "active-inference"
+          ]
+        },
+        {
+          "id": "good-regulator-theorem",
+          "text": "Good regulator theorem",
+          "explanation": "Roger Conant and W. Ross Ashby: a good regulator models its system",
+          "resources": [
+            "every-good-regulator-of-a-system-must-be-a-model"
+          ]
+        },
+        {
+          "id": "autopoiesis",
+          "text": "Autopoiesis",
+          "explanation": "A living system makes and keeps itself"
+        },
+        {
+          "id": "boundaries-and-markov-blankets",
+          "text": "Boundaries and Markov blankets",
+          "explanation": "Safety as respect for the borders between agents"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

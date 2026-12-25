@@ -1,0 +1,15 @@
+{
+  "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+  "link": "https://transformer-circuits.pub/2023/monosemantic-features",
+  "by": [],
+  "platform": "Transformer Circuits",
+  "type": "paper",
+  "published": "2023",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "sparse-autoencoders"
+  ]
+}

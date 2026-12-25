@@ -1,0 +1,225 @@
+{
+  "name": "EU AI Act",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-governance-in-the-european-union"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "provider-vs-deployer",
+          "text": "Provider vs deployer",
+          "explanation": "Who builds or sells a system, and who uses it in their work; the law gives them different duties"
+        },
+        {
+          "id": "downstream-providers",
+          "text": "Downstream providers",
+          "explanation": "Company that builds a product on somebody else's model"
+        },
+        {
+          "id": "post-market-monitoring",
+          "text": "Post-market monitoring",
+          "explanation": "Duty to keep watching a system after it was sold"
+        },
+        {
+          "id": "serious-incidents",
+          "text": "Serious incidents",
+          "explanation": "Event with grave harm that must be reported under the EU AI Act"
+        },
+        {
+          "id": "presumption-of-conformity",
+          "text": "Presumption of conformity",
+          "explanation": "Who follows an official standard counts as following the law"
+        },
+        {
+          "id": "high-impact-capabilities",
+          "text": "High-impact capabilities",
+          "explanation": "Abilities at least as strong as those of the most advanced models; they make a model a systemic risk under EU law"
+        },
+        {
+          "id": "intended-purpose",
+          "text": "Intended purpose",
+          "explanation": "The use a provider states for its AI system; it decides which duties of the AI Act apply"
+        },
+        {
+          "id": "reasonably-foreseeable-misuse",
+          "text": "Reasonably foreseeable misuse",
+          "explanation": "Wrong use a maker must expect and plan for"
+        },
+        {
+          "id": "quality-management-system",
+          "text": "Quality management system",
+          "explanation": "Written procedures that the EU AI Act demands from makers of high-risk systems"
+        },
+        {
+          "id": "national-competent-authorities",
+          "text": "National competent authorities",
+          "explanation": "Office that each EU country must name to enforce the AI Act"
+        },
+        {
+          "id": "delegated-and-implementing-acts",
+          "text": "Delegated and implementing acts",
+          "explanation": "Rules by which the Commission fills in the details of an EU law later"
+        },
+        {
+          "id": "qualified-alert",
+          "text": "Qualified alert",
+          "explanation": "Warning of the EU's scientific panel that a model may bring systemic risk; it opens the way to action"
+        },
+        {
+          "id": "harmonised-standards-cen-cenelec-jtc-21",
+          "text": "Harmonised standards (CEN-CENELEC JTC 21)",
+          "explanation": "Official European standards that show how to follow the AI Act; they are years late"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "prohibited-practices-unacceptable-risk",
+          "text": "Prohibited practices (unacceptable risk)",
+          "explanation": "Banned uses such as social scoring and most live face recognition by police, since February 2025"
+        },
+        {
+          "id": "high-risk-systems",
+          "text": "High-risk systems",
+          "explanation": "AI in listed sensitive areas that must meet seven requirements in the EU, from good data to human oversight"
+        },
+        {
+          "id": "limited-risk-transparency-duties",
+          "text": "Limited risk (transparency duties)",
+          "explanation": "Class in the EU's AI law in which one must only tell people that they deal with AI"
+        },
+        {
+          "id": "obligations-for-general-purpose-ai-models",
+          "text": "Obligations for general-purpose AI models",
+          "explanation": "Duties for makers of general-purpose models, such as documentation; more for systemic-risk models"
+        },
+        {
+          "id": "systemic-risk-threshold-10-25-flop",
+          "text": "Systemic risk threshold (10^25 FLOP)",
+          "explanation": "Amount of training computing from which EU law presumes a systemic risk"
+        },
+        {
+          "id": "fines-for-violations",
+          "text": "Fines for violations",
+          "explanation": "Up to 35 million euros or 7 percent of a company's worldwide sales"
+        },
+        {
+          "id": "stages-of-coming-into-force",
+          "text": "Stages of coming into force",
+          "explanation": "Bans since February 2025, duties for general-purpose models since August 2025, most of the rest from 2026 to 2028"
+        },
+        {
+          "id": "exemptions-military-open-source-research",
+          "text": "Exemptions (military, open source, research)",
+          "explanation": "The Act leaves out military use and research, and eases duties for open-source models"
+        },
+        {
+          "id": "digital-omnibus",
+          "text": "Digital Omnibus",
+          "explanation": "EU package proposed in November 2025 and passed in June 2026 that moved duties for high-risk AI to December 2027 and August 2028"
+        },
+        {
+          "id": "human-oversight-of-high-risk-ai-article-14",
+          "text": "Human oversight of high-risk AI (Article 14)",
+          "explanation": "Rule that people must be able to watch, stop and overrule high-risk AI"
+        },
+        {
+          "id": "deadline-for-reporting-serious-incidents-article-73",
+          "text": "Deadline for reporting serious incidents (Article 73)",
+          "explanation": "EU rule: makers of high-risk AI must report serious incidents within 15 days"
+        },
+        {
+          "id": "powers-of-the-ai-office-articles-91-to-93",
+          "text": "Powers of the AI Office (Articles 91 to 93)",
+          "explanation": "Powers of the AI Office to ask for papers, test models and order changes"
+        },
+        {
+          "id": "emotion-recognition",
+          "text": "Emotion recognition",
+          "explanation": "AI that guesses feelings from faces or voices; forbidden at work and in schools in the EU"
+        },
+        {
+          "id": "ban-on-nudification-apps",
+          "text": "Ban on nudification apps",
+          "explanation": "From December 2026 the AI Act forbids AI made for sexual images without consent or of children"
+        },
+        {
+          "id": "first-enforcement-for-general-purpose-models-2026",
+          "text": "First enforcement for general-purpose models (2026)",
+          "explanation": "Requests of autumn 2026 to more than 30 companies"
+        },
+        {
+          "id": "gap-for-chains-of-agents",
+          "text": "Gap for chains of agents",
+          "explanation": "The rules on serious incidents think of one system and miss failures of many"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-the-ai-act-covers-models-used-only-inside-a-company",
+          "text": "Whether the AI Act covers models used only inside a company",
+          "explanation": "Yes, when effects reach the EU; no: the law speaks of placing a product on the market"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "new-legislative-framework",
+          "text": "New Legislative Framework",
+          "explanation": "EU product safety system with the CE mark, base of the AI Act"
+        },
+        {
+          "id": "fundamental-rights-impact-assessment",
+          "text": "Fundamental rights impact assessment",
+          "explanation": "FRIA: some users of high-risk AI must examine effects on rights"
+        },
+        {
+          "id": "ai-literacy-duty",
+          "text": "AI literacy duty",
+          "explanation": "Article 4: staff must understand the AI they use"
+        },
+        {
+          "id": "placing-on-the-market",
+          "text": "Placing on the market",
+          "explanation": "First supply of an AI system in the EU, when most duties start"
+        },
+        {
+          "id": "substantial-modification",
+          "text": "Substantial modification",
+          "explanation": "Change so big a system counts as new and is checked again"
+        },
+        {
+          "id": "notified-body",
+          "text": "Notified body",
+          "explanation": "Independent organization approved to check products before sale"
+        },
+        {
+          "id": "ce-marking",
+          "text": "CE marking",
+          "explanation": "Sign that a product meets EU rules"
+        },
+        {
+          "id": "common-specification",
+          "text": "Common specification",
+          "explanation": "Technical rules the Commission writes if no standard exists"
+        },
+        {
+          "id": "recital",
+          "text": "Recital",
+          "explanation": "Explanation at the start of an EU law, not binding"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

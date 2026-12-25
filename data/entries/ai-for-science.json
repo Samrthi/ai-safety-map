@@ -1,0 +1,114 @@
+{
+  "name": "AI for science",
+  "also_known_as": [
+    "AI in science"
+  ],
+  "falls_under": [
+    "ai-applications"
+  ],
+  "to_know": [
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "alphafold",
+          "text": "AlphaFold",
+          "explanation": "DeepMind's system that predicts protein structures, honored with the 2024 Nobel Prize in Chemistry"
+        },
+        {
+          "id": "alphagenome-dna",
+          "text": "AlphaGenome (DNA)",
+          "explanation": "Google DeepMind's model that reads long stretches of DNA"
+        },
+        {
+          "id": "alphaevolve-faster-algorithms",
+          "text": "AlphaEvolve (faster algorithms)",
+          "explanation": "Google DeepMind's 2025 coding agent that finds better algorithms by evolution"
+        },
+        {
+          "id": "alphachip-chip-design",
+          "text": "AlphaChip (chip design)",
+          "explanation": "Google DeepMind system that plans the layout of chips"
+        },
+        {
+          "id": "alphaproof-and-alphageometry-mathematics",
+          "text": "AlphaProof and AlphaGeometry (mathematics)",
+          "explanation": "Systems that reached silver at the International Mathematical Olympiad in 2024"
+        },
+        {
+          "id": "openai-s-bulk-release-of-mathematical-papers-2026",
+          "text": "OpenAI's bulk release of mathematical papers (2026)",
+          "explanation": "On 6 October 2026 OpenAI put out 722 texts with proofs of open problems at once; mathematicians could hardly check them"
+        },
+        {
+          "id": "ai-co-scientist-google",
+          "text": "AI co-scientist (Google)",
+          "explanation": "Google's multi-agent system of 2025 that proposes research hypotheses"
+        },
+        {
+          "id": "ai-scientist-sakana-ai",
+          "text": "AI Scientist (Sakana AI)",
+          "explanation": "System of the Japanese company Sakana AI that writes whole research papers by itself"
+        },
+        {
+          "id": "self-driving-laboratories",
+          "text": "Self-driving laboratories",
+          "explanation": "Lab in which AI plans experiments and robots carry them out"
+        },
+        {
+          "id": "automated-theorem-proving-atp",
+          "text": "Automated theorem proving (ATP)",
+          "explanation": "Programs that prove mathematical statements"
+        },
+        {
+          "id": "evo-2",
+          "text": "Evo 2",
+          "explanation": "Open model trained on the genomes of all kinds of life"
+        },
+        {
+          "id": "nobel-turing-challenge",
+          "text": "Nobel Turing Challenge",
+          "explanation": "Build an AI by 2050 that makes discoveries worth a Nobel prize"
+        },
+        {
+          "id": "erd-s-problems-solved-by-ai-since-2026",
+          "text": "Erdős problems solved by AI (since 2026)",
+          "explanation": "List of open mathematics puzzles; since early 2026 AI solves some of them"
+        },
+        {
+          "id": "proof-of-the-riemann-hypothesis-with-claude-2026",
+          "text": "Proof of the Riemann hypothesis with Claude (2026)",
+          "explanation": "A mathematician at Anthropic and Claude presented a proof of a problem open since 1859; so far only a computer has checked it"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-speeds-up-science-or-floods-it",
+          "text": "Whether AI speeds up science or floods it",
+          "explanation": "AI finds results faster, but it also produces plausible, empty papers that people have to check"
+        },
+        {
+          "id": "whether-human-research-mathematics-is-ending",
+          "text": "Whether human research mathematics is ending",
+          "explanation": "In 2026 AI solved some open problems; people may turn to choosing questions and explaining results"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "eroom-s-law",
+          "text": "Eroom's law",
+          "explanation": "Drug research gets costlier over time, Moore's law backwards"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities"
+  ]
+}

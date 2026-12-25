@@ -1,0 +1,312 @@
+{
+  "name": "Policymaking",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "evidence-dilemma",
+          "text": "Evidence dilemma",
+          "explanation": "Acting early risks bad rules, waiting for proof risks being too late"
+        },
+        {
+          "id": "regulatory-capture",
+          "text": "Regulatory capture",
+          "explanation": "The regulated industry steers its regulator"
+        },
+        {
+          "id": "revolving-door",
+          "text": "Revolving door",
+          "explanation": "People move between regulators and the companies they regulate"
+        },
+        {
+          "id": "policy-window",
+          "text": "Policy window",
+          "explanation": "Short time in which a law suddenly becomes possible"
+        },
+        {
+          "id": "think-tanks",
+          "text": "Think tanks",
+          "explanation": "Institute that writes policy ideas"
+        },
+        {
+          "id": "notice-and-comment",
+          "text": "Notice and comment",
+          "explanation": "US authorities must publish a planned rule and answer comments before it counts"
+        }
+      ]
+    },
+    {
+      "list": "Approaches to policy",
+      "items": [
+        {
+          "id": "precautionary-principle",
+          "text": "Precautionary principle",
+          "explanation": "Take protective action before there is full proof of harm"
+        },
+        {
+          "id": "permissionless-innovation",
+          "text": "Permissionless innovation",
+          "explanation": "New technology should be allowed until harm is proven"
+        },
+        {
+          "id": "anticipatory-governance",
+          "text": "Anticipatory governance",
+          "explanation": "Preparing for a technology before it is there"
+        },
+        {
+          "id": "adaptive-regulation",
+          "text": "Adaptive regulation",
+          "explanation": "Rules that are checked and changed at fixed times as the technology moves"
+        },
+        {
+          "id": "technology-assessment",
+          "text": "Technology assessment",
+          "explanation": "Study of a technology's effects before decisions, done by offices for parliaments"
+        },
+        {
+          "id": "polycentric-governance",
+          "text": "Polycentric governance",
+          "explanation": "Elinor Ostrom's idea of many overlapping centers of decision instead of one",
+          "resources": [
+            "beyond-markets-and-states"
+          ]
+        },
+        {
+          "id": "low-regret-policies",
+          "text": "Low-regret policies",
+          "explanation": "Steps that make sense whatever happens; name of a 2026 list for preparing for automated AI research"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-to-analyze-a-policy-proposal",
+          "text": "How to analyze a policy proposal",
+          "explanation": "Who must do what, who checks it, what does it cost, and how could it fail?"
+        },
+        {
+          "id": "making-policy-under-uncertainty",
+          "text": "Making policy under uncertainty",
+          "explanation": "Methods for plans that hold in many futures when nobody can agree on probabilities"
+        },
+        {
+          "id": "enforcement-of-ai-regulation",
+          "text": "Enforcement of AI regulation",
+          "explanation": "Making sure that rules are followed, with checks and punishment"
+        },
+        {
+          "id": "public-sector-technical-capacity",
+          "text": "Public-sector technical capacity",
+          "explanation": "How many experts a government has who understand AI technology"
+        },
+        {
+          "id": "administrative-capacity-of-regulators",
+          "text": "Administrative capacity of regulators",
+          "explanation": "How well a government can carry out what it has decided; many doubt that agencies can keep up with AI"
+        },
+        {
+          "id": "emergency-preparedness-and-response-powers",
+          "text": "Emergency preparedness and response powers",
+          "explanation": "Powers for governments to act fast in a crisis, such as an AI that gets out of control"
+        },
+        {
+          "id": "agora",
+          "text": "AGORA",
+          "explanation": "CSET's collection of AI laws and policies"
+        },
+        {
+          "id": "pitfalls-of-evidence-based-ai-policy-2025",
+          "text": "Pitfalls of Evidence-Based AI Policy (2025)",
+          "explanation": "2025 paper that demanding perfect evidence first can block needed rules",
+          "resources": [
+            "pitfalls-of-evidence-based-ai-policy"
+          ]
+        },
+        {
+          "id": "shortage-of-independent-experts",
+          "text": "Shortage of independent experts",
+          "explanation": "Most experts work for the companies, so states lack neutral advice"
+        },
+        {
+          "id": "seeing-like-a-state",
+          "text": "Seeing Like a State",
+          "explanation": "James C. Scott's book on how great plans fail because they only see what can be measured",
+          "resources": [
+            "seeing-like-a-state"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-safety-rules-mainly-protect-the-big-companies",
+          "text": "Whether safety rules mainly protect the big companies",
+          "explanation": "Yes: only rich firms can pay for licenses and tests; no: the rules bind only the largest, who fought them hardest"
+        },
+        {
+          "id": "safety-vs-freedom",
+          "text": "Safety vs freedom",
+          "explanation": "How much control over AI and its users is worth the danger that it prevents"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "baptists-and-bootleggers",
+          "text": "Baptists and bootleggers",
+          "explanation": "Bruce Yandle: good motives and profit behind the same law",
+          "resources": [
+            "bootleggers-and-baptists"
+          ]
+        },
+        {
+          "id": "levels-of-friction",
+          "text": "Levels of friction",
+          "explanation": "How hard a rule makes something"
+        },
+        {
+          "id": "cooling-off-period",
+          "text": "Cooling-off period",
+          "explanation": "Waiting time before somebody may work for the other side"
+        },
+        {
+          "id": "white-paper",
+          "text": "White paper",
+          "explanation": "Report that explains a problem and proposes a plan"
+        },
+        {
+          "id": "request-for-information-rfi",
+          "text": "Request for information (RFI)",
+          "explanation": "An agency asks for opinions before it writes rules"
+        },
+        {
+          "id": "legal-singularity",
+          "text": "Legal singularity",
+          "explanation": "Imagined future where AI makes law complete and clear"
+        },
+        {
+          "id": "regulatory-impact-assessment",
+          "text": "Regulatory impact assessment",
+          "explanation": "Costs and gains studied before a rule is made"
+        },
+        {
+          "id": "state-capacity",
+          "text": "State capacity",
+          "explanation": "How well a government can carry out its decisions"
+        },
+        {
+          "id": "focusing-event",
+          "text": "Focusing event",
+          "explanation": "Disaster that turns everybody's eyes to a problem"
+        },
+        {
+          "id": "high-modernism",
+          "text": "High modernism",
+          "explanation": "Belief that experts can plan society from above"
+        },
+        {
+          "id": "ratchet-effect",
+          "text": "Ratchet effect",
+          "explanation": "Some steps are easy to take and hard to take back"
+        },
+        {
+          "id": "advance-market-commitment",
+          "text": "Advance market commitment",
+          "explanation": "Promise to buy a product that doesn't exist yet"
+        },
+        {
+          "id": "public-choice-theory",
+          "text": "Public choice theory",
+          "explanation": "Politicians and officials follow their own interests too"
+        },
+        {
+          "id": "rent-seeking",
+          "text": "Rent-seeking",
+          "explanation": "Getting rich through state favors instead of making something"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: comparisons from history",
+      "items": [
+        {
+          "id": "geoengineering",
+          "text": "Geoengineering",
+          "explanation": "Cooling the Earth on purpose, who may decide?"
+        },
+        {
+          "id": "genetically-modified-crops",
+          "text": "Genetically modified crops",
+          "explanation": "Europe held them back, America did not"
+        },
+        {
+          "id": "human-genome-project-elsi",
+          "text": "Human Genome Project (ELSI)",
+          "explanation": "Spent up to 5 percent of its money on ethics and law"
+        },
+        {
+          "id": "year-2000-problem-y2k",
+          "text": "Year 2000 problem (Y2K)",
+          "explanation": "Feared computer failure that hardly happened"
+        },
+        {
+          "id": "leaded-gasoline",
+          "text": "Leaded gasoline",
+          "explanation": "Industry hid a known danger for decades"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: ways to take part",
+      "items": [
+        {
+          "id": "vtaiwan",
+          "text": "vTaiwan",
+          "explanation": "Online process for finding common ground on tech laws in Taiwan"
+        },
+        {
+          "id": "liquid-democracy",
+          "text": "Liquid democracy",
+          "explanation": "Voters lend their vote to someone they trust, topic by topic"
+        },
+        {
+          "id": "quadratic-voting",
+          "text": "Quadratic voting",
+          "explanation": "More votes for one cause get more and more expensive"
+        },
+        {
+          "id": "participatory-budgeting",
+          "text": "Participatory budgeting",
+          "explanation": "Residents vote on part of a public budget"
+        },
+        {
+          "id": "deliberative-poll",
+          "text": "Deliberative poll",
+          "explanation": "Random citizens polled after discussing an issue"
+        },
+        {
+          "id": "participation-washing",
+          "text": "Participation washing",
+          "explanation": "Asking people's view without giving them any say"
+        },
+        {
+          "id": "longtermist-institutional-reform",
+          "text": "Longtermist institutional reform",
+          "explanation": "Ideas for giving future people a voice in politics"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

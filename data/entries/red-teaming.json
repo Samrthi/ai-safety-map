@@ -1,0 +1,82 @@
+{
+  "name": "Red teaming",
+  "also_known_as": [
+    "Behavioral red teaming"
+  ],
+  "falls_under": [
+    "evaluation-methods"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "automated-red-teaming",
+          "text": "Automated red teaming",
+          "explanation": "Models that search for attacks on other models"
+        },
+        {
+          "id": "helpful-only-models",
+          "text": "Helpful-only models",
+          "explanation": "Version of a model without its refusals, used to test what it could do in the worst case"
+        },
+        {
+          "id": "domain-expert-red-teaming",
+          "text": "Domain expert red teaming",
+          "explanation": "Biologists, hackers or other specialists test a model in their field"
+        },
+        {
+          "id": "attack-success-rate-asr",
+          "text": "Attack success rate (ASR)",
+          "explanation": "Share of attack prompts that reach their aim; the usual number in this field"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "red-teaming-vs-evaluation",
+          "text": "Red teaming vs evaluation",
+          "explanation": "Attacking to find any weakness, compared with measuring the same thing each time"
+        },
+        {
+          "id": "red-teaming-networks",
+          "text": "Red teaming networks",
+          "explanation": "Group of outside experts whom a company asks to attack its models"
+        },
+        {
+          "id": "generative-red-team-challenge-def-con-2023",
+          "text": "Generative Red Team Challenge (DEF CON, 2023)",
+          "explanation": "In August 2023 over 2,200 people tried in public to break the leading chatbots at the hacker meeting DEF CON"
+        },
+        {
+          "id": "red-teaming-vs-penetration-testing",
+          "text": "Red teaming vs penetration testing",
+          "explanation": "The first looks for any harmful behavior, the second for ways to break into a system"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "purple-team",
+          "text": "Purple team",
+          "explanation": "Attackers and defenders test together and learn from each other"
+        },
+        {
+          "id": "rainbow-teaming",
+          "text": "Rainbow Teaming",
+          "explanation": "Automatic search for many different kinds of successful attacks"
+        },
+        {
+          "id": "curiosity-driven-red-teaming",
+          "text": "Curiosity-driven red teaming",
+          "explanation": "Attacker gets extra reward for novel attacks"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

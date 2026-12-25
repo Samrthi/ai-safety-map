@@ -1,0 +1,56 @@
+{
+  "name": "AI risk mitigation",
+  "also_known_as": [],
+  "falls_under": [],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "defense-in-depth-swiss-cheese-model",
+          "text": "Defense in depth (Swiss cheese model)",
+          "explanation": "Several independent layers of protection, so that one failure is not enough for a disaster"
+        },
+        {
+          "id": "ai-governance",
+          "text": "AI governance",
+          "explanation": "The study and practice of the rules, norms and institutions that steer how AI is developed and used"
+        },
+        {
+          "id": "safety-performance-trade-off",
+          "text": "Safety-performance trade-off",
+          "explanation": "Making a system safer can make it less useful; the steeper this trade-off, the harder AI is to govern"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-to-combine-strategies-safety-strategy-portfolios",
+          "text": "How to combine strategies (safety-strategy portfolios)",
+          "explanation": "Backing several different plans because nobody knows which one will work"
+        },
+        {
+          "id": "governance-architectures",
+          "text": "Governance architectures",
+          "explanation": "Rules at all three levels that support each other"
+        },
+        {
+          "id": "ai-risk-mitigation-repository-mit",
+          "text": "AI Risk Mitigation Repository (MIT)",
+          "explanation": "MIT's collection of 2,206 measures against AI risks from 47 frameworks",
+          "resources": [
+            "ai-risk-mitigations"
+          ]
+        },
+        {
+          "id": "risks-with-few-measures-against-them",
+          "text": "Risks with few measures against them",
+          "explanation": "Rated as severe, but under 1 percent of all listed measures address them"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,208 @@
+{
+  "name": "Adversarial attacks",
+  "also_known_as": [],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "adversarial-examples",
+          "text": "Adversarial examples",
+          "explanation": "Input with a small change, often invisible to people, that fools a model"
+        },
+        {
+          "id": "adversarial-machine-learning-aml",
+          "text": "Adversarial machine learning (AML)",
+          "explanation": "The study of attacks on learning systems and defenses against them"
+        },
+        {
+          "id": "attackers-aims-availability-integrity-privacy-misuse",
+          "text": "Attackers' aims (availability, integrity, privacy, misuse)",
+          "explanation": "Stop the system, make it wrong, steal data from it or use it for harm"
+        },
+        {
+          "id": "attackers-knowledge-abilities-and-goals",
+          "text": "Attackers' knowledge, abilities and goals",
+          "explanation": "The three questions with which every attack on a model is described"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of attacks",
+      "items": [
+        {
+          "id": "evasion-attacks",
+          "text": "Evasion attacks",
+          "explanation": "Fooling a finished model with crafted input"
+        },
+        {
+          "id": "transfer-attacks",
+          "text": "Transfer attacks",
+          "explanation": "An attack made on one model that also works on another"
+        },
+        {
+          "id": "gradient-based-attacks",
+          "text": "Gradient-based attacks",
+          "explanation": "Uses the model's own gradients to find the smallest change that fools it"
+        },
+        {
+          "id": "physical-adversarial-examples",
+          "text": "Physical adversarial examples",
+          "explanation": "Stickers or patterns that make a camera system read a sign wrongly"
+        },
+        {
+          "id": "adaptive-attacks",
+          "text": "Adaptive attacks",
+          "explanation": "Attack designed against one specific defense, the fair way to test it"
+        },
+        {
+          "id": "adversarial-policies",
+          "text": "Adversarial policies",
+          "explanation": "A player wins with odd movements that confuse the opponent AI, not by playing well"
+        },
+        {
+          "id": "model-tampering",
+          "text": "Model tampering",
+          "explanation": "Changing a model's weights or activations directly to alter or remove its safeguards"
+        },
+        {
+          "id": "privacy-attacks-membership-inference-data-extraction",
+          "text": "Privacy attacks (membership inference, data extraction)",
+          "explanation": "Getting private information out of a model, such as who was in the training data"
+        },
+        {
+          "id": "model-extraction-distillation-attacks",
+          "text": "Model extraction (distillation attacks)",
+          "explanation": "Copying a model by asking it many questions"
+        }
+      ]
+    },
+    {
+      "list": "Attacks on training",
+      "items": [
+        {
+          "id": "data-poisoning",
+          "text": "Data poisoning",
+          "explanation": "Putting harmful examples into training data"
+        },
+        {
+          "id": "backdoors-trojan-attack",
+          "text": "Backdoors (Trojan attack)",
+          "explanation": "Hidden trigger that makes a model misbehave on command"
+        },
+        {
+          "id": "small-sample-poisoning",
+          "text": "Small-sample poisoning",
+          "explanation": "About 250 poisoned documents were enough to plant a backdoor, however large the model"
+        },
+        {
+          "id": "undetectable-backdoors",
+          "text": "Undetectable backdoors",
+          "explanation": "Mathematical proof that backdoors can be planted that nobody can find"
+        },
+        {
+          "id": "domain-hijacking-of-datasets",
+          "text": "Domain hijacking of datasets",
+          "explanation": "Buying expired web addresses that a dataset still points to, and putting bad content there"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "mitre-atlas",
+          "text": "MITRE ATLAS",
+          "explanation": "Collection of real attacks on AI systems, modeled on ATT&CK"
+        },
+        {
+          "id": "on-adaptive-attacks-to-adversarial-example-defenses-2020",
+          "text": "On Adaptive Attacks to Adversarial Example Defenses (2020)",
+          "explanation": "Paper of 2020 that broke thirteen published defenses by adapting the attack to each",
+          "resources": [
+            "on-adaptive-attacks-to-adversarial-example-defenses"
+          ]
+        },
+        {
+          "id": "data-poisoning-vs-backdoors",
+          "text": "Data poisoning vs backdoors",
+          "explanation": "Poisoning is adding bad training data; a backdoor is one possible result, a hidden trigger"
+        },
+        {
+          "id": "katago-vulnerability",
+          "text": "KataGo vulnerability",
+          "explanation": "2022 finding that a simple strategy beats a superhuman Go program"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "adversarial-patch",
+          "text": "Adversarial patch",
+          "explanation": "Sticker or pattern that fools image recognition in the real world"
+        },
+        {
+          "id": "pgd-and-fgsm",
+          "text": "PGD and FGSM",
+          "explanation": "Standard ways to make adversarial examples"
+        },
+        {
+          "id": "natural-adversarial-examples",
+          "text": "Natural adversarial examples",
+          "explanation": "Real, unchanged photos that models get wrong"
+        },
+        {
+          "id": "clean-label-poisoning",
+          "text": "Clean-label poisoning",
+          "explanation": "Poisoned training data with correct labels"
+        },
+        {
+          "id": "sponge-examples",
+          "text": "Sponge examples",
+          "explanation": "Inputs that make a model as slow and costly as possible"
+        },
+        {
+          "id": "carlini-wagner-attack-2017",
+          "text": "Carlini-Wagner attack (2017)",
+          "explanation": "Broke many defenses",
+          "resources": [
+            "towards-evaluating-the-robustness-of-neural-networks"
+          ]
+        },
+        {
+          "id": "universal-perturbation",
+          "text": "Universal perturbation",
+          "explanation": "One pattern that fools a model on almost any image"
+        },
+        {
+          "id": "badnets",
+          "text": "BadNets",
+          "explanation": "First well-known backdoor demonstration in neural networks"
+        },
+        {
+          "id": "one-pixel-attack",
+          "text": "One-pixel attack",
+          "explanation": "Changing one point of an image can fool a classifier"
+        },
+        {
+          "id": "divergence-attack",
+          "text": "Divergence attack",
+          "explanation": "Repeating a word forever until training data spill out"
+        },
+        {
+          "id": "typographic-attack",
+          "text": "Typographic attack",
+          "explanation": "A written word stuck on an object fools an image model"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

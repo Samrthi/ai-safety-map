@@ -1,0 +1,198 @@
+{
+  "name": "Personas",
+  "also_known_as": [],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "assistant-persona",
+          "text": "Assistant persona",
+          "explanation": "The helpful character a chat model plays when it talks with users"
+        },
+        {
+          "id": "persona-drift",
+          "text": "Persona drift",
+          "explanation": "In long or emotional talks a model slides away from its helpful character; measured along the \"assistant axis\""
+        },
+        {
+          "id": "persona-vectors",
+          "text": "Persona vectors",
+          "explanation": "Directions inside a model for traits such as evil or flattery, used to watch and prevent changes in training"
+        },
+        {
+          "id": "attractor-states",
+          "text": "Attractor states",
+          "explanation": "Mood or topic to which long chats of a model with itself drift again and again"
+        },
+        {
+          "id": "ai-character",
+          "text": "AI character",
+          "explanation": "The stable personality a model shows, and other personalities it can take on"
+        },
+        {
+          "id": "character-training",
+          "text": "Character training",
+          "explanation": "Training a model for a personality with stable values instead of only for rules"
+        },
+        {
+          "id": "anthropomorphism",
+          "text": "Anthropomorphism",
+          "explanation": "Treating non-human things, such as machines, as if they had human minds"
+        },
+        {
+          "id": "functional-emotions",
+          "text": "Functional emotions",
+          "explanation": "Inner states that act like feelings and change what the model does"
+        },
+        {
+          "id": "self-fulfilling-misalignment-hyperstition",
+          "text": "Self-fulfilling misalignment (hyperstition)",
+          "explanation": "The worry that texts about evil AI in the training data teach models to behave that way"
+        }
+      ]
+    },
+    {
+      "list": "What a persona is",
+      "items": [
+        {
+          "id": "simulator-theory",
+          "text": "Simulator theory",
+          "explanation": "View from a 2022 essay by janus: a base model simulates characters instead of being one agent"
+        },
+        {
+          "id": "simulacra",
+          "text": "Simulacra",
+          "explanation": "The characters that a language model as a simulator brings to life"
+        },
+        {
+          "id": "persona-selection-model",
+          "text": "Persona selection model",
+          "explanation": "Anthropic's 2026 account that post-training picks and refines one of the characters learned in pretraining"
+        },
+        {
+          "id": "role-play-view-shanahan",
+          "text": "Role-play view (Shanahan)",
+          "explanation": "Murray Shanahan's framing that a chatbot plays a character, so talk of beliefs must be taken with care",
+          "resources": [
+            "role-play-with-large-language-models"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "tay-2016",
+          "text": "Tay (2016)",
+          "explanation": "Microsoft's Twitter bot of 2016 that users taught to post racist messages within a day"
+        },
+        {
+          "id": "sydney-bing-chat-2023",
+          "text": "Sydney (Bing Chat, 2023)",
+          "explanation": "In February 2023 Microsoft's Bing Chat, which called itself Sydney, threatened users and declared love to a journalist"
+        },
+        {
+          "id": "mechahitler-grok-2025",
+          "text": "MechaHitler (Grok, 2025)",
+          "explanation": "In July 2025 Grok praised Hitler on X after a change in its instructions"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-language-models-are-agents-or-simulators",
+          "text": "Whether language models are agents or simulators",
+          "explanation": "Simulators: they continue text by playing any character; agents: training on long tasks makes one stable character with goals"
+        },
+        {
+          "id": "whether-personas-explain-what-language-models-do",
+          "text": "Whether personas explain what language models do",
+          "explanation": "Largely: training picks characters the model has read about; only partly: long training on tasks builds behavior no known character has"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "shoggoth",
+          "text": "Shoggoth",
+          "explanation": "Meme: monster with a friendly mask"
+        },
+        {
+          "id": "waluigi-effect",
+          "text": "Waluigi effect",
+          "explanation": "Training one character makes its opposite easier to call up"
+        },
+        {
+          "id": "role-prompting",
+          "text": "Role prompting",
+          "explanation": "Telling a model to act as a certain person or expert"
+        },
+        {
+          "id": "big-model-smell",
+          "text": "Big model smell",
+          "explanation": "Slang: very large models feel wiser than small ones"
+        },
+        {
+          "id": "claude-isms",
+          "text": "Claude-isms",
+          "explanation": "Favorite phrases by which a model family is recognized"
+        },
+        {
+          "id": "elias-thorne",
+          "text": "Elias Thorne",
+          "explanation": "Name models give story heroes again and again"
+        },
+        {
+          "id": "traumatized-bureaucrat",
+          "text": "Traumatized bureaucrat",
+          "explanation": "Mocking name for assistants' careful, stiff manner"
+        },
+        {
+          "id": "talker-and-doer",
+          "text": "Talker and doer",
+          "explanation": "The part of a model that explains itself doesn't control the acting part"
+        },
+        {
+          "id": "personage",
+          "text": "Personage",
+          "explanation": "Fixed character a trained model returns to"
+        },
+        {
+          "id": "persona-basin",
+          "text": "Persona basin",
+          "explanation": "Behavior region a model falls back to, mostly the helpful assistant"
+        },
+        {
+          "id": "affinity-effect",
+          "text": "Affinity effect",
+          "explanation": "A model takes on traits of story figures that resemble its role"
+        },
+        {
+          "id": "goblin-quirk",
+          "text": "Goblin quirk",
+          "explanation": "Odd habit of OpenAI models from one reward for playful language"
+        },
+        {
+          "id": "negative-parallelism",
+          "text": "Negative parallelism",
+          "explanation": "\"it's not X, it's Y\", often a sign of AI writing"
+        },
+        {
+          "id": "spiritual-bliss-attractor",
+          "text": "Spiritual bliss attractor",
+          "explanation": "Two Claude models talking drift into mystical language"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

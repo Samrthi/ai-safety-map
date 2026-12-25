@@ -1,0 +1,125 @@
+{
+  "name": "Regulatory instruments",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-regulation"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-safety-standards",
+          "text": "AI safety standards",
+          "explanation": "Agreed technical rules for building and testing AI safely, such as ISO/IEC 42001"
+        },
+        {
+          "id": "iso-iec-42001",
+          "text": "ISO/IEC 42001",
+          "explanation": "International standard for managing AI in an organization, with certificates"
+        },
+        {
+          "id": "conformity-assessment",
+          "text": "Conformity assessment",
+          "explanation": "Check that a high-risk system meets the law before it is sold"
+        },
+        {
+          "id": "certification-of-ai-systems",
+          "text": "Certification of AI systems",
+          "explanation": "A formal confirmation that an AI system or its maker meets a standard"
+        },
+        {
+          "id": "licensing-and-registration-regimes",
+          "text": "Licensing and registration regimes",
+          "explanation": "Nobody may build or release powerful models without permission"
+        },
+        {
+          "id": "model-registries",
+          "text": "Model registries",
+          "explanation": "Official list of powerful models with basic facts about them"
+        },
+        {
+          "id": "regulatory-sandboxes",
+          "text": "Regulatory sandboxes",
+          "explanation": "Protected space for testing new products under supervision"
+        },
+        {
+          "id": "regulatory-markets",
+          "text": "Regulatory markets",
+          "explanation": "Proposal by Gillian Hadfield and Jack Clark that licensed private regulators compete"
+        },
+        {
+          "id": "safe-harbors",
+          "text": "Safe harbors",
+          "explanation": "Protection from lawsuits for those who follow a standard"
+        },
+        {
+          "id": "antitrust-law",
+          "text": "Antitrust law",
+          "explanation": "Law against too much market power"
+        },
+        {
+          "id": "government-procurement-rules",
+          "text": "Government procurement rules",
+          "explanation": "Buyers, above all governments, ask for safety as a condition"
+        },
+        {
+          "id": "accreditation",
+          "text": "Accreditation",
+          "explanation": "Official check of the checkers"
+        },
+        {
+          "id": "model-disgorgement",
+          "text": "Model disgorgement",
+          "explanation": "Order to delete a model that was built on unlawful data"
+        },
+        {
+          "id": "self-regulatory-organization-sro",
+          "text": "Self-regulatory organization (SRO)",
+          "explanation": "Body paid by the industry and watched by the state, like the one for American stock brokers"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "automatability-trigger",
+          "text": "Automatability trigger",
+          "explanation": "A rule starts once machines can do the paperwork"
+        },
+        {
+          "id": "type-certification",
+          "text": "Type certification",
+          "explanation": "Aircraft-style approval before use, pattern for licensing AI models"
+        },
+        {
+          "id": "principles-based-and-outcome-based-rules",
+          "text": "Principles-based and outcome-based rules",
+          "explanation": "General principles or required results, not exact instructions"
+        },
+        {
+          "id": "sunset-clause",
+          "text": "Sunset clause",
+          "explanation": "End date built into a law"
+        },
+        {
+          "id": "responsive-regulation",
+          "text": "Responsive regulation",
+          "explanation": "Enforcement pyramid: start with talks, get tougher step by step"
+        },
+        {
+          "id": "grandfathering",
+          "text": "Grandfathering",
+          "explanation": "Older models get more time or fewer duties"
+        },
+        {
+          "id": "tradable-permits",
+          "text": "Tradable permits",
+          "explanation": "Limited rights to do something harmful that firms may trade"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

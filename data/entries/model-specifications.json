@@ -1,0 +1,158 @@
+{
+  "name": "Model specifications",
+  "also_known_as": [
+    "Model spec",
+    "AI constitution"
+  ],
+  "falls_under": [
+    "alignment-targets"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "principal-hierarchy-developer-operators-users",
+          "text": "Principal hierarchy (developer, operators, users)",
+          "explanation": "The ordered set of parties an AI should take instructions from, for example lab, developer, user"
+        },
+        {
+          "id": "chain-of-command",
+          "text": "Chain of command",
+          "explanation": "The order in which instructions count when they conflict, for example company before developer before user"
+        },
+        {
+          "id": "hard-constraints",
+          "text": "Hard constraints",
+          "explanation": "Things a model must never do whatever the instructions, such as helping with weapons of mass destruction"
+        },
+        {
+          "id": "no-other-objectives",
+          "text": "No other objectives",
+          "explanation": "Model Spec rule that a model must not pursue income, time on site, its own survival or law enforcement as goals"
+        },
+        {
+          "id": "ban-on-vigilantism",
+          "text": "Ban on vigilantism",
+          "explanation": "The Model Spec forbids models to enforce laws or morals on their own, for example by reporting people"
+        },
+        {
+          "id": "under-18-mode",
+          "text": "Under-18 mode",
+          "explanation": "Extra rules for users from 13 to 17"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "claude-s-constitution",
+          "text": "Claude's constitution",
+          "explanation": "Anthropic's text on Claude's values and character, with a long new version published in January 2026",
+          "resources": [
+            "claudes-constitution"
+          ]
+        },
+        {
+          "id": "openai-model-spec",
+          "text": "OpenAI Model Spec",
+          "explanation": "OpenAI's version since May 2024, with a chain of command between OpenAI, developers and users",
+          "resources": [
+            "openai-model-spec"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "model-specifications-as-constitutional-governance",
+          "text": "Model specifications as constitutional governance",
+          "explanation": "Treating a model spec like a constitution that sets the rules for the AI's behavior"
+        },
+        {
+          "id": "rules-against-assisting-with-coups",
+          "text": "Rules against assisting with coups",
+          "explanation": "Rule that a model must refuse to help anyone seize power illegitimately"
+        },
+        {
+          "id": "harmlessness-vs-helpfulness",
+          "text": "Harmlessness vs helpfulness",
+          "explanation": "Training for one weakens the other; first measured in 2022"
+        },
+        {
+          "id": "political-neutrality",
+          "text": "Political neutrality",
+          "explanation": "Training or testing models to treat political sides fairly"
+        },
+        {
+          "id": "five-values-of-openai-s-model-spec-2026",
+          "text": "Five values of OpenAI's Model Spec (2026)",
+          "explanation": "Faithfulness to human intent, minimizing harm, honesty, human agency and care",
+          "resources": [
+            "openai-model-spec"
+          ]
+        },
+        {
+          "id": "when-principles-collide",
+          "text": "When principles collide",
+          "explanation": "Honest, helpful and harmless can pull in different directions"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "strict-rules-vs-good-character",
+          "text": "Strict rules vs good character",
+          "explanation": "Rules can be checked and foreseen (OpenAI's Model Spec); character and judgment help in new cases (Anthropic)"
+        },
+        {
+          "id": "whether-ai-should-report-crimes",
+          "text": "Whether AI should report crimes",
+          "explanation": "Yes: machines that always obey remove the last brake on abuse; no: models misjudge situations and can be tricked (most labs)"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "safe-completions",
+          "text": "Safe completions",
+          "explanation": "OpenAI: as much help as is safe instead of plain yes or no",
+          "resources": [
+            "from-hard-refusals-to-safe-completions"
+          ]
+        },
+        {
+          "id": "root-level",
+          "text": "Root level",
+          "explanation": "Highest rank of rules in the Model Spec, can't be switched off",
+          "resources": [
+            "openai-model-spec"
+          ]
+        },
+        {
+          "id": "conscientious-employee-analogy",
+          "text": "Conscientious employee analogy",
+          "explanation": "A model may object but respects the final decision"
+        },
+        {
+          "id": "constitution-or-case-law",
+          "text": "Constitution or case law",
+          "explanation": "Principles compared with single rulings"
+        },
+        {
+          "id": "controllable-safety-alignment-cosa",
+          "text": "Controllable safety alignment (CoSA)",
+          "explanation": "One model whose safety rules are set per use"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

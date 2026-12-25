@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "list.schema.json",
+  "title": "Reading list or curriculum",
+  "description": "A set of resources that someone chose.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "link",
+    "by",
+    "checked_on",
+    "resources",
+    "chapters"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "link": {
+      "type": "string",
+      "format": "uri"
+    },
+    "by": {
+      "description": "IDs of the people and organisations who made it.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "checked_on": {
+      "description": "The day its resources were last compared with the source, as YYYY-MM-DD.",
+      "type": "string",
+      "format": "date"
+    },
+    "resources": {
+      "description": "IDs of the resources outside any chapter, in its own order.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "chapters": {
+      "description": "Its chapters, in its own order.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/chapter"
+      }
+    }
+  },
+  "$defs": {
+    "chapter": {
+      "description": "A chapter: its resources and its sub-chapters.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "resources",
+        "chapters"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resources": {
+          "description": "IDs of the resources in this chapter, in its own order.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        },
+        "chapters": {
+          "description": "Its sub-chapters, in its own order.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/chapter"
+          }
+        }
+      }
+    }
+  }
+}

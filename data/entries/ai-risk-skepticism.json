@@ -1,0 +1,230 @@
+{
+  "name": "AI risk skepticism",
+  "also_known_as": [],
+  "falls_under": [
+    "risk-communication"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "distraction-argument",
+          "text": "Distraction argument",
+          "explanation": "Talk about extinction draws attention away from harm that happens today"
+        },
+        {
+          "id": "pascal-s-mugging",
+          "text": "Pascal's mugging",
+          "explanation": "Problem that tiny probabilities of enormous stakes can dominate the choices of an expected value maximizer"
+        },
+        {
+          "id": "unfalsifiability",
+          "text": "Unfalsifiability",
+          "explanation": "Criticism that no result could prove the doom story wrong"
+        },
+        {
+          "id": "effective-accelerationism-e-acc",
+          "text": "Effective accelerationism (e/acc)",
+          "explanation": "Movement that wants technology and markets to go as fast as possible"
+        },
+        {
+          "id": "ai-exceptionalism",
+          "text": "AI exceptionalism",
+          "explanation": "Belief that AI is so special that normal rules don't fit; critics use the word against the field"
+        },
+        {
+          "id": "human-exceptionalism",
+          "text": "Human exceptionalism",
+          "explanation": "Claim that human thinking can't be placed on one scale with machines"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "claim-that-ai-risk-is-just-hype",
+          "text": "Claim that AI risk is just hype",
+          "explanation": "Exaggerated claims that serve companies, including claims of doom, according to these critics"
+        },
+        {
+          "id": "claim-that-ai-risk-is-speculation-without-evidence",
+          "text": "Claim that AI risk is speculation without evidence",
+          "explanation": "Objection that the arguments rest on thought experiments, not on data"
+        },
+        {
+          "id": "pinker-s-six-step-argument-against-extinction",
+          "text": "Pinker's six-step argument against extinction",
+          "explanation": "Steven Pinker: extinction needs six steps in a row, so its chance is only a few percent"
+        },
+        {
+          "id": "against-the-singularity-hypothesis-thorstad-2024",
+          "text": "Against the Singularity Hypothesis (Thorstad, 2024)",
+          "explanation": "Thorstad's paper of 2024: growth of intelligence meets limits everywhere",
+          "resources": [
+            "against-the-singularity-hypothesis"
+          ]
+        },
+        {
+          "id": "why-are-there-so-many-rationalist-cults-brennan-2025",
+          "text": "Why Are There So Many Rationalist Cults? (Brennan, 2025)",
+          "explanation": "Ozy Brennan in Asterisk, 2025: big claims, small closed groups and trust in reason can end badly",
+          "resources": [
+            "why-are-there-so-many-rationalist-cults"
+          ]
+        },
+        {
+          "id": "claim-that-intelligence-has-no-single-scale-kelly-mitchell",
+          "text": "Claim that intelligence has no single scale (Kelly, Mitchell)",
+          "explanation": "Kevin Kelly, 2017: intelligence has many dimensions, so \"smarter than people\" makes no sense",
+          "resources": [
+            "the-myth-of-a-superhuman-ai",
+            "why-ai-is-harder-than-we-think"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Criticism of the field",
+      "items": [
+        {
+          "id": "closeness-to-the-ai-companies",
+          "text": "Closeness to the AI companies",
+          "explanation": "Criticism that funders, researchers and companies are too tightly linked"
+        },
+        {
+          "id": "founding-ai-companies-out-of-worry-about-ai",
+          "text": "Founding AI companies out of worry about AI",
+          "explanation": "The irony that OpenAI and Anthropic were both started by people afraid of AI"
+        },
+        {
+          "id": "shares-in-anthropic-as-conflict-of-interest",
+          "text": "Shares in Anthropic as conflict of interest",
+          "explanation": "People who pay for or work in the field own shares of the company it should watch"
+        },
+        {
+          "id": "comparison-with-a-cult-or-religion",
+          "text": "Comparison with a cult or religion",
+          "explanation": "Comparison of AI doom with end-time beliefs"
+        },
+        {
+          "id": "blog-posts-instead-of-peer-review",
+          "text": "Blog posts instead of peer review",
+          "explanation": "Complaint that blog posts replace peer review and that the community ignores older fields such as safety engineering"
+        },
+        {
+          "id": "western-bias",
+          "text": "Western bias",
+          "explanation": "Most tests and values in the field come from Western countries, so laws, languages and customs elsewhere are missed"
+        },
+        {
+          "id": "neglect-of-slow-and-social-harms",
+          "text": "Neglect of slow and social harms",
+          "explanation": "Criticism that the field looks for one big event"
+        },
+        {
+          "id": "danger-talk-as-marketing",
+          "text": "Danger talk as marketing",
+          "explanation": "Cynical saying that companies only talk about danger to look strong"
+        },
+        {
+          "id": "high-p-doom-as-a-badge",
+          "text": "High p(doom) as a badge",
+          "explanation": "Claim that people who already worry choose this work, so its surveys show too much fear"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-tescreal-is-a-fair-name",
+          "text": "Whether TESCREAL is a fair name",
+          "explanation": "Yes: people, money and ideas overlap; no: the groups differ and quarrel, and nearly all reject the word"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "criti-hype",
+          "text": "Criti-hype",
+          "explanation": "Lee Vinsel: criticism that feeds the hype it attacks",
+          "resources": [
+            "youre-doing-it-wrong"
+          ]
+        },
+        {
+          "id": "tescreal",
+          "text": "TESCREAL",
+          "explanation": "Gebru & Torres: bundle of ideologies behind the AGI race",
+          "resources": [
+            "the-tescreal-bundle"
+          ]
+        },
+        {
+          "id": "sinclair-s-razor",
+          "text": "Sinclair's razor",
+          "explanation": "Hard to understand what your salary depends on"
+        },
+        {
+          "id": "overpopulation-on-mars",
+          "text": "\"Overpopulation on Mars\"",
+          "explanation": "Andrew Ng, 2015: too early to worry about evil AI",
+          "resources": [
+            "andrew-ng-why-deep-learning-is-a-mandate-for-humans-not-just"
+          ]
+        },
+        {
+          "id": "normalists",
+          "text": "Normalists",
+          "explanation": "People who see AI as normal technology"
+        },
+        {
+          "id": "doomers-and-decels",
+          "text": "Doomers and decels",
+          "explanation": "Nicknames for people who warn"
+        },
+        {
+          "id": "agi-mythology",
+          "text": "AGI mythology",
+          "explanation": "AI Now: the belief that superintelligence justifies everything",
+          "resources": [
+            "artificial-power"
+          ]
+        },
+        {
+          "id": "eschatology",
+          "text": "Eschatology",
+          "explanation": "Critics find paradise and doom side by side in AI talk"
+        },
+        {
+          "id": "munk-debate-on-ai",
+          "text": "Munk Debate on AI",
+          "explanation": "2023: Bengio and Tegmark against LeCun and Mitchell",
+          "resources": [
+            "munk-debate-on-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "pascal-s-wager",
+          "text": "Pascal's wager",
+          "explanation": "Infinite stakes argument that critics compare AI worry with"
+        },
+        {
+          "id": "nothing-ever-happens",
+          "text": "Nothing ever happens",
+          "explanation": "Saying that predicted great changes never come"
+        },
+        {
+          "id": "moral-panic",
+          "text": "Moral panic",
+          "explanation": "View that AI fear is another wave, like comics or video games"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

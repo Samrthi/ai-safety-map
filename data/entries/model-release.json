@@ -1,0 +1,58 @@
+{
+  "name": "Model release",
+  "also_known_as": [],
+  "falls_under": [
+    "governance-targets"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "pre-deployment-approval-fda-for-ai",
+          "text": "Pre-deployment approval (FDA for AI)",
+          "explanation": "Idea of an approval agency, named after the one for medicine; floated and dropped by the White House in May 2026"
+        },
+        {
+          "id": "mandatory-third-party-testing",
+          "text": "Mandatory third-party testing",
+          "explanation": "Rule that outsiders must test a frontier model before release, backed by Dario Amodei in 2026"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "releasing-model-weights-open-weight-model-governance-open-so",
+          "text": "Releasing model weights (open-weight model governance, open-source model governance)",
+          "explanation": "Open-weight: anyone can download the weights; open source in the strict sense also needs the data and code"
+        },
+        {
+          "id": "ntia-report-on-open-weights-us-2024",
+          "text": "NTIA report on open weights (US, 2024)",
+          "explanation": "US report of July 2024 that advised to watch open models but not to limit them yet",
+          "resources": [
+            "dual-use-foundation-models-with-widely-available-model"
+          ]
+        },
+        {
+          "id": "voluntary-government-tests-before-release-executive-order-14",
+          "text": "Voluntary government tests before release (Executive Order 14409, 2026)",
+          "explanation": "Order of June 2026 with a voluntary plan for government tests before release and steps against AI cyberattacks"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-governments-must-approve-models-before-release",
+          "text": "Whether governments must approve models before release",
+          "explanation": "Yes, like medicines: a dangerous model cannot be called back; or tests without a veto; no: it slows the country down"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

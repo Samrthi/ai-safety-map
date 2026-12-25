@@ -1,0 +1,226 @@
+{
+  "name": "AI investment",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-progress"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "amortized-hardware-cost",
+          "text": "Amortized hardware cost",
+          "explanation": "Spreading the cost of chips and equipment over the years they are used"
+        },
+        {
+          "id": "capital-expenditure-capex",
+          "text": "Capital expenditure (capex)",
+          "explanation": "Spending on data centers and chips, which reached hundreds of billions of dollars a year"
+        },
+        {
+          "id": "annual-recurring-revenue-arr",
+          "text": "Annual recurring revenue (ARR)",
+          "explanation": "Yearly value of repeating subscriptions and contracts, used to judge a company's growth"
+        },
+        {
+          "id": "vendor-financing",
+          "text": "Vendor financing",
+          "explanation": "A maker of chips promises to cover losses, so that its customer gets cheaper loans"
+        },
+        {
+          "id": "acqui-hire",
+          "text": "Acqui-hire",
+          "explanation": "Hiring a start-up's whole team instead of buying the firm, to avoid a merger review"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "cost-breakdown-of-training-hardware-researchers-and-engineer",
+          "text": "Cost breakdown of training (hardware, researchers and engineers, electricity)",
+          "explanation": "Chips and staff make up most of the cost, electricity only a small part"
+        },
+        {
+          "id": "growth-rate-of-training-costs",
+          "text": "Growth rate of training costs",
+          "explanation": "The cost of the largest runs has grown two to three times per year (Epoch AI)"
+        },
+        {
+          "id": "who-can-afford-frontier-training",
+          "text": "Who can afford frontier training",
+          "explanation": "Only a few companies and states can pay for the largest runs"
+        },
+        {
+          "id": "cost-compared-to-other-big-science-projects-manhattan-projec",
+          "text": "Cost compared to other big science projects (Manhattan Project)",
+          "explanation": "Yearly spending on AI is now far larger than the whole Manhattan Project in today's money",
+          "mentions": [
+            "endgame-strategies"
+          ]
+        },
+        {
+          "id": "ai-bubble-circular-investment",
+          "text": "AI bubble (circular investment)",
+          "explanation": "Fear that investment in AI is far above what it can earn"
+        },
+        {
+          "id": "productivity-gains-needed-to-justify-investment",
+          "text": "Productivity gains needed to justify investment",
+          "explanation": "How much more work must AI do for the money spent on it to pay off?"
+        },
+        {
+          "id": "fast-depreciation-of-chips",
+          "text": "Fast depreciation of chips",
+          "explanation": "How many years does a chip keep its value? The answer decides whether AI companies look profitable"
+        },
+        {
+          "id": "incremental-scaling",
+          "text": "Incremental scaling",
+          "explanation": "Each larger model has to prove its worth before the next investment"
+        },
+        {
+          "id": "ways-scaling-could-stop-capability-ceiling-regulation-energy",
+          "text": "Ways scaling could stop (capability ceiling, regulation, energy costs, recession)",
+          "explanation": "Things that could end the fast growth of spending and compute"
+        },
+        {
+          "id": "hidden-debts-of-data-centers",
+          "text": "Hidden debts of data centers",
+          "explanation": "Loans for data centers often sit in separate firms, so they don't show in a company's books"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-carried-american-growth-in-2025",
+          "text": "Whether AI carried American growth in 2025",
+          "explanation": "The numbers depend on whether imported chips are subtracted"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "commodity-trap",
+          "text": "Commodity trap",
+          "explanation": "Similar models push prices down"
+        },
+        {
+          "id": "circular-financing",
+          "text": "Circular financing",
+          "explanation": "Chip makers, clouds and labs invest in and buy from each other"
+        },
+        {
+          "id": "valley-of-death",
+          "text": "Valley of death",
+          "explanation": "Gap between an idea in the lab and a product"
+        },
+        {
+          "id": "disruptive-innovation",
+          "text": "Disruptive innovation",
+          "explanation": "Clayton Christensen: cheap simple products beat leaders from below",
+          "resources": [
+            "disruptive-technologies"
+          ]
+        },
+        {
+          "id": "bertrand-competition",
+          "text": "Bertrand competition",
+          "explanation": "Sellers of the same thing push prices down to cost"
+        },
+        {
+          "id": "dumb-pipe",
+          "text": "Dumb pipe",
+          "explanation": "Firm that only carries what others earn money with"
+        },
+        {
+          "id": "special-purpose-vehicle-spv",
+          "text": "Special purpose vehicle (SPV)",
+          "explanation": "Separate company that takes on a data center's debt"
+        },
+        {
+          "id": "private-credit",
+          "text": "Private credit",
+          "explanation": "Loans from funds instead of banks, paying for many data centers"
+        },
+        {
+          "id": "revenue-run-rate",
+          "text": "Revenue run rate",
+          "explanation": "Latest weeks of income counted up to a year, usual AI company number"
+        },
+        {
+          "id": "marginal-cost",
+          "text": "Marginal cost",
+          "explanation": "Cost of making one more, close to zero for software"
+        },
+        {
+          "id": "vertical-integration",
+          "text": "Vertical integration",
+          "explanation": "One firm owns everything from chips to apps"
+        },
+        {
+          "id": "zirp",
+          "text": "ZIRP",
+          "explanation": "Time of zero interest, when money was easy"
+        },
+        {
+          "id": "metcalfe-s-law",
+          "text": "Metcalfe's law",
+          "explanation": "Network value grows with the square of its users"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: bubbles",
+      "items": [
+        {
+          "id": "saaspocalypse",
+          "text": "\"SaaSpocalypse\"",
+          "explanation": "Software shares fall out of fear of agents, 2026"
+        },
+        {
+          "id": "installation-period",
+          "text": "Installation period",
+          "explanation": "Carlota Perez: those who build a new technology's rails rarely get rich",
+          "resources": [
+            "technological-revolutions-and-financial-capital"
+          ]
+        },
+        {
+          "id": "dot-com-bubble-analogy",
+          "text": "Dot-com bubble analogy",
+          "explanation": "Building boom compared with unused fiber cables of 2000"
+        },
+        {
+          "id": "minsky-moment",
+          "text": "Minsky moment",
+          "explanation": "Sudden collapse that ends a long debt-funded boom"
+        },
+        {
+          "id": "south-sea-bubble",
+          "text": "South Sea Bubble",
+          "explanation": "1720 crash of a British company's shares"
+        },
+        {
+          "id": "tulip-mania",
+          "text": "Tulip mania",
+          "explanation": "Dutch craze of 1634-1637, bulb prices soared then collapsed"
+        },
+        {
+          "id": "2008-financial-crisis",
+          "text": "2008 financial crisis",
+          "explanation": "Global banking crisis that began with US home loans"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-forecasting"
+  ]
+}

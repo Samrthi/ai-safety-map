@@ -1,0 +1,207 @@
+{
+  "name": "Large language models",
+  "also_known_as": [
+    "LLM"
+  ],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "tokens-tokenization",
+          "text": "Tokens (tokenization)",
+          "explanation": "The chunk of text a model reads and writes, often a part of a word"
+        },
+        {
+          "id": "context-window",
+          "text": "Context window",
+          "explanation": "How much text a model can take into account at once"
+        },
+        {
+          "id": "in-context-learning-icl",
+          "text": "In-context learning (ICL)",
+          "explanation": "Learning a task from examples in the prompt without changing any weights"
+        },
+        {
+          "id": "autoregressive-model",
+          "text": "Autoregressive model",
+          "explanation": "Makes a text or picture piece by piece, each piece from the ones before"
+        },
+        {
+          "id": "decoding-and-sampling",
+          "text": "Decoding and sampling",
+          "explanation": "How a model picks the next token from its probabilities, for example always the likeliest or at random"
+        },
+        {
+          "id": "temperature",
+          "text": "Temperature",
+          "explanation": "Setting for how randomly the next token is chosen; the reason why one prompt can give different answers"
+        },
+        {
+          "id": "diffusion-language-models",
+          "text": "Diffusion language models",
+          "explanation": "A model that writes by refining a whole text at once instead of token by token"
+        },
+        {
+          "id": "logits",
+          "text": "Logits",
+          "explanation": "The raw scores a model gives each possible next token, before softmax"
+        },
+        {
+          "id": "inference",
+          "text": "Inference",
+          "explanation": "Running a trained model to get answers"
+        },
+        {
+          "id": "small-language-models-slm",
+          "text": "Small language models (SLM)",
+          "explanation": "Model small enough for a laptop or phone"
+        },
+        {
+          "id": "deterministic-vs-stochastic-output",
+          "text": "Deterministic vs stochastic output",
+          "explanation": "Always giving the same result, or partly random"
+        },
+        {
+          "id": "special-tokens-and-chat-templates",
+          "text": "Special tokens and chat templates",
+          "explanation": "Hidden marks that tell a model who is speaking and where a turn ends"
+        },
+        {
+          "id": "byte-pair-encoding-bpe",
+          "text": "Byte-pair encoding (BPE)",
+          "explanation": "Common way to cut text into tokens: join the pairs of signs that appear most often"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "problems-called-nowhere-near-solved-in-2021-wooldridge",
+          "text": "Problems called 'nowhere near solved' in 2021 (Wooldridge)",
+          "explanation": "List by Michael Wooldridge, for example understanding a story; several of them have been solved since",
+          "resources": [
+            "a-brief-history-of-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "differences-with-the-brain-behavior-internal-representations",
+          "text": "Differences with the brain (behavior, internal representations, neuron count)",
+          "explanation": "Models behave, store ideas and are built in other ways than brains; the number of units alone says little"
+        },
+        {
+          "id": "open-question-of-why-in-context-learning-works",
+          "text": "Open question of why in-context learning works",
+          "explanation": "Which features of the training data make in-context learning appear is still unclear"
+        },
+        {
+          "id": "model-families-gpt-claude-gemini-grok-glm-deepseek",
+          "text": "Model families (GPT, Claude, Gemini, Grok, GLM, DeepSeek)",
+          "explanation": "The main model lines of OpenAI, Anthropic, Google, xAI, Zhipu and DeepSeek"
+        }
+      ]
+    },
+    {
+      "list": "Criticisms",
+      "items": [
+        {
+          "id": "creativity-cap-set-problem-alphago-self-play-specification-g",
+          "text": "Creativity (cap set problem, AlphaGo self-play, specification gaming)",
+          "explanation": "Cases in which AI found solutions that no person had shown it",
+          "mentions": [
+            "specification-gaming"
+          ]
+        },
+        {
+          "id": "learning-speed-sample-inefficiency",
+          "text": "Learning speed (sample inefficiency)",
+          "explanation": "Models need far more examples than people to learn a skill"
+        },
+        {
+          "id": "planning",
+          "text": "Planning",
+          "explanation": "Working out a series of steps that leads to a goal"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "masked-language-model",
+          "text": "Masked language model",
+          "explanation": "Learns by filling gaps in text, as BERT does"
+        },
+        {
+          "id": "perplexity",
+          "text": "Perplexity",
+          "explanation": "Cross-entropy: how surprised a model is by a text"
+        },
+        {
+          "id": "kv-cache",
+          "text": "KV cache",
+          "explanation": "Stored results of earlier tokens that speed up generation"
+        },
+        {
+          "id": "glitch-token",
+          "text": "Glitch token",
+          "explanation": "SolidGoldMagikarp: rare token that makes a model act strangely",
+          "resources": [
+            "solidgoldmagikarp-plus-prompt-generation"
+          ]
+        },
+        {
+          "id": "greedy-decoding-and-beam-search",
+          "text": "Greedy decoding and beam search",
+          "explanation": "Two ways to choose the next words"
+        },
+        {
+          "id": "speculative-decoding",
+          "text": "Speculative decoding",
+          "explanation": "A small model guesses ahead, the large one checks"
+        },
+        {
+          "id": "lost-in-the-middle",
+          "text": "Lost in the middle",
+          "explanation": "Models overlook facts in the middle of a long text"
+        },
+        {
+          "id": "model-router",
+          "text": "Model router",
+          "explanation": "Sends each question to a cheaper or a stronger model"
+        },
+        {
+          "id": "omni-model",
+          "text": "Omni-model",
+          "explanation": "Reads and produces text, pictures, sound and video"
+        },
+        {
+          "id": "reversal-curse",
+          "text": "Reversal curse",
+          "explanation": "Trained on \"A is B\", the model often can't say \"B is A\""
+        },
+        {
+          "id": "cognitive-core",
+          "text": "Cognitive core",
+          "explanation": "Andrej Karpathy: small model that reasons well, looks facts up",
+          "resources": [
+            "post-on-the-race-for-a-cognitive-core"
+          ]
+        },
+        {
+          "id": "zipf-s-law",
+          "text": "Zipf's law",
+          "explanation": "A few words are very common, most are rare"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

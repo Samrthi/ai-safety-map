@@ -1,0 +1,103 @@
+{
+  "name": "Nuclear risk",
+  "also_known_as": [],
+  "falls_under": [
+    "military-ai"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "nuclear-command-control-and-communications-nc3",
+          "text": "Nuclear command, control and communications (NC3)",
+          "explanation": "Systems for ordering nuclear strikes, and the question of AI in them"
+        },
+        {
+          "id": "launch-on-warning",
+          "text": "Launch on warning",
+          "explanation": "Firing back before the enemy's missiles land, which leaves minutes to decide"
+        },
+        {
+          "id": "nuclear-taboo",
+          "text": "Nuclear taboo",
+          "explanation": "Unwritten rule that has kept states from using the bomb since 1945"
+        },
+        {
+          "id": "positive-and-negative-control",
+          "text": "Positive and negative control",
+          "explanation": "They must always work when ordered and never when not ordered"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-gap-and-nuclear-deterrence",
+          "text": "AI gap and nuclear deterrence",
+          "explanation": "Worry that a big lead in AI could make nuclear weapons less of a protection"
+        },
+        {
+          "id": "ai-arms-and-influence",
+          "text": "AI Arms and Influence",
+          "explanation": "Study of 2026: models playing nuclear crises escalated more often and earlier than people",
+          "resources": [
+            "ai-arms-and-influence"
+          ]
+        },
+        {
+          "id": "stanislav-petrov",
+          "text": "Stanislav Petrov",
+          "explanation": "Soviet officer who in 1983 rightly distrusted a computer's nuclear alarm; the standard example for keeping humans in the loop"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-makes-nuclear-war-more-likely",
+          "text": "Whether AI makes nuclear war more likely",
+          "explanation": "Yes: faster warning and fear of a first strike cut the time to think; no: better information can prevent false alarms"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "doomsday-machine-of-dr-strangelove",
+          "text": "Doomsday machine of Dr. Strangelove",
+          "explanation": "1964 film: automatic weapon nobody can switch off"
+        },
+        {
+          "id": "nuclear-winter",
+          "text": "Nuclear winter",
+          "explanation": "Years of cold and hunger after a nuclear war"
+        },
+        {
+          "id": "dead-hand",
+          "text": "Dead hand",
+          "explanation": "Soviet system to strike back even if all leaders were dead"
+        },
+        {
+          "id": "able-archer-83",
+          "text": "Able Archer 83",
+          "explanation": "Exercise the Soviet Union nearly took for a real attack"
+        },
+        {
+          "id": "missile-gap",
+          "text": "Missile gap",
+          "explanation": "Cold War false alarm of Soviet lead, warning about race talk"
+        },
+        {
+          "id": "stability-instability-paradox",
+          "text": "Stability-instability paradox",
+          "explanation": "Nuclear weapons prevent big wars, make small ones likelier"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

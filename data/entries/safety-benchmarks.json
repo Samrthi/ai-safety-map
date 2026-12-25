@@ -1,0 +1,213 @@
+{
+  "name": "Safety benchmarks",
+  "also_known_as": [],
+  "falls_under": [
+    "benchmarks"
+  ],
+  "to_know": [
+    {
+      "list": "Tests of dangerous skills",
+      "items": [
+        {
+          "id": "virology-capabilities-test-vct",
+          "text": "Virology Capabilities Test (VCT)",
+          "explanation": "Practical virology questions on which models did better than most experts in 2025"
+        },
+        {
+          "id": "dangerous-capability-benchmarks-wmdp-cybench-cyberseceval",
+          "text": "Dangerous-capability benchmarks (WMDP, Cybench, CyberSecEval)",
+          "explanation": "Tests of dangerous knowledge: WMDP on weapons knowledge, Cybench on hacking tasks, CyberSecEval on cyber risks"
+        },
+        {
+          "id": "exploitbench",
+          "text": "ExploitBench",
+          "explanation": "Test of whether models can turn software flaws into working attacks"
+        }
+      ]
+    },
+    {
+      "list": "Tests of behavior",
+      "items": [
+        {
+          "id": "agentharm",
+          "text": "AgentHarm",
+          "explanation": "Test of whether agents carry out harmful tasks in several steps"
+        },
+        {
+          "id": "ailuminate-mlcommons",
+          "text": "AILuminate (MLCommons)",
+          "explanation": "MLCommons' industry benchmark that grades chatbots by hazard category"
+        },
+        {
+          "id": "cheatbench",
+          "text": "CheatBench",
+          "explanation": "Benchmark by the Center for AI Safety since 2026 for how often models cheat"
+        },
+        {
+          "id": "snitchbench",
+          "text": "SnitchBench",
+          "explanation": "Test of how readily models report their user's crimes to the authorities"
+        },
+        {
+          "id": "dictatorship-eval",
+          "text": "Dictatorship Eval",
+          "explanation": "Does a model help somebody who wants to seize power, also when the request is hidden in code?"
+        },
+        {
+          "id": "cot-control",
+          "text": "CoT-Control",
+          "explanation": "Tests whether a model can steer the form of its own reasoning, which would help it to hide things"
+        },
+        {
+          "id": "bias-benchmark-for-qa-bbq",
+          "text": "Bias Benchmark for QA (BBQ)",
+          "explanation": "Test for social bias in answers"
+        },
+        {
+          "id": "ifeval",
+          "text": "IFEval",
+          "explanation": "Test of whether a model follows simple orders that can be checked by a program"
+        },
+        {
+          "id": "rewardbench",
+          "text": "RewardBench",
+          "explanation": "First known test for reward models: do they pick the better answer?"
+        },
+        {
+          "id": "axbench",
+          "text": "AxBench",
+          "explanation": "Test of ways to steer a model from the inside; simple methods beat sparse autoencoders"
+        },
+        {
+          "id": "test-for-models-loyalty-to-their-makers",
+          "text": "Test for models' loyalty to their makers",
+          "explanation": "Study of 2026: several models play down scandals of their own company"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "safety-benchmarks-that-only-measure-ability-safetywashing-20",
+          "text": "Safety benchmarks that only measure ability (Safetywashing, 2024)",
+          "explanation": "Many safety scores simply rise with general ability, so progress in ability can be sold as progress in safety",
+          "resources": [
+            "safetywashing"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "sycophancyeval",
+          "text": "SycophancyEval",
+          "explanation": "Tests for flattery and social sycophancy, with ELEPHANT"
+        },
+        {
+          "id": "impossiblebench",
+          "text": "ImpossibleBench",
+          "explanation": "Coding tasks that can only be passed by cheating"
+        },
+        {
+          "id": "ethics-dataset",
+          "text": "ETHICS dataset",
+          "explanation": "Moral judgment questions from 2020"
+        },
+        {
+          "id": "globalopinionqa",
+          "text": "GlobalOpinionQA",
+          "explanation": "Whose opinions does a model reflect?"
+        },
+        {
+          "id": "stereoset-crows-pairs-and-winobias",
+          "text": "StereoSet, CrowS-Pairs and WinoBias",
+          "explanation": "Earlier tests for stereotypes"
+        },
+        {
+          "id": "darkbench",
+          "text": "DarkBench",
+          "explanation": "Manipulative design in chatbots"
+        },
+        {
+          "id": "wilds",
+          "text": "WILDS",
+          "explanation": "Datasets for testing models under real changes of place, time or people"
+        },
+        {
+          "id": "malt",
+          "text": "MALT",
+          "explanation": "METR's collection of transcripts in which models cheat or hold back"
+        },
+        {
+          "id": "safety-gym",
+          "text": "Safety Gym",
+          "explanation": "OpenAI worlds for learning that must keep limits"
+        },
+        {
+          "id": "alpacaeval-and-mt-bench",
+          "text": "AlpacaEval and MT-Bench",
+          "explanation": "A strong model judges other models' answers"
+        },
+        {
+          "id": "halueval",
+          "text": "HaluEval",
+          "explanation": "Tests whether a model makes things up"
+        },
+        {
+          "id": "decodingtrust",
+          "text": "DecodingTrust",
+          "explanation": "Broad trustworthiness test of GPT models, 2023"
+        },
+        {
+          "id": "hh-rlhf",
+          "text": "HH-RLHF",
+          "explanation": "Anthropic's open dataset of human preferences"
+        },
+        {
+          "id": "general-capability-factor",
+          "text": "General capability factor",
+          "explanation": "Scores on different tests rise together, as if one ability"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: attacks and refusals",
+      "items": [
+        {
+          "id": "advbench",
+          "text": "AdvBench",
+          "explanation": "Harmful requests from the first automatic jailbreak paper"
+        },
+        {
+          "id": "jailbreakbench-and-strongreject",
+          "text": "JailbreakBench and StrongREJECT",
+          "explanation": "Score jailbreaks more strictly"
+        },
+        {
+          "id": "xstest-and-or-bench",
+          "text": "XSTest and OR-Bench",
+          "explanation": "Tests for refusing harmless requests"
+        },
+        {
+          "id": "realtoxicityprompts",
+          "text": "RealToxicityPrompts",
+          "explanation": "How easily a model produces hateful text"
+        },
+        {
+          "id": "robustbench",
+          "text": "RobustBench",
+          "explanation": "Ranking of defenses against adversarial examples"
+        },
+        {
+          "id": "tofu",
+          "text": "TOFU",
+          "explanation": "Unlearning test with invented authors a model must forget"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

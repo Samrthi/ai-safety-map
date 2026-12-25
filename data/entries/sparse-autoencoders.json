@@ -1,0 +1,138 @@
+{
+  "name": "Sparse autoencoders",
+  "also_known_as": [
+    "SAE"
+  ],
+  "falls_under": [
+    "mechanistic-interpretability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "dictionary-learning",
+          "text": "Dictionary learning",
+          "explanation": "The general method behind sparse autoencoders"
+        },
+        {
+          "id": "feature-splitting-and-absorption",
+          "text": "Feature splitting and absorption",
+          "explanation": "With a larger autoencoder one feature falls into several finer ones; a narrow feature can also swallow part of a broader one"
+        },
+        {
+          "id": "transcoders",
+          "text": "Transcoders",
+          "explanation": "Replacements for network layers made of readable features"
+        },
+        {
+          "id": "crosscoders",
+          "text": "Crosscoders",
+          "explanation": "A sparse autoencoder that covers several layers or models, used to compare them"
+        },
+        {
+          "id": "reconstruction-loss",
+          "text": "Reconstruction loss",
+          "explanation": "How well the model still works with the autoencoder's copy of its inner states"
+        },
+        {
+          "id": "maximum-activating-examples",
+          "text": "Maximum activating examples",
+          "explanation": "Texts that excite a feature most; the usual first look at its meaning"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "negative-results-for-sparse-autoencoders",
+          "text": "Negative results for sparse autoencoders",
+          "explanation": "Google DeepMind's 2025 report that they did worse than simple probes on a safety task"
+        },
+        {
+          "id": "golden-gate-claude",
+          "text": "Golden Gate Claude",
+          "explanation": "Demo of 2024: Anthropic turned up the feature for the bridge, and Claude talked about it all the time"
+        },
+        {
+          "id": "towards-monosemanticity-anthropic-2023",
+          "text": "Towards Monosemanticity (Anthropic, 2023)",
+          "explanation": "Anthropic's 2023 paper that made sparse autoencoders popular",
+          "resources": [
+            "towards-monosemanticity"
+          ]
+        },
+        {
+          "id": "neuronpedia",
+          "text": "Neuronpedia",
+          "explanation": "Open platform for looking at features and circuits"
+        },
+        {
+          "id": "scaling-monosemanticity-anthropic-2024",
+          "text": "Scaling Monosemanticity (Anthropic, 2024)",
+          "explanation": "Anthropic's 2024 paper with millions of features in Claude 3 Sonnet, and the demo of a model obsessed with a bridge",
+          "resources": [
+            "scaling-monosemanticity"
+          ]
+        },
+        {
+          "id": "latent-of-an-autoencoder-vs-feature-of-the-model",
+          "text": "Latent of an autoencoder vs feature of the model",
+          "explanation": "What the tool finds need not be a unit that the model itself uses"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-sparse-autoencoders-find-real-concepts",
+          "text": "Whether sparse autoencoders find real concepts",
+          "explanation": "Yes: many features are clear to people and steer the model; no: simple probes do better on real tasks"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "dark-matter",
+          "text": "Dark matter",
+          "explanation": "What sparse autoencoders leave unexplained"
+        },
+        {
+          "id": "l0",
+          "text": "L0",
+          "explanation": "Average number of active features per word, lower is easier to read"
+        },
+        {
+          "id": "shrinkage",
+          "text": "Shrinkage",
+          "explanation": "Feature suppression: SAEs make found features weaker than in the model"
+        },
+        {
+          "id": "jumprelu-gated-topk-and-matryoshka-saes",
+          "text": "JumpReLU, gated, TopK and Matryoshka SAEs",
+          "explanation": "Improved versions"
+        },
+        {
+          "id": "sparse-feature-circuits",
+          "text": "Sparse feature circuits",
+          "explanation": "Circuits made of features instead of neurons"
+        },
+        {
+          "id": "ica-and-nmf",
+          "text": "ICA and NMF",
+          "explanation": "Older ways to split mixed signals, compared with SAEs"
+        },
+        {
+          "id": "dead-latents",
+          "text": "Dead latents",
+          "explanation": "Autoencoder features that never fire"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

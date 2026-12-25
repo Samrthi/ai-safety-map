@@ -1,0 +1,121 @@
+{
+  "name": "Public awareness",
+  "also_known_as": [],
+  "falls_under": [
+    "advocacy"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "overton-window",
+          "text": "Overton window",
+          "explanation": "The range of ideas that can be said in public without seeming extreme"
+        },
+        {
+          "id": "warning-shots",
+          "text": "Warning shots",
+          "explanation": "A serious but survivable AI accident that wakes people up; it is disputed whether it would lead to good action"
+        },
+        {
+          "id": "ai-literacy",
+          "text": "AI literacy",
+          "explanation": "Basic knowledge that people need to deal with AI"
+        },
+        {
+          "id": "pluralistic-ignorance",
+          "text": "Pluralistic ignorance",
+          "explanation": "Everybody has doubts and thinks that nobody else has any"
+        },
+        {
+          "id": "preference-cascade",
+          "text": "Preference cascade",
+          "explanation": "Many people had the same opinion for long, and one public step makes them all say it"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "campaign-groups-pauseai-controlai-stop-ai",
+          "text": "Campaign groups (PauseAI, ControlAI, Stop AI)",
+          "explanation": "PauseAI organizes protests, ControlAI presses politicians, Stop AI uses civil disobedience"
+        },
+        {
+          "id": "statement-on-ai-risk-open-letter",
+          "text": "Statement on AI Risk (open letter)",
+          "explanation": "One sentence of May 2023, signed by the heads of the big labs and top scientists, that puts AI extinction risk beside pandemics and nuclear war",
+          "resources": [
+            "statement-on-ai-risk"
+          ]
+        },
+        {
+          "id": "russell-einstein-manifesto",
+          "text": "Russell-Einstein Manifesto",
+          "explanation": "Warning of scientists against nuclear war in 1955; model for open letters on AI",
+          "resources": [
+            "the-russell-einstein-manifesto"
+          ]
+        },
+        {
+          "id": "public-education-campaigns-deepfakes-misinformation",
+          "text": "Public education campaigns (deepfakes, misinformation)",
+          "explanation": "Teaching people how to spot fakes and what AI can and cannot do"
+        },
+        {
+          "id": "nuclear-disarmament-movement",
+          "text": "Nuclear disarmament movement",
+          "explanation": "Perhaps the first movement against an existential risk, often studied by AI campaigners"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "surveys-of-the-public",
+          "text": "Surveys of the public",
+          "explanation": "Polls on hopes and fears; the answers depend much on how the question is asked"
+        },
+        {
+          "id": "public-opinion-on-ai-regulation",
+          "text": "Public opinion on AI regulation",
+          "explanation": "Surveys in which most people in the West are more worried than excited and want rules"
+        },
+        {
+          "id": "what-counts-as-a-warning-shot",
+          "text": "What counts as a warning shot",
+          "explanation": "An accident that is bad enough to wake people up but small enough to recover from"
+        },
+        {
+          "id": "climate-movement-as-model-and-warning",
+          "text": "Climate movement as model and warning",
+          "explanation": "Some activists want to copy the climate movement; others fear what comes with crowds"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-a-warning-shot-would-help",
+          "text": "Whether a warning shot would help",
+          "explanation": "Yes: planes and nuclear plants became safer after disasters; no: a clever system hides until it can win"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "lemoine-effect",
+          "text": "Lemoine effect",
+          "explanation": "An early false alarm makes later ones ignored"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

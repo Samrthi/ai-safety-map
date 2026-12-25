@@ -1,0 +1,166 @@
+{
+  "name": "Agent governance",
+  "also_known_as": [],
+  "falls_under": [
+    "governance-targets"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "checkpoints-for-human-approval",
+          "text": "Checkpoints for human approval",
+          "explanation": "Moments at which an agent has to ask, for example before something that cannot be undone"
+        },
+        {
+          "id": "reversible-actions-rollback",
+          "text": "Reversible actions (rollback)",
+          "explanation": "Design rule that a step taken by an agent can be undone"
+        },
+        {
+          "id": "progressive-autonomy",
+          "text": "Progressive autonomy",
+          "explanation": "Agents get more freedom only as they prove reliable"
+        },
+        {
+          "id": "blast-radius",
+          "text": "Blast radius",
+          "explanation": "How much damage one compromised agent can do; limits on it are set in advance"
+        },
+        {
+          "id": "loyal-agents",
+          "text": "Loyal agents",
+          "explanation": "Agent that is bound to its user and not to the company that made it"
+        },
+        {
+          "id": "kill-switch-laws",
+          "text": "Kill switch laws",
+          "explanation": "Proposals of 2026 to demand a way to shut down models that go rogue"
+        },
+        {
+          "id": "scope-of-autonomy",
+          "text": "Scope of autonomy",
+          "explanation": "Agreement on what an agent may do alone, with limits, side effects and an end"
+        },
+        {
+          "id": "runtime-assurance",
+          "text": "Runtime assurance",
+          "explanation": "Checking all the time that a running agent still behaves as approved"
+        },
+        {
+          "id": "dry-run",
+          "text": "Dry run",
+          "explanation": "The agent shows what it would do, without doing it"
+        },
+        {
+          "id": "ai-delegates",
+          "text": "AI delegates",
+          "explanation": "Agent that speaks or votes for a person"
+        },
+        {
+          "id": "excessive-agency",
+          "text": "Excessive agency",
+          "explanation": "OWASP's term for an agent that has more rights than it needs"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "visibility-into-ai-agents",
+          "text": "Visibility into AI agents",
+          "explanation": "Proposal of 2024 for identifiers, real-time monitoring and activity logs",
+          "resources": [
+            "visibility-into-ai-agents"
+          ]
+        },
+        {
+          "id": "agents-that-start-other-agents",
+          "text": "Agents that start other agents",
+          "explanation": "Real systems create sub-agents, and rules treat each agent alone"
+        },
+        {
+          "id": "agentic-flooding-of-public-offices",
+          "text": "Agentic flooding of public offices",
+          "explanation": "So many claims and complaints written by agents that offices cannot cope"
+        },
+        {
+          "id": "practices-for-governing-agentic-ai-systems-openai-2023",
+          "text": "Practices for Governing Agentic AI Systems (OpenAI, 2023)",
+          "explanation": "OpenAI's 2023 paper with seven rules for agents",
+          "resources": [
+            "practices-for-governing-agentic-ai-systems"
+          ]
+        },
+        {
+          "id": "ai-agent-standards-initiative-us-2026",
+          "text": "AI Agent Standards Initiative (US, 2026)",
+          "explanation": "Program of the US center CAISI since February 2026 for safe agents that work together"
+        },
+        {
+          "id": "model-ai-governance-framework-for-agentic-ai-singapore-2026",
+          "text": "Model AI Governance Framework for Agentic AI (Singapore, 2026)",
+          "explanation": "Singapore's guidance for companies that use agents, 2026",
+          "resources": [
+            "model-ai-governance-framework-for-agentic-ai"
+          ]
+        },
+        {
+          "id": "owasp-top-10-for-agentic-applications",
+          "text": "OWASP Top 10 for Agentic Applications",
+          "explanation": "Security community's list of the main risks of agents, 2026",
+          "resources": [
+            "owasp-top-10-for-agentic-applications-for-2026"
+          ]
+        },
+        {
+          "id": "ten-principles-for-agents-2026",
+          "text": "Ten principles for agents (2026)",
+          "explanation": "Companion to the Singapore Consensus, with principles such as least privilege, traceable identity and interruptibility",
+          "resources": [
+            "the-2026-singapore-consensus-on-global-ai-safety-research"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-agents-may-earn-money-and-act-on-their-own-account",
+          "text": "Whether agents may earn money and act on their own account",
+          "explanation": "Forbid it: nobody answers for an agent without an owner; allow it with an identity: banned agents go underground"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "moral-crumple-zone",
+          "text": "Moral crumple zone",
+          "explanation": "Madeleine Clare Elish: the nearest human gets the blame",
+          "resources": [
+            "moral-crumple-zones"
+          ]
+        },
+        {
+          "id": "agentic-inequality",
+          "text": "Agentic inequality",
+          "explanation": "People with better agents win more"
+        },
+        {
+          "id": "ai-agent-index",
+          "text": "AI Agent Index",
+          "explanation": "Overview of deployed agents and their safety information",
+          "resources": [
+            "the-ai-agent-index"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,210 @@
+{
+  "name": "Superintelligence",
+  "also_known_as": [
+    "Artificial superintelligence",
+    "ASI"
+  ],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "speed-collective-and-quality-superintelligence-bostrom",
+          "text": "Speed, collective and quality superintelligence (Bostrom)",
+          "explanation": "Bostrom's three forms: a faster mind, a very large group of minds, and a mind that is better in kind",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "computational-intractability",
+          "text": "Computational intractability",
+          "explanation": "Problems whose needed effort grows so fast with size that they cannot be solved in practice"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "definitions-of-superintelligence",
+          "text": "Definitions of superintelligence",
+          "explanation": "Bostrom: an intellect that greatly exceeds humans in nearly all areas of interest"
+        },
+        {
+          "id": "superhuman-narrow-ai-vs-superintelligence",
+          "text": "Superhuman narrow AI vs superintelligence",
+          "explanation": "Narrow AI beats humans at one task, such as Go; superintelligence would beat them at nearly everything"
+        },
+        {
+          "id": "size-of-the-human-range-of-intelligence",
+          "text": "Size of the human range of intelligence",
+          "explanation": "Whether the step from an average person to a genius is small compared with the range of possible minds"
+        }
+      ]
+    },
+    {
+      "list": "Limits to intelligence",
+      "items": [
+        {
+          "id": "physical-limits-of-the-human-brain",
+          "text": "Physical limits of the human brain",
+          "explanation": "Debated: some say physics leaves much room above our brains, others say brains are near the physical limit"
+        },
+        {
+          "id": "need-for-experiments-and-data",
+          "text": "Need for experiments and data",
+          "explanation": "Even a superintelligence may need experiments, and these take time in the real world"
+        },
+        {
+          "id": "chaos-and-the-limits-of-prediction",
+          "text": "Chaos and the limits of prediction",
+          "explanation": "Some things, such as the weather in a year, can't be predicted by any intelligence"
+        },
+        {
+          "id": "intelligence-as-many-abilities",
+          "text": "Intelligence as many abilities",
+          "explanation": "View that intelligence is a bundle of separate abilities, not one measure"
+        },
+        {
+          "id": "why-the-smartest-humans-don-t-rule-the-world",
+          "text": "Why the smartest humans don't rule the world",
+          "explanation": "Argument that intelligence alone does not bring power; support, luck and character count too"
+        }
+      ]
+    },
+    {
+      "list": "Advantages of digital minds (Muehlhauser & Salamon, 2012)",
+      "items": [
+        {
+          "id": "computational-resources",
+          "text": "Computational resources",
+          "explanation": "Digital minds can use far more hardware than a brain"
+        },
+        {
+          "id": "speed",
+          "text": "Speed",
+          "explanation": "Digital minds can think much faster than brains"
+        },
+        {
+          "id": "duplicability",
+          "text": "Duplicability",
+          "explanation": "A trained AI can be copied at once, which no human expert can"
+        },
+        {
+          "id": "editability",
+          "text": "Editability",
+          "explanation": "Digital minds can be changed and improved directly, unlike a human brain"
+        },
+        {
+          "id": "goal-coordination",
+          "text": "Goal coordination",
+          "explanation": "Copies of an AI can share goals and cooperate perfectly, unlike humans"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-superintelligence-could-overpower-humanity",
+          "text": "Whether superintelligence could overpower humanity",
+          "explanation": "Yes: it could plan, copy itself and act everywhere; no: experiments, money, matter and other people set limits"
+        },
+        {
+          "id": "how-far-beyond-humans-intelligence-can-go",
+          "text": "How far beyond humans intelligence can go",
+          "explanation": "Very far: brains are small and slow; doubtful: intelligence is not one scale and needs tools, data and culture"
+        },
+        {
+          "id": "how-much-power-intelligence-gives",
+          "text": "How much power intelligence gives",
+          "explanation": "Nearly unlimited: people rule over animals only because of their brains; less than one thinks: money, matter and other people set limits"
+        },
+        {
+          "id": "one-superintelligence-for-all-vs-many-personal-ones",
+          "text": "One superintelligence for all vs many personal ones",
+          "explanation": "Many: nobody can align one system with everyone at once; but many systems can compete, collude or be misused"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "computronium",
+          "text": "Computronium",
+          "explanation": "Matter arranged to compute"
+        },
+        {
+          "id": "chess-analogy",
+          "text": "Chess analogy",
+          "explanation": "You can't say how it would beat you, only that it will"
+        },
+        {
+          "id": "humanity-as-a-bootloader",
+          "text": "Humanity as a bootloader",
+          "explanation": "Elon Musk: people as the small program that starts superintelligence",
+          "resources": [
+            "post-on-people-as-a-biological-boot-loader"
+          ]
+        },
+        {
+          "id": "humanist-superintelligence",
+          "text": "Humanist superintelligence",
+          "explanation": "Microsoft AI slogan: very capable but limited, controllable AI",
+          "resources": [
+            "towards-humanist-superintelligence"
+          ]
+        },
+        {
+          "id": "biological-superintelligence",
+          "text": "Biological superintelligence",
+          "explanation": "Smarter minds through genes, drugs or implants"
+        },
+        {
+          "id": "strong-cognitive-uncontainability",
+          "text": "Strong cognitive uncontainability",
+          "explanation": "A smarter mind wins in ways we could not foresee"
+        },
+        {
+          "id": "cognitive-superpowers",
+          "text": "Cognitive superpowers",
+          "explanation": "Nick Bostrom: abilities that would let an AI take over",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "kasparov-versus-the-world",
+          "text": "Kasparov versus the World",
+          "explanation": "1999: the champion beat 50, 000 people who voted on each move"
+        },
+        {
+          "id": "von-neumann-probe",
+          "text": "Von Neumann probe",
+          "explanation": "Self-copying spaceship, how an AI could spread through space"
+        },
+        {
+          "id": "dyson-sphere",
+          "text": "Dyson sphere",
+          "explanation": "Shell of machines around a star using all its light"
+        },
+        {
+          "id": "kardashev-scale",
+          "text": "Kardashev scale",
+          "explanation": "Ranks civilizations by energy use"
+        },
+        {
+          "id": "embryo-selection",
+          "text": "Embryo selection",
+          "explanation": "Iterated embryo selection, IES: choosing embryos by genes for intelligence"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

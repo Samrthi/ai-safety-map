@@ -1,0 +1,285 @@
+{
+  "name": "AI security",
+  "also_known_as": [],
+  "falls_under": [
+    "frontier-labs"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "attack-surface",
+          "text": "Attack surface",
+          "explanation": "All the places where a system can be attacked"
+        },
+        {
+          "id": "algorithmic-secrets",
+          "text": "Algorithmic secrets",
+          "explanation": "Know-how that is worth as much as the weights and is easier to carry away"
+        },
+        {
+          "id": "confidentiality-integrity-and-availability-cia-triad",
+          "text": "Confidentiality, integrity and availability (CIA triad)",
+          "explanation": "The three classic goals of information security"
+        },
+        {
+          "id": "non-human-identities",
+          "text": "Non-human identities",
+          "explanation": "Accounts and keys of programs and agents, not of people; often badly guarded"
+        },
+        {
+          "id": "trusted-computing-base",
+          "text": "Trusted computing base",
+          "explanation": "All parts that must work for a system to be safe; the smaller, the better"
+        },
+        {
+          "id": "kerckhoffs-s-principle",
+          "text": "Kerckhoffs's principle",
+          "explanation": "A system should be safe even if everybody knows how it works, as long as the key is secret"
+        },
+        {
+          "id": "advanced-persistent-threats-apt",
+          "text": "Advanced persistent threats (APT)",
+          "explanation": "Well-funded state hackers who stay hidden for long"
+        }
+      ]
+    },
+    {
+      "list": "Protection",
+      "items": [
+        {
+          "id": "principle-of-least-privilege",
+          "text": "Principle of least privilege",
+          "explanation": "Giving an agent only the access it needs"
+        },
+        {
+          "id": "zero-trust",
+          "text": "Zero trust",
+          "explanation": "Trusting no user or device just because it is inside the network"
+        },
+        {
+          "id": "assume-breach",
+          "text": "Assume breach",
+          "explanation": "Plan as if the attacker were already inside"
+        },
+        {
+          "id": "secure-by-design",
+          "text": "Secure by design",
+          "explanation": "Building protection in from the start"
+        },
+        {
+          "id": "role-based-access-control-rbac",
+          "text": "Role-based access control (RBAC)",
+          "explanation": "Rights belong to jobs, not to persons"
+        },
+        {
+          "id": "forensic-readiness",
+          "text": "Forensic readiness",
+          "explanation": "Keep the right records before anything happens, so that an incident can be cleared up"
+        },
+        {
+          "id": "oauth",
+          "text": "OAuth",
+          "explanation": "Standard with which a person gives an app limited access without telling it the password"
+        },
+        {
+          "id": "public-key-cryptography",
+          "text": "Public-key cryptography",
+          "explanation": "Codes with one open and one secret key, the basis of all safe traffic on the internet"
+        },
+        {
+          "id": "cryptographic-hash",
+          "text": "Cryptographic hash",
+          "explanation": "Short fingerprint of a file that shows every change"
+        },
+        {
+          "id": "prevention-detection-and-response",
+          "text": "Prevention, detection and response",
+          "explanation": "Security steps carried over to AI agents: stop it, notice it, limit the damage"
+        },
+        {
+          "id": "probabilistic-vs-deterministic-defenses",
+          "text": "Probabilistic vs deterministic defenses",
+          "explanation": "Filters only lower the odds of an attack; walls between parts make it impossible"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "agent-security",
+          "text": "Agent security",
+          "explanation": "Protecting AI agents, and the systems they act on, from attack and misuse"
+        },
+        {
+          "id": "securing-ai-deployments",
+          "text": "Securing AI deployments",
+          "explanation": "Protecting a deployed model from misuse, theft and attacks in real use"
+        },
+        {
+          "id": "design-patterns-against-prompt-injection-e-g-dual-llm-patter",
+          "text": "Design patterns against prompt injection (e.g. dual LLM pattern)",
+          "explanation": "Six ways to build agents that can't be fully taken over"
+        },
+        {
+          "id": "claude-code-source-leak-2026",
+          "text": "Claude Code source leak (2026)",
+          "explanation": "On 31 March 2026 Anthropic published the program's source code by mistake"
+        }
+      ]
+    },
+    {
+      "list": "Security standards",
+      "items": [
+        {
+          "id": "owasp-top-10-for-llm-applications",
+          "text": "OWASP Top 10 for LLM Applications",
+          "explanation": "List of the most important security risks, now also for agents",
+          "resources": [
+            "owasp-top-10-for-llm-applications"
+          ]
+        },
+        {
+          "id": "nist-ai-100-2",
+          "text": "NIST AI 100-2",
+          "explanation": "US standard text that gives attacks on AI their names",
+          "resources": [
+            "ai-100-2-e2025-adversarial-machine-learning"
+          ]
+        },
+        {
+          "id": "ai-cyber-security-code-of-practice-uk-2025",
+          "text": "AI Cyber Security Code of Practice (UK, 2025)",
+          "explanation": "British voluntary rules of January 2025, on which the ETSI standard is built",
+          "resources": [
+            "ai-cyber-security-code-of-practice"
+          ]
+        },
+        {
+          "id": "iso-iec-27090-2026",
+          "text": "ISO/IEC 27090 (2026)",
+          "explanation": "World standard of October 2026 on securing AI systems"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-training-secrets-should-be-guarded-as-strictly-as-we",
+          "text": "Whether training secrets should be guarded as strictly as weights",
+          "explanation": "Yes: a stolen idea can be worth as much as a stolen model; no: too much secrecy hides risky methods from everybody"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "toctou",
+          "text": "TOCTOU",
+          "explanation": "Time of check to time of use: things change between check and action"
+        },
+        {
+          "id": "denial-of-wallet",
+          "text": "Denial of wallet",
+          "explanation": "Attack that makes a victim's AI bill explode"
+        },
+        {
+          "id": "honeytoken",
+          "text": "Honeytoken",
+          "explanation": "Fake secret that raises an alarm when used"
+        },
+        {
+          "id": "shadow-ai",
+          "text": "Shadow AI",
+          "explanation": "Employees using AI tools the company does not know about"
+        },
+        {
+          "id": "llmjacking",
+          "text": "LLMjacking",
+          "explanation": "Stealing access to paid models"
+        },
+        {
+          "id": "security-through-obscurity",
+          "text": "Security through obscurity",
+          "explanation": "Relying on secrecy instead of real protection"
+        },
+        {
+          "id": "security-clearance",
+          "text": "Security clearance",
+          "explanation": "Permission to see state secrets"
+        },
+        {
+          "id": "security-operations-center-soc",
+          "text": "Security operations center (SOC)",
+          "explanation": "Watches a network day and night"
+        },
+        {
+          "id": "attack-tree",
+          "text": "Attack tree",
+          "explanation": "Drawing of all ways an attacker could reach a goal"
+        },
+        {
+          "id": "security-tax",
+          "text": "Security tax",
+          "explanation": "Speed and comfort given up for better security"
+        },
+        {
+          "id": "shor-s-algorithm",
+          "text": "Shor's algorithm",
+          "explanation": "Quantum method that would break today's usual codes"
+        },
+        {
+          "id": "clipper-chip",
+          "text": "Clipper chip",
+          "explanation": "1990s US phone chip with a state key, old warning example"
+        },
+        {
+          "id": "structural-irrelevance-of-attacks",
+          "text": "Structural irrelevance of attacks",
+          "explanation": "Build so a successful trick can do no harm"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: standards",
+      "items": [
+        {
+          "id": "stride",
+          "text": "STRIDE",
+          "explanation": "Microsoft's six kinds of threats for thinking through a system"
+        },
+        {
+          "id": "secure-ai-framework-saif-google",
+          "text": "Secure AI Framework (SAIF, Google)",
+          "explanation": "Google's guide to building and running AI systems securely",
+          "resources": [
+            "secure-ai-framework-saif"
+          ]
+        },
+        {
+          "id": "nist-cybersecurity-framework",
+          "text": "NIST Cybersecurity Framework",
+          "explanation": "General US framework that AI guidance builds on",
+          "resources": [
+            "nist-cybersecurity-framework"
+          ]
+        },
+        {
+          "id": "nist-sp-800-53",
+          "text": "NIST SP 800-53",
+          "explanation": "US catalog of security and privacy controls"
+        },
+        {
+          "id": "iso-27001-soc-2-and-cmmc",
+          "text": "ISO 27001, SOC 2 and CMMC",
+          "explanation": "Common certificates for information security"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

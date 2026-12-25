@@ -1,0 +1,206 @@
+{
+  "name": "Compute governance",
+  "also_known_as": [],
+  "falls_under": [
+    "governance-targets"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "compute-excludability",
+          "text": "Compute excludability",
+          "explanation": "Compute can be kept from some actors, because chips are few, physical and traceable"
+        },
+        {
+          "id": "compute-indispensability",
+          "text": "Compute indispensability",
+          "explanation": "The question whether serious AI can still be built without large amounts of compute"
+        },
+        {
+          "id": "detectable-excludable-quantifiable-and-concentrated",
+          "text": "Detectable, excludable, quantifiable and concentrated",
+          "explanation": "The four reasons why compute is easier to govern than data or ideas"
+        },
+        {
+          "id": "visibility-allocation-and-enforcement",
+          "text": "Visibility, allocation and enforcement",
+          "explanation": "The three things compute policy can do: see, steer and stop"
+        }
+      ]
+    },
+    {
+      "list": "Rules for compute",
+      "items": [
+        {
+          "id": "compute-threshold",
+          "text": "Compute threshold",
+          "explanation": "Limit above which extra rules apply: 10^25 in the EU AI Act, 10^26 in US laws"
+        },
+        {
+          "id": "compute-caps",
+          "text": "Compute caps",
+          "explanation": "Upper limit on training runs, proposed by those who want a halt"
+        },
+        {
+          "id": "compute-reporting-requirements",
+          "text": "Compute reporting requirements",
+          "explanation": "Duty to tell the government about very large training runs, in the US order of 2023 and dropped in 2025"
+        },
+        {
+          "id": "know-your-customer-for-cloud-compute",
+          "text": "Know your customer for cloud compute",
+          "explanation": "Checking who rents large amounts of computing power"
+        },
+        {
+          "id": "public-compute-for-researchers-national-ai-research-resource",
+          "text": "Public compute for researchers (National AI Research Resource, NAIRR)",
+          "explanation": "Giving researchers or useful projects cheap access to computing power"
+        },
+        {
+          "id": "chip-registry",
+          "text": "Chip registry",
+          "explanation": "List of who owns which high-end chips"
+        },
+        {
+          "id": "registry-of-large-training-runs",
+          "text": "Registry of large training runs",
+          "explanation": "Proposal: every large training run gets reported to the state"
+        },
+        {
+          "id": "compute-pause",
+          "text": "Compute pause",
+          "explanation": "Agreement not to train above a limit for some time"
+        },
+        {
+          "id": "inspections-of-data-centers",
+          "text": "Inspections of data centers",
+          "explanation": "Regular or surprise visits, as in arms control"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "compute-tracking-ai-chips-in-the-supply-chain",
+          "text": "Compute tracking (AI chips in the supply chain)",
+          "explanation": "Following where AI chips go after they are made, through the supply chain"
+        },
+        {
+          "id": "compute-monitoring",
+          "text": "Compute monitoring",
+          "explanation": "Keeping track of who trains large models, where, and with how much computing"
+        },
+        {
+          "id": "compute-verification",
+          "text": "Compute verification",
+          "explanation": "Proving which computation was run without giving away secrets"
+        },
+        {
+          "id": "comparison-with-uranium",
+          "text": "Comparison with uranium",
+          "explanation": "Chips are to AI what enriched uranium is to bombs: few makers, countable and hard to hide"
+        },
+        {
+          "id": "limits-of-compute-governance",
+          "text": "Limits of compute governance",
+          "explanation": "Better algorithms, cheaper chips and inference scaling weaken it over time"
+        },
+        {
+          "id": "counting-the-world-s-ai-chips",
+          "text": "Counting the world's AI chips",
+          "explanation": "Nobody knows exactly who has how many AI chips"
+        },
+        {
+          "id": "decentralized-training-as-a-loophole",
+          "text": "Decentralized training as a loophole",
+          "explanation": "When training is spread out, rules by computing power stop working"
+        },
+        {
+          "id": "shift-from-training-to-inference",
+          "text": "Shift from training to inference",
+          "explanation": "Limits of compute governance: better algorithms, cheaper chips and inference scaling weaken training limits over time"
+        },
+        {
+          "id": "computing-power-and-the-governance-of-ai-sastry-et-al-2024",
+          "text": "Computing Power and the Governance of AI (Sastry et al., 2024)",
+          "explanation": "2024 paper by Lennart Heim, Girish Sastry and others that is the standard text",
+          "resources": [
+            "computing-power-and-the-governance-of-artificial"
+          ]
+        },
+        {
+          "id": "splitting-or-stretching-a-training-run-to-stay-below-a-limit",
+          "text": "Splitting or stretching a training run to stay below a limit",
+          "explanation": "Trick for staying below a limit: many small runs or a long slow one"
+        },
+        {
+          "id": "how-long-compute-governance-will-work",
+          "text": "How long compute governance will work",
+          "explanation": "Smuggling, theft, better algorithms and new suppliers may end it"
+        },
+        {
+          "id": "compute-thresholds-vs-capability-thresholds",
+          "text": "Compute thresholds vs capability thresholds",
+          "explanation": "The first counts computing during training, the second asks what the model can do"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-compute-is-a-good-measure-for-rules",
+          "text": "Whether compute is a good measure for rules",
+          "explanation": "Yes, as a first filter: easy to measure early and catches few firms; no: it says little about real danger and ages fast"
+        },
+        {
+          "id": "whether-watching-computing-power-is-protection-or-surveillan",
+          "text": "Whether watching computing power is protection or surveillance",
+          "explanation": "Protection: without it neither limits nor treaties can be checked; surveillance: a register of all chips can be misused"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "longest-training-run",
+          "text": "Longest training run",
+          "explanation": "Runs over ~15 months get overtaken by newer chips"
+        },
+        {
+          "id": "compute-structuring",
+          "text": "Compute structuring",
+          "explanation": "Splitting a training run across clouds to stay under a limit"
+        },
+        {
+          "id": "dynamic-compute-threshold",
+          "text": "Dynamic compute threshold",
+          "explanation": "Sara Hooker: limit that moves with the newest models",
+          "resources": [
+            "on-the-limitations-of-compute-thresholds-as-a-governance"
+          ]
+        },
+        {
+          "id": "conflict-minerals-law",
+          "text": "Conflict minerals law",
+          "explanation": "2010 US rule to check metal origins, compared with chip tracking"
+        },
+        {
+          "id": "efficiency-shock",
+          "text": "Efficiency shock",
+          "explanation": "Cheap strong models make fixed compute limits useless"
+        },
+        {
+          "id": "gpu-rich-and-gpu-poor",
+          "text": "GPU-rich and GPU-poor",
+          "explanation": "Labs with very many chips versus all others"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

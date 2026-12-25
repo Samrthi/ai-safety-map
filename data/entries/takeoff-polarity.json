@@ -1,0 +1,84 @@
+{
+  "name": "Takeoff polarity",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "unipolar-scenario-unipolar-takeoff",
+          "text": "Unipolar scenario (unipolar takeoff)",
+          "explanation": "One AI system or project gets far ahead and can decide alone"
+        },
+        {
+          "id": "multipolar-scenario-multipolar-takeoff",
+          "text": "Multipolar scenario (multipolar takeoff)",
+          "explanation": "Many AI systems of similar strength share power"
+        },
+        {
+          "id": "singleton",
+          "text": "Singleton",
+          "explanation": "A world order with one highest decision-making agency that has no rivals, whether a government or an AI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "distribution-of-power-among-ais",
+          "text": "Distribution of power among AIs",
+          "explanation": "Whether one system gets far ahead or several stay about equally strong"
+        },
+        {
+          "id": "factors-influencing-polarity-speed-collaboration-vs-competit",
+          "text": "Factors influencing polarity (speed, collaboration vs competition, regulation and economics)",
+          "explanation": "Things that decide whether one project or many reach strong AI"
+        },
+        {
+          "id": "paths-to-unipolarity-compute-lead-better-training-approach-s",
+          "text": "Paths to unipolarity (compute lead, better training approach, self-improving system)",
+          "explanation": "Ways in which one project could get far ahead of all others",
+          "mentions": [
+            "recursive-self-improvement",
+            "ai-progress"
+          ]
+        },
+        {
+          "id": "interaction-with-takeoff-speed",
+          "text": "Interaction with takeoff speed",
+          "explanation": "A fast takeoff favors one winner, a slow one gives rivals time to catch up",
+          "mentions": [
+            "ai-takeoff"
+          ]
+        },
+        {
+          "id": "single-point-of-failure-unipolar",
+          "text": "Single point of failure (unipolar)",
+          "explanation": "One part whose failure brings down everything"
+        },
+        {
+          "id": "coordination-challenges-multipolar",
+          "text": "Coordination challenges (multipolar)",
+          "explanation": "Even AIs that obey their makers can fail to strike a bargain with each other"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-a-small-lead-becomes-decisive",
+          "text": "Whether a small lead becomes decisive",
+          "explanation": "Yes: a lead brings money and better AI researchers, so it grows by itself; no: others copy or steal it"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-takeoff"
+  ]
+}

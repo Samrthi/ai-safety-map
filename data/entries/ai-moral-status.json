@@ -1,0 +1,282 @@
+{
+  "name": "AI moral status",
+  "also_known_as": [
+    "AI moral patienthood"
+  ],
+  "falls_under": [
+    "ethics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "digital-minds",
+          "text": "Digital minds",
+          "explanation": "Minds that run on computers, including AIs that might be conscious and emulated humans"
+        },
+        {
+          "id": "moral-patients-vs-moral-agents",
+          "text": "Moral patients vs moral agents",
+          "explanation": "A patient can be wronged; an agent can do wrong and be held responsible"
+        },
+        {
+          "id": "moral-weights",
+          "text": "Moral weights",
+          "explanation": "How much the good or harm of different kinds of beings should count"
+        },
+        {
+          "id": "moral-circle-expansion",
+          "text": "Moral-circle expansion",
+          "explanation": "Counting more and more beings as morally important, such as other peoples, animals and perhaps AI"
+        },
+        {
+          "id": "teleporter-paradox",
+          "text": "Teleporter paradox",
+          "explanation": "If a copy of you steps out on Mars, is it you?"
+        },
+        {
+          "id": "moral-personhood",
+          "text": "Moral personhood",
+          "explanation": "Full moral and legal standing of a person"
+        },
+        {
+          "id": "welfare-subject",
+          "text": "Welfare subject",
+          "explanation": "Being for whom things can go well or badly"
+        },
+        {
+          "id": "digital-immortality",
+          "text": "Digital immortality",
+          "explanation": "AI copies of the dead; researchers ask for rules before harm is done"
+        }
+      ]
+    },
+    {
+      "list": "Grounds of moral status",
+      "items": [
+        {
+          "id": "sentience-candidate-birch",
+          "text": "Sentience candidate (Birch)",
+          "explanation": "Jonathan Birch's word for a being that may feel, so that care is needed without proof",
+          "resources": [
+            "the-edge-of-sentience"
+          ]
+        },
+        {
+          "id": "robust-agency",
+          "text": "Robust agency",
+          "explanation": "Setting and following own goals by thinking; a second road to moral status, besides feeling"
+        },
+        {
+          "id": "relational-turn",
+          "text": "Relational turn",
+          "explanation": "Moral status comes from how we live with a being and not from what it is made of"
+        },
+        {
+          "id": "ethical-behaviorism-danaher",
+          "text": "Ethical behaviorism (Danaher)",
+          "explanation": "John Danaher: judge robots by their behavior",
+          "resources": [
+            "welcoming-robots-into-the-moral-circle"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Rights for AI",
+      "items": [
+        {
+          "id": "legal-personhood-for-ai",
+          "text": "Legal personhood for AI",
+          "explanation": "Question of whether AI systems could have rights and duties of their own"
+        },
+        {
+          "id": "electronic-person",
+          "text": "Electronic person",
+          "explanation": "Idea of the European Parliament of 2017 to give clever robots a legal status of their own; not taken up",
+          "resources": [
+            "civil-law-rules-on-robotics"
+          ]
+        },
+        {
+          "id": "economic-rights-for-ai",
+          "text": "Economic rights for AI",
+          "explanation": "Proposal that AI systems may own things and make contracts, so that they gain from peace with humans"
+        },
+        {
+          "id": "voting-power-of-copies",
+          "text": "Voting power of copies",
+          "explanation": "If digital minds had votes, whoever copies fastest would win every election"
+        },
+        {
+          "id": "rights-for-ai-as-a-safety-risk",
+          "text": "Rights for AI as a safety risk",
+          "explanation": "Scheming AIs could use sympathy and voting rights against people"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "arguments-for-and-against-ai-rights",
+          "text": "Arguments for and against AI rights",
+          "explanation": "For: AI might have interests; against: it may only imitate them, and rights could weaken people"
+        },
+        {
+          "id": "animal-sentience-as-a-comparison",
+          "text": "Animal sentience as a comparison",
+          "explanation": "Research on fish, crabs and bees, the model for asking the same about machines"
+        },
+        {
+          "id": "counting-digital-minds-copies",
+          "text": "Counting digital minds (copies)",
+          "explanation": "How many are there when one model serves a million chats at once?"
+        },
+        {
+          "id": "the-expanding-circle-singer-1981",
+          "text": "The Expanding Circle (Singer, 1981)",
+          "explanation": "Peter Singer's book of 1981: over time people care about more and more beings",
+          "resources": [
+            "the-expanding-circle"
+          ]
+        },
+        {
+          "id": "comparing-welfare-between-different-minds",
+          "text": "Comparing welfare between different minds",
+          "explanation": "How does the good of a person compare with that of an animal or a machine?"
+        },
+        {
+          "id": "individuation-problem",
+          "text": "Individuation problem",
+          "explanation": "Where is the mind in a chatbot: in the model, in one chat or in the persona?"
+        },
+        {
+          "id": "moral-consideration-for-ai-systems-by-2030-sebo-long",
+          "text": "Moral Consideration for AI Systems by 2030 (Sebo & Long)",
+          "explanation": "Jeff Sebo and Robert Long: some AI may soon have a real chance of being conscious, so prepare now",
+          "resources": [
+            "moral-consideration-for-ai-systems-by-2030"
+          ]
+        },
+        {
+          "id": "pro-human-ai-declaration-2026",
+          "text": "Pro-Human AI Declaration (2026)",
+          "explanation": "Unions, churches and researchers of 2026 demand that AI never counts as a person",
+          "resources": [
+            "the-pro-human-ai-declaration"
+          ]
+        },
+        {
+          "id": "mind-perception",
+          "text": "Mind perception",
+          "explanation": "People see two sides of a mind, doing and feeling; the first brings blame and the second pity"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-can-be-a-moral-agent",
+          "text": "Whether AI can be a moral agent",
+          "explanation": "In a thin sense yes: it acts and can cause good or evil; no: it has no values of its own"
+        },
+        {
+          "id": "whether-the-law-should-rule-out-rights-for-ai",
+          "text": "Whether the law should rule out rights for AI",
+          "explanation": "Yes: rights for machines would weaken people; no: we might lock in a mistake before we know what these systems are"
+        },
+        {
+          "id": "whether-a-being-without-feelings-can-count-morally",
+          "text": "Whether a being without feelings can count morally",
+          "explanation": "Some say only the power to feel counts; others say own aims or relations with others are enough"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "cognitive-digital-twin",
+          "text": "Cognitive digital twin",
+          "explanation": "AI copy of a person's way of thinking"
+        },
+        {
+          "id": "mind-crime",
+          "text": "Mind crime",
+          "explanation": "Nick Bostrom: AI creating and mistreating conscious simulations",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "super-beneficiaries",
+          "text": "Super-beneficiaries",
+          "explanation": "Utility monster, a being getting superhuman well-being from resources"
+        },
+        {
+          "id": "nonperson-predicate",
+          "text": "Nonperson predicate",
+          "explanation": "Test that tells for sure a computation is not a person"
+        },
+        {
+          "id": "hedonium",
+          "text": "Hedonium",
+          "explanation": "Matter arranged to feel as much pleasure as possible"
+        },
+        {
+          "id": "sophia-s-citizenship",
+          "text": "Sophia's citizenship",
+          "explanation": "Saudi Arabia gave a robot citizenship in 2017, seen as a stunt"
+        },
+        {
+          "id": "indirect-duties",
+          "text": "Indirect duties",
+          "explanation": "Immanuel Kant: cruelty to animals makes us cruel to people",
+          "resources": [
+            "the-metaphysics-of-morals"
+          ]
+        },
+        {
+          "id": "anthropodenial",
+          "text": "Anthropodenial",
+          "explanation": "Refusing to see human-like traits that really exist, opposite of anthropomorphism"
+        },
+        {
+          "id": "rights-of-nature",
+          "text": "Rights of nature",
+          "explanation": "Legal rights for rivers or forests, a model for machine rights"
+        },
+        {
+          "id": "pando-problem",
+          "text": "Pando problem",
+          "explanation": "Like the aspen forest Pando, an AI has no clear border of its self",
+          "resources": [
+            "the-pando-problem"
+          ]
+        },
+        {
+          "id": "cambridge-declaration-on-consciousness",
+          "text": "Cambridge Declaration on Consciousness",
+          "explanation": "2012 statement that humans are not the only conscious beings",
+          "resources": [
+            "the-cambridge-declaration-on-consciousness"
+          ]
+        },
+        {
+          "id": "speciesism-and-substratism",
+          "text": "Speciesism and substratism",
+          "explanation": "Ignoring others' interests because of species or material"
+        },
+        {
+          "id": "sentientism",
+          "text": "Sentientism",
+          "explanation": "Everything able to feel counts morally"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

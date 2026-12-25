@@ -1,0 +1,126 @@
+{
+  "name": "International institutions for AI",
+  "also_known_as": [],
+  "falls_under": [
+    "international-cooperation"
+  ],
+  "to_know": [
+    {
+      "list": "Proposed bodies",
+      "items": [
+        {
+          "id": "iaea-for-ai",
+          "text": "IAEA for AI",
+          "explanation": "Agency that inspects AI projects like nuclear plants, often suggested since 2023"
+        },
+        {
+          "id": "cern-for-ai",
+          "text": "CERN for AI",
+          "explanation": "Joint public research center for AI, meant for safety, for European competitiveness or both"
+        },
+        {
+          "id": "intelsat-for-ai",
+          "text": "Intelsat for AI",
+          "explanation": "Idea of building AGI in an international public company, like the early satellite network"
+        },
+        {
+          "id": "ipcc-for-ai",
+          "text": "IPCC for AI",
+          "explanation": "Scientific panel that sums up the evidence for governments"
+        },
+        {
+          "id": "icao-model-aviation-standards",
+          "text": "ICAO model (aviation standards)",
+          "explanation": "UN body whose safety standards for flying apply almost everywhere, proposed as a model for AI"
+        },
+        {
+          "id": "multinational-agi-consortium-magic-hausenloy-et-al-2023",
+          "text": "Multinational AGI Consortium (MAGIC, Hausenloy et al., 2023)",
+          "explanation": "Proposal for one shared project that alone may build advanced AI",
+          "resources": [
+            "multinational-agi-consortium-magic"
+          ]
+        },
+        {
+          "id": "world-ai-cooperation-organization-waico",
+          "text": "World AI Cooperation Organization (WAICO)",
+          "explanation": "Body proposed by China in July 2025 with a seat in Shanghai"
+        },
+        {
+          "id": "technology-stability-board-canada-s-idea",
+          "text": "Technology Stability Board (Canada's idea)",
+          "explanation": "Canada's idea of a body for AI modeled on the one for banks"
+        },
+        {
+          "id": "nordic-plan-for-a-world-body-on-ai-safety-2026",
+          "text": "Nordic plan for a world body on AI safety (2026)",
+          "explanation": "Idea of 2026 for an office that watches AI; twenty more states signed, America is against it"
+        }
+      ]
+    },
+    {
+      "list": "United Nations",
+      "items": [
+        {
+          "id": "un-independent-international-scientific-panel-on-ai",
+          "text": "UN Independent International Scientific Panel on AI",
+          "explanation": "Panel of 40 experts created by the General Assembly in August 2025 to report on evidence"
+        },
+        {
+          "id": "global-dialogue-on-ai-governance-un-since-2026",
+          "text": "Global Dialogue on AI Governance (UN, since 2026)",
+          "explanation": "Yearly UN meeting, first in Geneva in July 2026"
+        },
+        {
+          "id": "governing-ai-for-humanity-un-report-2024",
+          "text": "Governing AI for Humanity (UN report, 2024)",
+          "explanation": "UN expert report of September 2024",
+          "resources": [
+            "governing-ai-for-humanity"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "one-world-body-vs-a-small-club-of-states",
+          "text": "One world body vs a small club of states",
+          "explanation": "Through the UN, because all who are affected need a voice; or a few able states first, because they decide faster"
+        },
+        {
+          "id": "agency-for-inspections-vs-shared-laboratory",
+          "text": "Agency for inspections vs shared laboratory",
+          "explanation": "An inspection agency like the IAEA, or a joint research lab like CERN"
+        },
+        {
+          "id": "whether-the-nuclear-agency-is-a-good-model-for-ai",
+          "text": "Whether the nuclear agency is a good model for AI",
+          "explanation": "Yes: it shares a dangerous technology under control; no: software cannot be counted and locked away like uranium"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "iaea-safeguards",
+          "text": "IAEA safeguards",
+          "explanation": "Inspections checking nuclear material stays in peaceful use"
+        },
+        {
+          "id": "fatf",
+          "text": "FATF",
+          "explanation": "Financial Action Task Force: small club naming countries that break money-laundering rules"
+        },
+        {
+          "id": "iter",
+          "text": "ITER",
+          "explanation": "Fusion reactor that rival powers build together"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Capabilities",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "dangerous-capabilities",
+          "text": "Dangerous capabilities",
+          "explanation": "Abilities that enable severe harm"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "combinations-of-dangerous-capabilities",
+          "text": "Combinations of dangerous capabilities",
+          "explanation": "Abilities that are harmless alone can be dangerous together, such as deception and situational awareness"
+        },
+        {
+          "id": "role-of-dangerous-capabilities-in-misuse-misalignment-and-sy",
+          "text": "Role of dangerous capabilities in misuse, misalignment and systemic risks",
+          "explanation": "The same ability can serve bad people, a misaligned model or harm through a whole system"
+        },
+        {
+          "id": "no-agreed-list-of-what-ai-can-do",
+          "text": "No agreed list of what AI can do",
+          "explanation": "Nobody keeps one agreed list of what AI can do; there are only many separate tests"
+        },
+        {
+          "id": "how-people-and-ai-perform-together",
+          "text": "How people and AI perform together",
+          "explanation": "A good model does not always make a good team with a person"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "spiky",
+          "text": "Spiky",
+          "explanation": "Very strong in a few things, weak in others; people and models"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities"
+  ]
+}

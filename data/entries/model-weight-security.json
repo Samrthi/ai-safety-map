@@ -1,0 +1,164 @@
+{
+  "name": "Model weight security",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-security"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "weight-security-levels-wsl-rand-s-sl1-to-sl5",
+          "text": "Weight security levels (WSL, RAND's SL1 to SL5)",
+          "explanation": "Five levels from RAND's report of 2024, from protection against amateurs to protection against the strongest states",
+          "resources": [
+            "securing-ai-model-weights"
+          ]
+        },
+        {
+          "id": "confidential-computing-trusted-execution-environments-tee",
+          "text": "Confidential computing (trusted execution environments, TEE)",
+          "explanation": "Hardware that keeps data and models encrypted even in use"
+        },
+        {
+          "id": "egress-limits",
+          "text": "Egress limits",
+          "explanation": "Capping how much data can leave a data center, so that weights cannot be copied fast"
+        },
+        {
+          "id": "crown-jewels",
+          "text": "Crown jewels",
+          "explanation": "What an organization must protect above all; for AI companies the model weights"
+        },
+        {
+          "id": "operational-capacity-levels-oc1-to-oc5-rand",
+          "text": "Operational capacity levels (OC1 to OC5, RAND)",
+          "explanation": "RAND's scale of attackers, from amateurs to the strongest states"
+        },
+        {
+          "id": "key-management",
+          "text": "Key management",
+          "explanation": "Making, storing and changing the secret keys that lock the weights"
+        },
+        {
+          "id": "secret-sharing",
+          "text": "Secret sharing",
+          "explanation": "A key is cut into pieces, and only several people together can use it",
+          "resources": [
+            "how-to-share-a-secret"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "stealing-weights-by-asking-questions",
+          "text": "Stealing weights by asking questions",
+          "explanation": "Researchers got the last layer of closed models just by asking questions"
+        },
+        {
+          "id": "rand-s-262-controls-for-security-level-3-2026",
+          "text": "RAND's 262 controls for security level 3 (2026)",
+          "explanation": "RAND, August 2026: 262 checks that guard weights against organized thieves and insiders, doable in 6 to 12 months",
+          "resources": [
+            "achieving-ai-model-weight-security-level-3-sl3"
+          ]
+        },
+        {
+          "id": "speed-vs-security",
+          "text": "Speed vs security",
+          "explanation": "Strict walls slow down research, and companies in a race don't like them"
+        },
+        {
+          "id": "llama-leak-2023",
+          "text": "LLaMA leak (2023)",
+          "explanation": "Meta's model for selected researchers was on the open internet within a week in March 2023"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-model-weights-can-be-protected-against-strong-states",
+          "text": "Whether model weights can be protected against strong states",
+          "explanation": "With great effort in some years (RAND); or hardly: states have insiders, time and unknown holes in common software"
+        },
+        {
+          "id": "whether-a-lead-helps-if-weights-can-be-stolen",
+          "text": "Whether a lead helps if weights can be stolen",
+          "explanation": "Yes: computing power and people cannot be copied; no: whoever steals the weights is level at once"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "air-gap",
+          "text": "Air gap",
+          "explanation": "Network with no connection to the outside"
+        },
+        {
+          "id": "hardware-security-module-hsm",
+          "text": "Hardware security module (HSM)",
+          "explanation": "Guards secret keys"
+        },
+        {
+          "id": "side-channel-attack",
+          "text": "Side-channel attack",
+          "explanation": "Learning secrets from power use, timing or traffic"
+        },
+        {
+          "id": "homomorphic-encryption-and-multi-party-computation",
+          "text": "Homomorphic encryption and multi-party computation",
+          "explanation": "Computing on data without seeing it"
+        },
+        {
+          "id": "fault-injection",
+          "text": "Fault injection",
+          "explanation": "Rowhammer: disturbing hardware to flip single bits"
+        },
+        {
+          "id": "data-loss-prevention-dlp",
+          "text": "Data loss prevention (DLP)",
+          "explanation": "Notices when secret data leave a company"
+        },
+        {
+          "id": "tempest",
+          "text": "TEMPEST",
+          "explanation": "Spying on machines through emitted signals, and protection against it"
+        },
+        {
+          "id": "data-diode",
+          "text": "Data diode",
+          "explanation": "Device letting data flow in one direction only"
+        },
+        {
+          "id": "confidential-inference",
+          "text": "Confidential inference",
+          "explanation": "Running a model inside protected hardware so nobody reads data or model"
+        },
+        {
+          "id": "spectre-and-meltdown",
+          "text": "Spectre and Meltdown",
+          "explanation": "2018 chip flaws letting programs read each other's secrets"
+        },
+        {
+          "id": "scif",
+          "text": "SCIF",
+          "explanation": "Specially protected room for secret work, proposed for AI labs"
+        },
+        {
+          "id": "key-ceremony",
+          "text": "Key ceremony",
+          "explanation": "Careful multi-witness procedure for making an important secret key"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

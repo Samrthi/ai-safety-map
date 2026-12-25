@@ -1,0 +1,121 @@
+{
+  "name": "Evaluations",
+  "also_known_as": [
+    "Evals"
+  ],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "pre-deployment-testing",
+          "text": "Pre-deployment testing",
+          "explanation": "Tests before release, sometimes by government institutes"
+        },
+        {
+          "id": "field-testing",
+          "text": "Field testing",
+          "explanation": "Trying a system in real use, not only in the lab"
+        },
+        {
+          "id": "science-of-evaluations",
+          "text": "Science of evaluations",
+          "explanation": "The call, made by Apollo Research in 2024, to turn testing from an art into a dependable science"
+        },
+        {
+          "id": "evals-gap",
+          "text": "Evals gap",
+          "explanation": "The distance between what current tests can show and what policy expects from them"
+        },
+        {
+          "id": "sociotechnical-evaluation",
+          "text": "Sociotechnical evaluation",
+          "explanation": "Looking at how people use a system and what it does to society, not only at the model"
+        },
+        {
+          "id": "test-evaluation-verification-and-validation-tevv",
+          "text": "Test, evaluation, verification and validation (TEVV)",
+          "explanation": "Umbrella term in US agencies for checking AI systems"
+        },
+        {
+          "id": "understanding-based-evaluation-hubinger",
+          "text": "Understanding-based evaluation (Hubinger)",
+          "explanation": "Evan Hubinger's demand to test whether we understand a model and not only how it behaves",
+          "resources": [
+            "towards-understanding-based-safety-evaluations"
+          ]
+        },
+        {
+          "id": "post-deployment-evaluation",
+          "text": "Post-deployment evaluation",
+          "explanation": "Tests of a system after its release, in real use"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "capability-propensity-and-control-evaluations",
+          "text": "Capability, propensity and control evaluations",
+          "explanation": "What a model can do, what it tends to do, and whether safeguards hold if it tries"
+        },
+        {
+          "id": "frontier-ai-trends-report-uk-aisi",
+          "text": "Frontier AI Trends Report (UK AISI)",
+          "explanation": "The British AI Security Institute's first public report on two years of testing",
+          "resources": [
+            "frontier-ai-trends-report"
+          ]
+        },
+        {
+          "id": "consensus-statement-on-good-evaluations-2026",
+          "text": "Consensus statement on good evaluations (2026)",
+          "explanation": "List of 27 good habits for testing AI, signed by groups and researchers in 2026",
+          "resources": [
+            "evals-consensus-statement"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-evaluations-make-ai-safer",
+          "text": "Whether evaluations make AI safer",
+          "explanation": "Yes: they give warning and a basis for decisions; no: tests miss abilities, and no company must stop when it fails"
+        },
+        {
+          "id": "whether-evaluations-are-reaching-their-end",
+          "text": "Whether evaluations are reaching their end",
+          "explanation": "Worry that tests fail as models cheat, hold back and notice the test"
+        },
+        {
+          "id": "testing-what-a-model-can-do-vs-what-it-tends-to-do",
+          "text": "Testing what a model can do vs what it tends to do",
+          "explanation": "What it can do: a model that cannot do a thing is safe; what it tends to do: strong models can do almost anything"
+        },
+        {
+          "id": "whether-testers-should-publish-how-they-test",
+          "text": "Whether testers should publish how they test",
+          "explanation": "Yes: others can only trust what they can repeat; no: models learn from published tests, and some details help attackers"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "unscoped-systems",
+          "text": "Unscoped systems",
+          "explanation": "Models sold for every task, so nobody can test them"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

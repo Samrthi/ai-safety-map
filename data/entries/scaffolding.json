@@ -1,0 +1,168 @@
+{
+  "name": "Scaffolding",
+  "also_known_as": [],
+  "falls_under": [
+    "building-on-models"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "prompt-engineering",
+          "text": "Prompt engineering",
+          "explanation": "The art of asking a model so that it answers well"
+        },
+        {
+          "id": "context-engineering",
+          "text": "Context engineering",
+          "explanation": "Choosing what goes into a model's limited context: instructions, files, tool results and memory"
+        },
+        {
+          "id": "tool-use",
+          "text": "Tool use",
+          "explanation": "A model calls other software, such as search, code or email"
+        },
+        {
+          "id": "retrieval-augmented-generation-rag",
+          "text": "Retrieval-augmented generation (RAG)",
+          "explanation": "Looking up documents first and giving them to the model, to make answers more factual"
+        },
+        {
+          "id": "agent-harness",
+          "text": "Agent harness",
+          "explanation": "The software around a model that gives it tools, memory and a loop"
+        },
+        {
+          "id": "react",
+          "text": "ReAct",
+          "explanation": "Pattern in which a model takes turns between thinking and acting"
+        },
+        {
+          "id": "model-context-protocol-mcp",
+          "text": "Model Context Protocol (MCP)",
+          "explanation": "Open standard from Anthropic of November 2024 for connecting models to tools and data"
+        },
+        {
+          "id": "meta-tools",
+          "text": "Meta tools",
+          "explanation": "With very many tools, a model first searches for the one it needs"
+        },
+        {
+          "id": "computer-use",
+          "text": "Computer use",
+          "explanation": "An agent that controls a screen, mouse and keyboard"
+        },
+        {
+          "id": "agents-md",
+          "text": "AGENTS.md",
+          "explanation": "File in which a project tells coding agents how to work; also a way in for attacks"
+        }
+      ]
+    },
+    {
+      "list": "Prompting techniques",
+      "items": [
+        {
+          "id": "few-shot-prompting",
+          "text": "Few-shot prompting",
+          "explanation": "Showing a model a few examples inside the prompt"
+        },
+        {
+          "id": "system-prompt",
+          "text": "System prompt",
+          "explanation": "Hidden instructions from the developer or operator that come before the conversation"
+        },
+        {
+          "id": "chain-of-thought-prompting-cot-prompting",
+          "text": "Chain-of-thought prompting (CoT prompting)",
+          "explanation": "Asking the model to reason step by step before it answers"
+        },
+        {
+          "id": "least-to-most-prompting",
+          "text": "Least-to-most prompting",
+          "explanation": "Let a model first split a problem into easier ones",
+          "mentions": [
+            "reasoning"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "toolformer",
+          "text": "Toolformer",
+          "explanation": "2023 paper in which a model taught itself to use tools"
+        },
+        {
+          "id": "langchain",
+          "text": "LangChain",
+          "explanation": "Popular toolkit for building applications around language models"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "sensitivity-to-prompt-format",
+          "text": "Sensitivity to prompt format",
+          "explanation": "Small changes such as brackets or a space shift test results by several points"
+        },
+        {
+          "id": "common-tools",
+          "text": "Common tools",
+          "explanation": "They let a model calculate exactly and look up facts that are newer than its training"
+        },
+        {
+          "id": "benchmark-scores-with-and-without-tools",
+          "text": "Benchmark scores with and without tools",
+          "explanation": "Scores of a model often rise when it can use tools such as code and search",
+          "mentions": [
+            "capability-evaluations"
+          ]
+        },
+        {
+          "id": "multi-model-setups",
+          "text": "Multi-model setups",
+          "explanation": "Systems that combine several different models, for example one plans and another checks"
+        },
+        {
+          "id": "model-vs-product-e-g-gpt-vs-chatgpt",
+          "text": "Model vs product (e.g. GPT vs ChatGPT)",
+          "explanation": "The model, such as GPT, is the AI itself; the product, such as ChatGPT, is the app built around it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "ralph-wiggum-loop",
+          "text": "Ralph Wiggum loop",
+          "explanation": "Geoffrey Huntley: same order again and again until it is done",
+          "resources": [
+            "ralph-wiggum-as-a-software-engineer"
+          ]
+        },
+        {
+          "id": "self-refine",
+          "text": "Self-Refine",
+          "explanation": "The model criticizes its own answer and improves it"
+        },
+        {
+          "id": "llm-council",
+          "text": "LLM council",
+          "explanation": "Several models answer, judge each other, one sums up"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities"
+  ]
+}

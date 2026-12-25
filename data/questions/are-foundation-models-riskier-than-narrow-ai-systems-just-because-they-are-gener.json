@@ -1,0 +1,8 @@
+{
+  "prompt": "Are foundation models riskier than narrow AI systems just because they are general?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models",
+  "belongs_to": [
+    "foundation-model"
+  ]
+}

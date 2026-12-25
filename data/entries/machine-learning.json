@@ -1,0 +1,170 @@
+{
+  "name": "Machine learning",
+  "also_known_as": [
+    "ML"
+  ],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "parameters-weights",
+          "text": "Parameters (weights)",
+          "explanation": "The learned numbers inside a model, billions to trillions in large models; whoever has them has the model"
+        },
+        {
+          "id": "loss-function",
+          "text": "Loss function",
+          "explanation": "The number that says how wrong the model is and that training makes smaller"
+        },
+        {
+          "id": "overfitting",
+          "text": "Overfitting",
+          "explanation": "A model learns the training examples by heart and fails on new ones"
+        },
+        {
+          "id": "training-validation-and-test-sets",
+          "text": "Training, validation and test sets",
+          "explanation": "Data split into a part to learn from, a part to tune on and a part for the final check"
+        },
+        {
+          "id": "hyperparameters",
+          "text": "Hyperparameters",
+          "explanation": "A setting chosen by people before training, such as the learning rate or the number of layers"
+        },
+        {
+          "id": "classifier",
+          "text": "Classifier",
+          "explanation": "A model that puts inputs into categories, also used as a safety filter"
+        },
+        {
+          "id": "discriminative-vs-generative-models",
+          "text": "Discriminative vs generative models",
+          "explanation": "Discriminative models sort inputs into classes; generative models produce new data"
+        },
+        {
+          "id": "evolutionary-algorithms",
+          "text": "Evolutionary algorithms",
+          "explanation": "Search by variation and selection instead of gradients"
+        },
+        {
+          "id": "natural-language-processing-nlp",
+          "text": "Natural language processing (NLP)",
+          "explanation": "Letting computers work with human language"
+        },
+        {
+          "id": "computer-vision",
+          "text": "Computer vision",
+          "explanation": "Letting computers understand pictures"
+        },
+        {
+          "id": "logistic-regression",
+          "text": "Logistic regression",
+          "explanation": "Simple method that gives the probability of belonging to a class; the usual form of a linear probe"
+        }
+      ]
+    },
+    {
+      "list": "Measuring a model",
+      "items": [
+        {
+          "id": "accuracy",
+          "text": "Accuracy",
+          "explanation": "Share of answers that are right"
+        },
+        {
+          "id": "precision-and-recall",
+          "text": "Precision and recall",
+          "explanation": "How many alarms are right, and how many real cases are found"
+        },
+        {
+          "id": "false-positives-and-false-negatives",
+          "text": "False positives and false negatives",
+          "explanation": "A false positive is a false alarm; a false negative is a real case that was missed"
+        },
+        {
+          "id": "area-under-the-roc-curve-auroc",
+          "text": "Area under the ROC curve (AUROC)",
+          "explanation": "Number between 0 and 1 that says how well a model tells two groups apart; 0.5 is guessing"
+        },
+        {
+          "id": "ground-truth",
+          "text": "Ground truth",
+          "explanation": "The correct answer used to judge a model"
+        },
+        {
+          "id": "cross-validation",
+          "text": "Cross-validation",
+          "explanation": "Test a model several times, each time on another part of the data"
+        },
+        {
+          "id": "uncertainty-estimation-conformal-prediction",
+          "text": "Uncertainty estimation (conformal prediction)",
+          "explanation": "Methods by which a model says how sure it is"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "alchemy-comparison",
+          "text": "Alchemy comparison",
+          "explanation": "Ali Rahimi, 2017: machine learning works without knowing why",
+          "resources": [
+            "machine-learning-has-become-alchemy-nips-2017-test-of-time"
+          ]
+        },
+        {
+          "id": "federated-learning",
+          "text": "Federated learning",
+          "explanation": "Training on many devices without pooling the data"
+        },
+        {
+          "id": "temperature-scaling",
+          "text": "Temperature scaling",
+          "explanation": "Simple way to make confidence match how often a model is right"
+        },
+        {
+          "id": "causal-representation-learning",
+          "text": "Causal representation learning",
+          "explanation": "Learn the real causes behind the data, not only patterns"
+        },
+        {
+          "id": "feature-engineering",
+          "text": "Feature engineering",
+          "explanation": "People choose the numbers a model gets, before deep learning"
+        },
+        {
+          "id": "collaborative-filtering",
+          "text": "Collaborative filtering",
+          "explanation": "Guessing taste from what others like, basis of recommendations"
+        },
+        {
+          "id": "decision-tree-random-forest-and-support-vector-machine",
+          "text": "Decision tree, random forest and support vector machine",
+          "explanation": "Older methods still in use"
+        },
+        {
+          "id": "training-serving-skew",
+          "text": "Training-serving skew",
+          "explanation": "A model does worse in use because data or surroundings differ"
+        },
+        {
+          "id": "hill-climbing",
+          "text": "Hill climbing",
+          "explanation": "Always take the next small improvement, may get stuck on a low peak"
+        },
+        {
+          "id": "fitness-landscape",
+          "text": "Fitness landscape",
+          "explanation": "All designs as terrain, height shows how good each one is"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

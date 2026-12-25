@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "question.schema.json",
+  "title": "Question",
+  "description": "Something you should be able to respond to: a question, or a claim as you would hear it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "prompt",
+    "type",
+    "source",
+    "belongs_to"
+  ],
+  "properties": {
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "description": "What kind of question it is.",
+      "enum": [
+        "learning-outcome",
+        "discussion-question",
+        "claim"
+      ]
+    },
+    "source": {
+      "description": "Where it came from. The answer stays there.",
+      "type": "string",
+      "format": "uri"
+    },
+    "belongs_to": {
+      "description": "IDs of the entries it is about.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    }
+  }
+}

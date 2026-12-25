@@ -1,0 +1,15 @@
+{
+  "title": "Holistic Evaluation of Language Models",
+  "link": "https://arxiv.org/abs/2211.09110",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2022-11-16",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "benchmarks"
+  ]
+}

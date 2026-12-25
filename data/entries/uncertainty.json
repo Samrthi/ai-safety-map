@@ -1,0 +1,148 @@
+{
+  "name": "Uncertainty",
+  "also_known_as": [],
+  "falls_under": [
+    "risk-assessment"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "known-unknowns-and-unknown-unknowns",
+          "text": "Known unknowns and unknown unknowns",
+          "explanation": "Gaps one is aware of, and gaps nobody has thought of"
+        },
+        {
+          "id": "epistemic-vs-aleatoric-uncertainty",
+          "text": "Epistemic vs aleatoric uncertainty",
+          "explanation": "Not knowing because of too few data, compared with chance that no data can remove"
+        },
+        {
+          "id": "black-swans",
+          "text": "Black swans",
+          "explanation": "A rare, extreme event that looks predictable only afterwards"
+        },
+        {
+          "id": "tail-events",
+          "text": "Tail events",
+          "explanation": "A very unlikely outcome with very large damage"
+        },
+        {
+          "id": "long-tailed-distributions",
+          "text": "Long-tailed distributions",
+          "explanation": "Distributions in which extreme values happen far more often than a bell curve says"
+        },
+        {
+          "id": "thin-tailed-distributions",
+          "text": "Thin-tailed distributions",
+          "explanation": "Distributions in which extreme values are very rare, like a bell curve"
+        },
+        {
+          "id": "risk-of-ruin",
+          "text": "Risk of ruin",
+          "explanation": "Chance of a loss from which there is no way back"
+        },
+        {
+          "id": "preparedness-paradox",
+          "text": "Preparedness paradox",
+          "explanation": "Good preparation prevents the harm and then looks unnecessary"
+        },
+        {
+          "id": "imprecise-probability",
+          "text": "Imprecise probability",
+          "explanation": "Working with a range of probabilities instead of one number"
+        },
+        {
+          "id": "decision-making-under-deep-uncertainty",
+          "text": "Decision-making under deep uncertainty",
+          "explanation": "Methods for plans that hold in many futures when nobody can agree on probabilities"
+        },
+        {
+          "id": "optimizer-s-curse",
+          "text": "Optimizer's curse",
+          "explanation": "The option that looks best has usually been rated too high; close to Goodhart's law"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "effect-of-tail-events-on-average-risk",
+          "text": "Effect of tail events on average risk",
+          "explanation": "A few rare severe incidents can make up most of the total harm"
+        },
+        {
+          "id": "how-to-estimate-disasters-that-never-happened",
+          "text": "How to estimate disasters that never happened",
+          "explanation": "How can one estimate the chance of an event that never happened before?"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "turkey-illusion",
+          "text": "Turkey illusion",
+          "explanation": "Nassim Taleb: a thousand good days prove nothing",
+          "resources": [
+            "the-black-swan"
+          ]
+        },
+        {
+          "id": "anthropic-shadow",
+          "text": "Anthropic shadow",
+          "explanation": "Past disasters that killed all observers can't be seen, history looks safer"
+        },
+        {
+          "id": "bayesian-neural-network",
+          "text": "Bayesian neural network",
+          "explanation": "Says how unsure it is"
+        },
+        {
+          "id": "gaussian-process",
+          "text": "Gaussian process",
+          "explanation": "Prediction together with its uncertainty"
+        },
+        {
+          "id": "principle-of-indifference",
+          "text": "Principle of indifference",
+          "explanation": "No reason to prefer one possibility, so equal chances for all"
+        },
+        {
+          "id": "lucretius-problem",
+          "text": "Lucretius problem",
+          "explanation": "Taking the worst one has seen for the worst possible"
+        },
+        {
+          "id": "robust-decision-making-rdm",
+          "text": "Robust decision making (RDM)",
+          "explanation": "Pick the plan that does fairly well in most futures"
+        },
+        {
+          "id": "info-gap-decision-theory",
+          "text": "Info-gap decision theory",
+          "explanation": "Choice that stays good enough even if estimates are far off"
+        },
+        {
+          "id": "lindy-effect",
+          "text": "Lindy effect",
+          "explanation": "What has existed long is likely to last"
+        },
+        {
+          "id": "kelly-criterion",
+          "text": "Kelly criterion",
+          "explanation": "Formula for how much of your money to bet"
+        },
+        {
+          "id": "credal-resilience",
+          "text": "Credal resilience",
+          "explanation": "How much a probability would move with new evidence"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

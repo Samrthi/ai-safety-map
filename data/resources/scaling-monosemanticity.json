@@ -1,0 +1,15 @@
+{
+  "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+  "link": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+  "by": [],
+  "platform": "Transformer Circuits",
+  "type": "paper",
+  "published": "2024",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "sparse-autoencoders"
+  ]
+}

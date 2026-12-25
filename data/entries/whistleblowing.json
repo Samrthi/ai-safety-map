@@ -1,0 +1,68 @@
+{
+  "name": "Whistleblowing",
+  "also_known_as": [],
+  "falls_under": [
+    "accountability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "non-disparagement-agreements",
+          "text": "Non-disparagement agreements",
+          "explanation": "Promise not to speak badly of a former employer; OpenAI had tied departing staff's shares to it until May 2024"
+        },
+        {
+          "id": "psychological-safety",
+          "text": "Psychological safety",
+          "explanation": "Feeling that one can speak up about worries or mistakes without being punished"
+        },
+        {
+          "id": "employee-activism",
+          "text": "Employee activism",
+          "explanation": "Letters, strikes and resignations of tech workers over how AI is used"
+        },
+        {
+          "id": "international-whistleblower-program",
+          "text": "International whistleblower program",
+          "explanation": "People from any country could safely report secret AI projects to a treaty body"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "resignations-of-safety-staff-since-2024",
+          "text": "Resignations of safety staff (since 2024)",
+          "explanation": "Series of public resignations since 2024, often with warnings"
+        },
+        {
+          "id": "right-to-warn-letter-2024",
+          "text": "Right to Warn letter (2024)",
+          "explanation": "Open letter of June 2024 by current and former lab employees asking for protection when they speak about risks",
+          "resources": [
+            "a-right-to-warn-about-advanced-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "ai-whistleblower-protection-act-us-bill-2025",
+          "text": "AI Whistleblower Protection Act (US bill, 2025)",
+          "explanation": "Bill by Chuck Grassley to protect people who report AI dangers"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-one-may-break-a-contract-of-silence",
+          "text": "Whether one may break a contract of silence",
+          "explanation": "Yes, if the danger is great and near; no: whoever breaks promises loses trust; or speak to parliament behind closed doors"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

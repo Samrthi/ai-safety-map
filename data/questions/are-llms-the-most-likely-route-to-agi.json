@@ -1,0 +1,9 @@
+{
+  "prompt": "Are LLMs the most likely route to AGI?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+  "belongs_to": [
+    "large-language-models",
+    "agi"
+  ]
+}

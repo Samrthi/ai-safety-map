@@ -1,0 +1,151 @@
+{
+  "name": "Data centers",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-progress"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "levelized-cost-of-energy-lcoe",
+          "text": "Levelized cost of energy (LCOE)",
+          "explanation": "Average cost of each unit of energy over a power plant's life"
+        },
+        {
+          "id": "orbital-compute",
+          "text": "Orbital compute",
+          "explanation": "Plans by Google (Project Suncatcher) and SpaceX for computing in orbit"
+        },
+        {
+          "id": "hyperscalers",
+          "text": "Hyperscalers",
+          "explanation": "The largest cloud companies: Amazon, Microsoft, Google, and by some counts Meta and Oracle"
+        },
+        {
+          "id": "behind-the-meter-power",
+          "text": "Behind-the-meter power",
+          "explanation": "Data center makes its own electricity, often with gas turbines, and avoids the long wait for the grid"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "stargate",
+          "text": "Stargate",
+          "explanation": "Project announced in January 2025 by OpenAI, SoftBank and Oracle to spend up to 500 billion dollars on US data centers"
+        },
+        {
+          "id": "colossus-xai",
+          "text": "Colossus (xAI)",
+          "explanation": "Very large data center of xAI in Memphis, criticized for its gas turbines"
+        },
+        {
+          "id": "strikes-on-data-centers-in-the-gulf",
+          "text": "Strikes on data centers in the Gulf",
+          "explanation": "Iranian drones and missiles hit data centers in the Emirates and Bahrain"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "distributed-vs-decentralized-training",
+          "text": "Distributed vs decentralized training",
+          "explanation": "Distributed: over several data centers of one owner; decentralized: over many owners, which makes compute rules hard to enforce"
+        },
+        {
+          "id": "constraints-on-scaling-to-2030-chips-power-data",
+          "text": "Constraints on scaling to 2030 (chips, power, data)",
+          "explanation": "Epoch AI's 2024 study of power, chips, data and delay as limits",
+          "mentions": [
+            "semiconductor-supply-chain"
+          ]
+        },
+        {
+          "id": "ai-power-consumption",
+          "text": "AI power consumption",
+          "explanation": "Data centers use about 1.5 percent of the world's electricity (2024); the part for AI grows fast"
+        },
+        {
+          "id": "power-needs-of-frontier-training-runs-gigawatts",
+          "text": "Power needs of frontier training runs (gigawatts)",
+          "explanation": "The largest runs could need 4 to 16 gigawatts by 2030, as much as several large power plants (Epoch AI)"
+        },
+        {
+          "id": "lead-times-and-scale",
+          "text": "Lead times and scale",
+          "explanation": "Data centers are built in one to two years, power plants and lines take much longer"
+        },
+        {
+          "id": "local-resistance-to-data-centers",
+          "text": "Local resistance to data centers",
+          "explanation": "Most Americans would not want one nearby"
+        },
+        {
+          "id": "waiting-times-for-grid-connections",
+          "text": "Waiting times for grid connections",
+          "explanation": "Years of waiting for a connection to the power grid, a brake for data centers"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-to-stop-slow-or-build-data-centers",
+          "text": "Whether to stop, slow or build data centers",
+          "explanation": "Stop until there are rules: it is the only lever people have; build: the chips would else run elsewhere under worse rules"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "gigawatt-data-center",
+          "text": "Gigawatt data center",
+          "explanation": "Uses as much power as a large city"
+        },
+        {
+          "id": "data-centers-in-space",
+          "text": "Data centers in space",
+          "explanation": "Plans by Google, Project Suncatcher, and SpaceX"
+        },
+        {
+          "id": "small-modular-reactor-smr",
+          "text": "Small modular reactor (SMR)",
+          "explanation": "Planned small nuclear plants"
+        },
+        {
+          "id": "interconnection-queue",
+          "text": "Interconnection queue",
+          "explanation": "Years of waiting for a connection to the power grid"
+        },
+        {
+          "id": "power-purchase-agreement-ppa",
+          "text": "Power purchase agreement (PPA)",
+          "explanation": "Long contract with a power plant"
+        },
+        {
+          "id": "railroad-and-gold-rush-analogy",
+          "text": "Railroad and gold rush analogy",
+          "explanation": "Data center building compared to past booms"
+        },
+        {
+          "id": "national-environmental-policy-act-nepa",
+          "text": "National Environmental Policy Act (NEPA)",
+          "explanation": "US law that asks for studies before building"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-forecasting",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/forecasting-timelines"
+  ]
+}

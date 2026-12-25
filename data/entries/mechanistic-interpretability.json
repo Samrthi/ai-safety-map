@@ -1,0 +1,303 @@
+{
+  "name": "Mechanistic interpretability",
+  "also_known_as": [
+    "Mech interp",
+    "MI"
+  ],
+  "falls_under": [
+    "interpretability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "activation-patching",
+          "text": "Activation patching",
+          "explanation": "Copying activations from one run into another to see which part matters"
+        },
+        {
+          "id": "causal-interventions",
+          "text": "Causal interventions",
+          "explanation": "Changing parts of a model's internals and watching what changes in the output, as in activation patching"
+        },
+        {
+          "id": "causal-abstraction",
+          "text": "Causal abstraction",
+          "explanation": "Theory and method for checking that a network carries out a given high-level algorithm"
+        },
+        {
+          "id": "causal-scrubbing",
+          "text": "Causal scrubbing",
+          "explanation": "Redwood's strict test of an explanation: swap everything the explanation says does not matter"
+        },
+        {
+          "id": "logit-lens",
+          "text": "Logit lens",
+          "explanation": "Reading the model's guess at each layer"
+        },
+        {
+          "id": "induction-heads",
+          "text": "Induction heads",
+          "explanation": "Attention heads that continue repeated patterns and explain a part of in-context learning"
+        },
+        {
+          "id": "indirect-object-identification-circuit-ioi",
+          "text": "Indirect object identification circuit (IOI)",
+          "explanation": "Analysis of 2022 of how GPT-2 finds the right name in a sentence, the first larger circuit"
+        },
+        {
+          "id": "attribution-graphs-circuit-tracing",
+          "text": "Attribution graphs (circuit tracing)",
+          "explanation": "Anthropic's 2025 map of the steps by which a model gets from prompt to answer"
+        },
+        {
+          "id": "feature-visualization",
+          "text": "Feature visualization",
+          "explanation": "Making images that excite a neuron the most"
+        },
+        {
+          "id": "parameter-decomposition",
+          "text": "Parameter decomposition",
+          "explanation": "Splitting the weights instead of the activations into parts"
+        },
+        {
+          "id": "jacobian-lens",
+          "text": "Jacobian lens",
+          "explanation": "Anthropic's 2026 method that finds the concepts a model is about to put into words",
+          "resources": [
+            "verbalizable-representations-form-a-global-workspace"
+          ]
+        },
+        {
+          "id": "faithfulness-completeness-and-minimality",
+          "text": "Faithfulness, completeness and minimality",
+          "explanation": "Three demands on a found circuit: it does the job, misses nothing and has nothing extra"
+        }
+      ]
+    },
+    {
+      "list": "Key papers",
+      "items": [
+        {
+          "id": "zoom-in-an-introduction-to-circuits-olah-et-al-2020",
+          "text": "Zoom In: An Introduction to Circuits (Olah et al., 2020)",
+          "explanation": "2020 essay by Chris Olah and others that started the search for circuits",
+          "resources": [
+            "zoom-in-an-introduction-to-circuits"
+          ]
+        },
+        {
+          "id": "a-mathematical-framework-for-transformer-circuits-anthropic",
+          "text": "A Mathematical Framework for Transformer Circuits (Anthropic, 2021)",
+          "explanation": "Anthropic's 2021 paper that analyzes small transformers circuit by circuit, for example induction heads",
+          "resources": [
+            "a-mathematical-framework-for-transformer-circuits"
+          ]
+        },
+        {
+          "id": "toy-models-of-superposition-anthropic-2022",
+          "text": "Toy Models of Superposition (Anthropic, 2022)",
+          "explanation": "Anthropic's 2022 paper that shows superposition in tiny networks",
+          "resources": [
+            "toy-models-of-superposition"
+          ]
+        },
+        {
+          "id": "progress-measures-for-grokking-nanda-et-al-2023",
+          "text": "Progress Measures for Grokking (Nanda et al., 2023)",
+          "explanation": "Neel Nanda's 2023 full explanation of how a small network adds with a clock-like trick",
+          "resources": [
+            "progress-measures-for-grokking-via-mechanistic"
+          ]
+        },
+        {
+          "id": "on-the-biology-of-a-large-language-model-anthropic-2025",
+          "text": "On the Biology of a Large Language Model (Anthropic, 2025)",
+          "explanation": "Anthropic's March 2025 case studies, such as planning rhymes ahead and faking maths steps",
+          "resources": [
+            "on-the-biology-of-a-large-language-model"
+          ]
+        },
+        {
+          "id": "open-problems-in-mechanistic-interpretability-sharkey-et-al",
+          "text": "Open Problems in Mechanistic Interpretability (Sharkey et al., 2025)",
+          "explanation": "2025 overview of what is unsolved, by Lee Sharkey and many others",
+          "resources": [
+            "open-problems-in-mechanistic-interpretability"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-complete-an-explanation-must-be",
+          "text": "How complete an explanation must be",
+          "explanation": "A small part left out may hold the danger"
+        },
+        {
+          "id": "mlp-layers-as-key-value-memory",
+          "text": "MLP layers as key-value memory",
+          "explanation": "View that these layers store facts like a card index"
+        },
+        {
+          "id": "curve-detectors",
+          "text": "Curve detectors",
+          "explanation": "Neurons in image models that find curves; first well-studied family of features"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-networks-are-really-made-of-clean-circuits",
+          "text": "Whether networks are really made of clean circuits",
+          "explanation": "Doubt that a network is made of clean circuits; it may be noisy and spread out"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "bag-of-heuristics",
+          "text": "Bag of heuristics",
+          "explanation": "Many small tricks instead of one algorithm"
+        },
+        {
+          "id": "weight-sparse-transformers",
+          "text": "Weight-sparse transformers",
+          "explanation": "OpenAI: most connections zero, circuits easier to read",
+          "resources": [
+            "weight-sparse-transformers-have-interpretable-circuits"
+          ]
+        },
+        {
+          "id": "direct-logit-attribution",
+          "text": "Direct logit attribution",
+          "explanation": "How much a network part pushes for an output word"
+        },
+        {
+          "id": "hydra-effect",
+          "text": "Hydra effect",
+          "explanation": "Other network parts take over when one is removed"
+        },
+        {
+          "id": "polytope-lens",
+          "text": "Polytope lens",
+          "explanation": "Look at regions of activation space, not single neurons"
+        },
+        {
+          "id": "clean-and-corrupted-run",
+          "text": "Clean and corrupted run",
+          "explanation": "Two texts between which inner values are swapped in patching"
+        },
+        {
+          "id": "phases-of-grokking",
+          "text": "Phases of grokking",
+          "explanation": "Memorize, build general method, drop the memorizing"
+        },
+        {
+          "id": "path-patching",
+          "text": "Path patching",
+          "explanation": "Swap activations only along chosen paths"
+        },
+        {
+          "id": "replacement-model",
+          "text": "Replacement model",
+          "explanation": "Copy of a network built of readable parts, for attribution graphs"
+        },
+        {
+          "id": "attribution-patching",
+          "text": "Attribution patching",
+          "explanation": "Fast approximation of which parts matter for an answer"
+        },
+        {
+          "id": "logit-difference",
+          "text": "Logit difference",
+          "explanation": "How much likelier the right word is than the wrong one"
+        },
+        {
+          "id": "causal-mediation-analysis",
+          "text": "Causal mediation analysis",
+          "explanation": "Find parts carrying an effect by changing them"
+        },
+        {
+          "id": "compact-proofs",
+          "text": "Compact proofs",
+          "explanation": "Use circuit understanding to prove how well a model does its task"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: circuits found so far",
+      "items": [
+        {
+          "id": "qk-and-ov-circuits",
+          "text": "QK and OV circuits",
+          "explanation": "Where an attention head looks, what it copies"
+        },
+        {
+          "id": "motif",
+          "text": "Motif",
+          "explanation": "Small wiring pattern that recurs in many circuits"
+        },
+        {
+          "id": "previous-token-and-duplicate-token-heads",
+          "text": "Previous-token and duplicate-token heads",
+          "explanation": "Simple heads that look one word back"
+        },
+        {
+          "id": "copy-suppression",
+          "text": "Copy suppression",
+          "explanation": "Attention head that stops a model repeating a word"
+        },
+        {
+          "id": "skip-trigram",
+          "text": "Skip trigram",
+          "explanation": "Rule \"after A, later B, then C\" learned by tiny models"
+        },
+        {
+          "id": "greater-than-circuit",
+          "text": "Greater-than circuit",
+          "explanation": "How GPT-2 finds a later year in a sentence"
+        },
+        {
+          "id": "addition-on-a-helix",
+          "text": "Addition on a helix",
+          "explanation": "Models add numbers by turning them like clock hands"
+        },
+        {
+          "id": "the-clock-and-the-pizza",
+          "text": "The Clock and the Pizza",
+          "explanation": "Two networks, same task, two different methods"
+        },
+        {
+          "id": "planning-in-a-chess-network",
+          "text": "Planning in a chess network",
+          "explanation": "Leela Chess Zero keeps later moves in its inner state",
+          "resources": [
+            "evidence-of-learned-look-ahead-in-a-chess-playing-neural"
+          ]
+        },
+        {
+          "id": "sentiment-neuron",
+          "text": "Sentiment neuron",
+          "explanation": "2017: one unit followed whether a review was positive",
+          "resources": [
+            "learning-to-generate-reviews-and-discovering-sentiment"
+          ]
+        },
+        {
+          "id": "translation-heads",
+          "text": "Translation heads",
+          "explanation": "Heads that find an earlier copy of a word in another language"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

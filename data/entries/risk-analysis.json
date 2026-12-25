@@ -1,0 +1,276 @@
+{
+  "name": "Risk analysis",
+  "also_known_as": [],
+  "falls_under": [
+    "risk-assessment"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "threat-models",
+          "text": "Threat models",
+          "explanation": "A description of who or what could cause which harm, and how"
+        },
+        {
+          "id": "risk-models",
+          "text": "Risk models",
+          "explanation": "The step-by-step chain from a capability to real damage, used to decide what to test"
+        },
+        {
+          "id": "marginal-risk",
+          "text": "Marginal risk",
+          "explanation": "The risk an AI adds on top of what search engines and books already allow"
+        },
+        {
+          "id": "residual-risk",
+          "text": "Residual risk",
+          "explanation": "What is left after all measures"
+        },
+        {
+          "id": "risk-tolerance-acceptable-risk",
+          "text": "Risk tolerance (acceptable risk)",
+          "explanation": "How much risk a company, state or society is willing to take; AI companies are criticised for not stating it"
+        },
+        {
+          "id": "horizon-scanning",
+          "text": "Horizon scanning",
+          "explanation": "Looking out for new dangers in a regular way"
+        }
+      ]
+    },
+    {
+      "list": "Measuring risk",
+      "items": [
+        {
+          "id": "classic-risk-equation-probability-severity",
+          "text": "Classic risk equation (probability, severity)",
+          "explanation": "Risk is how likely a harm is times how bad it is"
+        },
+        {
+          "id": "disaster-risk-equation",
+          "text": "Disaster risk equation",
+          "explanation": "Risk as the danger itself, times how much meets it, times how easily it does damage"
+        },
+        {
+          "id": "risk-matrix",
+          "text": "Risk matrix",
+          "explanation": "Table of how likely and how bad each risk is"
+        },
+        {
+          "id": "probabilistic-risk-assessment-pra",
+          "text": "Probabilistic risk assessment (PRA)",
+          "explanation": "Putting numbers on how likely each path to disaster is, as nuclear power and aviation do"
+        },
+        {
+          "id": "nines-of-reliability",
+          "text": "Nines of reliability",
+          "explanation": "Counting reliability by the nines in 99.9 percent; each further nine is hard"
+        },
+        {
+          "id": "risk-aggregation",
+          "text": "Risk aggregation",
+          "explanation": "How do many small risks combine, and which ones make others worse?"
+        },
+        {
+          "id": "key-risk-indicators-and-key-control-indicators-kri-kci",
+          "text": "Key risk indicators and key control indicators (KRI, KCI)",
+          "explanation": "Numbers that show when a risk grows or a safeguard weakens"
+        }
+      ]
+    },
+    {
+      "list": "Frameworks",
+      "items": [
+        {
+          "id": "qualitative-risk-categories-bostrom-2012",
+          "text": "Qualitative risk categories (Bostrom, 2012)",
+          "explanation": "Nick Bostrom's paper with a widely used grouping of existential risks",
+          "resources": [
+            "existential-risk-prevention-as-global-priority"
+          ]
+        },
+        {
+          "id": "rand-global-catastrophic-risk-assessment-willis-et-al-2024",
+          "text": "RAND Global Catastrophic Risk Assessment (Willis et al., 2024)",
+          "explanation": "Report for the US government on six dangers: supervolcanoes, asteroids, nuclear war, pandemics, climate change and AI",
+          "resources": [
+            "assessing-global-catastrophic-and-existential-risks"
+          ]
+        },
+        {
+          "id": "iso-31000",
+          "text": "ISO 31000",
+          "explanation": "General standard for risk management on which many AI rules build"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "dimensions-cause-severity",
+          "text": "Dimensions (Cause, Severity)",
+          "explanation": "Risks can be sorted by what causes them and by how bad they are"
+        },
+        {
+          "id": "severity-levels-individual-and-local-catastrophic-existentia",
+          "text": "Severity levels (individual and local, catastrophic, existential)",
+          "explanation": "From harm to single people up to the end of humanity's future"
+        },
+        {
+          "id": "irreversibility",
+          "text": "Irreversibility",
+          "explanation": "Harm that cannot be undone, which makes a risk worse"
+        },
+        {
+          "id": "current-harms-vs-low-probability-high-impact-risks",
+          "text": "Current harms vs low-probability, high-impact risks",
+          "explanation": "Harm that happens often today, compared with unlikely events that would be far worse"
+        },
+        {
+          "id": "reducing-risk-vs-eliminating-it",
+          "text": "Reducing risk vs. eliminating it",
+          "explanation": "Complete safety is rarely possible, so the aim is a level that people accept"
+        },
+        {
+          "id": "risks-that-resist-categorization-human-ai-interaction-multi",
+          "text": "Risks that resist categorization (human-AI interaction, multi-agent risks, cascading effects)",
+          "explanation": "Some harms arise from the mix of people, systems and chance and fit into no single group"
+        },
+        {
+          "id": "fear-of-igniting-the-atmosphere-la-602-manhattan-project",
+          "text": "Fear of igniting the atmosphere (LA-602, Manhattan Project)",
+          "explanation": "Before the first atomic test, scientists had to calculate whether the bomb could set the air on fire",
+          "resources": [
+            "ignition-of-the-atmosphere-with-nuclear-bombs-la-602"
+          ]
+        },
+        {
+          "id": "expert-ranking-of-ai-risks-delphi-study",
+          "text": "Expert ranking of AI risks (Delphi study)",
+          "explanation": "272 experts rated 24 AI risks; without action they give 18 of them more than a tenth chance of disaster within five years",
+          "resources": [
+            "prioritization-of-risks-from-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "how-much-risk-other-industries-accept",
+          "text": "How much risk other industries accept",
+          "explanation": "Flying works with number limits, such as less than one catastrophic failure in a billion flight hours"
+        },
+        {
+          "id": "how-to-find-risks-nobody-has-listed",
+          "text": "How to find risks nobody has listed",
+          "explanation": "Every list of risks comes from the past; methods to find new kinds are weak"
+        },
+        {
+          "id": "how-much-to-spend-against-extinction-jones",
+          "text": "How much to spend against extinction (Jones)",
+          "explanation": "Charles Jones finds that 5 to 10 percent of income a year could be right",
+          "resources": [
+            "how-much-should-we-spend-to-reduce-a-i-s-existential-risk"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-benefits-should-be-weighed-against-the-risk-of-catas",
+          "text": "Whether benefits should be weighed against the risk of catastrophe",
+          "explanation": "Yes: a strong model also does much good; no: the numbers are too uncertain, and the harm could not be undone"
+        },
+        {
+          "id": "marginal-risk-vs-total-risk",
+          "text": "Marginal risk vs total risk",
+          "explanation": "Marginal risk is what AI adds beyond existing tools; total risk is all risk added together"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "compton-constant",
+          "text": "Compton constant",
+          "explanation": "Max Tegmark, 2025: calculated chance of losing control",
+          "resources": [
+            "scaling-laws-for-scalable-oversight"
+          ]
+        },
+        {
+          "id": "psychopathia-machinalis",
+          "text": "Psychopathia Machinalis",
+          "explanation": "Ways AI goes wrong, written like a handbook of mental illnesses"
+        },
+        {
+          "id": "risk-register",
+          "text": "Risk register",
+          "explanation": "Running list of risks with owners and measures"
+        },
+        {
+          "id": "failure-of-imagination",
+          "text": "Failure of imagination",
+          "explanation": "9/11 Commission finding: nobody pictured the attack"
+        },
+        {
+          "id": "event-tree",
+          "text": "Event tree",
+          "explanation": "Drawing of all that may follow after one failure"
+        },
+        {
+          "id": "inherent-risk",
+          "text": "Inherent risk",
+          "explanation": "The danger before any protection is in place"
+        },
+        {
+          "id": "leading-and-lagging-indicators",
+          "text": "Leading and lagging indicators",
+          "explanation": "Signs before an accident, numbers after it"
+        },
+        {
+          "id": "dragon-king",
+          "text": "Dragon king",
+          "explanation": "Extreme event far larger than its kind, with its own cause"
+        },
+        {
+          "id": "gray-rhino",
+          "text": "Gray rhino",
+          "explanation": "Michele Wucker: big danger everybody sees and nobody acts on",
+          "resources": [
+            "the-gray-rhino"
+          ]
+        },
+        {
+          "id": "sensitivity-analysis",
+          "text": "Sensitivity analysis",
+          "explanation": "Which assumption changes the result most"
+        },
+        {
+          "id": "pentagon-pizza-theory",
+          "text": "Pentagon pizza theory",
+          "explanation": "Many pizza orders near the Pentagon announce a war"
+        },
+        {
+          "id": "smokey-bear-effect",
+          "text": "Smokey Bear effect",
+          "explanation": "Preventing small accidents removes warnings that prevent a great one"
+        },
+        {
+          "id": "value-of-a-statistical-life",
+          "text": "Value of a statistical life",
+          "explanation": "What people pay to lower a small risk of death"
+        },
+        {
+          "id": "murphyjitsu",
+          "text": "Murphyjitsu",
+          "explanation": "Imagine a failure, then fix its cause"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

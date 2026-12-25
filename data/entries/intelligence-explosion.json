@@ -1,0 +1,139 @@
+{
+  "name": "Intelligence explosion",
+  "also_known_as": [],
+  "falls_under": [
+    "recursive-self-improvement"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "software-intelligence-explosions",
+          "text": "Software intelligence explosions",
+          "explanation": "Explosion driven only by better algorithms on the same chips"
+        },
+        {
+          "id": "full-stack-intelligence-explosion",
+          "text": "Full-stack intelligence explosion",
+          "explanation": "Growth that also includes chip making, robots and factories"
+        },
+        {
+          "id": "returns-to-research-effort",
+          "text": "Returns to research effort",
+          "explanation": "Whether doubling the effort more than doubles progress; the key number in explosion models"
+        },
+        {
+          "id": "optimization-power-and-recalcitrance-bostrom",
+          "text": "Optimization power and recalcitrance (Bostrom)",
+          "explanation": "Bostrom's formula: AI grows as fast as the effort put in, divided by how hard progress is",
+          "resources": [
+            "superintelligence-book"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "compute-bottleneck-for-experiments",
+          "text": "Compute bottleneck for experiments",
+          "explanation": "The argument that research also needs computing time, which limits a software explosion"
+        },
+        {
+          "id": "physical-bottlenecks",
+          "text": "Physical bottlenecks",
+          "explanation": "Chips, power, data and lab work could limit how fast an explosion can go"
+        },
+        {
+          "id": "lab-work-as-a-brake",
+          "text": "Lab work as a brake",
+          "explanation": "Experiments in labs take longer than computer work, which slows research"
+        },
+        {
+          "id": "red-lines-for-an-intelligence-explosion",
+          "text": "Red lines for an intelligence explosion",
+          "explanation": "Defining in advance how much automation of AI research is too much"
+        },
+        {
+          "id": "preparing-for-the-intelligence-explosion-macaskill-moorhouse",
+          "text": "Preparing for the Intelligence Explosion (MacAskill & Moorhouse, 2025)",
+          "explanation": "2025 paper by Will MacAskill and Fin Moorhouse on the many challenges beside alignment",
+          "resources": [
+            "preparing-for-the-intelligence-explosion"
+          ]
+        },
+        {
+          "id": "where-s-the-intelligence-explosion-naam-2026",
+          "text": "Where's the Intelligence Explosion? (Naam, 2026)",
+          "explanation": "Ramez Naam's essay of 2026: the feedback is far too weak for an explosion",
+          "resources": [
+            "wheres-the-intelligence-explosion"
+          ]
+        },
+        {
+          "id": "how-quick-and-big-would-a-software-intelligence-explosion-be",
+          "text": "How Quick and Big Would a Software Intelligence Explosion Be? (Davidson & Houlden, 2025)",
+          "explanation": "Tom Davidson and Tom Houlden, 2025: guess how much progress comes how fast once AI does the research",
+          "resources": [
+            "how-quick-and-big-would-a-software-intelligence-explosion-be"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-automated-ai-research-leads-to-an-intelligence-explo",
+          "text": "Whether automated AI research leads to an intelligence explosion",
+          "explanation": "Likely: millions of copies could find better algorithms; unlikely: experiments need scarce chips, and ideas get harder to find"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "a-century-in-a-decade",
+          "text": "\"A century in a decade\"",
+          "explanation": "Will MacAskill: speed of progress in an intelligence explosion",
+          "resources": [
+            "preparing-for-the-intelligence-explosion"
+          ]
+        },
+        {
+          "id": "swarm-scaling",
+          "text": "Swarm scaling",
+          "explanation": "Toby Ord: ten times more agents, only a few times more results",
+          "resources": [
+            "swarm-scaling"
+          ]
+        },
+        {
+          "id": "complexity-brake",
+          "text": "Complexity brake",
+          "explanation": "Paul Allen: understanding intelligence gets harder and harder",
+          "resources": [
+            "the-singularity-isnt-near"
+          ]
+        },
+        {
+          "id": "brooks-s-law",
+          "text": "Brooks's law",
+          "explanation": "More people make a late project even later"
+        },
+        {
+          "id": "finite-time-singularity",
+          "text": "Finite-time singularity",
+          "explanation": "Growth curve reaching infinity on a fixed date"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-expert-surveys"
+  ]
+}

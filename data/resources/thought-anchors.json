@@ -1,0 +1,15 @@
+{
+  "title": "Thought Anchors: Which LLM Reasoning Steps Matter?",
+  "link": "https://arxiv.org/abs/2506.19143",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2025-06-23",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "chain-of-thought-monitoring"
+  ]
+}

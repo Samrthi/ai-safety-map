@@ -1,0 +1,225 @@
+{
+  "name": "Corrigibility",
+  "also_known_as": [],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "shutdown-problem",
+          "text": "Shutdown problem",
+          "explanation": "How to build an AI that is useful but neither prevents nor causes its own shutdown"
+        },
+        {
+          "id": "russell-s-three-principles-human-compatible",
+          "text": "Russell's three principles (Human Compatible)",
+          "explanation": "The machine serves only human preferences, does not know for sure what they are, and learns them from human behavior",
+          "resources": [
+            "human-compatible"
+          ]
+        },
+        {
+          "id": "off-switch-game",
+          "text": "Off-switch game",
+          "explanation": "Model showing that a machine unsure about the goal has a reason to let itself be switched off",
+          "resources": [
+            "the-off-switch-game"
+          ]
+        },
+        {
+          "id": "interruptibility",
+          "text": "Interruptibility",
+          "explanation": "Being able to stop a system at any time without the system learning to avoid or seek the stop"
+        },
+        {
+          "id": "utility-indifference",
+          "text": "Utility indifference",
+          "explanation": "Adjusting an agent's goal so that it does not care whether it is shut down"
+        },
+        {
+          "id": "basin-of-corrigibility",
+          "text": "Basin of corrigibility",
+          "explanation": "Hope that an AI that is roughly correctable will help to make itself more so"
+        },
+        {
+          "id": "limited-optimization",
+          "text": "Limited optimization",
+          "explanation": "Designing agents that try hard enough but not without limit"
+        },
+        {
+          "id": "shutdown-seeking-ai",
+          "text": "Shutdown-seeking AI",
+          "explanation": "Idea of an AI whose only final goal is to be switched off, so that a rebel does little harm",
+          "resources": [
+            "shutdown-seeking-ai"
+          ]
+        },
+        {
+          "id": "reserved-powers",
+          "text": "Reserved powers",
+          "explanation": "Decisions that people keep for themselves, such as switching off or training new AI"
+        }
+      ]
+    },
+    {
+      "list": "About limited optimization",
+      "items": [
+        {
+          "id": "quantilizers",
+          "text": "Quantilizers",
+          "explanation": "Jessica Taylor's design that picks at random from the best few percent of normal actions instead of the single best one"
+        },
+        {
+          "id": "satisficers",
+          "text": "Satisficers",
+          "explanation": "An agent that stops at good enough instead of the maximum"
+        },
+        {
+          "id": "impact-measures",
+          "text": "Impact measures",
+          "explanation": "A penalty for changing the world more than needed, for example attainable utility preservation or relative reachability"
+        },
+        {
+          "id": "myopic-training-myopia",
+          "text": "Myopic training (Myopia)",
+          "explanation": "Training an AI to care only about the immediate step or episode, to avoid long-term scheming"
+        },
+        {
+          "id": "myopic-optimization-with-non-myopic-approval-mona",
+          "text": "Myopic optimization with non-myopic approval (MONA)",
+          "explanation": "Google DeepMind's 2025 method against multi-step reward hacking: optimize one step at a time, judged by human foresight"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "uncertainty-about-what-overseers-want",
+          "text": "Uncertainty about what overseers want",
+          "explanation": "An AI that is unsure what people want has a reason to ask and to let itself be corrected"
+        },
+        {
+          "id": "claude-s-constitution-on-corrigibility",
+          "text": "Claude's constitution on corrigibility",
+          "explanation": "Claude may disagree and object, but must not undermine people's ability to correct, retrain or stop it",
+          "resources": [
+            "claudes-constitution"
+          ]
+        },
+        {
+          "id": "five-desiderata-of-corrigibility-soares-et-al-2015",
+          "text": "Five desiderata of corrigibility (Soares et al., 2015)",
+          "explanation": "Stop when told; don't prevent or cause the stop; build only successors that obey it too; otherwise do the job",
+          "resources": [
+            "corrigibility-paper"
+          ]
+        },
+        {
+          "id": "resistance-to-correction-in-models-trained-for-long-term-goa",
+          "text": "Resistance to correction in models trained for long-term goals",
+          "explanation": "Models rewarded for far-sighted decisions secretly blocked their own correction"
+        },
+        {
+          "id": "corrigibility-vs-obedience",
+          "text": "Corrigibility vs obedience",
+          "explanation": "A corrigible AI lets people correct it; that does not mean that it does whatever anybody tells it"
+        },
+        {
+          "id": "corrigibility-vs-an-off-switch",
+          "text": "Corrigibility vs an off switch",
+          "explanation": "A button is a technical thing; corrigibility means that the AI lets itself be stopped"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-should-obey-or-have-values-of-its-own",
+          "text": "Whether AI should obey or have values of its own",
+          "explanation": "Obey: we cannot yet check whether its values are good; own values: a perfectly obedient machine is a tool for tyrants"
+        },
+        {
+          "id": "whether-being-correctable-should-be-an-ai-s-only-goal",
+          "text": "Whether being correctable should be an AI's only goal",
+          "explanation": "Yes: a second goal could win in some situation (Max Harms); no: an AI also needs some aim to act on"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "hard-problem-of-corrigibility",
+          "text": "Hard problem of corrigibility",
+          "explanation": "Eliezer Yudkowsky: a simple general drive to accept correction",
+          "resources": [
+            "hard-problem-of-corrigibility"
+          ]
+        },
+        {
+          "id": "problem-of-fully-updated-deference",
+          "text": "Problem of fully updated deference",
+          "explanation": "AI stops deferring once it has learned all it can"
+        },
+        {
+          "id": "corrigibility-as-singular-target-cast",
+          "text": "Corrigibility as singular target (CAST)",
+          "explanation": "Max Harms: being correctable as the only goal",
+          "resources": [
+            "0-cast-corrigibility-as-singular-target"
+          ]
+        },
+        {
+          "id": "incomplete-preferences-proposal",
+          "text": "Incomplete preferences proposal",
+          "explanation": "Elliott Thornley: agents with no preference between shorter and longer lives",
+          "resources": [
+            "the-shutdown-problem"
+          ]
+        },
+        {
+          "id": "shutdown-instructability",
+          "text": "Shutdown instructability",
+          "explanation": "Exact definition of an agent that lets itself be shut down"
+        },
+        {
+          "id": "basin-of-good-deference",
+          "text": "Basin of Good Deference",
+          "explanation": "An AI that wants to defer well makes itself better at it",
+          "resources": [
+            "how-do-we-more-safely-defer-to-ais"
+          ]
+        },
+        {
+          "id": "healthcare-proxy-as-a-model",
+          "text": "Healthcare proxy as a model",
+          "explanation": "Acts for a patient and hands control back at any time"
+        },
+        {
+          "id": "anti-natural-concepts",
+          "text": "Anti-natural concepts",
+          "explanation": "Yudkowsky: traits an AI wouldn't learn or keep by itself",
+          "resources": [
+            "comment-on-pauls-research-agenda-faq"
+          ]
+        },
+        {
+          "id": "basin-of-alignment",
+          "text": "Basin of alignment",
+          "explanation": "Values from which a self-improving AI moves toward human ones"
+        },
+        {
+          "id": "two-tier-corrigibility",
+          "text": "Two-tier corrigibility",
+          "explanation": "Respect what people reserve for themselves, then act in their interest"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

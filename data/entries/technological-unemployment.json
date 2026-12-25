@@ -1,0 +1,338 @@
+{
+  "name": "Technological unemployment",
+  "also_known_as": [
+    "Job loss",
+    "Mass unemployment"
+  ],
+  "falls_under": [
+    "economic-disruption"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-exposure-of-jobs",
+          "text": "AI exposure of jobs",
+          "explanation": "Measures of how much of each job AI could do"
+        },
+        {
+          "id": "centaurs-human-ai-teams",
+          "text": "Centaurs (human-AI teams)",
+          "explanation": "Team of human and machine that beats both alone, a word from chess; it may last only for a time"
+        },
+        {
+          "id": "pro-worker-ai",
+          "text": "Pro-worker AI",
+          "explanation": "AI that makes workers better at their job instead of replacing them"
+        }
+      ]
+    },
+    {
+      "list": "Economics of automation",
+      "items": [
+        {
+          "id": "task-based-model-of-labor",
+          "text": "Task-based model of labor",
+          "explanation": "View of jobs as bundles of tasks, some of which can be automated"
+        },
+        {
+          "id": "displacement-and-productivity-effects",
+          "text": "Displacement and productivity effects",
+          "explanation": "Machines push workers out of tasks, but also make other work and new tasks worth more"
+        },
+        {
+          "id": "reinstatement-effect",
+          "text": "Reinstatement effect",
+          "explanation": "Automation also creates new tasks in which people have an advantage"
+        },
+        {
+          "id": "skill-biased-technological-change",
+          "text": "Skill-biased technological change",
+          "explanation": "Technology helps people with much schooling more than others; AI may reverse this"
+        },
+        {
+          "id": "routine-biased-technological-change",
+          "text": "Routine-biased technological change",
+          "explanation": "Computers replace routine tasks and complement non-routine ones, shifting job demand; Autor, Levy and Murnane's 2003 study"
+        },
+        {
+          "id": "so-so-automation-acemoglu",
+          "text": "So-so automation (Acemoglu)",
+          "explanation": "Automation that replaces people but hardly raises productivity, such as self-checkouts",
+          "resources": [
+            "automation-and-new-tasks"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Lessons from earlier technology",
+      "items": [
+        {
+          "id": "luddites",
+          "text": "Luddites",
+          "explanation": "English textile workers who broke machines around 1811; today a word for people against technology, sometimes used with pride"
+        },
+        {
+          "id": "engels-pause",
+          "text": "Engels' pause",
+          "explanation": "Decades after 1790 in which British wages stood still while output grew"
+        },
+        {
+          "id": "job-polarization",
+          "text": "Job polarization",
+          "explanation": "More jobs with very high and very low pay, while the middle shrinks"
+        },
+        {
+          "id": "lump-of-labor-fallacy",
+          "text": "Lump of labor fallacy",
+          "explanation": "The mistaken belief that there is only a fixed amount of work"
+        },
+        {
+          "id": "horse-comparison",
+          "text": "Horse comparison",
+          "explanation": "Horses lost their place to machines, and people might too"
+        },
+        {
+          "id": "bank-tellers-and-cash-machines",
+          "text": "Bank tellers and cash machines",
+          "explanation": "Tellers became more after cash machines came, a classic argument against fear of lost jobs"
+        },
+        {
+          "id": "economic-possibilities-for-our-grandchildren-keynes-1930",
+          "text": "Economic Possibilities for Our Grandchildren (Keynes, 1930)",
+          "explanation": "Keynes' essay of 1930 with the forecast of a 15-hour week",
+          "resources": [
+            "economic-possibilities-for-our-grandchildren"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "automation-vs-augmentation",
+          "text": "Automation vs augmentation",
+          "explanation": "Automation replaces people at tasks; augmentation helps them do their work better"
+        },
+        {
+          "id": "loss-of-labor-leverage",
+          "text": "Loss of labor leverage",
+          "explanation": "People without work also lose their power over the state"
+        },
+        {
+          "id": "fewer-entry-level-jobs",
+          "text": "Fewer entry-level jobs",
+          "explanation": "2025 Stanford study that found fewer young workers in AI-exposed jobs"
+        },
+        {
+          "id": "jobs-that-need-a-human-touch",
+          "text": "Jobs that need a human touch",
+          "explanation": "People pay for people, such as waiters and musicians; a reason to expect jobs"
+        },
+        {
+          "id": "hollywood-strikes-2023",
+          "text": "Hollywood strikes (2023)",
+          "explanation": "Writers and actors won first limits on the use of AI in films"
+        },
+        {
+          "id": "generative-ai-at-work",
+          "text": "Generative AI at Work",
+          "explanation": "Study of call center staff in which beginners gained most from AI help",
+          "resources": [
+            "generative-ai-at-work"
+          ]
+        },
+        {
+          "id": "measures-of-ai-exposure-gpts-are-gpts-aioe-iceberg-index",
+          "text": "Measures of AI exposure (GPTs are GPTs, AIOE, Iceberg Index)",
+          "explanation": "Measures of how much of each job AI could do",
+          "resources": [
+            "gpts-are-gpts",
+            "occupational-industry-and-geographic-exposure-to-artificial",
+            "the-iceberg-index"
+          ]
+        },
+        {
+          "id": "adaptive-capacity-of-workers",
+          "text": "Adaptive capacity of workers",
+          "explanation": "Who could cope with losing a job; about 6 million Americans are exposed and could hardly adapt"
+        },
+        {
+          "id": "call-centers-and-outsourcing-india-philippines",
+          "text": "Call centers and outsourcing (India, Philippines)",
+          "explanation": "Jobs in India and the Philippines that AI may hit first"
+        },
+        {
+          "id": "jobs-in-watching-over-ai",
+          "text": "Jobs in watching over AI",
+          "explanation": "Forecast that more and more people will watch, check and instruct automated systems"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-layoffs-are-really-caused-by-ai",
+          "text": "Whether layoffs are really caused by AI",
+          "explanation": "Block and Atlassian named AI as the reason in March 2026; critics call it AI washing when the real causes lie elsewhere"
+        },
+        {
+          "id": "whether-wages-will-rise-or-collapse",
+          "text": "Whether wages will rise or collapse",
+          "explanation": "Rise: AI makes work more productive; collapse: nobody can buy anything once machines earn the wages"
+        },
+        {
+          "id": "whether-ai-will-cause-lasting-mass-unemployment",
+          "text": "Whether AI will cause lasting mass unemployment",
+          "explanation": "Some fear lasting mass unemployment; others say new jobs will appear, as after earlier technology"
+        },
+        {
+          "id": "whether-ai-takes-the-first-jobs-of-young-people",
+          "text": "Whether AI takes the first jobs of young people",
+          "explanation": "Studies find fewer young workers in exposed jobs such as programming; other causes are possible"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "turing-trap",
+          "text": "Turing trap",
+          "explanation": "Erik Brynjolfsson: copying human abilities lowers wages",
+          "resources": [
+            "the-turing-trap"
+          ]
+        },
+        {
+          "id": "reverse-centaur",
+          "text": "Reverse centaur",
+          "explanation": "Cory Doctorow: a person who has to serve a machine",
+          "resources": [
+            "the-reverse-centaurs-guide-to-criticizing-ai"
+          ]
+        },
+        {
+          "id": "white-collar-bloodbath",
+          "text": "\"White-collar bloodbath\"",
+          "explanation": "Dario Amodei, 2025: half of entry-level office jobs gone",
+          "resources": [
+            "behind-the-curtain"
+          ]
+        },
+        {
+          "id": "ai-brain-fry",
+          "text": "AI brain fry",
+          "explanation": "Tired from watching many agents"
+        },
+        {
+          "id": "radiologists-will-be-replaced",
+          "text": "\"Radiologists will be replaced\"",
+          "explanation": "Geoffrey Hinton, 2016: a forecast that failed",
+          "resources": [
+            "geoff-hinton"
+          ]
+        },
+        {
+          "id": "job-guarantee",
+          "text": "Job guarantee",
+          "explanation": "Employer of last resort, the state offers work to all who find none"
+        },
+        {
+          "id": "fauxtomation",
+          "text": "Fauxtomation",
+          "explanation": "Work that looks automatic but is done by hidden people"
+        },
+        {
+          "id": "amazon-mechanical-turk",
+          "text": "Amazon Mechanical Turk",
+          "explanation": "Marketplace for tiny online jobs, named after a fake chess machine"
+        },
+        {
+          "id": "dirty-dull-and-dangerous-jobs-3d",
+          "text": "Dirty, dull and dangerous jobs (3D)",
+          "explanation": "Classic argument for robots"
+        },
+        {
+          "id": "four-day-workweek",
+          "text": "Four-day workweek",
+          "explanation": "About four days a week, often without a pay cut"
+        },
+        {
+          "id": "ghost-jobs",
+          "text": "Ghost jobs",
+          "explanation": "Ads for jobs nobody means to fill"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: from economics",
+      "items": [
+        {
+          "id": "technology-paradox",
+          "text": "Technology paradox",
+          "explanation": "Martin Ford: lost jobs shrink demand before a singularity",
+          "resources": [
+            "the-lights-in-the-tunnel"
+          ]
+        },
+        {
+          "id": "say-s-law",
+          "text": "Say's law",
+          "explanation": "Old claim that supply creates its own demand"
+        },
+        {
+          "id": "o-ring-automation",
+          "text": "O-ring automation",
+          "explanation": "When machines take some tasks, workers can earn more on the rest"
+        },
+        {
+          "id": "human-capital",
+          "text": "Human capital",
+          "explanation": "Knowledge, skills and health of workers seen as an asset"
+        },
+        {
+          "id": "iron-law-of-wages",
+          "text": "Iron law of wages",
+          "explanation": "Ferdinand Lassalle: pay sinks to the bare minimum to live",
+          "resources": [
+            "offenes-antwortschreiben-in-german"
+          ]
+        },
+        {
+          "id": "creative-destruction",
+          "text": "Creative destruction",
+          "explanation": "New firms and methods replace old ones"
+        },
+        {
+          "id": "economic-singularity",
+          "text": "Economic singularity",
+          "explanation": "Calum Chace: AI leaves most people without paid work",
+          "resources": [
+            "the-economic-singularity"
+          ]
+        },
+        {
+          "id": "jobless-recovery",
+          "text": "Jobless recovery",
+          "explanation": "Output grows after a downturn but jobs do not"
+        },
+        {
+          "id": "zero-marginal-productivity",
+          "text": "Zero marginal productivity",
+          "explanation": "A worker who adds nothing any more"
+        },
+        {
+          "id": "polanyi-s-paradox",
+          "text": "Polanyi's paradox",
+          "explanation": "We know more than we can say, so such work was hard to automate"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

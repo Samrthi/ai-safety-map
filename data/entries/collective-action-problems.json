@@ -1,0 +1,279 @@
+{
+  "name": "Collective action problems",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "tragedy-of-the-commons",
+          "text": "Tragedy of the commons",
+          "explanation": "People overuse a shared good because each gets the gain and all share the loss"
+        },
+        {
+          "id": "free-riding",
+          "text": "Free riding",
+          "explanation": "Enjoying what others pay for, for example safety research"
+        },
+        {
+          "id": "race-to-the-bottom",
+          "text": "Race to the bottom",
+          "explanation": "Competitors cut safety because each is afraid to fall behind"
+        },
+        {
+          "id": "unilateralist-s-curse",
+          "text": "Unilateralist's curse",
+          "explanation": "If many people can each do something risky, the most optimistic one will do it, even if most think it is wrong"
+        },
+        {
+          "id": "bargaining-theory",
+          "text": "Bargaining theory",
+          "explanation": "Study of how parties with conflicting interests reach agreements; the bargaining range is the deals both prefer to a fight"
+        },
+        {
+          "id": "bystander-effect",
+          "text": "Bystander effect",
+          "explanation": "Everybody waits for somebody else to act"
+        },
+        {
+          "id": "game-theory",
+          "text": "Game theory",
+          "explanation": "Mathematics of decisions that depend on what others do"
+        },
+        {
+          "id": "adverse-selection",
+          "text": "Adverse selection",
+          "explanation": "When buyers cannot see quality, the bad drives out the good; argument for safety labels"
+        },
+        {
+          "id": "social-dilemma",
+          "text": "Social dilemma",
+          "explanation": "Situation in which what is best for each is worst for all"
+        },
+        {
+          "id": "mixed-motive-situations",
+          "text": "Mixed-motive situations",
+          "explanation": "Interests overlap partly, the normal case between people, companies and agents"
+        },
+        {
+          "id": "credible-commitment",
+          "text": "Credible commitment",
+          "explanation": "A promise others can rely on; AI could make commitments stronger, for good or bad"
+        },
+        {
+          "id": "threats-and-extortion",
+          "text": "Threats and extortion",
+          "explanation": "Using possible harm to force others, a central worry in conflicts between AIs"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-cooperation-and-conflict-arise",
+          "text": "How cooperation and conflict arise",
+          "explanation": "Repeated contact, trust and punishment help cooperation; scarcity and fear lead to conflict"
+        },
+        {
+          "id": "causes-of-bargaining-failures-commitment-problems-informatio",
+          "text": "Causes of bargaining failures (commitment problems, information problems)",
+          "explanation": "Nobody can prove that they will keep a promise later, or each side hides how strong it is"
+        }
+      ]
+    },
+    {
+      "list": "About game theory",
+      "items": [
+        {
+          "id": "prisoner-s-dilemma",
+          "text": "Prisoner's dilemma",
+          "explanation": "Game in which two players do worse by each following their own interest"
+        },
+        {
+          "id": "iterated-prisoner-s-dilemma",
+          "text": "Iterated prisoner's dilemma",
+          "explanation": "Repeated game in which copying the other's last move works well, as Robert Axelrod's contests showed"
+        },
+        {
+          "id": "tit-for-tat-axelrod-s-tournaments",
+          "text": "Tit-for-tat (Axelrod's tournaments)",
+          "explanation": "Start friendly, then copy the other's last move; it did best in Robert Axelrod's contests",
+          "resources": [
+            "the-evolution-of-cooperation"
+          ]
+        },
+        {
+          "id": "dominant-strategy",
+          "text": "Dominant strategy",
+          "explanation": "Choice that is best whatever the others do"
+        },
+        {
+          "id": "mixed-strategy",
+          "text": "Mixed strategy",
+          "explanation": "Choosing among actions at random with set probabilities"
+        },
+        {
+          "id": "subgame",
+          "text": "Subgame",
+          "explanation": "A part of a larger game that starts at some point and is itself a complete game"
+        },
+        {
+          "id": "nash-equilibrium",
+          "text": "Nash equilibrium",
+          "explanation": "State in which nobody gains by changing only their own move"
+        },
+        {
+          "id": "pareto-efficiency",
+          "text": "Pareto efficiency",
+          "explanation": "State in which nobody can gain without somebody losing"
+        },
+        {
+          "id": "zero-sum-vs-positive-sum-games",
+          "text": "Zero-sum vs positive-sum games",
+          "explanation": "In a zero-sum game one side's gain is the other side's loss; in a positive-sum game both can win"
+        },
+        {
+          "id": "schelling-points",
+          "text": "Schelling points",
+          "explanation": "Choice that people or AIs settle on without talking, because it stands out"
+        },
+        {
+          "id": "common-knowledge",
+          "text": "Common knowledge",
+          "explanation": "Information that a whole group knows, knows that the others know, and so on without end, which lets people coordinate around it"
+        },
+        {
+          "id": "commitment-races",
+          "text": "Commitment races",
+          "explanation": "Rivals who hurry to commit first may both end in disaster"
+        },
+        {
+          "id": "mechanism-design",
+          "text": "Mechanism design",
+          "explanation": "Building rules so that self-interest leads to good results"
+        },
+        {
+          "id": "evolutionary-game-theory",
+          "text": "Evolutionary game theory",
+          "explanation": "Study of strategies that spread because they do well"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "leviathan",
+          "text": "Leviathan",
+          "explanation": "Thomas Hobbes: a power that forces peace",
+          "resources": [
+            "leviathan"
+          ]
+        },
+        {
+          "id": "braess-s-paradox",
+          "text": "Braess's paradox",
+          "explanation": "A new road makes all trips slower"
+        },
+        {
+          "id": "micromotives-and-macrobehavior",
+          "text": "Micromotives and macrobehavior",
+          "explanation": "Thomas Schelling: harmless single choices add up to a bad whole",
+          "resources": [
+            "micromotives-and-macrobehavior"
+          ]
+        },
+        {
+          "id": "social-trap",
+          "text": "Social trap",
+          "explanation": "Small gains now lead a whole group into a later loss"
+        },
+        {
+          "id": "tragedy-of-the-anticommons",
+          "text": "Tragedy of the anticommons",
+          "explanation": "Too many owners block each other"
+        },
+        {
+          "id": "kessler-syndrome",
+          "text": "Kessler syndrome",
+          "explanation": "Chain of crashes in orbit that would close space to all"
+        },
+        {
+          "id": "metacrisis",
+          "text": "Metacrisis",
+          "explanation": "Polycrisis: many crises seen as one connected problem"
+        },
+        {
+          "id": "schelling-fence",
+          "text": "Schelling fence",
+          "explanation": "Line agreed early so one does not slide step by step"
+        },
+        {
+          "id": "zero-sum-thinking",
+          "text": "Zero-sum thinking",
+          "explanation": "Seeing others' gains as your loss"
+        },
+        {
+          "id": "abilene-paradox",
+          "text": "Abilene paradox",
+          "explanation": "A group does what nobody wants because nobody speaks up"
+        },
+        {
+          "id": "eldritch-analogies",
+          "text": "Eldritch analogies",
+          "explanation": "Naming blind social forces after gods and monsters, as with Moloch"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: games",
+      "items": [
+        {
+          "id": "stag-hunt",
+          "text": "Stag hunt",
+          "explanation": "Best to cooperate, but only if others trust too"
+        },
+        {
+          "id": "volunteer-s-dilemma",
+          "text": "Volunteer's dilemma",
+          "explanation": "One must pay so all gain, everyone waits"
+        },
+        {
+          "id": "chicken",
+          "text": "Chicken",
+          "explanation": "Game where the one who gives way loses face, both lose if none does"
+        },
+        {
+          "id": "public-goods-game",
+          "text": "Public goods game",
+          "explanation": "All gain if all pay in, each is tempted not to"
+        },
+        {
+          "id": "battle-of-the-sexes",
+          "text": "Battle of the sexes",
+          "explanation": "Both want to do the same, but each prefers another thing"
+        },
+        {
+          "id": "folk-theorem",
+          "text": "Folk theorem",
+          "explanation": "In games without end almost any stable behavior is possible"
+        },
+        {
+          "id": "evolutionarily-stable-strategy",
+          "text": "Evolutionarily stable strategy",
+          "explanation": "Behavior no other one can drive out"
+        },
+        {
+          "id": "indirect-reciprocity",
+          "text": "Indirect reciprocity",
+          "explanation": "Helping others because it builds a good name"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,178 @@
+{
+  "name": "US state AI laws",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-governance-in-the-united-states"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "california-effect",
+          "text": "California effect",
+          "explanation": "Strict rules in one big state spread, because companies make only one product for all"
+        },
+        {
+          "id": "critical-safety-incident-sb-53",
+          "text": "Critical safety incident (SB 53)",
+          "explanation": "In California's SB 53 stolen weights, harm from a catastrophic risk, loss of control, or a model that deceives its developer"
+        },
+        {
+          "id": "consequential-decision-jobs-loans-housing",
+          "text": "Consequential decision (jobs, loans, housing)",
+          "explanation": "Term in state laws for decisions on jobs, loans, housing and the like; special duties apply there"
+        },
+        {
+          "id": "reverse-federalism",
+          "text": "Reverse federalism",
+          "explanation": "OpenAI's word for building a national standard out of similar state laws"
+        },
+        {
+          "id": "dormant-commerce-clause",
+          "text": "Dormant Commerce Clause",
+          "explanation": "Limit on state laws that burden trade with other states, used against state AI laws"
+        },
+        {
+          "id": "right-to-compute-laws",
+          "text": "Right to compute laws",
+          "explanation": "State laws, first in Montana in 2025, that protect the use of computers against rules"
+        },
+        {
+          "id": "content-provenance-laws",
+          "text": "Content provenance laws",
+          "explanation": "Five laws of 2026 in four US states that make AI companies put data about the origin into images, video and sound"
+        },
+        {
+          "id": "state-chatbot-laws",
+          "text": "State chatbot laws",
+          "explanation": "Rules on telling users that they talk to AI, on crisis help and on children; the most common AI laws of 2026"
+        }
+      ]
+    },
+    {
+      "list": "State laws and bills",
+      "items": [
+        {
+          "id": "california-sb-1047-safe-and-secure-innovation-for-frontier-a",
+          "text": "California SB 1047 (Safe and Secure Innovation for Frontier Artificial Intelligence Models Act)",
+          "explanation": "California bill on liability for catastrophic harm, vetoed by Governor Newsom in September 2024 after a fierce fight"
+        },
+        {
+          "id": "california-sb-53-transparency-in-frontier-artificial-intelli",
+          "text": "California SB 53 (Transparency in Frontier Artificial Intelligence Act, TFAIA)",
+          "explanation": "California law of September 2025: large developers must publish safety frameworks, report incidents and protect whistleblowers"
+        },
+        {
+          "id": "raise-act-new-york",
+          "text": "RAISE Act (New York)",
+          "explanation": "New York's law for frontier developers, signed in December 2025"
+        },
+        {
+          "id": "colorado-ai-act-2024",
+          "text": "Colorado AI Act (2024)",
+          "explanation": "Law against discrimination by high-risk AI, delayed several times and replaced in 2026"
+        },
+        {
+          "id": "texas-responsible-ai-governance-act-traiga",
+          "text": "Texas Responsible AI Governance Act (TRAIGA)",
+          "explanation": "Texas law in force since January 2026"
+        },
+        {
+          "id": "illinois-sb-315",
+          "text": "Illinois SB 315",
+          "explanation": "First US state law with yearly outside audits of AI developers, signed in July 2026"
+        },
+        {
+          "id": "california-sb-243",
+          "text": "California SB 243",
+          "explanation": "California law of 2025 on companion chatbots and self-harm"
+        },
+        {
+          "id": "adam-s-law-california-sb-1119-chatbots-for-children-2026",
+          "text": "Adam's Law (California SB 1119, chatbots for children, 2026)",
+          "explanation": "California law of 2026 on chatbots for children, named after Adam Raine"
+        },
+        {
+          "id": "california-ab-316",
+          "text": "California AB 316",
+          "explanation": "Californian law since January 2026: no company may say in court that the AI did the harm on its own"
+        },
+        {
+          "id": "california-ab-1-assure-act",
+          "text": "California AB 1 (ASSURE Act)",
+          "explanation": "Bill of December 2026 that would put state-chosen evaluators inside AI companies"
+        },
+        {
+          "id": "california-sb-27",
+          "text": "California SB 27",
+          "explanation": "Bill of December 2026 that would limit how much computing the largest companies use for making AI stronger"
+        },
+        {
+          "id": "california-executive-order-n-9-26-independent-oversight",
+          "text": "California Executive Order N-9-26 (independent oversight)",
+          "explanation": "Governor's order of September 2026 on AI safety"
+        },
+        {
+          "id": "california-consumer-privacy-act-ccpa",
+          "text": "California Consumer Privacy Act (CCPA)",
+          "explanation": "Data protection law of 2018 whose agency now also makes rules on automated decisions"
+        },
+        {
+          "id": "new-york-city-local-law-144",
+          "text": "New York City Local Law 144",
+          "explanation": "Duty to audit hiring software for bias since 2023"
+        },
+        {
+          "id": "pauses-on-new-data-centers-new-york-2026",
+          "text": "Pauses on new data centers (New York, 2026)",
+          "explanation": "New York stopped large new data centers for one year in July 2026, to have time for rules on power and money"
+        },
+        {
+          "id": "companies-run-by-agents-delaware",
+          "text": "Companies run by agents (Delaware)",
+          "explanation": "The state plans a legal form for them that protects the owners from liability; Congress investigates"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "california-report-on-frontier-ai-policy-2025",
+          "text": "California Report on Frontier AI Policy (2025)",
+          "explanation": "2025 expert report (\"trust but verify\") that prepared SB 53",
+          "resources": [
+            "the-california-report-on-frontier-ai-policy"
+          ]
+        },
+        {
+          "id": "calcompute",
+          "text": "CalCompute",
+          "explanation": "Public computing center for researchers and small firms, planned in California's SB 53"
+        },
+        {
+          "id": "gap-in-sb-53-s-duty-to-report",
+          "text": "Gap in SB 53's duty to report",
+          "explanation": "The attack on Hugging Face would only count if the model was trained above 10^26 operations"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "illinois-biometric-information-privacy-act",
+          "text": "Illinois Biometric Information Privacy Act",
+          "explanation": "BIPA: strict 2008 law behind many lawsuits"
+        },
+        {
+          "id": "sacramento-effect",
+          "text": "Sacramento effect",
+          "explanation": "California's rules shape those of other states"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

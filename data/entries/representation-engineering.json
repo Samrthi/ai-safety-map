@@ -1,0 +1,182 @@
+{
+  "name": "Representation engineering",
+  "also_known_as": [
+    "RepE"
+  ],
+  "falls_under": [
+    "interpretability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "linear-probes",
+          "text": "Linear probes",
+          "explanation": "Training a small classifier on activations to see whether they contain some information"
+        },
+        {
+          "id": "steering-vector",
+          "text": "Steering vector",
+          "explanation": "Direction that is added to a model's activations to change its behavior, for example to make it more honest"
+        },
+        {
+          "id": "activation-steering-activation-engineering",
+          "text": "Activation steering (activation engineering)",
+          "explanation": "Changing behavior by adding a direction to the activations"
+        },
+        {
+          "id": "contrast-pairs",
+          "text": "Contrast pairs",
+          "explanation": "Two texts that differ in one thing, used to find the direction for it"
+        },
+        {
+          "id": "concept-activation-vectors-cav",
+          "text": "Concept activation vectors (CAV)",
+          "explanation": "Tests how strongly a human concept such as stripes influences a decision"
+        },
+        {
+          "id": "contrast-consistent-search-ccs",
+          "text": "Contrast-consistent search (CCS)",
+          "explanation": "2022 method that looks for a \"truth\" direction inside a model without labels"
+        },
+        {
+          "id": "activation-oracles",
+          "text": "Activation oracles",
+          "explanation": "Models that answer questions about another model's inner states"
+        },
+        {
+          "id": "natural-language-autoencoders-nla",
+          "text": "Natural language autoencoders (NLA)",
+          "explanation": "Anthropic's 2026 tool that turns a model's activations into readable text and back"
+        },
+        {
+          "id": "activation-capping",
+          "text": "Activation capping",
+          "explanation": "Keeping inner states within the normal range, so that a model doesn't drift into another character"
+        },
+        {
+          "id": "feature-steering-clamping",
+          "text": "Feature steering (clamping)",
+          "explanation": "Turning a single feature up or down and watching the behavior"
+        },
+        {
+          "id": "patchscopes-and-selfie",
+          "text": "Patchscopes and SelfIE",
+          "explanation": "Using a language model to put another model's activations into words"
+        },
+        {
+          "id": "control-tasks",
+          "text": "Control tasks",
+          "explanation": "Check with random labels whether a probe has found something or only learned it itself"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "refusal-direction",
+          "text": "Refusal direction",
+          "explanation": "2024 finding that one direction controls refusals and can be removed"
+        },
+        {
+          "id": "truth-direction",
+          "text": "Truth direction",
+          "explanation": "Finding that models mark true and false statements along a line inside"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-reliable-steering-is",
+          "text": "How reliable steering is",
+          "explanation": "Steering often works on average but is inconsistent across prompts and models"
+        },
+        {
+          "id": "finding-information-vs-showing-that-the-model-uses-it",
+          "text": "Finding information vs showing that the model uses it",
+          "explanation": "Finding that a model's activations contain a fact does not prove that it uses that fact"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-steering-beats-simple-prompting",
+          "text": "Whether steering beats simple prompting",
+          "explanation": "Steering changes inner states directly, but in comparisons plain prompting often works as well or better"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "refusal-cone",
+          "text": "Refusal cone",
+          "explanation": "Refusal lies in a cone of directions, not one line"
+        },
+        {
+          "id": "inference-time-intervention-iti",
+          "text": "Inference-time intervention (ITI)",
+          "explanation": "Early steering method that made a model more truthful"
+        },
+        {
+          "id": "endogenous-steering-resistance",
+          "text": "Endogenous steering resistance",
+          "explanation": "Models notice and correct an artificial push on activations"
+        },
+        {
+          "id": "representation-reading",
+          "text": "Representation reading",
+          "explanation": "Measuring a concept such as honesty inside a model"
+        },
+        {
+          "id": "representation-control",
+          "text": "Representation control",
+          "explanation": "Changing how a concept is stored to change behavior"
+        },
+        {
+          "id": "function-vector",
+          "text": "Function vector",
+          "explanation": "Direction standing for a whole task shown in examples"
+        },
+        {
+          "id": "reft",
+          "text": "ReFT",
+          "explanation": "Representation fine-tuning: edit inner states instead of weights"
+        },
+        {
+          "id": "structural-probe",
+          "text": "Structural probe",
+          "explanation": "Finds sentence trees inside a language model"
+        },
+        {
+          "id": "amnesic-probing",
+          "text": "Amnesic probing",
+          "explanation": "Remove one kind of information, see if the model gets worse"
+        },
+        {
+          "id": "directional-ablation",
+          "text": "Directional ablation",
+          "explanation": "Take one direction out of the inner state at every step"
+        },
+        {
+          "id": "difference-in-means-probe",
+          "text": "Difference-in-means probe",
+          "explanation": "Average of true cases minus average of false ones"
+        },
+        {
+          "id": "predict-control-gap",
+          "text": "Predict/control gap",
+          "explanation": "The feature best predicting a behavior often isn't the one steering it"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,282 @@
+{
+  "name": "Existential risk",
+  "also_known_as": [
+    "x-risk",
+    "Existential threat"
+  ],
+  "falls_under": [
+    "ai-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "vulnerable-world-hypothesis",
+          "text": "Vulnerable world hypothesis",
+          "explanation": "Bostrom's idea that technology may at some point make civilization's destruction almost certain unless there is very strong prevention"
+        },
+        {
+          "id": "acute-risk-period-time-of-perils",
+          "text": "Acute risk period (time of perils)",
+          "explanation": "The stretch of time during which existential risk is unusually high, after which it might fall"
+        },
+        {
+          "id": "existential-risk-factors",
+          "text": "Existential risk factors",
+          "explanation": "Something that does not end humanity itself but makes the end more likely, such as a great war"
+        },
+        {
+          "id": "natural-vs-anthropogenic-risk",
+          "text": "Natural vs anthropogenic risk",
+          "explanation": "Asteroids and volcanoes compared with dangers made by people, which are now thought far larger"
+        },
+        {
+          "id": "state-risk-vs-step-risk",
+          "text": "State risk vs step risk",
+          "explanation": "Danger of staying in a state, which grows with time, against the danger of a single transition such as building superintelligence"
+        },
+        {
+          "id": "fermi-paradox-and-the-great-filter",
+          "text": "Fermi paradox and the Great Filter",
+          "explanation": "Why we see no aliens; the Great Filter is a very unlikely step between dead matter and star-spanning life"
+        },
+        {
+          "id": "refuges",
+          "text": "Refuges",
+          "explanation": "Place built so that some people survive a global catastrophe"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "existential-vs-catastrophic-risk",
+          "text": "Existential vs catastrophic risk",
+          "explanation": "Catastrophic: worldwide harm people could recover from; existential: ends humanity or its long-term potential"
+        },
+        {
+          "id": "bostrom-definition-2001",
+          "text": "Bostrom definition (2001)",
+          "explanation": "A risk that would end intelligent life from Earth or permanently and drastically limit its potential",
+          "resources": [
+            "existential-risks"
+          ]
+        },
+        {
+          "id": "scenarios-extinction-permanent-disempowerment-stable-totalit",
+          "text": "Scenarios (extinction, permanent disempowerment, stable totalitarian regime)",
+          "explanation": "Three ways to lose the future: everybody dies, people lose control for good, or a tyranny never ends"
+        },
+        {
+          "id": "unrecoverable-civilizational-collapse-rodriguez-2020",
+          "text": "Unrecoverable civilizational collapse (Rodriguez, 2020)",
+          "explanation": "The breakdown of a large, complex social system to the point that it can no longer do its usual functions",
+          "resources": [
+            "what-is-the-likelihood-that-civilizational-collapse-would"
+          ]
+        },
+        {
+          "id": "preventative-vs-reactive-strategies",
+          "text": "Preventative vs reactive strategies",
+          "explanation": "Preventing a risk before it happens versus responding after it appears"
+        },
+        {
+          "id": "the-precipice-ord-2020",
+          "text": "The Precipice (Ord, 2020)",
+          "explanation": "Toby Ord's 2020 book that puts existential risk in this century at one in six and AI risk at one in ten",
+          "resources": [
+            "the-precipice"
+          ]
+        },
+        {
+          "id": "eight-pathways-to-existential-catastrophe-mit-review-2026",
+          "text": "Eight pathways to existential catastrophe (MIT review, 2026)",
+          "explanation": "MIT review of 2026 that sorts 95 published scenarios into eight families",
+          "resources": [
+            "existential-risk-scenarios-from-ai"
+          ]
+        },
+        {
+          "id": "existential-risk-vs-extinction-risk",
+          "text": "Existential risk vs extinction risk",
+          "explanation": "Loss of humanity's potential, compared with the death of all people"
+        }
+      ]
+    },
+    {
+      "list": "Catastrophic risk",
+      "items": [
+        {
+          "id": "definition-share-of-population-geographic-spread",
+          "text": "Definition (share of population, geographic spread)",
+          "explanation": "Often defined by how many people die and how many regions are hit"
+        },
+        {
+          "id": "historical-examples-black-death-1918-flu-pandemic",
+          "text": "Historical examples (Black Death, 1918 flu pandemic)",
+          "explanation": "Disasters that killed tens of millions of people, yet humanity recovered"
+        },
+        {
+          "id": "ai-scenarios-mass-unemployment-ai-enabled-cyberattacks-ai-en",
+          "text": "AI scenarios (mass unemployment, AI-enabled cyberattacks, AI-enabled surveillance, disinformation)",
+          "explanation": "Ways in which AI could cause a worldwide catastrophe short of extinction"
+        },
+        {
+          "id": "cuban-missile-crisis-vasili-arkhipov",
+          "text": "Cuban Missile Crisis (Vasili Arkhipov)",
+          "explanation": "The closest approach to nuclear war, in October 1962; a comparison for crises in an AI race"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-is-an-existential-risk",
+          "text": "Whether AI is an existential risk",
+          "explanation": "Bengio, Hinton and Russell say yes, LeCun and Ng no; surveys of AI researchers give a median of about 5 percent"
+        },
+        {
+          "id": "one-decisive-event-vs-many-small-steps",
+          "text": "One decisive event vs many small steps",
+          "explanation": "One moment after which nothing can be corrected, or many shocks that weaken society until one more is enough (Atoosa Kasirzadeh)"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "fragile-world-hypothesis",
+          "text": "Fragile world hypothesis",
+          "explanation": "David Manheim: ever more technology until some shock breaks the world",
+          "resources": [
+            "the-fragile-world-hypothesis"
+          ]
+        },
+        {
+          "id": "technological-completion-conjecture",
+          "text": "Technological completion conjecture",
+          "explanation": "Nick Bostrom: everything possible gets invented in the end",
+          "resources": [
+            "the-future-of-humanity"
+          ]
+        },
+        {
+          "id": "catastrophic-inventions",
+          "text": "Catastrophic inventions",
+          "explanation": "AI helps to invent means of destruction"
+        },
+        {
+          "id": "pale-blue-dot",
+          "text": "Pale Blue Dot",
+          "explanation": "Carl Sagan: picture of the small Earth",
+          "resources": [
+            "voyager-1s-pale-blue-dot"
+          ]
+        },
+        {
+          "id": "black-ball-technology",
+          "text": "Black ball technology",
+          "explanation": "Easy nukes, an invention that by default destroys its finder's civilization"
+        },
+        {
+          "id": "doomsday-clock",
+          "text": "Doomsday Clock",
+          "explanation": "Symbol since 1947 of how close the world is to catastrophe"
+        },
+        {
+          "id": "bangs-crunches-shrieks-and-whimpers",
+          "text": "Bangs, crunches, shrieks and whimpers",
+          "explanation": "Nick Bostrom: four kinds of existential disaster",
+          "resources": [
+            "existential-risks"
+          ]
+        },
+        {
+          "id": "ai-safety-clock",
+          "text": "AI Safety Clock",
+          "explanation": "IMD's symbolic clock counting down to midnight"
+        },
+        {
+          "id": "disneyland-without-children",
+          "text": "Disneyland without children",
+          "explanation": "Nick Bostrom: rich busy future with nobody to enjoy it",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "maxipok",
+          "text": "Maxipok",
+          "explanation": "Maximize the chance of an acceptable outcome, i.e. avoid existential catastrophe"
+        },
+        {
+          "id": "grabby-aliens",
+          "text": "Grabby aliens",
+          "explanation": "Robin Hanson and others: why humans appeared relatively early",
+          "resources": [
+            "if-loud-aliens-explain-human-earliness-quiet-aliens-are-also"
+          ]
+        },
+        {
+          "id": "simulation-argument",
+          "text": "Simulation argument",
+          "explanation": "Nick Bostrom, 2003: we may live in a computer simulation",
+          "resources": [
+            "are-you-living-in-a-computer-simulation"
+          ]
+        },
+        {
+          "id": "doomsday-argument",
+          "text": "Doomsday argument",
+          "explanation": "Our place in history suggests humanity will not last long"
+        },
+        {
+          "id": "bostrom-s-grid-of-scope-and-severity",
+          "text": "Bostrom's grid of scope and severity",
+          "explanation": "How many are hit, and how badly?"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: dangers besides AI",
+      "items": [
+        {
+          "id": "false-vacuum-decay",
+          "text": "False vacuum decay",
+          "explanation": "Imagined physical event that would destroy the universe"
+        },
+        {
+          "id": "supervolcano",
+          "text": "Supervolcano",
+          "explanation": "One of the main natural risks for humanity"
+        },
+        {
+          "id": "geomagnetic-storm",
+          "text": "Geomagnetic storm",
+          "explanation": "Solar storm that could shut down power grids for months"
+        },
+        {
+          "id": "diamondoid-bacteria",
+          "text": "Diamondoid bacteria",
+          "explanation": "Yudkowsky's example of a nanotech killing, much criticized",
+          "resources": [
+            "agi-ruin-a-list-of-lethalities"
+          ]
+        },
+        {
+          "id": "grey-goo",
+          "text": "Grey goo",
+          "explanation": "Eric Drexler: self-copying tiny machines that eat the biosphere",
+          "resources": [
+            "engines-of-creation"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

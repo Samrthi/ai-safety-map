@@ -1,0 +1,386 @@
+{
+  "name": "Cognitive biases",
+  "also_known_as": [
+    "Thinking errors"
+  ],
+  "falls_under": [
+    "epistemics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "motivated-reasoning",
+          "text": "Motivated reasoning",
+          "explanation": "Reaching the conclusion one wishes for and finding arguments afterwards"
+        },
+        {
+          "id": "confirmation-bias",
+          "text": "Confirmation bias",
+          "explanation": "Looking for and trusting what supports one's view"
+        },
+        {
+          "id": "groupthink",
+          "text": "Groupthink",
+          "explanation": "A close group stops seeing its own errors"
+        },
+        {
+          "id": "sunk-cost-fallacy",
+          "text": "Sunk cost fallacy",
+          "explanation": "Going on with a bad plan because of what it has already cost"
+        },
+        {
+          "id": "motte-and-bailey",
+          "text": "Motte and bailey",
+          "explanation": "Defending a bold claim by retreating to a modest one when attacked"
+        },
+        {
+          "id": "typical-mind-fallacy",
+          "text": "Typical mind fallacy",
+          "explanation": "Assuming that other minds work like one's own"
+        },
+        {
+          "id": "conjunction-fallacy",
+          "text": "Conjunction fallacy",
+          "explanation": "Finding a detailed story more likely than a simpler one, a warning about scenarios"
+        },
+        {
+          "id": "normalcy-bias",
+          "text": "Normalcy bias",
+          "explanation": "Expecting that things will go on as always, even in a disaster"
+        },
+        {
+          "id": "status-quo-bias",
+          "text": "Status quo bias",
+          "explanation": "Preferring things as they are only because they are so"
+        },
+        {
+          "id": "scope-neglect",
+          "text": "Scope neglect",
+          "explanation": "Feeling the same about a thousand and a million victims"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "dual-process-theory",
+          "text": "Dual process theory",
+          "explanation": "Fast feeling and slow thinking as two systems"
+        },
+        {
+          "id": "dunning-kruger-effect",
+          "text": "Dunning-Kruger effect",
+          "explanation": "Beginners overrate themselves most"
+        },
+        {
+          "id": "illusion-of-explanatory-depth",
+          "text": "Illusion of explanatory depth",
+          "explanation": "People think they understand until they must explain"
+        },
+        {
+          "id": "illusory-truth-effect",
+          "text": "Illusory truth effect",
+          "explanation": "We believe a sentence more when heard often"
+        },
+        {
+          "id": "cached-thoughts",
+          "text": "Cached thoughts",
+          "explanation": "Beliefs taken on once and never re-examined"
+        },
+        {
+          "id": "trapped-prior",
+          "text": "Trapped prior",
+          "explanation": "Belief so strong new evidence reads as support"
+        },
+        {
+          "id": "straw-vulcan",
+          "text": "Straw Vulcan",
+          "explanation": "Rational person pictured as cold, like Mr. Spock"
+        },
+        {
+          "id": "alief",
+          "text": "Alief",
+          "explanation": "Gut feeling that acts like a belief against better knowledge"
+        },
+        {
+          "id": "bucket-error",
+          "text": "Bucket error",
+          "explanation": "Two questions stored as one in the mind"
+        },
+        {
+          "id": "bias-blind-spot",
+          "text": "Bias blind spot",
+          "explanation": "Seeing thinking errors in others, not in ourselves"
+        },
+        {
+          "id": "goodhart-s-imperius",
+          "text": "Goodhart's Imperius",
+          "explanation": "Duncan Sabien: small rewards train you away from your own goals",
+          "resources": [
+            "goodharts-imperius"
+          ]
+        },
+        {
+          "id": "belief-bias",
+          "text": "Belief bias",
+          "explanation": "Accepting an argument because you like its conclusion"
+        },
+        {
+          "id": "wishful-thinking",
+          "text": "Wishful thinking",
+          "explanation": "Believing something because it would be nice"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: judging chances",
+      "items": [
+        {
+          "id": "probability-neglect",
+          "text": "Probability neglect",
+          "explanation": "Disregarding probability, so small risks loom large"
+        },
+        {
+          "id": "availability-heuristic",
+          "text": "Availability heuristic",
+          "explanation": "Judging likelihood by how easily examples come to mind"
+        },
+        {
+          "id": "representativeness-heuristic",
+          "text": "Representativeness heuristic",
+          "explanation": "Judging likelihood by how typical it looks"
+        },
+        {
+          "id": "gambler-s-fallacy",
+          "text": "Gambler's fallacy",
+          "explanation": "Believing tails is due after many heads"
+        },
+        {
+          "id": "optimism-bias",
+          "text": "Optimism bias",
+          "explanation": "Expecting bad things to happen to others"
+        },
+        {
+          "id": "hindsight-bias",
+          "text": "Hindsight bias",
+          "explanation": "Believing afterwards you knew it all along"
+        },
+        {
+          "id": "illusion-of-control",
+          "text": "Illusion of control",
+          "explanation": "Overrating how much one can steer events"
+        },
+        {
+          "id": "absurdity-heuristic",
+          "text": "Absurdity heuristic",
+          "explanation": "Dismissing unusual situations as absurd"
+        },
+        {
+          "id": "affect-heuristic",
+          "text": "Affect heuristic",
+          "explanation": "Judging risk or value by the feeling it gives"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: judging people",
+      "items": [
+        {
+          "id": "fundamental-attribution-error",
+          "text": "Fundamental attribution error",
+          "explanation": "Blaming character for what the situation caused"
+        },
+        {
+          "id": "halo-effect",
+          "text": "Halo effect",
+          "explanation": "One good trait makes everything look good"
+        },
+        {
+          "id": "just-world-hypothesis",
+          "text": "Just-world hypothesis",
+          "explanation": "Belief that people get what they deserve"
+        },
+        {
+          "id": "information-cascade",
+          "text": "Information cascade",
+          "explanation": "People copy each other until a false opinion locks in"
+        },
+        {
+          "id": "bandwagon-effect",
+          "text": "Bandwagon effect",
+          "explanation": "Joining in because many others do"
+        },
+        {
+          "id": "diffusion-of-responsibility",
+          "text": "Diffusion of responsibility",
+          "explanation": "The more who could act, the less each feels responsible"
+        },
+        {
+          "id": "social-desirability-bias",
+          "text": "Social desirability bias",
+          "explanation": "Giving answers that look good in surveys"
+        },
+        {
+          "id": "moral-licensing",
+          "text": "Moral licensing",
+          "explanation": "A good deed frees you to do a bad one"
+        },
+        {
+          "id": "milgram-experiment",
+          "text": "Milgram experiment",
+          "explanation": "Ordinary people obeyed orders to hurt others"
+        },
+        {
+          "id": "identifiable-victim-effect",
+          "text": "Identifiable victim effect",
+          "explanation": "One person with a face moves us more than a number"
+        },
+        {
+          "id": "status-misgeneralization",
+          "text": "Status misgeneralization",
+          "explanation": "Chasing what once earned respect though it no longer does good"
+        },
+        {
+          "id": "curse-of-knowledge",
+          "text": "Curse of knowledge",
+          "explanation": "Experts forget what beginners do not know"
+        },
+        {
+          "id": "illusion-of-transparency",
+          "text": "Illusion of transparency",
+          "explanation": "Feeling that others understand you as meant"
+        },
+        {
+          "id": "affective-death-spiral",
+          "text": "Affective death spiral",
+          "explanation": "Praise for an idea feeds on itself"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: making choices",
+      "items": [
+        {
+          "id": "framing-effect",
+          "text": "Framing effect",
+          "explanation": "Same choice, different wording, different decision"
+        },
+        {
+          "id": "endowment-effect",
+          "text": "Endowment effect",
+          "explanation": "People want more for a thing they own than they'd pay"
+        },
+        {
+          "id": "loss-aversion",
+          "text": "Loss aversion",
+          "explanation": "A loss hurts more than an equal gain pleases"
+        },
+        {
+          "id": "omission-bias",
+          "text": "Omission bias",
+          "explanation": "Harm by doing judged worse than equal harm by not doing"
+        },
+        {
+          "id": "escalation-of-commitment",
+          "text": "Escalation of commitment",
+          "explanation": "Putting more into a failing project because of past input"
+        },
+        {
+          "id": "reversal-test",
+          "text": "Reversal test",
+          "explanation": "If a change looks bad, ask whether the opposite looks good, else status quo bias"
+        },
+        {
+          "id": "choice-architecture",
+          "text": "Choice architecture",
+          "explanation": "Order and form of options steer choices"
+        },
+        {
+          "id": "cognitive-dissonance",
+          "text": "Cognitive dissonance",
+          "explanation": "Unease when belief and action don't fit"
+        },
+        {
+          "id": "hyperbolic-discounting",
+          "text": "Hyperbolic discounting",
+          "explanation": "Wanting things now far more than a bit later"
+        },
+        {
+          "id": "akrasia",
+          "text": "Akrasia",
+          "explanation": "Acting against your own better judgment"
+        },
+        {
+          "id": "ugh-field",
+          "text": "Ugh field",
+          "explanation": "Topic avoided because it feels bad"
+        },
+        {
+          "id": "wanting-and-liking",
+          "text": "Wanting and liking",
+          "explanation": "The brain can want what it no longer enjoys"
+        },
+        {
+          "id": "negativity-bias",
+          "text": "Negativity bias",
+          "explanation": "Bad news weighs more than equally good news"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: bad arguments",
+      "items": [
+        {
+          "id": "isolated-demand-for-rigor",
+          "text": "Isolated demand for rigor",
+          "explanation": "Scott Alexander: strict proof only from views one dislikes",
+          "resources": [
+            "beware-isolated-demands-for-rigor"
+          ]
+        },
+        {
+          "id": "generalizing-from-fictional-evidence",
+          "text": "Generalizing from fictional evidence",
+          "explanation": "Eliezer Yudkowsky: films as proof of how AI behaves",
+          "resources": [
+            "the-logical-fallacy-of-generalization-from-fictional"
+          ]
+        },
+        {
+          "id": "noncentral-fallacy",
+          "text": "Noncentral fallacy",
+          "explanation": "Worst argument in the world: condemning by a word that fits only at the edge"
+        },
+        {
+          "id": "bulverism",
+          "text": "Bulverism",
+          "explanation": "Explaining why someone is wrong without showing they are"
+        },
+        {
+          "id": "homunculus-fallacy",
+          "text": "Homunculus fallacy",
+          "explanation": "Explaining a mind by a smaller mind inside"
+        },
+        {
+          "id": "mind-projection-fallacy",
+          "text": "Mind projection fallacy",
+          "explanation": "Mistaking a feature of your thinking for one of the world"
+        },
+        {
+          "id": "mcnamara-fallacy",
+          "text": "McNamara fallacy",
+          "explanation": "Judging only by what can be counted"
+        },
+        {
+          "id": "narrative-fallacy",
+          "text": "Narrative fallacy",
+          "explanation": "Joining facts into a story and believing you understand"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

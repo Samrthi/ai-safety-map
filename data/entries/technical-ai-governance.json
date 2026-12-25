@@ -1,0 +1,123 @@
+{
+  "name": "Technical AI governance",
+  "also_known_as": [
+    "TAIG"
+  ],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "identify-inform-enhance",
+          "text": "Identify, inform, enhance",
+          "explanation": "The three ways in which technical work can help rules: find gaps, give facts and make enforcement possible"
+        },
+        {
+          "id": "capacities-and-targets",
+          "text": "Capacities and targets",
+          "explanation": "Way of sorting the field: what one must be able to do, for data, computing power, models and use",
+          "resources": [
+            "open-problems-in-technical-ai-governance"
+          ]
+        },
+        {
+          "id": "verifiable-audits",
+          "text": "Verifiable audits",
+          "explanation": "Audits whose result others can check without seeing the model"
+        },
+        {
+          "id": "verifying-claims-about-a-model",
+          "text": "Verifying claims about a model",
+          "explanation": "Proving that a model has the abilities or limits that are claimed"
+        },
+        {
+          "id": "ai-supply-chain-mapping",
+          "text": "AI supply chain mapping",
+          "explanation": "Knowing who builds, sells and uses which part"
+        }
+      ]
+    },
+    {
+      "list": "Open problems",
+      "items": [
+        {
+          "id": "finding-harmful-data-in-training-sets",
+          "text": "Finding harmful data in training sets",
+          "explanation": "Better filters for texts that lead to bad behavior"
+        },
+        {
+          "id": "proving-which-data-a-model-was-trained-on",
+          "text": "Proving which data a model was trained on",
+          "explanation": "How a company can prove that it trained on the data it names"
+        },
+        {
+          "id": "proving-that-safeguards-are-switched-on",
+          "text": "Proving that safeguards are switched on",
+          "explanation": "How an office could check that promised filters are really used"
+        },
+        {
+          "id": "tracking-versions-of-a-system",
+          "text": "Tracking versions of a system",
+          "explanation": "Models, filters and tools change all the time; a register must keep up"
+        },
+        {
+          "id": "finding-out-which-agent-caused-a-harm",
+          "text": "Finding out which agent caused a harm",
+          "explanation": "Finding the responsible system when many agents work together"
+        },
+        {
+          "id": "access-to-user-logs-without-breaking-privacy",
+          "text": "Access to user logs without breaking privacy",
+          "explanation": "Researchers need records of real use, users need privacy"
+        },
+        {
+          "id": "turning-goals-like-safe-into-something-measurable",
+          "text": "Turning goals like \"safe\" into something measurable",
+          "explanation": "\"Safe\" must become something that can be measured"
+        },
+        {
+          "id": "how-much-testing-is-enough",
+          "text": "How much testing is enough",
+          "explanation": "Nobody can say whether a test has found most of the problems"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "open-problems-in-technical-ai-governance-reuel-et-al-2024",
+          "text": "Open Problems in Technical AI Governance (Reuel et al., 2024)",
+          "explanation": "2024 overview of technical work that policy needs",
+          "resources": [
+            "open-problems-in-technical-ai-governance"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "merkle-tree",
+          "text": "Merkle tree",
+          "explanation": "Chain of checksums that shows whether data were changed"
+        },
+        {
+          "id": "commitment-scheme",
+          "text": "Commitment scheme",
+          "explanation": "Cryptographic sealed envelope: fix a value now, reveal later"
+        },
+        {
+          "id": "secure-multi-party-computation",
+          "text": "Secure multi-party computation",
+          "explanation": "Compute together without showing each other your data"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

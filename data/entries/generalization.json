@@ -1,0 +1,213 @@
+{
+  "name": "Generalization",
+  "also_known_as": [],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "When the data changes",
+      "items": [
+        {
+          "id": "independent-and-identically-distributed-i-i-d",
+          "text": "Independent and identically distributed (i.i.d.)",
+          "explanation": "Assumption that examples are independent and come from the same source"
+        },
+        {
+          "id": "out-of-distribution-ood",
+          "text": "Out-of-distribution (OOD)",
+          "explanation": "Inputs that differ from the training data, where models often fail or behave in unexpected ways"
+        },
+        {
+          "id": "out-of-distribution-detection-ood-detection",
+          "text": "Out-of-distribution detection (OOD detection)",
+          "explanation": "Noticing that an input is unlike anything seen in training"
+        },
+        {
+          "id": "distribution-shift-distributional-shift",
+          "text": "Distribution shift (Distributional shift)",
+          "explanation": "The data a model meets in use differs from the data it was trained on"
+        },
+        {
+          "id": "auto-induced-distributional-shift",
+          "text": "Auto-induced distributional shift",
+          "explanation": "A system changes the world or its users so that its own task gets easier"
+        },
+        {
+          "id": "spurious-correlations",
+          "text": "Spurious correlations",
+          "explanation": "The model relies on a pattern that happens to go along with the answer, like snow for wolves"
+        },
+        {
+          "id": "clever-hans-effect",
+          "text": "Clever Hans effect",
+          "explanation": "Model gets right answers from an unintended cue, like the horse that seemed to count"
+        },
+        {
+          "id": "underspecification",
+          "text": "Underspecification",
+          "explanation": "Many models fit the training data equally well but behave differently in use"
+        },
+        {
+          "id": "concept-drift-model-drift",
+          "text": "Concept drift (model drift)",
+          "explanation": "The world changes, and a model trained on old data gets worse"
+        },
+        {
+          "id": "edge-cases-corner-cases",
+          "text": "Edge cases (corner cases)",
+          "explanation": "Rare or extreme situation in which systems often fail"
+        }
+      ]
+    },
+    {
+      "list": "How a solution forms during training",
+      "items": [
+        {
+          "id": "learning-dynamics",
+          "text": "Learning dynamics",
+          "explanation": "How a model's behavior and internals change over the course of training"
+        },
+        {
+          "id": "inductive-bias",
+          "text": "Inductive bias",
+          "explanation": "Everything that makes a learner prefer some solutions over others that fit the data equally well"
+        },
+        {
+          "id": "simplicity-bias",
+          "text": "Simplicity bias",
+          "explanation": "The tendency of training to find simple solutions first"
+        },
+        {
+          "id": "path-dependence",
+          "text": "Path dependence",
+          "explanation": "Whether the result depends on random details of the training run"
+        },
+        {
+          "id": "loss-landscape",
+          "text": "Loss landscape",
+          "explanation": "The surface of loss over all parameter settings; its shape says which solutions training finds"
+        },
+        {
+          "id": "algorithmic-range",
+          "text": "Algorithmic range",
+          "explanation": "How many different algorithms a training process could find"
+        },
+        {
+          "id": "singular-learning-theory-slt",
+          "text": "Singular learning theory (SLT)",
+          "explanation": "Sumio Watanabe's mathematics of models with many equivalent settings, used to study training"
+        },
+        {
+          "id": "grokking",
+          "text": "Grokking",
+          "explanation": "A network suddenly generalizes long after it has memorized its training data"
+        },
+        {
+          "id": "deep-double-descent",
+          "text": "Deep double descent",
+          "explanation": "Error falls, rises and falls again as models or training time grow, against the classic picture of overfitting"
+        },
+        {
+          "id": "neural-tangent-kernel-ntk",
+          "text": "Neural tangent kernel (NTK)",
+          "explanation": "Theory of very wide networks that makes training easy to analyze"
+        },
+        {
+          "id": "implicit-regularization",
+          "text": "Implicit regularization",
+          "explanation": "Training prefers certain simple solutions although nobody told it to"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "networks-memorizing-random-labels-zhang-et-al-2016",
+          "text": "Networks memorizing random labels (Zhang et al., 2016)",
+          "explanation": "Networks can learn pure noise by heart, which old theory can't explain",
+          "resources": [
+            "understanding-deep-learning-requires-rethinking"
+          ]
+        },
+        {
+          "id": "length-generalization",
+          "text": "Length generalization",
+          "explanation": "Whether a model still works on texts longer than those it was trained on"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "new-riddle-of-induction",
+          "text": "New riddle of induction",
+          "explanation": "Nelson Goodman: past data always fit many rules",
+          "resources": [
+            "fact-fiction-and-forecast"
+          ]
+        },
+        {
+          "id": "bias-variance-tradeoff",
+          "text": "Bias-variance tradeoff",
+          "explanation": "Too simple misses patterns, too flexible learns noise"
+        },
+        {
+          "id": "flat-vs-sharp-minima",
+          "text": "Flat vs sharp minima",
+          "explanation": "Solutions that survive small changes generalize better"
+        },
+        {
+          "id": "spectral-bias",
+          "text": "Spectral bias",
+          "explanation": "Networks learn smooth, simple patterns before fine ones"
+        },
+        {
+          "id": "covariate-shift",
+          "text": "Covariate shift",
+          "explanation": "Inputs change after training, the rule behind them stays"
+        },
+        {
+          "id": "label-shift",
+          "text": "Label shift",
+          "explanation": "Mix of right answers changes, look of each case stays"
+        },
+        {
+          "id": "long-tail-memorization",
+          "text": "Long-tail memorization",
+          "explanation": "A good model must memorize rare examples"
+        },
+        {
+          "id": "benign-overfitting",
+          "text": "Benign overfitting",
+          "explanation": "Memorizing noisy data and still doing well on new data"
+        },
+        {
+          "id": "soft-inductive-biases",
+          "text": "Soft inductive biases",
+          "explanation": "Networks prefer simple answers without being forced"
+        },
+        {
+          "id": "diversify-and-disambiguate",
+          "text": "Diversify and disambiguate",
+          "explanation": "Train models that disagree on unclear cases, ask a person"
+        },
+        {
+          "id": "free-energy-in-learning-theory",
+          "text": "Free energy in learning theory",
+          "explanation": "Room around a good solution, more means better generalization"
+        },
+        {
+          "id": "local-learning-coefficient",
+          "text": "Local learning coefficient",
+          "explanation": "Singular learning theory number for solution complexity"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models"
+  ]
+}

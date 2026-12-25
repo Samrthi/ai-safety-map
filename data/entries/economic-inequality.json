@@ -1,0 +1,173 @@
+{
+  "name": "Economic inequality",
+  "also_known_as": [],
+  "falls_under": [
+    "economic-disruption"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "gini-coefficient",
+          "text": "Gini coefficient",
+          "explanation": "Number between 0 and 1 for how unequal incomes are"
+        },
+        {
+          "id": "relative-deprivation",
+          "text": "Relative deprivation",
+          "explanation": "Feeling worse off because of comparing oneself with others who have more"
+        },
+        {
+          "id": "labor-share",
+          "text": "Labor share",
+          "explanation": "The part of income that goes to workers instead of owners"
+        },
+        {
+          "id": "ghost-work",
+          "text": "Ghost work",
+          "explanation": "Hidden, badly paid work of people who label data and check content"
+        },
+        {
+          "id": "compute-divide-compute-north-compute-south-compute-deserts",
+          "text": "Compute divide (Compute North, Compute South, compute deserts)",
+          "explanation": "The gap between those who can afford large amounts of compute and everyone else, such as universities and poorer countries"
+        },
+        {
+          "id": "superstar-firms-winner-take-all-markets",
+          "text": "Superstar firms (winner-take-all markets)",
+          "explanation": "A few firms take almost the whole market"
+        },
+        {
+          "id": "development-ladder",
+          "text": "Development ladder",
+          "explanation": "Worry that AI takes the simple service jobs with which poor countries once began to grow"
+        },
+        {
+          "id": "digital-divide",
+          "text": "Digital divide",
+          "explanation": "Unequal access to technology"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "unequal-distribution-of-gains-from-growth",
+          "text": "Unequal distribution of gains from growth",
+          "explanation": "Gains from growth may go mostly to owners of capital rather than to workers"
+        },
+        {
+          "id": "social-mobility",
+          "text": "Social mobility",
+          "explanation": "Chance for a person to move to a higher income group than their parents"
+        },
+        {
+          "id": "disputed-causes-of-inequality",
+          "text": "Disputed causes of inequality",
+          "explanation": "Competing explanations such as technology, trade, taxes and weaker unions"
+        },
+        {
+          "id": "social-effects-of-inequality-crime-health",
+          "text": "Social effects of inequality (crime, health)",
+          "explanation": "Unequal societies tend to have more crime and worse health"
+        },
+        {
+          "id": "ai-divide-between-countries",
+          "text": "AI divide (between countries)",
+          "explanation": "Gap between countries with and without computing power, data and talent for AI"
+        },
+        {
+          "id": "kenyan-content-moderators-2022",
+          "text": "Kenyan content moderators (2022)",
+          "explanation": "Workers paid under two dollars an hour in 2022 to read violent text for OpenAI's filter"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-owning-capital-protects-people-after-agi",
+          "text": "Whether owning capital protects people after AGI",
+          "explanation": "Jan Kulveit: owning shares does not protect a person's place in a world run by AI"
+        },
+        {
+          "id": "whether-ai-widens-the-gap-between-rich-and-poor-countries",
+          "text": "Whether AI widens the gap between rich and poor countries",
+          "explanation": "Fear that rich countries gain and poor countries lose their export jobs"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "intelligence-divide",
+          "text": "Intelligence divide",
+          "explanation": "People with and without AI"
+        },
+        {
+          "id": "k-shaped-economy",
+          "text": "K-shaped economy",
+          "explanation": "The rich gain while the rest lose, like the arms of a K"
+        },
+        {
+          "id": "status-goods",
+          "text": "Status goods",
+          "explanation": "Positional goods, wanted because others don't have them"
+        },
+        {
+          "id": "productivity-pay-gap",
+          "text": "Productivity-pay gap",
+          "explanation": "Output per hour grows faster than pay"
+        },
+        {
+          "id": "monopsony",
+          "text": "Monopsony",
+          "explanation": "One big buyer, e.g. a single employer, pushes wages down"
+        },
+        {
+          "id": "relational-goods",
+          "text": "Relational goods",
+          "explanation": "Value lies in the human who provides them"
+        },
+        {
+          "id": "r-g",
+          "text": "r > g",
+          "explanation": "Thomas Piketty: wealth grows faster than income",
+          "resources": [
+            "capital-in-the-twenty-first-century"
+          ]
+        },
+        {
+          "id": "rentier-society",
+          "text": "Rentier society",
+          "explanation": "People live from owning things, not from work"
+        },
+        {
+          "id": "lorenz-curve",
+          "text": "Lorenz curve",
+          "explanation": "Graph of income shares behind the Gini coefficient"
+        },
+        {
+          "id": "extractivism",
+          "text": "Extractivism",
+          "explanation": "AI seen as an industry that takes minerals, data and work from others"
+        },
+        {
+          "id": "dependency-theory",
+          "text": "Dependency theory",
+          "explanation": "Poor countries stay tied to rich ones"
+        },
+        {
+          "id": "permanent-underclass",
+          "text": "Permanent underclass",
+          "explanation": "Fear of being left without money or status after AGI"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

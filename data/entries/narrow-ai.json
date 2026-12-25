@@ -1,0 +1,82 @@
+{
+  "name": "Narrow AI",
+  "also_known_as": [
+    "Artificial narrow intelligence",
+    "ANI",
+    "Weak AI"
+  ],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "digital-assistants-siri-alexa-ibm-watson",
+          "text": "Digital assistants (Siri, Alexa, IBM Watson)",
+          "explanation": "Helpers that answer questions or follow simple voice commands"
+        },
+        {
+          "id": "autonomous-vehicles",
+          "text": "Autonomous vehicles",
+          "explanation": "Cars that drive themselves, the best-studied case of trusting machines with lives"
+        }
+      ]
+    },
+    {
+      "list": "Game-playing AI",
+      "items": [
+        {
+          "id": "deep-blue-chess-1997",
+          "text": "Deep Blue (chess, 1997)",
+          "explanation": "IBM's chess computer beat the world champion in 1997"
+        },
+        {
+          "id": "watson-jeopardy-2011",
+          "text": "Watson (Jeopardy!, 2011)",
+          "explanation": "Computer that won the quiz show Jeopardy! in 2011 and later disappointed in medicine"
+        },
+        {
+          "id": "atari-game-playing-2013",
+          "text": "Atari game playing (2013)",
+          "explanation": "DeepMind's program learned old video games from pixels alone; it made deep reinforcement learning known"
+        },
+        {
+          "id": "alphago-go-2016-move-37",
+          "text": "AlphaGo (Go, 2016, Move 37)",
+          "explanation": "Beat the world-class player Lee Sedol in March 2016; famous for the strange and brilliant move 37"
+        },
+        {
+          "id": "openai-five-dota-2-and-alphastar-starcraft-ii",
+          "text": "OpenAI Five (DOTA 2) and AlphaStar (StarCraft II)",
+          "explanation": "OpenAI Five beat Dota 2 world champions in 2019; AlphaStar reached top level in StarCraft II"
+        },
+        {
+          "id": "muzero-atari-go-chess-shogi",
+          "text": "MuZero (Atari, Go, chess, shogi)",
+          "explanation": "DeepMind system that mastered Go, chess and Atari games without being told the rules"
+        },
+        {
+          "id": "cicero-diplomacy",
+          "text": "Cicero (Diplomacy)",
+          "explanation": "Meta's 2022 AI for the game Diplomacy that deceived other players although it was meant to be honest"
+        },
+        {
+          "id": "sima-2-game-playing-assistants",
+          "text": "SIMA-2 game-playing assistants",
+          "explanation": "Google DeepMind's agent for many 3D games"
+        },
+        {
+          "id": "alphazero-2017",
+          "text": "AlphaZero (2017)",
+          "explanation": "DeepMind program that learned chess, shogi and Go only by playing against itself"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi"
+  ]
+}

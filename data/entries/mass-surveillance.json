@@ -1,0 +1,257 @@
+{
+  "name": "Mass surveillance",
+  "also_known_as": [
+    "AI surveillance"
+  ],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "facial-recognition-remote-biometric-identification",
+          "text": "Facial recognition (remote biometric identification)",
+          "explanation": "Identifying people by their face, a focus of early AI policy fights"
+        },
+        {
+          "id": "predictive-policing",
+          "text": "Predictive policing",
+          "explanation": "Forecasting crime from old data, criticized for repeating bias"
+        },
+        {
+          "id": "social-credit-system",
+          "text": "Social credit system",
+          "explanation": "Chinese rating of firms and people, often described as stricter than it is"
+        },
+        {
+          "id": "digital-authoritarianism",
+          "text": "Digital authoritarianism",
+          "explanation": "Use of digital technology to control people and export of these tools"
+        },
+        {
+          "id": "panopticon-chilling-effect",
+          "text": "Panopticon (chilling effect)",
+          "explanation": "People who may be watched at any time stop speaking and acting freely"
+        },
+        {
+          "id": "surveillance-capitalism",
+          "text": "Surveillance capitalism",
+          "explanation": "Shoshana Zuboff's name for business that lives from data about people's behavior"
+        },
+        {
+          "id": "transnational-repression",
+          "text": "Transnational repression",
+          "explanation": "States threaten their critics abroad; AI makes this cheaper"
+        },
+        {
+          "id": "deanonymization-truesight",
+          "text": "Deanonymization (truesight)",
+          "explanation": "Ability of a model to guess from a few lines who wrote them and what kind of person that is"
+        },
+        {
+          "id": "doxing",
+          "text": "Doxing",
+          "explanation": "Publishing somebody's private data to harm them; AI makes the collecting easy"
+        },
+        {
+          "id": "employee-monitoring",
+          "text": "Employee monitoring",
+          "explanation": "Software that watches people at work"
+        },
+        {
+          "id": "data-broker-loophole",
+          "text": "Data broker loophole",
+          "explanation": "Offices buy people's data from traders and so need no judge"
+        },
+        {
+          "id": "end-to-end-encryption",
+          "text": "End-to-end encryption",
+          "explanation": "Only sender and receiver can read a message, not even the company in between"
+        },
+        {
+          "id": "section-702-fisa",
+          "text": "Section 702 (FISA)",
+          "explanation": "American law that lets spies collect messages of foreigners without a judge; it also catches Americans"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "clearview-ai",
+          "text": "Clearview AI",
+          "explanation": "Company that collected billions of faces from the internet and sells the search to police"
+        },
+        {
+          "id": "pegasus-phone-spyware",
+          "text": "Pegasus (phone spyware)",
+          "explanation": "Spy program for phones that governments used against journalists"
+        },
+        {
+          "id": "xinjiang-police-files-2022",
+          "text": "Xinjiang Police Files (2022)",
+          "explanation": "Leaked papers of 2022 on the mass surveillance and camps in China's Xinjiang region"
+        },
+        {
+          "id": "city-bans-on-facial-recognition-san-francisco-2019",
+          "text": "City bans on facial recognition (San Francisco, 2019)",
+          "explanation": "San Francisco was the first, in 2019, to forbid it to its police"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "profiles-of-people-built-by-agents",
+          "text": "Profiles of people built by agents",
+          "explanation": "Agents can collect a file on any person from public sources, sometimes even find hidden accounts"
+        },
+        {
+          "id": "ai-as-a-way-around-search-limits",
+          "text": "AI as a way around search limits",
+          "explanation": "An AI that reads a whole database makes the rule against searching for one person useless"
+        },
+        {
+          "id": "face-verification-vs-face-identification",
+          "text": "Face verification vs face identification",
+          "explanation": "Is this the person they claim to be, and who of millions is this?"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-the-police-should-use-facial-recognition",
+          "text": "Whether the police should use facial recognition",
+          "explanation": "No: more errors for dark skin and no privacy in public; yes, with rules: it finds missing people and suspects faster"
+        },
+        {
+          "id": "whether-ai-makes-dictatorships-last-longer",
+          "text": "Whether AI makes dictatorships last longer",
+          "explanation": "Yes: a few can watch and steer millions; less than feared: such systems hit too many innocent people or miss real opponents"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "minority-report",
+          "text": "Minority Report",
+          "explanation": "Film on arrests for crimes not yet done"
+        },
+        {
+          "id": "opt-in-surveillance",
+          "text": "Opt-in surveillance",
+          "explanation": "People choose it, e.g. glasses that record everything"
+        },
+        {
+          "id": "neurosurveillance",
+          "text": "Neurosurveillance",
+          "explanation": "Watching people's brain data"
+        },
+        {
+          "id": "autocrat-s-calibration-dilemma",
+          "text": "Autocrat's calibration dilemma",
+          "explanation": "Alarms hit innocent people or miss real opponents"
+        },
+        {
+          "id": "nothing-to-hide-argument",
+          "text": "Nothing to hide argument",
+          "explanation": "Claim that honest people need not fear surveillance"
+        },
+        {
+          "id": "pattern-of-life-analysis",
+          "text": "Pattern-of-life analysis",
+          "explanation": "Learning habits from many small traces"
+        },
+        {
+          "id": "client-side-scanning",
+          "text": "Client-side scanning",
+          "explanation": "The phone checks messages before they are encrypted"
+        },
+        {
+          "id": "gait-analysis",
+          "text": "Gait analysis",
+          "explanation": "Knowing a person by the way of walking"
+        },
+        {
+          "id": "lantern-laws",
+          "text": "Lantern laws",
+          "explanation": "Old New York rule that enslaved people carry a light at night"
+        },
+        {
+          "id": "dataveillance",
+          "text": "Dataveillance",
+          "explanation": "Watching people through the data they leave behind"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: programs and tools",
+      "items": [
+        {
+          "id": "snowden-revelations-2013",
+          "text": "Snowden revelations (2013)",
+          "explanation": "Leaks that showed how much data the NSA collects"
+        },
+        {
+          "id": "ijop",
+          "text": "IJOP",
+          "explanation": "Chinese police system that marks people as suspicious"
+        },
+        {
+          "id": "xkeyscore",
+          "text": "XKeyscore",
+          "explanation": "The NSA's search machine for internet traffic"
+        },
+        {
+          "id": "echelon",
+          "text": "Echelon",
+          "explanation": "Older secret spy network, example of automated mass surveillance"
+        },
+        {
+          "id": "total-information-awareness",
+          "text": "Total Information Awareness",
+          "explanation": "US plan of 2003, stopped by Congress"
+        },
+        {
+          "id": "fusion-center",
+          "text": "Fusion center",
+          "explanation": "US office that joins data of police and secret services"
+        },
+        {
+          "id": "pimeyes",
+          "text": "PimEyes",
+          "explanation": "Finds pictures of any person from one photo"
+        },
+        {
+          "id": "automatic-number-plate-recognition-anpr",
+          "text": "Automatic number-plate recognition (ANPR)",
+          "explanation": "License plate readers"
+        },
+        {
+          "id": "imsi-catcher",
+          "text": "IMSI-catcher",
+          "explanation": "Stingray, pretends to be a phone mast"
+        },
+        {
+          "id": "stalkerware",
+          "text": "Stalkerware",
+          "explanation": "Spy program secretly put on a partner's phone"
+        },
+        {
+          "id": "shotspotter",
+          "text": "ShotSpotter",
+          "explanation": "Microphones that report gunshots to the police, disputed"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Moral uncertainty",
+  "also_known_as": [
+    "Normative uncertainty"
+  ],
+  "falls_under": [
+    "ethics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "moral-parliament",
+          "text": "Moral parliament",
+          "explanation": "Idea of letting theories bargain like parties in a parliament"
+        },
+        {
+          "id": "my-favorite-theory",
+          "text": "My favorite theory",
+          "explanation": "Way to act under moral doubt: follow the theory one finds most likely"
+        },
+        {
+          "id": "maximizing-expected-choice-worthiness",
+          "text": "Maximizing expected choice-worthiness",
+          "explanation": "Way to act under moral doubt: weigh each theory by how likely it is"
+        },
+        {
+          "id": "credence-in-moral-theories",
+          "text": "Credence in moral theories",
+          "explanation": "How strongly one believes that each moral theory is true, as a probability"
+        },
+        {
+          "id": "moral-trade",
+          "text": "Moral trade",
+          "explanation": "Deals between people with different values in which both sides get more of what they care about"
+        },
+        {
+          "id": "reflective-equilibrium",
+          "text": "Reflective equilibrium",
+          "explanation": "Adjusting principles and judgments to each other until they fit"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "moral-uncertainty-vs-moral-relativism",
+          "text": "Moral uncertainty vs moral relativism",
+          "explanation": "Not knowing which moral view is right, versus thinking that no view is right for everybody"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-to-leave-moral-questions-to-ai",
+          "text": "Whether to leave moral questions to AI",
+          "explanation": "May a machine work out what is right, and would we accept the answer?"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "altruistic-wager",
+          "text": "Altruistic wager",
+          "explanation": "Act as if something were true because so much is at stake"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

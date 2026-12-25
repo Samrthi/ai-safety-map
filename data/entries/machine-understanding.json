@@ -1,0 +1,251 @@
+{
+  "name": "Machine understanding",
+  "also_known_as": [],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "stochastic-parrots",
+          "text": "Stochastic parrots",
+          "explanation": "The view that language models only stitch together likely word sequences without understanding"
+        },
+        {
+          "id": "chinese-room-argument",
+          "text": "Chinese room argument",
+          "explanation": "John Searle's 1980 argument that following rules for symbols is not understanding"
+        },
+        {
+          "id": "world-model",
+          "text": "World model",
+          "explanation": "An internal model of how the environment works that lets a system predict the results of actions"
+        },
+        {
+          "id": "symbol-grounding-problem",
+          "text": "Symbol grounding problem",
+          "explanation": "How words can get meaning for a machine without contact with the world"
+        },
+        {
+          "id": "common-sense-reasoning",
+          "text": "Common sense reasoning",
+          "explanation": "Everyday facts that people take for granted and that machines lacked for a long time"
+        },
+        {
+          "id": "embodied-cognition",
+          "text": "Embodied cognition",
+          "explanation": "View that thinking needs a body in the world"
+        },
+        {
+          "id": "intentional-stance-dennett",
+          "text": "Intentional stance (Dennett)",
+          "explanation": "Daniel Dennett's idea of predicting a system as if it had beliefs and wishes",
+          "resources": [
+            "the-intentional-stance"
+          ]
+        },
+        {
+          "id": "folk-psychology",
+          "text": "Folk psychology",
+          "explanation": "Everyday talk of beliefs and wishes, also used for AI"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "othello-gpt-board-representation",
+          "text": "Othello-GPT (board representation)",
+          "explanation": "Small model that built an inner picture of the game board, evidence for world models"
+        },
+        {
+          "id": "space-and-time-representations-in-llama-2",
+          "text": "Space and time representations in Llama-2",
+          "explanation": "Study that finds a map of the world and a timeline inside the model",
+          "resources": [
+            "language-models-represent-space-and-time"
+          ]
+        },
+        {
+          "id": "chess-board-inside-a-language-model",
+          "text": "Chess board inside a language model",
+          "explanation": "A model trained only on written games keeps a picture of the board and of the players' strength"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "memorization-vs-compression",
+          "text": "Memorization vs compression",
+          "explanation": "Does a model store examples, or has it found the rules behind them?"
+        },
+        {
+          "id": "broad-vs-local-generalization-chollet",
+          "text": "Broad vs local generalization (Chollet)",
+          "explanation": "Local: new cases of a known kind; broad: new tasks that nobody prepared the system for",
+          "mentions": [
+            "generalization"
+          ],
+          "resources": [
+            "on-the-measure-of-intelligence"
+          ]
+        },
+        {
+          "id": "implicit-vs-explicit-world-models-h-jepa",
+          "text": "Implicit vs explicit world models (H-JEPA)",
+          "explanation": "Language models may form a picture of the world by themselves; designs such as LeCun's H-JEPA build one on purpose"
+        },
+        {
+          "id": "color-circle-in-word-embeddings",
+          "text": "Color circle in word embeddings",
+          "explanation": "Models that only read text arrange color words in a circle, much as people see them"
+        },
+        {
+          "id": "factual-association-as-look-up-table-meng-et-al-2022",
+          "text": "Factual association as look-up table (Meng et al., 2022)",
+          "explanation": "The ROME paper of 2022 on where a model keeps facts",
+          "resources": [
+            "locating-and-editing-factual-associations-in-gpt"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "AI capabilities skepticism",
+      "items": [
+        {
+          "id": "next-token-prediction-argument",
+          "text": "Next-token prediction argument",
+          "explanation": "Critics say a model that only predicts the next token cannot really understand"
+        },
+        {
+          "id": "pattern-matching-from-training-data",
+          "text": "Pattern matching from training data",
+          "explanation": "Critics say models only match patterns from their training data"
+        },
+        {
+          "id": "unreliability-of-current-ai",
+          "text": "Unreliability of current AI",
+          "explanation": "Critics say today's AI makes too many mistakes to be trusted with important work"
+        },
+        {
+          "id": "benchmark-scores-vs-real-world-ability",
+          "text": "Benchmark scores vs real-world ability",
+          "explanation": "One good result does not show that a model is good at the whole field"
+        },
+        {
+          "id": "llms-as-a-dead-end",
+          "text": "LLMs as a dead end",
+          "explanation": "Richard Sutton said in 2025 that a mind needs goals and must learn from its own experience, not from texts"
+        },
+        {
+          "id": "ai-effect-moving-goalposts",
+          "text": "AI effect (moving goalposts)",
+          "explanation": "Whatever machines can do is no longer called intelligence"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-language-models-really-understand",
+          "text": "Whether language models really understand",
+          "explanation": "In some sense yes: predicting text well needs a model of what it is about; no: words without contact with the world have no meaning"
+        },
+        {
+          "id": "whether-ai-can-have-truly-new-ideas",
+          "text": "Whether AI can have truly new ideas",
+          "explanation": "Can a model find a question or concept that nobody had before? Proofs of open problems speak for it, but people still choose the questions"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "competence-without-comprehension",
+          "text": "Competence without comprehension",
+          "explanation": "Daniel Dennett: doing well without understanding",
+          "resources": [
+            "from-bacteria-to-bach-and-back"
+          ]
+        },
+        {
+          "id": "enactivism",
+          "text": "Enactivism",
+          "explanation": "Thinking needs a living body in its surroundings"
+        },
+        {
+          "id": "jepa",
+          "text": "JEPA",
+          "explanation": "Yann LeCun: predicts in an abstract space, alternative to language models",
+          "resources": [
+            "a-path-towards-autonomous-machine-intelligence"
+          ]
+        },
+        {
+          "id": "potemkin-understanding",
+          "text": "Potemkin understanding",
+          "explanation": "A model explains an idea correctly but can't use it"
+        },
+        {
+          "id": "poverty-of-the-stimulus",
+          "text": "Poverty of the stimulus",
+          "explanation": "Noam Chomsky: children hear too little to learn grammar unaided",
+          "resources": [
+            "rules-and-representations"
+          ]
+        },
+        {
+          "id": "blockhead",
+          "text": "Blockhead",
+          "explanation": "Ned Block: a machine with every answer in a table, is it intelligent?",
+          "resources": [
+            "psychologism-and-behaviorism"
+          ]
+        },
+        {
+          "id": "pareidolia",
+          "text": "Pareidolia",
+          "explanation": "Seeing a face in a cloud, or a mind in a chatbot"
+        },
+        {
+          "id": "real-patterns",
+          "text": "Real patterns",
+          "explanation": "Daniel Dennett: a pattern is real if it shortens the description",
+          "resources": [
+            "real-patterns"
+          ]
+        },
+        {
+          "id": "universal-grammar",
+          "text": "Universal grammar",
+          "explanation": "Noam Chomsky: language is partly inborn",
+          "resources": [
+            "aspects-of-the-theory-of-syntax"
+          ]
+        },
+        {
+          "id": "language-of-thought",
+          "text": "Language of thought",
+          "explanation": "The mind thinks in an inner language of symbols"
+        },
+        {
+          "id": "lucas-penrose-argument",
+          "text": "Lucas-Penrose argument",
+          "explanation": "Claim that Gödel shows people beat machines"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi"
+  ]
+}

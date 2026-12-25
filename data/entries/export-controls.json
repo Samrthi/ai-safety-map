@@ -1,0 +1,198 @@
+{
+  "name": "Export controls",
+  "also_known_as": [],
+  "falls_under": [
+    "compute-governance"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "foreign-direct-product-rule-fdpr",
+          "text": "Foreign direct product rule (FDPR)",
+          "explanation": "American rule that also covers goods made abroad with American technology"
+        },
+        {
+          "id": "bureau-of-industry-and-security-bis",
+          "text": "Bureau of Industry and Security (BIS)",
+          "explanation": "The US office that writes and enforces export controls"
+        },
+        {
+          "id": "presumption-of-denial",
+          "text": "Presumption of denial",
+          "explanation": "Rule that a request for an export license is refused unless there is a special reason"
+        },
+        {
+          "id": "transshipment",
+          "text": "Transshipment",
+          "explanation": "Forbidden goods reach the buyer through a third country"
+        },
+        {
+          "id": "affiliates-rule-50-percent-rule",
+          "text": "Affiliates rule (50 percent rule)",
+          "explanation": "American rule that puts firms under export limits when listed firms own half of them; paused until January 2027"
+        },
+        {
+          "id": "total-processing-performance-tpp-and-performance-density",
+          "text": "Total processing performance (TPP) and performance density",
+          "explanation": "The two numbers with which American rules decide which chips may not go to China"
+        },
+        {
+          "id": "wassenaar-arrangement-dual-use-goods",
+          "text": "Wassenaar Arrangement (dual-use goods)",
+          "explanation": "Group of 42 states that agree which dual-use goods need export control"
+        },
+        {
+          "id": "coordinating-committee-for-multilateral-export-controls-coco",
+          "text": "Coordinating Committee for Multilateral Export Controls (CoCom, Cold War)",
+          "explanation": "Club of Western states that kept high technology from the Soviet bloc in the Cold War"
+        },
+        {
+          "id": "export-control-reform-act-ecra-and-export-administration-reg",
+          "text": "Export Control Reform Act (ECRA) and Export Administration Regulations (EAR)",
+          "explanation": "Law of 2018 on which most American limits on chip exports rest"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "us-export-controls-october-2022-controls-ai-diffusion-rule",
+          "text": "US export controls (October 2022 controls, AI Diffusion Rule)",
+          "explanation": "Limits since October 2022 on AI chips and chip machines for China; the wider Diffusion Rule of January 2025 was withdrawn that May"
+        },
+        {
+          "id": "controls-on-chipmaking-equipment-and-high-bandwidth-memory",
+          "text": "Controls on chipmaking equipment and high-bandwidth memory",
+          "explanation": "Rules on the machines that make chips, and a cap on how fast an exported chip may read its memory"
+        },
+        {
+          "id": "ways-around-export-controls",
+          "text": "Ways around export controls",
+          "explanation": "Smuggling chips through other countries, or renting them in foreign data centers"
+        },
+        {
+          "id": "weaker-chips-made-for-china-h800-h20",
+          "text": "Weaker chips made for China (H800, H20)",
+          "explanation": "Weaker NVIDIA chips made for China to fit under US export limits"
+        },
+        {
+          "id": "china-s-own-export-controls",
+          "text": "China's own export controls",
+          "explanation": "Plan of October 2026 to limit the export of models, chips and agents"
+        },
+        {
+          "id": "export-controls-modernization-act-us-2026",
+          "text": "Export Controls Modernization Act (US, 2026)",
+          "explanation": "Law package on AI chips that Congress passed on 21 December 2026 and that went to the president"
+        },
+        {
+          "id": "estimates-of-smuggled-chips",
+          "text": "Estimates of smuggled chips",
+          "explanation": "Epoch thinks that smuggled chips are 20 to 60 percent of China's AI computing"
+        },
+        {
+          "id": "tiered-export-rules-us-2026",
+          "text": "Tiered export rules (US, 2026)",
+          "explanation": "Plan of March 2026: the more computing power a country buys, the more conditions"
+        },
+        {
+          "id": "whether-model-weights-and-answers-count-as-exports",
+          "text": "Whether model weights and answers count as exports",
+          "explanation": "Dispute over whether only the file of a model is an export, or also what it says to users abroad"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "ai-overwatch-act",
+          "text": "AI OVERWATCH Act",
+          "explanation": "Bill against the sale of the best AI chips to China"
+        },
+        {
+          "id": "remote-access-security-act",
+          "text": "Remote Access Security Act",
+          "explanation": "Bill to keep Chinese firms from renting American chips through the cloud; passed the House in January 2026"
+        },
+        {
+          "id": "supermicro-smuggling-case-2026",
+          "text": "Supermicro smuggling case (2026)",
+          "explanation": "A founder of the server maker was charged in 2026 over chips worth 2.5 billion dollars for China"
+        },
+        {
+          "id": "chip-security-act",
+          "text": "Chip Security Act",
+          "explanation": "US bill that would require location checks in exported chips"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-export-controls-work",
+          "text": "Whether export controls work",
+          "explanation": "Yes: computing power is what China cannot easily copy; no: they speed up China's own industry"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "entity-list",
+          "text": "Entity List",
+          "explanation": "US list of foreign firms needing a license"
+        },
+        {
+          "id": "small-yard-high-fence",
+          "text": "Small yard, high fence",
+          "explanation": "Jake Sullivan: strict limits on few technologies",
+          "resources": [
+            "remarks-on-the-biden-harris-administrations-national"
+          ]
+        },
+        {
+          "id": "validated-end-user-veu",
+          "text": "Validated end user (VEU)",
+          "explanation": "Trusted foreign buyer without single licenses"
+        },
+        {
+          "id": "deemed-export",
+          "text": "Deemed export",
+          "explanation": "Showing controlled knowledge to a foreigner counts as export"
+        },
+        {
+          "id": "catch-all-controls",
+          "text": "Catch-all controls",
+          "explanation": "No sale of anything to buyers with forbidden purposes"
+        },
+        {
+          "id": "international-emergency-economic-powers-act-ieepa",
+          "text": "International Emergency Economic Powers Act (IEEPA)",
+          "explanation": "Lets the president limit trade"
+        },
+        {
+          "id": "itar",
+          "text": "ITAR",
+          "explanation": "Stricter US rules for exporting weapons"
+        },
+        {
+          "id": "toshiba-kongsberg-scandal",
+          "text": "Toshiba-Kongsberg scandal",
+          "explanation": "1980s: allied firms sold secret machines to the Soviet Union"
+        },
+        {
+          "id": "commerce-control-list",
+          "text": "Commerce Control List",
+          "explanation": "CCL: US list of goods needing an export license"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

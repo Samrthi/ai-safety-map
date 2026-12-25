@@ -1,0 +1,78 @@
+{
+  "name": "Accountability",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "algorithmic-impact-assessment",
+          "text": "Algorithmic impact assessment",
+          "explanation": "Study of likely effects before use"
+        },
+        {
+          "id": "contestability",
+          "text": "Contestability",
+          "explanation": "People can object to a decision and get it changed"
+        },
+        {
+          "id": "responsibility-gap",
+          "text": "Responsibility gap",
+          "explanation": "Nobody can fairly be blamed for what a learning machine does"
+        },
+        {
+          "id": "algorithmic-accountability",
+          "text": "Algorithmic accountability",
+          "explanation": "Duty to explain and answer for what an automated decision does"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "accountability-when-no-one-is-clearly-responsible-problem-of",
+          "text": "Accountability when no one is clearly responsible (problem of many hands)",
+          "explanation": "So many people take part that nobody seems responsible"
+        },
+        {
+          "id": "missing-institutions",
+          "text": "Missing institutions",
+          "explanation": "AI has nothing like the investigators, certifiers and insurers of flying, medicine and banking"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-machines-may-decide-about-people",
+          "text": "Whether machines may decide about people",
+          "explanation": "For example on hiring, loans or court cases; EU law limits decisions made by machines alone"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "accountability-sinks",
+          "text": "Accountability sinks",
+          "explanation": "Dan Davies: nobody is responsible because \"the system\" decided",
+          "resources": [
+            "the-unaccountability-machine"
+          ]
+        },
+        {
+          "id": "retribution-gap",
+          "text": "Retribution gap",
+          "explanation": "Machine does harm, people want someone to punish, find nobody"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

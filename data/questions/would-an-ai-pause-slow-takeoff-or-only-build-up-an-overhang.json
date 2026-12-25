@@ -1,0 +1,9 @@
+{
+  "prompt": "Would an AI pause slow takeoff, or only build up an overhang?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff",
+  "belongs_to": [
+    "ai-takeoff",
+    "global-moratorium"
+  ]
+}

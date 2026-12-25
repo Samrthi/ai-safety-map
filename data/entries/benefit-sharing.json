@@ -1,0 +1,187 @@
+{
+  "name": "Benefit sharing",
+  "also_known_as": [],
+  "falls_under": [
+    "society"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "windfall-clause",
+          "text": "Windfall clause",
+          "explanation": "Proposal that AI companies promise in advance to share extreme profits"
+        },
+        {
+          "id": "universal-basic-income-ubi",
+          "text": "Universal basic income (UBI)",
+          "explanation": "Regular money for everyone without conditions"
+        },
+        {
+          "id": "taxes-on-ai-robot-tax-token-tax",
+          "text": "Taxes on AI (robot tax, token tax)",
+          "explanation": "Tax on machines or programs that replace workers"
+        },
+        {
+          "id": "moral-public-goods",
+          "text": "Moral public goods",
+          "explanation": "Good outcomes many people value but few would pay for alone"
+        },
+        {
+          "id": "pigouvian-tax",
+          "text": "Pigouvian tax",
+          "explanation": "Tax on harm to others, so that whoever causes risk pays for it"
+        },
+        {
+          "id": "compute-tax",
+          "text": "Compute tax",
+          "explanation": "Tax on the sale of AI chips, to slow the race and pay for safety"
+        },
+        {
+          "id": "public-stake-in-ai-companies",
+          "text": "Public stake in AI companies",
+          "explanation": "Idea that the public owns part of them; discussed with OpenAI in 2026"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "public-ownership-over-ai",
+          "text": "Public ownership over AI",
+          "explanation": "Idea that the state or the public owns the leading AI"
+        },
+        {
+          "id": "distribution-of-access-to-ai",
+          "text": "Distribution of access to AI",
+          "explanation": "Who gets to use AI and at what price: rich and poor people, countries and groups"
+        },
+        {
+          "id": "bargains-between-groups-after-agi-post-agi-bargains",
+          "text": "Bargains between groups after AGI (post-AGI bargains)",
+          "explanation": "Deals between groups with different values when AI makes far more possible than today"
+        },
+        {
+          "id": "retraining-and-wage-insurance",
+          "text": "Retraining and wage insurance",
+          "explanation": "Help for workers who lose their job, by courses or by making up lost pay"
+        },
+        {
+          "id": "alaska-permanent-fund",
+          "text": "Alaska Permanent Fund",
+          "explanation": "Oil money paid out to every citizen each year; model for sharing AI profits"
+        },
+        {
+          "id": "steering-technological-progress-korinek-stiglitz",
+          "text": "Steering Technological Progress (Korinek & Stiglitz)",
+          "explanation": "Paper by Korinek and Stiglitz: taxes and public money can push inventions toward helping workers",
+          "resources": [
+            "steering-technological-progress"
+          ]
+        },
+        {
+          "id": "social-insurance-that-rests-on-wages",
+          "text": "Social insurance that rests on wages",
+          "explanation": "Social insurance rests on wages and has to be built anew"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "how-the-gains-from-ai-should-be-shared",
+          "text": "How the gains from AI should be shared",
+          "explanation": "Ideas: taxes, public shares in companies, cash payments for all or access to computing power"
+        },
+        {
+          "id": "whether-the-state-should-own-part-of-ai-companies",
+          "text": "Whether the state should own part of AI companies",
+          "explanation": "Yes: the public should share gains and have a say; no: the state would then want the companies to race"
+        },
+        {
+          "id": "whether-ai-itself-should-be-taxed",
+          "text": "Whether AI itself should be taxed",
+          "explanation": "Yes: the state loses wage tax when machines replace workers; no: it punishes progress, and nobody can define a robot"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "just-transition",
+          "text": "Just transition",
+          "explanation": "Workers hurt by a big shift get support, retraining and new jobs"
+        },
+        {
+          "id": "universal-basic-capital-ubc",
+          "text": "Universal basic capital (UBC)",
+          "explanation": "Share ownership instead of income, also basic compute"
+        },
+        {
+          "id": "sovereign-wealth-fund-for-ai",
+          "text": "Sovereign wealth fund for AI",
+          "explanation": "State fund owning shares in AI firms"
+        },
+        {
+          "id": "universal-high-income",
+          "text": "Universal high income",
+          "explanation": "Elon Musk: AI makes everybody rich",
+          "resources": [
+            "rishi-sunak-elon-musk"
+          ]
+        },
+        {
+          "id": "data-dividend",
+          "text": "Data dividend",
+          "explanation": "Paying people for the data companies use"
+        },
+        {
+          "id": "georgism",
+          "text": "Georgism",
+          "explanation": "Henry George: tax land instead of work, now applied to computing power",
+          "resources": [
+            "progress-and-poverty"
+          ]
+        },
+        {
+          "id": "predistribution",
+          "text": "Predistribution",
+          "explanation": "Spread ownership and chances before the market divides gains"
+        },
+        {
+          "id": "universal-basic-services-ubs",
+          "text": "Universal basic services (UBS)",
+          "explanation": "Free basics like health care and housing instead of cash"
+        },
+        {
+          "id": "negative-income-tax-nit",
+          "text": "Negative income tax (NIT)",
+          "explanation": "State pays those below an income level, Milton Friedman",
+          "resources": [
+            "capitalism-and-freedom"
+          ]
+        },
+        {
+          "id": "windfall-tax",
+          "text": "Windfall tax",
+          "explanation": "Higher tax on profits from a sudden gain"
+        },
+        {
+          "id": "official-development-assistance-oda",
+          "text": "Official development assistance (ODA)",
+          "explanation": "Foreign aid"
+        },
+        {
+          "id": "intelligence-dividend",
+          "text": "Intelligence Dividend",
+          "explanation": "Big AI companies share profit with everybody"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

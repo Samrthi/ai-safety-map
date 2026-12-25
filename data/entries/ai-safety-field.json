@@ -1,0 +1,61 @@
+{
+  "name": "AI safety field",
+  "also_known_as": [],
+  "falls_under": [],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-existential-safety",
+          "text": "AI existential safety",
+          "explanation": "The part of AI safety that is only about preventing extinction or a permanent loss of humanity's future"
+        },
+        {
+          "id": "sociotechnical-ai-safety",
+          "text": "Sociotechnical AI safety",
+          "explanation": "The view that safety depends on the system together with the people, organizations and society around it, not on the model alone"
+        },
+        {
+          "id": "ai-strategy",
+          "text": "AI strategy",
+          "explanation": "Asking which actions today improve the long-term outcome of AI"
+        },
+        {
+          "id": "ml-safety",
+          "text": "ML safety",
+          "explanation": "Dan Hendrycks and others' name for safety as normal machine learning research, split into robustness, monitoring, alignment and systemic safety",
+          "resources": [
+            "unsolved-problems-in-ml-safety"
+          ]
+        },
+        {
+          "id": "beneficial-ai-russell-future-of-life-institute",
+          "text": "Beneficial AI (Russell, Future of Life Institute)",
+          "explanation": "Stuart Russell's and FLI's phrase for changing AI's goal from pure intelligence to provable benefit for people"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "technical-work-vs-governance-work",
+          "text": "Technical work vs governance work",
+          "explanation": "The two big halves of the field: making AI behave, and making people and institutions handle it well"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "narrow-vs-broad-meaning-of-ai-safety",
+          "text": "Narrow vs broad meaning of AI safety",
+          "explanation": "Narrow: preventing accidents and dangerous misbehavior of models; broad: also misuse and societal harms"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,442 @@
+{
+  "name": "Epistemics",
+  "also_known_as": [
+    "Rationality"
+  ],
+  "falls_under": [
+    "ai-safety-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "scout-mindset",
+          "text": "Scout mindset",
+          "explanation": "Julia Galef on wanting to see things as they are"
+        },
+        {
+          "id": "independent-impressions",
+          "text": "Independent impressions",
+          "explanation": "What you would believe if you left out what other people think; say it apart from your final view"
+        },
+        {
+          "id": "object-level-vs-meta-level",
+          "text": "Object level vs meta level",
+          "explanation": "The question itself, and the question of how one should think or argue about it"
+        },
+        {
+          "id": "epistemic-status",
+          "text": "Epistemic status",
+          "explanation": "Note at the top of a post on how sure the author is"
+        },
+        {
+          "id": "reasoning-transparency",
+          "text": "Reasoning transparency",
+          "explanation": "Writing so that readers see how sure you are, why, and what would change your mind"
+        },
+        {
+          "id": "epistemology",
+          "text": "Epistemology",
+          "explanation": "Study of knowledge: what we can know and how"
+        },
+        {
+          "id": "underdetermination",
+          "text": "Underdetermination",
+          "explanation": "The same evidence fits several theories"
+        },
+        {
+          "id": "biting-the-bullet",
+          "text": "Biting the bullet",
+          "explanation": "Accepting a strange result of an argument instead of giving up a premise"
+        }
+      ]
+    },
+    {
+      "list": "Disagreeing well",
+      "items": [
+        {
+          "id": "cruxes",
+          "text": "Cruxes",
+          "explanation": "A question whose answer would change your mind"
+        },
+        {
+          "id": "double-crux",
+          "text": "Double crux",
+          "explanation": "Method of finding the point on which a disagreement hangs"
+        },
+        {
+          "id": "steelmanning",
+          "text": "Steelmanning",
+          "explanation": "Arguing against the strongest version of the other side's view"
+        },
+        {
+          "id": "principle-of-charity",
+          "text": "Principle of charity",
+          "explanation": "Read what someone says in its strongest and most reasonable sense"
+        },
+        {
+          "id": "factual-cruxes-vs-value-cruxes",
+          "text": "Factual cruxes vs value cruxes",
+          "explanation": "A disagreement can rest on facts, which evidence can settle, or on values, which it cannot"
+        },
+        {
+          "id": "asking-what-would-change-your-mind",
+          "text": "Asking what would change your mind",
+          "explanation": "If nothing could change it, the view does not rest on evidence"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "deference-to-other-people-s-views",
+          "text": "Deference to other people's views",
+          "explanation": "Taking over the view of others because they know more; much debated in the AI safety world"
+        },
+        {
+          "id": "how-to-disagree-productively",
+          "text": "How to disagree productively",
+          "explanation": "Find the point on which the dispute hangs, instead of repeating positions"
+        },
+        {
+          "id": "the-sequences-yudkowsky",
+          "text": "The Sequences (Yudkowsky)",
+          "explanation": "Yudkowsky's blog series on clear thinking from 2006 to 2009",
+          "resources": [
+            "rationality-from-ai-to-zombies-the-sequences"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "gears-level-understanding",
+          "text": "Gears-level understanding",
+          "explanation": "Knowing how the parts work together"
+        },
+        {
+          "id": "beliefs-that-pay-rent",
+          "text": "Beliefs that pay rent",
+          "explanation": "Eliezer Yudkowsky: a belief should tell you what you will see",
+          "resources": [
+            "making-beliefs-pay-rent-in-anticipated-experiences"
+          ]
+        },
+        {
+          "id": "sequence-thinking-vs-cluster-thinking",
+          "text": "Sequence thinking vs cluster thinking",
+          "explanation": "Holden Karnofsky: one chain of reasons or many rough views",
+          "resources": [
+            "sequence-thinking-vs-cluster-thinking"
+          ]
+        },
+        {
+          "id": "egregore",
+          "text": "Egregore",
+          "explanation": "Spirit-like group mind formed by shared thoughts"
+        },
+        {
+          "id": "aumann-s-agreement-theorem",
+          "text": "Aumann's agreement theorem",
+          "explanation": "Rational agents cannot agree to disagree"
+        },
+        {
+          "id": "chesterton-s-fence",
+          "text": "Chesterton's fence",
+          "explanation": "Understand why a rule exists before removing it"
+        },
+        {
+          "id": "conservation-of-expected-evidence",
+          "text": "Conservation of expected evidence",
+          "explanation": "You cannot expect evidence to move you one way"
+        },
+        {
+          "id": "adding-up-to-normality",
+          "text": "Adding up to normality",
+          "explanation": "A strange new theory leaves everyday facts as they were"
+        },
+        {
+          "id": "lost-purposes",
+          "text": "Lost purposes",
+          "explanation": "Continuing an action after its reason is gone"
+        },
+        {
+          "id": "sanity-waterline",
+          "text": "Sanity waterline",
+          "explanation": "General level of clear thinking in a group"
+        },
+        {
+          "id": "spaced-repetition",
+          "text": "Spaced repetition",
+          "explanation": "Learning with cards that come back after growing gaps"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: laws and razors",
+      "items": [
+        {
+          "id": "gell-mann-amnesia",
+          "text": "Gell-Mann amnesia",
+          "explanation": "Distrust the paper on your field, trust it on the next page"
+        },
+        {
+          "id": "brandolini-s-law",
+          "text": "Brandolini's law",
+          "explanation": "Refuting nonsense takes ten times more work than making it"
+        },
+        {
+          "id": "poe-s-law",
+          "text": "Poe's law",
+          "explanation": "Online, nobody can tell joke from earnest"
+        },
+        {
+          "id": "godwin-s-law",
+          "text": "Godwin's law",
+          "explanation": "Long debates end in comparisons with Hitler"
+        },
+        {
+          "id": "cunningham-s-law",
+          "text": "Cunningham's law",
+          "explanation": "The best way to get the right answer is to post a wrong one"
+        },
+        {
+          "id": "hanlon-s-razor",
+          "text": "Hanlon's razor",
+          "explanation": "Never blame on evil what stupidity explains"
+        },
+        {
+          "id": "sturgeon-s-law",
+          "text": "Sturgeon's law",
+          "explanation": "Ninety percent of everything is bad"
+        },
+        {
+          "id": "betteridge-s-law",
+          "text": "Betteridge's law",
+          "explanation": "A headline with a question mark means no"
+        },
+        {
+          "id": "hitchens-s-razor",
+          "text": "Hitchens's razor",
+          "explanation": "Claims without evidence can be dismissed without evidence"
+        },
+        {
+          "id": "posiwid",
+          "text": "POSIWID",
+          "explanation": "The purpose of a system is what it does"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: arguing",
+      "items": [
+        {
+          "id": "conflict-theory-vs-mistake-theory",
+          "text": "Conflict theory vs mistake theory",
+          "explanation": "Scott Alexander: different aims, or somebody is wrong?",
+          "resources": [
+            "conflict-vs-mistake"
+          ]
+        },
+        {
+          "id": "ideological-turing-test",
+          "text": "Ideological Turing test",
+          "explanation": "Explain an opponent so well nobody can tell"
+        },
+        {
+          "id": "adversarial-collaboration",
+          "text": "Adversarial collaboration",
+          "explanation": "Daniel Kahneman: rivals run one project together",
+          "resources": [
+            "adversarial-collaboration"
+          ]
+        },
+        {
+          "id": "simulacrum-levels",
+          "text": "Simulacrum levels",
+          "explanation": "Four levels of motive for what people say"
+        },
+        {
+          "id": "dark-arts",
+          "text": "Dark arts",
+          "explanation": "Persuasion that ignores truth"
+        },
+        {
+          "id": "decoupling-and-contextualizing",
+          "text": "Decoupling and contextualizing",
+          "explanation": "Judge an idea alone or with its context"
+        },
+        {
+          "id": "filtered-evidence",
+          "text": "Filtered evidence",
+          "explanation": "Facts picked by someone who wants to convince you"
+        },
+        {
+          "id": "reversed-stupidity-is-not-intelligence",
+          "text": "Reversed stupidity is not intelligence",
+          "explanation": "A claim is not false because fools believe it"
+        },
+        {
+          "id": "semantic-stopsign",
+          "text": "Semantic stopsign",
+          "explanation": "Word that sounds like an answer and ends the search"
+        },
+        {
+          "id": "logical-rudeness",
+          "text": "Logical rudeness",
+          "explanation": "Dodging criticism by swapping reasons"
+        },
+        {
+          "id": "proving-too-much",
+          "text": "Proving too much",
+          "explanation": "Argument that would also prove obviously false things"
+        },
+        {
+          "id": "inferential-distance",
+          "text": "Inferential distance",
+          "explanation": "Steps needed to explain something to an outsider"
+        },
+        {
+          "id": "galaxy-brained",
+          "text": "Galaxy-brained",
+          "explanation": "Reasoning so clever it ends in nonsense"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: habits of thinking",
+      "items": [
+        {
+          "id": "taboo-your-words",
+          "text": "Taboo your words",
+          "explanation": "Explain without the disputed word"
+        },
+        {
+          "id": "trigger-action-planning",
+          "text": "Trigger-action planning",
+          "explanation": "\"when this happens, I do that\""
+        },
+        {
+          "id": "noticing-confusion",
+          "text": "Noticing confusion",
+          "explanation": "A small misfit as a sign that a belief is wrong"
+        },
+        {
+          "id": "babble-and-prune",
+          "text": "Babble and prune",
+          "explanation": "Generate many ideas, then cut the weak ones"
+        },
+        {
+          "id": "litany-of-tarski",
+          "text": "Litany of Tarski",
+          "explanation": "Remind yourself to believe what is true"
+        },
+        {
+          "id": "litany-of-gendlin",
+          "text": "Litany of Gendlin",
+          "explanation": "What is true is already so, and people can bear it"
+        },
+        {
+          "id": "epistemic-hygiene",
+          "text": "Epistemic hygiene",
+          "explanation": "Habits that stop false beliefs spreading"
+        },
+        {
+          "id": "strong-opinions-weakly-held",
+          "text": "Strong opinions, weakly held",
+          "explanation": "Speak clearly, drop the view for better evidence"
+        },
+        {
+          "id": "meta-honesty",
+          "text": "Meta-honesty",
+          "explanation": "Being honest about when you would not be honest"
+        },
+        {
+          "id": "dissolving-the-question",
+          "text": "Dissolving the question",
+          "explanation": "Show a question rests on confusion"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: philosophy",
+      "items": [
+        {
+          "id": "situated-knowledge",
+          "text": "Situated knowledge",
+          "explanation": "Donna Haraway: all knowledge comes from somebody's place in the world",
+          "resources": [
+            "situated-knowledges"
+          ]
+        },
+        {
+          "id": "extended-mind",
+          "text": "Extended mind",
+          "explanation": "Tools can be part of how we think"
+        },
+        {
+          "id": "metaphilosophy",
+          "text": "Metaphilosophy",
+          "explanation": "Wei Dai: studying how philosophy works, applied to AI",
+          "resources": [
+            "some-thoughts-on-metaphilosophy"
+          ]
+        },
+        {
+          "id": "problem-of-induction",
+          "text": "Problem of induction",
+          "explanation": "Nothing proves the future will be like the past"
+        },
+        {
+          "id": "argumentative-theory-of-reasoning",
+          "text": "Argumentative theory of reasoning",
+          "explanation": "Mercier & Sperber: reason grew up to convince others",
+          "resources": [
+            "why-do-humans-reason-arguments-for-an-argumentative-theory"
+          ]
+        },
+        {
+          "id": "many-worlds-interpretation",
+          "text": "Many-worlds interpretation",
+          "explanation": "Every possible quantum result happens in some branch"
+        },
+        {
+          "id": "problem-of-the-criterion",
+          "text": "Problem of the criterion",
+          "explanation": "To know truth you need a test, to trust the test you need truth"
+        },
+        {
+          "id": "all-models-are-wrong-but-some-are-useful",
+          "text": "All models are wrong, but some are useful",
+          "explanation": "George Box: every model simplifies",
+          "resources": [
+            "robustness-in-the-strategy-of-scientific-model-building"
+          ]
+        },
+        {
+          "id": "the-map-is-not-the-territory",
+          "text": "The map is not the territory",
+          "explanation": "Beliefs are not reality"
+        },
+        {
+          "id": "metis",
+          "text": "Metis",
+          "explanation": "Know-how from practice that no rule book holds; from Seeing Like a State",
+          "resources": [
+            "seeing-like-a-state"
+          ]
+        },
+        {
+          "id": "intuition-pump",
+          "text": "Intuition pump",
+          "explanation": "Thought experiment built to trigger a certain feeling"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

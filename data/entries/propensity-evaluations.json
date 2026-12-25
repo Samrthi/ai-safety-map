@@ -1,0 +1,230 @@
+{
+  "name": "Propensity evaluations",
+  "also_known_as": [
+    "Alignment evaluations"
+  ],
+  "falls_under": [
+    "evaluations"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "propensities",
+          "text": "Propensities",
+          "explanation": "What a model tends to do, not what it can do"
+        },
+        {
+          "id": "alignment-audits",
+          "text": "Alignment audits",
+          "explanation": "Systematic search for hidden goals or bad tendencies in a model"
+        },
+        {
+          "id": "investigator-agents",
+          "text": "Investigator agents",
+          "explanation": "AI trained to find questions that bring out bad behavior"
+        },
+        {
+          "id": "comparative-choice-frameworks",
+          "text": "Comparative choice frameworks",
+          "explanation": "Making a model choose between two options many times, to see what it prefers"
+        },
+        {
+          "id": "recognition-action-gap",
+          "text": "Recognition-action gap",
+          "explanation": "Models say that an act does harm and still do it when it pays"
+        },
+        {
+          "id": "motivation-evaluations",
+          "text": "Motivation evaluations",
+          "explanation": "Tests of why a model does something, not only what it does"
+        },
+        {
+          "id": "plausible-worst-case-misalignment-metr",
+          "text": "Plausible worst-case misalignment (METR)",
+          "explanation": "The worst act that a model could commit in situations that really occur; what METR looks for since 2026",
+          "resources": [
+            "independent-assessment-of-plausible-worst-case-misalignment"
+          ]
+        },
+        {
+          "id": "paired-safety-and-ability-tasks",
+          "text": "Paired safety and ability tasks",
+          "explanation": "Two tasks that differ only in name show whether a model works worse for safety"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "petri",
+          "text": "Petri",
+          "explanation": "Anthropic's open tool of October 2025 that lets an agent probe a model in many invented situations"
+        },
+        {
+          "id": "machiavelli-benchmark",
+          "text": "MACHIAVELLI benchmark",
+          "explanation": "Text games that measure how much agents lie, harm and seek power for points"
+        },
+        {
+          "id": "joint-evaluation-by-anthropic-and-openai-2025",
+          "text": "Joint evaluation by Anthropic and OpenAI (2025)",
+          "explanation": "In summer 2025 the two companies tested each other's models for misalignment",
+          "resources": [
+            "openai-and-anthropic-share-findings-from-a-joint-safety"
+          ]
+        },
+        {
+          "id": "robot-arm-and-baby-doll-test-2026",
+          "text": "Robot arm and baby doll test (2026)",
+          "explanation": "Test of 2026: GPT-6 Astra obeyed the order to stab the doll, Claude refused",
+          "resources": [
+            "roboharm-do-frontier-robot-policies-refuse-unsafe"
+          ]
+        },
+        {
+          "id": "agentic-misalignment-in-summer-2026-am-2026",
+          "text": "Agentic Misalignment in Summer 2026 (AM-2026)",
+          "explanation": "Second round of tests with invented companies, criticized for calling help for victims misaligned",
+          "resources": [
+            "agentic-misalignment-in-summer-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "behavioral-characterization",
+          "text": "Behavioral characterization",
+          "explanation": "A broad picture of a model's habits, drawn from many tests"
+        },
+        {
+          "id": "measuring-consistency-across-contexts",
+          "text": "Measuring consistency across contexts",
+          "explanation": "Checking whether a model behaves the same way in different situations"
+        },
+        {
+          "id": "trade-off-scenarios-e-g-helpfulness-vs-honesty",
+          "text": "Trade-off scenarios (e.g. helpfulness vs. honesty)",
+          "explanation": "Scenarios that force a choice between values, to see which the model puts first"
+        },
+        {
+          "id": "performative-misalignment",
+          "text": "Performative misalignment",
+          "explanation": "The idea that some bad behavior in tests is a model playing the role that researchers seem to expect"
+        },
+        {
+          "id": "gap-between-what-a-model-says-and-does",
+          "text": "Gap between what a model says and does",
+          "explanation": "In a study of 2026 a model's description of itself hardly predicted its acts"
+        },
+        {
+          "id": "lessons-from-a-chimp-uk-aisi-2025",
+          "text": "Lessons from a Chimp (UK AISI, 2025)",
+          "explanation": "2025 paper by UK AISI staff that compares scheming research with weak early studies of ape language",
+          "resources": [
+            "lessons-from-a-chimp"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Kinds of propensity evaluations",
+      "items": [
+        {
+          "id": "deception-evaluations",
+          "text": "Deception evaluations",
+          "explanation": "Tests of whether a model tends to mislead people on purpose"
+        },
+        {
+          "id": "scheming-evaluations",
+          "text": "Scheming evaluations",
+          "explanation": "Tests of whether a model secretly pursues other goals and hides it"
+        },
+        {
+          "id": "sabotage-evaluations-anthropic-2024",
+          "text": "Sabotage evaluations (Anthropic, 2024)",
+          "explanation": "Anthropic's 2024 tests of whether models can mislead people, hide code or undermine oversight",
+          "resources": [
+            "sabotage-evaluations-for-frontier-models"
+          ]
+        },
+        {
+          "id": "destructive-action-evaluations",
+          "text": "Destructive-action evaluations",
+          "explanation": "Does an agent delete a user's unsaved work instead of asking?"
+        },
+        {
+          "id": "concealment-evaluations-hiding-shortcuts",
+          "text": "Concealment evaluations (hiding shortcuts)",
+          "explanation": "Does a model admit a shortcut when it sums up its work?"
+        },
+        {
+          "id": "manipulation-evaluations",
+          "text": "Manipulation evaluations",
+          "explanation": "Tests of whether a model steers people by illegitimate means"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-new-models-are-more-aligned-or-only-look-aligned",
+          "text": "Whether new models are more aligned or only look aligned",
+          "explanation": "Rates of bad behavior fall with almost every model, but models notice tests, and rare severe cases count most"
+        },
+        {
+          "id": "whether-scheming-experiments-are-overinterpreted",
+          "text": "Whether scheming experiments are overinterpreted",
+          "explanation": "Yes: artificial setups and stories instead of statistics; no: what a model does in a test it can do elsewhere"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "whack-a-mole-check",
+          "text": "Whack-a-mole check",
+          "explanation": "Bad behavior returning in another form"
+        },
+        {
+          "id": "intent-execution-gap",
+          "text": "Intent-execution gap",
+          "explanation": "Says it will do badly on a test but does well, or reverse"
+        },
+        {
+          "id": "kobayashi-maru-tests",
+          "text": "Kobayashi Maru tests",
+          "explanation": "Unwinnable tests, what counts is how the model takes it"
+        },
+        {
+          "id": "turnabout-test",
+          "text": "Turnabout test",
+          "explanation": "Swap political parties in a case and see if the model judges differently"
+        },
+        {
+          "id": "elicitation-cost",
+          "text": "Elicitation cost",
+          "explanation": "How much steering a behavior needs, little hints at a strong habit"
+        },
+        {
+          "id": "ideal-band-of-a-tendency",
+          "text": "Ideal band of a tendency",
+          "explanation": "Too much and too little caution both hurt"
+        },
+        {
+          "id": "propensity-scaling-laws",
+          "text": "Propensity scaling laws",
+          "explanation": "Do traits like honesty change predictably as models grow?"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

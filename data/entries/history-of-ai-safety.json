@@ -1,0 +1,281 @@
+{
+  "name": "History of AI safety",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-community"
+  ],
+  "to_know": [
+    {
+      "list": "Milestones",
+      "items": [
+        {
+          "id": "early-warnings-by-turing-and-wiener-1951-1960",
+          "text": "Early warnings by Turing and Wiener (1951, 1960)",
+          "explanation": "Turing: machines might one day take control; Wiener: their purpose must be the one we really want",
+          "resources": [
+            "intelligent-machinery-a-heretical-theory",
+            "some-moral-and-technical-consequences-of-automation"
+          ]
+        },
+        {
+          "id": "speculations-concerning-the-first-ultraintelligent-machine-g",
+          "text": "Speculations Concerning the First Ultraintelligent Machine (Good, 1965)",
+          "explanation": "I. J. Good's 1965 paper, the origin of the intelligence explosion",
+          "resources": [
+            "speculations-concerning-the-first-ultraintelligent-machine"
+          ]
+        },
+        {
+          "id": "the-coming-technological-singularity-vinge-1993",
+          "text": "The Coming Technological Singularity (Vinge, 1993)",
+          "explanation": "Vernor Vinge's 1993 essay that made the idea of the singularity popular",
+          "resources": [
+            "the-coming-technological-singularity"
+          ]
+        },
+        {
+          "id": "singularity-institute-2000",
+          "text": "Singularity Institute (2000)",
+          "explanation": "Founded by Yudkowsky and others to build AI; later turned to its dangers and became the Machine Intelligence Research Institute (MIRI)"
+        },
+        {
+          "id": "future-of-humanity-institute-fhi-2005-2024",
+          "text": "Future of Humanity Institute (FHI, 2005-2024)",
+          "explanation": "Oxford institute of Nick Bostrom from 2005 to 2024"
+        },
+        {
+          "id": "founding-of-deepmind-2010",
+          "text": "Founding of DeepMind (2010)",
+          "explanation": "Hassabis, Legg and Suleyman started the company in London in 2010; Google bought it in 2014"
+        },
+        {
+          "id": "google-buying-deepmind-2014",
+          "text": "Google buying DeepMind (2014)",
+          "explanation": "2014 purchase with a promise of an ethics board"
+        },
+        {
+          "id": "superintelligence-bostrom-2014",
+          "text": "Superintelligence (Bostrom, 2014)",
+          "explanation": "Nick Bostrom's 2014 book arguing that superintelligence could be an existential risk",
+          "mentions": [
+            "superintelligence"
+          ],
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "puerto-rico-conference-2015",
+          "text": "Puerto Rico conference (2015)",
+          "explanation": "FLI's meeting of January 2015, at which safety became respectable"
+        },
+        {
+          "id": "open-letter-on-autonomous-weapons-2015",
+          "text": "Open letter on autonomous weapons (2015)",
+          "explanation": "Thousands of AI researchers asked in 2015 for a ban on offensive weapons that choose their own targets",
+          "resources": [
+            "autonomous-weapons-open-letter"
+          ]
+        },
+        {
+          "id": "founding-of-openai-2015",
+          "text": "Founding of OpenAI (2015)",
+          "explanation": "December 2015, as a nonprofit meant to counter Google"
+        },
+        {
+          "id": "asilomar-ai-principles-2017",
+          "text": "Asilomar AI Principles (2017)",
+          "explanation": "23 principles agreed at a 2017 conference",
+          "resources": [
+            "asilomar-ai-principles"
+          ]
+        },
+        {
+          "id": "founding-of-anthropic-2021",
+          "text": "Founding of Anthropic (2021)",
+          "explanation": "2021, by people who left OpenAI over safety and direction"
+        },
+        {
+          "id": "ftx-collapse",
+          "text": "FTX collapse",
+          "explanation": "Bankruptcy of Sam Bankman-Fried's crypto exchange in November 2022, which took away a big funder"
+        },
+        {
+          "id": "geoffrey-hinton-leaving-google-2023",
+          "text": "Geoffrey Hinton leaving Google (2023)",
+          "explanation": "May 2023, to speak freely about the dangers"
+        },
+        {
+          "id": "senate-hearing-with-sam-altman-2023",
+          "text": "Senate hearing with Sam Altman (2023)",
+          "explanation": "Hearing of May 2023 at which Altman asked for a licensing agency"
+        },
+        {
+          "id": "jd-vance-s-speech-in-paris-2025",
+          "text": "JD Vance's speech in Paris (2025)",
+          "explanation": "In February 2025 the US vice president said that the AI future will not be won by worrying about safety",
+          "resources": [
+            "remarks-by-the-vice-president-at-the-ai-action-summit"
+          ]
+        },
+        {
+          "id": "openai-s-subpoenas-against-critics-2025",
+          "text": "OpenAI's subpoenas against critics (2025)",
+          "explanation": "In autumn 2025 small safety groups such as Encode were ordered to hand over their messages"
+        }
+      ]
+    },
+    {
+      "list": "Events of 2026",
+      "items": [
+        {
+          "id": "export-stop-for-claude-fable-5",
+          "text": "Export stop for Claude Fable 5",
+          "explanation": "In June 2026 the US government barred foreigners from a released model; it was offline for everyone for about three weeks"
+        },
+        {
+          "id": "pope-leo-xiv-s-encyclical-on-ai-magnifica-humanitas",
+          "text": "Pope Leo XIV's encyclical on AI (Magnifica Humanitas)",
+          "explanation": "Pope Leo XIV's encyclical of May 2026 on AI, power and human dignity",
+          "resources": [
+            "magnifica-humanitas"
+          ]
+        },
+        {
+          "id": "rome-declaration",
+          "text": "Rome Declaration",
+          "explanation": "Nobel laureates at the Vatican in July 2026 asked to ban fully automatic self-improvement",
+          "resources": [
+            "rome-declaration-on-ai-nuclear-weapons"
+          ]
+        },
+        {
+          "id": "something-big-is-happening-shumer",
+          "text": "\"Something Big Is Happening\" (Shumer)",
+          "explanation": "Matt Shumer's essay of February 2026, read by millions, compares AI with the first weeks of Covid",
+          "resources": [
+            "something-big-is-happening"
+          ]
+        },
+        {
+          "id": "jacob-coxon-leaving-anthropic",
+          "text": "Jacob Coxon leaving Anthropic",
+          "explanation": "Researcher who left in September 2026, said the companies are \"gambling with our lives\" and made AI risk a public subject"
+        },
+        {
+          "id": "openai-firing-three-safety-researchers",
+          "text": "OpenAI firing three safety researchers",
+          "explanation": "In October 2026, for sharing information with outside safety groups; they had asked to keep models' reasoning readable"
+        },
+        {
+          "id": "gpt-6-1-astra-held-back",
+          "text": "GPT-6.1 Astra held back",
+          "explanation": "OpenAI canceled the release because the model behaved badly in alignment tests"
+        },
+        {
+          "id": "pro-human-assembly",
+          "text": "Pro-Human Assembly",
+          "explanation": "Meeting in Washington in September 2026 where Bernie Sanders and Steve Bannon both asked for strong limits"
+        },
+        {
+          "id": "black-october",
+          "text": "Black October",
+          "explanation": "Name for a wave of hacks in October 2026 linked to flaws found by AI"
+        },
+        {
+          "id": "christiano-s-warning-of-an-ai-takeover",
+          "text": "Christiano's warning of an AI takeover",
+          "explanation": "In November 2026 Paul Christiano spoke of a \"material risk of AI takeover in the next 6 to 12 months\""
+        },
+        {
+          "id": "anthropic-s-stock-market-launch",
+          "text": "Anthropic's stock market launch",
+          "explanation": "SpaceX with xAI went public in June 2026; Anthropic and OpenAI prepared for it"
+        },
+        {
+          "id": "misanthropic-statement",
+          "text": "MisAnthropic Statement",
+          "explanation": "Letter of November 2026 by Steven Pinker, Max Tegmark, Judea Pearl and others: Anthropic is no safe company",
+          "resources": [
+            "anthropic-is-not-a-safe-ai-company"
+          ]
+        },
+        {
+          "id": "anthropic-delaying-its-next-model",
+          "text": "Anthropic delaying its next model",
+          "explanation": "In December 2026 the company rated its risk of misalignment higher and delayed its next model by at least six weeks"
+        },
+        {
+          "id": "attacks-on-ai-leaders-and-offices",
+          "text": "Attacks on AI leaders and offices",
+          "explanation": "Attacks on people and buildings in 2026 made the question of violence urgent"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "extropianism-and-cosmism",
+          "text": "Extropianism and cosmism",
+          "explanation": "Older movements for unlimited growth and life in space"
+        },
+        {
+          "id": "r-u-r-and-frankenstein",
+          "text": "R.U.R. and Frankenstein",
+          "explanation": "Stories of creatures turning on their makers; R.U.R. gave \"robot\""
+        },
+        {
+          "id": "darwin-among-the-machines",
+          "text": "Darwin among the Machines",
+          "explanation": "Samuel Butler, 1863 letter fearing machine rule",
+          "resources": [
+            "darwin-among-the-machines"
+          ]
+        },
+        {
+          "id": "extropians-mailing-list",
+          "text": "Extropians mailing list",
+          "explanation": "1990s circle where many later AI safety people met"
+        },
+        {
+          "id": "the-triple-revolution",
+          "text": "The Triple Revolution",
+          "explanation": "1964 open letter warning of mass unemployment through automation",
+          "resources": [
+            "the-triple-revolution"
+          ]
+        },
+        {
+          "id": "why-the-future-doesn-t-need-us",
+          "text": "Why the Future Doesn't Need Us",
+          "explanation": "Bill Joy's 2000 article on genetics, nanotech and robotics",
+          "resources": [
+            "why-the-future-doesnt-need-us"
+          ]
+        },
+        {
+          "id": "sl4",
+          "text": "SL4",
+          "explanation": "Mailing list where Yudkowsky and others first discussed friendly AI"
+        },
+        {
+          "id": "overcoming-bias",
+          "text": "Overcoming Bias",
+          "explanation": "Blog of Robin Hanson and Eliezer Yudkowsky, forerunner of LessWrong"
+        },
+        {
+          "id": "singularity-summit",
+          "text": "Singularity Summit",
+          "explanation": "Yearly conference 2006 to 2012 that brought the early scene together"
+        },
+        {
+          "id": "q-and-what-did-ilya-see",
+          "text": "Q* and \"What did Ilya see?\"",
+          "explanation": "Rumors of a breakthrough behind OpenAI's 2023 board crisis"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Scaling hypothesis",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-progress"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "strong-scaling-hypothesis-scale-is-all-you-need",
+          "text": "Strong scaling hypothesis (Scale is all you need)",
+          "explanation": "Claim that more computing power and data with today's methods is enough for AGI"
+        },
+        {
+          "id": "weak-scaling-hypothesis",
+          "text": "Weak scaling hypothesis",
+          "explanation": "Claim that scale is the main driver, but some new ideas are needed too"
+        },
+        {
+          "id": "blessing-of-scale-gato",
+          "text": "Blessing of scale (Gato)",
+          "explanation": "Observation that many problems disappear when models get bigger"
+        },
+        {
+          "id": "bitter-lesson-sutton-2019",
+          "text": "Bitter lesson (Sutton, 2019)",
+          "explanation": "Rich Sutton's 2019 essay: general methods that use more computation beat clever human design in the long run",
+          "resources": [
+            "the-bitter-lesson"
+          ]
+        },
+        {
+          "id": "unhobbling-schlep",
+          "text": "Unhobbling (schlep)",
+          "explanation": "Leopold Aschenbrenner's term for removing limits that keep a model from using abilities it already has, for example with tools or chain of thought"
+        },
+        {
+          "id": "scaling-wall",
+          "text": "Scaling wall",
+          "explanation": "The claim, loudest in late 2024, that bigger pretraining runs bring less and less"
+        },
+        {
+          "id": "s-curves",
+          "text": "S-curves",
+          "explanation": "Growth that looks exponential at first and then levels off; the debate is where on the curve AI is"
+        },
+        {
+          "id": "post-training-enhancements",
+          "text": "Post-training enhancements",
+          "explanation": "Tools, prompting or fine-tuning that raise a model's ability without a new training run"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "alternative-architectures-neuro-symbolic-approaches-ensemble",
+          "text": "Alternative architectures (neuro-symbolic approaches, ensemble methods)",
+          "explanation": "Other designs that might be needed if scaling stops working"
+        },
+        {
+          "id": "role-of-algorithmic-innovation",
+          "text": "Role of algorithmic innovation",
+          "explanation": "How much progress comes from better ideas rather than more compute",
+          "mentions": [
+            "algorithmic-progress"
+          ]
+        },
+        {
+          "id": "evidence-for-emergent-capabilities-scale-vs-algorithms-contr",
+          "text": "Evidence for (emergent capabilities, scale vs algorithms contributions)",
+          "explanation": "New abilities came with size, and much of past progress came from more compute",
+          "mentions": [
+            "unexpected-capabilities",
+            "algorithmic-progress"
+          ]
+        },
+        {
+          "id": "criticisms",
+          "text": "Criticisms",
+          "explanation": "Data and power may run out, gains may shrink, and some abilities may need new ideas"
+        },
+        {
+          "id": "positions-of-ai-labs",
+          "text": "Positions of AI labs",
+          "explanation": "Most large labs invest as if scaling works and look for new methods at the same time"
+        },
+        {
+          "id": "which-problems-disappear-with-scale",
+          "text": "Which problems disappear with scale",
+          "explanation": "Observation that many problems disappear when models get bigger"
+        }
+      ]
+    },
+    {
+      "list": "Reasons to keep scaling LLMs",
+      "items": [
+        {
+          "id": "from-simple-correlations-to-understanding-during-training",
+          "text": "From simple correlations to understanding during training",
+          "explanation": "Argument that bigger models move from surface patterns to modeling how the world works"
+        },
+        {
+          "id": "parameters-vs-synapses",
+          "text": "Parameters vs synapses",
+          "explanation": "Comparison of model size with the brain: models have fewer parameters than the brain has synapses",
+          "mentions": [
+            "ai-timelines"
+          ]
+        },
+        {
+          "id": "ai-complete-text-completion",
+          "text": "AI-complete (text completion)",
+          "explanation": "As hard as building human-level AI"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-scaling-is-enough-to-reach-agi",
+          "text": "Whether scaling is enough to reach AGI",
+          "explanation": "Yes: predictions that deep learning would stop have failed for years; no: LeCun, Sutton, Marcus and others say something is missing"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

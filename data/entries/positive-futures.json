@@ -1,0 +1,242 @@
+{
+  "name": "Positive futures",
+  "also_known_as": [
+    "Better futures"
+  ],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "existential-hope",
+          "text": "Existential hope",
+          "explanation": "The chance of a very good future, as the opposite of existential risk"
+        },
+        {
+          "id": "post-scarcity",
+          "text": "Post-scarcity",
+          "explanation": "World in which goods are so cheap that nobody lacks anything"
+        },
+        {
+          "id": "transhumanism",
+          "text": "Transhumanism",
+          "explanation": "Movement that wants to overcome human limits with technology"
+        },
+        {
+          "id": "cosmic-endowment",
+          "text": "Cosmic endowment",
+          "explanation": "All the matter and energy that could be used for good if the future goes well"
+        },
+        {
+          "id": "astronomical-waste",
+          "text": "Astronomical waste",
+          "explanation": "Bostrom's 2003 argument that safety of the future matters far more than speed"
+        }
+      ]
+    },
+    {
+      "list": "Keeping the future open",
+      "items": [
+        {
+          "id": "existential-security",
+          "text": "Existential security",
+          "explanation": "State in which the risk of catastrophe is low and stays low"
+        },
+        {
+          "id": "long-reflection",
+          "text": "Long reflection",
+          "explanation": "Time in which humanity, safe at last, thinks calmly about its values before big irreversible steps"
+        },
+        {
+          "id": "option-preservation",
+          "text": "Option preservation",
+          "explanation": "Keeping choices open so that mistakes can be corrected later"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "machines-of-loving-grace-amodei-2024",
+          "text": "Machines of Loving Grace (Amodei, 2024)",
+          "explanation": "Dario Amodei's October 2024 essay on how good the future with AI could be",
+          "resources": [
+            "machines-of-loving-grace"
+          ]
+        },
+        {
+          "id": "deep-utopia-bostrom-2024",
+          "text": "Deep Utopia (Bostrom, 2024)",
+          "explanation": "Bostrom's 2024 book on meaning in a solved world",
+          "resources": [
+            "deep-utopia"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "flourishing-versus-survival",
+          "text": "Flourishing versus survival",
+          "explanation": "Reducing the risk of the end, compared with making the future as good as it could be"
+        },
+        {
+          "id": "meaning-in-an-ai-shaped-future",
+          "text": "Meaning in an AI-shaped future",
+          "explanation": "What people could live for when machines do the work, for example games, art and care for others"
+        },
+        {
+          "id": "far-future-and-space-governance",
+          "text": "Far future and space governance",
+          "explanation": "Who may use the resources of space? The first to grab them may keep them"
+        },
+        {
+          "id": "ai-aftermath-scenarios",
+          "text": "AI aftermath scenarios",
+          "explanation": "Max Tegmark's twelve pictures of life after superintelligence, from \"libertarian utopia\" to \"zookeeper\" and \"self-destruction\"",
+          "resources": [
+            "ai-aftermath-scenarios"
+          ]
+        },
+        {
+          "id": "ai-and-climate",
+          "text": "AI and climate",
+          "explanation": "AI uses much energy and water but may also help against climate change"
+        },
+        {
+          "id": "crisis-of-meaning",
+          "text": "Crisis of meaning",
+          "explanation": "Fear that people lose purpose when machines do everything better"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "one-shared-good-future-vs-many-different-ones",
+          "text": "One shared good future vs many different ones",
+          "explanation": "One plan for everybody, or many societies that each live their own way"
+        },
+        {
+          "id": "preventing-the-worst-vs-aiming-for-the-best",
+          "text": "Preventing the worst vs aiming for the best",
+          "explanation": "The worst first: without survival nothing can improve; also the best: we could survive and still lose most of what is possible"
+        },
+        {
+          "id": "whether-the-rule-of-a-good-ai-would-be-fine",
+          "text": "Whether the rule of a good AI would be fine",
+          "explanation": "Yes: some defeats should be final, such as that of slavery; no: people need the hope that their side can win next time"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "worthy-successor",
+          "text": "Worthy successor",
+          "explanation": "AI succession, Daniel Faggella: an AI good enough to take over",
+          "resources": [
+            "a-worthy-successor"
+          ]
+        },
+        {
+          "id": "viatopia",
+          "text": "Viatopia",
+          "explanation": "Will MacAskill: a state from which society can steer to a very good future",
+          "resources": [
+            "what-sort-of-post-superintelligence-society-should-we-aim"
+          ]
+        },
+        {
+          "id": "compressed-21st-century",
+          "text": "Compressed 21st century",
+          "explanation": "Dario Amodei: a hundred years of medicine in ten",
+          "resources": [
+            "machines-of-loving-grace"
+          ]
+        },
+        {
+          "id": "eutopia",
+          "text": "Eutopia",
+          "explanation": "Forethought's word for a truly excellent far future",
+          "resources": [
+            "no-easy-eutopia"
+          ]
+        },
+        {
+          "id": "easterlin-paradox",
+          "text": "Easterlin paradox",
+          "explanation": "Countries that get richer often don't get happier"
+        },
+        {
+          "id": "dreamtime",
+          "text": "Dreamtime",
+          "explanation": "Robin Hanson: our rare age of plenty, later ages may see it as a dream",
+          "resources": [
+            "this-is-the-dream-time"
+          ]
+        },
+        {
+          "id": "fully-automated-luxury-capitalism",
+          "text": "Fully automated luxury capitalism",
+          "explanation": "Machines do all work and plenty is shared"
+        },
+        {
+          "id": "radical-abundance",
+          "text": "Radical abundance",
+          "explanation": "Eric Drexler: a world of plenty",
+          "resources": [
+            "radical-abundance"
+          ]
+        },
+        {
+          "id": "atomically-precise-manufacturing",
+          "text": "Atomically precise manufacturing",
+          "explanation": "Molecular nanotechnology, building things atom by atom"
+        },
+        {
+          "id": "fun-theory",
+          "text": "Fun Theory",
+          "explanation": "How to design an enjoyable future society"
+        },
+        {
+          "id": "technological-utopianism",
+          "text": "Technological utopianism",
+          "explanation": "Technology can bring an ideal society"
+        },
+        {
+          "id": "bioconservatism",
+          "text": "Bioconservatism",
+          "explanation": "People shouldn't change human nature with technology"
+        },
+        {
+          "id": "morphological-freedom",
+          "text": "Morphological freedom",
+          "explanation": "Right to change one's own body with technology, or refuse"
+        },
+        {
+          "id": "longevity-escape-velocity",
+          "text": "Longevity escape velocity",
+          "explanation": "Medicine adds more than a year of life per year"
+        },
+        {
+          "id": "dath-ilan",
+          "text": "Dath ilan",
+          "explanation": "Yudkowsky: fictional, better-coordinated civilization",
+          "resources": [
+            "my-april-fools-day-confession"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

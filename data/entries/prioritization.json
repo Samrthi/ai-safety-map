@@ -1,0 +1,285 @@
+{
+  "name": "Prioritization",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "importance-scale-tractability-and-neglectedness-itn-framewor",
+          "text": "Importance (scale), tractability and neglectedness (ITN framework)",
+          "explanation": "Test for where extra work does most good"
+        },
+        {
+          "id": "cause-prioritization",
+          "text": "Cause prioritization",
+          "explanation": "Comparing problems to find where help does the most good"
+        },
+        {
+          "id": "counterfactual-impact",
+          "text": "Counterfactual impact",
+          "explanation": "What changes because you did it, compared with what would have happened anyway"
+        },
+        {
+          "id": "marginal-impact",
+          "text": "Marginal impact",
+          "explanation": "Asking what one more hour or euro adds, not what the average one did"
+        },
+        {
+          "id": "impartial-impact",
+          "text": "Impartial impact",
+          "explanation": "Counting everyone's good equally, wherever and whenever they live"
+        },
+        {
+          "id": "comparative-advantage",
+          "text": "Comparative advantage",
+          "explanation": "Everyone can still gain from trade even when AI is better at everything, although wages may fall below subsistence"
+        },
+        {
+          "id": "scope-sensitivity",
+          "text": "Scope sensitivity",
+          "explanation": "Caring about a problem in proportion to its size, so ten times more harm matters ten times more"
+        },
+        {
+          "id": "value-of-information",
+          "text": "Value of information",
+          "explanation": "What knowing an answer is worth for a decision"
+        },
+        {
+          "id": "replaceability",
+          "text": "Replaceability",
+          "explanation": "How much changes if the next best person had done your job"
+        },
+        {
+          "id": "cause-area",
+          "text": "Cause area",
+          "explanation": "Field in which one tries to do good, such as animals, global health or AI safety"
+        }
+      ]
+    },
+    {
+      "list": "About effective altruism",
+      "items": [
+        {
+          "id": "effective-altruism-ea",
+          "text": "Effective altruism (EA)",
+          "explanation": "Movement that asks how to do the most good; the biggest source of money and people for the field"
+        },
+        {
+          "id": "earning-to-give",
+          "text": "Earning to give",
+          "explanation": "Taking a well-paid job in order to donate much of the money"
+        },
+        {
+          "id": "longtermism",
+          "text": "Longtermism",
+          "explanation": "View that improving the long-term future is a key moral priority of our time"
+        },
+        {
+          "id": "critiques-of-longtermism",
+          "text": "Critiques of longtermism",
+          "explanation": "Objections that it is fanatical, ignores the present or serves the rich"
+        },
+        {
+          "id": "hinge-of-history",
+          "text": "Hinge of history",
+          "explanation": "Whether we live at the most important time ever"
+        },
+        {
+          "id": "cluelessness",
+          "text": "Cluelessness",
+          "explanation": "We can't know the long-run effects of what we do, a challenge to longtermism"
+        },
+        {
+          "id": "crucial-considerations",
+          "text": "Crucial considerations",
+          "explanation": "Idea that would turn one's plans upside down if true"
+        },
+        {
+          "id": "drowning-child-singer",
+          "text": "Drowning child (Singer)",
+          "explanation": "Peter Singer's comparison between a child in a pond and people in need far away",
+          "resources": [
+            "famine-affluence-and-morality"
+          ]
+        },
+        {
+          "id": "trajectory-change",
+          "text": "Trajectory change",
+          "explanation": "Changing the long-run course of the world for the better, beyond only surviving"
+        },
+        {
+          "id": "what-we-owe-the-future-macaskill-2022",
+          "text": "What We Owe the Future (MacAskill, 2022)",
+          "explanation": "William MacAskill's 2022 book for longtermism",
+          "resources": [
+            "what-we-owe-the-future"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-risk-compared-with-other-dangers-pandemics-nuclear-war-cl",
+          "text": "AI risk compared with other dangers (pandemics, nuclear war, climate)",
+          "explanation": "Should the next million go to AI, epidemics, nuclear war or climate?"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-longtermism-is-right",
+          "text": "Whether longtermism is right",
+          "explanation": "Yes: future people count as much and are far more; no: it excuses harm today for guesses about the far future"
+        },
+        {
+          "id": "giving-money-now-vs-later",
+          "text": "Giving money now vs later",
+          "explanation": "Now: the danger comes soon; later: money put into AI can grow"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "playing-to-your-outs",
+          "text": "Playing to your outs",
+          "explanation": "Betting on the few scenarios where you can still win"
+        },
+        {
+          "id": "crunch-time",
+          "text": "Crunch time",
+          "explanation": "Short period in which decisions about AI matter most"
+        },
+        {
+          "id": "broad-and-narrow-interventions",
+          "text": "Broad and narrow interventions",
+          "explanation": "Nick Beckstead: improve the world generally or aim at one effect",
+          "resources": [
+            "on-the-overwhelming-importance-of-shaping-the-far-future"
+          ]
+        },
+        {
+          "id": "improving-institutional-decision-making-iidm",
+          "text": "Improving institutional decision-making (IIDM)",
+          "explanation": "Helping governments decide better"
+        },
+        {
+          "id": "differential-intellectual-progress",
+          "text": "Differential intellectual progress",
+          "explanation": "Push risk-lowering knowledge before risk-raising knowledge"
+        },
+        {
+          "id": "asymmetric-weapons",
+          "text": "Asymmetric weapons",
+          "explanation": "Inherently stronger for one side of a conflict than the other"
+        },
+        {
+          "id": "coceleration",
+          "text": "Coceleration",
+          "explanation": "Michael Nielsen: speed up safety together with capability",
+          "resources": [
+            "how-to-be-a-wise-optimist-about-science-and-technology"
+          ]
+        },
+        {
+          "id": "pareto-principle",
+          "text": "Pareto principle",
+          "explanation": "80-20 rule: few causes bring most of the effects"
+        },
+        {
+          "id": "qaly-and-daly",
+          "text": "QALY and DALY",
+          "explanation": "Units for comparing health benefits"
+        },
+        {
+          "id": "patient-longtermism",
+          "text": "Patient longtermism",
+          "explanation": "Save resources for a more important time later"
+        },
+        {
+          "id": "seventh-generation-principle",
+          "text": "Seventh generation principle",
+          "explanation": "Iroquois rule to think seven generations ahead"
+        },
+        {
+          "id": "cause-neutrality",
+          "text": "Cause neutrality",
+          "explanation": "Pick causes by good done, not personal ties"
+        },
+        {
+          "id": "neartermism",
+          "text": "Neartermism",
+          "explanation": "Helping beings alive today, opposite of longtermism"
+        },
+        {
+          "id": "hamming-question",
+          "text": "Hamming question",
+          "explanation": "Richard Hamming: what is the most important problem and why not work on it",
+          "resources": [
+            "you-and-your-research"
+          ]
+        },
+        {
+          "id": "thinking-at-the-margin",
+          "text": "Thinking at the margin",
+          "explanation": "What one more hour or euro adds"
+        },
+        {
+          "id": "flow-through-effects",
+          "text": "Flow-through effects",
+          "explanation": "What a good deed changes in the far future"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: giving money",
+      "items": [
+        {
+          "id": "worldview-diversification",
+          "text": "Worldview diversification",
+          "explanation": "Split money and work over several views of the world"
+        },
+        {
+          "id": "mission-hedging",
+          "text": "Mission hedging",
+          "explanation": "Invest to have more money in the worlds where it is needed most"
+        },
+        {
+          "id": "impact-certificates",
+          "text": "Impact certificates",
+          "explanation": "Tradable shares in a project's impact, investors fund early"
+        },
+        {
+          "id": "quadratic-funding",
+          "text": "Quadratic funding",
+          "explanation": "Rewards many small gifts more than a few big ones"
+        },
+        {
+          "id": "donor-chicken",
+          "text": "Donor chicken",
+          "explanation": "Each donor waits for another one to pay"
+        },
+        {
+          "id": "hits-based-giving",
+          "text": "Hits-based giving",
+          "explanation": "Bet on many long shots for a few great successes"
+        },
+        {
+          "id": "room-for-more-funding",
+          "text": "Room for more funding",
+          "explanation": "How much more money a group could use well"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Building on models",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-system",
+          "text": "AI system",
+          "explanation": "A model together with everything around it, such as tools, filters and the screen people use"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

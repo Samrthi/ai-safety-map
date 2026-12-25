@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "question-private.schema.json",
+  "title": "Question: private part",
+  "description": "Same ID as the public question.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ticked"
+  ],
+  "properties": {
+    "ticked": {
+      "description": "The day you ticked it, meaning you can respond to it well, as YYYY-MM-DD.",
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
+  "link": "https://arxiv.org/abs/1607.06520",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2016-07-21",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "algorithmic-bias"
+  ]
+}

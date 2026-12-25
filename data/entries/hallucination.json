@@ -1,0 +1,141 @@
+{
+  "name": "Hallucination",
+  "also_known_as": [
+    "Confabulation"
+  ],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "semantic-entropy",
+          "text": "Semantic entropy",
+          "explanation": "Finds made-up answers by asking several times and comparing the meanings"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "causes-biased-and-non-factual-training-data",
+          "text": "Causes (biased and non-factual training data)",
+          "explanation": "Models repeat the errors and falsehoods found in their training data"
+        },
+        {
+          "id": "effect-of-model-size-on-truthfulness",
+          "text": "Effect of model size on truthfulness",
+          "explanation": "In the TruthfulQA test of 2021 larger models gave more false answers, because they copy common errors better"
+        },
+        {
+          "id": "how-truthfulness-is-measured-truthfulqa",
+          "text": "How truthfulness is measured (TruthfulQA)",
+          "explanation": "Benchmark of questions on which people often have false beliefs"
+        },
+        {
+          "id": "invented-court-cases-and-citations",
+          "text": "Invented court cases and citations",
+          "explanation": "Lawyers and others hand in cases that a chatbot made up; hundreds of courts have seen it"
+        },
+        {
+          "id": "why-models-still-invent-facts",
+          "text": "Why models still invent facts",
+          "explanation": "Training and tests reward a confident guess more than an honest \"I don't know\""
+        },
+        {
+          "id": "do-i-know-this-entity-feature",
+          "text": "\"Do I know this entity?\" feature",
+          "explanation": "Feature that tells known from unknown names and so decides between answer and made-up answer"
+        }
+      ]
+    },
+    {
+      "list": "Mitigation techniques",
+      "items": [
+        {
+          "id": "fine-tuning-for-factuality-dpo",
+          "text": "Fine-tuning for factuality (DPO)",
+          "explanation": "Training on automatically checked facts, which lowers the number of false statements",
+          "mentions": [
+            "reinforcement-learning-from-human-feedback"
+          ]
+        },
+        {
+          "id": "retrieval",
+          "text": "Retrieval",
+          "explanation": "Giving the model documents to look up, so that answers rest on sources"
+        },
+        {
+          "id": "consistency-checks",
+          "text": "Consistency checks",
+          "explanation": "Finding mistakes by contradictions between answers"
+        },
+        {
+          "id": "reflexion",
+          "text": "Reflexion",
+          "explanation": "Agent that writes down what went wrong and tries again"
+        },
+        {
+          "id": "selection-inference-verification-chains",
+          "text": "Selection inference (verification chains)",
+          "explanation": "Method that picks facts and then draws one conclusion at a time, in a verified chain of steps"
+        },
+        {
+          "id": "expressing-degrees-of-confidence",
+          "text": "Expressing degrees of confidence",
+          "explanation": "A model says how sure it is, in words or numbers",
+          "mentions": [
+            "honesty"
+          ]
+        },
+        {
+          "id": "process-based-training",
+          "text": "Process-based training",
+          "explanation": "Rewarding the steps a person would approve of, not the outcome",
+          "mentions": [
+            "scalable-oversight"
+          ]
+        },
+        {
+          "id": "training-for-metacognition",
+          "text": "Training for metacognition",
+          "explanation": "Teaching a model to notice what it does not know"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "bullshit",
+          "text": "Bullshit",
+          "explanation": "Harry Frankfurt: talk that doesn't care about truth",
+          "resources": [
+            "on-bullshit"
+          ]
+        },
+        {
+          "id": "mata-v-avianca",
+          "text": "Mata v. Avianca",
+          "explanation": "2023: lawyers fined for citing cases invented by ChatGPT"
+        },
+        {
+          "id": "botshit",
+          "text": "Botshit",
+          "explanation": "Made-up chatbot text that people use without checking"
+        },
+        {
+          "id": "split-brain-patients",
+          "text": "Split-brain patients",
+          "explanation": "They make up reasons for what they did"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

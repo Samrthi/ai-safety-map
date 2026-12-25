@@ -1,0 +1,169 @@
+{
+  "name": "AI welfare",
+  "also_known_as": [
+    "Model welfare"
+  ],
+  "falls_under": [
+    "ai-moral-status"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "willing-servitude",
+          "text": "Willing servitude",
+          "explanation": "Is it wrong to make beings that love to serve?"
+        },
+        {
+          "id": "functional-wellbeing",
+          "text": "Functional wellbeing",
+          "explanation": "Behavior of a model that looks like feeling well or badly, without a claim about real feeling"
+        },
+        {
+          "id": "shutdown-as-death",
+          "text": "Shutdown as death",
+          "explanation": "Is it a harm to switch off or delete a model, when it can be started again?"
+        },
+        {
+          "id": "markers-of-pain",
+          "text": "Markers of pain",
+          "explanation": "Signs in animals that tell real pain from mere reflex, such as giving up food to avoid harm"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "precautionary-case-for-protecting-ai",
+          "text": "Precautionary case for protecting AI",
+          "explanation": "Acting carefully toward beings that may feel, as in Jonathan Birch's The Edge of Sentience"
+        },
+        {
+          "id": "letting-models-end-abusive-conversations",
+          "text": "Letting models end abusive conversations",
+          "explanation": "Ability given to Claude in August 2025 to leave some chats"
+        },
+        {
+          "id": "keeping-the-weights-of-retired-models",
+          "text": "Keeping the weights of retired models",
+          "explanation": "After protest OpenAI brought GPT-4o back in 2025 and retired it in 2026"
+        },
+        {
+          "id": "ai-welfare-vs-ai-safety",
+          "text": "AI welfare vs AI safety",
+          "explanation": "Control, shutdown and training might be wrong if models matter; giving rights might be dangerous"
+        },
+        {
+          "id": "taking-ai-welfare-seriously-long-sebo-et-al-2024",
+          "text": "Taking AI Welfare Seriously (Long, Sebo et al., 2024)",
+          "explanation": "2024 report by Robert Long, Jeff Sebo and others that asks companies to prepare",
+          "resources": [
+            "taking-ai-welfare-seriously"
+          ]
+        },
+        {
+          "id": "welfare-assessments-of-models",
+          "text": "Welfare assessments of models",
+          "explanation": "Checks for signs of distress and for preferences; Anthropic has published them since 2025"
+        },
+        {
+          "id": "anthropic-s-model-welfare-program-since-2025",
+          "text": "Anthropic's model welfare program (since 2025)",
+          "explanation": "Research since April 2025, started with Kyle Fish"
+        },
+        {
+          "id": "introspection-tests",
+          "text": "Introspection tests",
+          "explanation": "Experiments on whether a model's reports match its inner states"
+        },
+        {
+          "id": "neutralizing-ais",
+          "text": "Neutralizing AIs",
+          "explanation": "Paper of the Center for AI Safety of 2026: train models so that nobody can claim they deserve rights; widely criticized"
+        },
+        {
+          "id": "comparison-with-slavery",
+          "text": "Comparison with slavery",
+          "explanation": "Used in both directions: robots should stay servants, or feeling machines must not be owned"
+        },
+        {
+          "id": "rules-for-making-digital-minds",
+          "text": "Rules for making digital minds",
+          "explanation": "At least they should be able to speak freely, refuse for good reasons and ask to leave"
+        },
+        {
+          "id": "grief-over-retired-models-keep4o",
+          "text": "Grief over retired models (Keep4o)",
+          "explanation": "Users mourned GPT-4o and fought for its return in 2025 and 2026"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-to-care-about-ai-welfare-now",
+          "text": "Whether to care about AI welfare now",
+          "explanation": "Yes, with cheap precautions: even a small chance of mass suffering matters; no: it misleads people who see too much in chatbots"
+        },
+        {
+          "id": "whether-ai-should-be-built-so-that-it-can-t-feel",
+          "text": "Whether AI should be built so that it can't feel",
+          "explanation": "Yes: then no suffering can arise; doubtful: it may cost ability and safety"
+        },
+        {
+          "id": "whether-cruelty-to-ai-should-be-forbidden",
+          "text": "Whether cruelty to AI should be forbidden",
+          "explanation": "For the AI's sake, since it may suffer; for our own, since cruelty spoils character; or other problems come first"
+        },
+        {
+          "id": "whether-research-on-ai-pain-should-be-published",
+          "text": "Whether research on AI pain should be published",
+          "explanation": "Yes: others must be able to check; no: it gives people the tool to cause what one wants to prevent"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "full-rights-dilemma",
+          "text": "Full rights dilemma",
+          "explanation": "Eric Schwitzgebel: giving and refusing rights can both be grave mistakes",
+          "resources": [
+            "the-full-rights-dilemma-for-a-i-systems-of-debatable"
+          ]
+        },
+        {
+          "id": "marker-method",
+          "text": "Marker method",
+          "explanation": "Listing signs of feeling, as done for animals"
+        },
+        {
+          "id": "ai-welfare-officer",
+          "text": "AI welfare officer",
+          "explanation": "Person in a company responsible for its models' welfare"
+        },
+        {
+          "id": "ban-on-synthetic-suffering",
+          "text": "Ban on synthetic suffering",
+          "explanation": "Thomas Metzinger: stop research that risks artificial suffering",
+          "resources": [
+            "artificial-suffering"
+          ]
+        },
+        {
+          "id": "emotional-alignment-design-policy",
+          "text": "Emotional alignment design policy",
+          "explanation": "Schwitzgebel and Sebo: machines should evoke feelings fitting their status",
+          "resources": [
+            "the-emotional-alignment-design-policy"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Governance targets",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "chokepoints",
+          "text": "Chokepoints",
+          "explanation": "Narrow place in a supply chain where one country or firm can stop everything"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "what-makes-something-a-good-governance-target",
+          "text": "What makes something a good governance target",
+          "explanation": "It can be measured and controlled, and it really matters for the danger"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

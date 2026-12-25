@@ -1,0 +1,76 @@
+{
+  "name": "Suffering risk",
+  "also_known_as": [
+    "S-risks",
+    "Existential suffering risks"
+  ],
+  "falls_under": [
+    "existential-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "alignment-near-miss",
+          "text": "Alignment near miss",
+          "explanation": "An AI that almost has the right values, but a small error leads to very bad outcomes"
+        },
+        {
+          "id": "suffering-focused-ethics-sfe",
+          "text": "Suffering-focused ethics (SFE)",
+          "explanation": "A family of moral views that give priority to reducing suffering, especially intense suffering, rather than treating happiness and suffering as symmetric"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "scenarios-digital-slavery-simulated-suffering",
+          "text": "Scenarios (digital slavery, simulated suffering)",
+          "explanation": "Very many digital minds that are forced to work or made to suffer"
+        },
+        {
+          "id": "conflict-and-threats-between-ai-systems",
+          "text": "Conflict and threats between AI systems",
+          "explanation": "Using possible harm to force others, a central worry in conflicts between AIs"
+        },
+        {
+          "id": "malevolent-actors",
+          "text": "Malevolent actors",
+          "explanation": "People with harmful traits who might gain power and cause great suffering"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-s-risks-are-neglected",
+          "text": "Whether s-risks are neglected",
+          "explanation": "Risks of extreme suffering get far less attention than extinction"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "hellish-existential-catastrophe",
+          "text": "Hellish existential catastrophe",
+          "explanation": "Hyperexistential: the future is filled with suffering"
+        },
+        {
+          "id": "abolition-of-suffering",
+          "text": "Abolition of suffering",
+          "explanation": "Hedonistic imperative, David Pearce: end all pain by technology",
+          "resources": [
+            "the-hedonistic-imperative"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,299 @@
+{
+  "name": "AI timelines",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "full-automation-of-labor-faol",
+          "text": "Full automation of labor (FAOL)",
+          "explanation": "Used in expert surveys for the time when every job can be done better and cheaper by machines"
+        },
+        {
+          "id": "biological-anchors",
+          "text": "Biological anchors",
+          "explanation": "Ajeya Cotra's 2020 forecast that compares the compute for AI with that of the brain and evolution"
+        },
+        {
+          "id": "efficient-market-hypothesis-emh",
+          "text": "Efficient market hypothesis (EMH)",
+          "explanation": "Prices already contain what is publicly known; used to ask why markets don't expect AGI"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "growth-and-ai-transition-endogenous-gate-playground-epoch-ai",
+          "text": "Growth and AI Transition Endogenous (GATE) playground (Epoch AI)",
+          "explanation": "Epoch AI's model of 2025 of how automation, investment and growth feed each other, with a playground to try",
+          "resources": [
+            "gate-an-integrated-assessment-model-for-ai-automation"
+          ]
+        },
+        {
+          "id": "situational-awareness-the-decade-ahead-aschenbrenner-2024",
+          "text": "Situational Awareness: The Decade Ahead (Aschenbrenner, 2024)",
+          "explanation": "Leopold Aschenbrenner's 2024 essay series that expects AGI by 2027 and a national project",
+          "resources": [
+            "situational-awareness-article"
+          ]
+        },
+        {
+          "id": "ai-futures-model",
+          "text": "AI Futures Model",
+          "explanation": "Model of December 2025 by the AI Futures Project for timelines and takeoff",
+          "resources": [
+            "ai-futures-model"
+          ]
+        },
+        {
+          "id": "ai-2027",
+          "text": "AI 2027",
+          "explanation": "Detailed story of April 2025 in which automated AI research leads to superintelligence; one ending is good, one bad",
+          "resources": [
+            "ai-2027"
+          ]
+        },
+        {
+          "id": "the-most-important-century-karnofsky-2021",
+          "text": "The Most Important Century (Karnofsky, 2021)",
+          "explanation": "Holden Karnofsky's 2021 blog series arguing that this century may decide the long-term future",
+          "resources": [
+            "the-most-important-century"
+          ]
+        },
+        {
+          "id": "what-2026-looks-like-kokotajlo-2021",
+          "text": "What 2026 Looks Like (Kokotajlo, 2021)",
+          "explanation": "Daniel Kokotajlo's 2021 scenario, much quoted because a lot of it came true",
+          "resources": [
+            "what-2026-looks-like"
+          ]
+        },
+        {
+          "id": "can-ai-scaling-continue-through-2030-epoch-ai-2024",
+          "text": "Can AI Scaling Continue Through 2030? (Epoch AI, 2024)",
+          "explanation": "Epoch AI's 2024 study of power, chips, data and delay as limits",
+          "resources": [
+            "can-ai-scaling-continue-through-2030"
+          ]
+        },
+        {
+          "id": "oecd-scenarios-for-2030",
+          "text": "OECD scenarios for 2030",
+          "explanation": "Four pictures of 2030, from standstill to AI beyond humans",
+          "resources": [
+            "exploring-possible-ai-trajectories-through-2030"
+          ]
+        },
+        {
+          "id": "future-risks-of-frontier-ai-uk-scenarios-for-2030",
+          "text": "Future Risks of Frontier AI (UK scenarios for 2030)",
+          "explanation": "British report of 2023 with five scenarios, from Unpredictable Advanced AI and AI Wild West to AI Disappoints",
+          "resources": [
+            "future-risks-of-frontier-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "short-versus-long-timelines-2030-vs-2050-and-safety-strategy",
+          "text": "Short versus long timelines (2030 vs 2050) and safety strategy",
+          "explanation": "Expecting AGI within a few years, or only after decades",
+          "mentions": [
+            "agi"
+          ]
+        },
+        {
+          "id": "why-forecast-errors-compound-over-time",
+          "text": "Why forecast errors compound over time",
+          "explanation": "Small errors in assumed growth add up, so long forecasts get very wide",
+          "mentions": [
+            "uncertainty"
+          ]
+        },
+        {
+          "id": "aggressive-vs-conservative-parameter-settings-gate-model",
+          "text": "Aggressive vs conservative parameter settings (GATE model)",
+          "explanation": "The same model gives very different growth, depending on the settings; Epoch AI lets you try this with its GATE model",
+          "resources": [
+            "gate-an-integrated-assessment-model-for-ai-automation"
+          ]
+        },
+        {
+          "id": "economic-signs-of-coming-agi-interest-rates",
+          "text": "Economic signs of coming AGI (interest rates)",
+          "explanation": "If investors believed in fast growth or doom, interest rates would be higher"
+        },
+        {
+          "id": "capability-use-and-transformation",
+          "text": "Capability, use and transformation",
+          "explanation": "Three dates that forecasts often mix up: when AI can do something, when it is used, when society changes"
+        },
+        {
+          "id": "when-ai-could-keep-itself-alive-without-people",
+          "text": "When AI could keep itself alive without people",
+          "explanation": "Ajeya Cotra says about 2036, Timothy Lee in fifty years"
+        },
+        {
+          "id": "the-two-endings-of-ai-2027-slowdown-race",
+          "text": "The two endings of AI 2027 (slowdown, race)",
+          "explanation": "In one ending the leading project slows down and stays in control; in the other the race goes on and AI takes over",
+          "resources": [
+            "ai-2027"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Expert surveys",
+      "items": [
+        {
+          "id": "ai-impacts-survey-2022-2024",
+          "text": "AI Impacts survey (2022, 2024)",
+          "explanation": "Large surveys of AI researchers; in 2023 the median date for human-level AI fell by 13 years to 2047",
+          "resources": [
+            "thousands-of-ai-authors-on-the-future-of-ai"
+          ]
+        },
+        {
+          "id": "change-in-forecasts-between-surveys",
+          "text": "Change in forecasts between surveys",
+          "explanation": "In 2023 the median date for human-level AI fell by 13 years to 2047"
+        },
+        {
+          "id": "gap-between-hlmi-and-faol-answers",
+          "text": "Gap between HLMI and FAOL answers",
+          "explanation": "Experts give a much later date for full automation of labor than for human-level machine intelligence"
+        },
+        {
+          "id": "disagreement-between-individual-respondents",
+          "text": "Disagreement between individual respondents",
+          "explanation": "Individual researchers' answers differ very widely, from a few years to never"
+        },
+        {
+          "id": "surprising-forecasts",
+          "text": "Surprising forecasts",
+          "explanation": "Survey answers that do not fit together, such as research jobs automated long after AI beats people at every task"
+        },
+        {
+          "id": "survey-of-ai-safety-leaders-2026",
+          "text": "Survey of AI safety leaders (2026)",
+          "explanation": "59 leaders at a meeting in February gave 25 percent danger of losing everything, with AGI around 2033 in the middle",
+          "resources": [
+            "survey-of-ai-safety-leaders-2026"
+          ]
+        },
+        {
+          "id": "ai-forecasting-survey-yearly",
+          "text": "AI Forecasting Survey (yearly)",
+          "explanation": "Yearly guesses of several hundred people about next year's AI, checked afterwards (AI Digest)",
+          "resources": [
+            "2026-ai-forecasting-survey"
+          ]
+        },
+        {
+          "id": "longitudinal-expert-ai-panel-leap",
+          "text": "Longitudinal Expert AI Panel (LEAP)",
+          "explanation": "Panel of about 350 experts who make the same kinds of AI forecasts every month",
+          "resources": [
+            "longitudinal-expert-ai-panel-leap"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-agi-will-come-within-years-or-decades",
+          "text": "Whether AGI will come within years or decades",
+          "explanation": "Within a few years: Amodei, Altman; around 2030 to 2040: Hassabis, Karpathy; decades or never this way: LeCun, Marcus"
+        },
+        {
+          "id": "whether-detailed-scenarios-like-ai-2027-are-useful",
+          "text": "Whether detailed scenarios like AI 2027 are useful",
+          "explanation": "Yes: a concrete story can be checked later; no: smooth curves hide guesses, and passed dates cost trust",
+          "resources": [
+            "ai-2027"
+          ]
+        },
+        {
+          "id": "whether-to-prepare-for-the-earliest-dates",
+          "text": "Whether to prepare for the earliest dates",
+          "explanation": "Yes: being too late costs more than being too early (RAND, 2026); no: the money is then missing elsewhere"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "no-fire-alarm-for-agi",
+          "text": "No fire alarm for AGI",
+          "explanation": "Eliezer Yudkowsky: there will be no clear signal",
+          "resources": [
+            "theres-no-fire-alarm-for-artificial-general-intelligence"
+          ]
+        },
+        {
+          "id": "moving-horizon-bias",
+          "text": "Moving horizon bias",
+          "explanation": "AGI is always 15 to 25 years away"
+        },
+        {
+          "id": "technological-richter-scale",
+          "text": "Technological Richter Scale",
+          "explanation": "Nate Silver: from technology of the month to technology of the epoch",
+          "resources": [
+            "on-the-edge"
+          ]
+        },
+        {
+          "id": "wright-brothers-prediction",
+          "text": "Wright brothers prediction",
+          "explanation": "1901 \"flight is fifty years away\", flew two years later"
+        },
+        {
+          "id": "kapor-kurzweil-bet",
+          "text": "Kapor-Kurzweil bet",
+          "explanation": "2002 wager of $20, 000 on a machine passing the Turing test by 2029"
+        },
+        {
+          "id": "direct-approach",
+          "text": "Direct Approach",
+          "explanation": "Epoch AI model that derives timelines from needed computing power",
+          "resources": [
+            "the-direct-approach"
+          ]
+        },
+        {
+          "id": "semi-informative-priors",
+          "text": "Semi-informative priors",
+          "explanation": "Forecast of AGI from how long people have tried so far"
+        },
+        {
+          "id": "openbrain-deepcent-and-agent-4",
+          "text": "OpenBrain, DeepCent and Agent-4",
+          "explanation": "Invented companies and model of the AI 2027 scenario",
+          "resources": [
+            "ai-2027"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/forecasting-timelines",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-expert-surveys"
+  ]
+}

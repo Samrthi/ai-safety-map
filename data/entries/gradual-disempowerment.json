@@ -1,0 +1,220 @@
+{
+  "name": "Gradual disempowerment",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "epistemic-erosion",
+          "text": "Epistemic erosion",
+          "explanation": "A society slowly loses the ability to tell true from false, without any villain"
+        },
+        {
+          "id": "companies-owned-by-ai",
+          "text": "Companies owned by AI",
+          "explanation": "Picture of firms without humans; Narayanan calls it a nightmare even with aligned AI"
+        },
+        {
+          "id": "human-agency",
+          "text": "Human agency",
+          "explanation": "People's ability to shape their own lives and the world"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "human-obsolescence",
+          "text": "Human obsolescence",
+          "explanation": "Humans no longer being needed for work, decisions or science"
+        },
+        {
+          "id": "how-culture-economy-and-politics-could-drift-away-from-peopl",
+          "text": "How culture, economy and politics could drift away from people",
+          "explanation": "The three systems in the paper on gradual disempowerment that could stop needing people"
+        },
+        {
+          "id": "relative-vs-absolute-disempowerment",
+          "text": "Relative vs absolute disempowerment",
+          "explanation": "First people's share of influence shrinks, later they cannot change results at all"
+        },
+        {
+          "id": "handing-decisions-to-machines-courts-medicine-politics",
+          "text": "Handing decisions to machines (courts, medicine, politics)",
+          "explanation": "Handing judgments to machines in hiring, courts, medicine and politics"
+        },
+        {
+          "id": "how-to-measure-disempowerment",
+          "text": "How to measure disempowerment",
+          "explanation": "AI's share of the economy, of culture and of laws as early warning signs"
+        },
+        {
+          "id": "gradual-disempowerment-vs-power-concentration",
+          "text": "Gradual disempowerment vs power concentration",
+          "explanation": "In the second some people stay in charge, in the first perhaps nobody"
+        },
+        {
+          "id": "disempowerment-patterns-in-chats-anthropic-2026",
+          "text": "Disempowerment patterns in chats (Anthropic, 2026)",
+          "explanation": "Study of 1.5 million chats on how often users let Claude distort their view of reality or make their decisions",
+          "resources": [
+            "whos-in-charge-disempowerment-patterns-in-real-world-llm"
+          ]
+        },
+        {
+          "id": "limits-on-ai-s-influence",
+          "text": "Limits on AI's influence",
+          "explanation": "Human oversight, taxes and a ban on AI owning property as stopgaps"
+        },
+        {
+          "id": "disempowerment-even-though-every-ai-can-be-switched-off",
+          "text": "Disempowerment even though every AI can be switched off",
+          "explanation": "List of ways to lose control although every AI can be switched off"
+        }
+      ]
+    },
+    {
+      "list": "About epistemic erosion",
+      "items": [
+        {
+          "id": "epistemic-autonomy",
+          "text": "Epistemic autonomy",
+          "explanation": "Being able to form one's own beliefs instead of taking them from a machine"
+        },
+        {
+          "id": "epistemic-security",
+          "text": "Epistemic security",
+          "explanation": "Protecting a society's ability to find out and agree on what is true"
+        },
+        {
+          "id": "epistemic-commons-shared-knowledge",
+          "text": "Epistemic commons (shared knowledge)",
+          "explanation": "Shared knowledge and trust that a society lives from; AI uses them up and may damage them"
+        },
+        {
+          "id": "knowledge-collapse",
+          "text": "Knowledge collapse",
+          "explanation": "Websites such as Stack Overflow or Wikipedia lose visitors and writers to chatbots"
+        },
+        {
+          "id": "attention-economy",
+          "text": "Attention economy",
+          "explanation": "Business in which people's attention is what is sold"
+        },
+        {
+          "id": "homogenization-of-ideas",
+          "text": "Homogenization of ideas",
+          "explanation": "Everyone's writing and ideas become more alike through the same models"
+        },
+        {
+          "id": "cognitive-security-cogsec",
+          "text": "Cognitive security (CogSec)",
+          "explanation": "Keeping people in charge of their own beliefs and acts while machines talk ever better"
+        },
+        {
+          "id": "information-integrity",
+          "text": "Information integrity",
+          "explanation": "Term of the UN and OECD for a public space with reliable information"
+        },
+        {
+          "id": "collective-cognitive-atrophy",
+          "text": "Collective cognitive atrophy",
+          "explanation": "A society forgets how to think because it leaves thinking to agents"
+        }
+      ]
+    },
+    {
+      "list": "Mechanisms of epistemic erosion",
+      "items": [
+        {
+          "id": "ai-replacing-human-experts-as-authorities-authority-displace",
+          "text": "AI replacing human experts as authorities (authority displacement)",
+          "explanation": "People ask the AI, which is always there and sounds sure, instead of experts"
+        },
+        {
+          "id": "volume-overwhelming-verification",
+          "text": "Volume overwhelming verification",
+          "explanation": "AI can produce more content than people can check"
+        },
+        {
+          "id": "increasingly-convincing-impersonation-authenticity-degradati",
+          "text": "Increasingly convincing impersonation (authenticity degradation)",
+          "explanation": "AI imitation of real people and sources gets so good that the real ones cannot be told apart"
+        },
+        {
+          "id": "personalized-reality-fragmentation",
+          "text": "Personalized reality fragmentation",
+          "explanation": "Each person gets their own AI-made view of the world, so people share fewer common facts"
+        },
+        {
+          "id": "epistemic-learned-helplessness",
+          "text": "Epistemic learned helplessness",
+          "explanation": "Giving up on finding out what is true because everything could be fake or persuasive"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-people-can-lose-control-even-with-aligned-ai",
+          "text": "Whether people can lose control even with aligned AI",
+          "explanation": "Kulveit and others, 2025: even aligned AI could slowly push people out of the economy, culture and the state"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "production-web",
+          "text": "Production Web",
+          "explanation": "Andrew Critch: companies run by AI that leave human needs behind",
+          "resources": [
+            "what-multipolar-failure-looks-like-and-robust-agent-agnostic"
+          ]
+        },
+        {
+          "id": "ikigai-risk",
+          "text": "Ikigai risk",
+          "explanation": "I-risk, Roman Yampolskiy: people live on but lose all meaning",
+          "resources": [
+            "dangers-of-superintelligent-ai"
+          ]
+        },
+        {
+          "id": "you-get-what-you-measure",
+          "text": "You get what you measure",
+          "explanation": "Paul Christiano: society slowly loses what it really wanted",
+          "resources": [
+            "what-failure-looks-like"
+          ]
+        },
+        {
+          "id": "boiling-frog",
+          "text": "Boiling frog",
+          "explanation": "Slow change gets no reaction until too late"
+        },
+        {
+          "id": "ais-without-principals",
+          "text": "AIs without principals",
+          "explanation": "Jan Kulveit: capital and AI that no person owns or directs",
+          "resources": [
+            "post-on-better-questions-about-the-economics-of-agi"
+          ]
+        },
+        {
+          "id": "ai-pets",
+          "text": "AI pets",
+          "explanation": "People who live well under a superintelligence but have nothing to decide"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

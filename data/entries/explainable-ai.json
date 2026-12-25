@@ -1,0 +1,181 @@
+{
+  "name": "Explainable AI",
+  "also_known_as": [
+    "XAI"
+  ],
+  "falls_under": [
+    "interpretability"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "feature-attribution",
+          "text": "Feature attribution",
+          "explanation": "Collective name for methods that show how much each part of the input counted"
+        },
+        {
+          "id": "saliency-maps",
+          "text": "Saliency maps",
+          "explanation": "Highlighting the parts of an input that mattered"
+        },
+        {
+          "id": "lime-and-shap",
+          "text": "LIME and SHAP",
+          "explanation": "Two popular methods that explain single decisions by approximating the model"
+        },
+        {
+          "id": "influence-functions",
+          "text": "Influence functions",
+          "explanation": "Finding which training examples led to an output"
+        },
+        {
+          "id": "faithfulness-vs-plausibility",
+          "text": "Faithfulness vs plausibility",
+          "explanation": "Whether an explanation shows the true cause, compared with whether it only sounds good"
+        },
+        {
+          "id": "counterfactual-simulatability",
+          "text": "Counterfactual simulatability",
+          "explanation": "A good explanation lets you predict what the model does when something changes"
+        },
+        {
+          "id": "integrated-gradients-and-deeplift",
+          "text": "Integrated gradients and DeepLIFT",
+          "explanation": "Two older ways to show which part of an input decided the output"
+        },
+        {
+          "id": "class-activation-maps-cam-grad-cam",
+          "text": "Class activation maps (CAM, Grad-CAM)",
+          "explanation": "Heat map over a picture that shows which areas made an image model decide as it did"
+        },
+        {
+          "id": "counterfactual-explanation",
+          "text": "Counterfactual explanation",
+          "explanation": "Telling a person what would have to change for another decision"
+        },
+        {
+          "id": "interpretable-by-design",
+          "text": "Interpretable by design",
+          "explanation": "Building models that people can understand from the start"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "attention-is-not-explanation",
+          "text": "\"Attention is not explanation\"",
+          "explanation": "Dispute since 2019 on whether attention weights show why a model answered",
+          "resources": [
+            "attention-is-not-explanation"
+          ]
+        },
+        {
+          "id": "sanity-checks-for-saliency-maps-2018",
+          "text": "Sanity Checks for Saliency Maps (2018)",
+          "explanation": "2018 paper that showed some popular explanation pictures hardly depend on the model",
+          "resources": [
+            "sanity-checks-for-saliency-maps"
+          ]
+        },
+        {
+          "id": "interpretability-vs-explainability",
+          "text": "Interpretability vs explainability",
+          "explanation": "Understanding the mechanism, compared with giving users a reason"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "explaining-opaque-models-vs-using-simple-ones",
+          "text": "Explaining opaque models vs using simple ones",
+          "explanation": "Simple: explanations of opaque models are guesses; opaque: images and language need large models"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "concept-bottleneck-model",
+          "text": "Concept bottleneck model",
+          "explanation": "Decides only through concepts people can read"
+        },
+        {
+          "id": "rashomon-effect",
+          "text": "Rashomon effect",
+          "explanation": "Many different models explain the same data equally well"
+        },
+        {
+          "id": "post-hoc-explanation",
+          "text": "Post-hoc explanation",
+          "explanation": "Explanation made afterward from outside the model"
+        },
+        {
+          "id": "inherently-interpretable-models",
+          "text": "Inherently interpretable models",
+          "explanation": "Simple enough to read directly, ante-hoc"
+        },
+        {
+          "id": "generalized-additive-models-gam",
+          "text": "Generalized additive models (GAM)",
+          "explanation": "Add up one curve per input"
+        },
+        {
+          "id": "accuracy-interpretability-trade-off",
+          "text": "Accuracy-interpretability trade-off",
+          "explanation": "Claim that readable models do worse on hard tasks"
+        },
+        {
+          "id": "global-vs-local-explanations",
+          "text": "Global vs local explanations",
+          "explanation": "Whole model vs a single answer"
+        },
+        {
+          "id": "gradient-saturation",
+          "text": "Gradient saturation",
+          "explanation": "Why some heat maps miss important inputs"
+        },
+        {
+          "id": "activation-atlas",
+          "text": "Activation atlas",
+          "explanation": "Map of the pictures that make neurons fire"
+        },
+        {
+          "id": "network-dissection",
+          "text": "Network dissection",
+          "explanation": "Finding which neurons stand for which visual concept"
+        },
+        {
+          "id": "layer-wise-relevance-propagation-lrp",
+          "text": "Layer-wise relevance propagation (LRP)",
+          "explanation": "Shares out credit among the inputs"
+        },
+        {
+          "id": "prototypical-part-networks-protopnet",
+          "text": "Prototypical part networks (ProtoPNet)",
+          "explanation": "Explain with \"this looks like that\""
+        },
+        {
+          "id": "partial-dependence-plot",
+          "text": "Partial dependence plot",
+          "explanation": "Curve of how the average answer changes with one input"
+        },
+        {
+          "id": "four-principles-of-explainable-ai",
+          "text": "Four Principles of Explainable AI",
+          "explanation": "NIST: reason, understandable, correct, know your limits",
+          "resources": [
+            "four-principles-of-explainable-artificial-intelligence"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,156 @@
+{
+  "name": "Misuse risk",
+  "also_known_as": [
+    "Malicious use"
+  ],
+  "falls_under": [
+    "ai-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "dual-use",
+          "text": "Dual use",
+          "explanation": "Property of a technology or result that can be used for good and for harm"
+        },
+        {
+          "id": "ai-proliferation",
+          "text": "AI proliferation",
+          "explanation": "Spread of dangerous AI abilities to more and more people and states"
+        },
+        {
+          "id": "uplift",
+          "text": "Uplift",
+          "explanation": "How much AI improves what a person could do otherwise, for example a novice with a biology problem"
+        },
+        {
+          "id": "threat-actors",
+          "text": "Threat actors",
+          "explanation": "Person or group that wants to do harm, from lone wolves to states"
+        },
+        {
+          "id": "chemical-biological-radiological-and-nuclear-risks-cbrn",
+          "text": "Chemical, biological, radiological and nuclear risks (CBRN)",
+          "explanation": "Standard name for weapons of mass destruction; frontier policies treat AI help with them as a key danger"
+        },
+        {
+          "id": "information-hazard",
+          "text": "Information hazard",
+          "explanation": "True information that can cause harm when it spreads"
+        },
+        {
+          "id": "lone-wolf-attackers",
+          "text": "Lone-wolf attackers",
+          "explanation": "Single attacker without a group, the case that AI help may change most"
+        },
+        {
+          "id": "democratization-of-harm",
+          "text": "Democratization of harm",
+          "explanation": "Fear that powerful technology puts mass destruction within reach of many"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "top-down-vs-bottom-up-misuse",
+          "text": "Top-down vs bottom-up misuse",
+          "explanation": "Misuse planned by big organizations or states versus by many individuals acting alone"
+        },
+        {
+          "id": "groups-that-might-unleash-ais-on-purpose-e-g-accelerationism",
+          "text": "Groups that might unleash AIs on purpose (e.g. accelerationism)",
+          "explanation": "Some people want AI to grow without limits or even to replace humanity"
+        },
+        {
+          "id": "how-ai-capabilities-spread-open-publication-model-theft-tale",
+          "text": "How AI capabilities spread (open publication, model theft, talent, hardware)",
+          "explanation": "Ways in which an ability reaches more and more people"
+        },
+        {
+          "id": "why-ai-spreads-more-easily-than-nuclear-weapons",
+          "text": "Why AI spreads more easily than nuclear weapons",
+          "explanation": "AI is software that can be copied cheaply, while nuclear weapons need rare materials and plants"
+        },
+        {
+          "id": "the-malicious-use-of-artificial-intelligence-brundage-et-al",
+          "text": "The Malicious Use of Artificial Intelligence (Brundage et al., 2018)",
+          "explanation": "2018 report by Miles Brundage and others that shaped the topic",
+          "resources": [
+            "the-malicious-use-of-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "terrorist-use-of-ai",
+          "text": "Terrorist use of AI",
+          "explanation": "How terrorists could use AI for propaganda, planning and possibly weapons"
+        },
+        {
+          "id": "nuclear-and-radiological-uplift",
+          "text": "Nuclear and radiological uplift",
+          "explanation": "Help with nuclear or radioactive weapons, judged harder because materials are controlled"
+        },
+        {
+          "id": "attackers-who-planned-with-a-chatbot",
+          "text": "Attackers who planned with a chatbot",
+          "explanation": "Cases since 2025 in which attackers planned with a chatbot; must companies warn the police?"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-many-people-would-cause-mass-harm-if-they-could",
+          "text": "Whether many people would cause mass harm if they could",
+          "explanation": "Research on terrorism as a guide to how dangerous free access to AI is"
+        },
+        {
+          "id": "whether-ai-helps-beginners-or-experts-more",
+          "text": "Whether AI helps beginners or experts more",
+          "explanation": "Beginners gain knowledge they could never have learned; experts are the ones who can really use the advice"
+        },
+        {
+          "id": "whether-dangerous-findings-should-be-kept-secret",
+          "text": "Whether dangerous findings should be kept secret",
+          "explanation": "Some knowledge helps attackers far more than defenders; yet open discussion finds mistakes and shows dangers early"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "adaptation-buffer",
+          "text": "Adaptation buffer",
+          "explanation": "Time until attackers have a new capability"
+        },
+        {
+          "id": "semi-anarchic-default-condition",
+          "text": "Semi-anarchic default condition",
+          "explanation": "Nick Bostrom: today's world of weak order and every motive",
+          "resources": [
+            "the-vulnerable-world-hypothesis"
+          ]
+        },
+        {
+          "id": "nuclear-terrorism",
+          "text": "Nuclear terrorism",
+          "explanation": "Model case for small groups with great power"
+        },
+        {
+          "id": "recipes-for-ruin",
+          "text": "Recipes for ruin",
+          "explanation": "Michael Nielsen: simple ways to cause disaster that understanding might reveal",
+          "resources": [
+            "how-to-be-a-wise-optimist-about-science-and-technology"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

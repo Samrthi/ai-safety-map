@@ -1,0 +1,95 @@
+{
+  "name": "Systemic risk",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "decisive-systemic-risk-systemic-collapse-going-out-with-a-ba",
+          "text": "Decisive systemic risk (Systemic collapse, Going out with a bang)",
+          "explanation": "In Paul Christiano's picture of failure: AI systems that seek influence break down together, all at once"
+        },
+        {
+          "id": "accumulative-systemic-risk-going-out-with-a-whimper",
+          "text": "Accumulative systemic risk (Going out with a whimper)",
+          "explanation": "In Paul Christiano's picture of failure: society slowly loses touch with what it really wanted"
+        },
+        {
+          "id": "structural-risk",
+          "text": "Structural risk",
+          "explanation": "Harm that comes from how AI changes incentives, competition or institutions, without a guilty person or a broken system"
+        },
+        {
+          "id": "multipolar-failure",
+          "text": "Multipolar failure",
+          "explanation": "Disaster that comes from the interplay of many AI systems or actors, not from one rogue system"
+        },
+        {
+          "id": "tipping-points",
+          "text": "Tipping points",
+          "explanation": "Point at which a small change shifts a whole system"
+        },
+        {
+          "id": "algorithmic-monoculture",
+          "text": "Algorithmic monoculture",
+          "explanation": "Many actors use the same model, so they all make the same mistake at the same time"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "flash-crash-2010",
+          "text": "Flash crash (2010)",
+          "explanation": "Very fast market collapse driven by automated trading, as on 6 May 2010, the usual example of AI systems reacting to each other"
+        },
+        {
+          "id": "crowdstrike-outage-2024",
+          "text": "CrowdStrike outage (2024)",
+          "explanation": "A faulty security update of July 2024 stopped millions of computers at once"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-structural-risks-are-a-kind-of-their-own",
+          "text": "Whether structural risks are a kind of their own",
+          "explanation": "Yes: AI can push states and firms into harm although nobody misuses it and nothing breaks; no: such pressures shape all accidents and misuse"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "butterfly-effect",
+          "text": "Butterfly effect",
+          "explanation": "Tiny differences at the start lead to big ones later"
+        },
+        {
+          "id": "self-organized-criticality",
+          "text": "Self-organized criticality",
+          "explanation": "Systems that push themselves to the edge of collapse"
+        },
+        {
+          "id": "blackouts-of-2003",
+          "text": "Blackouts of 2003",
+          "explanation": "One fault switched off half a country"
+        },
+        {
+          "id": "robust-agent-agnostic-processes-raaps",
+          "text": "Robust agent-agnostic processes (RAAPs)",
+          "explanation": "Markets or arms races that end badly whoever takes part"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

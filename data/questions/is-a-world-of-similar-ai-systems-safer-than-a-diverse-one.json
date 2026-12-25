@@ -1,0 +1,8 @@
+{
+  "prompt": "Is a world of similar AI systems safer than a diverse one?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-takeoff",
+  "belongs_to": [
+    "ai-takeoff"
+  ]
+}

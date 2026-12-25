@@ -1,0 +1,54 @@
+{
+  "name": "AI futures",
+  "also_known_as": [
+    "The future of AI"
+  ],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "noosphere",
+          "text": "Noosphere",
+          "explanation": "Vernadsky and Teilhard de Chardin: layer of thought around the Earth",
+          "resources": [
+            "the-biosphere-and-the-noosphere"
+          ]
+        },
+        {
+          "id": "omega-point",
+          "text": "Omega Point",
+          "explanation": "Teilhard de Chardin: the universe moves toward one final union",
+          "resources": [
+            "the-phenomenon-of-man"
+          ]
+        },
+        {
+          "id": "dataism",
+          "text": "Dataism",
+          "explanation": "Yuval Harari: belief that puts the flow of data above people",
+          "resources": [
+            "homo-deus"
+          ]
+        },
+        {
+          "id": "singularitarianism",
+          "text": "Singularitarianism",
+          "explanation": "Movement expecting a technological singularity and wanting it to go well"
+        },
+        {
+          "id": "cosmists-and-terrans",
+          "text": "Cosmists and Terrans",
+          "explanation": "Hugo de Garis: for and against building godlike machines",
+          "resources": [
+            "the-artilect-war"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

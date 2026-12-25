@@ -1,0 +1,68 @@
+{
+  "name": "Constitutional AI",
+  "also_known_as": [
+    "CAI"
+  ],
+  "falls_under": [
+    "post-training"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "reinforcement-learning-from-ai-feedback-rlaif",
+          "text": "Reinforcement learning from AI feedback (RLAIF)",
+          "explanation": "Feedback from a model instead of people"
+        },
+        {
+          "id": "supervised-constitutional-ai-sl-cai",
+          "text": "Supervised constitutional AI (SL-CAI)",
+          "explanation": "First stage of Constitutional AI: the model critiques and rewrites its own answers by principles, then is fine-tuned on them"
+        },
+        {
+          "id": "rl-constitutional-ai-rl-cai",
+          "text": "RL constitutional AI (RL-CAI)",
+          "explanation": "Second stage: an AI judges answers by the principles and gives the reward for reinforcement learning"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-critique-and-revision-work",
+          "text": "How critique and revision work",
+          "explanation": "The model writes an answer, critiques it against a principle, then rewrites it"
+        },
+        {
+          "id": "collective-constitutional-ai",
+          "text": "Collective Constitutional AI",
+          "explanation": "2023 experiment by Anthropic and the Collective Intelligence Project in which about 1,000 Americans helped write the principles",
+          "resources": [
+            "collective-constitutional-ai"
+          ]
+        },
+        {
+          "id": "constitutional-ai-harmlessness-from-ai-feedback-bai-et-al-20",
+          "text": "Constitutional AI: Harmlessness from AI Feedback (Bai et al., 2022)",
+          "explanation": "Anthropic's paper of 2022 in which a model corrects itself by written principles",
+          "resources": [
+            "constitutional-ai-paper"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "inverse-constitutional-ai",
+          "text": "Inverse constitutional AI",
+          "explanation": "Reads written rules out of people's choices"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

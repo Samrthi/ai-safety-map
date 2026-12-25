@@ -1,0 +1,15 @@
+{
+  "title": "Training Compute-Optimal Large Language Models",
+  "link": "https://arxiv.org/abs/2203.15556",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2022-03-29",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "scaling-laws"
+  ]
+}

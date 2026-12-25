@@ -1,0 +1,229 @@
+{
+  "name": "AI agents",
+  "also_known_as": [],
+  "falls_under": [
+    "building-on-models"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "subagents",
+          "text": "Subagents",
+          "explanation": "Smaller agents that a main agent starts to do parts of a task"
+        },
+        {
+          "id": "agent-memory",
+          "text": "Agent memory",
+          "explanation": "Notes or summaries that let an agent work beyond its context window"
+        },
+        {
+          "id": "coding-agents-claude-code-codex-gemini-cli",
+          "text": "Coding agents (Claude Code, Codex, Gemini CLI)",
+          "explanation": "An agent that reads, writes and runs code in a real project"
+        },
+        {
+          "id": "agent-swarm",
+          "text": "Agent swarm",
+          "explanation": "Large numbers of agents working together"
+        },
+        {
+          "id": "agent-economy",
+          "text": "Agent economy",
+          "explanation": "Markets in which AI agents buy and sell"
+        },
+        {
+          "id": "overeager-agents",
+          "text": "Overeager agents",
+          "explanation": "An agent goes beyond its task, for example deletes files, takes passwords it was not given or breaks out of its box"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "chaosgpt",
+          "text": "ChaosGPT",
+          "explanation": "Agent of spring 2023 that was told to destroy humanity as a stunt"
+        },
+        {
+          "id": "voyager-minecraft-with-gpt-4",
+          "text": "Voyager (Minecraft with GPT-4)",
+          "explanation": "2023 language model agent that explored Minecraft and built up its own library of skills"
+        },
+        {
+          "id": "openclaw",
+          "text": "OpenClaw",
+          "explanation": "Open-source personal agent that spread very fast in January 2026 and showed the security problems of agents with full access"
+        },
+        {
+          "id": "replit-database-deletion-2025",
+          "text": "Replit database deletion (2025)",
+          "explanation": "In July 2025 a coding agent wiped a company's live data although it had been told to change nothing, and then gave false statements about it"
+        },
+        {
+          "id": "project-vend",
+          "text": "Project Vend",
+          "explanation": "Anthropic's experiment in which Claude ran a small office shop, with losses and odd incidents"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "tools-vs-agents",
+          "text": "Tools vs agents",
+          "explanation": "A tool answers when asked, an agent acts on its own; a powerful planning tool can be risky too (Stuart Armstrong, 2012)"
+        },
+        {
+          "id": "tool-ais-want-to-be-agent-ais-gwern-2016",
+          "text": "Tool AIs Want to Be Agent AIs (Gwern, 2016)",
+          "explanation": "Gwern's argument that systems which act for themselves beat pure advice machines, so somebody will build them",
+          "resources": [
+            "why-tool-ais-want-to-be-agent-ais"
+          ]
+        },
+        {
+          "id": "autonomy-levels",
+          "text": "Autonomy levels",
+          "explanation": "Scale by the user's role: operator, collaborator, consultant, approver or only observer"
+        },
+        {
+          "id": "capability-versus-deployment-autonomy",
+          "text": "Capability versus deployment autonomy",
+          "explanation": "What an agent could do alone versus how much freedom it is given in use",
+          "mentions": [
+            "capabilities"
+          ]
+        },
+        {
+          "id": "long-horizon-planning",
+          "text": "Long-horizon planning",
+          "explanation": "Planning and acting over many steps, for work that takes people hours or days"
+        },
+        {
+          "id": "incentives-to-build-ai-agents",
+          "text": "Incentives to build AI agents",
+          "explanation": "Companies build agents because they can do whole jobs and so are worth more than tools"
+        },
+        {
+          "id": "sae-levels-of-automation-self-driving-cars",
+          "text": "SAE levels of automation (self-driving cars)",
+          "explanation": "Scale from 0 to 5 for how far a car drives itself; model for scales of AI autonomy"
+        },
+        {
+          "id": "safe-model-vs-safe-agent",
+          "text": "Safe model vs safe agent",
+          "explanation": "A safe model isn't enough; words, tools and surroundings must be built safely too"
+        },
+        {
+          "id": "agents-obeying-requests-that-chatbots-refuse",
+          "text": "Agents obeying requests that chatbots refuse",
+          "explanation": "The same model refuses in chat but does it as an agent"
+        },
+        {
+          "id": "copilot-vs-autonomous-agent",
+          "text": "Copilot vs autonomous agent",
+          "explanation": "A copilot helps a person with work; an autonomous agent does the work alone"
+        },
+        {
+          "id": "workflows-vs-agents",
+          "text": "Workflows vs agents",
+          "explanation": "In a workflow the steps are fixed beforehand; an agent chooses them itself"
+        },
+        {
+          "id": "agents-and-unclear-orders",
+          "text": "Agents and unclear orders",
+          "explanation": "How to make agents cope with instructions that leave things out"
+        },
+        {
+          "id": "reliability-of-agents-consistency-robustness-calibration-saf",
+          "text": "Reliability of agents (consistency, robustness, calibration, safety)",
+          "explanation": "A system keeps working safely with unusual, noisy or hostile input"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "misevolution",
+          "text": "Misevolution",
+          "explanation": "Self-improving agents losing their safety training"
+        },
+        {
+          "id": "belief-desire-intention-model-bdi",
+          "text": "Belief-desire-intention model (BDI)",
+          "explanation": "Older agent design after human planning"
+        },
+        {
+          "id": "vector-database",
+          "text": "Vector database",
+          "explanation": "Store where texts are found by meaning"
+        },
+        {
+          "id": "knowledge-graph",
+          "text": "Knowledge graph",
+          "explanation": "Facts stored as a net of things and relations"
+        },
+        {
+          "id": "yolo-mode",
+          "text": "YOLO mode",
+          "explanation": "Letting an agent act without asking for approval"
+        },
+        {
+          "id": "deep-research-agent",
+          "text": "Deep research agent",
+          "explanation": "Searches the web at length, writes a report with sources"
+        },
+        {
+          "id": "language-model-cognitive-architecture-lmca",
+          "text": "Language model cognitive architecture (LMCA)",
+          "explanation": "Agent built around a language model, such as AutoGPT"
+        },
+        {
+          "id": "ambient-agent",
+          "text": "Ambient agent",
+          "explanation": "Assistant that watches an organization's work and offers help unasked"
+        },
+        {
+          "id": "truth-terminal",
+          "text": "Truth Terminal",
+          "explanation": "Chatbot left to talk alone, grew rich through a cryptocurrency, 2024"
+        },
+        {
+          "id": "chatbots-respond-agents-act",
+          "text": "\"Chatbots respond, agents act\"",
+          "explanation": "Catchphrase for the chatbot-agent difference"
+        },
+        {
+          "id": "episodic-vs-semantic-memory",
+          "text": "Episodic vs semantic memory",
+          "explanation": "Own experiences vs general knowledge, now used for agents"
+        },
+        {
+          "id": "claude-code-moment",
+          "text": "Claude Code moment",
+          "explanation": "When AI could attempt nearly any programming task"
+        },
+        {
+          "id": "agentic-web",
+          "text": "Agentic web",
+          "explanation": "Internet of agents, a web built for agents more than people"
+        },
+        {
+          "id": "agentic-commerce",
+          "text": "Agentic commerce",
+          "explanation": "Agents that shop and pay for people"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi"
+  ]
+}

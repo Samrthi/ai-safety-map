@@ -1,0 +1,225 @@
+{
+  "name": "Misconceptions",
+  "also_known_as": [
+    "Common misconceptions about AI"
+  ],
+  "falls_under": [
+    "risk-communication"
+  ],
+  "to_know": [
+    {
+      "list": "About AI risk",
+      "items": [
+        {
+          "id": "ai-only-does-what-it-is-programmed-to-do",
+          "text": "\"AI only does what it is programmed to do\"",
+          "explanation": "Modern models are grown through training, not written line by line"
+        },
+        {
+          "id": "ai-must-be-evil-or-conscious-to-be-dangerous",
+          "text": "\"AI must be evil or conscious to be dangerous\"",
+          "explanation": "Risk needs neither hatred nor consciousness, only capability and goals that conflict with ours"
+        },
+        {
+          "id": "ai-needs-a-robot-body-to-do-harm",
+          "text": "\"AI needs a robot body to do harm\"",
+          "explanation": "Software can act through the internet, money and people"
+        },
+        {
+          "id": "superintelligence-would-be-wise-and-kind",
+          "text": "\"Superintelligence would be wise and kind\"",
+          "explanation": "Contradicts the orthogonality thesis, although some philosophers disagree"
+        },
+        {
+          "id": "ai-safety-people-are-against-technology",
+          "text": "\"AI safety people are against technology\"",
+          "explanation": "Many work in the industry and hope for great benefits"
+        },
+        {
+          "id": "we-can-just-switch-it-off",
+          "text": "\"We can just switch it off\"",
+          "explanation": "Copies, dependence on the system and the system's own efforts may prevent that"
+        },
+        {
+          "id": "a-model-that-passes-the-tests-is-safe",
+          "text": "\"A model that passes the tests is safe\"",
+          "explanation": "Tests can miss abilities, and models may notice them"
+        },
+        {
+          "id": "intelligence-beyond-humans-is-impossible",
+          "text": "\"Intelligence beyond humans is impossible\"",
+          "explanation": "Hawking and others answer that no law of nature forbids it"
+        },
+        {
+          "id": "we-can-use-asimov-s-laws",
+          "text": "\"We can use Asimov's laws\"",
+          "explanation": "Words like \"harm\" are too vague for a rule, and Asimov's stories show how the laws fail"
+        },
+        {
+          "id": "it-will-understand-what-we-meant",
+          "text": "\"It will understand what we meant\"",
+          "explanation": "Understanding what people want is not the same as wanting it"
+        },
+        {
+          "id": "a-slow-takeoff-is-a-safe-takeoff",
+          "text": "\"A slow takeoff is a safe takeoff\"",
+          "explanation": "Slow change gives time to react, but people can also lose influence bit by bit"
+        },
+        {
+          "id": "no-disaster-has-happened-so-it-is-safe",
+          "text": "\"No disaster has happened, so it is safe\"",
+          "explanation": "Weak evidence, because future systems are stronger and used more widely"
+        },
+        {
+          "id": "why-can-t-we-just-easy-solutions",
+          "text": "\"Why can't we just ...?\" (easy solutions)",
+          "explanation": "Collection of simple ideas that don't work, such as fixed laws, a box or an order to be good"
+        },
+        {
+          "id": "rlhf-solves-alignment",
+          "text": "\"RLHF solves alignment\"",
+          "explanation": "Human feedback shapes behavior that people can judge, not what lies behind it"
+        },
+        {
+          "id": "alignment-is-just-censorship",
+          "text": "\"Alignment is just censorship\"",
+          "explanation": "Safety training covers honesty, control and goals, not only which topics are allowed"
+        },
+        {
+          "id": "a-warning-shot-will-make-everybody-act",
+          "text": "\"A warning shot will make everybody act\"",
+          "explanation": "Past accidents often led to little change, or to the wrong change"
+        },
+        {
+          "id": "killer-robots-look-like-the-terminator",
+          "text": "\"Killer robots look like the Terminator\"",
+          "explanation": "Most are drones, mines or missiles that choose their target"
+        },
+        {
+          "id": "ai-safety-began-with-bostrom-s-book",
+          "text": "\"AI safety began with Bostrom's book\"",
+          "explanation": "Norbert Wiener, Alan Turing and I. J. Good warned decades earlier"
+        }
+      ]
+    },
+    {
+      "list": "About how AI works",
+      "items": [
+        {
+          "id": "it-only-predicts-the-next-word-so-it-can-t-be-dangerous",
+          "text": "\"It only predicts the next word, so it can't be dangerous\"",
+          "explanation": "Simple training goals can lead to complex abilities"
+        },
+        {
+          "id": "a-language-model-looks-things-up-in-a-database",
+          "text": "\"A language model looks things up in a database\"",
+          "explanation": "It answers from its weights, unless it is connected to a search"
+        },
+        {
+          "id": "more-parameters-means-more-ability",
+          "text": "\"More parameters means more ability\"",
+          "explanation": "Data, method and later training count as much as size"
+        },
+        {
+          "id": "the-system-prompt-is-secret",
+          "text": "\"The system prompt is secret\"",
+          "explanation": "It can often be drawn out of the model and is no protection"
+        },
+        {
+          "id": "interpretability-already-lets-us-read-minds",
+          "text": "\"Interpretability already lets us read minds\"",
+          "explanation": "Tools explain small parts and can mislead"
+        },
+        {
+          "id": "an-ai-judge-is-neutral",
+          "text": "\"An AI judge is neutral\"",
+          "explanation": "It prefers its own style, longer texts and the first answer"
+        },
+        {
+          "id": "asking-for-permission-each-time-makes-agents-safe",
+          "text": "\"Asking for permission each time makes agents safe\"",
+          "explanation": "People soon click yes, and a prompt is not a real barrier"
+        },
+        {
+          "id": "looking-things-up-ends-hallucination",
+          "text": "\"Looking things up ends hallucination\"",
+          "explanation": "Looking up documents helps, but the model can still misread or invent"
+        },
+        {
+          "id": "fairness-is-one-number",
+          "text": "\"Fairness is one number\"",
+          "explanation": "There are several definitions, and they cannot all be met at once"
+        },
+        {
+          "id": "leaving-out-race-and-sex-makes-a-system-fair",
+          "text": "\"Leaving out race and sex makes a system fair\"",
+          "explanation": "Other data, such as the postcode, give them away"
+        }
+      ]
+    },
+    {
+      "list": "About rules",
+      "items": [
+        {
+          "id": "the-eu-ai-act-bans-ai",
+          "text": "\"The EU AI Act bans AI\"",
+          "explanation": "It forbids a few uses and sets duties for risky ones; most systems are hardly touched"
+        },
+        {
+          "id": "america-has-no-rules-for-ai",
+          "text": "\"America has no rules for AI\"",
+          "explanation": "Agencies use existing law, and the states passed many new laws"
+        },
+        {
+          "id": "safety-institutes-approve-models",
+          "text": "\"Safety institutes approve models\"",
+          "explanation": "They test and advise; none of them can forbid a release"
+        },
+        {
+          "id": "china-doesn-t-care-about-ai-safety",
+          "text": "\"China doesn't care about AI safety\"",
+          "explanation": "It has its own rules, tests and institutes, though the focus differs"
+        },
+        {
+          "id": "there-is-already-a-world-authority-for-ai",
+          "text": "\"There is already a world authority for AI\"",
+          "explanation": "So far there are only panels, dialogues and proposals"
+        },
+        {
+          "id": "deepseek-shows-that-export-controls-failed",
+          "text": "\"DeepSeek shows that export controls failed\"",
+          "explanation": "Disputed: the company used older legal chips and stocks, and says itself that it lacks computing"
+        },
+        {
+          "id": "a-president-s-order-can-cancel-state-laws",
+          "text": "\"A president's order can cancel state laws\"",
+          "explanation": "Only Congress or a court can do that"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "giant-cheesecake-fallacy",
+          "text": "Giant Cheesecake Fallacy",
+          "explanation": "Assuming a superintelligence will do something just because it could",
+          "resources": [
+            "artificial-intelligence-as-a-positive-and-negative-factor"
+          ]
+        },
+        {
+          "id": "anthropomorphic-optimism",
+          "text": "Anthropomorphic optimism",
+          "explanation": "Expecting another kind of mind to choose plans we like"
+        },
+        {
+          "id": "inner-drive-fallacy",
+          "text": "Inner drive fallacy",
+          "explanation": "Reading an own will into an AI because it pursues a goal"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

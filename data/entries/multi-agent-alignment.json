@@ -1,0 +1,159 @@
+{
+  "name": "Multi-agent alignment",
+  "also_known_as": [
+    "Multi-agent safety"
+  ],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "cooperative-ai",
+          "text": "Cooperative AI",
+          "explanation": "Research on how AI systems and people can find and keep cooperation"
+        },
+        {
+          "id": "acausal-cooperation",
+          "text": "Acausal cooperation",
+          "explanation": "Cooperation between agents that cannot affect each other but can reason about each other"
+        },
+        {
+          "id": "opponent-shaping",
+          "text": "Opponent shaping",
+          "explanation": "Learning that takes into account how the other learner will react"
+        },
+        {
+          "id": "distributional-agi-safety",
+          "text": "Distributional AGI safety",
+          "explanation": "Google DeepMind's 2025 idea that general ability may first appear in a network of many specialised agents",
+          "resources": [
+            "distributional-agi-safety"
+          ]
+        },
+        {
+          "id": "multi-agent-security",
+          "text": "Multi-agent security",
+          "explanation": "Field that protects groups of AI agents against dangers that only appear when they interact, such as secret collusion or swarm attacks"
+        },
+        {
+          "id": "emergent-communication",
+          "text": "Emergent communication",
+          "explanation": "Agents that learn together invent their own signals, which people may not understand"
+        },
+        {
+          "id": "multi-agent-debate",
+          "text": "Multi-agent debate",
+          "explanation": "Several models discuss an answer and become more accurate"
+        },
+        {
+          "id": "normative-infrastructure",
+          "text": "Normative infrastructure",
+          "explanation": "Gillian Hadfield's term for the rules and courts that let strangers, and agents, deal with each other",
+          "resources": [
+            "an-economy-of-ai-agents"
+          ]
+        },
+        {
+          "id": "ecosystem-alignment",
+          "text": "Ecosystem alignment",
+          "explanation": "Make the whole web of people, machines and institutions serve people, not only single systems"
+        },
+        {
+          "id": "stochastic-games-markov-games",
+          "text": "Stochastic games (Markov games)",
+          "explanation": "Mathematical model of several agents who act again and again in a changing world"
+        }
+      ]
+    },
+    {
+      "list": "Who is aligned with whom",
+      "items": [
+        {
+          "id": "single-single-alignment",
+          "text": "Single-single alignment",
+          "explanation": "One person and one AI"
+        },
+        {
+          "id": "single-multi-alignment",
+          "text": "Single-multi alignment",
+          "explanation": "One person and many AIs"
+        },
+        {
+          "id": "multi-single-alignment",
+          "text": "Multi-single alignment",
+          "explanation": "Many people and one AI"
+        },
+        {
+          "id": "multi-multi-alignment",
+          "text": "Multi-multi alignment",
+          "explanation": "Many people and many AIs"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "bargaining-between-advanced-ais",
+          "text": "Bargaining between advanced AIs",
+          "explanation": "Advanced AIs could settle conflicts by deals, but may fail to agree although a deal would help both"
+        },
+        {
+          "id": "training-agents-not-to-collude",
+          "text": "Training agents not to collude",
+          "explanation": "Teaching agents not to work together in secret; hardly tried so far"
+        },
+        {
+          "id": "govsim",
+          "text": "GovSim",
+          "explanation": "Simulated villages of agents that share a resource and mostly use it up"
+        },
+        {
+          "id": "arches-agenda-critch-krueger-2020",
+          "text": "ARCHES agenda (Critch & Krueger, 2020)",
+          "explanation": "Critch and Krueger's 2020 agenda that sorts research by whether it helps one or many people and one or many AIs",
+          "resources": [
+            "ai-research-considerations-for-human-existential-safety"
+          ]
+        },
+        {
+          "id": "open-problems-in-cooperative-ai-dafoe-et-al-2020",
+          "text": "Open Problems in Cooperative AI (Dafoe et al., 2020)",
+          "explanation": "The 2020 paper by Allan Dafoe and others that founded the field",
+          "resources": [
+            "open-problems-in-cooperative-ai"
+          ]
+        },
+        {
+          "id": "orchestration-vs-collusion",
+          "text": "Orchestration vs collusion",
+          "explanation": "Agents working together as planned, and agents working together against their users"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "surrogate-goals",
+          "text": "Surrogate goals",
+          "explanation": "Aim threats at something harmless instead of what matters"
+        },
+        {
+          "id": "zero-shot-coordination",
+          "text": "Zero-shot coordination",
+          "explanation": "Ad hoc teamwork, working with strangers without practice"
+        },
+        {
+          "id": "hall-monitor-ai",
+          "text": "Hall monitor AI",
+          "explanation": "Demis Hassabis: one AI watches a swarm of agents and calls them to order"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

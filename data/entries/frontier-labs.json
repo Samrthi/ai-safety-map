@@ -1,0 +1,30 @@
+{
+  "name": "Frontier labs",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-risk-mitigation"
+  ],
+  "to_know": [
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "member-of-technical-staff-mts",
+          "text": "Member of technical staff (MTS)",
+          "explanation": "Job title for researchers and engineers"
+        },
+        {
+          "id": "996",
+          "text": "996",
+          "explanation": "Work from 9 to 9 on 6 days a week"
+        },
+        {
+          "id": "forward-deployed-engineer-fde",
+          "text": "Forward-deployed engineer (FDE)",
+          "explanation": "Makes AI work at the customer's place"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

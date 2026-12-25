@@ -1,0 +1,90 @@
+{
+  "name": "AI governance in the United States",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "federal-preemption",
+          "text": "Federal preemption",
+          "explanation": "A national law overrides the laws of the states, for example with a ban on state AI laws"
+        },
+        {
+          "id": "first-amendment-ai-output-as-speech",
+          "text": "First Amendment (AI output as speech)",
+          "explanation": "American right to free speech, often used in court against rules for AI and platforms"
+        },
+        {
+          "id": "section-230",
+          "text": "Section 230",
+          "explanation": "1996 rule that protects platforms from liability for users' posts; unclear for AI output"
+        },
+        {
+          "id": "code-is-speech-bernstein-v-department-of-justice",
+          "text": "\"Code is speech\" (Bernstein v. Department of Justice)",
+          "explanation": "Rulings of the 1990s that computer code is protected as free speech; used in arguments about model weights"
+        },
+        {
+          "id": "antitrust-safe-harbor",
+          "text": "Antitrust safe harbor",
+          "explanation": "Rule that would allow AI companies to work together on safety without breaking competition law"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-laws-define-catastrophe-50-deaths-or-a-billion-dollars",
+          "text": "How laws define catastrophe (50 deaths or a billion dollars)",
+          "explanation": "Typical line in American laws for when harm counts as catastrophic"
+        },
+        {
+          "id": "executive-order-vs-law-vs-rule-vs-guidance",
+          "text": "Executive order vs law vs rule vs guidance",
+          "explanation": "An order binds only the government and can be withdrawn by the next president; a law needs Congress"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "anthropic-v-department-of-war-2026",
+          "text": "Anthropic v. Department of War (2026)",
+          "explanation": "Court decisions of 2026 that the label supply chain risk for Anthropic was illegal"
+        },
+        {
+          "id": "musk-v-openai-2026",
+          "text": "Musk v. OpenAI (2026)",
+          "explanation": "Elon Musk's case against OpenAI's change from nonprofit to business; lost in 2026 because it came too late"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-national-law-should-replace-state-laws",
+          "text": "Whether national law should replace state laws",
+          "explanation": "Yes: fifty different laws are a burden; only together with strong federal rules; no: states are the only ones who act"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "washington-effect",
+          "text": "Washington effect",
+          "explanation": "US rules, or their absence, shape AI law elsewhere"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

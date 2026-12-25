@@ -1,0 +1,296 @@
+{
+  "name": "Frontier safety frameworks",
+  "also_known_as": [
+    "FSF",
+    "Safety and security frameworks"
+  ],
+  "falls_under": [
+    "frontier-labs"
+  ],
+  "to_know": [
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "responsible-scaling-policy-rsp-anthropic",
+          "text": "Responsible scaling policy (RSP, Anthropic)",
+          "explanation": "Anthropic's version since September 2023, the first of its kind; the word is also used for all such policies",
+          "resources": [
+            "anthropics-responsible-scaling-policy"
+          ]
+        },
+        {
+          "id": "preparedness-framework-openai",
+          "text": "Preparedness Framework (OpenAI)",
+          "explanation": "OpenAI's version since December 2023, rewritten in April 2025, with \"High\" and \"Critical\" levels",
+          "resources": [
+            "our-updated-preparedness-framework"
+          ]
+        },
+        {
+          "id": "frontier-safety-framework-fsf-google-deepmind",
+          "text": "Frontier Safety Framework (FSF, Google DeepMind)",
+          "explanation": "Google DeepMind's written plan for which dangers it watches and what it does when a model gets close to them",
+          "resources": [
+            "introducing-the-frontier-safety-framework"
+          ]
+        },
+        {
+          "id": "frontier-ai-safety-commitments-seoul-2024",
+          "text": "Frontier AI Safety Commitments (Seoul, 2024)",
+          "explanation": "Promise by 16 companies in May 2024 to publish safety frameworks before the next summit",
+          "resources": [
+            "frontier-ai-safety-commitments-ai-seoul-summit-2024"
+          ]
+        },
+        {
+          "id": "deepseek-s-safety-policy-2026",
+          "text": "DeepSeek's safety policy (2026)",
+          "explanation": "First rulebook of its kind from China, December 2026: models as strong as the world's best in one of four dangers stay closed",
+          "resources": [
+            "deepseek-ai-systemic-risk-management-policy"
+          ]
+        },
+        {
+          "id": "frontier-ai-risk-management-framework-shanghai-ai-lab-concor",
+          "text": "Frontier AI Risk Management Framework (Shanghai AI Lab & Concordia AI)",
+          "explanation": "Chinese framework by Shanghai AI Lab and Concordia AI, version 1.5 of February 2026",
+          "resources": [
+            "frontier-ai-risk-management-framework-v1-5"
+          ]
+        },
+        {
+          "id": "ai-safety-commitments-of-chinese-companies-2024",
+          "text": "AI safety commitments of Chinese companies (2024)",
+          "explanation": "Promises signed by 17 Chinese companies in December 2024",
+          "resources": [
+            "artificial-intelligence-safety-commitments-china-ai-industry"
+          ]
+        },
+        {
+          "id": "xai-s-rewritten-framework-2026",
+          "text": "xAI's rewritten framework (2026)",
+          "explanation": "Critics found in July 2026 that numbers and an anonymous reporting channel had disappeared",
+          "resources": [
+            "xai-frontier-artificial-intelligence-framework"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "if-then-commitment",
+          "text": "If-then commitment",
+          "explanation": "A promise of the form: if a model can do X, we first need safeguard Y"
+        },
+        {
+          "id": "evaluation-gated-scaling",
+          "text": "Evaluation-gated scaling",
+          "explanation": "Rule that a model may be scaled up or released only if evaluations show it is safe enough"
+        },
+        {
+          "id": "deployment-corrections",
+          "text": "Deployment corrections",
+          "explanation": "Plan for pulling back or limiting a model after release"
+        },
+        {
+          "id": "conditions-for-halting",
+          "text": "Conditions for halting",
+          "explanation": "Part of a safety policy that says when a company must stop developing or using a model"
+        },
+        {
+          "id": "marginal-risk-clause",
+          "text": "Marginal risk clause",
+          "explanation": "Rule that lets a company lower its safeguards if rivals have already released something as dangerous"
+        },
+        {
+          "id": "sabotage-risk-reports",
+          "text": "Sabotage risk reports",
+          "explanation": "Anthropic's document since 2025 that argues how likely its model is to cause a disaster by sabotage"
+        },
+        {
+          "id": "go-no-go-decision",
+          "text": "Go/no-go decision",
+          "explanation": "The moment at which a company decides whether to train on or release"
+        },
+        {
+          "id": "third-party-compliance-review",
+          "text": "Third-party compliance review",
+          "explanation": "Outside check of whether a company follows its own safety policy"
+        }
+      ]
+    },
+    {
+      "list": "Thresholds and levels",
+      "items": [
+        {
+          "id": "capability-thresholds",
+          "text": "Capability thresholds",
+          "explanation": "The level of ability that triggers stronger protection"
+        },
+        {
+          "id": "risk-thresholds",
+          "text": "Risk thresholds",
+          "explanation": "A limit stated as risk, for example an acceptable yearly chance of a certain number of deaths"
+        },
+        {
+          "id": "quantitative-risk-thresholds",
+          "text": "Quantitative risk thresholds",
+          "explanation": "Limits given as numbers, for example a highest chance of disaster, instead of loose words"
+        },
+        {
+          "id": "ai-safety-levels-asl",
+          "text": "AI Safety Levels (ASL)",
+          "explanation": "Anthropic's steps of protection that rise with a model's abilities; ASL-3 was switched on for the first time in May 2025"
+        },
+        {
+          "id": "critical-capability-levels-ccl",
+          "text": "Critical Capability Levels (CCL)",
+          "explanation": "Google DeepMind's word for a level of ability at which a model could cause severe harm"
+        },
+        {
+          "id": "tracked-vs-research-categories-openai",
+          "text": "Tracked vs research categories (OpenAI)",
+          "explanation": "Tracked: dangers with set levels and safeguards, such as biology and cyber; research: dangers still being studied"
+        },
+        {
+          "id": "ai-r-d-4",
+          "text": "AI R&D-4",
+          "explanation": "Threshold in Anthropic's policy for models that could do or greatly speed up AI research; often cited in 2025 and 2026"
+        },
+        {
+          "id": "high-in-cybersecurity-openai-level",
+          "text": "\"High\" in cybersecurity (OpenAI level)",
+          "explanation": "Level in OpenAI's safety framework for models that can carry out whole attacks"
+        },
+        {
+          "id": "what-each-company-s-levels-describe-asl-ccl-high-and-critica",
+          "text": "What each company's levels describe (ASL, CCL, High and Critical)",
+          "explanation": "Anthropic's levels describe protections, those of Google DeepMind and OpenAI describe abilities"
+        }
+      ]
+    },
+    {
+      "list": "Levels reached so far",
+      "items": [
+        {
+          "id": "first-use-of-asl-3-anthropic-2025",
+          "text": "First use of ASL-3 (Anthropic, 2025)",
+          "explanation": "ASL-3 was switched on for the first time in May 2025"
+        },
+        {
+          "id": "first-high-biological-risk-openai-2025",
+          "text": "First \"High\" biological risk (OpenAI, 2025)",
+          "explanation": "ChatGPT Agent, July 2025: the first system OpenAI treated as High in biology and chemistry"
+        },
+        {
+          "id": "gpt-6-astra-rated-critical-2026",
+          "text": "GPT-6 Astra rated \"Critical\" (2026)",
+          "explanation": "First model its own framework rated critical for cyberattacks, which slowed its release"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "using-evaluation-results-in-decisions-evaluation-integration",
+          "text": "Using evaluation results in decisions (evaluation integration)",
+          "explanation": "Using results of tests on a model to decide about training, release and safeguards"
+        },
+        {
+          "id": "capabilities-that-can-no-longer-be-ruled-out",
+          "text": "Capabilities that can no longer be ruled out",
+          "explanation": "Dangerous abilities that tests cannot show a model lacks, so safeguards are applied anyway"
+        },
+        {
+          "id": "weakening-of-anthropic-s-safety-policy-2026",
+          "text": "Weakening of Anthropic's safety policy (2026)",
+          "explanation": "In February 2026 the company softened its promise to stop when safeguards are missing"
+        },
+        {
+          "id": "common-elements-of-frontier-ai-safety-policies-metr",
+          "text": "Common Elements of Frontier AI Safety Policies (METR)",
+          "explanation": "METR's overview of what company policies share",
+          "resources": [
+            "common-elements-of-frontier-ai-safety-policies"
+          ]
+        },
+        {
+          "id": "capabilities-reports-and-safeguards-reports",
+          "text": "Capabilities reports and safeguards reports",
+          "explanation": "OpenAI's two reports before release: what a model can do and what protects against it"
+        },
+        {
+          "id": "anthropic-s-risk-reports-2026",
+          "text": "Anthropic's risk reports (2026)",
+          "explanation": "Public statement of the company's own view of the danger; August 2026: low",
+          "resources": [
+            "updating-the-alignment-and-ai-r-d-risk-assessments-from-our"
+          ]
+        },
+        {
+          "id": "policy-on-the-ai-exponential-amodei-2026",
+          "text": "Policy on the AI Exponential (Amodei, 2026)",
+          "explanation": "Dario Amodei's plan of June 2026 for legal power to stop dangerous models",
+          "resources": [
+            "policy-on-the-ai-exponential"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-scaling-policies-are-real-commitments",
+          "text": "Whether scaling policies are real commitments",
+          "explanation": "A real step: they fix in advance what must happen; too weak: companies write, judge and change their own rules"
+        },
+        {
+          "id": "danger-lines-in-words-vs-in-numbers",
+          "text": "Danger lines in words vs in numbers",
+          "explanation": "Words can bend while the science is young; numbers can be checked from outside and cannot be moved quietly"
+        },
+        {
+          "id": "danger-lines-by-ability-vs-by-harm",
+          "text": "Danger lines by ability vs by harm",
+          "explanation": "Abilities can be tested before release, but alone they do not say how much damage is likely"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "canary-release",
+          "text": "Canary release",
+          "explanation": "New version goes to a few users first"
+        },
+        {
+          "id": "dogfooding",
+          "text": "Dogfooding",
+          "explanation": "A company uses its own product first, a risk source inside the lab"
+        },
+        {
+          "id": "ai-lab-watch",
+          "text": "AI Lab Watch",
+          "explanation": "Zach Stein-Perlman's scorecard of company safety, until 2025"
+        },
+        {
+          "id": "saferai-ratings",
+          "text": "SaferAI ratings",
+          "explanation": "Scores for risk management at AI companies"
+        },
+        {
+          "id": "indicative-threshold",
+          "text": "Indicative threshold",
+          "explanation": "Test result fixed in advance that triggers a closer look"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

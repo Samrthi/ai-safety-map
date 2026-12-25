@@ -1,0 +1,103 @@
+{
+  "name": "On-chip controls",
+  "also_known_as": [
+    "Hardware-enabled mechanisms",
+    "HEMs"
+  ],
+  "falls_under": [
+    "compute-governance"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "flexible-hardware-enabled-guarantees-flexheg",
+          "text": "Flexible hardware-enabled guarantees (FlexHEG)",
+          "explanation": "Proposal for a secure processor beside each AI chip that enforces agreed rules"
+        },
+        {
+          "id": "location-verification-of-chips",
+          "text": "Location verification of chips",
+          "explanation": "A chip proves roughly where it is by how fast it answers"
+        },
+        {
+          "id": "remote-shutdown-of-chips",
+          "text": "Remote shutdown of chips",
+          "explanation": "Function to switch chips off from afar, strongly rejected by NVIDIA"
+        },
+        {
+          "id": "on-chip-compute-metering",
+          "text": "On-chip compute metering",
+          "explanation": "The chip counts its own work, so that large training runs show up"
+        },
+        {
+          "id": "secure-enclave-and-trusted-platform-module-tpm",
+          "text": "Secure enclave and trusted platform module (TPM)",
+          "explanation": "Locked part of a chip that keeps keys and checks what runs"
+        },
+        {
+          "id": "tamper-proof-vs-tamper-evident-hardware",
+          "text": "Tamper-proof vs tamper-evident hardware",
+          "explanation": "Tamper-evident hardware shows traces of tampering, because nothing is fully tamper-proof"
+        },
+        {
+          "id": "hardwired-pause",
+          "text": "Hardwired pause",
+          "explanation": "Replace training chips by chips that can only run approved models"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-chips-should-be-locatable-and-blockable",
+          "text": "Whether chips should be locatable and blockable",
+          "explanation": "Yes: it stops smuggling and could check treaties; no: every built-in switch is also a hole for attackers"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "remote-attestation",
+          "text": "Remote attestation",
+          "explanation": "Hardware proves which software it runs"
+        },
+        {
+          "id": "offline-licensing",
+          "text": "Offline licensing",
+          "explanation": "Chip stops working unless its license is renewed"
+        },
+        {
+          "id": "tamper-evidence-and-tamper-resistance",
+          "text": "Tamper evidence and tamper resistance",
+          "explanation": "Making attacks on hardware visible or hard"
+        },
+        {
+          "id": "permissive-action-link",
+          "text": "Permissive action link",
+          "explanation": "Lock on nuclear weapons, model for permission-only chips"
+        },
+        {
+          "id": "region-locking",
+          "text": "Region locking",
+          "explanation": "Chip switches itself off when it cannot prove where it is"
+        },
+        {
+          "id": "physical-unclonable-function",
+          "text": "Physical unclonable function",
+          "explanation": "PUF: natural fingerprint of a chip"
+        },
+        {
+          "id": "root-of-trust",
+          "text": "Root of trust",
+          "explanation": "The part of a machine all other security checks rest on"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

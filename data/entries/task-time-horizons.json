@@ -1,0 +1,84 @@
+{
+  "name": "Task time horizons",
+  "also_known_as": [
+    "AI time horizons"
+  ],
+  "falls_under": [
+    "capability-evaluations"
+  ],
+  "to_know": [
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "50-and-80-time-horizons",
+          "text": "50% and 80% time horizons",
+          "explanation": "Length of tasks, in human working time, that AI agents manage in 50 or 80 percent of tries"
+        },
+        {
+          "id": "human-baseliners",
+          "text": "Human baseliners",
+          "explanation": "People who do the same tasks, so that task length can be measured in human time"
+        },
+        {
+          "id": "metr-measurements",
+          "text": "METR measurements",
+          "explanation": "METR's measure: length of tasks, in human working time, that AI agents manage; revised in 2026"
+        },
+        {
+          "id": "doubling-time-of-time-horizons",
+          "text": "Doubling time of time horizons",
+          "explanation": "It doubled every few months"
+        },
+        {
+          "id": "reading-the-logarithmic-axis",
+          "text": "Reading the logarithmic axis",
+          "explanation": "Each step up multiplies the length of tasks, so a straight line means exponential growth"
+        },
+        {
+          "id": "which-tasks-are-included",
+          "text": "Which tasks are included",
+          "explanation": "Mostly software tasks with clear goals, which is not the same as all work"
+        },
+        {
+          "id": "limitations-of-time-horizons",
+          "text": "Limitations of time horizons",
+          "explanation": "The measure depends on the field, on clear tasks and on how people were timed"
+        },
+        {
+          "id": "time-horizons-without-visible-reasoning-no-cot-time-horizon",
+          "text": "Time horizons without visible reasoning (No-CoT time horizon)",
+          "explanation": "How long a task a model can do without any written reasoning; it matters because such thinking cannot be read"
+        },
+        {
+          "id": "criticism-of-time-horizons-as-a-measure",
+          "text": "Criticism of time horizons as a measure",
+          "explanation": "Argument that task length measures difficulty badly and is easily overread"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-time-horizons-are-a-good-measure-of-progress",
+          "text": "Whether time horizons are a good measure of progress",
+          "explanation": "The best we have: one simple unit that followed a steady trend for years; but few long tasks and large error bars"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "moore-s-law-for-ai-agents",
+          "text": "Moore's law for AI agents",
+          "explanation": "Steady doubling of the task length agents can do"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi"
+  ]
+}

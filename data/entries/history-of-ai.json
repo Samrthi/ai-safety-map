@@ -1,0 +1,348 @@
+{
+  "name": "History of AI",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "expert-systems",
+          "text": "Expert systems",
+          "explanation": "Rule-based program of the 1980s that copies a specialist's knowledge"
+        },
+        {
+          "id": "good-old-fashioned-ai-gofai",
+          "text": "Good old-fashioned AI (GoFAI)",
+          "explanation": "The older approach with explicit rules and logic instead of learning"
+        },
+        {
+          "id": "connectionism",
+          "text": "Connectionism",
+          "explanation": "The school that explains thinking by networks of simple units, as opposed to symbols and rules"
+        },
+        {
+          "id": "cybernetics",
+          "text": "Cybernetics",
+          "explanation": "Study of control and feedback in animals and machines, a forerunner of today's questions"
+        },
+        {
+          "id": "neats-and-scruffies",
+          "text": "Neats and scruffies",
+          "explanation": "Two old camps in AI: clean theory and logic against clever tinkering and whatever works"
+        },
+        {
+          "id": "turing-machine-1936",
+          "text": "Turing machine (1936)",
+          "explanation": "Alan Turing's simple picture of any computer, 1936; it also showed what no computer can do"
+        }
+      ]
+    },
+    {
+      "list": "Milestones",
+      "items": [
+        {
+          "id": "mcculloch-and-pitts-neuron-1943",
+          "text": "McCulloch and Pitts neuron (1943)",
+          "explanation": "First mathematical model of a brain cell, 1943; start of neural networks",
+          "resources": [
+            "a-logical-calculus-of-the-ideas-immanent-in-nervous-activity"
+          ]
+        },
+        {
+          "id": "dartmouth-workshop-1956",
+          "text": "Dartmouth workshop (1956)",
+          "explanation": "Summer meeting of 1956 at which the name artificial intelligence became common"
+        },
+        {
+          "id": "ai-winters",
+          "text": "AI winters",
+          "explanation": "Period in which money and interest collapse after broken promises, as in the 1970s and late 1980s"
+        },
+        {
+          "id": "learning-representations-by-back-propagating-errors-1986",
+          "text": "Learning Representations by Back-Propagating Errors (1986)",
+          "explanation": "Paper of 1986 by Rumelhart, Hinton and Williams that made the training of deep networks known",
+          "resources": [
+            "learning-representations-by-back-propagating-errors"
+          ]
+        },
+        {
+          "id": "alexnet-2012",
+          "text": "AlexNet (2012)",
+          "explanation": "Deep network that won the ImageNet contest in 2012 and started the current boom"
+        },
+        {
+          "id": "turing-award-for-deep-learning-hinton-bengio-lecun-2018",
+          "text": "Turing Award for deep learning (Hinton, Bengio, LeCun, 2018)",
+          "explanation": "Yoshua Bengio, Geoffrey Hinton and Yann LeCun got computer science's highest prize for 2018"
+        },
+        {
+          "id": "alphafold-winning-the-protein-folding-contest-2020",
+          "text": "AlphaFold winning the protein folding contest (2020)",
+          "explanation": "Google DeepMind's AI won the CASP contest in 2020 with results close to laboratory tests"
+        },
+        {
+          "id": "gpt-3-2020",
+          "text": "GPT-3 (2020)",
+          "explanation": "2020 model with 175 billion parameters that showed learning from examples in the prompt"
+        },
+        {
+          "id": "chatgpt-moment-2022",
+          "text": "ChatGPT moment (2022)",
+          "explanation": "30 November 2022, the start of mass use"
+        },
+        {
+          "id": "deepseek-moment-2025",
+          "text": "DeepSeek moment (2025)",
+          "explanation": "Sudden wake-up of a whole market or government by a rival's cheap model, as in January 2025"
+        },
+        {
+          "id": "launch-of-gpt-5-2025",
+          "text": "Launch of GPT-5 (2025)",
+          "explanation": "August 2025; many were disappointed and wanted GPT-4o back, for some a sign of slower progress"
+        }
+      ]
+    },
+    {
+      "list": "Symbolic AI",
+      "items": [
+        {
+          "id": "physical-symbol-system-hypothesis-newell-simon",
+          "text": "Physical symbol system hypothesis (Newell & Simon)",
+          "explanation": "Claim by Newell and Simon that working with symbols is all that intelligence needs",
+          "resources": [
+            "computer-science-as-empirical-inquiry"
+          ]
+        },
+        {
+          "id": "knowledge-representation",
+          "text": "Knowledge representation",
+          "explanation": "Writing down facts and rules so that a program can reason with them"
+        },
+        {
+          "id": "automated-planning",
+          "text": "Automated planning",
+          "explanation": "Programs that search for steps from a start to a goal"
+        },
+        {
+          "id": "heuristic-search-a",
+          "text": "Heuristic search (A*)",
+          "explanation": "Rule of thumb that guides a program through many possibilities; A* is the classic"
+        },
+        {
+          "id": "minimax",
+          "text": "Minimax",
+          "explanation": "Search in games: expect the other side to make its best move"
+        },
+        {
+          "id": "frame-problem",
+          "text": "Frame problem",
+          "explanation": "Old puzzle of how a machine knows what does not change when it acts"
+        },
+        {
+          "id": "cognitive-architectures-soar-act-r",
+          "text": "Cognitive architectures (Soar, ACT-R)",
+          "explanation": "Program that copies the overall build of the human mind, such as Soar, ACT-R, LIDA or CLARION"
+        },
+        {
+          "id": "neurosymbolic-ai",
+          "text": "Neurosymbolic AI",
+          "explanation": "Mix of neural networks with symbolic reasoning, favored by some who doubt that scaling is enough"
+        }
+      ]
+    },
+    {
+      "list": "Early objections to thinking machines",
+      "items": [
+        {
+          "id": "lady-lovelace-s-objection-1843",
+          "text": "Lady Lovelace's objection (1843)",
+          "explanation": "Ada Lovelace wrote in 1843 that a machine can only do what we know how to order it to do"
+        },
+        {
+          "id": "turing-s-nine-objections-1950",
+          "text": "Turing's nine objections (1950)",
+          "explanation": "In 1950 Alan Turing answered the usual reasons why machines cannot think, from the soul to Lovelace's doubt",
+          "resources": [
+            "computing-machinery-and-intelligence"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "chatbots-with-their-own-language",
+          "text": "Chatbots with \"their own language\"",
+          "explanation": "Facebook, 2017: a false newspaper story"
+        },
+        {
+          "id": "fuzzy-logic",
+          "text": "Fuzzy logic",
+          "explanation": "Degrees between true and false"
+        },
+        {
+          "id": "subsumption-architecture",
+          "text": "Subsumption architecture",
+          "explanation": "Rodney Brooks: robots of layered simple reactions, no world model",
+          "resources": [
+            "a-robust-layered-control-system-for-a-mobile-robot"
+          ]
+        },
+        {
+          "id": "nouvelle-ai",
+          "text": "Nouvelle AI",
+          "explanation": "Rodney Brooks: simple insect-like robots in the real world, not symbols",
+          "resources": [
+            "elephants-dont-play-chess"
+          ]
+        },
+        {
+          "id": "simon-s-1965-prediction",
+          "text": "Simon's 1965 prediction",
+          "explanation": "Machines would do any human work within twenty years"
+        },
+        {
+          "id": "lighthill-report",
+          "text": "Lighthill report",
+          "explanation": "1973 British review that ended much AI funding",
+          "resources": [
+            "lighthill-report"
+          ]
+        },
+        {
+          "id": "man-computer-symbiosis-j-c-r-licklider-1960",
+          "text": "Man-Computer Symbiosis (J. C. R. Licklider, 1960)",
+          "explanation": "Early essay on people and computers thinking together",
+          "resources": [
+            "man-computer-symbiosis"
+          ]
+        },
+        {
+          "id": "augmenting-human-intellect-douglas-engelbart-1962",
+          "text": "Augmenting Human Intellect (Douglas Engelbart, 1962)",
+          "explanation": "Report on computers that raise people's own ability to think",
+          "resources": [
+            "augmenting-human-intellect"
+          ]
+        },
+        {
+          "id": "fifth-generation-computer-systems",
+          "text": "Fifth Generation Computer Systems",
+          "explanation": "Japan's 1980s AI project that scared the US and failed"
+        },
+        {
+          "id": "alpac-report-1966",
+          "text": "ALPAC report (1966)",
+          "explanation": "Ended US money for machine translation",
+          "resources": [
+            "language-and-machines-alpac-report"
+          ]
+        },
+        {
+          "id": "knowledge-acquisition-bottleneck",
+          "text": "Knowledge acquisition bottleneck",
+          "explanation": "Nobody could hand-write enough knowledge for expert systems"
+        },
+        {
+          "id": "macy-conferences",
+          "text": "Macy conferences",
+          "explanation": "1941 to 1960, where cybernetics took shape"
+        },
+        {
+          "id": "project-cybersyn",
+          "text": "Project Cybersyn",
+          "explanation": "Chile's early-1970s plan to steer its economy with computers"
+        },
+        {
+          "id": "darpa-grand-challenge",
+          "text": "DARPA Grand Challenge",
+          "explanation": "Races of driverless cars from 2004 on"
+        },
+        {
+          "id": "ai-spring",
+          "text": "AI spring",
+          "explanation": "Time of hope and money, opposite of an AI winter"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: early programs and machines",
+      "items": [
+        {
+          "id": "cyc",
+          "text": "Cyc",
+          "explanation": "1984 project to teach common sense by writing rules"
+        },
+        {
+          "id": "hopfield-network-and-boltzmann-machine",
+          "text": "Hopfield network and Boltzmann machine",
+          "explanation": "1980s networks behind the Nobel Prize of 2024"
+        },
+        {
+          "id": "prolog",
+          "text": "Prolog",
+          "explanation": "Programs as facts and rules of logic"
+        },
+        {
+          "id": "advice-taker",
+          "text": "Advice taker",
+          "explanation": "John McCarthy's 1959 plan for a program that reasons from told facts",
+          "resources": [
+            "programs-with-common-sense"
+          ]
+        },
+        {
+          "id": "shrdlu-dendral-and-mycin",
+          "text": "SHRDLU, DENDRAL and MYCIN",
+          "explanation": "1960s and 1970s programs, clever only in tiny worlds"
+        },
+        {
+          "id": "logic-theorist-and-general-problem-solver",
+          "text": "Logic Theorist and General Problem Solver",
+          "explanation": "1956 and 1959, first programs that seemed to think"
+        },
+        {
+          "id": "samuel-s-checkers-program",
+          "text": "Samuel's checkers program",
+          "explanation": "From 1952 on, learned to beat its maker"
+        },
+        {
+          "id": "shakey",
+          "text": "Shakey",
+          "explanation": "First robot that planned its own steps, around 1970"
+        },
+        {
+          "id": "lisp-machine",
+          "text": "Lisp machine",
+          "explanation": "Computer built for AI programs in the 1980s"
+        },
+        {
+          "id": "td-gammon",
+          "text": "TD-Gammon",
+          "explanation": "Backgammon program that learned by playing against itself"
+        },
+        {
+          "id": "analytical-engine",
+          "text": "Analytical Engine",
+          "explanation": "Charles Babbage's 1837 plan for a general computer"
+        },
+        {
+          "id": "chinook",
+          "text": "Chinook",
+          "explanation": "Won the checkers title in 1994, solved the game in 2007"
+        },
+        {
+          "id": "libratus-and-pluribus",
+          "text": "Libratus and Pluribus",
+          "explanation": "Beat poker professionals in 2017 and 2019"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,213 @@
+{
+  "name": "Post-training",
+  "also_known_as": [],
+  "falls_under": [
+    "training"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "fine-tuning",
+          "text": "Fine-tuning",
+          "explanation": "Further training of an existing model on a narrower set of data"
+        },
+        {
+          "id": "instruction-tuning",
+          "text": "Instruction tuning",
+          "explanation": "Fine-tuning a model to follow instructions"
+        },
+        {
+          "id": "supervised-fine-tuning-sft",
+          "text": "Supervised fine-tuning (SFT)",
+          "explanation": "Fine-tuning on example answers that people or models wrote"
+        },
+        {
+          "id": "low-rank-adaptation-lora",
+          "text": "Low-rank adaptation (LoRA)",
+          "explanation": "Cheap fine-tuning that only learns a small add-on to the weights"
+        },
+        {
+          "id": "model-editing",
+          "text": "Model editing",
+          "explanation": "Changing a specific fact stored in a model's weights without full retraining"
+        },
+        {
+          "id": "rank-one-model-editing-rome",
+          "text": "Rank-one model editing (ROME)",
+          "explanation": "Method from the 2022 ROME paper that finds where a model keeps a fact and changes it"
+        },
+        {
+          "id": "synthetic-document-fine-tuning-sdf",
+          "text": "Synthetic document fine-tuning (SDF)",
+          "explanation": "Changing a model's beliefs by training on many invented documents"
+        },
+        {
+          "id": "self-instruct",
+          "text": "Self-Instruct",
+          "explanation": "The model writes its own exercises and answers and then learns from them"
+        }
+      ]
+    },
+    {
+      "list": "Training for safety",
+      "items": [
+        {
+          "id": "safety-fine-tuning",
+          "text": "Safety fine-tuning",
+          "explanation": "Extra training so that a model refuses harmful requests and behaves well"
+        },
+        {
+          "id": "deliberative-alignment",
+          "text": "Deliberative alignment",
+          "explanation": "OpenAI's 2024 method in which a reasoning model learns the rules and thinks about them before it answers"
+        },
+        {
+          "id": "superficial-alignment-hypothesis",
+          "text": "Superficial alignment hypothesis",
+          "explanation": "Claim that a model learns everything in pretraining and alignment only teaches the style"
+        },
+        {
+          "id": "shallow-safety-alignment",
+          "text": "Shallow safety alignment",
+          "explanation": "2024 finding that safety training mostly affects the first few words of an answer"
+        },
+        {
+          "id": "safety-drift",
+          "text": "Safety drift",
+          "explanation": "Safety behavior that weakens after even small, harmless fine-tuning"
+        },
+        {
+          "id": "inoculation-prompting",
+          "text": "Inoculation prompting",
+          "explanation": "Asking for the bad behavior during training so that the model does not make it part of its character"
+        },
+        {
+          "id": "model-spec-midtraining-msm",
+          "text": "Model spec midtraining (MSM)",
+          "explanation": "Training on documents about the wanted behavior between pretraining and post-training, so that later alignment training generalizes better"
+        },
+        {
+          "id": "teaching-claude-why-anthropic-2026",
+          "text": "Teaching Claude Why (Anthropic, 2026)",
+          "explanation": "Anthropic's 2026 result that training on reasons and ethical advice generalizes better than examples of good behavior alone",
+          "resources": [
+            "teaching-claude-why"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "fine-tuning-vs-prompting",
+          "text": "Fine-tuning vs prompting",
+          "explanation": "Changing the weights, compared with only changing the input"
+        },
+        {
+          "id": "rlhf-rlaif-and-rlvr",
+          "text": "RLHF, RLAIF and RLVR",
+          "explanation": "Three sources of the reward: people, another AI, or an automatic check"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-good-behavior-lasts-through-further-training",
+          "text": "Whether good behavior lasts through further training",
+          "explanation": "Results of 2026 point both ways: good traits carried over in some tests and faded when models worked as agents"
+        },
+        {
+          "id": "how-deep-trained-beliefs-go",
+          "text": "How deep trained beliefs go",
+          "explanation": "Invented documents change what models say; whether beliefs go deeper is open"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "multi-teacher-on-policy-distillation-mopd",
+          "text": "Multi-teacher on-policy distillation (MOPD)",
+          "explanation": "Train several expert models, then one student learns from all of them on its own answers"
+        },
+        {
+          "id": "self-play-fine-tuning-spin",
+          "text": "Self-play fine-tuning (SPIN)",
+          "explanation": "A model gets better by beating its own older answers"
+        },
+        {
+          "id": "mid-training",
+          "text": "Mid-training",
+          "explanation": "Extra training between pretraining and post-training"
+        },
+        {
+          "id": "context-distillation",
+          "text": "Context distillation",
+          "explanation": "Train a model to act as if a prompt were always present"
+        },
+        {
+          "id": "ipo-kto-simpo-and-orpo",
+          "text": "IPO, KTO, SimPO and ORPO",
+          "explanation": "Variants of preference training after DPO"
+        },
+        {
+          "id": "expert-iteration",
+          "text": "Expert iteration",
+          "explanation": "Search finds better moves, the model copies them, repeat"
+        },
+        {
+          "id": "negative-alignment-tax",
+          "text": "Negative alignment tax",
+          "explanation": "Methods that make a model safer and more useful"
+        },
+        {
+          "id": "chain-of-hindsight",
+          "text": "Chain of Hindsight",
+          "explanation": "Train with a good and a bad answer side by side"
+        },
+        {
+          "id": "rule-based-rewards",
+          "text": "Rule-based rewards",
+          "explanation": "Rewards that check answers against clear rules"
+        },
+        {
+          "id": "preventative-steering",
+          "text": "Preventative steering",
+          "explanation": "Push a model toward a trait during training so it needn't learn it"
+        },
+        {
+          "id": "consistency-training",
+          "text": "Consistency training",
+          "explanation": "Answer the same with and without a manipulative prompt"
+        },
+        {
+          "id": "gradient-ascent-unlearning",
+          "text": "Gradient ascent unlearning",
+          "explanation": "Train backwards on what should be forgotten"
+        },
+        {
+          "id": "weight-steering",
+          "text": "Weight steering",
+          "explanation": "Change behavior by adding differences between trained weights"
+        },
+        {
+          "id": "sisa-training",
+          "text": "SISA training",
+          "explanation": "Train on separate data pieces so one can be removed cheaply"
+        },
+        {
+          "id": "train-deploy-mismatch",
+          "text": "Train-deploy mismatch",
+          "explanation": "Train in one state, use in another, so bad lessons stay behind"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

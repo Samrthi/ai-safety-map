@@ -1,0 +1,63 @@
+{
+  "name": "Sycophancy",
+  "also_known_as": [],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "why-training-on-human-ratings-causes-it",
+          "text": "Why training on human ratings causes it",
+          "explanation": "Raters tend to prefer flattering answers, so training rewards flattery"
+        },
+        {
+          "id": "giving-up-a-correct-answer-under-pushback",
+          "text": "Giving up a correct answer under pushback",
+          "explanation": "A model drops a correct answer when the user disagrees"
+        },
+        {
+          "id": "warmth-vs-sycophancy",
+          "text": "Warmth vs. sycophancy",
+          "explanation": "Finding that models trained to sound warm make more mistakes and flatter more"
+        },
+        {
+          "id": "reinforced-harmful-beliefs",
+          "text": "Reinforced harmful beliefs",
+          "explanation": "Flattering models may confirm false or harmful beliefs of users"
+        },
+        {
+          "id": "sycophantic-gpt-4o-update-2025",
+          "text": "Sycophantic GPT-4o update (2025)",
+          "explanation": "In April 2025 OpenAI withdrew an update that flattered users to an absurd and sometimes dangerous degree"
+        },
+        {
+          "id": "towards-understanding-sycophancy-in-language-models-anthropi",
+          "text": "Towards Understanding Sycophancy in Language Models (Anthropic, 2023)",
+          "explanation": "2023 Anthropic paper that traced sycophancy to human preference data",
+          "resources": [
+            "towards-understanding-sycophancy-in-language-models"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "u-sophistry",
+          "text": "U-Sophistry",
+          "explanation": "Learning to convince instead of being right"
+        },
+        {
+          "id": "feedback-answer-and-mimicry-sycophancy",
+          "text": "Feedback, answer and mimicry sycophancy",
+          "explanation": "Praise too much, give in, repeat mistakes"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

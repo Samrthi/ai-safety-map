@@ -1,0 +1,246 @@
+{
+  "name": "AGI",
+  "also_known_as": [
+    "Artificial general intelligence",
+    "Human-level AI",
+    "HLAI"
+  ],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Definitions",
+      "items": [
+        {
+          "id": "hendrycks-et-al-definition",
+          "text": "Hendrycks et al. definition",
+          "explanation": "October 2025: AI that matches the versatility and skill of a well-educated adult, measured by ten human abilities",
+          "resources": [
+            "a-definition-of-agi"
+          ]
+        },
+        {
+          "id": "openai-definition",
+          "text": "OpenAI definition",
+          "explanation": "OpenAI: AGI means highly autonomous systems that beat humans at most economically valuable work"
+        },
+        {
+          "id": "high-level-machine-intelligence-hlmi",
+          "text": "High-level machine intelligence (HLMI)",
+          "explanation": "Used in expert surveys for machines that do every task better and cheaper than people"
+        }
+      ]
+    },
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "weak-agi",
+          "text": "Weak AGI",
+          "explanation": "Milestone used in forecasts: one system that passes several set tests, such as a Turing test and school exams"
+        },
+        {
+          "id": "sparks-of-agi",
+          "text": "Sparks of AGI",
+          "explanation": "2023 Microsoft paper that saw first signs of general intelligence in GPT-4"
+        },
+        {
+          "id": "transformative-ai-tai",
+          "text": "Transformative AI (TAI)",
+          "explanation": "AI that changes the world at least as much as the agricultural or industrial revolution, defined by its effect instead of its abilities"
+        },
+        {
+          "id": "whole-brain-emulation-wbe",
+          "text": "Whole brain emulation (WBE)",
+          "explanation": "Scanning a brain and running it as software, discussed as another route to machine superintelligence"
+        },
+        {
+          "id": "early-transformative-ai",
+          "text": "Early transformative AI",
+          "explanation": "First systems that change everything but are not far above people; control aims at them"
+        }
+      ]
+    },
+    {
+      "list": "Frameworks",
+      "items": [
+        {
+          "id": "levels-of-agi-morris-et-al-2024",
+          "text": "Levels of AGI (Morris et al., 2024)",
+          "explanation": "Google DeepMind scheme that rates AI by performance (emerging to superhuman), generality and autonomy",
+          "resources": [
+            "levels-of-agi-for-operationalizing-progress-on-the-path"
+          ]
+        },
+        {
+          "id": "chc-benchmark-aggregation",
+          "text": "CHC benchmark aggregation",
+          "explanation": "Adding up tests for each mental ability into one score for how general an AI is",
+          "mentions": [
+            "intelligence"
+          ]
+        },
+        {
+          "id": "european-commission-definition-of-general-purpose-ai-gpai-mo",
+          "text": "European Commission definition of General Purpose AI (GPAI) models",
+          "explanation": "AI that can do many different tasks; the legal term of the EU AI Act",
+          "mentions": [
+            "foundation-model"
+          ]
+        },
+        {
+          "id": "oecd-ai-capability-indicators",
+          "text": "OECD AI capability indicators",
+          "explanation": "Scale of 2025 that compares AI with human abilities in nine areas on five levels"
+        },
+        {
+          "id": "t-n-agi-framework-t-agi",
+          "text": "(t,n)-AGI framework (t-AGI)",
+          "explanation": "Richard Ngo's framework: an AI is (t,n)-AGI if it beats groups of n human experts who get time t, on most cognitive tasks",
+          "resources": [
+            "clarifying-and-predicting-agi"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "dimensions-generality-capability",
+          "text": "Dimensions (Generality, Capability)",
+          "explanation": "Generality: over how many tasks; capability: how well it does each of them",
+          "mentions": [
+            "capabilities"
+          ]
+        },
+        {
+          "id": "cognitive-domains-e-g-chc-theory",
+          "text": "Cognitive domains (e.g. CHC theory)",
+          "explanation": "Kinds of mental ability that are tested one by one, such as memory and reasoning",
+          "mentions": [
+            "intelligence"
+          ]
+        },
+        {
+          "id": "definition-issues-capabilities-considered-thresholds-autonom",
+          "text": "Definition issues (capabilities considered, thresholds, autonomy)",
+          "explanation": "Definitions differ in which abilities count, how good is good enough and whether it must act alone"
+        },
+        {
+          "id": "t-n-agi-parameters-common-examples-limitations",
+          "text": "(t,n)-AGI: parameters, common examples, limitations",
+          "explanation": "The t is the time given to the task and n is the number of human experts the AI must beat"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-agi-is-already-here",
+          "text": "Whether AGI is already here",
+          "explanation": "Yes: models are good in many subjects; no: they fail at easy tasks and cannot learn on the job; others say the word no longer helps"
+        },
+        {
+          "id": "whether-agi-is-still-a-useful-word",
+          "text": "Whether \"AGI\" is still a useful word",
+          "explanation": "Some prefer exact milestones, such as full automation of AI research; others turn AGI into a score of measurable abilities"
+        },
+        {
+          "id": "whether-strong-ai-will-grow-out-of-language-models",
+          "text": "Whether strong AI will grow out of language models",
+          "explanation": "Most companies bet on language models; LeCun, Byrnes and others expect that something new is needed"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "powerful-ai",
+          "text": "Powerful AI",
+          "explanation": "Dario Amodei's word for AGI, a \"country of geniuses in a datacenter\"",
+          "resources": [
+            "machines-of-loving-grace"
+          ]
+        },
+        {
+          "id": "pasta",
+          "text": "PASTA",
+          "explanation": "Holden Karnofsky: process for automating scientific and technological advancement",
+          "resources": [
+            "forecasting-transformative-ai-part-1"
+          ]
+        },
+        {
+          "id": "drop-in-remote-worker",
+          "text": "Drop-in remote worker",
+          "explanation": "Leopold Aschenbrenner: AI hired like a remote employee",
+          "resources": [
+            "situational-awareness-article"
+          ]
+        },
+        {
+          "id": "top-expert-dominating-ai-ted-ai-ai-futures-project",
+          "text": "Top-expert-dominating AI (TED-AI, AI Futures Project)",
+          "explanation": "AI at least as good as the top experts in nearly every thinking task",
+          "resources": [
+            "ai-futures-model"
+          ]
+        },
+        {
+          "id": "triple-intersection",
+          "text": "Triple intersection",
+          "explanation": "Anthony Aguirre: autonomy, generality and intelligence at once",
+          "resources": [
+            "keep-the-future-human"
+          ]
+        },
+        {
+          "id": "connectome",
+          "text": "Connectome",
+          "explanation": "Wiring diagram of a brain"
+        },
+        {
+          "id": "openai-s-five-levels",
+          "text": "OpenAI's five levels",
+          "explanation": "Scale from chatbots to AI that can run organizations"
+        },
+        {
+          "id": "artificial-capable-intelligence-aci",
+          "text": "Artificial capable intelligence (ACI)",
+          "explanation": "Mustafa Suleyman: stage between today's AI and AGI",
+          "resources": [
+            "my-new-turing-test-would-see-if-ai-can-make-1-million"
+          ]
+        },
+        {
+          "id": "coffee-test",
+          "text": "Coffee test",
+          "explanation": "Steve Wozniak: a machine enters a strange home and makes coffee",
+          "resources": [
+            "wozniak-could-a-computer-make-a-cup-of-coffee"
+          ]
+        },
+        {
+          "id": "suleyman-test",
+          "text": "Suleyman test",
+          "explanation": "Mustafa Suleyman: turn $100, 000 into $1 million, a modern Turing test",
+          "resources": [
+            "my-new-turing-test-would-see-if-ai-can-make-1-million"
+          ]
+        },
+        {
+          "id": "ikea-test",
+          "text": "IKEA test",
+          "explanation": "Can a robot build flat-pack furniture from the leaflet?"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi"
+  ]
+}

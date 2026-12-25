@@ -1,0 +1,296 @@
+{
+  "name": "US federal AI policy",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-governance-in-the-united-states"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "national-defense-authorization-act-ndaa",
+          "text": "National Defense Authorization Act (NDAA)",
+          "explanation": "Yearly US defense law into which many AI rules are packed"
+        },
+        {
+          "id": "defense-production-act-dpa",
+          "text": "Defense Production Act (DPA)",
+          "explanation": "Law of 1950 used for reporting duties on AI in 2023 and as a threat in later disputes"
+        },
+        {
+          "id": "administrative-procedure-act-apa",
+          "text": "Administrative Procedure Act (APA)",
+          "explanation": "Law on how American agencies must make rules, with notice and comments"
+        },
+        {
+          "id": "end-of-chevron-deference-loper-bright-2024",
+          "text": "End of Chevron deference (Loper Bright, 2024)",
+          "explanation": "Since 2024 US courts no longer follow an agency's reading of an unclear law"
+        },
+        {
+          "id": "supply-chain-risk-label",
+          "text": "Supply chain risk label",
+          "explanation": "Label that keeps a company out of military contracts; fought over in court in 2026"
+        }
+      ]
+    },
+    {
+      "list": "Federal policy",
+      "items": [
+        {
+          "id": "blueprint-for-an-ai-bill-of-rights",
+          "text": "Blueprint for an AI Bill of Rights",
+          "explanation": "White House principles of 2022",
+          "resources": [
+            "blueprint-for-an-ai-bill-of-rights"
+          ]
+        },
+        {
+          "id": "chips-and-science-act",
+          "text": "CHIPS and Science Act",
+          "explanation": "2022 law with 52 billion dollars for chip making in the US"
+        },
+        {
+          "id": "white-house-voluntary-commitments-2023",
+          "text": "White House voluntary commitments (2023)",
+          "explanation": "Promises by seven, later fifteen companies in July and September 2023, for example on testing and watermarks",
+          "resources": [
+            "fact-sheet-biden-harris-administration-secures-voluntary"
+          ]
+        },
+        {
+          "id": "executive-order-14110-safe-secure-and-trustworthy-ai-2023-re",
+          "text": "Executive Order 14110 (Safe, Secure, and Trustworthy AI, 2023, revoked 2025)",
+          "explanation": "Order of October 2023 on safe AI with reporting duties for large models, canceled in January 2025"
+        },
+        {
+          "id": "executive-order-14179-removing-barriers-to-american-leadersh",
+          "text": "Executive Order 14179 (Removing Barriers to American Leadership in Artificial Intelligence)",
+          "explanation": "Trump's order of January 2025 that took the place of Biden's order 14110"
+        },
+        {
+          "id": "executive-order-on-ai-infrastructure",
+          "text": "Executive Order on AI Infrastructure",
+          "explanation": "Order of January 2025 to offer federal land for data centers"
+        },
+        {
+          "id": "omb-memorandum-m-25-21",
+          "text": "OMB Memorandum M-25-21",
+          "explanation": "White House memo of April 2025 on how federal agencies use AI"
+        },
+        {
+          "id": "america-s-ai-action-plan-2025",
+          "text": "America's AI Action Plan (2025)",
+          "explanation": "Plan of July 2025 with about 90 steps for speed, building and exports, plus some work on testing and biosecurity",
+          "resources": [
+            "americas-ai-action-plan"
+          ]
+        },
+        {
+          "id": "executive-order-on-state-ai-laws-2025",
+          "text": "Executive order on state AI laws (2025)",
+          "explanation": "Order of December 2025 to fight state laws in court and through funding"
+        },
+        {
+          "id": "white-house-accord-on-super-intelligence-2026",
+          "text": "White House Accord on Super Intelligence (2026)",
+          "explanation": "Voluntary safety promises that six US AI companies signed in September 2026; others joined later"
+        },
+        {
+          "id": "nist-ai-risk-management-framework-nist-ai-rmf",
+          "text": "NIST AI Risk Management Framework (NIST AI RMF)",
+          "explanation": "Voluntary US framework of 2023 with the four functions govern, map, measure and manage",
+          "resources": [
+            "artificial-intelligence-risk-management-framework-ai-rmf-1-0"
+          ]
+        },
+        {
+          "id": "take-it-down-act-intimate-deepfakes",
+          "text": "TAKE IT DOWN Act (intimate deepfakes)",
+          "explanation": "2025 law against publishing intimate images without consent, deepfakes included"
+        },
+        {
+          "id": "nist-aria",
+          "text": "NIST ARIA",
+          "explanation": "American test program with three steps: model test, red team, and use by real people"
+        },
+        {
+          "id": "nist-s-characteristics-of-trustworthy-ai",
+          "text": "NIST's characteristics of trustworthy AI",
+          "explanation": "NIST's list: valid, safe, secure, accountable, explainable, private and fair"
+        }
+      ]
+    },
+    {
+      "list": "Guidance from NIST",
+      "items": [
+        {
+          "id": "four-functions-of-the-nist-framework-govern-map-measure-mana",
+          "text": "Four functions of the NIST framework (govern, map, measure, manage)",
+          "explanation": "The four functions of the NIST AI Risk Management Framework",
+          "resources": [
+            "artificial-intelligence-risk-management-framework-ai-rmf-1-0"
+          ]
+        },
+        {
+          "id": "nist-ai-800-1",
+          "text": "NIST AI 800-1",
+          "explanation": "US draft guidance on testing and guarding strong models against misuse"
+        }
+      ]
+    },
+    {
+      "list": "Bills in Congress",
+      "items": [
+        {
+          "id": "artificial-intelligence-risk-evaluation-act-hawley-blumentha",
+          "text": "Artificial Intelligence Risk Evaluation Act (Hawley & Blumenthal, 2025)",
+          "explanation": "Bill by Josh Hawley and Richard Blumenthal of 2025 that would require testing before release"
+        },
+        {
+          "id": "great-american-ai-act-2026",
+          "text": "Great American AI Act (2026)",
+          "explanation": "Draft federal law of June 2026 with licensed private auditors that would replace some state rules"
+        },
+        {
+          "id": "trump-america-ai-act-2026",
+          "text": "TRUMP AMERICA AI Act (2026)",
+          "explanation": "Senator Marsha Blackburn's large bill of 2026: duty of care, protection of children and artists, and no more state laws"
+        },
+        {
+          "id": "ai-emergency-button-act-2026",
+          "text": "AI Emergency Button Act (2026)",
+          "explanation": "Senator Kennedy's bill of 2026 for a kill switch in strong AI; Rand Paul blocked a quick vote"
+        },
+        {
+          "id": "fair-act",
+          "text": "FAIR Act",
+          "explanation": "Bill for an office that licenses AI models as medicines are licensed"
+        },
+        {
+          "id": "rsi-safety-act-2026",
+          "text": "RSI Safety Act (2026)",
+          "explanation": "American bill of November 2026: companies report how much of their research is done by AI"
+        },
+        {
+          "id": "anthropic-s-draft-bill",
+          "text": "Anthropic's draft bill",
+          "explanation": "Bill that the company had shown to Congress leaked in October 2026; many safety groups called it too weak"
+        },
+        {
+          "id": "safe-ai-act-monitor-act-and-frontier-2-0",
+          "text": "SAFE AI Act, MONITOR Act and FRONTIER 2.0",
+          "explanation": "Three serious frontier AI bills of 2026, all of which create an office that can stop models"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "national-security-commission-on-ai-nscai-2021",
+          "text": "National Security Commission on AI (NSCAI, 2021)",
+          "explanation": "Commission led by Eric Schmidt; its report of 2021 said that America was not ready to compete with China in AI",
+          "resources": [
+            "nscai-final-report"
+          ]
+        },
+        {
+          "id": "national-ai-legislative-framework-white-house-2026",
+          "text": "National AI legislative framework (White House, 2026)",
+          "explanation": "White House proposal of March 2026 for one federal rule in place of state laws",
+          "resources": [
+            "national-policy-framework-for-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "super-intelligence-force-2026",
+          "text": "Super Intelligence Force (2026)",
+          "explanation": "Group created by President Trump in October 2026 to steer the government's AI policy"
+        },
+        {
+          "id": "white-house-check-of-new-models-before-release-2026",
+          "text": "White House check of new models before release (2026)",
+          "explanation": "Since June 2026 the White House gets early access to the strongest models"
+        },
+        {
+          "id": "two-camps-in-the-white-house",
+          "text": "Two camps in the White House",
+          "explanation": "Scott Bessent and Susie Wiles want guardrails, David Sacks and the companies few rules"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-the-white-house-accord-is-real-regulation",
+          "text": "Whether the White House Accord is real regulation",
+          "explanation": "A useful start: outside checks are promised for the first time; or self-regulation, since nobody can enforce it"
+        },
+        {
+          "id": "whether-the-president-should-be-able-to-switch-ai-off",
+          "text": "Whether the president should be able to switch AI off",
+          "explanation": "Yes: somebody must be able to act at once in an emergency; others say existing powers already allow it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "kids-online-safety-act-kosa",
+          "text": "Kids Online Safety Act (KOSA)",
+          "explanation": "Bill to protect children on platforms"
+        },
+        {
+          "id": "major-questions-doctrine",
+          "text": "Major questions doctrine",
+          "explanation": "Agencies need clear congressional order for very important matters"
+        },
+        {
+          "id": "supremacy-clause",
+          "text": "Supremacy Clause",
+          "explanation": "Federal law beats state law, basis of preemption"
+        },
+        {
+          "id": "hipaa-coppa-and-ferpa",
+          "text": "HIPAA, COPPA and FERPA",
+          "explanation": "US privacy laws for health, children under 13, schools"
+        },
+        {
+          "id": "department-of-government-efficiency-doge",
+          "text": "Department of Government Efficiency (DOGE)",
+          "explanation": "Cut jobs and used AI in government, 2025"
+        },
+        {
+          "id": "youngstown-v-sawyer",
+          "text": "Youngstown v. Sawyer",
+          "explanation": "1952 ruling: a president cannot simply take over companies"
+        },
+        {
+          "id": "licensing-raj",
+          "text": "Licensing raj",
+          "explanation": "Every launch needs a nod from government; word borrowed from India"
+        },
+        {
+          "id": "lame-duck-session",
+          "text": "Lame-duck session",
+          "explanation": "Weeks after an election in which the old Congress still votes"
+        },
+        {
+          "id": "floor-preemption",
+          "text": "Floor preemption",
+          "explanation": "National minimum that states may exceed"
+        },
+        {
+          "id": "h-1b-visa",
+          "text": "H-1B visa",
+          "explanation": "US work permit on which many AI researchers depend"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

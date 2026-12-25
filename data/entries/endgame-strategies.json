@@ -1,0 +1,232 @@
+{
+  "name": "Endgame strategies",
+  "also_known_as": [],
+  "falls_under": [
+    "international-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "theories-of-victory",
+          "text": "Theories of victory",
+          "explanation": "A picture of what a good end looks like and how to get there"
+        },
+        {
+          "id": "pivotal-act",
+          "text": "Pivotal act",
+          "explanation": "Yudkowsky's term for one deed with a strong AI that ends the danger, such as disabling all computers that could build another"
+        },
+        {
+          "id": "pivotal-process",
+          "text": "Pivotal process",
+          "explanation": "Andrew Critch's alternative: many small legitimate steps by many actors"
+        },
+        {
+          "id": "human-intelligence-amplification",
+          "text": "Human intelligence amplification",
+          "explanation": "Making people smarter, for example by genetics or brain links, so that they can solve alignment"
+        },
+        {
+          "id": "agi-preparedness",
+          "text": "AGI preparedness",
+          "explanation": "Getting states and society ready before AGI arrives"
+        },
+        {
+          "id": "merging-with-machines-brain-computer-interfaces-bci",
+          "text": "Merging with machines (brain-computer interfaces, BCI)",
+          "explanation": "Hope that humans keep up by joining with AI, for example through brain implants"
+        },
+        {
+          "id": "defensive-ai-against-rogue-ai",
+          "text": "Defensive AI against rogue AI",
+          "explanation": "Hope that aligned systems can hold misaligned ones in check"
+        },
+        {
+          "id": "muddling-through",
+          "text": "Muddling through",
+          "explanation": "Hoping to fix problems as they come; critics say this fails when a mistake cannot be undone"
+        },
+        {
+          "id": "automated-macrostrategy",
+          "text": "Automated macrostrategy",
+          "explanation": "Use AI for big strategic questions as early as possible"
+        }
+      ]
+    },
+    {
+      "list": "Published plans",
+      "items": [
+        {
+          "id": "an-approach-to-technical-agi-safety-and-security-google-deep",
+          "text": "An Approach to Technical AGI Safety and Security (Google DeepMind, 2025)",
+          "explanation": "Google DeepMind's 145-page plan of April 2025",
+          "resources": [
+            "an-approach-to-technical-agi-safety-and-security"
+          ]
+        },
+        {
+          "id": "planning-for-extreme-ai-risks-clymer",
+          "text": "Planning for Extreme AI Risks (Clymer)",
+          "explanation": "Plan by Joshua Clymer for what a careful company should do",
+          "resources": [
+            "planning-for-extreme-ai-risks"
+          ]
+        },
+        {
+          "id": "the-adolescence-of-technology-amodei-2026",
+          "text": "The Adolescence of Technology (Amodei, 2026)",
+          "explanation": "Dario Amodei's essay of January 2026 on five groups of risks and how to face them",
+          "resources": [
+            "the-adolescence-of-technology"
+          ]
+        },
+        {
+          "id": "freedom-of-action-rand-2026",
+          "text": "Freedom of Action (RAND, 2026)",
+          "explanation": "RAND's strategy of 2026 for the US on the way to superintelligence",
+          "resources": [
+            "artificial-superintelligence"
+          ]
+        },
+        {
+          "id": "framework-for-a-hypercapable-world-drexler-2026",
+          "text": "Framework for a Hypercapable World (Drexler, 2026)",
+          "explanation": "Eric Drexler's paper of 2026: strong AI as many services under human institutions",
+          "resources": [
+            "framework-for-a-hypercapable-world"
+          ]
+        },
+        {
+          "id": "global-convention-on-the-intelligence-explosion-forethought",
+          "text": "Global convention on the intelligence explosion (Forethought)",
+          "explanation": "All states pause for a month, meet and agree on rules for the time of fast change",
+          "resources": [
+            "a-global-convention-for-the-intelligence-explosion"
+          ]
+        },
+        {
+          "id": "strategic-visions-in-ai-governance-iaps-2026",
+          "text": "Strategic Visions in AI Governance (IAPS, 2026)",
+          "explanation": "2026 map by IAPS of nine visions, sorted by who controls AI and how central the control is",
+          "resources": [
+            "strategic-visions-in-ai-governance"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "miri-s-four-scenarios-light-touch-national-project-threat-of",
+          "text": "MIRI's four scenarios (light touch, national project, threat of sabotage, off switch)",
+          "explanation": "MIRI's report of 2025 compares four paths and calls for an off switch and a halt"
+        },
+        {
+          "id": "grand-challenges-of-an-intelligence-explosion",
+          "text": "Grand challenges of an intelligence explosion",
+          "explanation": "Many big decisions, hard to undo, arrive one after the other within a few years"
+        },
+        {
+          "id": "there-is-no-plan",
+          "text": "\"There is no plan\"",
+          "explanation": "Reproach that no AI company has published how it wants to keep control of superintelligence"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "nonproliferation-vs-resilience",
+          "text": "Nonproliferation vs resilience",
+          "explanation": "Keep strong AI in few hands, or prepare society for a world where many have it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "plans-a-to-d",
+          "text": "Plans A to D",
+          "explanation": "Ryan Greenblatt: plans sorted by political will",
+          "resources": [
+            "plans-a-b-c-and-d-for-misalignment-risk"
+          ]
+        },
+        {
+          "id": "radical-optionality",
+          "text": "Radical optionality",
+          "explanation": "Winter & Bullock, 2026: keeping options open",
+          "resources": [
+            "radical-optionality"
+          ]
+        },
+        {
+          "id": "melting-all-gpus",
+          "text": "Melting all GPUs",
+          "explanation": "Eliezer Yudkowsky's stand-in for a pivotal act",
+          "resources": [
+            "agi-ruin-a-list-of-lethalities"
+          ]
+        },
+        {
+          "id": "long-self-correction",
+          "text": "Long Self-Correction",
+          "explanation": "Wei Dai: repairing human weaknesses before powerful technology",
+          "resources": [
+            "the-long-self-correction"
+          ]
+        },
+        {
+          "id": "ten-people-on-the-inside",
+          "text": "Ten people on the inside",
+          "explanation": "Redwood Research: a few worried employees in a careless company",
+          "resources": [
+            "ten-people-on-the-inside"
+          ]
+        },
+        {
+          "id": "heroic-coordination",
+          "text": "Heroic coordination",
+          "explanation": "Cooperation needed if alignment is very hard"
+        },
+        {
+          "id": "operation-warp-speed",
+          "text": "Operation Warp Speed",
+          "explanation": "Covid crash program as a model for safety research"
+        },
+        {
+          "id": "handoverism",
+          "text": "Handoverism",
+          "explanation": "Humanity gives up running things to a benevolent superintelligence"
+        },
+        {
+          "id": "nightwatchman",
+          "text": "Nightwatchman",
+          "explanation": "Limited superintelligence that only stops the worst acts"
+        },
+        {
+          "id": "agi-nanny",
+          "text": "AGI Nanny",
+          "explanation": "Ben Goertzel: limited AI that prevents superintelligence until it can be built safely",
+          "resources": [
+            "should-humanity-build-a-global-ai-nanny-to-delay"
+          ]
+        },
+        {
+          "id": "philosopher-king",
+          "text": "Philosopher king",
+          "explanation": "Plato: the wisest should rule, now asked about AI",
+          "resources": [
+            "the-republic"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,216 @@
+{
+  "name": "AI politics",
+  "also_known_as": [],
+  "falls_under": [
+    "advocacy"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "anti-ai-movement",
+          "text": "Anti-AI movement",
+          "explanation": "Loose worldwide movement of artists, workers and others who want to limit or ban generative AI"
+        },
+        {
+          "id": "salience",
+          "text": "Salience",
+          "explanation": "How much voters care about AI; debate about whether raising it helps safety"
+        },
+        {
+          "id": "ai-populism",
+          "text": "AI populism",
+          "explanation": "Politics that turns anger about AI companies into votes"
+        },
+        {
+          "id": "little-tech",
+          "text": "Little Tech",
+          "explanation": "Name used by part of Silicon Valley for startups and small firms that oppose strict AI rules"
+        },
+        {
+          "id": "movement-against-data-centers",
+          "text": "Movement against data centers",
+          "explanation": "Local protests over power, water and noise that became a national issue in 2026"
+        },
+        {
+          "id": "new-luddites",
+          "text": "New Luddites",
+          "explanation": "Name for people who fight data centers and AI in the workplace"
+        },
+        {
+          "id": "tech-right",
+          "text": "Tech right",
+          "explanation": "Rich people from technology who support Trump and want America to win with AI and few rules"
+        },
+        {
+          "id": "populist-right-on-ai-bannon",
+          "text": "Populist right on AI (Bannon)",
+          "explanation": "Followers of Trump such as Steve Bannon who want limits on AI because of jobs and the power of companies"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-industry-lobbying",
+          "text": "AI industry lobbying",
+          "explanation": "AI firms fight rules harder than other trades do"
+        },
+        {
+          "id": "super-pac-war-over-ai-2026",
+          "text": "Super PAC war over AI (2026)",
+          "explanation": "From August 2025, big money for and against AI rules"
+        },
+        {
+          "id": "risk-of-ai-safety-becoming-a-party-political-issue",
+          "text": "Risk of AI safety becoming a party-political issue",
+          "explanation": "If one party owns the topic, the other may fight it by reflex, and rules change with each government"
+        },
+        {
+          "id": "ai-in-the-us-midterm-elections-2026",
+          "text": "AI in the US midterm elections (2026)",
+          "explanation": "More than half of voters called AI and data centers an important issue"
+        },
+        {
+          "id": "polls-on-ai-risk",
+          "text": "Polls on AI risk",
+          "explanation": "Most Americans of both parties say AI might destroy humanity"
+        },
+        {
+          "id": "public-ownership-of-ai-labs-sanders-s-plan",
+          "text": "Public ownership of AI labs (Sanders's plan)",
+          "explanation": "Senator Bernie Sanders proposed in June 2026 that the public should own half of them"
+        },
+        {
+          "id": "no-bailout-for-ai",
+          "text": "\"No bailout for AI\"",
+          "explanation": "Politicians of both parties say that the state won't save AI companies, October 2026"
+        },
+        {
+          "id": "openai-and-anthropic-asking-for-laws",
+          "text": "OpenAI and Anthropic asking for laws",
+          "explanation": "OpenAI and Anthropic told the UK parliament in October 2026 that promises are not enough"
+        },
+        {
+          "id": "influence-of-companies-on-research-and-politics",
+          "text": "Influence of companies on research and politics",
+          "explanation": "Companies pay for research, think tanks and campaigns, which can bend results and rules"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "leading-the-future",
+          "text": "Leading the Future",
+          "explanation": "Super PAC of 2025 with more than 100 million dollars from OpenAI's Greg Brockman, Andreessen Horowitz and others against strict AI rules"
+        },
+        {
+          "id": "public-first",
+          "text": "Public First",
+          "explanation": "Network of political groups started in late 2025 that supports candidates who want AI safeguards, with money from Anthropic"
+        },
+        {
+          "id": "humans-first",
+          "text": "Humans First",
+          "explanation": "Conservative US campaign group against unchecked AI"
+        },
+        {
+          "id": "stop-the-ai-race",
+          "text": "Stop the AI Race",
+          "explanation": "Movement that held marches in twelve cities in November 2026"
+        },
+        {
+          "id": "ballot-measures-on-data-centers-2026",
+          "text": "Ballot measures on data centers (2026)",
+          "explanation": "Votes in ten US states in November 2026; almost all went for limits"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-safety-should-become-party-politics",
+          "text": "Whether AI safety should become party politics",
+          "explanation": "Yes: voters worry, so somebody should speak for them; no: the next government would reverse everything"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "landian-accelerationism",
+          "text": "Landian accelerationism",
+          "explanation": "Nick Land, CCRU: welcomes technology and capital running out of control",
+          "resources": [
+            "fanged-noumena"
+          ]
+        },
+        {
+          "id": "pulling-up-the-ladder",
+          "text": "Pulling up the ladder",
+          "explanation": "Companies grew on open research, now want secrecy for others"
+        },
+        {
+          "id": "technocracy",
+          "text": "Technocracy",
+          "explanation": "Rule by technical experts instead of elected politicians"
+        },
+        {
+          "id": "tyranny-of-the-majority",
+          "text": "Tyranny of the majority",
+          "explanation": "A majority overrides or oppresses minorities"
+        },
+        {
+          "id": "epistocracy",
+          "text": "Epistocracy",
+          "explanation": "Rule by the knowing, compared with rule by AI"
+        },
+        {
+          "id": "fear-uncertainty-and-doubt-fud",
+          "text": "Fear, uncertainty and doubt (FUD)",
+          "explanation": "Spreading worry and half-truths to win people over"
+        },
+        {
+          "id": "accelerationists-safetyists-and-skeptics",
+          "text": "Accelerationists, safetyists and skeptics",
+          "explanation": "Jonathan Zittrain: three camps in the AI debate",
+          "resources": [
+            "ai-triad-a-dialogue-across-differences"
+          ]
+        },
+        {
+          "id": "clanker",
+          "text": "Clanker",
+          "explanation": "Insult for robots and AI"
+        },
+        {
+          "id": "vibe-shift",
+          "text": "Vibe shift",
+          "explanation": "Sudden change of mood, e.g. away from safety in 2025"
+        },
+        {
+          "id": "thermodynamic-god-and-techno-capital-machine",
+          "text": "Thermodynamic god and techno-capital machine",
+          "explanation": "Half-serious accelerationist names for what they serve"
+        },
+        {
+          "id": "safetyist",
+          "text": "Safetyist",
+          "explanation": "Mocking word for people who want AI slowed for safety"
+        },
+        {
+          "id": "pacer",
+          "text": "Pacer",
+          "explanation": "AI gradualist, pausist: new names for people wanting slower AI"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

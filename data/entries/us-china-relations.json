@@ -1,0 +1,148 @@
+{
+  "name": "US-China relations",
+  "also_known_as": [],
+  "falls_under": [
+    "international-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-cold-war",
+          "text": "AI Cold War",
+          "explanation": "Name since 2018 for the rivalry between the US and China over AI"
+        },
+        {
+          "id": "costly-signals",
+          "text": "Costly signals",
+          "explanation": "Step or promise that would hurt the sender if it were broken, so that rivals can believe it"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "biden-xi-statement-on-nuclear-control-2024",
+          "text": "Biden-Xi statement on nuclear control (2024)",
+          "explanation": "In November 2024 both agreed that people, not AI, decide on using nuclear weapons"
+        },
+        {
+          "id": "trump-xi-summits-beijing-and-washington-2026",
+          "text": "Trump-Xi summits (Beijing and Washington, 2026)",
+          "explanation": "Both states agreed in May 2026 to official talks; a three-day visit in September 2026 had AI as a main topic"
+        },
+        {
+          "id": "us-china-communication-channel-for-ai-incidents-2026",
+          "text": "US-China communication channel for AI incidents (2026)",
+          "explanation": "Talks agreed in September 2026 with a channel for AI incidents"
+        },
+        {
+          "id": "international-dialogues-on-ai-safety-idais",
+          "text": "International Dialogues on AI Safety (IDAIS)",
+          "explanation": "Meetings of leading Western and Chinese scientists with joint statements, for example in Beijing, Venice and Shanghai"
+        },
+        {
+          "id": "us-china-ai-dialogue",
+          "text": "US-China AI Dialogue",
+          "explanation": "Talks agreed in September 2026 with a channel for AI incidents"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "great-power-war-over-ai",
+          "text": "Great power war over AI",
+          "explanation": "The scenario in which competition for AI, or a sudden lead, triggers war between states"
+        },
+        {
+          "id": "gap-between-american-and-chinese-models",
+          "text": "Gap between American and Chinese models",
+          "explanation": "Epoch AI's estimate of how far Chinese models have trailed since 2023: seven months"
+        },
+        {
+          "id": "dispute-over-copied-models-distillation",
+          "text": "Dispute over copied models (distillation)",
+          "explanation": "Chinese groups train rivals on the answers of American models; a main quarrel of late 2026"
+        },
+        {
+          "id": "written-crisis-channel-instead-of-a-hotline",
+          "text": "Written crisis channel instead of a hotline",
+          "explanation": "Chinese officials may not take sudden calls, so written notices work better"
+        },
+        {
+          "id": "escalation-criteria-gap",
+          "text": "Escalation criteria gap",
+          "explanation": "Nobody has fixed when an AI incident is so serious that other states must be told"
+        },
+        {
+          "id": "areas-where-rivals-can-work-together-safely",
+          "text": "Areas where rivals can work together safely",
+          "explanation": "Safety topics such as verification on which rivals can work together without helping each other's race"
+        },
+        {
+          "id": "ai-safety-in-parallel",
+          "text": "AI safety in parallel",
+          "explanation": "Idea that America and China each build their own protection and trade good practice, without a treaty"
+        },
+        {
+          "id": "us-rules-at-home-as-a-condition-for-a-deal",
+          "text": "US rules at home as a condition for a deal",
+          "explanation": "America can only ask China for limits if it first accepts rules for its own companies"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "racing-with-china-vs-cooperating",
+          "text": "Racing with China vs cooperating",
+          "explanation": "Win: an authoritarian lead would be a disaster; cooperate: a race that ends in loss of control has no winner"
+        },
+        {
+          "id": "whether-copying-a-rival-s-model-distillation-is-theft",
+          "text": "Whether copying a rival's model (distillation) is theft",
+          "explanation": "Yes: false accounts take costly skills and drop the safeguards; overstated: everybody learns from others' outputs"
+        },
+        {
+          "id": "what-the-us-and-china-should-talk-about",
+          "text": "What the US and China should talk about",
+          "explanation": "Only shared knowledge, red lines for a crisis such as cyberattacks, or real limits on both sides"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "thucydides-trap",
+          "text": "Thucydides trap",
+          "explanation": "War threatens when a rising power catches up with a ruling one"
+        },
+        {
+          "id": "moscow-washington-hotline",
+          "text": "Moscow-Washington hotline",
+          "explanation": "Red telephone: crisis line since 1963, written messages"
+        },
+        {
+          "id": "ep-3-collision",
+          "text": "EP-3 collision",
+          "explanation": "2001 US-Chinese plane crash showing why hotlines matter"
+        },
+        {
+          "id": "made-in-china-2025",
+          "text": "Made in China 2025",
+          "explanation": "2015 plan for independence in key technologies",
+          "resources": [
+            "made-in-china-2025-translation"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

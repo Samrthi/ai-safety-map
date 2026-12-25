@@ -1,0 +1,124 @@
+{
+  "name": "Semiconductor supply chain",
+  "also_known_as": [
+    "AI chip supply chain"
+  ],
+  "falls_under": [
+    "compute-hardware"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "process-node",
+          "text": "Process node",
+          "explanation": "Name for a generation of chip technology; smaller means more modern"
+        },
+        {
+          "id": "extreme-ultraviolet-lithography-euv-lithography-euv",
+          "text": "Extreme ultraviolet lithography (EUV lithography, EUV)",
+          "explanation": "Chip making with extreme ultraviolet light to print the smallest circuits; only ASML builds the machines"
+        },
+        {
+          "id": "semiconductor-manufacturing-equipment-sme",
+          "text": "Semiconductor manufacturing equipment (SME)",
+          "explanation": "The machines that make chips; export controls also cover them"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "key-companies-nvidia-tsmc-asml",
+          "text": "Key companies (NVIDIA, TSMC, ASML)",
+          "explanation": "NVIDIA designs most AI chips, TSMC makes them and ASML builds the machines for making them"
+        },
+        {
+          "id": "foundries-vs-fabless-companies",
+          "text": "Foundries vs fabless companies",
+          "explanation": "Foundries build chips for others; fabless companies only design them"
+        },
+        {
+          "id": "concentration-of-the-ai-chip-supply-chain",
+          "text": "Concentration of the AI chip supply chain",
+          "explanation": "The global chain from design to finished chips in which a few firms are irreplaceable"
+        },
+        {
+          "id": "lead-times-for-new-and-upgraded-fabs",
+          "text": "Lead times for new and upgraded fabs",
+          "explanation": "New fabs take years to build, so chip supply cannot grow quickly"
+        },
+        {
+          "id": "china-s-chip-industry-smic-huawei-ascend",
+          "text": "China's chip industry (SMIC, Huawei Ascend)",
+          "explanation": "SMIC is China's leading chip maker and Huawei Ascend its main AI chip line"
+        },
+        {
+          "id": "memory-makers-sk-hynix-samsung-micron",
+          "text": "Memory makers (SK Hynix, Samsung, Micron)",
+          "explanation": "The three makers of memory for AI chips"
+        },
+        {
+          "id": "memory-chip-shortage-since-2025",
+          "text": "Memory chip shortage (since 2025)",
+          "explanation": "Since 2025 memory chips have been scarce and expensive, partly because AI data centers buy so many"
+        },
+        {
+          "id": "euv-capacity-as-a-limit",
+          "text": "EUV capacity as a limit",
+          "explanation": "Nvidia's AI chips use a fast-growing share of the world's finest printing machines"
+        },
+        {
+          "id": "chinese-euv-prototype",
+          "text": "Chinese EUV prototype",
+          "explanation": "First machine of its kind in China, reported around the turn of 2026"
+        },
+        {
+          "id": "big-fund",
+          "text": "Big Fund",
+          "explanation": "China's state fund for building its own chip industry"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "advanced-packaging-cowos",
+          "text": "Advanced packaging (CoWoS)",
+          "explanation": "Joining chips and memory, another bottleneck"
+        },
+        {
+          "id": "deep-ultraviolet-lithography-duv",
+          "text": "Deep ultraviolet lithography (DUV)",
+          "explanation": "Older machines for printing chips"
+        },
+        {
+          "id": "eda-software",
+          "text": "EDA software",
+          "explanation": "Programs for designing chips, nearly all American"
+        },
+        {
+          "id": "high-na-euv",
+          "text": "High-NA EUV",
+          "explanation": "Next generation of ASML's machines"
+        },
+        {
+          "id": "chip-yield",
+          "text": "Chip yield",
+          "explanation": "Share of chips on a wafer that work"
+        },
+        {
+          "id": "chiplet",
+          "text": "Chiplet",
+          "explanation": "Small piece of a chip joined with others in one package"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-forecasting"
+  ]
+}

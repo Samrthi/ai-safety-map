@@ -1,0 +1,243 @@
+{
+  "name": "Algorithmic bias",
+  "also_known_as": [],
+  "falls_under": [
+    "fairness"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "algorithmic-discrimination",
+          "text": "Algorithmic discrimination",
+          "explanation": "Unequal treatment of protected groups by automated decisions"
+        },
+        {
+          "id": "bias-feedback-loops",
+          "text": "Bias feedback loops",
+          "explanation": "The system's decisions create the data that confirm it"
+        },
+        {
+          "id": "bias-audits",
+          "text": "Bias audits",
+          "explanation": "Check of a system for unequal treatment, required for hiring tools in New York City"
+        },
+        {
+          "id": "low-resource-languages",
+          "text": "Low-resource languages",
+          "explanation": "Languages with little training data, in which models work worse"
+        },
+        {
+          "id": "representative-data",
+          "text": "Representative data",
+          "explanation": "Data that contain all groups the system will be used on"
+        },
+        {
+          "id": "sampling-labeling-and-reporting-bias",
+          "text": "Sampling, labeling and reporting bias",
+          "explanation": "Ways in which data come to give a wrong picture"
+        },
+        {
+          "id": "quality-of-service-harm",
+          "text": "Quality-of-service harm",
+          "explanation": "A product works worse for some groups, such as speech recognition for accents"
+        },
+        {
+          "id": "ground-truth-illusion",
+          "text": "Ground-truth illusion",
+          "explanation": "Belief that there is one right label when people really disagree"
+        },
+        {
+          "id": "physiognomy",
+          "text": "Physiognomy",
+          "explanation": "Old false science of reading character from faces, which comes back in some AI products"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "sources-of-bias",
+          "text": "Sources of bias",
+          "explanation": "History, choice of data, measuring, lumping groups together, testing and use can each make a system unfair"
+        },
+        {
+          "id": "statistical-bias-vs-social-bias",
+          "text": "Statistical bias vs social bias",
+          "explanation": "A systematic error of measurement, compared with unfair treatment of people"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "compas",
+          "text": "COMPAS",
+          "explanation": "Software for predicting reoffending; ProPublica's 2016 report on its racial bias started the debate"
+        },
+        {
+          "id": "gender-shades-face-recognition",
+          "text": "Gender Shades (face recognition)",
+          "explanation": "2018 study by Joy Buolamwini and Timnit Gebru that found face analysis worst for darker-skinned women",
+          "resources": [
+            "gender-shades"
+          ]
+        },
+        {
+          "id": "amazon-hiring-tool",
+          "text": "Amazon hiring tool",
+          "explanation": "Stopped in 2018 because it marked down women"
+        },
+        {
+          "id": "dutch-childcare-benefits-scandal",
+          "text": "Dutch childcare benefits scandal",
+          "explanation": "Thousands of families were wrongly accused of fraud, partly by a risk algorithm; the government resigned in 2021"
+        },
+        {
+          "id": "gemini-image-controversy-2024",
+          "text": "Gemini image controversy (2024)",
+          "explanation": "Google stopped pictures of people in February 2024 after historical figures were shown with wrong skin colors"
+        },
+        {
+          "id": "healthcare-risk-scores",
+          "text": "Healthcare risk scores",
+          "explanation": "Study of 2019: an American system took past costs for need, so sick Black patients got less help",
+          "resources": [
+            "dissecting-racial-bias-in-an-algorithm-used-to-manage"
+          ]
+        },
+        {
+          "id": "google-photos-mistake-2015",
+          "text": "Google Photos mistake (2015)",
+          "explanation": "Mistake of 2015 that became the best-known example of racist errors in image recognition"
+        },
+        {
+          "id": "robodebt-australia",
+          "text": "Robodebt (Australia)",
+          "explanation": "Australian system that illegally claimed debts from hundreds of thousands of people"
+        },
+        {
+          "id": "british-a-level-algorithm-2020",
+          "text": "British A-level algorithm (2020)",
+          "explanation": "Formula that lowered the marks of pupils from poorer schools in 2020 and was withdrawn after protests"
+        },
+        {
+          "id": "arrest-of-robert-williams",
+          "text": "Arrest of Robert Williams",
+          "explanation": "First known US arrest because of a face recognition error, Detroit 2020"
+        },
+        {
+          "id": "bias-in-word-embeddings-2016",
+          "text": "Bias in word embeddings (2016)",
+          "explanation": "Finding of 2016 that word vectors complete \"man is to programmer as woman is to homemaker\"",
+          "resources": [
+            "man-is-to-computer-programmer-as-woman-is-to-homemaker"
+          ]
+        },
+        {
+          "id": "epic-s-sepsis-model",
+          "text": "Epic's sepsis model",
+          "explanation": "Hospital tool that missed two thirds of cases and raised many false alarms"
+        },
+        {
+          "id": "post-office-scandal-uk",
+          "text": "Post Office scandal (UK)",
+          "explanation": "Faulty accounting software led to hundreds of wrong convictions; a warning about trusting machines over people"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-alignment-removes-bias-or-only-hides-it",
+          "text": "Whether alignment removes bias or only hides it",
+          "explanation": "Trained models say fewer hurtful things, but tests that look behind the refusals still find bias"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "moral-self-correction",
+          "text": "Moral self-correction",
+          "explanation": "Large models give less biased answers when told to"
+        },
+        {
+          "id": "mobley-v-workday",
+          "text": "Mobley v. Workday",
+          "explanation": "Discrimination by hiring software"
+        },
+        {
+          "id": "algorithmic-wage-discrimination",
+          "text": "Algorithmic wage discrimination",
+          "explanation": "Different pay for the same work, set by software"
+        },
+        {
+          "id": "proxy-discrimination",
+          "text": "Proxy discrimination",
+          "explanation": "Data like a postcode stands in for race or class"
+        },
+        {
+          "id": "automated-inequality",
+          "text": "Automated inequality",
+          "explanation": "Virginia Eubanks: how automated welfare harms the poor",
+          "resources": [
+            "automating-inequality"
+          ]
+        },
+        {
+          "id": "state-v-loomis",
+          "text": "State v. Loomis",
+          "explanation": "2016 US case on a sentence based on a secret risk score"
+        },
+        {
+          "id": "redlining",
+          "text": "Redlining",
+          "explanation": "Refusing loans to whole districts, algorithms can repeat it"
+        },
+        {
+          "id": "new-jim-code",
+          "text": "New Jim Code",
+          "explanation": "Ruha Benjamin: new technology that carries on old racism",
+          "resources": [
+            "race-after-technology"
+          ]
+        },
+        {
+          "id": "imagenet-roulette",
+          "text": "ImageNet Roulette",
+          "explanation": "Art project of 2019 that showed a dataset's insulting labels",
+          "resources": [
+            "excavating-ai"
+          ]
+        },
+        {
+          "id": "racial-bias-in-pulse-oximeters",
+          "text": "Racial bias in pulse oximeters",
+          "explanation": "Sensors overstate oxygen in dark skin"
+        },
+        {
+          "id": "historical-bias",
+          "text": "Historical bias",
+          "explanation": "Unfair patterns of the past sit in the data"
+        },
+        {
+          "id": "representation-bias",
+          "text": "Representation bias",
+          "explanation": "Some groups hardly appear in the data"
+        },
+        {
+          "id": "group-attribution-bias",
+          "text": "Group attribution bias",
+          "explanation": "Assuming what is true of one person holds for the whole group"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

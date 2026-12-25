@@ -1,0 +1,15 @@
+{
+  "title": "On Adaptive Attacks to Adversarial Example Defenses",
+  "link": "https://arxiv.org/abs/2002.08347",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2020-02-19",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "adversarial-attacks"
+  ]
+}

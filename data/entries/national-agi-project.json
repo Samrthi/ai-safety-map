@@ -1,0 +1,68 @@
+{
+  "name": "National AGI project",
+  "also_known_as": [
+    "AI Manhattan Project",
+    "AGI mobilization"
+  ],
+  "falls_under": [
+    "endgame-strategies"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "us-led-coalition-entente-strategy",
+          "text": "US-led coalition (entente strategy)",
+          "explanation": "Dario Amodei's plan for democracies to win a lead and then offer a deal"
+        },
+        {
+          "id": "nationalizing-ai",
+          "text": "Nationalizing AI",
+          "explanation": "The state takes over the leading AI projects; supporters and critics argued about it in 2026"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-national-ai-projects-can-fail",
+          "text": "How national AI projects can fail",
+          "explanation": "Too small a lead, theft, war, technical limits, misaligned AI, no decisive advantage, bad government"
+        },
+        {
+          "id": "who-controls-superintelligence",
+          "text": "Who controls superintelligence",
+          "explanation": "The project that builds it may turn into a kind of world government"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "centralizing-vs-decentralizing-agi",
+          "text": "Centralizing vs decentralizing AGI",
+          "explanation": "Whether one careful project or many competing ones is safer"
+        },
+        {
+          "id": "whether-the-manhattan-project-is-a-good-picture-for-ai",
+          "text": "Whether the Manhattan Project is a good picture for AI",
+          "explanation": "Yes: a state can put its whole strength into one goal; no: companies build AI for many uses, and the picture feeds a race"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "apollo-program",
+          "text": "Apollo program",
+          "explanation": "1969 Moon landing, yardstick for big AI spending"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

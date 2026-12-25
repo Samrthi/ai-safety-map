@@ -1,0 +1,140 @@
+{
+  "name": "Data governance",
+  "also_known_as": [
+    "Training data governance"
+  ],
+  "falls_under": [
+    "governance-targets"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "data-provenance",
+          "text": "Data provenance",
+          "explanation": "Where data come from and under which license; much is mixed up today"
+        },
+        {
+          "id": "data-sovereignty",
+          "text": "Data sovereignty",
+          "explanation": "Right of a people to decide over data about itself"
+        },
+        {
+          "id": "data-colonialism",
+          "text": "Data colonialism",
+          "explanation": "Taking data and labor from poorer countries for the profit of richer ones"
+        },
+        {
+          "id": "informed-consent-to-data-use",
+          "text": "Informed consent to data use",
+          "explanation": "Agreement counts only if people know what they agree to; hard to reach with training data"
+        },
+        {
+          "id": "data-scraping-robots-txt",
+          "text": "Data scraping (robots.txt)",
+          "explanation": "Programs collect data from websites; a robots.txt file asks them to stay away, but nobody is forced to obey"
+        },
+        {
+          "id": "datafication",
+          "text": "Datafication",
+          "explanation": "Turning more and more of life into data"
+        },
+        {
+          "id": "context-portability",
+          "text": "Context portability",
+          "explanation": "Idea that you may see, change and take along what an AI knows about you"
+        },
+        {
+          "id": "neurotechnology-and-brain-data",
+          "text": "Neurotechnology and brain data",
+          "explanation": "Devices that read the brain, and AI that decodes them; UNESCO wants rules"
+        }
+      ]
+    },
+    {
+      "list": "Privacy",
+      "items": [
+        {
+          "id": "personally-identifiable-information-pii",
+          "text": "Personally identifiable information (PII)",
+          "explanation": "Any fact that points to a person; the core word of data protection"
+        },
+        {
+          "id": "contextual-integrity",
+          "text": "Contextual integrity",
+          "explanation": "Helen Nissenbaum's view: privacy means that information flows as fits the situation it came from"
+        },
+        {
+          "id": "privacy-by-design",
+          "text": "Privacy by design",
+          "explanation": "Build protection of data in from the start and don't add it later; now law in the EU"
+        },
+        {
+          "id": "differential-privacy-dp",
+          "text": "Differential privacy (DP)",
+          "explanation": "Adding noise so that nobody can tell whether one person's data was used"
+        },
+        {
+          "id": "right-to-be-forgotten",
+          "text": "Right to be forgotten",
+          "explanation": "Right in EU law to have personal data deleted, one reason for research on unlearning"
+        },
+        {
+          "id": "right-of-publicity",
+          "text": "Right of publicity",
+          "explanation": "A person's right to decide about the use of their face, name and voice"
+        },
+        {
+          "id": "re-identification",
+          "text": "Re-identification",
+          "explanation": "Finding out who is behind \"anonymous\" data"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "dp-sgd",
+          "text": "DP-SGD",
+          "explanation": "Standard way to train with differential privacy"
+        },
+        {
+          "id": "data-portability",
+          "text": "Data portability",
+          "explanation": "Right to take your data to another company"
+        },
+        {
+          "id": "data-protection-impact-assessment-dpia",
+          "text": "Data protection impact assessment (DPIA)",
+          "explanation": "EU check before risky uses of personal data"
+        },
+        {
+          "id": "pseudonymization-and-k-anonymity",
+          "text": "Pseudonymization and k-anonymity",
+          "explanation": "Ways to hide who a record is about"
+        },
+        {
+          "id": "fair-principles",
+          "text": "FAIR principles",
+          "explanation": "Data should be findable, accessible, interoperable and reusable",
+          "resources": [
+            "the-fair-guiding-principles-for-scientific-data-management"
+          ]
+        },
+        {
+          "id": "data-cooperative",
+          "text": "Data cooperative",
+          "explanation": "Members own and manage their data together"
+        },
+        {
+          "id": "aol-search-log-release",
+          "text": "AOL search log release",
+          "explanation": "2006: \"anonymous\" people could be recognized"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Value lock-in",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "what-could-be-locked-in",
+          "text": "What could be locked in",
+          "explanation": "Values, a power structure or a political system that can then hardly ever be changed"
+        },
+        {
+          "id": "ai-surveillance-and-enforcement",
+          "text": "AI surveillance and enforcement",
+          "explanation": "AI can watch everybody and enforce rules perfectly, which could make a regime permanent"
+        },
+        {
+          "id": "digital-minds-that-never-die",
+          "text": "Digital minds that never die",
+          "explanation": "Digital minds can be copied and restored, so rulers or goals could last indefinitely"
+        },
+        {
+          "id": "lock-in-of-a-misaligned-ai-s-goals",
+          "text": "Lock-in of a misaligned AI's goals",
+          "explanation": "A misaligned AI with a fixed goal could keep it forever and block correction"
+        },
+        {
+          "id": "reasons-to-doubt-lock-in",
+          "text": "Reasons to doubt lock-in",
+          "explanation": "Power tends to shift over time, rulers make mistakes and systems wear out"
+        },
+        {
+          "id": "human-power-as-counterweight",
+          "text": "Human power as counterweight",
+          "explanation": "As long as rulers need people who work, vote and fight, change stays possible"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

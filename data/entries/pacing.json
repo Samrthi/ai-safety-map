@@ -1,0 +1,153 @@
+{
+  "name": "Pacing",
+  "also_known_as": [
+    "Slowing down AI"
+  ],
+  "falls_under": [
+    "global-moratorium"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "verified-slowdown",
+          "text": "Verified slowdown",
+          "explanation": "Slowing AI by an international deal that others can check, the core of Plan A in AI 2040"
+        },
+        {
+          "id": "mutually-agreed-pacing-map",
+          "text": "Mutually Agreed Pacing (MAP)",
+          "explanation": "Alex Bores's idea that the big companies agree among themselves on a slower pace"
+        },
+        {
+          "id": "pacing-by-capability",
+          "text": "Pacing by capability",
+          "explanation": "Next steps are only allowed when a model with a certain ability has passed certain checks"
+        },
+        {
+          "id": "input-controls-vs-outcome-based-rules",
+          "text": "Input controls vs outcome-based rules",
+          "explanation": "Input controls limit what goes into progress, such as computing time; outcome rules let a company go on only when tests show enough safety"
+        },
+        {
+          "id": "research-compute-cap",
+          "text": "Research compute cap",
+          "explanation": "Limit on how much of its computing power a company may use to improve AI"
+        },
+        {
+          "id": "safety-carve-out",
+          "text": "Safety carve-out",
+          "explanation": "Exception for safety research under a limit on computing or use"
+        },
+        {
+          "id": "algorithmic-stockpile",
+          "text": "Algorithmic stockpile",
+          "explanation": "Better methods that pile up unused during a slowdown and cause a jump afterwards"
+        },
+        {
+          "id": "differential-slowdown",
+          "text": "Differential slowdown",
+          "explanation": "Slowing only the dangerous parts"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "pacing-the-frontier-letter-2026",
+          "text": "Pacing the Frontier letter (2026)",
+          "explanation": "In July 2026 more than 1,000 staff of leading AI companies asked for an international way to pace automated AI development",
+          "resources": [
+            "pacing-the-frontier"
+          ]
+        },
+        {
+          "id": "we-must-pace-the-frontier-amodei-2026",
+          "text": "We Must Pace the Frontier (Amodei, 2026)",
+          "explanation": "2026 essay on darioamodei.com that calls for slowing frontier development",
+          "resources": [
+            "we-must-pace-the-frontier"
+          ]
+        },
+        {
+          "id": "ai-2040-plan-a",
+          "text": "AI 2040: Plan A",
+          "explanation": "July 2026 scenario by Daniel Kokotajlo, Eli Lifland, Thomas Larsen and others of a world that slows AI down on purpose",
+          "resources": [
+            "ai-2040-plan-a"
+          ]
+        },
+        {
+          "id": "let-s-think-about-slowing-down-ai-grace-2022",
+          "text": "Let's Think About Slowing Down AI (Grace, 2022)",
+          "explanation": "Katja Grace's 2022 essay against treating a slowdown as impossible",
+          "resources": [
+            "lets-think-about-slowing-down-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "four-levels-of-pacing-amodei",
+          "text": "Four levels of pacing (Amodei)",
+          "explanation": "Dario Amodei's ladder from bans on narrow uses up to a full stop",
+          "resources": [
+            "we-must-pace-the-frontier"
+          ]
+        },
+        {
+          "id": "research-agenda-on-pacing-2026",
+          "text": "Research agenda on pacing (2026)",
+          "explanation": "Framework by nine institutions of September 2026",
+          "resources": [
+            "pacing-the-frontier-an-agenda"
+          ]
+        },
+        {
+          "id": "aligning-one-model-before-training-the-next",
+          "text": "Aligning one model before training the next",
+          "explanation": "Rule that a model's known problems must be solved before a stronger one is trained"
+        },
+        {
+          "id": "pausing-only-ai-that-improves-ai",
+          "text": "Pausing only AI that improves AI",
+          "explanation": "Bengio, June 2026: a pause that can be checked is needed once companies come near to self-improving AI"
+        },
+        {
+          "id": "what-counts-as-making-ai-stronger",
+          "text": "What counts as making AI stronger",
+          "explanation": "What would count as making AI stronger if companies had to slow that down"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-slowing-down-fits-a-free-society",
+          "text": "Whether slowing down fits a free society",
+          "explanation": "Hardly: it needs secret limits and officials who decide as they like; yes: laws can bind the officials"
+        },
+        {
+          "id": "whether-plan-a-of-ai-2040-would-work",
+          "text": "Whether Plan A of AI 2040 would work",
+          "explanation": "Yes: it stops frontier training until checks exist; no: chips pile up meanwhile, and states won't sign",
+          "resources": [
+            "ai-2040-plan-a"
+          ]
+        },
+        {
+          "id": "whether-the-state-should-cap-computing-for-making-ai-stronge",
+          "text": "Whether the state should cap computing for making AI stronger",
+          "explanation": "Yes: it hits only the largest companies and the riskiest part; no: work can move elsewhere"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

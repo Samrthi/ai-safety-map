@@ -1,0 +1,130 @@
+{
+  "name": "Transformers",
+  "also_known_as": [
+    "Transformer architecture"
+  ],
+  "falls_under": [
+    "neural-networks"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "attention",
+          "text": "Attention",
+          "explanation": "The part of a transformer that lets each token look at the other tokens and take what is relevant"
+        },
+        {
+          "id": "multi-head-attention-attention-heads",
+          "text": "Multi-head attention (attention heads)",
+          "explanation": "Several attention parts look at the text at once, each in its own way"
+        },
+        {
+          "id": "residual-connections",
+          "text": "Residual connections",
+          "explanation": "Shortcut that lets information skip layers"
+        },
+        {
+          "id": "residual-stream",
+          "text": "Residual stream",
+          "explanation": "The main channel in a transformer to which every layer adds its result"
+        },
+        {
+          "id": "positional-encoding",
+          "text": "Positional encoding",
+          "explanation": "How a transformer is told the order of the tokens"
+        },
+        {
+          "id": "layer-normalization",
+          "text": "Layer normalization",
+          "explanation": "Step that keeps the numbers inside a network at a similar size"
+        },
+        {
+          "id": "queries-keys-and-values-qkv",
+          "text": "Queries, keys and values (QKV)",
+          "explanation": "Three lists of numbers for each token; comparing them decides which other tokens matter for it"
+        },
+        {
+          "id": "causal-mask",
+          "text": "Causal mask",
+          "explanation": "Rule that a token may only look back, never at later tokens"
+        },
+        {
+          "id": "recurrent-depth-looped-transformers",
+          "text": "Recurrent depth (looped transformers)",
+          "explanation": "Letting a model loop through its layers, which hides part of its reasoning"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "bert",
+          "text": "BERT",
+          "explanation": "Google's language model of 2018 that reads text in both directions"
+        },
+        {
+          "id": "gpt",
+          "text": "GPT",
+          "explanation": "OpenAI's line of models from 2018 on, in ChatGPT since November 2022"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "alternatives-to-transformers",
+          "text": "Alternatives to transformers",
+          "explanation": "State space models such as Mamba handle long sequences more cheaply than attention"
+        },
+        {
+          "id": "attention-is-all-you-need-vaswani-et-al-2017",
+          "text": "Attention Is All You Need (Vaswani et al., 2017)",
+          "explanation": "2017 paper by Google researchers that introduced the transformer",
+          "resources": [
+            "attention-is-all-you-need"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "linear-attention",
+          "text": "Linear attention",
+          "explanation": "Cheaper kind of attention for long texts"
+        },
+        {
+          "id": "vision-transformer-vit",
+          "text": "Vision Transformer (ViT)",
+          "explanation": "Reads picture tiles like words"
+        },
+        {
+          "id": "flashattention",
+          "text": "FlashAttention",
+          "explanation": "Much faster attention on graphics chips, used nearly everywhere"
+        },
+        {
+          "id": "rotary-position-embedding-rope",
+          "text": "Rotary position embedding (RoPE)",
+          "explanation": "Tells a model where in the text a word stands"
+        },
+        {
+          "id": "cross-attention",
+          "text": "Cross-attention",
+          "explanation": "Attention from one text to another"
+        },
+        {
+          "id": "unembedding",
+          "text": "Unembedding",
+          "explanation": "Last step, turns the inner state into scores for each word"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

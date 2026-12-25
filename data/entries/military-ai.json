@@ -1,0 +1,342 @@
+{
+  "name": "Military AI",
+  "also_known_as": [],
+  "falls_under": [
+    "misuse-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "flash-war",
+          "text": "Flash war",
+          "explanation": "Military AI systems react to each other so fast that a conflict grows before people can step in"
+        },
+        {
+          "id": "decision-support-systems-ai-targeting",
+          "text": "Decision-support systems (AI targeting)",
+          "explanation": "Software that suggests targets, criticized after its use by Israel in Gaza"
+        },
+        {
+          "id": "escalation-ladder",
+          "text": "Escalation ladder",
+          "explanation": "Steps by which a conflict gets hotter up to nuclear war"
+        },
+        {
+          "id": "intelligentized-warfare",
+          "text": "Intelligentized warfare",
+          "explanation": "The Chinese army's goal of using AI in every part of war"
+        },
+        {
+          "id": "hybrid-warfare",
+          "text": "Hybrid warfare",
+          "explanation": "Attacks below the level of open war: drones over airports, cyberattacks, lies"
+        },
+        {
+          "id": "inadvertent-war",
+          "text": "Inadvertent war",
+          "explanation": "Nobody wants war, but AI shifts the balance faster than rules can follow"
+        },
+        {
+          "id": "decision-time-compression",
+          "text": "Decision-time compression",
+          "explanation": "AI makes war faster, so leaders may not react before it gets worse"
+        },
+        {
+          "id": "military-industrial-complex-eisenhower",
+          "text": "Military-industrial complex (Eisenhower)",
+          "explanation": "President Eisenhower's warning of 1961 about the power of arms makers; now said about tech companies",
+          "resources": [
+            "farewell-address"
+          ]
+        },
+        {
+          "id": "any-lawful-use-contract-terms",
+          "text": "\"Any lawful use\" (contract terms)",
+          "explanation": "Contract terms that allow an army every legal use of a model; accepted by several companies, refused by Anthropic"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "automated-retaliation",
+          "text": "Automated retaliation",
+          "explanation": "Weapons that answer an attack without waiting for people; it leaves no time to notice an error"
+        },
+        {
+          "id": "lower-barrier-to-war",
+          "text": "Lower barrier to war",
+          "explanation": "When fewer soldiers are at risk, starting a war gets easier"
+        },
+        {
+          "id": "erosion-of-human-decision-making",
+          "text": "Erosion of human decision-making",
+          "explanation": "People approve what the system suggests, because there is no time to check"
+        },
+        {
+          "id": "pentagon-contracts-of-ai-companies",
+          "text": "Pentagon contracts of AI companies",
+          "explanation": "OpenAI, Anthropic, Google and xAI got Pentagon contracts of up to 200 million dollars in 2025"
+        },
+        {
+          "id": "ai-first-strategy-of-the-pentagon-2026",
+          "text": "AI-first strategy of the Pentagon (2026)",
+          "explanation": "Memo of early 2026: going too slowly is worse than imperfect alignment, and new models must be in use 30 days after release",
+          "resources": [
+            "artificial-intelligence-strategy-for-the-department-of-war"
+          ]
+        },
+        {
+          "id": "poisoning-the-enemy-s-data",
+          "text": "Poisoning the enemy's data",
+          "explanation": "Faked posts, maps and signals mislead the AI systems that armies use to choose targets"
+        },
+        {
+          "id": "misunderstandings-between-person-and-machine",
+          "text": "Misunderstandings between person and machine",
+          "explanation": "Accidents where the software works as planned and people misunderstand it"
+        },
+        {
+          "id": "engines-of-power-ding-dafoe-2021",
+          "text": "Engines of Power (Ding & Dafoe, 2021)",
+          "explanation": "General-purpose technologies such as electricity change armies late, broadly and through the whole economy; so will AI",
+          "resources": [
+            "engines-of-power"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "project-maven",
+          "text": "Project Maven",
+          "explanation": "Pentagon program for AI analysis of images since 2017"
+        },
+        {
+          "id": "drone-war-in-ukraine",
+          "text": "Drone war in Ukraine",
+          "explanation": "War in which AI-guided drones became normal"
+        },
+        {
+          "id": "anthropic-s-conflict-with-the-pentagon-2026",
+          "text": "Anthropic's conflict with the Pentagon (2026)",
+          "explanation": "February and March 2026, with a court order against the government's ban"
+        },
+        {
+          "id": "openai-s-deal-with-the-department-of-war-2026",
+          "text": "OpenAI's deal with the Department of War (2026)",
+          "explanation": "Contract of early 2026, changed after criticism of surveillance at home; critics find it vague"
+        },
+        {
+          "id": "ai-in-the-war-against-iran-2026",
+          "text": "AI in the war against Iran (2026)",
+          "explanation": "Reports of 2026 say that AI helped American forces to choose many targets quickly"
+        },
+        {
+          "id": "minab-school-strike",
+          "text": "Minab school strike",
+          "explanation": "American airstrike of 28 February 2026 that killed more than 150 people at a school in Iran; whether AI helped to pick the target is disputed"
+        },
+        {
+          "id": "vincennes-incident-1988",
+          "text": "Vincennes incident (1988)",
+          "explanation": "In 1988 an American warship shot down an airliner with 290 people; the crew misread the screen"
+        },
+        {
+          "id": "project-nimbus",
+          "text": "Project Nimbus",
+          "explanation": "Contract of Google and Amazon with the government of Israel for computing and AI; many of their workers protested"
+        },
+        {
+          "id": "claude-mythos-at-the-nsa",
+          "text": "Claude Mythos at the NSA",
+          "explanation": "The American spy agency uses Anthropic's model for its own hacking, says a report of June 2026"
+        },
+        {
+          "id": "near-boarding-of-a-chinese-ship",
+          "text": "Near boarding of a Chinese ship",
+          "explanation": "The US military reportedly almost struck a ship in 2026 because of a false report written by AI"
+        }
+      ]
+    },
+    {
+      "list": "Law of war",
+      "items": [
+        {
+          "id": "distinction-proportionality-and-precaution",
+          "text": "Distinction, proportionality and precaution",
+          "explanation": "Three basic rules of the law of war that a weapon with AI must follow too"
+        },
+        {
+          "id": "article-36-review",
+          "text": "Article 36 review",
+          "explanation": "Duty of states to check whether a new weapon is lawful before they use it"
+        },
+        {
+          "id": "command-responsibility",
+          "text": "Command responsibility",
+          "explanation": "Leaders answer for crimes of their troops; hard to apply when a machine chose the target"
+        },
+        {
+          "id": "direct-participation-in-hostilities",
+          "text": "Direct participation in hostilities",
+          "explanation": "Civilians who take part in the fighting lose their protection; when does that hold for people who write military software?"
+        },
+        {
+          "id": "tallinn-manual-cyberattacks",
+          "text": "Tallinn Manual (cyberattacks)",
+          "explanation": "Experts' book on how the law of war applies to cyberattacks; often named as a model for AI"
+        },
+        {
+          "id": "international-humanitarian-law-ihl",
+          "text": "International humanitarian law (IHL)",
+          "explanation": "Rules of war, such as distinguishing civilians, that also bind AI weapons"
+        }
+      ]
+    },
+    {
+      "list": "International efforts",
+      "items": [
+        {
+          "id": "reaim-summits-since-2023",
+          "text": "REAIM summits (since 2023)",
+          "explanation": "Meetings on responsible military AI since The Hague 2023"
+        },
+        {
+          "id": "blueprint-for-action-seoul-2024",
+          "text": "Blueprint for Action (Seoul, 2024)",
+          "explanation": "Text of about 60 states from the Seoul meeting of 2024 on AI in armies; China did not join",
+          "resources": [
+            "reaim-blueprint-for-action"
+          ]
+        },
+        {
+          "id": "military-ai-principles-us-2020-nato-2021",
+          "text": "Military AI principles (US 2020, NATO 2021)",
+          "explanation": "Principles of the US military (2020) and NATO (2021) for AI; they sound alike but may be used differently",
+          "resources": [
+            "dod-adopts-ethical-principles-for-artificial-intelligence",
+            "summary-of-the-nato-artificial-intelligence-strategy"
+          ]
+        },
+        {
+          "id": "un-resolution-on-ai-in-the-military-domain-2024",
+          "text": "UN resolution on AI in the military domain (2024)",
+          "explanation": "Resolution of December 2024: the law of war applies to military AI through its whole life cycle",
+          "resources": [
+            "artificial-intelligence-in-the-military-domain"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-companies-should-work-for-the-military",
+          "text": "Whether AI companies should work for the military",
+          "explanation": "Yes: elected leaders decide on defense; yes, but with red lines such as mass surveillance; no: it speeds up an arms race"
+        },
+        {
+          "id": "how-fast-armies-should-take-up-new-models",
+          "text": "How fast armies should take up new models",
+          "explanation": "As fast as possible: being slow is the greater risk; with care: a system that cannot be trusted cannot be used in war"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "precise-mass",
+          "text": "Precise mass",
+          "explanation": "Many cheap, exact weapons"
+        },
+        {
+          "id": "drone-that-killed-its-operator",
+          "text": "Drone that \"killed its operator\"",
+          "explanation": "Story of 2023 that never happened"
+        },
+        {
+          "id": "mutually-assured-denial",
+          "text": "Mutually assured denial",
+          "explanation": "Conquest becomes hopeless, small fights more common"
+        },
+        {
+          "id": "ai-as-tool-or-soldier",
+          "text": "AI as tool or soldier",
+          "explanation": "Obey like a gun or refuse like a soldier?"
+        },
+        {
+          "id": "ooda-loop",
+          "text": "OODA loop",
+          "explanation": "Decision cycle that AI speeds up, perhaps beyond human control"
+        },
+        {
+          "id": "alphadogfight",
+          "text": "AlphaDogfight",
+          "explanation": "2020 contest where AI beat a human pilot in simulated air fights"
+        },
+        {
+          "id": "technology-roulette",
+          "text": "Technology roulette",
+          "explanation": "Richard Danzig: racing to use military technology nobody fully controls",
+          "resources": [
+            "technology-roulette"
+          ]
+        },
+        {
+          "id": "jadc2",
+          "text": "JADC2",
+          "explanation": "Joint All-Domain Command and Control: link all sensors and weapons in one network"
+        },
+        {
+          "id": "third-offset-strategy",
+          "text": "Third Offset Strategy",
+          "explanation": "US plan of 2014 to stay ahead with AI and robots"
+        },
+        {
+          "id": "fog-of-war",
+          "text": "Fog of war",
+          "explanation": "Confusion of battle; AI may clear or thicken it"
+        },
+        {
+          "id": "attritable-systems",
+          "text": "Attritable systems",
+          "explanation": "Weapons cheap enough to be lost"
+        },
+        {
+          "id": "algorithmic-warfare",
+          "text": "Algorithmic warfare",
+          "explanation": "Computer programs shape decisions in war"
+        },
+        {
+          "id": "decision-advantage",
+          "text": "Decision advantage",
+          "explanation": "Winning by deciding better and faster than the enemy"
+        },
+        {
+          "id": "revolution-in-military-affairs",
+          "text": "Revolution in military affairs",
+          "explanation": "New technology changes how wars are fought"
+        },
+        {
+          "id": "rules-of-engagement",
+          "text": "Rules of engagement",
+          "explanation": "Orders saying when soldiers may use force"
+        },
+        {
+          "id": "manifestly-unlawful-orders",
+          "text": "Manifestly unlawful orders",
+          "explanation": "Soldiers must refuse clearly illegal orders"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

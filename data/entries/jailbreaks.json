@@ -1,0 +1,176 @@
+{
+  "name": "Jailbreaks",
+  "also_known_as": [],
+  "falls_under": [
+    "adversarial-attacks"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "universal-jailbreaks",
+          "text": "Universal jailbreaks",
+          "explanation": "One method that works for almost all forbidden questions"
+        },
+        {
+          "id": "greedy-coordinate-gradient-gcg",
+          "text": "Greedy coordinate gradient (GCG)",
+          "explanation": "2023 automatic attack that adds nonsense text to a request"
+        },
+        {
+          "id": "many-shot-jailbreaking",
+          "text": "Many-shot jailbreaking",
+          "explanation": "Filling a long prompt with examples of bad answers"
+        },
+        {
+          "id": "crescendo-multi-turn-jailbreak",
+          "text": "Crescendo (multi-turn jailbreak)",
+          "explanation": "Leading a model to the goal in small harmless-looking steps"
+        },
+        {
+          "id": "low-resource-language-jailbreaks",
+          "text": "Low-resource language jailbreaks",
+          "explanation": "Asking in a rare language in which the model was trained less for safety"
+        },
+        {
+          "id": "visual-jailbreaks",
+          "text": "Visual jailbreaks",
+          "explanation": "Pictures with a hidden pattern or text make a model ignore its rules"
+        },
+        {
+          "id": "decomposition-attacks",
+          "text": "Decomposition attacks",
+          "explanation": "Splitting a harmful request into harmless parts"
+        },
+        {
+          "id": "universal-adversarial-triggers",
+          "text": "Universal adversarial triggers",
+          "explanation": "Short strings that cause the wrong behavior with any input, forerunners of adversarial suffixes"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "malicious-fine-tuning",
+          "text": "Malicious fine-tuning",
+          "explanation": "Removing a model's safeguards by further training, also through official fine-tuning services"
+        },
+        {
+          "id": "why-safety-training-fails",
+          "text": "Why safety training fails",
+          "explanation": "2023 paper that names two causes: competing objectives and mismatched generalization"
+        },
+        {
+          "id": "jailbreak-vs-prompt-injection",
+          "text": "Jailbreak vs prompt injection",
+          "explanation": "The user breaks the rules, compared with a stranger who hides orders in the text a model reads"
+        },
+        {
+          "id": "how-resistance-to-jailbreaks-is-tested-harmbench",
+          "text": "How resistance to jailbreaks is tested (HarmBench)",
+          "explanation": "Standard set of harmful requests for comparing attacks and defenses"
+        },
+        {
+          "id": "jailbreak-severity-scale-frontier-model-forum-2026",
+          "text": "Jailbreak severity scale (Frontier Model Forum, 2026)",
+          "explanation": "Rates a jailbreak by how much it helps and how easy it is to find and use",
+          "resources": [
+            "jailbreak-rating-framework-for-frontier-cyber-threats"
+          ]
+        },
+        {
+          "id": "how-jailbreaks-get-reported",
+          "text": "How jailbreaks get reported",
+          "explanation": "Rules for reporting jailbreaks to companies; critics call today's practice broken"
+        },
+        {
+          "id": "the-attacker-moves-second-2025",
+          "text": "The Attacker Moves Second (2025)",
+          "explanation": "2025 paper by several labs that broke twelve published defenses with adaptive attacks",
+          "resources": [
+            "the-attacker-moves-second"
+          ]
+        },
+        {
+          "id": "robopair-jailbroken-robots",
+          "text": "RoboPAIR (jailbroken robots)",
+          "explanation": "Tricked language models made robots do dangerous things in a study of 2024"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-jailbreak-prompts-should-be-public",
+          "text": "Whether jailbreak prompts should be public",
+          "explanation": "Yes: others can repeat tests and compare defenses; no: ready prompts make misuse easier"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "stack",
+          "text": "STACK",
+          "explanation": "Breaking one safety layer after the other"
+        },
+        {
+          "id": "best-of-n-jailbreaking",
+          "text": "Best-of-N jailbreaking",
+          "explanation": "Trying many random variations until one works"
+        },
+        {
+          "id": "pair-and-tap",
+          "text": "PAIR and TAP",
+          "explanation": "One model writes jailbreaks against another"
+        },
+        {
+          "id": "dan",
+          "text": "DAN",
+          "explanation": "Do Anything Now: famous early role-play prompt against ChatGPT"
+        },
+        {
+          "id": "prefill-attack",
+          "text": "Prefill attack",
+          "explanation": "Starting the model's answer for it"
+        },
+        {
+          "id": "grandma-exploit",
+          "text": "Grandma exploit",
+          "explanation": "Asking the model to play a late grandmother telling forbidden bedtime stories"
+        },
+        {
+          "id": "past-tense-jailbreak",
+          "text": "Past-tense jailbreak",
+          "explanation": "Asking how something was done in the past"
+        },
+        {
+          "id": "skeleton-key",
+          "text": "Skeleton Key",
+          "explanation": "Jailbreak that talks a model into adding a warning instead of refusing"
+        },
+        {
+          "id": "token-smuggling",
+          "text": "Token smuggling",
+          "explanation": "Hiding a request in an odd spelling or code"
+        },
+        {
+          "id": "role-play-jailbreak",
+          "text": "Role-play jailbreak",
+          "explanation": "Asking a model to play a character without rules"
+        },
+        {
+          "id": "persuasive-adversarial-prompts-pap",
+          "text": "Persuasive adversarial prompts (PAP)",
+          "explanation": "Tricks of persuasion like a salesperson's"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

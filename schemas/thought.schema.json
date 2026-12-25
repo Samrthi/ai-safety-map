@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "thought.schema.json",
+  "title": "Thought",
+  "description": "One of your rough thoughts, in your own words.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "text",
+    "written_on",
+    "attached_to"
+  ],
+  "properties": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "written_on": {
+      "description": "The day you wrote it, as YYYY-MM-DD.",
+      "type": "string",
+      "format": "date"
+    },
+    "attached_to": {
+      "description": "What it belongs to. A record is folder/ID. One item in an entry's list is entries/ID#item-ID. Empty until it has been placed.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^((entries|questions|resources)/[a-z0-9]+(-[a-z0-9]+)*|entries/[a-z0-9]+(-[a-z0-9]+)*#[a-z0-9]+(-[a-z0-9]+)*)$"
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "name": "Alignment research",
+  "also_known_as": [
+    "AI alignment"
+  ],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "prosaic-alignment",
+          "text": "Prosaic alignment",
+          "explanation": "Paul Christiano's bet that AGI may come from scaled-up versions of today's methods, so alignment should be studied for those"
+        },
+        {
+          "id": "theoretical-alignment",
+          "text": "Theoretical alignment",
+          "explanation": "Research that wants proofs or clear concepts instead of experiments on current models"
+        },
+        {
+          "id": "worst-case-alignment",
+          "text": "Worst-case alignment",
+          "explanation": "Looking for methods that work even if everything goes as badly as possible"
+        },
+        {
+          "id": "low-stakes-vs-high-stakes-alignment",
+          "text": "Low-stakes vs high-stakes alignment",
+          "explanation": "Whether single mistakes can be corrected by more training or one is already too many"
+        },
+        {
+          "id": "anti-scheming-training",
+          "text": "Anti-scheming training",
+          "explanation": "Training against secret pursuit of other goals"
+        },
+        {
+          "id": "brain-like-agi-safety-byrnes",
+          "text": "Brain-like AGI safety (Byrnes)",
+          "explanation": "Steven Byrnes' agenda: assume AGI works like the brain and study the innate drives behind human kindness",
+          "resources": [
+            "intro-to-brain-like-agi-safety"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "iteratively-fixing-misalignment",
+          "text": "Iteratively fixing misalignment",
+          "explanation": "Find a fault, correct the training, test again; this works only while faults can be seen"
+        },
+        {
+          "id": "safety-vs-alignment",
+          "text": "Safety vs alignment",
+          "explanation": "Safety is the wider goal of avoiding harm; alignment means making AI pursue what people intend"
+        },
+        {
+          "id": "concrete-problems-in-ai-safety-amodei-et-al-2016",
+          "text": "Concrete Problems in AI Safety (Amodei et al., 2016)",
+          "explanation": "2016 paper by Dario Amodei, Chris Olah and others that tied safety to normal machine learning",
+          "resources": [
+            "concrete-problems-in-ai-safety"
+          ]
+        },
+        {
+          "id": "an-overview-of-11-proposals-for-building-safe-advanced-ai-hu",
+          "text": "An Overview of 11 Proposals for Building Safe Advanced AI (Hubinger, 2020)",
+          "explanation": "Evan Hubinger's 2020 comparison of the main plans at that time",
+          "resources": [
+            "an-overview-of-11-proposals-for-building-safe-advanced-ai"
+          ]
+        },
+        {
+          "id": "no-shared-definition-of-alignment",
+          "text": "No shared definition of alignment",
+          "explanation": "Different meanings of the word do not fit together"
+        },
+        {
+          "id": "empirical-vs-conceptual-alignment-work",
+          "text": "Empirical vs conceptual alignment work",
+          "explanation": "Empirical: experiments with today's models; conceptual: thinking through what alignment means and how it could fail"
+        },
+        {
+          "id": "advice-against-training-for-long-term-agency",
+          "text": "Advice against training for long-term agency",
+          "explanation": "Advice not to train hard for long-term planning but to keep plans in visible code around the model"
+        },
+        {
+          "id": "alignment-engineering-vs-misalignment-science",
+          "text": "Alignment engineering vs misalignment science",
+          "explanation": "2026 distinction between building fixes and understanding how models go wrong; fixes alone may be brittle"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-today-s-methods-scale-to-superintelligence",
+          "text": "Whether today's methods scale to superintelligence",
+          "explanation": "Yes, if each generation helps to check the next; no: people cannot rate work they don't understand"
+        },
+        {
+          "id": "whether-alignment-is-a-technical-or-a-social-problem",
+          "text": "Whether alignment is a technical or a social problem",
+          "explanation": "Technical: nobody can steer the system yet; social: a system that obeys the wrong people still does harm; many say both"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "putting-up-bumpers",
+          "text": "Putting up bumpers",
+          "explanation": "Sam Bowman, 2025: many overlapping checks",
+          "resources": [
+            "putting-up-bumpers"
+          ]
+        },
+        {
+          "id": "strategy-stealing-assumption",
+          "text": "Strategy-stealing assumption",
+          "explanation": "Paul Christiano: good actors can copy any strategy of bad ones",
+          "resources": [
+            "the-strategy-stealing-assumption"
+          ]
+        },
+        {
+          "id": "mundane-alignment",
+          "text": "Mundane alignment",
+          "explanation": "Good behavior of today's models"
+        },
+        {
+          "id": "superbug-analogy",
+          "text": "Superbug analogy",
+          "explanation": "Training against bad behavior breeds better hidden behavior"
+        },
+        {
+          "id": "specification-robustness-and-assurance-sra",
+          "text": "Specification, robustness and assurance (SRA)",
+          "explanation": "2018 split of safety: right goals, holding up, checking",
+          "resources": [
+            "building-safe-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "ambitious-vs-narrow-value-learning",
+          "text": "Ambitious vs narrow value learning",
+          "explanation": "All of what people value vs one task"
+        },
+        {
+          "id": "forward-and-backward-alignment",
+          "text": "Forward and backward alignment",
+          "explanation": "Training-time work vs checks after training"
+        },
+        {
+          "id": "look-where-i-m-pointing-not-at-my-finger",
+          "text": "Look where I'm pointing, not at my finger",
+          "explanation": "Learn what examples show, not the labeling"
+        },
+        {
+          "id": "maternal-instincts",
+          "text": "Maternal instincts",
+          "explanation": "Geoffrey Hinton: AI should care for people like a mother for her baby",
+          "resources": [
+            "geoffrey-hinton-at-ai4-2025"
+          ]
+        },
+        {
+          "id": "cake-or-death",
+          "text": "Cake or Death",
+          "explanation": "Machine half sure people want cake, half death: why ask?"
+        },
+        {
+          "id": "reward-button-alignment",
+          "text": "Reward button alignment",
+          "explanation": "An AI that wants a reward button pressed, as a simple goal"
+        },
+        {
+          "id": "non-adversarial-principle",
+          "text": "Non-adversarial principle",
+          "explanation": "Never build a mind that wants to harm you, then hold it back"
+        },
+        {
+          "id": "reform-ai-alignment",
+          "text": "Reform AI alignment",
+          "explanation": "Scott Aaronson: milder school expecting gradual, fixable problems",
+          "resources": [
+            "reform-ai-alignment"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: methods",
+      "items": [
+        {
+          "id": "motivation-selection",
+          "text": "Motivation selection",
+          "explanation": "Nick Bostrom: shaping what the AI wants, vs capability control",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "gradient-routing",
+          "text": "Gradient routing",
+          "explanation": "Send certain updates to certain network parts so knowledge can be removed"
+        },
+        {
+          "id": "approval-directed-agent",
+          "text": "Approval-directed agent",
+          "explanation": "Does what its overseer would rate highest, not pursuing outcomes"
+        },
+        {
+          "id": "self-other-overlap",
+          "text": "Self-other overlap",
+          "explanation": "Fine-tune a model to represent self and others alike, to reduce deception"
+        },
+        {
+          "id": "aligned-ai-role-model-fiction",
+          "text": "Aligned AI role-model fiction",
+          "explanation": "Training corpus of stories showing aligned AI"
+        },
+        {
+          "id": "conditioning-predictive-models",
+          "text": "Conditioning predictive models",
+          "explanation": "Use models only as predictors, asking the right questions"
+        },
+        {
+          "id": "abstract-analogies-for-scheming",
+          "text": "Abstract analogies for scheming",
+          "explanation": "Train away stubborn schemer-like behavior to learn what works"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,127 @@
+{
+  "name": "AI risk",
+  "also_known_as": [],
+  "falls_under": [],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "second-species-argument-gorilla-problem",
+          "text": "Second species argument (gorilla problem)",
+          "explanation": "Richard Ngo's version: making something smarter than us puts us in the position of gorillas with respect to humans"
+        },
+        {
+          "id": "threat-multiplier",
+          "text": "Threat multiplier",
+          "explanation": "Something that makes other dangers worse, such as war or terrorism; said of AI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-arguments-for-ai-risk-are-built",
+          "text": "How arguments for AI risk are built",
+          "explanation": "Often in a few steps: AI gets strong, its goals may be wrong, and people may not be able to correct it"
+        },
+        {
+          "id": "how-risk-grows-with-capabilities",
+          "text": "How risk grows with capabilities",
+          "explanation": "Stronger models can do more harm, both when misused and by their own errors"
+        },
+        {
+          "id": "interactions-between-risk-categories",
+          "text": "Interactions between risk categories",
+          "explanation": "One risk makes another worse, for example when a race leads to careless safety"
+        },
+        {
+          "id": "risk-sources-intentional-environmental-structural-accidental",
+          "text": "Risk sources (intentional, environmental/structural, accidental, internal)",
+          "explanation": "The four sources of the Center for AI Safety: misuse, race, accidents in organizations and rogue AI"
+        },
+        {
+          "id": "risk-amplifiers-race-dynamics-accidents-indifference-collect",
+          "text": "Risk amplifiers (race dynamics, accidents, indifference, collective action problems, unpredictability)",
+          "explanation": "Conditions that make every kind of AI risk more likely or worse"
+        },
+        {
+          "id": "nuclear-weapons-analogy",
+          "text": "Nuclear weapons analogy",
+          "explanation": "Papers compare AI with nuclear technology to see where the comparison fits and where not"
+        }
+      ]
+    },
+    {
+      "list": "Risk taxonomies",
+      "items": [
+        {
+          "id": "zwetsloot-dafoe-2019-misuse-accident-structure",
+          "text": "Zwetsloot & Dafoe, 2019 (misuse, accident, structure)",
+          "explanation": "Zwetsloot and Dafoe's 2019 split: bad people (misuse), bad systems (accident), harmful effects on incentives (structure)",
+          "resources": [
+            "thinking-about-risks-from-ai"
+          ]
+        },
+        {
+          "id": "center-for-ai-safety-2023-malicious-use-ai-race-organization",
+          "text": "Center for AI Safety, 2023 (malicious use, AI race, organizational risk, rogue AI)",
+          "explanation": "Overview from the Center for AI Safety that lists four sources of catastrophic AI risk",
+          "resources": [
+            "an-overview-of-catastrophic-ai-risks"
+          ]
+        },
+        {
+          "id": "international-ai-safety-report-malicious-use-malfunctions-sy",
+          "text": "International AI Safety Report (malicious use, malfunctions, systemic risk)",
+          "explanation": "Evidence report by about 100 experts under Yoshua Bengio, first published in full in January 2025 and again in February 2026",
+          "resources": [
+            "international-ai-safety-report-2026"
+          ]
+        },
+        {
+          "id": "taxonomy-of-societal-scale-risks-tasra-critch-russell-2023",
+          "text": "Taxonomy of societal-scale risks (TASRA, Critch & Russell, 2023)",
+          "explanation": "Andrew Critch and Stuart Russell's 2023 tree that sorts risks by who is responsible and whether they acted on purpose",
+          "resources": [
+            "tasra-a-taxonomy-and-analysis-of-societal-scale-risks"
+          ]
+        },
+        {
+          "id": "mit-risk-taxonomy-slattery-et-al-2024",
+          "text": "MIT risk taxonomy (Slattery et al., 2024)",
+          "explanation": "Repository of AI risks collected from many existing frameworks and sorted by cause and domain",
+          "resources": [
+            "the-ai-risk-repository"
+          ]
+        },
+        {
+          "id": "google-deepmind-2025-misuse-misalignment-mistakes-structural",
+          "text": "Google DeepMind, 2025 (misuse, misalignment, mistakes, structural risks)",
+          "explanation": "The four areas in Google DeepMind's 2025 safety plan",
+          "resources": [
+            "an-approach-to-technical-agi-safety-and-security"
+          ]
+        },
+        {
+          "id": "weidinger-et-al-2021",
+          "text": "Weidinger et al., 2021",
+          "explanation": "DeepMind's taxonomy of ethical and social risks of language models, a base for much later work",
+          "resources": [
+            "ethical-and-social-risks-of-harm-from-language-models"
+          ]
+        },
+        {
+          "id": "nist-generative-ai-profile-2024",
+          "text": "NIST Generative AI Profile (2024)",
+          "explanation": "Twelve risks named by the US standards body, from CBRN information to confabulation and value chain problems",
+          "resources": [
+            "artificial-intelligence-risk-management-framework"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

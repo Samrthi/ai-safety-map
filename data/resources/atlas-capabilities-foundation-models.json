@@ -1,0 +1,19 @@
+{
+  "title": "Foundation Models",
+  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models",
+  "by": [],
+  "platform": "AI Safety Atlas",
+  "type": "article",
+  "published": null,
+  "words": 1519,
+  "minutes": null,
+  "explains": [
+    "foundation-model",
+    "pre-training",
+    "learning-paradigms",
+    "post-training",
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

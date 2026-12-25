@@ -1,0 +1,15 @@
+{
+  "title": "A Mathematical Framework for Transformer Circuits",
+  "link": "https://transformer-circuits.pub/2021/framework/index.html",
+  "by": [],
+  "platform": "Transformer Circuits",
+  "type": "paper",
+  "published": "2021",
+  "words": null,
+  "minutes": null,
+  "explains": [
+    "mechanistic-interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

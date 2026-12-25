@@ -1,0 +1,26 @@
+{
+  "title": "AI Safety Atlas",
+  "link": "https://ai-safety-atlas.com",
+  "by": [],
+  "checked_on": "2026-12-18",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Chapter 1: Capabilities",
+      "resources": [
+        "atlas-capabilities",
+        "atlas-capabilities-current-capabilities",
+        "atlas-capabilities-foundation-models",
+        "atlas-capabilities-defining-and-measuring-agi",
+        "atlas-capabilities-leveraging-scale",
+        "atlas-capabilities-forecasting-timelines",
+        "atlas-capabilities-takeoff",
+        "atlas-capabilities-appendix-forecasting",
+        "atlas-capabilities-appendix-takeoff",
+        "atlas-capabilities-appendix-expert-surveys",
+        "atlas-capabilities-appendix-discussion-on-llms"
+      ],
+      "chapters": []
+    }
+  ]
+}

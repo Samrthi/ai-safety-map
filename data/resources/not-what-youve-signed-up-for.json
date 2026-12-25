@@ -1,0 +1,15 @@
+{
+  "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+  "link": "https://arxiv.org/abs/2302.12173",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2023-02-23",
+  "words": null,
+  "minutes": null,
+  "explains": [
+    "prompt-injection"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

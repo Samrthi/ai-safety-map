@@ -1,0 +1,123 @@
+{
+  "name": "Honesty",
+  "also_known_as": [],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "calibration-of-a-model",
+          "text": "Calibration (of a model)",
+          "explanation": "Whether a model's stated confidence matches how often it is right"
+        },
+        {
+          "id": "chain-of-thought-faithfulness-cot-faithfulness",
+          "text": "Chain-of-thought faithfulness (CoT faithfulness)",
+          "explanation": "Whether the written steps are the true reasons for the answer"
+        },
+        {
+          "id": "post-hoc-reasoning",
+          "text": "Post-hoc reasoning",
+          "explanation": "The answer stands first and the reasoning is written to fit"
+        },
+        {
+          "id": "confessions",
+          "text": "Confessions",
+          "explanation": "OpenAI's December 2025 method of training models to report honestly in a separate channel when they broke rules"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "truthfulness-vs-honesty",
+          "text": "Truthfulness vs. honesty",
+          "explanation": "A statement is truthful if it fits the facts, honest if it fits what the speaker believes"
+        },
+        {
+          "id": "how-honesty-is-tested-mask-benchmark",
+          "text": "How honesty is tested (MASK benchmark)",
+          "explanation": "Test of honesty under pressure, separate from accuracy"
+        },
+        {
+          "id": "language-models-don-t-always-say-what-they-think-turpin-et-a",
+          "text": "Language Models Don't Always Say What They Think (Turpin et al., 2023)",
+          "explanation": "2023 paper by Miles Turpin and others that first showed made-up explanations in chain of thought",
+          "resources": [
+            "language-models-dont-always-say-what-they-think"
+          ]
+        },
+        {
+          "id": "lying-by-omission",
+          "text": "Lying by omission",
+          "explanation": "Misleading by leaving out important facts without saying anything false"
+        },
+        {
+          "id": "how-to-tell-lies-from-errors",
+          "text": "How to tell lies from errors",
+          "explanation": "Separating the wish to deceive from what a model takes to be true"
+        }
+      ]
+    },
+    {
+      "list": "Properties of faithful reasoning",
+      "items": [
+        {
+          "id": "causally-responsible-reasoning",
+          "text": "Causally responsible reasoning",
+          "explanation": "The written reasoning really leads to the answer"
+        },
+        {
+          "id": "complete-reasoning",
+          "text": "Complete reasoning",
+          "explanation": "The written reasoning leaves out nothing that mattered for the answer"
+        },
+        {
+          "id": "straightforward-reasoning",
+          "text": "Straightforward reasoning",
+          "explanation": "The written reasoning says plainly what it means, without hidden codes"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-confessions-show-what-a-model-did-wrong",
+          "text": "Whether confessions show what a model did wrong",
+          "explanation": "In tests models usually admit lies and skipped steps, but no report of a model about itself can be fully trusted"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "value-leakage",
+          "text": "Value leakage",
+          "explanation": "A model's own values quietly shape its answers"
+        },
+        {
+          "id": "preference-falsification",
+          "text": "Preference falsification",
+          "explanation": "Saying what others expect instead of what one wants"
+        },
+        {
+          "id": "grice-s-maxims",
+          "text": "Grice's maxims",
+          "explanation": "Rules of helpful talk: true, clear, short, to the point"
+        },
+        {
+          "id": "glomarization",
+          "text": "Glomarization",
+          "explanation": "Always the same non-answer, so that it reveals nothing"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

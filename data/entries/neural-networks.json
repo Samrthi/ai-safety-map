@@ -1,0 +1,260 @@
+{
+  "name": "Neural networks",
+  "also_known_as": [],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "deep-learning-dl",
+          "text": "Deep learning (DL)",
+          "explanation": "Machine learning with neural networks of many layers, the basis of today's AI"
+        },
+        {
+          "id": "artificial-neuron",
+          "text": "Artificial neuron",
+          "explanation": "The smallest part of a network: it adds up weighted inputs and passes on a result"
+        },
+        {
+          "id": "layers",
+          "text": "Layers",
+          "explanation": "A row of units; stacking layers lets a network build complex features out of simple ones"
+        },
+        {
+          "id": "multilayer-perceptron-mlp",
+          "text": "Multilayer perceptron (MLP)",
+          "explanation": "Simplest deep network; also the part of a transformer where many facts seem to sit"
+        },
+        {
+          "id": "convolutional-neural-network-cnn",
+          "text": "Convolutional neural network (CNN)",
+          "explanation": "Network design for images that reuses small pattern detectors across the picture"
+        },
+        {
+          "id": "recurrent-neural-network-rnn-e-g-long-short-term-memory-lstm",
+          "text": "Recurrent neural network (RNN), e.g. long short-term memory (LSTM)",
+          "explanation": "Older design that reads a sequence step by step and carries a memory along"
+        },
+        {
+          "id": "diffusion-models",
+          "text": "Diffusion models",
+          "explanation": "Generates images or video by removing noise step by step"
+        },
+        {
+          "id": "encoder-and-decoder",
+          "text": "Encoder and decoder",
+          "explanation": "The part that reads and the part that writes; most chat models only have the second"
+        },
+        {
+          "id": "softmax",
+          "text": "Softmax",
+          "explanation": "Step that turns scores into probabilities"
+        },
+        {
+          "id": "neural-architecture-search-nas",
+          "text": "Neural architecture search (NAS)",
+          "explanation": "Letting a program design the network, an early form of AI that improves AI"
+        },
+        {
+          "id": "representation-learning",
+          "text": "Representation learning",
+          "explanation": "A network finds useful features of the data by itself"
+        }
+      ]
+    },
+    {
+      "list": "Gradient-based training",
+      "items": [
+        {
+          "id": "gradient-descent",
+          "text": "Gradient descent",
+          "explanation": "Changing the parameters step by step in the direction that lowers the loss"
+        },
+        {
+          "id": "stochastic-gradient-descent-sgd",
+          "text": "Stochastic gradient descent (SGD)",
+          "explanation": "Gradient descent that updates on small random batches of data instead of all the data"
+        },
+        {
+          "id": "adam",
+          "text": "Adam",
+          "explanation": "Popular optimizer that adapts the step size for each parameter"
+        },
+        {
+          "id": "backpropagation",
+          "text": "Backpropagation",
+          "explanation": "The method for working out how much each parameter contributed to the error"
+        },
+        {
+          "id": "learning-rate",
+          "text": "Learning rate",
+          "explanation": "How big each update step is"
+        },
+        {
+          "id": "momentum",
+          "text": "Momentum",
+          "explanation": "Training keeps some of its last direction, so it does not zigzag"
+        },
+        {
+          "id": "local-minima",
+          "text": "Local minima",
+          "explanation": "Dips in the loss that are not the lowest point, where training can get stuck"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "pytorch",
+          "text": "PyTorch",
+          "explanation": "The most used free toolkit for building networks"
+        },
+        {
+          "id": "science-of-deep-learning",
+          "text": "Science of deep learning",
+          "explanation": "Research into why networks learn what they learn, wanted by many as a basis for safety"
+        },
+        {
+          "id": "theory-of-training-dynamics",
+          "text": "Theory of training dynamics",
+          "explanation": "Finding the few quantities that predict where a training run is heading"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "neuromorphic-ai",
+          "text": "Neuromorphic AI",
+          "explanation": "AI modeled on the brain"
+        },
+        {
+          "id": "activation-function-relu-gelu",
+          "text": "Activation function (ReLU, GELU)",
+          "explanation": "The bend that lets a network learn more than straight lines"
+        },
+        {
+          "id": "hidden-layer",
+          "text": "Hidden layer",
+          "explanation": "Layer between input and output"
+        },
+        {
+          "id": "manifold-hypothesis",
+          "text": "Manifold hypothesis",
+          "explanation": "Real data lie on a thin curved surface in a huge space"
+        },
+        {
+          "id": "information-bottleneck",
+          "text": "Information bottleneck",
+          "explanation": "Learning as forgetting everything that doesn't help the task"
+        },
+        {
+          "id": "forward-pass",
+          "text": "Forward pass",
+          "explanation": "One run of data through a model"
+        },
+        {
+          "id": "graph-neural-network-gnn",
+          "text": "Graph neural network (GNN)",
+          "explanation": "Works on nodes and links"
+        },
+        {
+          "id": "universal-approximation-theorem",
+          "text": "Universal approximation theorem",
+          "explanation": "A big enough network can represent almost any function"
+        },
+        {
+          "id": "compositionality",
+          "text": "Compositionality",
+          "explanation": "Building new meanings from known parts, a weak spot of networks"
+        },
+        {
+          "id": "binding-problem",
+          "text": "Binding problem",
+          "explanation": "How a mind keeps track of which property belongs to which thing"
+        },
+        {
+          "id": "hebbian-learning",
+          "text": "Hebbian learning",
+          "explanation": "Cells that fire together wire together"
+        },
+        {
+          "id": "neural-network-gaussian-process-nngp",
+          "text": "Neural network Gaussian process (NNGP)",
+          "explanation": "Infinitely wide network acts like a simple statistical model"
+        },
+        {
+          "id": "deep-linear-network",
+          "text": "Deep linear network",
+          "explanation": "Toy network without bends whose training can be solved exactly"
+        },
+        {
+          "id": "edge-of-chaos",
+          "text": "Edge of chaos",
+          "explanation": "Zone between order and chaos where signals neither die nor blow up"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: how training behaves",
+      "items": [
+        {
+          "id": "lottery-ticket-hypothesis",
+          "text": "Lottery ticket hypothesis",
+          "explanation": "Big networks hide small winning sub-networks from the start"
+        },
+        {
+          "id": "vanishing-and-exploding-gradients",
+          "text": "Vanishing and exploding gradients",
+          "explanation": "Learning signals that shrink or blow up in deep networks"
+        },
+        {
+          "id": "edge-of-stability",
+          "text": "Edge of stability",
+          "explanation": "Training runs right at the point where it would turn unstable"
+        },
+        {
+          "id": "neural-collapse",
+          "text": "Neural collapse",
+          "explanation": "Late in training, each class lands on one point inside the network"
+        },
+        {
+          "id": "loss-of-plasticity",
+          "text": "Loss of plasticity",
+          "explanation": "Networks that learn task after task slowly lose the power to learn"
+        },
+        {
+          "id": "lazy-vs-rich-learning",
+          "text": "Lazy vs rich learning",
+          "explanation": "Weights barely move, or the network learns new inner ideas"
+        },
+        {
+          "id": "saddle-to-saddle-dynamics",
+          "text": "Saddle-to-saddle dynamics",
+          "explanation": "Training rests, learns one new thing, rests again"
+        },
+        {
+          "id": "saddle-point",
+          "text": "Saddle point",
+          "explanation": "Low in one direction, high in another, training can slow there"
+        },
+        {
+          "id": "local-minimum",
+          "text": "Local minimum",
+          "explanation": "Lower than neighbors but maybe not the lowest overall"
+        },
+        {
+          "id": "mode-connectivity",
+          "text": "Mode connectivity",
+          "explanation": "Separately trained networks joined by paths with no barrier"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

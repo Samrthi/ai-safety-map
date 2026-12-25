@@ -1,0 +1,204 @@
+{
+  "name": "Verification",
+  "also_known_as": [
+    "Verification of AI agreements"
+  ],
+  "falls_under": [
+    "ai-treaties"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "secret-safe-verification",
+          "text": "Secret-safe verification",
+          "explanation": "Checking what was computed without seeing the model, the data or the code"
+        },
+        {
+          "id": "mutually-trusted-data-centers",
+          "text": "Mutually trusted data centers",
+          "explanation": "Place that rivals both believe to be safe, so that checks reveal no secrets"
+        },
+        {
+          "id": "structured-transparency",
+          "text": "Structured transparency",
+          "explanation": "Rivals show each other just enough to build trust and keep their secrets"
+        },
+        {
+          "id": "low-trust-verification",
+          "text": "Low-trust verification",
+          "explanation": "Neither side has to trust the machines of the other; many checks that fail in different ways take the place of trust"
+        }
+      ]
+    },
+    {
+      "list": "Verification methods",
+      "items": [
+        {
+          "id": "national-technical-means-satellites-spying",
+          "text": "National technical means (satellites, spying)",
+          "explanation": "Satellites and spying used to check treaties"
+        },
+        {
+          "id": "open-source-intelligence-osint",
+          "text": "Open-source intelligence (OSINT)",
+          "explanation": "Using public traces such as photos, trade data and posts to check whether rules are kept"
+        },
+        {
+          "id": "challenge-inspections",
+          "text": "Challenge inspections",
+          "explanation": "Visit at short notice where one side suspects a breach, as in the chemical weapons treaty"
+        },
+        {
+          "id": "proof-of-learning-training-transcripts",
+          "text": "Proof of learning (training transcripts)",
+          "explanation": "Showing which data and steps led to a model"
+        },
+        {
+          "id": "recomputation",
+          "text": "Recomputation",
+          "explanation": "Checking a claimed training run by doing random parts of it again"
+        },
+        {
+          "id": "workload-classification",
+          "text": "Workload classification",
+          "explanation": "Finding out what a data center was used for"
+        },
+        {
+          "id": "trusted-cluster",
+          "text": "Trusted cluster",
+          "explanation": "Small group of chips guarded by all sides, on which declared work is repeated as a test"
+        },
+        {
+          "id": "network-taps",
+          "text": "Network taps",
+          "explanation": "Watching or restricting traffic between chips to see large training runs"
+        },
+        {
+          "id": "census-of-lithography-machines",
+          "text": "Census of lithography machines",
+          "explanation": "Count the few machines that can print the best chips, to know how many chips exist"
+        },
+        {
+          "id": "verified-compute-allocation-disclosure-vcad",
+          "text": "Verified compute allocation disclosure (VCAD)",
+          "explanation": "A company shows what it uses its computers for, and an outsider checks it"
+        },
+        {
+          "id": "ai-as-a-trusted-inspector",
+          "text": "AI as a trusted inspector",
+          "explanation": "An AI that both sides trust looks at secrets and reports only the result"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-a-large-training-run-could-be-hidden",
+          "text": "How a large training run could be hidden",
+          "explanation": "By splitting it over many places, using old chips or calling it something else"
+        },
+        {
+          "id": "power-use-as-a-sign-of-training",
+          "text": "Power use as a sign of training",
+          "explanation": "Training a large model uses much electricity, which outsiders could measure"
+        },
+        {
+          "id": "lead-time-of-verification-measures",
+          "text": "Lead time of verification measures",
+          "explanation": "Tools for checking an agreement take years to build, so the work must start before a treaty"
+        },
+        {
+          "id": "six-layers-of-verification-rand",
+          "text": "Six layers of verification (RAND)",
+          "explanation": "RAND's plan: chip functions, network taps, sensors, trusted sites, staff and spies back each other up",
+          "resources": [
+            "verifying-international-agreements-on-ai"
+          ]
+        },
+        {
+          "id": "what-does-it-take-to-catch-a-chinchilla-shavit-2023",
+          "text": "What Does It Take to Catch a Chinchilla? (Shavit, 2023)",
+          "explanation": "Yonadav Shavit's 2023 proposal to verify rules on training runs",
+          "resources": [
+            "what-does-it-take-to-catch-a-chinchilla-verifying"
+          ]
+        },
+        {
+          "id": "verification-for-international-ai-governance-oxford-2025",
+          "text": "Verification for International AI Governance (Oxford, 2025)",
+          "explanation": "Oxford report of 2025 that finds many agreements on AI can be checked, but hardly rules for mobile weapons",
+          "resources": [
+            "verification-for-international-ai-governance"
+          ]
+        },
+        {
+          "id": "ai-verification-consortium-aivec-proposal",
+          "text": "AI Verification Consortium (AIVEC, proposal)",
+          "explanation": "Proposal for a group of state and industry that builds and tests ways to check AI agreements",
+          "resources": [
+            "how-should-the-us-prepare-for-increasingly-automated-ai-r-d"
+          ]
+        },
+        {
+          "id": "cost-of-exact-proofs-about-ai-results",
+          "text": "Cost of exact proofs about AI results",
+          "explanation": "Exact proofs take thousands of times longer than the work itself"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-an-ai-agreement-can-be-verified",
+          "text": "Whether an AI agreement can be verified",
+          "explanation": "Yes: big data centers need power, chips and people and are hard to hide; no: small hidden projects may be enough"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "oppenheimer-s-screwdriver",
+          "text": "Oppenheimer's screwdriver",
+          "explanation": "Find a hidden bomb \"with a screwdriver\": verification is hard"
+        },
+        {
+          "id": "open-skies-treaty",
+          "text": "Open Skies Treaty",
+          "explanation": "Countries let each other fly over and take pictures"
+        },
+        {
+          "id": "zero-knowledge-proof",
+          "text": "Zero-knowledge proof",
+          "explanation": "Prove a statement true without showing the secret"
+        },
+        {
+          "id": "nuclear-material-accountancy",
+          "text": "Nuclear material accountancy",
+          "explanation": "Bookkeeping, a model for a register of chips"
+        },
+        {
+          "id": "van-eck-monitoring",
+          "text": "Van Eck monitoring",
+          "explanation": "Checking a computer by the radio waves it gives off"
+        },
+        {
+          "id": "zkml",
+          "text": "zkML",
+          "explanation": "Zero-knowledge machine learning: proof a model gave an answer without showing it"
+        },
+        {
+          "id": "covert-adversary",
+          "text": "Covert adversary",
+          "explanation": "Cheats only while nobody is likely to notice"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

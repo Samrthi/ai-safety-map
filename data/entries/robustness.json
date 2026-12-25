@@ -1,0 +1,134 @@
+{
+  "name": "Robustness",
+  "also_known_as": [
+    "Adversarial robustness"
+  ],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "adversarial-training",
+          "text": "Adversarial training",
+          "explanation": "Training on attacks so that the model learns to resist them"
+        },
+        {
+          "id": "latent-adversarial-training-lat",
+          "text": "Latent adversarial training (LAT)",
+          "explanation": "Training against changes in the activations instead of the input"
+        },
+        {
+          "id": "relaxed-adversarial-training",
+          "text": "Relaxed adversarial training",
+          "explanation": "Looking for descriptions of bad situations instead of exact inputs"
+        },
+        {
+          "id": "circuit-breakers",
+          "text": "Circuit breakers",
+          "explanation": "2024 method that interrupts harmful internal states"
+        },
+        {
+          "id": "tamper-resistant-safeguards",
+          "text": "Tamper-resistant safeguards",
+          "explanation": "Protection for open models that survives fine-tuning, still an open problem"
+        },
+        {
+          "id": "certified-robustness",
+          "text": "Certified robustness",
+          "explanation": "Mathematical guarantee that small changes cannot alter the answer"
+        },
+        {
+          "id": "robustness-accuracy-trade-off",
+          "text": "Robustness-accuracy trade-off",
+          "explanation": "Many defenses against tiny disturbances make a model worse on ordinary inputs"
+        },
+        {
+          "id": "backdoor-detection-and-removal",
+          "text": "Backdoor detection and removal",
+          "explanation": "Nobody can reliably find and remove them in a finished model"
+        },
+        {
+          "id": "clean-vs-robust-accuracy",
+          "text": "Clean vs robust accuracy",
+          "explanation": "How often a model is right on ordinary inputs, and on attacked ones"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "robustness-as-a-continuum",
+          "text": "Robustness as a continuum",
+          "explanation": "Robustness comes in degrees: against random noise, small attacks, strong attacks and new situations"
+        },
+        {
+          "id": "alternatives-to-adversarial-training",
+          "text": "Alternatives to adversarial training",
+          "explanation": "Methods that make one model reliably keep to rules where showing it bad examples has not worked"
+        },
+        {
+          "id": "robustness-vs-security",
+          "text": "Robustness vs security",
+          "explanation": "Working well under disturbance of any kind, and withstanding people who attack on purpose"
+        },
+        {
+          "id": "certified-vs-empirical-robustness",
+          "text": "Certified vs empirical robustness",
+          "explanation": "Proved for a certain size of disturbance, or only not broken in tests so far"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-adversarial-attacks-can-ever-be-prevented",
+          "text": "Whether adversarial attacks can ever be prevented",
+          "explanation": "After ten years no general solution; several layers raise the cost of an attack until few people succeed"
+        },
+        {
+          "id": "whether-robustness-grows-with-capabilities",
+          "text": "Whether robustness grows with capabilities",
+          "explanation": "Results go both ways: stronger models understand better what somebody is after, but they are also better at attacking other models"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "distributionally-robust-optimization",
+          "text": "Distributionally robust optimization",
+          "explanation": "Training for the worst group, not the average"
+        },
+        {
+          "id": "selective-prediction",
+          "text": "Selective prediction",
+          "explanation": "Model may say \"I don't know\""
+        },
+        {
+          "id": "texture-bias",
+          "text": "Texture bias",
+          "explanation": "Image models look at surfaces where people look at shapes"
+        },
+        {
+          "id": "defensive-distillation",
+          "text": "Defensive distillation",
+          "explanation": "2015 defense that looked strong, broken a year later"
+        },
+        {
+          "id": "gradient-masking",
+          "text": "Gradient masking",
+          "explanation": "Defense that only hides the way to attack; obfuscated gradients"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

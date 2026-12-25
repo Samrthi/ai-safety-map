@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "resource.schema.json",
+  "title": "Resource",
+  "description": "Something to read, watch or listen to.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "link",
+    "by",
+    "platform",
+    "type",
+    "published",
+    "words",
+    "minutes",
+    "explains",
+    "comments_on",
+    "evidence_for"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "link": {
+      "type": "string",
+      "format": "uri"
+    },
+    "by": {
+      "description": "IDs of the people and organisations who made it.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "platform": {
+      "description": "Where it was published. null if that does not apply.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "type": {
+      "enum": [
+        "article",
+        "post",
+        "paper",
+        "report",
+        "video",
+        "podcast",
+        "book"
+      ]
+    },
+    "published": {
+      "description": "When it was published: YYYY, YYYY-MM or YYYY-MM-DD. null if unknown.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+    },
+    "words": {
+      "description": "Its length in words, for something you read. null otherwise.",
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "minutes": {
+      "description": "Its running time, for something you watch or listen to. null otherwise.",
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "explains": {
+      "description": "IDs of the entries it explains.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "comments_on": {
+      "description": "IDs of the entries it comments on or takes a position on.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "evidence_for": {
+      "description": "IDs of the entries it gives evidence for.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Advocacy",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-research-or-political-will-is-the-bottleneck",
+          "text": "Whether research or political will is the bottleneck",
+          "explanation": "Political will: good practices are known, but few leaders act; research: the known practices may not be enough"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "radical-flank-effect",
+          "text": "Radical flank effect",
+          "explanation": "Loud extreme protest can make moderates of the same movement look better"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

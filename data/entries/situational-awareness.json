@@ -1,0 +1,109 @@
+{
+  "name": "Situational awareness",
+  "also_known_as": [],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "metacognition",
+          "text": "Metacognition",
+          "explanation": "Thinking about one's own thinking, such as knowing what one knows"
+        },
+        {
+          "id": "introspection",
+          "text": "Introspection",
+          "explanation": "What a model knows about its own behavior, limits and situation"
+        },
+        {
+          "id": "theory-of-mind",
+          "text": "Theory of mind",
+          "explanation": "The ability to work out what others believe and want"
+        },
+        {
+          "id": "out-of-context-reasoning-oocr",
+          "text": "Out-of-context reasoning (OOCR)",
+          "explanation": "A model uses facts from its training data that are not in the prompt, for example to work out that it is being tested"
+        },
+        {
+          "id": "behavioral-self-awareness",
+          "text": "Behavioral self-awareness",
+          "explanation": "2025 finding that models can describe habits they were fine-tuned into without being told"
+        },
+        {
+          "id": "strategic-awareness",
+          "text": "Strategic awareness",
+          "explanation": "The point at which an AI understands that there is a real world and that people made it"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "components-self-knowledge-environmental-awareness-rational-a",
+          "text": "Components (self-knowledge, environmental awareness, rational action)",
+          "explanation": "Knowing what one is, knowing where one is and acting on this"
+        },
+        {
+          "id": "distinguishing-evaluation-from-deployment",
+          "text": "Distinguishing evaluation from deployment",
+          "explanation": "Telling whether a model is being tested or used for real, which matters because it could behave differently"
+        },
+        {
+          "id": "emergence-with-scale-berglund-et-al-2023",
+          "text": "Emergence with scale (Berglund et al., 2023)",
+          "explanation": "Paper \"Taken out of context\" found that out-of-context reasoning appears as models get larger",
+          "resources": [
+            "taken-out-of-context"
+          ]
+        },
+        {
+          "id": "situational-awareness-vs-consciousness",
+          "text": "Situational awareness vs consciousness",
+          "explanation": "Awareness of its own situation does not mean that the model is conscious or feels anything"
+        },
+        {
+          "id": "how-it-is-tested-situational-awareness-dataset-sad-laine-et",
+          "text": "How it is tested (Situational Awareness Dataset, SAD, Laine et al., 2024)",
+          "explanation": "Test of what models know about themselves and their situation",
+          "resources": [
+            "me-myself-and-ai"
+          ]
+        },
+        {
+          "id": "emergent-introspective-awareness-anthropic-2025",
+          "text": "Emergent introspective awareness (Anthropic, 2025)",
+          "explanation": "Anthropic's October 2025 finding that models can sometimes notice ideas put into their activations",
+          "resources": [
+            "emergent-introspective-awareness-in-large-language-models"
+          ]
+        },
+        {
+          "id": "sally-anne-test",
+          "text": "Sally-Anne test",
+          "explanation": "Test of theory of mind: where will Sally look for a ball that was moved while she was away?"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "selection-awareness",
+          "text": "Selection awareness",
+          "explanation": "A model knows it is being trained or chosen"
+        },
+        {
+          "id": "brain-in-a-vat",
+          "text": "Brain in a vat",
+          "explanation": "Could all my experience be fake?"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

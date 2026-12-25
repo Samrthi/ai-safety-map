@@ -1,0 +1,148 @@
+{
+  "name": "Capability evaluations",
+  "also_known_as": [],
+  "falls_under": [
+    "evaluations"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "dangerous-capability-evaluations",
+          "text": "Dangerous-capability evaluations",
+          "explanation": "Test of abilities that could cause severe harm, such as help with bioweapons, hacking or self-copying"
+        },
+        {
+          "id": "cyber-ranges",
+          "text": "Cyber ranges",
+          "explanation": "Practice network in which AI has to break in step by step"
+        },
+        {
+          "id": "proxy-tasks",
+          "text": "Proxy tasks",
+          "explanation": "Harmless stand-in for a dangerous task"
+        },
+        {
+          "id": "early-warning-evaluations",
+          "text": "Early warning evaluations",
+          "explanation": "Easier test that is passed before the dangerous ability appears"
+        },
+        {
+          "id": "stealth-evaluations",
+          "text": "Stealth evaluations",
+          "explanation": "Tests whether a model can go around its supervision without being seen"
+        },
+        {
+          "id": "control-undermining-capabilities",
+          "text": "Control-undermining capabilities",
+          "explanation": "What an AI needs to escape control: copying itself, resisting shutdown, improving its own tools"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of capability evaluations",
+      "items": [
+        {
+          "id": "cyber-capability-evaluations",
+          "text": "Cyber capability evaluations",
+          "explanation": "Tests of how well AI finds holes and carries out attacks, from puzzles to whole simulated networks"
+        },
+        {
+          "id": "biological-dangerous-capability-evaluations",
+          "text": "Biological dangerous-capability evaluations",
+          "explanation": "Tests of whether a model helps people to make or get dangerous germs"
+        },
+        {
+          "id": "autonomous-replication-tests-metr-replibench",
+          "text": "Autonomous replication tests (METR, RepliBench)",
+          "explanation": "Can a model copy itself, get money and rent computers? METR tested this first; RepliBench is UK AISI's test of the parts"
+        },
+        {
+          "id": "autonomy-evaluations",
+          "text": "Autonomy evaluations",
+          "explanation": "Test of how long and how independently an agent can work"
+        },
+        {
+          "id": "ai-r-d-evaluations",
+          "text": "AI R&D evaluations",
+          "explanation": "Test of how well a model can do AI research, watched as a sign of an intelligence explosion"
+        },
+        {
+          "id": "persuasion-evaluations",
+          "text": "Persuasion evaluations",
+          "explanation": "Tests how well a model changes people's minds or makes others act"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "model-evaluation-for-extreme-risks-shevlane-et-al-2023",
+          "text": "Model Evaluation for Extreme Risks (Shevlane et al., 2023)",
+          "explanation": "2023 paper by Toby Shevlane and others that made dangerous capability tests a policy tool",
+          "resources": [
+            "model-evaluation-for-extreme-risks"
+          ]
+        },
+        {
+          "id": "thresholds-that-cannot-be-tested-directly",
+          "text": "Thresholds that cannot be tested directly",
+          "explanation": "End-to-end tests of the worst harms are impossible, unethical or too expensive"
+        },
+        {
+          "id": "no-agreed-meaning-of-capability",
+          "text": "No agreed meaning of capability",
+          "explanation": "Researchers use the word without a precise definition"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "safety-buffer",
+          "text": "Safety buffer",
+          "explanation": "Margin between a warning test and the real danger limit"
+        },
+        {
+          "id": "precursor-tests",
+          "text": "Precursor tests",
+          "explanation": "Simple tests that should warn early"
+        },
+        {
+          "id": "bottleneck-and-threat-simulation-assessments",
+          "text": "Bottleneck and threat simulation assessments",
+          "explanation": "Test the hardest step, or play through an attack"
+        },
+        {
+          "id": "four-times-rule",
+          "text": "Four-times rule",
+          "explanation": "Retest after each fourfold growth in effective compute"
+        },
+        {
+          "id": "limit-evals",
+          "text": "Limit evals",
+          "explanation": "Holden Karnofsky: hardest tests of a dangerous ability one could run",
+          "resources": [
+            "a-sketch-of-potential-tripwire-capabilities-for-ai"
+          ]
+        },
+        {
+          "id": "multiplicative-emergence-effect",
+          "text": "Multiplicative emergence effect",
+          "explanation": "Skills grow evenly, the task needing all seems to appear at once"
+        },
+        {
+          "id": "capture-the-flag-ctf",
+          "text": "Capture the flag (CTF)",
+          "explanation": "Hacking contest, also used to test AI"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities"
+  ]
+}

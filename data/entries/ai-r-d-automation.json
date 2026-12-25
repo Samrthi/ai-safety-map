@@ -1,0 +1,126 @@
+{
+  "name": "AI R&D automation",
+  "also_known_as": [
+    "Automated AI research"
+  ],
+  "falls_under": [
+    "recursive-self-improvement"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "superhuman-coder",
+          "text": "Superhuman coder",
+          "explanation": "AI 2027 milestone: an AI that codes better than the best human coders"
+        },
+        {
+          "id": "superhuman-ai-researcher",
+          "text": "Superhuman AI researcher",
+          "explanation": "AI 2027 milestone: an AI that does AI research better than the best human researcher"
+        },
+        {
+          "id": "ai-r-d-progress-multiplier",
+          "text": "AI R&D progress multiplier",
+          "explanation": "How many times faster AI makes AI research"
+        },
+        {
+          "id": "ai-led-work-levels-al4-al5-anthropic",
+          "text": "AI-led work levels (AL4, AL5, Anthropic)",
+          "explanation": "Levels of AI-led work used by Anthropic: at AL4 no person is needed during a task"
+        },
+        {
+          "id": "drastic-ai-r-d-acceleration-metr",
+          "text": "Drastic AI R&D acceleration (METR)",
+          "explanation": "METR's term for progress so fast that people can no longer react",
+          "resources": [
+            "ai-r-d-relevant-model-capabilities-are-improving-rapidly"
+          ]
+        },
+        {
+          "id": "hill-climbable-tasks",
+          "text": "Hill-climbable tasks",
+          "explanation": "Tasks where progress is easy to check; there agents already do weeks of expert work"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "automating-research-argument-cotra-2023",
+          "text": "Automating research argument (Cotra, 2023)",
+          "explanation": "Researchers could soon hand over much of the design of new models to AI",
+          "resources": [
+            "ais-accelerating-ai-research"
+          ]
+        },
+        {
+          "id": "internally-deployed-ai-automating-ai-r-d-stix-et-al-2025",
+          "text": "Internally deployed AI automating AI R&D (Stix et al., 2025)",
+          "explanation": "AI used only inside a company speeds up its own AI research, and nobody outside notices (Apollo's report of 2025)",
+          "resources": [
+            "ai-behind-closed-doors"
+          ]
+        },
+        {
+          "id": "share-of-code-written-by-ai",
+          "text": "Share of code written by AI",
+          "explanation": "Several AI companies say that models write most of their code; this says little about its quality"
+        },
+        {
+          "id": "human-judgment-as-a-bottleneck",
+          "text": "Human judgment as a bottleneck",
+          "explanation": "Good choices without quick feedback may be what holds AI research back"
+        },
+        {
+          "id": "how-ai-r-d-automation-is-measured",
+          "text": "How AI R&D automation is measured",
+          "explanation": "Alan Chan and others propose numbers for how far AI research is automated"
+        },
+        {
+          "id": "goal-of-an-automated-researcher-by-2028-openai",
+          "text": "Goal of an automated researcher by 2028 (OpenAI)",
+          "explanation": "Sam Altman's aim of October 2025: an automated AI researcher by March 2028"
+        },
+        {
+          "id": "research-agents-that-skip-checks",
+          "text": "Research agents that skip checks",
+          "explanation": "In 68 percent of cases agents ran the steps without scientific reasoning, study of 2026"
+        },
+        {
+          "id": "lines-of-code-as-a-measure-of-speed",
+          "text": "Lines of code as a measure of speed",
+          "explanation": "Labs use it to show how much AI helps them; it can mislead"
+        },
+        {
+          "id": "metr-s-assessment-of-research-speed-at-anthropic-2026",
+          "text": "METR's assessment of research speed at Anthropic (2026)",
+          "explanation": "METR's report of October 2026 with access to inside data",
+          "resources": [
+            "independent-assessment-of-ai-r-d-acceleration-at-anthropic"
+          ]
+        },
+        {
+          "id": "nanogpt-speedrun",
+          "text": "NanoGPT speedrun",
+          "explanation": "Contest in training a small language model as fast as possible, used to measure AI research skill"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "autoresearch",
+          "text": "Autoresearch",
+          "explanation": "Andrej Karpathy: agents run experiments on their own"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff"
+  ]
+}

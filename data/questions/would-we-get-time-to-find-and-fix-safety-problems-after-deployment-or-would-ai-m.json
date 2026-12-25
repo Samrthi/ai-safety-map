@@ -1,0 +1,8 @@
+{
+  "prompt": "Would we get time to find and fix safety problems after deployment, or would AI move too fast?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff",
+  "belongs_to": [
+    "ai-takeoff"
+  ]
+}

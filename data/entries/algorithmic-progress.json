@@ -1,0 +1,85 @@
+{
+  "name": "Algorithmic progress",
+  "also_known_as": [
+    "Algorithmic efficiency",
+    "Algorithmic improvements"
+  ],
+  "falls_under": [
+    "ai-progress"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "attention-mechanisms",
+          "text": "Attention mechanisms",
+          "explanation": "Methods that let a model weigh which parts of its input matter most for each output"
+        },
+        {
+          "id": "mixture-of-experts-moe",
+          "text": "Mixture-of-experts (MoE)",
+          "explanation": "Design in which only some parts of the model are used for each token, to save computation"
+        },
+        {
+          "id": "quantization",
+          "text": "Quantization",
+          "explanation": "Storing weights with fewer bits to make a model smaller and faster"
+        },
+        {
+          "id": "effective-compute-eflops-effective-floating-point-operations",
+          "text": "Effective compute (eFLOPs, Effective floating-point operations)",
+          "explanation": "Compute multiplied by how much better the algorithms have become"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "efficient-training-methods",
+          "text": "Efficient training methods",
+          "explanation": "Ways to train a model with less compute, such as lower precision and better optimizers"
+        },
+        {
+          "id": "halving-time-of-compute-needed-for-a-given-result",
+          "text": "Halving time of compute needed for a given result",
+          "explanation": "Finding of 2024 that the compute needed for the same result halves about every eight months"
+        },
+        {
+          "id": "contribution-of-algorithmic-progress-vs-compute-scaling",
+          "text": "Contribution of algorithmic progress vs compute scaling",
+          "explanation": "Getting the same result with less compute through better methods; roughly a factor of three per year in some estimates",
+          "mentions": [
+            "ai-progress"
+          ]
+        },
+        {
+          "id": "components-of-effective-compute-software-efficiency-hardware",
+          "text": "Components of effective compute (software efficiency, hardware efficiency, number of chips)",
+          "explanation": "Better software, better chips and more chips multiply each other"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-algorithmic-progress-is-overestimated",
+          "text": "Whether algorithmic progress is overestimated",
+          "explanation": "Part of the measured gain appears only in large runs, so it may come from compute and not from better ideas"
+        },
+        {
+          "id": "whether-better-algorithms-need-more-chips",
+          "text": "Whether better algorithms need more chips",
+          "explanation": "Some of the best tricks need more chips, some don't"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/forecasting-timelines",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-forecasting",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale"
+  ]
+}

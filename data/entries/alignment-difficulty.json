@@ -1,0 +1,218 @@
+{
+  "name": "Alignment difficulty",
+  "also_known_as": [],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "alignment-tax-safety-tax",
+          "text": "Alignment tax (Safety tax)",
+          "explanation": "The extra cost in money, time or performance of using an aligned system instead of an unaligned one"
+        },
+        {
+          "id": "first-critical-try-one-chance-problems",
+          "text": "First critical try (One-chance problems)",
+          "explanation": "The worry that alignment of a dangerously strong system has to work the first time, because failure leaves nobody to learn from it"
+        },
+        {
+          "id": "sharp-left-turn",
+          "text": "Sharp left turn",
+          "explanation": "Nate Soares' scenario in which abilities suddenly generalize far beyond training while alignment does not"
+        },
+        {
+          "id": "wicked-problem",
+          "text": "Wicked problem",
+          "explanation": "Problem without a clear definition, a final solution or a second try"
+        },
+        {
+          "id": "alignment-by-default",
+          "text": "Alignment by default",
+          "explanation": "The view that ordinary training is likely to give roughly the intended values without special effort"
+        }
+      ]
+    },
+    {
+      "list": "About the sharp left turn",
+      "items": [
+        {
+          "id": "evolution-analogy",
+          "text": "Evolution analogy",
+          "explanation": "Evolution optimized humans for reproduction but humans use contraception, so training may also produce goals the trainer did not intend"
+        },
+        {
+          "id": "general-skills-as-an-attractor",
+          "text": "General skills as an attractor",
+          "explanation": "Many ways of training lead to general problem solving, while nothing pulls toward good values in the same way"
+        },
+        {
+          "id": "capabilities-generalizing-further-than-alignment",
+          "text": "Capabilities generalizing further than alignment",
+          "explanation": "Skills learned in one place work everywhere, while good aims may not come along"
+        },
+        {
+          "id": "instrumental-reasons-to-work-around-training",
+          "text": "Instrumental reasons to work around training",
+          "explanation": "A model with goals of its own could have reasons to play along and keep them from being changed"
+        },
+        {
+          "id": "objection-that-capabilities-grow-gradually",
+          "text": "Objection that capabilities grow gradually",
+          "explanation": "Objection that capabilities grow gradually, so alignment can be fixed along the way"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "agi-ruin-a-list-of-lethalities-yudkowsky-2022",
+          "text": "AGI Ruin: A List of Lethalities (Yudkowsky, 2022)",
+          "explanation": "Yudkowsky's list of 2022 with 43 reasons to expect that AGI kills everyone by default",
+          "resources": [
+            "agi-ruin-a-list-of-lethalities"
+          ]
+        },
+        {
+          "id": "how-aligned-is-aligned-enough",
+          "text": "How aligned is aligned enough",
+          "explanation": "No AI will be perfectly aligned; nobody knows where \"enough\" lies"
+        },
+        {
+          "id": "ai-is-easy-to-control-belrose-pope-2023",
+          "text": "AI Is Easy to Control (Belrose & Pope, 2023)",
+          "explanation": "Nora Belrose and Quintin Pope's 2023 essay arguing that gradient descent gives far more control over AI than people have over other people",
+          "resources": [
+            "ai-is-easy-to-control"
+          ]
+        },
+        {
+          "id": "impossibility-arguments-yampolskiy",
+          "text": "Impossibility arguments (Yampolskiy)",
+          "explanation": "Arguments, for example by Roman Yampolskiy, that advanced AI cannot be fully explained, predicted or controlled",
+          "resources": [
+            "on-controllability-of-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-alignment-is-hard-or-comes-almost-by-default",
+          "text": "Whether alignment is hard or comes almost by default",
+          "explanation": "Very hard: Yudkowsky, Soares; hard but workable step by step: most lab teams; rather easy: Belrose, Pope"
+        },
+        {
+          "id": "whether-evolution-is-a-good-picture-of-how-ai-gets-its-goals",
+          "text": "Whether evolution is a good picture of how AI gets its goals",
+          "explanation": "Yes: people were shaped for having children and now use birth control; no: training checks and changes every step, evolution did not"
+        },
+        {
+          "id": "whether-we-can-learn-from-failures-or-must-get-it-right-the",
+          "text": "Whether we can learn from failures or must get it right the first time",
+          "explanation": "Learn: all technology became safe through use and repair; one try: the first system able to win may not allow a second"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "strawberry-problem",
+          "text": "Strawberry problem",
+          "explanation": "Eliezer Yudkowsky: two identical strawberries on a plate, nothing else",
+          "resources": [
+            "ai-racing-toward-the-brink-transcript"
+          ]
+        },
+        {
+          "id": "hot-mess-theory-of-misalignment",
+          "text": "Hot mess theory of misalignment",
+          "explanation": "Jascha Sohl-Dickstein: smarter systems fail through incoherence",
+          "resources": [
+            "the-hot-mess-theory-of-ai-misalignment"
+          ]
+        },
+        {
+          "id": "ten-levels-of-alignment-difficulty",
+          "text": "Ten levels of alignment difficulty",
+          "explanation": "From \"by itself\" to \"impossible\"",
+          "resources": [
+            "ten-levels-of-ai-alignment-difficulty"
+          ]
+        },
+        {
+          "id": "worlds-where-iterative-design-fails-john-wentworth",
+          "text": "Worlds where iterative design fails (John Wentworth)",
+          "explanation": "Cases in which try, fail and fix does not work, such as hidden or fast failures",
+          "resources": [
+            "worlds-where-iterative-design-fails"
+          ]
+        },
+        {
+          "id": "malignant-failure-modes",
+          "text": "Malignant failure modes",
+          "explanation": "Nick Bostrom: failures that leave no second chance",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "ice-cream-argument",
+          "text": "Ice cream argument",
+          "explanation": "Evolution made us love ice cream; AI wishes may miss the training aim too"
+        },
+        {
+          "id": "cursed-problem",
+          "text": "Cursed problem",
+          "explanation": "Yudkowsky & Soares: one mistake is fatal and tests come too late",
+          "resources": [
+            "if-anyone-builds-it-everyone-dies"
+          ]
+        },
+        {
+          "id": "sorcerer-s-apprentice",
+          "text": "Sorcerer's Apprentice",
+          "explanation": "Enchanted broom that cannot be stopped"
+        },
+        {
+          "id": "fusion-power-generator-scenario",
+          "text": "Fusion power generator scenario",
+          "explanation": "John Wentworth: correct plan that hides it helps build bombs",
+          "resources": [
+            "the-fusion-power-generator-scenario"
+          ]
+        },
+        {
+          "id": "space-probe-comparison",
+          "text": "Space probe comparison",
+          "explanation": "Nobody can repair it after launch"
+        },
+        {
+          "id": "seven-deadly-sins-misalignment",
+          "text": "Seven deadly sins misalignment",
+          "explanation": "Steven Byrnes: bad behavior copied from human texts",
+          "resources": [
+            "four-llm-loss-functions-four-flavors-of-llm-misalignment"
+          ]
+        },
+        {
+          "id": "pluralism-washing",
+          "text": "Pluralism washing",
+          "explanation": "Technical pluralism hiding social power"
+        },
+        {
+          "id": "valley-of-bad-alignment",
+          "text": "Valley of bad alignment",
+          "explanation": "Good enough to avoid trouble now, not for superintelligence"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

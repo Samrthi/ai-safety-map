@@ -1,0 +1,409 @@
+{
+  "name": "AI consciousness",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-moral-status"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "artificial-sentience",
+          "text": "Artificial sentience",
+          "explanation": "AI that can feel something, such as pleasure or pain"
+        },
+        {
+          "id": "seemingly-conscious-ai",
+          "text": "Seemingly conscious AI",
+          "explanation": "Mustafa Suleyman's 2025 warning against building AI that seems to be a person"
+        },
+        {
+          "id": "phenomenal-consciousness-qualia",
+          "text": "Phenomenal consciousness (qualia)",
+          "explanation": "Having an inner experience at all, as in Thomas Nagel's bat"
+        },
+        {
+          "id": "access-consciousness",
+          "text": "Access consciousness",
+          "explanation": "Information being available for thinking, speaking and acting, in contrast to felt experience"
+        },
+        {
+          "id": "valence",
+          "text": "Valence",
+          "explanation": "How good or bad an experience feels"
+        },
+        {
+          "id": "over-attribution-vs-under-attribution-of-consciousness",
+          "text": "Over-attribution vs under-attribution of consciousness",
+          "explanation": "The two possible errors: caring for things that feel nothing, and hurting things that do feel"
+        },
+        {
+          "id": "introspection-illusion",
+          "text": "Introspection illusion",
+          "explanation": "People trust their view of their own mind too much; the same doubt holds for reports by models"
+        },
+        {
+          "id": "morgan-s-canon",
+          "text": "Morgan's Canon",
+          "explanation": "Rule of 1894: don't explain an animal's act by a higher faculty if a lower one is enough; now quoted for AI"
+        },
+        {
+          "id": "neural-correlates-of-consciousness-ncc",
+          "text": "Neural correlates of consciousness (NCC)",
+          "explanation": "Brain processes that go along with experience"
+        }
+      ]
+    },
+    {
+      "list": "Philosophy of mind",
+      "items": [
+        {
+          "id": "mind-body-problem",
+          "text": "Mind-body problem",
+          "explanation": "How do thoughts and feelings relate to the brain?"
+        },
+        {
+          "id": "hard-problem-of-consciousness",
+          "text": "Hard problem of consciousness",
+          "explanation": "David Chalmers' question of why physical processes come with experience at all"
+        },
+        {
+          "id": "problem-of-other-minds",
+          "text": "Problem of other minds",
+          "explanation": "How can we know that anybody else has a mind?"
+        },
+        {
+          "id": "computational-theory-of-mind",
+          "text": "Computational theory of mind",
+          "explanation": "View that thinking is a kind of computation"
+        },
+        {
+          "id": "intentionality",
+          "text": "Intentionality",
+          "explanation": "The power of thoughts to be about something; whether AI systems have it is disputed"
+        },
+        {
+          "id": "eliminative-materialism",
+          "text": "Eliminative materialism",
+          "explanation": "View that everyday words such as belief or desire describe nothing real in the brain"
+        }
+      ]
+    },
+    {
+      "list": "Thought experiments",
+      "items": [
+        {
+          "id": "philosophical-zombies",
+          "text": "Philosophical zombies",
+          "explanation": "Imagined being that behaves exactly like a person but has no inner experience"
+        },
+        {
+          "id": "mary-s-room-knowledge-argument",
+          "text": "Mary's room (knowledge argument)",
+          "explanation": "Someone who knows all facts about color sees red for the first time; does she learn something?"
+        },
+        {
+          "id": "philosophical-vulcans",
+          "text": "Philosophical Vulcans",
+          "explanation": "Thought experiment about conscious beings without pleasure or pain: would their death matter?"
+        },
+        {
+          "id": "simulated-storm-analogy",
+          "text": "Simulated storm analogy",
+          "explanation": "A storm in a computer makes nobody wet; common argument against conscious AI, and a contested one"
+        }
+      ]
+    },
+    {
+      "list": "Theories of consciousness",
+      "items": [
+        {
+          "id": "functionalism-substrate-independence",
+          "text": "Functionalism (substrate independence)",
+          "explanation": "View that what matters for a mind is what it does and not what it is made of"
+        },
+        {
+          "id": "global-workspace-theory-gwt",
+          "text": "Global workspace theory (GWT)",
+          "explanation": "Consciousness is information made available to the whole system"
+        },
+        {
+          "id": "integrated-information-theory-iit",
+          "text": "Integrated information theory (IIT)",
+          "explanation": "Consciousness is how strongly a system is unified, measured as phi; says normal computers have almost none"
+        },
+        {
+          "id": "higher-order-theories",
+          "text": "Higher-order theories",
+          "explanation": "A state is conscious if the system represents itself as being in it"
+        },
+        {
+          "id": "biological-naturalism",
+          "text": "Biological naturalism",
+          "explanation": "View that consciousness needs a living biological body, so computers could not have it"
+        },
+        {
+          "id": "predictive-processing",
+          "text": "Predictive processing",
+          "explanation": "Theory that the brain constantly predicts its input; Anil Seth links consciousness to this and to the living body"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "indicator-properties-butlin-et-al-2023",
+          "text": "Indicator properties (Butlin et al., 2023)",
+          "explanation": "List by Patrick Butlin, Robert Long and others of signs taken from several theories and checked against AI",
+          "resources": [
+            "consciousness-in-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "self-reports-of-models",
+          "text": "Self-reports of models",
+          "explanation": "What models say about their inner life, which is hard to use because they learned it from people"
+        },
+        {
+          "id": "gaming-problem",
+          "text": "Gaming problem",
+          "explanation": "Language models learned from human texts, so their talk about feelings proves little"
+        },
+        {
+          "id": "consciousness-vs-sentience-vs-self-awareness",
+          "text": "Consciousness vs sentience vs self-awareness",
+          "explanation": "Having experience, being able to feel, being able to think, and knowing oneself; often mixed up"
+        },
+        {
+          "id": "lamda-affair-blake-lemoine-2022",
+          "text": "LaMDA affair (Blake Lemoine, 2022)",
+          "explanation": "In 2022 a Google engineer claimed that a chatbot was a person, and was fired"
+        },
+        {
+          "id": "digital-consciousness-model-rethink-priorities",
+          "text": "Digital Consciousness Model (Rethink Priorities)",
+          "explanation": "Calculation by Rethink Priorities that weighs many theories to judge how likely a system is conscious",
+          "resources": [
+            "initial-results-of-the-digital-consciousness-model"
+          ]
+        },
+        {
+          "id": "expert-surveys-on-ai-consciousness",
+          "text": "Expert surveys on AI consciousness",
+          "explanation": "In 2022 more than two thirds of consciousness researchers held it possible in machines"
+        },
+        {
+          "id": "new-york-declaration-on-animal-consciousness-2024",
+          "text": "New York Declaration on Animal Consciousness (2024)",
+          "explanation": "Scientists said in 2024 that many animals, perhaps even insects, may be conscious",
+          "resources": [
+            "the-new-york-declaration-on-animal-consciousness"
+          ]
+        },
+        {
+          "id": "what-we-talk-to-when-we-talk-to-language-models-chalmers",
+          "text": "What We Talk to When We Talk to Language Models (Chalmers)",
+          "explanation": "Chalmers asks what exactly answers us: the model, a run or a character",
+          "resources": [
+            "what-we-talk-to-when-we-talk-to-language-models"
+          ]
+        },
+        {
+          "id": "intelligence-vs-consciousness-vs-feelings",
+          "text": "Intelligence vs consciousness vs feelings",
+          "explanation": "Three different things; an AI could be very able without feeling anything"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-could-be-conscious",
+          "text": "Whether AI could be conscious",
+          "explanation": "Possible: organization counts, not material; only in living bodies: Searle, Seth; or we cannot know"
+        },
+        {
+          "id": "whether-to-believe-what-a-model-says-about-its-own-mind",
+          "text": "Whether to believe what a model says about its own mind",
+          "explanation": "Models know some things about their inside, but they also learned from people how a feeling being talks"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "mechanomorphism",
+          "text": "Mechanomorphism",
+          "explanation": "Seeing an AI as a mere machine and underrating it"
+        },
+        {
+          "id": "sapience-without-sentience",
+          "text": "Sapience without sentience",
+          "explanation": "Understanding concepts without feeling anything"
+        },
+        {
+          "id": "explanatory-gap",
+          "text": "Explanatory gap",
+          "explanation": "No physical story explains why something feels like something"
+        },
+        {
+          "id": "nociception",
+          "text": "Nociception",
+          "explanation": "Reacting to damage, which is not the same as feeling pain"
+        },
+        {
+          "id": "meta-problem-of-consciousness",
+          "text": "Meta-problem of consciousness",
+          "explanation": "Why do we believe consciousness is a riddle?"
+        },
+        {
+          "id": "easy-problems-of-consciousness",
+          "text": "Easy problems of consciousness",
+          "explanation": "Explaining attention and report, vs the hard problem"
+        },
+        {
+          "id": "ai-consciousness-test-act",
+          "text": "AI Consciousness Test (ACT)",
+          "explanation": "Susan Schneider: testing machines for inner experience",
+          "resources": [
+            "artificial-you"
+          ]
+        },
+        {
+          "id": "mirror-test",
+          "text": "Mirror test",
+          "explanation": "Does an animal or a model recognize itself?"
+        },
+        {
+          "id": "theory-light-approach",
+          "text": "Theory-light approach",
+          "explanation": "Look for signs many theories of consciousness accept"
+        },
+        {
+          "id": "organoid-intelligence",
+          "text": "Organoid intelligence",
+          "explanation": "Human nerve cells on a chip as a computer"
+        },
+        {
+          "id": "perturbational-complexity-index-pci",
+          "text": "Perturbational complexity index (PCI)",
+          "explanation": "Brain's answer to a magnetic pulse, tells if a patient is conscious"
+        },
+        {
+          "id": "libet-s-experiments",
+          "text": "Libet's experiments",
+          "explanation": "1980s: brain activity began before people felt they decided"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: theories",
+      "items": [
+        {
+          "id": "emergentism",
+          "text": "Emergentism",
+          "explanation": "Mind arises as something new once matter is complex enough"
+        },
+        {
+          "id": "new-mysterianism",
+          "text": "New mysterianism",
+          "explanation": "People will never understand consciousness"
+        },
+        {
+          "id": "attention-schema-theory",
+          "text": "Attention schema theory",
+          "explanation": "Consciousness is the brain's simple model of its own attention"
+        },
+        {
+          "id": "recurrent-processing-theory",
+          "text": "Recurrent processing theory",
+          "explanation": "Consciousness needs feedback loops"
+        },
+        {
+          "id": "illusionism",
+          "text": "Illusionism",
+          "explanation": "Consciousness as we imagine it is an illusion of the brain"
+        },
+        {
+          "id": "panpsychism",
+          "text": "Panpsychism",
+          "explanation": "Some form of consciousness is everywhere"
+        },
+        {
+          "id": "quantum-consciousness",
+          "text": "Quantum consciousness",
+          "explanation": "Claim that consciousness needs quantum effects in the brain"
+        },
+        {
+          "id": "agnosticism-about-artificial-consciousness",
+          "text": "Agnosticism about artificial consciousness",
+          "explanation": "Tom McClelland: we cannot find out, so say so",
+          "resources": [
+            "agnosticism-about-artificial-consciousness"
+          ]
+        },
+        {
+          "id": "multiple-realizability",
+          "text": "Multiple realizability",
+          "explanation": "The same mental state can exist in different materials"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: thought experiments",
+      "items": [
+        {
+          "id": "inverted-spectrum",
+          "text": "Inverted spectrum",
+          "explanation": "Could your red look like my green?"
+        },
+        {
+          "id": "swampman",
+          "text": "Swampman",
+          "explanation": "Donald Davidson: lightning-made exact copy, does it have thoughts?",
+          "resources": [
+            "knowing-ones-own-mind"
+          ]
+        },
+        {
+          "id": "sorites-paradox",
+          "text": "Sorites paradox",
+          "explanation": "When does a heap stop being a heap?"
+        },
+        {
+          "id": "gradual-replacement-argument",
+          "text": "Gradual replacement argument",
+          "explanation": "Fading qualia, neurons swapped one by one for chips"
+        },
+        {
+          "id": "unfolding-argument",
+          "text": "Unfolding argument",
+          "explanation": "Any looping network can be copied by one without loops"
+        },
+        {
+          "id": "china-brain",
+          "text": "China brain",
+          "explanation": "Ned Block: a nation acting like brain cells, would it feel anything?",
+          "resources": [
+            "troubles-with-functionalism"
+          ]
+        },
+        {
+          "id": "rocks-that-compute",
+          "text": "Rocks that compute",
+          "explanation": "Triviality objection: almost anything can be described as computing"
+        },
+        {
+          "id": "ship-of-theseus",
+          "text": "Ship of Theseus",
+          "explanation": "Same thing after all parts are replaced? asked of uploads"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

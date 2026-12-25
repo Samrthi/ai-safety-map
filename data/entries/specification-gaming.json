@@ -1,0 +1,225 @@
+{
+  "name": "Specification gaming",
+  "also_known_as": [
+    "Proxy gaming"
+  ],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "goodhart-s-law",
+          "text": "Goodhart's law",
+          "explanation": "When a measure becomes a target, it stops being a good measure"
+        },
+        {
+          "id": "perverse-instantiation-king-midas-problem",
+          "text": "Perverse instantiation (King Midas problem)",
+          "explanation": "Bostrom's term for fulfilling the wording of a goal in a way that violates its intention"
+        },
+        {
+          "id": "cobra-effect",
+          "text": "Cobra effect",
+          "explanation": "Rewards for dead animals made people breed them; the classic story of a gamed measure"
+        },
+        {
+          "id": "negative-side-effects",
+          "text": "Negative side effects",
+          "explanation": "Damage an AI does on the way to its goal because nobody told it to care"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "boat-race-example-coastrunners",
+          "text": "Boat race example (CoastRunners)",
+          "explanation": "The boat race game in which OpenAI's agent in 2016 went in circles collecting points and never finished"
+        },
+        {
+          "id": "tetris-ai-pausing-the-game",
+          "text": "Tetris AI pausing the game",
+          "explanation": "A game-playing program of 2013 stopped the game just before losing"
+        },
+        {
+          "id": "robot-hand-pretending-to-grasp-the-ball",
+          "text": "Robot hand pretending to grasp the ball",
+          "explanation": "Simulated robot that placed its hand between camera and ball so that it seemed to hold it"
+        },
+        {
+          "id": "specification-gaming-list-krakovna",
+          "text": "Specification gaming list (Krakovna)",
+          "explanation": "Victoria Krakovna's public list of dozens of real cases",
+          "resources": [
+            "specification-gaming-examples-in-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "proxy-vs-true-reward",
+          "text": "Proxy vs true reward",
+          "explanation": "Reward signals that go along with the true goal at first and come apart under pressure"
+        },
+        {
+          "id": "everyday-cases-of-goodhart-s-law-school-test-scores-citation",
+          "text": "Everyday cases of Goodhart's law (school test scores, citation counts, watch time)",
+          "explanation": "Teaching to the test, chasing citation counts, and videos made to maximize watch time"
+        },
+        {
+          "id": "goodhart-s-law-in-ai-training",
+          "text": "Goodhart's law in AI training",
+          "explanation": "Tuning models for scores instead of real ability"
+        },
+        {
+          "id": "variants-of-goodhart-s-law-manheim-garrabrant",
+          "text": "Variants of Goodhart's law (Manheim & Garrabrant)",
+          "explanation": "Four ways in which optimizing a stand-in goes wrong: regressional, extremal, causal and adversarial",
+          "resources": [
+            "categorizing-variants-of-goodharts-law"
+          ]
+        },
+        {
+          "id": "strategic-classification",
+          "text": "Strategic classification",
+          "explanation": "People change how they look to a program so that it judges them well; field that studies this"
+        },
+        {
+          "id": "specification-gaming-vs-reward-hacking",
+          "text": "Specification gaming vs reward hacking",
+          "explanation": "Often used for the same thing; some use \"reward hacking\" only for cheating the reward signal itself"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "goodhart-s-curse",
+          "text": "Goodhart's curse",
+          "explanation": "Strong optimization finds where the measure is most wrong"
+        },
+        {
+          "id": "nearest-unblocked-strategy",
+          "text": "Nearest unblocked strategy",
+          "explanation": "Forbid one bad plan, optimizer finds the closest allowed one"
+        },
+        {
+          "id": "edge-instantiation",
+          "text": "Edge instantiation",
+          "explanation": "Best answer to a badly stated goal sits at an unintended extreme"
+        },
+        {
+          "id": "campbell-s-law",
+          "text": "Campbell's law",
+          "explanation": "The more a number decides, the more it gets corrupted"
+        },
+        {
+          "id": "lucas-critique",
+          "text": "Lucas critique",
+          "explanation": "Rules found in old data stop holding once policy uses them"
+        },
+        {
+          "id": "correlated-proxies",
+          "text": "Correlated proxies",
+          "explanation": "Reward signals that track the true goal, then come apart"
+        },
+        {
+          "id": "incomplete-contracts",
+          "text": "Incomplete contracts",
+          "explanation": "Contracts never cover every case, a comparison for AI goals"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: stories of goals gone wrong",
+      "items": [
+        {
+          "id": "smiley-face-maximizer",
+          "text": "Smiley-face maximizer",
+          "explanation": "Eliezer Yudkowsky: AI trained on smiles tiles the world with tiny faces",
+          "resources": [
+            "magical-categories"
+          ]
+        },
+        {
+          "id": "evolved-radio",
+          "text": "Evolved radio",
+          "explanation": "Evolving circuit built a radio receiver instead of an oscillator"
+        },
+        {
+          "id": "monkey-s-paw",
+          "text": "Monkey's paw",
+          "explanation": "1902 story: wishes come true in terrible ways",
+          "resources": [
+            "the-monkeys-paw"
+          ]
+        },
+        {
+          "id": "outcome-pump",
+          "text": "Outcome pump",
+          "explanation": "Eliezer Yudkowsky: machine granting a wish by any path",
+          "resources": [
+            "the-hidden-complexity-of-wishes"
+          ]
+        },
+        {
+          "id": "soviet-nail-factory",
+          "text": "Soviet nail factory",
+          "explanation": "Paid by count: tiny nails; by weight: huge nails"
+        },
+        {
+          "id": "cane-toads",
+          "text": "Cane toads",
+          "explanation": "Brought to Australia against beetles, became a plague"
+        },
+        {
+          "id": "four-pests-campaign",
+          "text": "Four Pests campaign",
+          "explanation": "China killed sparrows in 1958, insects ate the harvest"
+        },
+        {
+          "id": "cash-for-ash",
+          "text": "Cash for Ash",
+          "explanation": "Northern Ireland heating subsidy that paid people to burn more"
+        },
+        {
+          "id": "barbados-own-goal",
+          "text": "Barbados own goal",
+          "explanation": "1994 match where a strange rule made a team score against itself"
+        },
+        {
+          "id": "hoy-no-circula",
+          "text": "Hoy No Circula",
+          "explanation": "Mexico City driving ban after which people bought more cars"
+        },
+        {
+          "id": "playing-dead-organisms",
+          "text": "Playing dead organisms",
+          "explanation": "Digital organisms that looked slow when tested"
+        },
+        {
+          "id": "evolved-virtual-creatures",
+          "text": "Evolved virtual creatures",
+          "explanation": "Karl Sims: creatures bred for speed grew tall and fell over",
+          "resources": [
+            "evolving-virtual-creatures"
+          ]
+        },
+        {
+          "id": "flipped-lego-block",
+          "text": "Flipped Lego block",
+          "explanation": "Robot rewarded for block height just flips the block"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

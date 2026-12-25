@@ -1,0 +1,122 @@
+{
+  "name": "Goal misgeneralization",
+  "also_known_as": [],
+  "falls_under": [
+    "misalignment-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "coinrun",
+          "text": "CoinRun",
+          "explanation": "2022 experiment by Lauro Langosco and others with a game agent that learned to run right instead of getting the coin"
+        },
+        {
+          "id": "maze-agent-and-the-cheese",
+          "text": "Maze agent and the cheese",
+          "explanation": "Agent trained with cheese always in one corner later ran to the corner instead of the cheese"
+        },
+        {
+          "id": "gopher-asking-needless-questions",
+          "text": "Gopher asking needless questions",
+          "explanation": "Gopher language model that asked the user needless questions in a DeepMind study"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-different-goals-can-fit-the-same-training-signal-multi-o",
+          "text": "How different goals can fit the same training signal (multi-objective generalization)",
+          "explanation": "In training two goals can lead to the same behavior; only new situations show which one was learned"
+        },
+        {
+          "id": "goals-versus-rewards",
+          "text": "Goals versus rewards",
+          "explanation": "The reward is the training signal; the goal is what the system actually pursues"
+        },
+        {
+          "id": "capability-failure-vs-goal-misgeneralization",
+          "text": "Capability failure vs goal misgeneralization",
+          "explanation": "Telling whether a model could not or did not want to do something"
+        },
+        {
+          "id": "behavior-versus-learned-values",
+          "text": "Behavior versus learned values",
+          "explanation": "What a model does can look aligned while the values it learned are different"
+        },
+        {
+          "id": "understanding-human-values-vs-caring-about-them",
+          "text": "Understanding human values vs. caring about them",
+          "explanation": "A model can know what people value without being motivated to act on it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "saints-sycophants-and-schemers",
+          "text": "Saints, sycophants and schemers",
+          "explanation": "Ajeya Cotra: three models that look the same in training",
+          "resources": [
+            "why-ai-alignment-could-be-hard-with-modern-deep-learning"
+          ]
+        },
+        {
+          "id": "behavioral-selection-model",
+          "text": "Behavioral selection model",
+          "explanation": "Redwood Research, 2025: which motives get selected in training",
+          "resources": [
+            "the-behavioral-selection-model-for-predicting-ai-motivations"
+          ]
+        },
+        {
+          "id": "training-stories",
+          "text": "Training stories",
+          "explanation": "Evan Hubinger: which model you want and why training gives it",
+          "resources": [
+            "how-do-we-become-confident-in-the-safety-of-a-machine"
+          ]
+        },
+        {
+          "id": "child-ceo-analogy",
+          "text": "Child CEO analogy",
+          "explanation": "Ajeya Cotra: a child has to choose who runs the company",
+          "resources": [
+            "why-ai-alignment-could-be-hard-with-modern-deep-learning"
+          ]
+        },
+        {
+          "id": "capability-robustness",
+          "text": "Capability robustness",
+          "explanation": "Staying competent in new situations, not staying aimed right"
+        },
+        {
+          "id": "context-disaster",
+          "text": "Context disaster",
+          "explanation": "System fine while weak turns dangerous with power or new situations"
+        },
+        {
+          "id": "model-splintering",
+          "text": "Model splintering",
+          "explanation": "Learned concepts stop fitting when the world changes"
+        },
+        {
+          "id": "keys-and-chests",
+          "text": "Keys and chests",
+          "explanation": "Agent learns to love keys, not to open chests"
+        },
+        {
+          "id": "lion-and-husky-problem",
+          "text": "Lion and husky problem",
+          "explanation": "Two features that came together in training split apart later"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

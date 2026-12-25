@@ -1,0 +1,175 @@
+{
+  "name": "Compute hardware",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-progress"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-chips-gpus-tpus",
+          "text": "AI chips (GPUs, TPUs)",
+          "explanation": "Any chip built for AI calculations"
+        },
+        {
+          "id": "high-bandwidth-memory-hbm",
+          "text": "High-bandwidth memory (HBM)",
+          "explanation": "Fast memory stacked next to the chip, made by few companies and a bottleneck"
+        },
+        {
+          "id": "h100-equivalents",
+          "text": "H100-equivalents",
+          "explanation": "Unit that expresses all kinds of AI chips as a number of H100 chips"
+        },
+        {
+          "id": "flop-s",
+          "text": "FLOP/s",
+          "explanation": "Calculations per second, the speed of a chip; training runs are measured in total FLOP, for example 10^26"
+        },
+        {
+          "id": "fp32",
+          "text": "FP32",
+          "explanation": "32-bit floating-point number format, a standard precision for computing"
+        },
+        {
+          "id": "complementary-metal-oxide-semiconductor-cmos",
+          "text": "Complementary metal-oxide-semiconductor (CMOS)",
+          "explanation": "Standard chip-making technology used for nearly all modern processors"
+        },
+        {
+          "id": "moore-s-law",
+          "text": "Moore's law",
+          "explanation": "The number of transistors on a chip doubles about every two years"
+        },
+        {
+          "id": "thermodynamic-limits",
+          "text": "Thermodynamic limits",
+          "explanation": "Physical limits on computing set by heat and energy"
+        },
+        {
+          "id": "adiabatic-computing",
+          "text": "Adiabatic computing",
+          "explanation": "Computing that loses almost no energy as heat, because it switches slowly and reuses its energy"
+        },
+        {
+          "id": "gpu-hour",
+          "text": "GPU-hour",
+          "explanation": "One graphics chip working for one hour; the usual unit for the cost of an experiment"
+        },
+        {
+          "id": "application-specific-integrated-circuit-asic",
+          "text": "Application-specific integrated circuit (ASIC)",
+          "explanation": "Chip made for one purpose, such as running AI models cheaply"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "nvidia-s-software-lead-cuda",
+          "text": "NVIDIA's software lead (CUDA)",
+          "explanation": "NVIDIA's software for its chips, a main reason for its market power"
+        },
+        {
+          "id": "growth-of-available-nvidia-compute",
+          "text": "Growth of available NVIDIA compute",
+          "explanation": "The computing power of all NVIDIA chips in use has doubled about every ten months (Epoch AI)",
+          "mentions": [
+            "data-centers"
+          ]
+        },
+        {
+          "id": "growth-rate-of-chip-performance-and-performance-per-dollar",
+          "text": "Growth rate of chip performance and performance per dollar",
+          "explanation": "Computing power per dollar, which doubles about every two to three years"
+        },
+        {
+          "id": "training-inference-and-experiment-compute",
+          "text": "Training, inference and experiment compute",
+          "explanation": "Computing is split between training models, running them for users and trying things out"
+        },
+        {
+          "id": "nvidia-chip-generations-a100-h100-b200-rubin",
+          "text": "NVIDIA chip generations (A100, H100, B200, Rubin)",
+          "explanation": "Generations of NVIDIA's AI chips, often used as a unit of computing power"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "diloco",
+          "text": "DiLoCo",
+          "explanation": "Training one model across distant data centers with little communication"
+        },
+        {
+          "id": "data-tensor-and-pipeline-parallelism",
+          "text": "Data, tensor and pipeline parallelism",
+          "explanation": "Ways to split training over many chips"
+        },
+        {
+          "id": "petaflop-s-day",
+          "text": "Petaflop/s-day",
+          "explanation": "Older unit of training effort, about 10^20 calculations"
+        },
+        {
+          "id": "koomey-s-law",
+          "text": "Koomey's law",
+          "explanation": "Computing per unit of energy doubled every ~18 months"
+        },
+        {
+          "id": "landauer-s-limit",
+          "text": "Landauer's limit",
+          "explanation": "Smallest energy physics allows for deleting one bit"
+        },
+        {
+          "id": "model-flop-utilization-mfu",
+          "text": "Model FLOP utilization (MFU)",
+          "explanation": "Share of chip speed a training run really uses"
+        },
+        {
+          "id": "h100-equivalent-h100e",
+          "text": "H100-equivalent (H100e)",
+          "explanation": "Counts any AI chip as a number of H100s"
+        },
+        {
+          "id": "neocloud",
+          "text": "Neocloud",
+          "explanation": "New cloud companies like CoreWeave that rent out AI chips"
+        },
+        {
+          "id": "dennard-scaling",
+          "text": "Dennard scaling",
+          "explanation": "Smaller chips needed less power each, ended around 2005"
+        },
+        {
+          "id": "huang-s-law",
+          "text": "Huang's law",
+          "explanation": "Claim that AI chips improve faster than Moore's law"
+        },
+        {
+          "id": "memory-wall",
+          "text": "Memory wall",
+          "explanation": "Chips calculate faster than data can reach them"
+        },
+        {
+          "id": "edge-computing",
+          "text": "Edge computing",
+          "explanation": "Running models on phones and devices, hard to control via chips"
+        },
+        {
+          "id": "wafer-scale-photonic-and-quantum-chips",
+          "text": "Wafer-scale, photonic and quantum chips",
+          "explanation": "Other kinds of hardware"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-forecasting"
+  ]
+}

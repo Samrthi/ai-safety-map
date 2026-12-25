@@ -1,0 +1,15 @@
+{
+  "title": "Multimodal Neurons in Artificial Neural Networks",
+  "link": "https://distill.pub/2021/multimodal-neurons/",
+  "by": [],
+  "platform": "Distill",
+  "type": "paper",
+  "published": "2021",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "model-internals"
+  ]
+}

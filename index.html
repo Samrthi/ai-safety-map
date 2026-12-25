@@ -1,0 +1,120 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>AI safety map</title>
+
+<style>
+:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui }
+body { margin: 1rem }
+header, article { max-width: 38rem; margin: auto }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem }
+header a { margin-right: auto; font-weight: 600 }
+button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
+input { flex: 1 100% }
+a { color: inherit; text-decoration: none; padding: .6rem 0 }
+a:hover { text-decoration: underline }
+article :is(h2, div, summary) a { color: light-dark(#0a58ca, #8ab4f8) }
+h1 { font-size: 1.5rem; margin: 0 }
+h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
+p { margin: 0 }
+p, summary::before { opacity: .65 }
+nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
+nav summary ~ * { margin-left: 1.25rem }
+nav [open] > summary { font-weight: 600 }
+div, summary { padding: .4rem 0 }
+summary { list-style: none; cursor: pointer }
+:not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem }
+summary + p { margin: -.4rem 0 .4rem }
+article:empty::before { content: "Nothing found" }
+</style>
+
+<header>
+  <a href="#">AI safety map</a>
+  <button id="less">Less</button>
+  <button id="more">More</button>
+  <input id="search" type="search" placeholder="Search" autocorrect="off" spellcheck="false">
+</header>
+<main id="page"></main>
+
+<script>
+// GitHub Pages puts in everything under data/ when it builds the site.
+const { entries, resources } = {{ site.data | jsonify | replace: "<", "\u003c" }}
+const ids = Object.keys(entries).sort((a, b) => entries[a].name.localeCompare(entries[b].name))
+const under = id => ids.filter(child => entries[child].falls_under.includes(id))
+
+// Every element is made here. append() takes strings as plain text, never as HTML.
+const make = (tag, inside, props) => {
+  const node = Object.assign(document.createElement(tag), props)
+  node.append(...[].concat(inside))
+  return node
+}
+const link = id => make('a', entries[id].name, { href: '#' + id })
+const source = (id, show) => make('a', resources[id][show], { href: resources[id].link, title: resources[id].title })
+const list = (title, rows) => rows.length ? [make('h2', title), ...rows] : []
+// A row can be folded if there is something inside it.
+const row = (head, inside) => inside.length
+  ? make('details', [make('summary', head), ...inside], { open: true })
+  : make('div', head)
+
+const branch = id => row(link(id), under(id).map(branch))
+const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
+
+// The way from the tree down to an entry. An entry shows all its direct parents, and above each of them only one way up.
+const path = id => id ? [...path(entries[id].falls_under[0]), link(id), ' › '] : [make('a', 'Map', { href: '#' }), ' › ']
+const otherNames = id => make('p', entries[id].also_known_as.length ? 'Also called ' + entries[id].also_known_as.join(', ') : '')
+const lines = id => entries[id].to_know.flatMap(list => list.items)
+const line = ({ text, explanation, mentions = [], resources = [] }) => row(
+  [text, ...mentions.map(link), ...resources.map(id => source(id, 'type'))].flatMap(part => [part, ' ']),
+  explanation ? [make('p', explanation)] : [])
+// Texts about the whole entry, without those that are already on one of its lines.
+const toRead = id => Object.keys(resources).filter(text =>
+  resources[text].explains.includes(id) && !lines(id).some(line => line.resources?.includes(text)))
+const entry = id => [
+  ...(entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent))),
+  make('h1', entries[id].name),
+  otherNames(id),
+  ...under(id).map(child => make('div', link(child))),
+  ...list('To read', toRead(id).map(text => make('div', [source(text, 'title'), ` (${resources[text].platform ?? resources[text].type})`]))),
+  ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(line)))
+]
+
+// Search looks at words without upper case, accents and punctuation. Each word typed has to begin a word.
+const plain = text => ' ' + text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, ' ')
+const findable = ids.flatMap(id => [
+  { id, text: entries[id].name, words: plain([entries[id].name, ...entries[id].also_known_as].join(' ')) },
+  ...lines(id).map(item => ({ id, item, text: item.text, words: plain(item.text + ' ' + (item.explanation ?? '')) }))
+]).sort((a, b) => a.text.length - b.text.length)
+// Best first: names of entries, then the lines that have the first word earliest, short ones before long ones.
+const results = words => {
+  const place = hit => hit.item ? hit.words.indexOf(' ' + words[0]) : -1
+  const hits = findable.filter(hit => words.every(word => hit.words.includes(' ' + word))).sort((a, b) => place(a) - place(b))
+  return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
+    list(link(id), hits.map(hit => hit.item ? line(hit.item) : otherNames(id))))
+}
+
+// Less and More change how many levels are open. Remembered once for the tree and once for all entries.
+const fold = step => {
+  const [key, max] = page.firstChild == tree ? ['tree-levels', 5] : ['entry-levels', 2]
+  const levels = localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
+  for (const details of page.querySelectorAll('details')) details.open = !details.matches('details '.repeat(levels))
+}
+less.onclick = () => fold(-1)
+more.onclick = () => fold(1)
+
+// The address says what to show: #entry-id, #?words to search for, or nothing for the tree.
+const show = () => {
+  const id = decodeURIComponent(location.hash.slice(1)), words = plain(id).trim()
+  search.value = entries[id] ? '' : id.replace('?', '')
+  page.replaceChildren(entries[id] ? make('article', entry(id)) : words.length > 1 ? make('article', results(words.split(' '))) : tree)
+  if (entries[id]) fold(0)
+  scrollTo(0, 0)
+}
+search.oninput = () => location[location.hash[1] == '?' ? 'replace' : 'assign']('#?' + encodeURIComponent(search.value))
+onpopstate = show
+page.append(tree)
+fold(0)
+show()
+</script>

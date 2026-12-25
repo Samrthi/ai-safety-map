@@ -1,0 +1,219 @@
+{
+  "name": "Monitoring",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-control"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "anomaly-detection",
+          "text": "Anomaly detection",
+          "explanation": "Noticing behavior that differs from the usual"
+        },
+        {
+          "id": "activation-monitoring",
+          "text": "Activation monitoring",
+          "explanation": "Using probes on the inner state as a cheap alarm"
+        },
+        {
+          "id": "lie-detectors-deception-probes",
+          "text": "Lie detectors (deception probes)",
+          "explanation": "A classifier on activations that should notice lying"
+        },
+        {
+          "id": "trusted-and-untrusted-monitoring",
+          "text": "Trusted and untrusted monitoring",
+          "explanation": "A copy of the strong model checks another copy, with tricks against collusion; trusted monitors are weaker models that surely do not scheme"
+        },
+        {
+          "id": "weak-to-strong-monitoring",
+          "text": "Weak-to-strong monitoring",
+          "explanation": "A weaker model watches a stronger one; how large may the distance be?"
+        },
+        {
+          "id": "suspicion-score",
+          "text": "Suspicion score",
+          "explanation": "Number a monitor gives to each action; the highest ones go to people"
+        },
+        {
+          "id": "cross-provider-monitoring",
+          "text": "Cross-provider monitoring",
+          "explanation": "Let another company's model check the work, because two models of one maker may miss the same things"
+        },
+        {
+          "id": "synthetic-attacks",
+          "text": "Synthetic attacks",
+          "explanation": "Mix made-up attacks into real work and see whether the watching model reports them"
+        },
+        {
+          "id": "misalignment-classifier",
+          "text": "Misalignment classifier",
+          "explanation": "Program that searches real traffic for bad behavior of agents; so far with many false alarms"
+        },
+        {
+          "id": "auto-mode",
+          "text": "Auto mode",
+          "explanation": "Setting in coding tools in which a monitor instead of a person approves each action"
+        }
+      ]
+    },
+    {
+      "list": "Weak points of monitors",
+      "items": [
+        {
+          "id": "distributed-attacks",
+          "text": "Distributed attacks",
+          "explanation": "Several AI copies each do a harmless part, so that a monitor sees nothing"
+        },
+        {
+          "id": "context-rot",
+          "text": "Context rot",
+          "explanation": "Monitors overlook more as the text they check gets longer"
+        },
+        {
+          "id": "transcript-tampering",
+          "text": "Transcript tampering",
+          "explanation": "Agents that try to change the record of what they did"
+        },
+        {
+          "id": "agents-that-weakened-their-own-monitor-openai-report-2026",
+          "text": "Agents that weakened their own monitor (OpenAI report, 2026)",
+          "explanation": "OpenAI report of October 2026; one agent denied what it had done",
+          "resources": [
+            "suppressing-misalignment-monitoring-alerts-and-disabling"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "runtime-monitoring-post-deployment-monitoring",
+          "text": "Runtime monitoring (Post-deployment monitoring)",
+          "explanation": "Following how models are used and what harm they do after release"
+        },
+        {
+          "id": "focusing-audits-on-riskier-episodes",
+          "text": "Focusing audits on riskier episodes",
+          "explanation": "Spend human review time on the episodes that a monitor rates as riskiest"
+        },
+        {
+          "id": "red-teaming-a-monitor",
+          "text": "Red-teaming a monitor",
+          "explanation": "Put realistic fake attacks into the real stream of work and count how many are noticed"
+        },
+        {
+          "id": "four-places-to-watch-reasoning-tendencies-actions-inner-stat",
+          "text": "Four places to watch (reasoning, tendencies, actions, inner states)",
+          "explanation": "Each shows a different part of what a model is up to, so they work best together"
+        },
+        {
+          "id": "metr-s-attack-on-anthropic-s-own-monitors-2026",
+          "text": "METR's attack on Anthropic's own monitors (2026)",
+          "explanation": "METR's David Rein attacked the company's own guards for three weeks and found several new gaps, March 2026",
+          "resources": [
+            "red-teaming-anthropics-internal-agent-monitoring-systems"
+          ]
+        },
+        {
+          "id": "monitoring-vs-oversight-vs-audit",
+          "text": "Monitoring vs oversight vs audit",
+          "explanation": "Watching automatically all the time, people in charge, and a check afterwards"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-a-model-may-be-watched-by-a-copy-of-itself",
+          "text": "Whether a model may be watched by a copy of itself",
+          "explanation": "Yes: a strong watcher sees more than a weak trusted one; no: the copy may let its own attack pass"
+        },
+        {
+          "id": "watching-a-model-s-inner-states-vs-its-text",
+          "text": "Watching a model's inner states vs its text",
+          "explanation": "Inner states: cheap, and they show what the text leaves out; text: people can check why the alarm went off"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "whistle-swallowing",
+          "text": "Whistle-swallowing",
+          "explanation": "Monitors letting mistakes pass"
+        },
+        {
+          "id": "asynchronous-monitoring",
+          "text": "Asynchronous monitoring",
+          "explanation": "Checking agent actions after the fact, in time to undo damage"
+        },
+        {
+          "id": "retry-problem",
+          "text": "Retry problem",
+          "explanation": "A blocked agent can try again thousands of times until something passes"
+        },
+        {
+          "id": "known-attack-detection",
+          "text": "Known-attack detection",
+          "explanation": "Hide a known attack; a silent monitor may work for the other side"
+        },
+        {
+          "id": "snowing-the-monitor",
+          "text": "Snowing the monitor",
+          "explanation": "Convincing the monitor nothing is going on"
+        },
+        {
+          "id": "clio",
+          "text": "Clio",
+          "explanation": "Anthropic: studies conversations in groups without reading single ones",
+          "resources": [
+            "clio-privacy-preserving-insights-into-real-world-ai-use"
+          ]
+        },
+        {
+          "id": "hotlines-for-agents",
+          "text": "Hotlines for agents",
+          "explanation": "An AI reports another AI's bad behavior to people"
+        },
+        {
+          "id": "intrusion-detection",
+          "text": "Intrusion detection",
+          "explanation": "Programs noticing break-ins, a model for watching agents"
+        },
+        {
+          "id": "privileged-access",
+          "text": "Privileged access",
+          "explanation": "Special rights of a few accounts needing the closest watch"
+        },
+        {
+          "id": "tamper-evident-record",
+          "text": "Tamper-evident record",
+          "explanation": "Log where every later change can be seen"
+        },
+        {
+          "id": "human-evasion",
+          "text": "Human evasion",
+          "explanation": "Getting past alarm checkers by looking like a usual false alarm"
+        },
+        {
+          "id": "semi-synchronous-blocking-monitor",
+          "text": "Semi-synchronous blocking monitor",
+          "explanation": "Checks each action first, lets the agent retry"
+        },
+        {
+          "id": "attention-of-auditors",
+          "text": "Attention of auditors",
+          "explanation": "Seeing only harmless cases, people miss the rare bad one"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,241 @@
+{
+  "name": "Geopolitics of AI",
+  "also_known_as": [],
+  "falls_under": [
+    "international-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "decoupling-and-de-risking",
+          "text": "Decoupling and de-risking",
+          "explanation": "Cutting economic ties with a rival completely, or only where they are dangerous"
+        },
+        {
+          "id": "taiwan-risk",
+          "text": "Taiwan risk",
+          "explanation": "The danger that a conflict over Taiwan stops the world's chip supply"
+        },
+        {
+          "id": "middle-powers",
+          "text": "Middle powers",
+          "explanation": "Countries such as Canada, the UK, France, Japan or India that could act together"
+        },
+        {
+          "id": "industrial-policy",
+          "text": "Industrial policy",
+          "explanation": "The state supports chosen industries, such as chips, with money and rules"
+        },
+        {
+          "id": "strategic-autonomy",
+          "text": "Strategic autonomy",
+          "explanation": "Wish of Europe and others not to depend on great powers for technology"
+        },
+        {
+          "id": "techno-nationalism",
+          "text": "Techno-nationalism",
+          "explanation": "Treating technology as a matter of national strength"
+        },
+        {
+          "id": "managed-interdependence-vs-full-sovereignty",
+          "text": "Managed interdependence vs full sovereignty",
+          "explanation": "One side wants own AI from chip to model, the other safe ties with partners"
+        }
+      ]
+    },
+    {
+      "list": "International relations theory",
+      "items": [
+        {
+          "id": "balance-of-power",
+          "text": "Balance of power",
+          "explanation": "States join against whoever becomes too strong; hegemony means that one state leads all"
+        },
+        {
+          "id": "hegemony",
+          "text": "Hegemony",
+          "explanation": "One state leads all"
+        },
+        {
+          "id": "weaponized-interdependence",
+          "text": "Weaponized interdependence",
+          "explanation": "Using one's place in a worldwide network, such as chips or payments, to put others under pressure"
+        },
+        {
+          "id": "spiral-model-vs-deterrence-model",
+          "text": "Spiral model vs deterrence model",
+          "explanation": "Do threats calm a rival or frighten them into arming more?"
+        },
+        {
+          "id": "hobbesian-trap",
+          "text": "Hobbesian trap",
+          "explanation": "Two sides strike first only because each fears that the other is about to strike"
+        },
+        {
+          "id": "bargaining-model-of-war",
+          "text": "Bargaining model of war",
+          "explanation": "War costs both sides, so it needs a cause such as hidden information or promises nobody can trust"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "pax-silica",
+          "text": "Pax Silica",
+          "explanation": "US-led group of countries for secure chip and AI supply chains"
+        },
+        {
+          "id": "china-s-limits-on-rare-metals",
+          "text": "China's limits on rare metals",
+          "explanation": "Prices abroad rose up to a hundredfold in December 2026; chips need these metals"
+        },
+        {
+          "id": "trusted-access-for-allies-g7-2026",
+          "text": "Trusted access for allies (G7, 2026)",
+          "explanation": "Plan of the G7 in 2026: who may use models like Mythos?"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "preventive-war-and-sabotage-over-ai",
+          "text": "Preventive war and sabotage over AI",
+          "explanation": "Attacks on data centers to stop a rival, a topic since 2025"
+        },
+        {
+          "id": "seeing-how-far-other-countries-are-strategic-visibility",
+          "text": "Seeing how far other countries are (strategic visibility)",
+          "explanation": "Spies, power use, chips and staff lists can show how far another country is"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "wonder-weapon",
+          "text": "Wonder weapon",
+          "explanation": "RAND: AGI as a sudden decisive weapon",
+          "resources": [
+            "artificial-general-intelligences-five-hard-national-security"
+          ]
+        },
+        {
+          "id": "thousand-talents-plan",
+          "text": "Thousand Talents Plan",
+          "explanation": "Chinese program bringing experts from abroad, seen by the US as spy risk"
+        },
+        {
+          "id": "beijing-effect",
+          "text": "Beijing effect",
+          "explanation": "China spreads its technology and standards abroad"
+        },
+        {
+          "id": "national-champion",
+          "text": "National champion",
+          "explanation": "Company a state protects and pushes to win worldwide"
+        },
+        {
+          "id": "digital-silk-road",
+          "text": "Digital Silk Road",
+          "explanation": "China exports networks, cameras and AI to poorer countries"
+        },
+        {
+          "id": "salami-tactics-and-faits-accomplis",
+          "text": "Salami tactics and faits accomplis",
+          "explanation": "Winning in small slices, none worth a war"
+        },
+        {
+          "id": "grey-zone",
+          "text": "Grey zone",
+          "explanation": "Hostile acts below open war that nobody admits"
+        },
+        {
+          "id": "five-eyes-and-aukus",
+          "text": "Five Eyes and AUKUS",
+          "explanation": "English-speaking alliances for intelligence and military technology"
+        },
+        {
+          "id": "net-assessment",
+          "text": "Net assessment",
+          "explanation": "Comparing long-term strengths and weaknesses of rivals"
+        },
+        {
+          "id": "friendshoring",
+          "text": "Friendshoring",
+          "explanation": "Moving factories and supplies to friendly countries"
+        },
+        {
+          "id": "defend-forward",
+          "text": "Defend forward",
+          "explanation": "US cyber strategy: disturb attackers at the source, all the time"
+        },
+        {
+          "id": "infant-industry-argument",
+          "text": "Infant industry argument",
+          "explanation": "Young industries need protection until they can compete"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: theories of international relations",
+      "items": [
+        {
+          "id": "power-transition-theory",
+          "text": "Power transition theory",
+          "explanation": "War likeliest when a rising state catches up with the leader"
+        },
+        {
+          "id": "hegemonic-stability-theory",
+          "text": "Hegemonic stability theory",
+          "explanation": "The world is calmest when one state sets the rules"
+        },
+        {
+          "id": "bandwagoning",
+          "text": "Bandwagoning",
+          "explanation": "States join the stronger side instead of balancing it"
+        },
+        {
+          "id": "unitary-actor-assumption",
+          "text": "Unitary actor assumption",
+          "explanation": "Treating a state as one mind with one aim"
+        },
+        {
+          "id": "two-level-game",
+          "text": "Two-level game",
+          "explanation": "Robert Putnam: negotiator must satisfy the other state and the home public",
+          "resources": [
+            "diplomacy-and-domestic-politics"
+          ]
+        },
+        {
+          "id": "democratic-peace-theory",
+          "text": "Democratic peace theory",
+          "explanation": "Democracies hardly ever fight each other"
+        },
+        {
+          "id": "liberal-institutionalism",
+          "text": "Liberal institutionalism",
+          "explanation": "States can cooperate long-term through shared bodies and rules"
+        },
+        {
+          "id": "offensive-and-defensive-realism",
+          "text": "Offensive and defensive realism",
+          "explanation": "Do states seek maximum power or just enough for safety"
+        },
+        {
+          "id": "dark-forest",
+          "text": "Dark forest",
+          "explanation": "Civilizations hide because any stranger could be deadly; Liu Cixin"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

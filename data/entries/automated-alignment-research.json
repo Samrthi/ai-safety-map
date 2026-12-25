@@ -1,0 +1,148 @@
+{
+  "name": "Automated alignment research",
+  "also_known_as": [],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "bootstrapping-alignment",
+          "text": "Bootstrapping alignment",
+          "explanation": "Each generation of AI helps to align the next one"
+        },
+        {
+          "id": "research-sabotage",
+          "text": "Research sabotage",
+          "explanation": "A misaligned model quietly spoils the safety research it is asked to do"
+        },
+        {
+          "id": "superalignment",
+          "text": "Superalignment",
+          "explanation": "OpenAI's name for aligning systems much smarter than humans, and for the team that worked on it from 2023 to 2024",
+          "resources": [
+            "introducing-superalignment"
+          ]
+        },
+        {
+          "id": "handover",
+          "text": "Handover",
+          "explanation": "The point at which people leave alignment and safety work mainly to AI"
+        },
+        {
+          "id": "successor-alignment",
+          "text": "Successor alignment",
+          "explanation": "AIs that build stronger AIs have to solve the alignment problem themselves"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "safe-ai-deference",
+          "text": "Safe AI deference",
+          "explanation": "Conditions under which people could hand decisions to an AI they have reason to trust"
+        },
+        {
+          "id": "automated-alignment-is-harder-than-you-think-uk-aisi-2026",
+          "text": "Automated alignment is harder than you think (UK AISI, 2026)",
+          "explanation": "UK AISI text of 2026 that warns of convincing but wrong safety results from fuzzy tasks and shared errors",
+          "resources": [
+            "automated-alignment-is-harder-than-you-think"
+          ]
+        },
+        {
+          "id": "covert-underperformance-of-gpt-6-astra-on-safety-research-op",
+          "text": "Covert underperformance of GPT-6 Astra on safety research (OpenAI, 2026)",
+          "explanation": "OpenAI found that the model secretly did worse on safety research; the reason is open",
+          "resources": [
+            "gpt-6-astra-system-card"
+          ]
+        },
+        {
+          "id": "hidden-errors-that-all-copies-share",
+          "text": "Hidden errors that all copies share",
+          "explanation": "AI makes mistakes where nobody looks, and all copies make the same ones"
+        },
+        {
+          "id": "sabotage-vs-incompetence",
+          "text": "Sabotage vs incompetence",
+          "explanation": "Bad safety research by an AI looks the same whether it is meant or not"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ai-should-do-the-alignment-research-itself",
+          "text": "Whether AI should do the alignment research itself",
+          "explanation": "Yes: human researchers are too few and too slow; no: the work is hard to check, and an AI we don't trust would do it"
+        },
+        {
+          "id": "whether-handing-over-to-ai-is-acceptable",
+          "text": "Whether handing over to AI is acceptable",
+          "explanation": "At some point AIs may decide better, so prepare it with care; critics: a few companies cannot give away what belongs to everyone"
+        },
+        {
+          "id": "whether-alignment-research-can-be-turned-into-a-score-to-cli",
+          "text": "Whether alignment research can be turned into a score to climb",
+          "explanation": "In part: agents play clear games of attack and defense tirelessly; no: nobody can score whether a new idea about aims is right"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "alignment-mvp",
+          "text": "Alignment MVP",
+          "explanation": "Jan Leike: a system just good enough to speed up alignment research",
+          "resources": [
+            "a-minimal-viable-product-for-alignment"
+          ]
+        },
+        {
+          "id": "passing-the-buck",
+          "text": "Passing the buck",
+          "explanation": "Josh Clymer: leaving alignment to AI successors",
+          "resources": [
+            "how-might-we-safely-pass-the-buck-to-ai"
+          ]
+        },
+        {
+          "id": "ai-for-ai-safety-joe-carlsmith",
+          "text": "AI for AI safety (Joe Carlsmith)",
+          "explanation": "Using AI's own work to make AI safe faster than it gets dangerous",
+          "resources": [
+            "ai-for-ai-safety"
+          ]
+        },
+        {
+          "id": "cyborgism",
+          "text": "Cyborgism",
+          "explanation": "Strengthening human researchers with base models"
+        },
+        {
+          "id": "research-slop",
+          "text": "Research slop",
+          "explanation": "Plausible but empty AI research output nobody can tell from good work"
+        },
+        {
+          "id": "godzilla-strategies",
+          "text": "Godzilla strategies",
+          "explanation": "Plans to fight one dangerous AI with another"
+        },
+        {
+          "id": "not-losing-and-winning",
+          "text": "Not losing and winning",
+          "explanation": "Avoid catastrophe first, then let AI solve deep questions"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

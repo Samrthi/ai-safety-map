@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "entry-private.schema.json",
+  "title": "Entry: private part",
+  "description": "Same ID as the public entry. Holds your ticks on its To know items.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ticked"
+  ],
+  "properties": {
+    "ticked": {
+      "description": "Item ID -> the day you ticked it, as YYYY-MM-DD. An item not listed is not ticked.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "format": "date"
+      }
+    }
+  }
+}

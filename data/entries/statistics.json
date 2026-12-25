@@ -1,0 +1,231 @@
+{
+  "name": "Statistics",
+  "also_known_as": [],
+  "falls_under": [
+    "research-culture"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "correlation-vs-causation",
+          "text": "Correlation vs causation",
+          "explanation": "Two things that go together need not cause each other"
+        },
+        {
+          "id": "causal-inference",
+          "text": "Causal inference",
+          "explanation": "Methods to find causes and not only correlations in data"
+        },
+        {
+          "id": "ladder-of-causation-pearl",
+          "text": "Ladder of causation (Pearl)",
+          "explanation": "Judea Pearl's three steps: seeing, doing and imagining",
+          "resources": [
+            "the-book-of-why"
+          ]
+        },
+        {
+          "id": "publication-bias",
+          "text": "Publication bias",
+          "explanation": "Studies with a clear, positive result get published more often, so the literature looks too good"
+        },
+        {
+          "id": "data-leakage",
+          "text": "Data leakage",
+          "explanation": "Information about the test slips into training, so results look too good"
+        },
+        {
+          "id": "base-rate-fallacy",
+          "text": "Base rate fallacy",
+          "explanation": "Forgetting how rare something is; even a good detector of cheating models gives many false alarms"
+        },
+        {
+          "id": "frequentist-vs-bayesian-statistics",
+          "text": "Frequentist vs Bayesian statistics",
+          "explanation": "Two schools: chance as long-run frequency, or chance as degree of belief"
+        },
+        {
+          "id": "prior-and-posterior",
+          "text": "Prior and posterior",
+          "explanation": "What one believes before and after seeing the evidence"
+        }
+      ]
+    },
+    {
+      "list": "Statistics in papers",
+      "items": [
+        {
+          "id": "confidence-intervals-error-bars",
+          "text": "Confidence intervals (error bars)",
+          "explanation": "Range in which the true value probably lies"
+        },
+        {
+          "id": "statistical-significance",
+          "text": "Statistical significance",
+          "explanation": "How unlikely a result would be by pure chance"
+        },
+        {
+          "id": "effect-size",
+          "text": "Effect size",
+          "explanation": "How large a difference is, not only whether it exists"
+        },
+        {
+          "id": "confounders",
+          "text": "Confounders",
+          "explanation": "Hidden third cause that makes two things look connected"
+        },
+        {
+          "id": "cherry-picking",
+          "text": "Cherry-picking",
+          "explanation": "Showing only the good results"
+        },
+        {
+          "id": "pre-registration",
+          "text": "Pre-registration",
+          "explanation": "Writing down the plan of a study before the data are seen"
+        },
+        {
+          "id": "randomized-controlled-trials-rct",
+          "text": "Randomized controlled trials (RCT)",
+          "explanation": "Chance decides who gets the treatment; used for studies on how much AI helps people"
+        },
+        {
+          "id": "selection-bias-and-survivorship-bias",
+          "text": "Selection bias and survivorship bias",
+          "explanation": "Wrong conclusions because the data only show those that were chosen or survived"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "null-result",
+          "text": "Null result",
+          "explanation": "An experiment that finds no effect, rarely published"
+        },
+        {
+          "id": "bayes-factor",
+          "text": "Bayes factor",
+          "explanation": "How much better one idea explains the evidence than another"
+        },
+        {
+          "id": "regression-analysis",
+          "text": "Regression analysis",
+          "explanation": "How one thing changes with another"
+        },
+        {
+          "id": "meta-analysis",
+          "text": "Meta-analysis",
+          "explanation": "A study that pools many studies"
+        },
+        {
+          "id": "hazard-rate",
+          "text": "Hazard rate",
+          "explanation": "How likely something ends in the next moment"
+        },
+        {
+          "id": "law-of-large-numbers",
+          "text": "Law of large numbers",
+          "explanation": "The average settles down the more cases you have"
+        },
+        {
+          "id": "bonferroni-correction",
+          "text": "Bonferroni correction",
+          "explanation": "Stricter limit when testing many things at once"
+        },
+        {
+          "id": "reusable-holdout",
+          "text": "Reusable holdout",
+          "explanation": "Limits the damage of querying the same test data again and again"
+        },
+        {
+          "id": "mean-squared-error-mse",
+          "text": "Mean squared error (MSE)",
+          "explanation": "Average squared distance between guess and truth"
+        },
+        {
+          "id": "normal-distribution",
+          "text": "Normal distribution",
+          "explanation": "Bell curve, most values near the middle"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: finding causes",
+      "items": [
+        {
+          "id": "control-group-and-blinding",
+          "text": "Control group and blinding",
+          "explanation": "A comparison group, nobody knows who is who"
+        },
+        {
+          "id": "instrumental-variables-iv",
+          "text": "Instrumental variables (IV)",
+          "explanation": "Finding a cause with the help of an outside factor"
+        },
+        {
+          "id": "synthetic-control-method",
+          "text": "Synthetic control method",
+          "explanation": "Invented twin from a mix of untreated cases"
+        },
+        {
+          "id": "regression-discontinuity",
+          "text": "Regression discontinuity",
+          "explanation": "Comparing cases just above and just below a cutoff"
+        },
+        {
+          "id": "natural-experiment",
+          "text": "Natural experiment",
+          "explanation": "A real event sorts people into groups almost at random"
+        },
+        {
+          "id": "do-calculus",
+          "text": "Do-calculus",
+          "explanation": "Judea Pearl: rules for finding from data what an intervention would do",
+          "resources": [
+            "causal-diagrams-for-empirical-research"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: traps",
+      "items": [
+        {
+          "id": "regression-to-the-mean",
+          "text": "Regression to the mean",
+          "explanation": "Extreme results tend to be followed by more normal ones"
+        },
+        {
+          "id": "simpson-s-paradox",
+          "text": "Simpson's paradox",
+          "explanation": "A trend in every group reverses when groups are combined"
+        },
+        {
+          "id": "multiple-comparisons-problem",
+          "text": "Multiple comparisons problem",
+          "explanation": "Test many things and something shows up by chance"
+        },
+        {
+          "id": "monty-hall-problem",
+          "text": "Monty Hall problem",
+          "explanation": "Game show puzzle that shows how badly people judge chances"
+        },
+        {
+          "id": "berkson-s-paradox",
+          "text": "Berkson's paradox",
+          "explanation": "Two things look linked because of how cases were picked"
+        },
+        {
+          "id": "texas-sharpshooter-fallacy",
+          "text": "Texas sharpshooter fallacy",
+          "explanation": "Drawing the target around the hits afterwards"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

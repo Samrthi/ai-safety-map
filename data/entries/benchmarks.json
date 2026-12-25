@@ -1,0 +1,396 @@
+{
+  "name": "Benchmarks",
+  "also_known_as": [],
+  "falls_under": [
+    "capability-evaluations"
+  ],
+  "to_know": [
+    {
+      "list": "Tests of knowledge and reasoning",
+      "items": [
+        {
+          "id": "mmlu",
+          "text": "MMLU",
+          "explanation": "Multiple-choice questions from 57 subjects, the standard test from 2020 until it was saturated"
+        },
+        {
+          "id": "gpqa",
+          "text": "GPQA",
+          "explanation": "Graduate-level science questions that a web search does not solve"
+        },
+        {
+          "id": "frontiermath",
+          "text": "FrontierMath",
+          "explanation": "Epoch AI's research-level mathematics problems"
+        },
+        {
+          "id": "humanity-s-last-exam-hle",
+          "text": "Humanity's Last Exam (HLE)",
+          "explanation": "About 2,500 very hard questions from experts, by CAIS and Scale AI in January 2025"
+        },
+        {
+          "id": "arc-agi",
+          "text": "ARC-AGI",
+          "explanation": "François Chollet's visual puzzles that are easy for people and long were hard for AI, now in several versions"
+        },
+        {
+          "id": "imagenet-2009",
+          "text": "ImageNet (2009)",
+          "explanation": "Image collection of 2009 whose contest started the deep learning boom in 2012"
+        },
+        {
+          "id": "gsm8k-school-mathematics",
+          "text": "GSM8K (school mathematics)",
+          "explanation": "School maths tasks, long the standard test for reasoning step by step"
+        },
+        {
+          "id": "aime-and-imo-mathematics-contests",
+          "text": "AIME and IMO (mathematics contests)",
+          "explanation": "Contests used as tests; AI reached gold medal level at the olympiad in July 2025"
+        },
+        {
+          "id": "matharena",
+          "text": "MathArena",
+          "explanation": "Website that tests models on new maths competitions right after they are held"
+        },
+        {
+          "id": "needle-in-a-haystack",
+          "text": "Needle in a haystack",
+          "explanation": "Test whether a model finds one sentence in a very long text"
+        },
+        {
+          "id": "forecastbench",
+          "text": "ForecastBench",
+          "explanation": "Test in which models forecast real events, compared with crowds and experts"
+        },
+        {
+          "id": "holistic-evaluation-of-language-models-helm-stanford",
+          "text": "Holistic Evaluation of Language Models (HELM, Stanford)",
+          "explanation": "Stanford's broad and open evaluation project since 2022",
+          "resources": [
+            "holistic-evaluation-of-language-models"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Tests of real work",
+      "items": [
+        {
+          "id": "swe-bench",
+          "text": "SWE-bench",
+          "explanation": "Real software bugs from GitHub that an agent has to fix"
+        },
+        {
+          "id": "re-bench",
+          "text": "RE-Bench",
+          "explanation": "METR's test that compares AI agents with experts on AI research tasks over hours"
+        },
+        {
+          "id": "gdpval",
+          "text": "GDPval",
+          "explanation": "OpenAI's 2025 test of real work products from 44 occupations, judged by professionals"
+        },
+        {
+          "id": "remote-labor-index-rli",
+          "text": "Remote Labor Index (RLI)",
+          "explanation": "2025 test by CAIS and Scale AI in which agents could do only a few percent of real freelance projects"
+        },
+        {
+          "id": "tau-bench",
+          "text": "Tau-bench",
+          "explanation": "Test in which an agent serves a customer, uses tools and must follow the company's rules"
+        }
+      ]
+    },
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "benchmark-saturation",
+          "text": "Benchmark saturation",
+          "explanation": "A test has become too easy to show differences"
+        },
+        {
+          "id": "elo-rating",
+          "text": "Elo rating",
+          "explanation": "Score from wins and losses in pairs, first for chess, now for comparing chatbots"
+        },
+        {
+          "id": "state-of-the-art-sota",
+          "text": "State of the art (SOTA)",
+          "explanation": "The best published result at a given time"
+        },
+        {
+          "id": "lmarena",
+          "text": "LMArena",
+          "explanation": "Site where users compare two answers without knowing the models"
+        },
+        {
+          "id": "leaderboard-hacking",
+          "text": "Leaderboard hacking",
+          "explanation": "Send many versions to a ranking until one gets lucky"
+        },
+        {
+          "id": "trivial-baseline-check",
+          "text": "Trivial baseline check",
+          "explanation": "If a silly rule such as \"take the longer text\" beats the models, the test is broken"
+        },
+        {
+          "id": "cost-per-success",
+          "text": "Cost per success",
+          "explanation": "What it costs until a task is really solved; most rankings show only how often it works"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-benchmarks-are-built-and-how-they-fail",
+          "text": "How benchmarks are built and how they fail",
+          "explanation": "Benchmarks can fail through label errors, leaked test data, narrow tasks and gaming"
+        },
+        {
+          "id": "the-leaderboard-illusion",
+          "text": "The Leaderboard Illusion",
+          "explanation": "2025 paper on how companies gained unfair advantages in a popular ranking",
+          "resources": [
+            "the-leaderboard-illusion"
+          ]
+        },
+        {
+          "id": "label-errors-in-test-sets",
+          "text": "Label errors in test sets",
+          "explanation": "Even famous tests contain several percent wrong answers"
+        },
+        {
+          "id": "companies-own-scores",
+          "text": "Companies' own scores",
+          "explanation": "Scores published by the AI companies themselves, which are chosen and not independently checked"
+        },
+        {
+          "id": "translated-and-multilingual-tests",
+          "text": "Translated and multilingual tests",
+          "explanation": "A translated test misses what is special about a language and its culture"
+        },
+        {
+          "id": "rules-for-tests-that-can-t-be-cheated",
+          "text": "Rules for tests that can't be cheated",
+          "explanation": "Keep the grader apart, trust nothing the agent hands in, test the test"
+        },
+        {
+          "id": "saturated-vs-solved",
+          "text": "Saturated vs solved",
+          "explanation": "A test at 100 percent can no longer tell models apart; that does not mean that the ability is mastered"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-benchmark-scores-show-real-ability",
+          "text": "Whether benchmark scores show real ability",
+          "explanation": "Only in part: many tests don't measure what their name says; as a trend yes: in programming, scores and use grew together"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "benchmarker-s-dilemma",
+          "text": "Benchmarker's dilemma",
+          "explanation": "Every way of mixing scores favors somebody"
+        },
+        {
+          "id": "benchmark-lottery",
+          "text": "Benchmark lottery",
+          "explanation": "Which method wins depends on which tests happen to be used"
+        },
+        {
+          "id": "private-test-set",
+          "text": "Private test set",
+          "explanation": "Hidden tasks that can't leak into training"
+        },
+        {
+          "id": "bleu-rouge-and-bertscore",
+          "text": "BLEU, ROUGE and BERTScore",
+          "explanation": "Automatic scores for closeness to a model answer"
+        },
+        {
+          "id": "exact-match",
+          "text": "Exact match",
+          "explanation": "Answer counts only if it equals the solution letter by letter"
+        },
+        {
+          "id": "hashmarks",
+          "text": "Hashmarks",
+          "explanation": "Publishing a benchmark with encrypted answers"
+        },
+        {
+          "id": "chart-crimes",
+          "text": "Chart crimes",
+          "explanation": "Slang for misleading benchmark charts, e.g. cut axes"
+        },
+        {
+          "id": "mnist-and-cifar",
+          "text": "MNIST and CIFAR",
+          "explanation": "Small picture datasets of early deep learning"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: knowledge",
+      "items": [
+        {
+          "id": "mmlu-pro",
+          "text": "MMLU-Pro",
+          "explanation": "Harder version of MMLU, the best-known knowledge test"
+        },
+        {
+          "id": "big-bench",
+          "text": "BIG-bench",
+          "explanation": "200+ tasks written by hundreds of researchers, BIG-Bench Hard"
+        },
+        {
+          "id": "glue-and-superglue",
+          "text": "GLUE and SuperGLUE",
+          "explanation": "Older language understanding tests"
+        },
+        {
+          "id": "winograd-schema-challenge",
+          "text": "Winograd schema challenge",
+          "explanation": "Ambiguous pronouns, once thought to need real understanding"
+        },
+        {
+          "id": "hellaswag",
+          "text": "HellaSwag",
+          "explanation": "Common sense in finishing everyday stories"
+        },
+        {
+          "id": "winogrande-and-triviaqa",
+          "text": "WinoGrande and TriviaQA",
+          "explanation": "Older question sets, now solved"
+        },
+        {
+          "id": "ai2-arc",
+          "text": "AI2 ARC",
+          "explanation": "School science questions, not the ARC puzzles"
+        },
+        {
+          "id": "simpleqa",
+          "text": "SimpleQA",
+          "explanation": "Short factual questions that measure hallucination"
+        },
+        {
+          "id": "mmmu",
+          "text": "MMMU",
+          "explanation": "College-level understanding of images and text"
+        },
+        {
+          "id": "gsm1k",
+          "text": "GSM1k",
+          "explanation": "Fresh math tasks showing which models memorized GSM8K"
+        },
+        {
+          "id": "math-500",
+          "text": "MATH-500",
+          "explanation": "Smaller version of the MATH test used most today"
+        },
+        {
+          "id": "livebench",
+          "text": "LiveBench",
+          "explanation": "New questions every month against leaked answers"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: programming",
+      "items": [
+        {
+          "id": "humaneval",
+          "text": "HumanEval",
+          "explanation": "Early test of writing short programs"
+        },
+        {
+          "id": "mbpp",
+          "text": "MBPP",
+          "explanation": "About a thousand small Python programming tasks"
+        },
+        {
+          "id": "livecodebench",
+          "text": "LiveCodeBench",
+          "explanation": "Programming contests with always-new tasks"
+        },
+        {
+          "id": "swe-lancer",
+          "text": "SWE-Lancer",
+          "explanation": "Real freelance programming jobs worth a million dollars"
+        },
+        {
+          "id": "mle-bench",
+          "text": "MLE-bench",
+          "explanation": "OpenAI's test on Kaggle data science contests"
+        },
+        {
+          "id": "paperbench",
+          "text": "PaperBench",
+          "explanation": "OpenAI's test of repeating research papers"
+        },
+        {
+          "id": "hcast",
+          "text": "HCAST",
+          "explanation": "METR's software tasks with human times, base of its time horizon"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: agents",
+      "items": [
+        {
+          "id": "terminal-bench",
+          "text": "Terminal-Bench",
+          "explanation": "Tasks in a computer's command line"
+        },
+        {
+          "id": "gaia",
+          "text": "GAIA",
+          "explanation": "Questions needing tools and several steps"
+        },
+        {
+          "id": "osworld",
+          "text": "OSWorld",
+          "explanation": "Using a whole computer with mouse and keyboard"
+        },
+        {
+          "id": "webarena",
+          "text": "WebArena",
+          "explanation": "Copies of websites on which agents do tasks"
+        },
+        {
+          "id": "browsecomp",
+          "text": "BrowseComp",
+          "explanation": "OpenAI's test of finding hard-to-find web facts"
+        },
+        {
+          "id": "vending-bench",
+          "text": "Vending-Bench",
+          "explanation": "Simulated shop a model runs for a long time"
+        },
+        {
+          "id": "melting-pot",
+          "text": "Melting Pot",
+          "explanation": "Google DeepMind test world for social behavior of learning agents"
+        },
+        {
+          "id": "hanabi-and-overcooked",
+          "text": "Hanabi and Overcooked",
+          "explanation": "Games used to study cooperation"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

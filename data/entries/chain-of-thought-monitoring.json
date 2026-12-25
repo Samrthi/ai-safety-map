@@ -1,0 +1,204 @@
+{
+  "name": "Chain-of-thought monitoring",
+  "also_known_as": [
+    "CoT monitoring"
+  ],
+  "falls_under": [
+    "monitoring"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "externalized-reasoning-oversight-ero",
+          "text": "Externalized reasoning oversight (ERO)",
+          "explanation": "Overseeing a model by reading reasoning that it has to write out"
+        },
+        {
+          "id": "reasoning-structure-analysis-thought-anchors",
+          "text": "Reasoning structure analysis (Thought anchors)",
+          "explanation": "Finding the few sentences in a chain of thought that decide the result",
+          "resources": [
+            "thought-anchors"
+          ]
+        },
+        {
+          "id": "monitorability",
+          "text": "Monitorability",
+          "explanation": "How well watching would show that a model misbehaves"
+        },
+        {
+          "id": "monitorability-tax",
+          "text": "Monitorability tax",
+          "explanation": "Giving up some performance so that a model's reasoning stays readable"
+        },
+        {
+          "id": "cot-controllability",
+          "text": "CoT controllability",
+          "explanation": "How well a model can shape its own written reasoning on purpose, for example to hide something"
+        },
+        {
+          "id": "obfuscated-reward-hacking",
+          "text": "Obfuscated reward hacking",
+          "explanation": "OpenAI's March 2025 result that punishing bad thoughts in the chain of thought makes a model hide them"
+        },
+        {
+          "id": "linguistic-drift",
+          "text": "Linguistic drift",
+          "explanation": "Reasoning that turns into odd private language through reinforcement learning"
+        },
+        {
+          "id": "filler-tokens",
+          "text": "Filler tokens",
+          "explanation": "Meaningless words a model can use for hidden extra thinking"
+        },
+        {
+          "id": "steganography-encoded-reasoning",
+          "text": "Steganography (Encoded reasoning)",
+          "explanation": "Hiding information in normal-looking text, so that an overseer does not see it"
+        },
+        {
+          "id": "opaque-serial-depth",
+          "text": "Opaque serial depth",
+          "explanation": "The longest chain of computation a model can do without readable steps in between"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "avoiding-neuralese",
+          "text": "Avoiding neuralese",
+          "explanation": "Keeping models from reasoning in internal vectors that people can no longer read"
+        },
+        {
+          "id": "paraphrasing-against-steganography",
+          "text": "Paraphrasing against steganography",
+          "explanation": "Rewording a model's reasoning to break hidden codes"
+        },
+        {
+          "id": "training-on-the-chain-of-thought",
+          "text": "Training on the chain of thought",
+          "explanation": "Several companies scored a model's chain of thought by mistake during training, which can weaken a warning sign"
+        },
+        {
+          "id": "when-models-need-visible-reasoning-cot-necessity",
+          "text": "When models need visible reasoning (CoT necessity)",
+          "explanation": "Reading thoughts is reliable only while the model needs them for the task"
+        },
+        {
+          "id": "hidden-or-summarized-reasoning",
+          "text": "Hidden or summarized reasoning",
+          "explanation": "Companies show users only a summary of the model's thinking or nothing"
+        },
+        {
+          "id": "reasoning-models-don-t-always-say-what-they-think-anthropic",
+          "text": "Reasoning Models Don't Always Say What They Think (Anthropic, 2025)",
+          "explanation": "Anthropic's 2025 finding that models often hide the hints they used",
+          "resources": [
+            "reasoning-models-dont-always-say-what-they-think"
+          ]
+        },
+        {
+          "id": "loss-of-monitorability-in-gpt-6-astra-2026",
+          "text": "Loss of monitorability in GPT-6 Astra (2026)",
+          "explanation": "OpenAI said in 2026 that this model's reasoning is much harder to follow"
+        },
+        {
+          "id": "monitorability-indicators-companies-should-report-iaps",
+          "text": "Monitorability indicators companies should report (IAPS)",
+          "explanation": "IAPS, 2026: developers should report how well a model's written thoughts can be checked",
+          "resources": [
+            "transparency-disclosures-for-chain-of-thought-monitorability"
+          ]
+        },
+        {
+          "id": "race-into-unmonitorability",
+          "text": "Race into unmonitorability",
+          "explanation": "Companies give up readable reasoning one after another in order to keep up"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-hidden-reasoning-should-be-banned",
+          "text": "Whether hidden reasoning should be banned",
+          "explanation": "Yes: it destroys the best window into a model's plans; no: better measure readability than ban one design"
+        },
+        {
+          "id": "whether-the-chain-of-thought-shows-what-a-model-thinks",
+          "text": "Whether the chain of thought shows what a model thinks",
+          "explanation": "It often helps, but models leave out things that steered their answer"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "thinkish",
+          "text": "Thinkish",
+          "explanation": "The odd shorthand some models think in"
+        },
+        {
+          "id": "paraphrasing-defense",
+          "text": "Paraphrasing defense",
+          "explanation": "Reword a model's reasoning to break hidden codes"
+        },
+        {
+          "id": "shoggoth-face-and-paraphraser",
+          "text": "Shoggoth, face and paraphraser",
+          "explanation": "Daniel Kokotajlo: split honest hidden reasoning from polite answer",
+          "resources": [
+            "why-dont-we-just-shoggoth-face-paraphraser"
+          ]
+        },
+        {
+          "id": "reasoning-theater",
+          "text": "Reasoning theater",
+          "explanation": "Written reasoning continues though the model has already decided"
+        },
+        {
+          "id": "coconut",
+          "text": "Coconut",
+          "explanation": "Chain of continuous thought: thinking in numbers, not words"
+        },
+        {
+          "id": "observer-effect-on-reasoning",
+          "text": "Observer effect on reasoning",
+          "explanation": "Models write less of their thinking when read"
+        },
+        {
+          "id": "obfuscation-atlas",
+          "text": "Obfuscation Atlas",
+          "explanation": "How models get around lie detectors used in training"
+        },
+        {
+          "id": "implicit-post-hoc-rationalization",
+          "text": "Implicit post-hoc rationalization",
+          "explanation": "A reason found after the answer, contradicted when flipped"
+        },
+        {
+          "id": "pathological-chain-of-thought",
+          "text": "Pathological chain-of-thought",
+          "explanation": "Written reasoning that does no real work"
+        },
+        {
+          "id": "full-bandwidth-transformer",
+          "text": "Full-bandwidth transformer",
+          "explanation": "Thinks in hidden states instead of readable words"
+        },
+        {
+          "id": "gaberil",
+          "text": "Gaberil",
+          "explanation": "Made-up language a model wrote its thoughts in after learning graders read them"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

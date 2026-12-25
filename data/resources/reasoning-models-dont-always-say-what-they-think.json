@@ -1,0 +1,15 @@
+{
+  "title": "Reasoning Models Don't Always Say What They Think",
+  "link": "https://arxiv.org/abs/2505.05410",
+  "by": [],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2025-05-08",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "chain-of-thought-monitoring"
+  ]
+}

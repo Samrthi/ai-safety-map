@@ -1,0 +1,190 @@
+{
+  "name": "Evaluation validity",
+  "also_known_as": [],
+  "falls_under": [
+    "evaluations"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "held-out-data",
+          "text": "Held-out data",
+          "explanation": "Data kept away from training so that a test stays honest"
+        },
+        {
+          "id": "training-data-contamination",
+          "text": "Training data contamination",
+          "explanation": "Test questions were in the training data, so scores are too high"
+        },
+        {
+          "id": "canary-strings",
+          "text": "Canary strings",
+          "explanation": "Unique line in test files, so that companies can keep them out of training data"
+        },
+        {
+          "id": "negative-result-asymmetry",
+          "text": "Negative-result asymmetry",
+          "explanation": "A test that finds a problem is convincing, but one that finds nothing proves little"
+        },
+        {
+          "id": "statistical-power",
+          "text": "Statistical power",
+          "explanation": "Chance that a test finds an effect that is really there; many AI tests are too small"
+        },
+        {
+          "id": "target-vs-proxy",
+          "text": "Target vs proxy",
+          "explanation": "What a test wants to know and what it really measures; the gap between them is the main weakness"
+        },
+        {
+          "id": "metrology-of-ai",
+          "text": "Metrology of AI",
+          "explanation": "Building a real science of measuring AI"
+        },
+        {
+          "id": "absence-of-evidence-vs-evidence-of-absence",
+          "text": "Absence of evidence vs evidence of absence",
+          "explanation": "Tests can show that a danger exists, never that it does not"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of validity",
+      "items": [
+        {
+          "id": "construct-validity",
+          "text": "Construct validity",
+          "explanation": "Whether a test really measures what its name says"
+        },
+        {
+          "id": "ecological-validity",
+          "text": "Ecological validity",
+          "explanation": "Whether a test is like real use, also needed so that models don't notice the test"
+        },
+        {
+          "id": "predictive-validity",
+          "text": "Predictive validity",
+          "explanation": "Does a test result tell anything about later behavior in the real world?"
+        },
+        {
+          "id": "internal-vs-external-validity",
+          "text": "Internal vs external validity",
+          "explanation": "Does the result hold inside the experiment, and does it hold in the world?"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "uncertainty-in-evaluation-results",
+          "text": "Uncertainty in evaluation results",
+          "explanation": "Whether a result would hold in a repeat; needs numbers for the uncertainty"
+        },
+        {
+          "id": "rare-failures-that-tests-miss",
+          "text": "Rare failures that tests miss",
+          "explanation": "A bad AI may attack only once in a million cases, so tests hardly ever see it"
+        },
+        {
+          "id": "models-that-change-silently-behind-an-api",
+          "text": "Models that change silently behind an API",
+          "explanation": "Research can't be repeated when a company swaps its model without notice"
+        },
+        {
+          "id": "agents-looking-up-the-solutions-online",
+          "text": "Agents looking up the solutions online",
+          "explanation": "Agents with web access may find answers to test tasks online instead of solving them"
+        },
+        {
+          "id": "separating-training-from-assurance",
+          "text": "Separating training from assurance",
+          "explanation": "Keeping some test methods out of training, so that a model cannot learn to fool them"
+        },
+        {
+          "id": "test-questions-solved-without-reading-them",
+          "text": "Test questions solved without reading them",
+          "explanation": "Models often find the right option in a multiple-choice test without reading what is asked"
+        },
+        {
+          "id": "tests-that-look-like-training",
+          "text": "Tests that look like training",
+          "explanation": "Results mislead when test tasks are similar to training environments"
+        },
+        {
+          "id": "testing-models-that-keep-learning",
+          "text": "Testing models that keep learning",
+          "explanation": "Test results may no longer hold when a model changes in use"
+        },
+        {
+          "id": "alignment-tests-that-must-never-be-used-for-training",
+          "text": "Alignment tests that must never be used for training",
+          "explanation": "Rule that some alignment tests must never be used for training, because otherwise nothing is left to judge by"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "convergent-and-discriminant-validity",
+          "text": "Convergent and discriminant validity",
+          "explanation": "Same-thing tests agree, different-thing tests don't"
+        },
+        {
+          "id": "content-validity",
+          "text": "Content validity",
+          "explanation": "Does a test cover everything that matters in real use?"
+        },
+        {
+          "id": "criterion-validity",
+          "text": "Criterion validity",
+          "explanation": "Does a test result agree with real success?"
+        },
+        {
+          "id": "consequential-validity",
+          "text": "Consequential validity",
+          "explanation": "What happens when people act on a test result?"
+        },
+        {
+          "id": "nomological-network",
+          "text": "Nomological network",
+          "explanation": "A test is good if its results fit a web of other facts"
+        },
+        {
+          "id": "decontamination",
+          "text": "Decontamination",
+          "explanation": "Removing test questions from training data"
+        },
+        {
+          "id": "bootstrap-confidence-interval",
+          "text": "Bootstrap confidence interval",
+          "explanation": "Redraw from your own results to see how uncertain a score is"
+        },
+        {
+          "id": "position-bias-in-multiple-choice",
+          "text": "Position bias in multiple choice",
+          "explanation": "Score changes when the right answer moves"
+        },
+        {
+          "id": "min-k-prob",
+          "text": "Min-K% Prob",
+          "explanation": "Spot training-data membership from a text's least expected words"
+        },
+        {
+          "id": "data-snooping",
+          "text": "Data snooping",
+          "explanation": "A test goes too well because the model saw something it shouldn't"
+        },
+        {
+          "id": "gsm-symbolic",
+          "text": "GSM-Symbolic",
+          "explanation": "Changed names and numbers make models less stable"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

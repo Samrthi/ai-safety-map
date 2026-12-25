@@ -1,0 +1,85 @@
+{
+  "name": "Insider threat",
+  "also_known_as": [
+    "Insider risk"
+  ],
+  "falls_under": [
+    "ai-security"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "industrial-espionage",
+          "text": "Industrial espionage",
+          "explanation": "Spying on companies, the main known way for AI secrets to leak"
+        },
+        {
+          "id": "ai-agents-as-insiders",
+          "text": "AI agents as insiders",
+          "explanation": "AI workers have access like staff, but no contracts, fear or conscience one can count on"
+        },
+        {
+          "id": "counterintelligence",
+          "text": "Counterintelligence",
+          "explanation": "Protection against foreign spies, which some want for AI labs"
+        },
+        {
+          "id": "separation-of-duties",
+          "text": "Separation of duties",
+          "explanation": "No single person can do a dangerous thing alone"
+        },
+        {
+          "id": "two-person-rule",
+          "text": "Two-person rule",
+          "explanation": "No single person may touch the weights alone"
+        },
+        {
+          "id": "compartmentalization",
+          "text": "Compartmentalization",
+          "explanation": "Everybody only gets the information their work needs"
+        },
+        {
+          "id": "personnel-security-vetting",
+          "text": "Personnel security (vetting)",
+          "explanation": "Checking and limiting people with access, as in defense work"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "reducing-insider-risk-at-frontier-ai-labs-rand-2026",
+          "text": "Reducing Insider Risk at Frontier AI Labs (RAND, 2026)",
+          "explanation": "RAND, December 2026: which insiders threaten AI companies and how to stop them without poisoning trust",
+          "resources": [
+            "reducing-insider-risk-at-frontier-ai-labs"
+          ]
+        },
+        {
+          "id": "north-korean-remote-workers",
+          "text": "North Korean remote workers",
+          "explanation": "Fake applicants with AI help get jobs in Western companies and send the pay to the state"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "simple-sabotage-field-manual",
+          "text": "Simple Sabotage Field Manual",
+          "explanation": "CIA guide, lessons from human saboteurs"
+        },
+        {
+          "id": "atomic-spies",
+          "text": "Atomic spies",
+          "explanation": "Klaus Fuchs and others gave away the secrets of the bomb"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

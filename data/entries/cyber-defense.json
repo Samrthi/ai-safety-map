@@ -1,0 +1,185 @@
+{
+  "name": "Cyber defense",
+  "also_known_as": [
+    "Cybersecurity"
+  ],
+  "falls_under": [
+    "society"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "fuzzing",
+          "text": "Fuzzing",
+          "explanation": "Feeding a program with masses of random input until it breaks, now often done with AI"
+        },
+        {
+          "id": "rewriting-old-code-in-memory-safe-languages-the-great-refact",
+          "text": "Rewriting old code in memory-safe languages (The Great Refactor)",
+          "explanation": "Plan to let AI rewrite old, important open software in a safer language",
+          "resources": [
+            "the-great-refactor"
+          ]
+        },
+        {
+          "id": "post-quantum-cryptography",
+          "text": "Post-quantum cryptography",
+          "explanation": "Codes that should also resist quantum computers; the change became urgent through AI"
+        },
+        {
+          "id": "operational-technology-ot",
+          "text": "Operational technology (OT)",
+          "explanation": "Computers that run machines, power plants and water works; harder to repair and protect than office computers"
+        },
+        {
+          "id": "computer-emergency-response-teams-cert-csirt",
+          "text": "Computer emergency response teams (CERT, CSIRT)",
+          "explanation": "Teams that help when computers are attacked, in countries and in companies"
+        },
+        {
+          "id": "information-sharing-and-analysis-centers-isacs",
+          "text": "Information Sharing and Analysis Centers (ISACs)",
+          "explanation": "Clubs of an industry, such as banks (FS-ISAC), that warn each other of attacks"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "secure-software-generation-and-review",
+          "text": "Secure software generation and review",
+          "explanation": "Having AI write code with fewer security flaws, and checking code before it runs"
+        },
+        {
+          "id": "security-monitoring",
+          "text": "Security monitoring",
+          "explanation": "Watching networks and systems for signs of attack"
+        },
+        {
+          "id": "cyber-incident-response",
+          "text": "Cyber incident response",
+          "explanation": "Steps a team takes after a cyberattack: contain, remove, recover and learn"
+        },
+        {
+          "id": "cyber-resilience",
+          "text": "Cyber resilience",
+          "explanation": "Ability to keep working during and after cyberattacks"
+        },
+        {
+          "id": "ai-for-cyberdefense",
+          "text": "AI for cyberdefense",
+          "explanation": "Using AI to find and fix security holes and to spot attacks"
+        },
+        {
+          "id": "sharing-information-about-threats",
+          "text": "Sharing information about threats",
+          "explanation": "Place where companies share warnings about threats"
+        },
+        {
+          "id": "cybersecurity-information-sharing-act-us-2015",
+          "text": "Cybersecurity Information Sharing Act (US, 2015)",
+          "explanation": "American law of 2015 that lets companies share signs of attacks without fear of lawsuits"
+        },
+        {
+          "id": "security-of-code-that-nobody-has-read",
+          "text": "Security of code that nobody has read",
+          "explanation": "AI writes more code than people can check"
+        },
+        {
+          "id": "how-defenders-learn-of-holes-before-attackers",
+          "text": "How defenders learn of holes before attackers",
+          "explanation": "How can defenders learn of holes before attackers do, now that AI finds them in masses?"
+        },
+        {
+          "id": "cyber-letters-of-marque",
+          "text": "Cyber letters of marque",
+          "explanation": "Presidential memo of August 2026 that lets private companies spy on and attack foreign criminal hackers"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "darpa-ai-cyber-challenge-aixcc",
+          "text": "DARPA AI Cyber Challenge (AIxCC)",
+          "explanation": "US contest from 2023 to 2025 for AI that finds and repairs software flaws"
+        },
+        {
+          "id": "project-glasswing",
+          "text": "Project Glasswing",
+          "explanation": "Anthropic's 2026 program that gave Claude Mythos to companies that look after important software, so that they could fix holes first"
+        },
+        {
+          "id": "codemender-aardvark-and-xbow",
+          "text": "CodeMender, Aardvark and XBOW",
+          "explanation": "AI agents of Google DeepMind, OpenAI and a start-up that find or repair security holes"
+        },
+        {
+          "id": "271-holes-in-firefox-found-by-claude-mythos-2026",
+          "text": "271 holes in Firefox found by Claude Mythos (2026)",
+          "explanation": "In April 2026 Mozilla mended 271 weak spots that Claude Mythos Preview had found in its browser"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "quantum-computing",
+          "text": "Quantum computing",
+          "explanation": "Computers using quantum physics, a danger for today's codes"
+        },
+        {
+          "id": "big-sleep",
+          "text": "Big Sleep",
+          "explanation": "Google's agent that finds security holes"
+        },
+        {
+          "id": "cve",
+          "text": "CVE",
+          "explanation": "Public number for each known software weakness"
+        },
+        {
+          "id": "indicators-of-compromise",
+          "text": "Indicators of compromise",
+          "explanation": "Traces that reveal a known attack"
+        },
+        {
+          "id": "cvss",
+          "text": "CVSS",
+          "explanation": "Scale from 0 to 10 for security holes"
+        },
+        {
+          "id": "follow-the-money",
+          "text": "Follow the money",
+          "explanation": "Stopping fraud through the few payment companies"
+        },
+        {
+          "id": "automated-program-repair",
+          "text": "Automated program repair",
+          "explanation": "Software that mends errors without a person"
+        },
+        {
+          "id": "darpa-cyber-grand-challenge-2016",
+          "text": "DARPA Cyber Grand Challenge (2016)",
+          "explanation": "Programs repaired holes without people"
+        },
+        {
+          "id": "pwn2own",
+          "text": "Pwn2Own",
+          "explanation": "Hackers win money for breaking into well-known products"
+        },
+        {
+          "id": "traffic-light-protocol-tlp",
+          "text": "Traffic Light Protocol (TLP)",
+          "explanation": "Colors that say with whom a warning may be shared"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

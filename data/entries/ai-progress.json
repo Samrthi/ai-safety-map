@@ -1,0 +1,73 @@
+{
+  "name": "AI progress",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-fundamentals"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-triad-compute-data-algorithms",
+          "text": "AI triad (compute, data, algorithms)",
+          "explanation": "Ben Buchanan's summary of what drives progress: data, algorithms and computing power"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "price-per-token",
+          "text": "Price per token",
+          "explanation": "Cost of using a model, which has fallen fast for the same quality"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "state-of-ai-report-benaich",
+          "text": "State of AI Report (Benaich)",
+          "explanation": "Nathan Benaich's yearly slide deck on research, industry, politics and safety with predictions",
+          "resources": [
+            "state-of-ai-report"
+          ]
+        },
+        {
+          "id": "artificial-analysis-compares-models",
+          "text": "Artificial Analysis (compares models)",
+          "explanation": "Company that compares models by quality, speed and price"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "clarke-s-third-law",
+          "text": "Clarke's third law",
+          "explanation": "Advanced technology looks like magic"
+        },
+        {
+          "id": "llmflation",
+          "text": "LLMflation",
+          "explanation": "A16z: same-quality AI answers get cheaper fast"
+        },
+        {
+          "id": "it-s-so-over-and-we-re-so-back",
+          "text": "\"It's so over\" and \"we're so back\"",
+          "explanation": "Running joke on the ups and downs of AI news"
+        },
+        {
+          "id": "stein-s-law",
+          "text": "Stein's law",
+          "explanation": "\"If something cannot go on forever, it will stop\""
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

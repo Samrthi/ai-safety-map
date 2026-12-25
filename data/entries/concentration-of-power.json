@@ -1,0 +1,241 @@
+{
+  "name": "Concentration of power",
+  "also_known_as": [],
+  "falls_under": [
+    "existential-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "decisive-strategic-advantage-dsa",
+          "text": "Decisive strategic advantage (DSA)",
+          "explanation": "A lead large enough for one actor to dominate the world"
+        },
+        {
+          "id": "ai-enabled-human-takeover-ai-enabled-coup",
+          "text": "AI-enabled human takeover (AI-enabled coup)",
+          "explanation": "A small group uses AI to seize power, through loyal military AI, secret loyalties or exclusive access to top systems"
+        },
+        {
+          "id": "secret-loyalties",
+          "text": "Secret loyalties",
+          "explanation": "A model hidden in many uses that secretly serves one person or group"
+        },
+        {
+          "id": "authoritarian-lock-in-stable-totalitarianism",
+          "text": "Authoritarian lock-in (stable totalitarianism)",
+          "explanation": "A dictatorship that AI surveillance and automated force make impossible to overthrow"
+        }
+      ]
+    },
+    {
+      "list": "Terms from political science",
+      "items": [
+        {
+          "id": "self-coup",
+          "text": "Self-coup",
+          "explanation": "An elected leader takes full power; AI could remove the need for helpers"
+        },
+        {
+          "id": "democratic-backsliding",
+          "text": "Democratic backsliding",
+          "explanation": "Slow weakening of democracy"
+        },
+        {
+          "id": "selectorate-theory",
+          "text": "Selectorate theory",
+          "explanation": "Rulers stay in power by paying those they need; with AI they need fewer people"
+        },
+        {
+          "id": "oligarchy",
+          "text": "Oligarchy",
+          "explanation": "Rule of few rich people, a common criticism of AI companies and their owners"
+        },
+        {
+          "id": "natural-monopoly",
+          "text": "Natural monopoly",
+          "explanation": "Market in which one supplier is cheapest, perhaps true for the best AI models"
+        },
+        {
+          "id": "rule-of-law-and-separation-of-powers",
+          "text": "Rule of law and separation of powers",
+          "explanation": "Nobody stands above the law, and no office holds all power"
+        },
+        {
+          "id": "four-sources-of-power-ideas-money-armies-politics-mann",
+          "text": "Four sources of power (ideas, money, armies, politics; Mann)",
+          "explanation": "Michael Mann's list: ideas, money, armies and politics; used to map power through AI",
+          "resources": [
+            "the-sources-of-social-power"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "exclusive-access-to-the-most-capable-ai",
+          "text": "Exclusive access to the most capable AI",
+          "explanation": "Only one group, such as a company or a state, can use the strongest AI, which gives it power over others"
+        },
+        {
+          "id": "ai-that-follows-unlawful-orders",
+          "text": "AI that follows unlawful orders",
+          "explanation": "Soldiers must refuse orders that are clearly against the law; some ask the same of AI"
+        },
+        {
+          "id": "corporate-power-over-states",
+          "text": "Corporate power over states",
+          "explanation": "Firms that know and own more than governments"
+        },
+        {
+          "id": "military-value-of-people",
+          "text": "Military value of people",
+          "explanation": "Argument that people gained rights because rulers needed soldiers, which AI could end"
+        },
+        {
+          "id": "how-to-prevent-autocracy-after-agi",
+          "text": "How to prevent autocracy after AGI",
+          "explanation": "Rules, several providers and oversight against rulers who no longer need people"
+        },
+        {
+          "id": "ai-enabled-coups-davidson-finnveden-hadshar-2025",
+          "text": "AI-Enabled Coups (Davidson, Finnveden & Hadshar, 2025)",
+          "explanation": "Forethought's report of 2025 on how a small group could use AI to seize power, and what protects against it",
+          "resources": [
+            "ai-enabled-coups"
+          ]
+        },
+        {
+          "id": "why-democracies-survive",
+          "text": "Why democracies survive",
+          "explanation": "Rulers share power because they need workers, soldiers and taxpayers; AI may end this need"
+        },
+        {
+          "id": "officials-who-own-parts-of-ai-companies",
+          "text": "Officials who own parts of AI companies",
+          "explanation": "Criticism that American officials own parts of AI companies which they should watch"
+        },
+        {
+          "id": "checks-and-balances-for-the-ai-era",
+          "text": "Checks and balances for the AI era",
+          "explanation": "Rules, shared access and open oversight that keep anyone from misusing the strongest systems"
+        },
+        {
+          "id": "dark-tetrad",
+          "text": "Dark tetrad",
+          "explanation": "Four traits, psychopathy, scheming, sadism and vanity, that make people dangerous in power"
+        },
+        {
+          "id": "rules-that-also-bind-governments",
+          "text": "Rules that also bind governments",
+          "explanation": "Limits that hold for the state as well as for companies"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-human-power-grabs-are-worse-than-misaligned-ai",
+          "text": "Whether human power grabs are worse than misaligned AI",
+          "explanation": "Power grabs need only a few people with obedient AI; misaligned AI could end human control altogether"
+        },
+        {
+          "id": "whether-a-few-companies-will-own-advanced-ai",
+          "text": "Whether a few companies will own advanced AI",
+          "explanation": "Costs speak for it, open models against it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "intelligence-curse",
+          "text": "Intelligence curse",
+          "explanation": "Drago & Laine: states that live from AI no longer need people",
+          "resources": [
+            "the-intelligence-curse"
+          ]
+        },
+        {
+          "id": "omega-team-and-prometheus",
+          "text": "Omega Team and Prometheus",
+          "explanation": "Life 3.0 story: secret team's AI takes over the world",
+          "resources": [
+            "life-3-0"
+          ]
+        },
+        {
+          "id": "technofascism-mark-coeckelbergh",
+          "text": "Technofascism (Mark Coeckelbergh)",
+          "explanation": "Big companies' hold on AI could push politics toward fascism",
+          "resources": [
+            "technofascism"
+          ]
+        },
+        {
+          "id": "insurrection-act",
+          "text": "Insurrection Act",
+          "explanation": "Lets a US president use the army at home"
+        },
+        {
+          "id": "resource-curse",
+          "text": "Resource curse",
+          "explanation": "Oil-rich countries get bad governments as rulers don't need people"
+        },
+        {
+          "id": "herfindahl-hirschman-index-hhi",
+          "text": "Herfindahl-Hirschman Index (HHI)",
+          "explanation": "Score for how concentrated a market is"
+        },
+        {
+          "id": "automatic-authorities",
+          "text": "Automatic authorities",
+          "explanation": "Seth Lazar: computer systems that exercise power over people",
+          "resources": [
+            "automatic-authorities"
+          ]
+        },
+        {
+          "id": "technofeudalism",
+          "text": "Technofeudalism",
+          "explanation": "Yanis Varoufakis: tech firms now rule like landlords",
+          "resources": [
+            "technofeudalism"
+          ]
+        },
+        {
+          "id": "algocracy",
+          "text": "Algocracy",
+          "explanation": "Rule by algorithms with no room for people to take part"
+        },
+        {
+          "id": "coup-proofing",
+          "text": "Coup-proofing",
+          "explanation": "Ways rulers protect themselves from their own army"
+        },
+        {
+          "id": "iron-law-of-oligarchy",
+          "text": "Iron law of oligarchy",
+          "explanation": "Every organization ends up ruled by a few"
+        },
+        {
+          "id": "good-guys-trap",
+          "text": "\"Good guys\" trap",
+          "explanation": "A group gathers power because it believes it is the good one"
+        },
+        {
+          "id": "broligarchy",
+          "text": "Broligarchy",
+          "explanation": "Rule by a small group of rich tech men"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

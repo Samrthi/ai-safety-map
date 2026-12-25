@@ -1,0 +1,145 @@
+{
+  "name": "Economic disruption",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "market-failures",
+          "text": "Market failures",
+          "explanation": "Cases where markets give bad results by themselves, such as ignored harm to others"
+        },
+        {
+          "id": "principal-agent-problem",
+          "text": "Principal-agent problem",
+          "explanation": "Economics term for the trouble when somebody acts on your behalf with other goals and more information; a common lens on alignment"
+        },
+        {
+          "id": "moral-hazard",
+          "text": "Moral hazard",
+          "explanation": "People take more risk when others pay for the damage"
+        },
+        {
+          "id": "information-asymmetry",
+          "text": "Information asymmetry",
+          "explanation": "One side of a deal knows much more than the other"
+        },
+        {
+          "id": "externalities",
+          "text": "Externalities",
+          "explanation": "Companies do not pay for the damage they might do to the world"
+        },
+        {
+          "id": "allocative-efficiency-of-free-markets",
+          "text": "Allocative efficiency of free markets",
+          "explanation": "Markets bring goods to those who pay the most for them, not always to those who need them most"
+        },
+        {
+          "id": "algorithmic-management",
+          "text": "Algorithmic management",
+          "explanation": "Software gives out work, watches and rates workers"
+        },
+        {
+          "id": "network-effects-and-economies-of-scale",
+          "text": "Network effects and economies of scale",
+          "explanation": "Reasons why big AI companies get even bigger"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "who-buys-goods-if-wages-disappear",
+          "text": "Who buys goods if wages disappear",
+          "explanation": "If machines do the work, incomes must come from somewhere else, such as ownership or the state"
+        },
+        {
+          "id": "tax-income-if-wages-shrink",
+          "text": "Tax income if wages shrink",
+          "explanation": "States live on taxes on wages; what if wages shrink?"
+        },
+        {
+          "id": "anthropic-economic-index",
+          "text": "Anthropic Economic Index",
+          "explanation": "Regular data on what Claude is used for in the economy",
+          "resources": [
+            "the-anthropic-economic-index"
+          ]
+        },
+        {
+          "id": "banks-and-funds-using-the-same-models",
+          "text": "Banks and funds using the same models",
+          "explanation": "If all act on the same signals, they sell at the same time, and a small shock becomes a crash"
+        },
+        {
+          "id": "we-must-act-now",
+          "text": "We Must Act Now",
+          "explanation": "Open letter of July 2026 by economists and AI researchers",
+          "resources": [
+            "we-must-act-now"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "coasean-singularity",
+          "text": "Coasean singularity",
+          "explanation": "Agents make deals so cheap that firms shrink"
+        },
+        {
+          "id": "enshittification",
+          "text": "Enshittification",
+          "explanation": "Cory Doctorow: platforms get worse once users depend on them",
+          "resources": [
+            "tiktoks-enshittification"
+          ]
+        },
+        {
+          "id": "ascended-economy",
+          "text": "Ascended economy",
+          "explanation": "Scott Alexander: machines trade with each other, people irrelevant",
+          "resources": [
+            "ascended-economy"
+          ]
+        },
+        {
+          "id": "ghost-gdp",
+          "text": "Ghost GDP",
+          "explanation": "Output in statistics that reaches nobody's wallet, from the Citrini scenario",
+          "resources": [
+            "the-2028-global-intelligence-crisis"
+          ]
+        },
+        {
+          "id": "dutch-disease",
+          "text": "Dutch disease",
+          "explanation": "Boom in one sector lifts the currency and hurts other industries"
+        },
+        {
+          "id": "agentic-bank-run",
+          "text": "Agentic bank run",
+          "explanation": "Agents chasing the best interest rate could empty banks in hours"
+        },
+        {
+          "id": "socialist-calculation-debate",
+          "text": "Socialist calculation debate",
+          "explanation": "Could a planner with enough computing beat a market?"
+        },
+        {
+          "id": "perfect-price-discrimination",
+          "text": "Perfect price discrimination",
+          "explanation": "Each customer charged the most they would accept"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

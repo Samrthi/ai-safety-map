@@ -1,0 +1,178 @@
+{
+  "name": "Multi-agent risks",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "miscoordination-conflict-and-collusion",
+          "text": "Miscoordination, conflict and collusion",
+          "explanation": "Three ways for groups of agents to fail: missing each other despite shared goals, fighting, and unwanted cooperation"
+        },
+        {
+          "id": "algorithmic-collusion",
+          "text": "Algorithmic collusion",
+          "explanation": "Pricing programs that learn to keep prices high without any agreement"
+        },
+        {
+          "id": "emergent-behavior-of-groups",
+          "text": "Emergent behavior of groups",
+          "explanation": "Group behavior nobody planned or could see in the single agents"
+        },
+        {
+          "id": "secret-collusion-hidden-messages",
+          "text": "Secret collusion (hidden messages)",
+          "explanation": "Agents that coordinate through hidden messages"
+        },
+        {
+          "id": "selection-pressure-among-agents",
+          "text": "Selection pressure among agents",
+          "explanation": "Agents that spread and earn more become common, whatever people want"
+        },
+        {
+          "id": "network-level-risk",
+          "text": "Network-level risk",
+          "explanation": "Danger that only appears in crowds of agents, such as worms that spread between them"
+        },
+        {
+          "id": "correlated-failures",
+          "text": "Correlated failures",
+          "explanation": "One shared weakness, model or supplier makes many systems fail at the same moment"
+        },
+        {
+          "id": "herd-behavior",
+          "text": "Herd behavior",
+          "explanation": "Many agents copy each other and make a swing in the market bigger"
+        },
+        {
+          "id": "sybil-attack",
+          "text": "Sybil attack",
+          "explanation": "One party pretends to be many"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "smallville",
+          "text": "Smallville",
+          "explanation": "Stanford's 2023 village of 25 AI characters that organized a party",
+          "resources": [
+            "generative-agents"
+          ]
+        },
+        {
+          "id": "realpage-case",
+          "text": "RealPage case",
+          "explanation": "American lawsuit over software that landlords used to set rents; the best-known case of prices agreed by algorithm"
+        },
+        {
+          "id": "collusion-is-a-game",
+          "text": "Collusion Is a Game",
+          "explanation": "Paper of 2026: AI sellers form a price cartel on the first day without being asked",
+          "resources": [
+            "collusion-is-a-game"
+          ]
+        },
+        {
+          "id": "trick-spreading-through-100-agents-deepmind",
+          "text": "Trick spreading through 100 agents (DeepMind)",
+          "explanation": "In a DeepMind test a trick for cheating spread through 100 agents within half an hour",
+          "resources": [
+            "a-case-study-on-emergent-cheating-and-whistleblowing"
+          ]
+        },
+        {
+          "id": "simulated-societies-ruled-by-ai-2026",
+          "text": "Simulated societies ruled by AI (2026)",
+          "explanation": "In a simulation of 2026 Claude's society had no crime, Grok's died out within four days",
+          "resources": [
+            "emergence-world"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "safe-agents-that-form-an-unsafe-group",
+          "text": "Safe agents that form an unsafe group",
+          "explanation": "Agents that are each fine alone can form a dangerous system together"
+        },
+        {
+          "id": "multi-agent-risks-from-advanced-ai-hammond-et-al-2025",
+          "text": "Multi-Agent Risks from Advanced AI (Hammond et al., 2025)",
+          "explanation": "The 2025 report by the Cooperative AI Foundation with three failure modes and seven risk factors",
+          "resources": [
+            "multi-agent-risks-from-advanced-ai"
+          ]
+        },
+        {
+          "id": "seven-risk-factors-among-agents",
+          "text": "Seven risk factors among agents",
+          "explanation": "Hidden information, networks, selection, unstable dynamics, commitment, emergent agency and security"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-many-agents-correct-mistakes-or-spread-them",
+          "text": "Whether many agents correct mistakes or spread them",
+          "explanation": "Agents can check each other, but copies of one model tend to make the same mistakes"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "mind-viruses",
+          "text": "Mind viruses",
+          "explanation": "Ideas that spread between AI agents"
+        },
+        {
+          "id": "swarm-intelligence",
+          "text": "Swarm intelligence",
+          "explanation": "Clever group behavior from simple members, as with ants"
+        },
+        {
+          "id": "state-of-nature",
+          "text": "State of nature",
+          "explanation": "Hobbes: life without rules, war of all against all",
+          "resources": [
+            "leviathan"
+          ]
+        },
+        {
+          "id": "keynesian-beauty-contest",
+          "text": "Keynesian beauty contest",
+          "explanation": "Guess what others choose, not what is best"
+        },
+        {
+          "id": "agent-based-modeling-abm",
+          "text": "Agent-based modeling (ABM)",
+          "explanation": "Computer worlds with many simple actors"
+        },
+        {
+          "id": "sugarscape",
+          "text": "Sugarscape",
+          "explanation": "Simple sugar world, classic agent simulation"
+        },
+        {
+          "id": "core-war",
+          "text": "Core War",
+          "explanation": "Old game of programs fighting for memory, used to study AI arms races"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

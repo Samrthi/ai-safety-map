@@ -1,0 +1,73 @@
+{
+  "name": "Model organisms",
+  "also_known_as": [
+    "Model organisms of misalignment"
+  ],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "sleeper-agents-hubinger-et-al-2024",
+          "text": "Sleeper agents (Hubinger et al., 2024)",
+          "explanation": "Anthropic's January 2024 paper: models with a hidden trigger kept it through normal safety training",
+          "resources": [
+            "sleeper-agents"
+          ]
+        },
+        {
+          "id": "rm-sycophant",
+          "text": "RM-sycophant",
+          "explanation": "Model that Anthropic trained to have a hidden goal, which teams then had to find (2025)",
+          "resources": [
+            "auditing-language-models-for-hidden-objectives"
+          ]
+        },
+        {
+          "id": "poser",
+          "text": "Poser",
+          "explanation": "Models that behave alike but have hidden differences one should find from the inside"
+        },
+        {
+          "id": "emergent-misalignment-models",
+          "text": "Emergent misalignment models",
+          "explanation": "Small clean examples of the effect for study"
+        },
+        {
+          "id": "auditbench",
+          "text": "AuditBench",
+          "explanation": "Set of 56 models with planted hidden behaviors for comparing auditing tools"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "realistic-vs-controlled-model-organisms",
+          "text": "Realistic vs. controlled model organisms",
+          "explanation": "Small, clean cases are easy to study; realistic ones tell more about real risks"
+        },
+        {
+          "id": "auditing-games",
+          "text": "Auditing games",
+          "explanation": "Teams must find a hidden goal that others have trained into a model"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-models-trained-to-be-bad-are-realistic",
+          "text": "Whether models trained to be bad are realistic",
+          "explanation": "Realistic enough: only a known case shows whether methods work; often not: they behave unlike a model that went wrong by itself"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

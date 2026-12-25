@@ -1,0 +1,211 @@
+{
+  "name": "Research culture",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "pre-paradigmatic-field",
+          "text": "Pre-paradigmatic field",
+          "explanation": "Description of a science without agreed basics, often used for alignment"
+        },
+        {
+          "id": "legible-vs-illegible-problems",
+          "text": "Legible vs. illegible problems",
+          "explanation": "Research and funding favor problems which are easy to describe and publish"
+        },
+        {
+          "id": "research-taste",
+          "text": "Research taste",
+          "explanation": "Feeling for which problems are worth working on"
+        },
+        {
+          "id": "streetlight-effect",
+          "text": "Streetlight effect",
+          "explanation": "Research looks where measuring is easy, not where the answer is"
+        },
+        {
+          "id": "capability-externalities",
+          "text": "Capability externalities",
+          "explanation": "The side effect of a safety method that also makes AI more powerful, which some see as a reason not to do or publish it"
+        },
+        {
+          "id": "replication-crisis",
+          "text": "Replication crisis",
+          "explanation": "Many published results fail when somebody repeats the study"
+        },
+        {
+          "id": "baseline",
+          "text": "Baseline",
+          "explanation": "The simple method or human score a result is compared with"
+        },
+        {
+          "id": "ablation-studies",
+          "text": "Ablation studies",
+          "explanation": "Removing one part to see how much it matters"
+        },
+        {
+          "id": "jingle-jangle-fallacy",
+          "text": "Jingle-jangle fallacy",
+          "explanation": "Same word for different things or different words for the same thing, a common trouble with risk terms"
+        },
+        {
+          "id": "disentanglement-research",
+          "text": "Disentanglement research",
+          "explanation": "Research that first sorts out ideas and questions in a young field, a word of Carrick Flynn"
+        },
+        {
+          "id": "paradigm-shift-kuhn",
+          "text": "Paradigm shift (Kuhn)",
+          "explanation": "A field changes its whole way of asking; AI safety is often called \"pre-paradigmatic\"",
+          "resources": [
+            "the-structure-of-scientific-revolutions"
+          ]
+        },
+        {
+          "id": "falsifiability-popper",
+          "text": "Falsifiability (Popper)",
+          "explanation": "A claim is only scientific if it could be shown to be false",
+          "resources": [
+            "the-logic-of-scientific-discovery"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Publishing research",
+      "items": [
+        {
+          "id": "preprints-arxiv",
+          "text": "Preprints (arXiv)",
+          "explanation": "Paper made public before other experts have checked it; most AI safety papers appear this way"
+        },
+        {
+          "id": "peer-review",
+          "text": "Peer review",
+          "explanation": "Check of a paper by other experts before it is published"
+        },
+        {
+          "id": "openreview",
+          "text": "OpenReview",
+          "explanation": "Website on which the papers of the big conferences and their reviews can be read"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "capabilities-research-vs-safety-research",
+          "text": "Capabilities research vs. safety research",
+          "explanation": "The split between work that makes AI more able and work that makes it do what is wanted; many results count as both"
+        },
+        {
+          "id": "what-makes-research-good-research-quality",
+          "text": "What makes research good (research quality)",
+          "explanation": "Whether research is correct, relevant, clear and reproducible"
+        },
+        {
+          "id": "research-project-selection-and-scoping",
+          "text": "Research project selection and scoping",
+          "explanation": "Choosing a question that matters, can be answered and fits the time one has"
+        },
+        {
+          "id": "research-communication",
+          "text": "Research communication",
+          "explanation": "Writing and showing results so that others understand and can use them"
+        },
+        {
+          "id": "reproducibility",
+          "text": "Reproducibility",
+          "explanation": "Whether others get the same result, hard in AI because of cost, secrecy and randomness"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-safety-research-can-be-told-apart-from-capabilities",
+          "text": "Whether safety research can be told apart from capabilities research",
+          "explanation": "Yes: safety work should improve safety more than ability; not cleanly: models that follow instructions are both safer and more useful"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "rehearsal-problem",
+          "text": "Rehearsal problem",
+          "explanation": "Testing a paper on AI reviewers until it passes"
+        },
+        {
+          "id": "open-science",
+          "text": "Open science",
+          "explanation": "Sharing data, code and drafts with everybody"
+        },
+        {
+          "id": "metascience",
+          "text": "Metascience",
+          "explanation": "Research on how research is funded, checked and published"
+        },
+        {
+          "id": "responsible-research-and-innovation-rri",
+          "text": "Responsible Research and Innovation (RRI)",
+          "explanation": "European idea of thinking about society during research"
+        },
+        {
+          "id": "hippocratic-oath-for-scientists",
+          "text": "Hippocratic Oath for scientists",
+          "explanation": "Promise to think of the harm one's work can do"
+        },
+        {
+          "id": "connectors-iterators-and-amplifiers",
+          "text": "Connectors, iterators and amplifiers",
+          "explanation": "Three kinds of researchers"
+        },
+        {
+          "id": "nerd-sniping",
+          "text": "Nerd-sniping",
+          "explanation": "Catching clever people with interesting but unimportant problems"
+        },
+        {
+          "id": "theory-slop",
+          "text": "Theory slop",
+          "explanation": "Text that looks like deep theory, maybe written by AI"
+        },
+        {
+          "id": "heroic-responsibility",
+          "text": "Heroic responsibility",
+          "explanation": "Own a task fully, never shift the duty"
+        },
+        {
+          "id": "more-dakka",
+          "text": "More dakka",
+          "explanation": "If it helps a little, do much more of it"
+        },
+        {
+          "id": "hofstadter-s-law",
+          "text": "Hofstadter's law",
+          "explanation": "Everything takes longer than you think, even knowing this"
+        },
+        {
+          "id": "parkinson-s-law-and-bikeshedding",
+          "text": "Parkinson's law and bikeshedding",
+          "explanation": "Work fills the time; small things get longest debate"
+        },
+        {
+          "id": "matthew-effect",
+          "text": "Matthew effect",
+          "explanation": "Who has gets more, e.g. fame in science"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

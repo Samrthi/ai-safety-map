@@ -1,0 +1,9 @@
+{
+  "prompt": "Does a fast takeoff lead to one winner?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-takeoff",
+  "belongs_to": [
+    "takeoff-polarity",
+    "ai-takeoff"
+  ]
+}

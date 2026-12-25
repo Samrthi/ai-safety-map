@@ -1,0 +1,287 @@
+{
+  "name": "Corporate governance",
+  "also_known_as": [
+    "Frontier-lab governance"
+  ],
+  "falls_under": [
+    "frontier-labs"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "assurance",
+          "text": "Assurance",
+          "explanation": "Measuring, testing and communicating whether an AI system is trustworthy"
+        },
+        {
+          "id": "three-lines-of-defense-3lod",
+          "text": "Three lines of defense (3LoD)",
+          "explanation": "Model in which operations, risk staff and internal audit each check on the one before"
+        },
+        {
+          "id": "public-benefit-corporation-pbc",
+          "text": "Public benefit corporation (PBC)",
+          "explanation": "US company form that must weigh a public good besides profit"
+        },
+        {
+          "id": "capped-profit-company",
+          "text": "Capped-profit company",
+          "explanation": "OpenAI's structure from 2019 to 2025, in which investors could earn only up to a fixed multiple"
+        },
+        {
+          "id": "long-term-benefit-trust-ltbt",
+          "text": "Long-Term Benefit Trust (LTBT)",
+          "explanation": "Independent body that elects a part of Anthropic's board"
+        },
+        {
+          "id": "fiduciary-duty",
+          "text": "Fiduciary duty",
+          "explanation": "Duty of directors to act for the owners or, in a nonprofit, for the mission"
+        },
+        {
+          "id": "safety-advisory-group-openai",
+          "text": "Safety Advisory Group (OpenAI)",
+          "explanation": "OpenAI's inner group that judges safeguards and advises; the leadership decides and can overrule it"
+        },
+        {
+          "id": "responsible-scaling-officer-anthropic",
+          "text": "Responsible Scaling Officer (Anthropic)",
+          "explanation": "Person at Anthropic who must see that the company keeps its own safety policy"
+        },
+        {
+          "id": "effective-challenge",
+          "text": "Effective challenge",
+          "explanation": "Idea from banks: a separate team with power must question risky decisions"
+        },
+        {
+          "id": "mission-lock",
+          "text": "Mission lock",
+          "explanation": "Legal form that ties a company to its purpose, also against its owners"
+        },
+        {
+          "id": "senior-managers-regime",
+          "text": "Senior Managers Regime",
+          "explanation": "British rule that makes single bank managers liable for their field; proposed for AI companies"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "corporate-incentives",
+          "text": "Corporate incentives",
+          "explanation": "Companies earn from fast releases, which can pull against safety"
+        },
+        {
+          "id": "corporate-indifference-to-known-risks",
+          "text": "Corporate indifference to known risks",
+          "explanation": "Tobacco and oil companies knew of the harm and stayed silent; AI companies could do the same"
+        },
+        {
+          "id": "organizational-structure",
+          "text": "Organizational structure",
+          "explanation": "Group inside or beside a company that reviews risky decisions"
+        },
+        {
+          "id": "legal-structure",
+          "text": "Legal structure",
+          "explanation": "The legal form of a company, such as nonprofit or public benefit corporation, decides what it must do"
+        },
+        {
+          "id": "ownership-structure",
+          "text": "Ownership structure",
+          "explanation": "Who owns an AI company, such as investors, a nonprofit or the state, decides who can steer it"
+        },
+        {
+          "id": "core-views-on-ai-safety-anthropic-2023",
+          "text": "Core Views on AI Safety (Anthropic, 2023)",
+          "explanation": "Anthropic's 2023 text on why it builds what it warns about",
+          "resources": [
+            "anthropics-core-views-on-ai-safety"
+          ]
+        },
+        {
+          "id": "google-s-ai-principles",
+          "text": "Google's AI Principles",
+          "explanation": "Rules of 2018; the promise not to build weapons was dropped in February 2025",
+          "resources": [
+            "ai-principles"
+          ]
+        },
+        {
+          "id": "project-maven-protest-google-2018",
+          "text": "Project Maven protest (Google, 2018)",
+          "explanation": "In 2018 Google staff forced the company out of a military drone contract"
+        },
+        {
+          "id": "weak-law-behind-public-benefit-corporations",
+          "text": "Weak law behind public benefit corporations",
+          "explanation": "Only large owners can sue such a company when it forgets its good aim"
+        },
+        {
+          "id": "ai-safety-index-future-of-life-institute-2025",
+          "text": "AI Safety Index (Future of Life Institute, 2025)",
+          "explanation": "Grades for AI companies given twice a year by FLI's expert panel",
+          "resources": [
+            "ai-safety-index"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "History of OpenAI",
+      "items": [
+        {
+          "id": "control-by-a-nonprofit-board-openai",
+          "text": "Control by a nonprofit board (OpenAI)",
+          "explanation": "After the 2025 restructuring the nonprofit keeps control and about a quarter of the shares"
+        },
+        {
+          "id": "agi-clause",
+          "text": "AGI clause",
+          "explanation": "Part of the contract between OpenAI and Microsoft that changed Microsoft's rights once AGI is reached"
+        },
+        {
+          "id": "board-crisis-2023",
+          "text": "Board crisis (2023)",
+          "explanation": "In November 2023 the nonprofit board removed the CEO, who was back within five days"
+        },
+        {
+          "id": "dissolved-superalignment-team-2024",
+          "text": "Dissolved Superalignment team (2024)",
+          "explanation": "In May 2024 the team ended after Ilya Sutskever and Jan Leike left; Leike wrote that safety had taken a back seat to shiny products"
+        },
+        {
+          "id": "restructuring-2025",
+          "text": "Restructuring (2025)",
+          "explanation": "Change of October 2025 into a public benefit corporation in which the nonprofit keeps control and about a quarter of the shares"
+        },
+        {
+          "id": "openai-charter-2018",
+          "text": "OpenAI charter (2018)",
+          "explanation": "2018 text that promises to help another project if it gets close to AGI first (\"merge and assist\")",
+          "resources": [
+            "openai-charter"
+          ]
+        },
+        {
+          "id": "20-percent-pledge",
+          "text": "20 percent pledge",
+          "explanation": "Promise of 2023 to give a fifth of its computing power to superalignment, which former staff say was not kept"
+        },
+        {
+          "id": "the-openai-files-2025",
+          "text": "The OpenAI Files (2025)",
+          "explanation": "Website of 2025 that collects documents on OpenAI's leadership and change of structure",
+          "resources": [
+            "the-openai-files"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-safety-focused-labs-help-or-speed-up-the-race",
+          "text": "Whether safety-focused labs help or speed up the race",
+          "explanation": "Help: they do safety research and set standards; critics: RLHF, scaling laws and new \"safe\" labs made the race faster"
+        },
+        {
+          "id": "whether-companies-may-take-a-risk-for-all-of-humanity",
+          "text": "Whether companies may take a risk for all of humanity",
+          "explanation": "A few companies take a risk that everybody has to bear, without asking them"
+        },
+        {
+          "id": "whether-openai-should-have-become-a-normal-company",
+          "text": "Whether OpenAI should have become a normal company",
+          "explanation": "Yes: only shares bring in the money it needs; no: a charity gave away control and the cap on profits"
+        },
+        {
+          "id": "whether-public-benefit-corporations-keep-ai-companies-honest",
+          "text": "Whether public benefit corporations keep AI companies honest",
+          "explanation": "Such firms may put their purpose above profit, but hardly anyone can sue when they forget it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "proceduralist-trap",
+          "text": "Proceduralist trap",
+          "explanation": "Risk tests that follow every step and decide nothing"
+        },
+        {
+          "id": "last-mile-problem-of-governance",
+          "text": "Last-mile problem of governance",
+          "explanation": "Rules that nobody turns into daily work"
+        },
+        {
+          "id": "internal-audit",
+          "text": "Internal audit",
+          "explanation": "Department that checks a company from inside"
+        },
+        {
+          "id": "ai-trism",
+          "text": "AI TRiSM",
+          "explanation": "Gartner: trust, risk and security management of AI"
+        },
+        {
+          "id": "shareholder-and-stakeholder-theory",
+          "text": "Shareholder and stakeholder theory",
+          "explanation": "Serve only owners, or everyone affected"
+        },
+        {
+          "id": "dual-class-shares",
+          "text": "Dual-class shares",
+          "explanation": "Shares with extra votes that keep control with founders"
+        },
+        {
+          "id": "chief-risk-officer-and-chief-ai-officer-cro-caio",
+          "text": "Chief risk officer and chief AI officer (CRO, CAIO)",
+          "explanation": "Managers in charge of risks, and of the use of AI"
+        },
+        {
+          "id": "profit-participation-units-ppu",
+          "text": "Profit participation units (PPU)",
+          "explanation": "OpenAI's former kind of staff shares"
+        },
+        {
+          "id": "caremark-duty",
+          "text": "Caremark duty",
+          "explanation": "Board must watch over the main risks of its company"
+        },
+        {
+          "id": "impact-washing",
+          "text": "Impact washing",
+          "explanation": "Claims of doing good that change nothing"
+        },
+        {
+          "id": "dodge-v-ford",
+          "text": "Dodge v. Ford",
+          "explanation": "1919 ruling quoted for shareholder primacy"
+        },
+        {
+          "id": "oversight-board",
+          "text": "Oversight Board",
+          "explanation": "Independent group over Facebook decisions, model for AI company boards"
+        },
+        {
+          "id": "amoral-drift",
+          "text": "Amoral drift",
+          "explanation": "Company slowly loses good aims under market pressure; mission drift"
+        },
+        {
+          "id": "ben-jerry-s-as-a-warning",
+          "text": "Ben & Jerry's as a warning",
+          "explanation": "Values-protecting structure that still ended in open conflict"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

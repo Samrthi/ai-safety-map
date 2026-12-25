@@ -1,0 +1,145 @@
+{
+  "name": "Safety cases",
+  "also_known_as": [
+    "Structured assurance arguments"
+  ],
+  "falls_under": [
+    "risk-assessment"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "claims-arguments-evidence-cae",
+          "text": "Claims-Arguments-Evidence (CAE)",
+          "explanation": "A way to structure a safety case: claims backed by arguments backed by evidence"
+        },
+        {
+          "id": "affirmative-safety",
+          "text": "Affirmative safety",
+          "explanation": "Principle that the developer must show safety instead of others having to show danger"
+        },
+        {
+          "id": "inability-arguments",
+          "text": "Inability arguments",
+          "explanation": "The system is not able to cause the harm, today's most common argument"
+        },
+        {
+          "id": "control-safety-cases",
+          "text": "Control safety cases",
+          "explanation": "Argument that a system is safe because it could not cause a disaster even if it tried"
+        },
+        {
+          "id": "trustworthiness-arguments",
+          "text": "Trustworthiness arguments",
+          "explanation": "Part of a safety case: the model could do harm but would not"
+        },
+        {
+          "id": "holistic-safety-argument",
+          "text": "Holistic safety argument",
+          "explanation": "An argument that covers the model and also the people, rules and organization around it"
+        },
+        {
+          "id": "safety-case-templates",
+          "text": "Safety case templates",
+          "explanation": "Worked examples of safety cases, such as the UK AISI template for arguing that a model cannot do serious cyber harm"
+        },
+        {
+          "id": "dynamic-safety-cases",
+          "text": "Dynamic safety cases",
+          "explanation": "Safety case that is updated all the time from data of the running system"
+        },
+        {
+          "id": "deference-arguments",
+          "text": "Deference arguments",
+          "explanation": "Relying on a trusted expert or AI to judge that the system is safe"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "automating-safety-cases",
+          "text": "Automating safety cases",
+          "explanation": "Using AI to write and update parts of a safety case when a system changes"
+        },
+        {
+          "id": "when-a-safety-case-is-good-enough",
+          "text": "When a safety case is good enough",
+          "explanation": "Open question for release and also for use inside the company"
+        },
+        {
+          "id": "piper-alpha",
+          "text": "Piper Alpha",
+          "explanation": "Oil platform that burned down in 1988 with 167 dead; afterwards every operator had to write a safety case"
+        },
+        {
+          "id": "correlated-evidence",
+          "text": "Correlated evidence",
+          "explanation": "Many tests that share the same flaw make a safety claim look surer than it is"
+        },
+        {
+          "id": "overall-safety-assessment",
+          "text": "Overall safety assessment",
+          "explanation": "One number for the whole risk, for example how likely it is that the next model does not scheme"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-safety-cases-are-the-right-form-of-proof",
+          "text": "Whether safety cases are the right form of proof",
+          "explanation": "Yes: the company must argue that a system is safe; not yet: the science for an honest argument is missing"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "evidence-codes",
+          "text": "Evidence codes",
+          "explanation": "Labels for how a claim was supported, borrowed from biology"
+        },
+        {
+          "id": "goal-structuring-notation",
+          "text": "Goal structuring notation",
+          "explanation": "GSN: ways to draw a safety case, also CAE"
+        },
+        {
+          "id": "safety-case-sketch",
+          "text": "Safety case sketch",
+          "explanation": "Worked example of a safety case, e.g. for scheming"
+        },
+        {
+          "id": "big-argument",
+          "text": "BIG argument",
+          "explanation": "Balanced, integrated, grounded safety case, a York proposal",
+          "resources": [
+            "the-big-argument-for-ai-safety-cases"
+          ]
+        },
+        {
+          "id": "inability-safety-case",
+          "text": "Inability safety case",
+          "explanation": "Arguing a model can't do serious harm"
+        },
+        {
+          "id": "technology-readiness-levels-trl",
+          "text": "Technology readiness levels (TRL)",
+          "explanation": "Scale from idea to proven product, from space flight"
+        },
+        {
+          "id": "confidence-in-a-safety-case",
+          "text": "Confidence in a safety case",
+          "explanation": "How sure one may be of an argument with uncertain steps"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

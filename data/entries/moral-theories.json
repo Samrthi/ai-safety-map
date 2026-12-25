@@ -1,0 +1,520 @@
+{
+  "name": "Moral theories",
+  "also_known_as": [
+    "Normative ethics"
+  ],
+  "falls_under": [
+    "ethics"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "consequentialism",
+          "text": "Consequentialism",
+          "explanation": "Actions are right if their results are good"
+        },
+        {
+          "id": "utilitarianism",
+          "text": "Utilitarianism",
+          "explanation": "Consequentialism that counts everyone's well-being equally and wants the greatest sum"
+        },
+        {
+          "id": "deontology",
+          "text": "Deontology",
+          "explanation": "Some acts are duties or forbidden whatever the result"
+        },
+        {
+          "id": "virtue-ethics",
+          "text": "Virtue ethics",
+          "explanation": "Asks what a good person would do; a model for giving AI a character instead of rules"
+        },
+        {
+          "id": "social-contract-theory",
+          "text": "Social contract theory",
+          "explanation": "Rules are right if reasonable people would agree to them"
+        },
+        {
+          "id": "ethical-relativism",
+          "text": "Ethical relativism",
+          "explanation": "View that right and wrong depend on the culture or person"
+        },
+        {
+          "id": "metaethics-moral-realism-vs-anti-realism",
+          "text": "Metaethics (moral realism vs anti-realism)",
+          "explanation": "Questions about what morality is and how we could know it"
+        },
+        {
+          "id": "trolley-problem",
+          "text": "Trolley problem",
+          "explanation": "Thought experiment about killing one to save five, used for self-driving cars"
+        },
+        {
+          "id": "impartiality-vs-partiality",
+          "text": "Impartiality vs partiality",
+          "explanation": "Should everybody count the same, or may we favor our own family, country or species?"
+        },
+        {
+          "id": "principlism-medical-ethics",
+          "text": "Principlism (medical ethics)",
+          "explanation": "Medical ethics built on autonomy, doing good, avoiding harm and justice, copied by many AI guidelines"
+        },
+        {
+          "id": "deontic-logic",
+          "text": "Deontic logic",
+          "explanation": "Logic of \"must\", \"may\" and \"must not\", used to write rules for machines"
+        },
+        {
+          "id": "moral-psychology",
+          "text": "Moral psychology",
+          "explanation": "Study of how people really judge right and wrong"
+        }
+      ]
+    },
+    {
+      "list": "About metaethics",
+      "items": [
+        {
+          "id": "is-ought-gap-hume",
+          "text": "Is-ought gap (Hume)",
+          "explanation": "You cannot get what should be only from facts about what is",
+          "resources": [
+            "a-treatise-of-human-nature"
+          ]
+        },
+        {
+          "id": "moral-motivation",
+          "text": "Moral motivation",
+          "explanation": "Does knowing what is good make one want it? Important for the orthogonality thesis"
+        },
+        {
+          "id": "moral-progress",
+          "text": "Moral progress",
+          "explanation": "Morality has improved, for example by counting more beings, and may improve further"
+        },
+        {
+          "id": "moral-pluralism",
+          "text": "Moral pluralism",
+          "explanation": "There are several basic values that cannot be reduced to one"
+        }
+      ]
+    },
+    {
+      "list": "About value theory",
+      "items": [
+        {
+          "id": "intrinsic-vs-instrumental-goods",
+          "text": "Intrinsic vs instrumental goods",
+          "explanation": "Things that are good in themselves, and things that are good as means"
+        },
+        {
+          "id": "incommensurable-values",
+          "text": "Incommensurable values",
+          "explanation": "Values that cannot be measured on one common scale, so they cannot be traded off exactly"
+        },
+        {
+          "id": "lexical-priority",
+          "text": "Lexical priority",
+          "explanation": "One value always comes before another, however much there is of the second"
+        }
+      ]
+    },
+    {
+      "list": "About political philosophy",
+      "items": [
+        {
+          "id": "political-legitimacy",
+          "text": "Political legitimacy",
+          "explanation": "What gives somebody the right to rule? Asked of AI companies and of AI rulers"
+        },
+        {
+          "id": "public-reason",
+          "text": "Public reason",
+          "explanation": "Rules must be justified by reasons that people of different beliefs can accept; used for choosing the values of an AI"
+        },
+        {
+          "id": "overlapping-consensus-rawls",
+          "text": "Overlapping consensus (Rawls)",
+          "explanation": "Rawls' hope that people with different beliefs can agree on common rules",
+          "resources": [
+            "the-idea-of-an-overlapping-consensus"
+          ]
+        },
+        {
+          "id": "just-war-theory",
+          "text": "Just war theory",
+          "explanation": "Old rules for when and how war may be fought, now used for autonomous weapons"
+        }
+      ]
+    },
+    {
+      "list": "About virtue ethics",
+      "items": [
+        {
+          "id": "practical-wisdom",
+          "text": "Practical wisdom",
+          "explanation": "Knowing the right thing to do in a real situation; named as an aim for AI character"
+        },
+        {
+          "id": "flourishing",
+          "text": "Flourishing",
+          "explanation": "A life that goes well in a full sense, not only one with pleasure"
+        },
+        {
+          "id": "which-traits-count-as-virtues-and-vices",
+          "text": "Which traits count as virtues and vices",
+          "explanation": "Courage, honesty and justice are classic virtues; cowardice and cruelty are vices"
+        },
+        {
+          "id": "instilling-virtues-in-ai",
+          "text": "Instilling virtues in AI",
+          "explanation": "Richard Ngo: give AI virtues to live by instead of goals to reach"
+        }
+      ]
+    },
+    {
+      "list": "About deontology",
+      "items": [
+        {
+          "id": "categorical-imperative",
+          "text": "Categorical imperative",
+          "explanation": "Immanuel Kant: act only by rules you could want for everybody, and never treat people only as means"
+        },
+        {
+          "id": "doctrine-of-double-effect",
+          "text": "Doctrine of double effect",
+          "explanation": "A harm may be allowed as a side effect but not as a means"
+        },
+        {
+          "id": "action-omission-distinction",
+          "text": "Action/omission distinction",
+          "explanation": "Whether letting something happen is as bad as doing it"
+        },
+        {
+          "id": "pro-tanto-duties",
+          "text": "Pro tanto duties",
+          "explanation": "Duty that counts but can be outweighed"
+        },
+        {
+          "id": "special-obligations",
+          "text": "Special obligations",
+          "explanation": "Duties toward one's own family, friends or country"
+        }
+      ]
+    },
+    {
+      "list": "About social contract theory",
+      "items": [
+        {
+          "id": "contractarianism",
+          "text": "Contractarianism",
+          "explanation": "Rules are right if they are a deal that serves everybody's own interest"
+        },
+        {
+          "id": "contractualism-scanlon",
+          "text": "Contractualism (Scanlon)",
+          "explanation": "An act is wrong if it breaks rules that nobody could reasonably reject",
+          "resources": [
+            "what-we-owe-to-each-other"
+          ]
+        },
+        {
+          "id": "veil-of-ignorance-original-position",
+          "text": "Veil of ignorance (original position)",
+          "explanation": "Rawls: choose rules without knowing which place in society you will have"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "problems-for-happiness-focused-ethics",
+          "text": "Problems for happiness-focused ethics",
+          "explanation": "Objections to views that count only happiness, such as the experience machine"
+        }
+      ]
+    },
+    {
+      "list": "About consequentialism",
+      "items": [
+        {
+          "id": "preference-utilitarianism",
+          "text": "Preference utilitarianism",
+          "explanation": "Version in which the best act satisfies the most wishes"
+        },
+        {
+          "id": "rule-utilitarianism",
+          "text": "Rule utilitarianism",
+          "explanation": "Follow the rules that would bring the best results if everybody kept them"
+        },
+        {
+          "id": "naive-vs-sophisticated-consequentialism",
+          "text": "Naive vs sophisticated consequentialism",
+          "explanation": "Counting effects in every single act, or keeping rules and habits because they work better"
+        },
+        {
+          "id": "fanaticism",
+          "text": "Fanaticism",
+          "explanation": "Being ruled by tiny chances of huge gains; some defend it"
+        },
+        {
+          "id": "equal-consideration-of-interests-singer",
+          "text": "Equal consideration of interests (Singer)",
+          "explanation": "The same pain counts the same, in people, animals and perhaps machines",
+          "resources": [
+            "practical-ethics"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-there-is-a-moral-truth-that-a-superintelligence-woul",
+          "text": "Whether there is a moral truth that a superintelligence would find",
+          "explanation": "Yes, and it might act on it; or it could know and not care; or there is nothing to find"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "positive-and-negative-rights",
+          "text": "Positive and negative rights",
+          "explanation": "Rights to get something, rights to be left alone"
+        },
+        {
+          "id": "demandingness-objection",
+          "text": "Demandingness objection",
+          "explanation": "A moral theory asks too much of people"
+        },
+        {
+          "id": "personal-identity",
+          "text": "Personal identity",
+          "explanation": "What makes somebody the same person over time"
+        },
+        {
+          "id": "supererogation",
+          "text": "Supererogation",
+          "explanation": "Doing more good than duty asks"
+        },
+        {
+          "id": "moral-luck",
+          "text": "Moral luck",
+          "explanation": "Praise or blame for things one didn't control"
+        },
+        {
+          "id": "dirty-hands",
+          "text": "Dirty hands",
+          "explanation": "Must one do wrong for a good end?"
+        },
+        {
+          "id": "golden-rule",
+          "text": "Golden rule",
+          "explanation": "Treat others as you want to be treated"
+        },
+        {
+          "id": "casuistry",
+          "text": "Casuistry",
+          "explanation": "Judging new cases by comparing them with clear old ones"
+        },
+        {
+          "id": "difference-principle",
+          "text": "Difference principle",
+          "explanation": "John Rawls: inequality is fair only if it helps those with least",
+          "resources": [
+            "a-theory-of-justice"
+          ]
+        },
+        {
+          "id": "wild-animal-suffering",
+          "text": "Wild animal suffering",
+          "explanation": "Pain of animals in nature, should people act?"
+        },
+        {
+          "id": "shut-up-and-multiply",
+          "text": "Shut up and multiply",
+          "explanation": "Trust the numbers on lives over gut feeling"
+        },
+        {
+          "id": "copenhagen-interpretation-of-ethics",
+          "text": "Copenhagen interpretation of ethics",
+          "explanation": "Blaming whoever touches a problem for all of it"
+        },
+        {
+          "id": "ethical-offsetting",
+          "text": "Ethical offsetting",
+          "explanation": "Making up for harm by doing good elsewhere"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: theories",
+      "items": [
+        {
+          "id": "negative-utilitarianism",
+          "text": "Negative utilitarianism",
+          "explanation": "Reducing suffering matters far more than creating happiness"
+        },
+        {
+          "id": "prioritarianism",
+          "text": "Prioritarianism",
+          "explanation": "Helping the worst off counts more"
+        },
+        {
+          "id": "divine-command-theory",
+          "text": "Divine command theory",
+          "explanation": "Right because God wants it"
+        },
+        {
+          "id": "threshold-deontology",
+          "text": "Threshold deontology",
+          "explanation": "Rules hold until the cost of keeping them gets too high"
+        },
+        {
+          "id": "ubuntu-ethics",
+          "text": "Ubuntu ethics",
+          "explanation": "A person is a person through others"
+        },
+        {
+          "id": "ethics-of-care",
+          "text": "Ethics of care",
+          "explanation": "Moral theory about needs and care for others"
+        },
+        {
+          "id": "egalitarianism",
+          "text": "Egalitarianism",
+          "explanation": "Equality matters in itself"
+        },
+        {
+          "id": "sufficientarianism",
+          "text": "Sufficientarianism",
+          "explanation": "What counts is that everybody has enough"
+        },
+        {
+          "id": "discourse-ethics",
+          "text": "Discourse ethics",
+          "explanation": "Jürgen Habermas: right is what all concerned could agree to in open talk",
+          "resources": [
+            "moralbewutsein-und-kommunikatives-handeln-in-german"
+          ]
+        },
+        {
+          "id": "ethical-egoism",
+          "text": "Ethical egoism",
+          "explanation": "Each person should do what is best for themselves"
+        },
+        {
+          "id": "cosmopolitanism",
+          "text": "Cosmopolitanism",
+          "explanation": "All people belong to one moral community"
+        },
+        {
+          "id": "antinatalism",
+          "text": "Antinatalism",
+          "explanation": "Bringing beings into existence is wrong"
+        },
+        {
+          "id": "anthropocentrism",
+          "text": "Anthropocentrism",
+          "explanation": "Only humans count, or count most"
+        },
+        {
+          "id": "moral-particularism",
+          "text": "Moral particularism",
+          "explanation": "No general rule fits all moral cases"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: where morals come from",
+      "items": [
+        {
+          "id": "universalist-moral-internalism",
+          "text": "Universalist moral internalism",
+          "explanation": "Whoever understands what is right must want to do it"
+        },
+        {
+          "id": "naturalistic-fallacy",
+          "text": "Naturalistic fallacy",
+          "explanation": "Calling something good only because it is natural"
+        },
+        {
+          "id": "expressivism-and-error-theory",
+          "text": "Expressivism and error theory",
+          "explanation": "Moral words only express feelings, or claim facts that don't exist"
+        },
+        {
+          "id": "moral-constructivism",
+          "text": "Moral constructivism",
+          "explanation": "Moral truth is what reasonable people would agree on"
+        },
+        {
+          "id": "ideal-observer-theory",
+          "text": "Ideal observer theory",
+          "explanation": "Good is what an informed impartial person would approve"
+        },
+        {
+          "id": "evolutionary-debunking",
+          "text": "Evolutionary debunking",
+          "explanation": "If evolution gave us moral feelings, why trust them?"
+        },
+        {
+          "id": "open-question-argument",
+          "text": "Open question argument",
+          "explanation": "G. E. Moore: \"is it good?\" stays open for any natural fact",
+          "resources": [
+            "principia-ethica"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: thought experiments",
+      "items": [
+        {
+          "id": "the-ones-who-walk-away-from-omelas",
+          "text": "The Ones Who Walk Away from Omelas",
+          "explanation": "Ursula Le Guin: happy city built on one child's suffering",
+          "resources": [
+            "the-ones-who-walk-away-from-omelas"
+          ]
+        },
+        {
+          "id": "the-violinist",
+          "text": "The violinist",
+          "explanation": "Judith Jarvis Thomson: must you stay tied to a stranger to keep them alive?",
+          "resources": [
+            "a-defense-of-abortion"
+          ]
+        },
+        {
+          "id": "lifeboat-ethics",
+          "text": "Lifeboat ethics",
+          "explanation": "Garrett Hardin: may you turn away people who would drown?",
+          "resources": [
+            "lifeboat-ethics"
+          ]
+        },
+        {
+          "id": "torture-versus-dust-specks",
+          "text": "Torture versus dust specks",
+          "explanation": "Eliezer Yudkowsky: one tortured or a dust speck in countless eyes",
+          "resources": [
+            "torture-vs-dust-specks"
+          ]
+        },
+        {
+          "id": "transformative-experience",
+          "text": "Transformative experience",
+          "explanation": "Choice whose result changes what one wants"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

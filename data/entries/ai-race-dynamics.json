@@ -1,0 +1,202 @@
+{
+  "name": "AI race dynamics",
+  "also_known_as": [],
+  "falls_under": [
+    "systemic-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "winner-take-all-dynamics",
+          "text": "Winner-take-all dynamics",
+          "explanation": "The first gets nearly everything, so everybody hurries"
+        },
+        {
+          "id": "security-dilemma",
+          "text": "Security dilemma",
+          "explanation": "One state's defense looks like a threat to the other, so both arm"
+        },
+        {
+          "id": "first-mover-advantage",
+          "text": "First-mover advantage",
+          "explanation": "Benefit of being first, real or imagined"
+        },
+        {
+          "id": "lead-time",
+          "text": "Lead time",
+          "explanation": "Head start of the leading lab or country, which it could spend on safety"
+        },
+        {
+          "id": "ai-race-framing",
+          "text": "AI race framing",
+          "explanation": "The claim that one side must win; critics say it makes the danger"
+        },
+        {
+          "id": "sputnik-moment",
+          "text": "Sputnik moment",
+          "explanation": "Shock at a rival's lead; many said it of DeepSeek in January 2025"
+        },
+        {
+          "id": "strategic-surprise",
+          "text": "Strategic surprise",
+          "explanation": "One side suddenly gets far ahead through AI that improves AI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "corporate-ai-race",
+          "text": "Corporate AI race",
+          "explanation": "Competition among companies to release the strongest models first"
+        },
+        {
+          "id": "military-ai-arms-race",
+          "text": "Military AI arms race",
+          "explanation": "Competition between states to build the strongest military AI"
+        },
+        {
+          "id": "how-labs-and-states-decide-in-a-race",
+          "text": "How labs and states decide in a race",
+          "explanation": "Each weighs the danger of going fast against the danger of falling behind"
+        },
+        {
+          "id": "competitive-coordination-failures",
+          "text": "Competitive coordination failures",
+          "explanation": "All would be safer if they slowed down together, but nobody wants to be first"
+        },
+        {
+          "id": "ai-race-as-a-prisoner-s-dilemma",
+          "text": "AI race as a prisoner's dilemma",
+          "explanation": "Every lab would rather slow down, but none does so alone"
+        },
+        {
+          "id": "racing-to-the-precipice",
+          "text": "Racing to the Precipice",
+          "explanation": "Model in which rival teams skimp on safety to finish first",
+          "resources": [
+            "racing-to-the-precipice"
+          ]
+        },
+        {
+          "id": "whoever-leads-in-ai-will-rule-the-world-putin-2017",
+          "text": "\"Whoever leads in AI will rule the world\" (Putin, 2017)",
+          "explanation": "Vladimir Putin in 2017, often quoted in talk about an AI race",
+          "resources": [
+            "open-lesson-russia-focused-on-the-future-in-russian"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Evolutionary pressures",
+      "items": [
+        {
+          "id": "generalized-darwinism",
+          "text": "Generalized Darwinism",
+          "explanation": "Applying natural selection to things other than living beings, such as ideas, firms and AI"
+        },
+        {
+          "id": "levels-of-selection",
+          "text": "Levels of selection",
+          "explanation": "Natural selection can act on genes, individuals or groups; which level matters is debated"
+        },
+        {
+          "id": "lewontin-s-conditions",
+          "text": "Lewontin's conditions",
+          "explanation": "Variation, inheritance and different success are enough for evolution, also among AI systems"
+        },
+        {
+          "id": "group-selection",
+          "text": "Group selection",
+          "explanation": "Idea that groups with more helpful members win over other groups; disputed in biology"
+        },
+        {
+          "id": "kin-selection",
+          "text": "Kin selection",
+          "explanation": "Helping relatives because they share genes; copies of one AI might do the same"
+        },
+        {
+          "id": "why-selection-favors-selfish-behavior",
+          "text": "Why selection favors selfish behavior",
+          "explanation": "Selection rewards what spreads best, which can be selfish traits instead of helpful ones"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "einstein-szilard-letter-1939",
+          "text": "Einstein-Szilard letter (1939)",
+          "explanation": "Letter of 1939 that pushed America toward the atomic bomb out of fear of a German one; often held up against AI races",
+          "resources": [
+            "einstein-szilard-letter"
+          ]
+        },
+        {
+          "id": "intelligence-rising",
+          "text": "Intelligence Rising",
+          "explanation": "Role-playing game in which politicians and managers live through an AI race"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-the-ai-race-has-a-finish-line",
+          "text": "Whether the AI race has a finish line",
+          "explanation": "Yes: whoever is first keeps the lead; no: gains come when a whole economy uses AI; others: winning itself is the danger"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "moloch",
+          "text": "Moloch",
+          "explanation": "Scott Alexander: competition in which everyone loses",
+          "resources": [
+            "meditations-on-moloch"
+          ]
+        },
+        {
+          "id": "value-erosion",
+          "text": "Value erosion",
+          "explanation": "Allan Dafoe: competition pushes out what people care about",
+          "resources": [
+            "ai-governance"
+          ]
+        },
+        {
+          "id": "move-fast-and-break-things",
+          "text": "Move fast and break things",
+          "explanation": "Old Facebook motto, start-up culture shorthand"
+        },
+        {
+          "id": "war-of-attrition",
+          "text": "War of attrition",
+          "explanation": "Contest won by holding out longer, a model for AI races"
+        },
+        {
+          "id": "dreadnought-race",
+          "text": "Dreadnought race",
+          "explanation": "Britain and Germany built ever larger ships, warning for an AI race"
+        },
+        {
+          "id": "red-queen-effect",
+          "text": "Red Queen effect",
+          "explanation": "One must run to stay in the same place"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-takeoff"
+  ]
+}

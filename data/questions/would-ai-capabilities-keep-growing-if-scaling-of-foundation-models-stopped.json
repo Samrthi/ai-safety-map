@@ -1,0 +1,9 @@
+{
+  "prompt": "Would AI capabilities keep growing if scaling of foundation models stopped?",
+  "type": "discussion-question",
+  "source": "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
+  "belongs_to": [
+    "scaling-hypothesis",
+    "scaffolding"
+  ]
+}

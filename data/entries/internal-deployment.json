@@ -1,0 +1,78 @@
+{
+  "name": "Internal deployment",
+  "also_known_as": [],
+  "falls_under": [
+    "governance-targets"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "internal-deployment-reporting",
+          "text": "Internal deployment reporting",
+          "explanation": "Reports on risks from models a company uses only inside its own walls"
+        },
+        {
+          "id": "internal-deployment-lag",
+          "text": "Internal deployment lag",
+          "explanation": "A company must wait for months before its newest model works inside the company"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "rules-for-using-ai-to-speed-up-ai-r-d",
+          "text": "Rules for using AI to speed up AI R&D",
+          "explanation": "Limits and checks on letting models help to build their successors"
+        },
+        {
+          "id": "gap-in-the-law-for-models-that-are-not-sold",
+          "text": "Gap in the law for models that are not sold",
+          "explanation": "Many rules only apply once a model is sold and hardly look at its use inside the company"
+        },
+        {
+          "id": "how-outsiders-can-see-internal-use",
+          "text": "How outsiders can see internal use",
+          "explanation": "How outsiders can know what models companies use inside, before any release"
+        },
+        {
+          "id": "ai-behind-closed-doors-stix-et-al-2025",
+          "text": "AI Behind Closed Doors (Stix et al., 2025)",
+          "explanation": "Apollo's report of 2025 on models that companies use inside before anybody else knows them",
+          "resources": [
+            "ai-behind-closed-doors"
+          ]
+        },
+        {
+          "id": "means-motive-and-opportunity",
+          "text": "Means, motive and opportunity",
+          "explanation": "METR's three questions about dangerous agents inside AI companies, borrowed from detective work"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-new-models-should-have-to-wait-before-internal-use",
+          "text": "Whether new models should have to wait before internal use",
+          "explanation": "Anthropic lets a new model rest for two weeks before it may help to build the next one"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "internal-public-capability-gap",
+          "text": "Internal-public capability gap",
+          "explanation": "A lab's best secret model is ahead of its public one"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

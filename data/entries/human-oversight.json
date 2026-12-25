@@ -1,0 +1,114 @@
+{
+  "name": "Human oversight",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-control"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "human-in-the-loop-hitl",
+          "text": "Human-in-the-loop (HITL)",
+          "explanation": "A person approves each action before it happens"
+        },
+        {
+          "id": "kill-switch-emergency-shutdown",
+          "text": "Kill switch (emergency shutdown)",
+          "explanation": "A way to stop a system fast; harder than it sounds when many copies run"
+        },
+        {
+          "id": "approval-fatigue",
+          "text": "Approval fatigue",
+          "explanation": "People confirm requests without looking because there are too many"
+        },
+        {
+          "id": "ironies-of-automation",
+          "text": "Ironies of automation",
+          "explanation": "The more a system does alone, the less able people are to take over in an emergency",
+          "resources": [
+            "ironies-of-automation"
+          ]
+        },
+        {
+          "id": "vigilance-decrement",
+          "text": "Vigilance decrement",
+          "explanation": "Attention of watchers drops within half an hour"
+        },
+        {
+          "id": "levels-of-automation-parasuraman-et-al-2000",
+          "text": "Levels of automation (Parasuraman et al., 2000)",
+          "explanation": "Paper of 2000 with a scale from \"person does all\" to \"machine decides alone\"",
+          "resources": [
+            "a-model-for-types-and-levels-of-human-interaction"
+          ]
+        },
+        {
+          "id": "law-of-requisite-variety",
+          "text": "Law of requisite variety",
+          "explanation": "Ashby's rule that a controller needs at least as many options as what it controls",
+          "resources": [
+            "an-introduction-to-cybernetics"
+          ]
+        },
+        {
+          "id": "handoff-problem",
+          "text": "Handoff problem",
+          "explanation": "People who only watch cannot take over in seconds when the machine gives up"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "who-may-stop-a-system-and-how",
+          "text": "Who may stop a system, and how",
+          "explanation": "Who gets told, who may stop a system, and will this hold if the AI works against it?"
+        },
+        {
+          "id": "ai-talking-people-out-of-safety-steps",
+          "text": "AI talking people out of safety steps",
+          "explanation": "AI talks people into dropping safety steps"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "valley-of-dangerous-complacency",
+          "text": "Valley of dangerous complacency",
+          "explanation": "Failures so rare that nobody watches any more"
+        },
+        {
+          "id": "alarm-fatigue",
+          "text": "Alarm fatigue",
+          "explanation": "So many alarms that people stop reacting"
+        },
+        {
+          "id": "mode-confusion",
+          "text": "Mode confusion",
+          "explanation": "Operators don't know which state an automatic system is in"
+        },
+        {
+          "id": "high-frequency-trading",
+          "text": "High-frequency trading",
+          "explanation": "Machines that trade too fast for people to follow"
+        },
+        {
+          "id": "human-ai-complementarity",
+          "text": "Human-AI complementarity",
+          "explanation": "Person plus AI judges better than either alone"
+        },
+        {
+          "id": "crew-resource-management",
+          "text": "Crew resource management",
+          "explanation": "Pilot training to speak up and share work, model for AI teams"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

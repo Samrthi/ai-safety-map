@@ -1,0 +1,205 @@
+{
+  "name": "AI governance in the European Union",
+  "also_known_as": [],
+  "falls_under": [
+    "governments"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "ai-office",
+          "text": "AI Office",
+          "explanation": "Commission department that enforces the rules for general-purpose AI"
+        },
+        {
+          "id": "brussels-effect",
+          "text": "Brussels effect",
+          "explanation": "EU rules become world rules because companies want one product for all"
+        },
+        {
+          "id": "trilogue",
+          "text": "Trilogue",
+          "explanation": "Closed talks between Parliament, Council and Commission that settle the text of an EU law"
+        },
+        {
+          "id": "scientific-panel-of-independent-experts",
+          "text": "Scientific Panel of independent experts",
+          "explanation": "60 experts who can warn the AI Office of dangers"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "general-purpose-ai-code-of-practice",
+          "text": "General-Purpose AI Code of Practice",
+          "explanation": "Text of July 2025 with chapters on transparency, copyright, and safety and security that companies can sign to show they follow the law",
+          "resources": [
+            "the-general-purpose-ai-code-of-practice"
+          ]
+        },
+        {
+          "id": "general-data-protection-regulation-gdpr",
+          "text": "General Data Protection Regulation (GDPR)",
+          "explanation": "EU data protection law of 2018 that also limits AI"
+        },
+        {
+          "id": "digital-services-act-dsa",
+          "text": "Digital Services Act (DSA)",
+          "explanation": "EU law on large platforms and the risks they cause"
+        },
+        {
+          "id": "product-liability-directive",
+          "text": "Product Liability Directive",
+          "explanation": "New version that counts software and AI as products"
+        },
+        {
+          "id": "digital-markets-act-dma",
+          "text": "Digital Markets Act (DMA)",
+          "explanation": "EU law of 2022 against abuse of power by the largest platforms, now also discussed for AI services"
+        },
+        {
+          "id": "cyber-resilience-act",
+          "text": "Cyber Resilience Act",
+          "explanation": "EU law with security duties for all products with software, mostly from December 2027"
+        },
+        {
+          "id": "digital-fairness-act-proposed-2026",
+          "text": "Digital Fairness Act (proposed 2026)",
+          "explanation": "Proposal of November 2026 against tricks that push consumers, such as addictive design"
+        },
+        {
+          "id": "code-of-practice-on-marking-ai-content-2026",
+          "text": "Code of Practice on marking AI content (2026)",
+          "explanation": "Voluntary EU rules of June 2026 for labels and watermarks",
+          "resources": [
+            "code-of-practice-on-transparency-of-ai-generated-content"
+          ]
+        },
+        {
+          "id": "action-plan-on-cybersecurity-and-ai-2026",
+          "text": "Action Plan on Cybersecurity and AI (2026)",
+          "explanation": "Plan of July 2026 with a test center and safe access to models that can hack",
+          "resources": [
+            "eu-action-plan-on-cybersecurity-and-artificial-intelligence"
+          ]
+        },
+        {
+          "id": "code-of-conduct-on-disinformation",
+          "text": "Code of Conduct on Disinformation",
+          "explanation": "Rules that large platforms promised to follow, since 2025 part of the Digital Services Act"
+        },
+        {
+          "id": "platform-work-directive",
+          "text": "Platform Work Directive",
+          "explanation": "EU law of 2024 with rules for software that acts as a boss"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "safety-and-security-model-reports",
+          "text": "Safety and security model reports",
+          "explanation": "Report that signers of the EU code hand in before releasing a model"
+        },
+        {
+          "id": "companies-that-refused-to-sign-the-code",
+          "text": "Companies that refused to sign the code",
+          "explanation": "Meta and the big Chinese companies did not join"
+        },
+        {
+          "id": "chapters-of-the-code-of-practice-transparency-copyright-safe",
+          "text": "Chapters of the code of practice (transparency, copyright, safety)",
+          "explanation": "The safety chapter only applies to makers of the strongest models"
+        },
+        {
+          "id": "systemic-risks-named-in-the-code",
+          "text": "Systemic risks named in the code",
+          "explanation": "Four dangers signers must study: weapons of mass destruction, loss of control, cyberattacks and harmful manipulation"
+        },
+        {
+          "id": "draghi-report-2024",
+          "text": "Draghi report (2024)",
+          "explanation": "Warning of September 2024 that Europe falls behind, which led to calls for fewer rules",
+          "resources": [
+            "the-draghi-report-on-eu-competitiveness"
+          ]
+        },
+        {
+          "id": "enforcement-under-us-pressure",
+          "text": "Enforcement under US pressure",
+          "explanation": "The Commission makes trade deals with America and enforces AI rules; critics fear it trades one for the other"
+        },
+        {
+          "id": "chatgpt-under-the-digital-services-act-2026",
+          "text": "ChatGPT under the Digital Services Act (2026)",
+          "explanation": "Label of August 2026 that puts it under the strictest rules of the Digital Services Act"
+        },
+        {
+          "id": "opinion-of-the-eu-s-scientific-panel-on-self-improving-ai-20",
+          "text": "Opinion of the EU's scientific panel on self-improving AI (2026)",
+          "explanation": "The EU's scientific panel wrote in December 2026 that alignment methods are not on track to be reliable",
+          "resources": [
+            "opinion-on-ai-r-d-automation-and-recursive-self-improvement"
+          ]
+        },
+        {
+          "id": "council-of-the-eu-vs-european-council-vs-council-of-europe",
+          "text": "Council of the EU vs European Council vs Council of Europe",
+          "explanation": "The Council of Europe has 46 states and made the AI convention; the other two belong to the EU"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-the-eu-has-weakened-its-ai-law-too-much",
+          "text": "Whether the EU has weakened its AI law too much",
+          "explanation": "Parts were delayed and simplified in 2026, while enforcement on the largest models started"
+        },
+        {
+          "id": "whether-other-countries-will-copy-the-eu-s-ai-law",
+          "text": "Whether other countries will copy the EU's AI law",
+          "explanation": "In part: the market is so large that firms change their products everywhere; rather not: others try out their own ways"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "dora",
+          "text": "DORA",
+          "explanation": "Digital Operational Resilience Act, computer safety in finance"
+        },
+        {
+          "id": "european-chips-act-2023",
+          "text": "European Chips Act (2023)",
+          "explanation": "More chip factories"
+        },
+        {
+          "id": "nis2",
+          "text": "NIS2",
+          "explanation": "EU law on the computer security of important companies"
+        },
+        {
+          "id": "very-large-online-platform",
+          "text": "Very large online platform",
+          "explanation": "VLOP: EU label for the biggest services with strictest duties"
+        },
+        {
+          "id": "chat-control",
+          "text": "Chat Control",
+          "explanation": "Proposed EU law to scan private messages for abuse pictures"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

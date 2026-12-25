@@ -1,0 +1,174 @@
+{
+  "name": "AI takeoff",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-futures"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "fast-takeoff-hard-takeoff-foom",
+          "text": "Fast takeoff (hard takeoff, foom)",
+          "explanation": "Takeoff within days to months"
+        },
+        {
+          "id": "slow-takeoff-soft-takeoff",
+          "text": "Slow takeoff (soft takeoff)",
+          "explanation": "Takeoff over years, with visible steps in between"
+        },
+        {
+          "id": "fizzle-takeoff",
+          "text": "Fizzle takeoff",
+          "explanation": "Progress in AI research slows down instead of speeding up"
+        },
+        {
+          "id": "continuous-vs-discontinuous-takeoff",
+          "text": "Continuous vs discontinuous takeoff",
+          "explanation": "Whether progress follows trends or jumps"
+        },
+        {
+          "id": "homogeneous-scenario-homogeneous-takeoff",
+          "text": "Homogeneous scenario (homogeneous takeoff)",
+          "explanation": "The leading AI systems are much alike, so they succeed or fail together"
+        },
+        {
+          "id": "heterogeneous-scenario-heterogeneous-takeoff",
+          "text": "Heterogeneous scenario (heterogeneous takeoff)",
+          "explanation": "The leading AI systems differ a lot from each other"
+        },
+        {
+          "id": "compute-centric-takeoff-davidson-2023",
+          "text": "Compute-centric takeoff (Davidson, 2023)",
+          "explanation": "Tom Davidson's 2023 model",
+          "resources": [
+            "what-a-compute-centric-framework-says-about-ai-takeoff"
+          ]
+        },
+        {
+          "id": "overhang-hardware-overhang-data-overhang",
+          "text": "Overhang (hardware overhang, data overhang)",
+          "explanation": "So much computing power already exists that a new algorithm could at once run many copies or a very strong AI"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "takeoff-versus-ai-timelines",
+          "text": "Takeoff versus AI timelines",
+          "explanation": "When strong AI arrives, compared with how fast it gets stronger from then on",
+          "mentions": [
+            "ai-timelines"
+          ]
+        },
+        {
+          "id": "growth-patterns-linear-exponential-superexponential-hyperbol",
+          "text": "Growth patterns (linear, exponential, superexponential, hyperbolic)",
+          "explanation": "Superexponential: doubling times get shorter; hyperbolic: the growth rate itself grows, so it runs to infinity on paper"
+        },
+        {
+          "id": "continuity-vs-speed",
+          "text": "Continuity vs speed",
+          "explanation": "How smooth or jumpy the growth of ability is, a separate question from speed"
+        },
+        {
+          "id": "mechanisms-of-discontinuity",
+          "text": "Mechanisms of discontinuity",
+          "explanation": "What could cause a sudden jump: a new method, a threshold or a system that improves itself",
+          "mentions": [
+            "unexpected-capabilities"
+          ]
+        },
+        {
+          "id": "historical-examples-of-sudden-vs-continuous-progress",
+          "text": "Historical examples of sudden vs continuous progress",
+          "explanation": "Nuclear weapons arrived as a sudden jump; computer processing power grew smoothly for decades"
+        },
+        {
+          "id": "industrial-revolution-comparison-christiano",
+          "text": "Industrial Revolution comparison (Christiano)",
+          "explanation": "Growth sped up over decades then; a slow takeoff could look like this, only faster"
+        },
+        {
+          "id": "fixing-safety-problems-after-release-vs-before",
+          "text": "Fixing safety problems after release vs before",
+          "explanation": "Planes got safer by learning from crashes; with very strong AI the first failure may be the last"
+        },
+        {
+          "id": "what-takeoff-continuity-means-for-preparation-and-regulation",
+          "text": "What takeoff continuity means for preparation and regulation",
+          "explanation": "With gradual change warning signs come in time; with a jump everything must be ready before"
+        },
+        {
+          "id": "hanson-yudkowsky-debate",
+          "text": "Hanson-Yudkowsky debate",
+          "explanation": "2008 exchange on whether one project could suddenly overtake the world"
+        },
+        {
+          "id": "search-for-sudden-jumps-in-history-ai-impacts",
+          "text": "Search for sudden jumps in history (AI Impacts)",
+          "explanation": "Found about ten large, sudden jumps in the history of technology; nuclear weapons are one of them",
+          "resources": [
+            "discontinuous-progress-investigation"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Homogeneity",
+      "items": [
+        {
+          "id": "drivers-of-homogeneity-and-diversity",
+          "text": "Drivers of homogeneity and diversity",
+          "explanation": "What makes the leading AI systems similar or different, such as shared data, methods and copying"
+        },
+        {
+          "id": "shared-solutions-vs-shared-flaws",
+          "text": "Shared solutions vs shared flaws",
+          "explanation": "If the leading systems are alike, one fix helps all, but one flaw also hits all"
+        },
+        {
+          "id": "safety-challenges-across-diverse-systems",
+          "text": "Safety challenges across diverse systems",
+          "explanation": "Many different systems mean many different ways to fail, and safety work has to be repeated"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "wheat-and-chessboard-problem",
+          "text": "Wheat and chessboard problem",
+          "explanation": "Kurzweil: second half of the chessboard, exponential growth bites",
+          "resources": [
+            "the-law-of-accelerating-returns"
+          ]
+        },
+        {
+          "id": "law-of-accelerating-returns",
+          "text": "Law of accelerating returns",
+          "explanation": "Ray Kurzweil: technology speeds itself up",
+          "resources": [
+            "the-law-of-accelerating-returns"
+          ]
+        },
+        {
+          "id": "superhuman-gap",
+          "text": "Superhuman gap",
+          "explanation": "Scott Alexander: time from office-job AI to AI above the best humans",
+          "resources": [
+            "my-ai-opinions"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-takeoff"
+  ]
+}

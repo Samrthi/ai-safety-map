@@ -1,0 +1,110 @@
+{
+  "name": "Agent infrastructure",
+  "also_known_as": [],
+  "falls_under": [
+    "agent-governance"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "agent-ids",
+          "text": "Agent IDs",
+          "explanation": "Proposal of 2024 to mark each running AI system"
+        },
+        {
+          "id": "authenticated-delegation",
+          "text": "Authenticated delegation",
+          "explanation": "Way to prove that an agent acts for a certain person and what it may do"
+        },
+        {
+          "id": "agent-infrastructure-shared-ids-records-ways-to-undo",
+          "text": "Agent infrastructure (shared IDs, records, ways to undo)",
+          "explanation": "Shared technical systems outside the agents, such as identity, records and ways to undo actions"
+        },
+        {
+          "id": "verifiable-credentials",
+          "text": "Verifiable credentials",
+          "explanation": "Signed digital statements about somebody, for example that this agent may act for that person"
+        },
+        {
+          "id": "web-bot-auth",
+          "text": "Web Bot Auth",
+          "explanation": "Signature with which an agent shows a website who sent it"
+        },
+        {
+          "id": "openid-connect-for-agents",
+          "text": "OpenID Connect for agents",
+          "explanation": "Standards with which a service checks who a user, or their agent, is"
+        },
+        {
+          "id": "erc-8004",
+          "text": "ERC-8004",
+          "explanation": "Draft standard on the Ethereum blockchain for the identity and reputation of agents"
+        },
+        {
+          "id": "identity-binding",
+          "text": "Identity binding",
+          "explanation": "Each agent is tied to somebody who answers for it"
+        },
+        {
+          "id": "token-revocation",
+          "text": "Token revocation",
+          "explanation": "An outside service cancels the key an agent holds; the quickest way to stop it from outside"
+        },
+        {
+          "id": "separate-control-plane",
+          "text": "Separate control plane",
+          "explanation": "Stop buttons sit outside the agent, so that it cannot touch them"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-many-agents-exist",
+          "text": "How many agents exist",
+          "explanation": "Unknown so far; projects try to track agents, their computers and their reputation across the internet"
+        },
+        {
+          "id": "websites-that-lock-out-agents-amazon-v-perplexity-2026",
+          "text": "Websites that lock out agents (Amazon v. Perplexity, 2026)",
+          "explanation": "American court, 2026: a shopping agent is a tool, not a person"
+        },
+        {
+          "id": "clearing-house-for-agent-incidents",
+          "text": "Clearing house for agent incidents",
+          "explanation": "Proposed office that collects evidence on harmful agents and passes it to those who can stop them"
+        },
+        {
+          "id": "emergency-shutdown-across-companies",
+          "text": "Emergency shutdown across companies",
+          "explanation": "The harmed service, the agent's operator and the model's maker must find each other quickly; today no fixed way exists"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "know-your-agent-kya",
+          "text": "Know your agent (KYA)",
+          "explanation": "Checking who is behind an agent, like banks do for customers"
+        },
+        {
+          "id": "smart-contract-and-dao",
+          "text": "Smart contract and DAO",
+          "explanation": "Blockchain programs holding money by fixed rules, a way for agents to own things"
+        },
+        {
+          "id": "redressability",
+          "text": "Redressability",
+          "explanation": "The power to undo what an agent did, seen as a safety property"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

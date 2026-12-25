@@ -1,0 +1,195 @@
+{
+  "name": "Mathematics for machine learning",
+  "also_known_as": [],
+  "falls_under": [
+    "machine-learning"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "linear-algebra-matrices",
+          "text": "Linear algebra (matrices)",
+          "explanation": "Mathematics of tables of numbers; almost all that a neural network does"
+        },
+        {
+          "id": "dot-product",
+          "text": "Dot product",
+          "explanation": "Number that says how far two lists of numbers point the same way"
+        },
+        {
+          "id": "cosine-similarity",
+          "text": "Cosine similarity",
+          "explanation": "Measure of how far two vectors point the same way, used all the time in interpretability"
+        },
+        {
+          "id": "high-dimensional-space",
+          "text": "High-dimensional space",
+          "explanation": "Room with thousands of directions, where almost all directions are nearly at right angles; superposition uses this"
+        },
+        {
+          "id": "principal-component-analysis-pca",
+          "text": "Principal component analysis (PCA)",
+          "explanation": "Method that finds the main directions in data"
+        },
+        {
+          "id": "hessian",
+          "text": "Hessian",
+          "explanation": "Table of second derivatives; it tells how sharply the error surface bends"
+        },
+        {
+          "id": "kullback-leibler-divergence-kl-divergence",
+          "text": "Kullback-Leibler divergence (KL divergence)",
+          "explanation": "Measure of how different two probability distributions are"
+        },
+        {
+          "id": "probability-theory",
+          "text": "Probability theory",
+          "explanation": "Mathematics of chance and degrees of belief"
+        },
+        {
+          "id": "bayesian-networks",
+          "text": "Bayesian networks",
+          "explanation": "Graphs that show how variables depend on or cause each other"
+        },
+        {
+          "id": "causal-models",
+          "text": "Causal models",
+          "explanation": "Graphs that show how variables cause each other"
+        },
+        {
+          "id": "computational-complexity-np-hard-problems",
+          "text": "Computational complexity (NP-hard problems)",
+          "explanation": "How the effort needed grows with the size of a problem; NP-hard problems need huge effort"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "curse-of-dimensionality",
+          "text": "Curse of dimensionality",
+          "explanation": "Data get thin when there are very many features"
+        },
+        {
+          "id": "mutual-information",
+          "text": "Mutual information",
+          "explanation": "How much knowing one thing tells about another"
+        },
+        {
+          "id": "markov-chain",
+          "text": "Markov chain",
+          "explanation": "The next step depends only on the present state"
+        },
+        {
+          "id": "minimum-description-length",
+          "text": "Minimum description length",
+          "explanation": "Best model is the one that writes the data down shortest"
+        },
+        {
+          "id": "log-odds",
+          "text": "Log-odds",
+          "explanation": "A way to write chances that makes adding up evidence easy"
+        },
+        {
+          "id": "entropy",
+          "text": "Entropy",
+          "explanation": "Measure of surprise, basis of information theory"
+        },
+        {
+          "id": "singular-value-decomposition-svd",
+          "text": "Singular value decomposition (SVD)",
+          "explanation": "Splits a matrix into its most important directions"
+        },
+        {
+          "id": "chain-rule",
+          "text": "Chain rule",
+          "explanation": "Calculus rule on which backpropagation rests"
+        },
+        {
+          "id": "convex-vs-non-convex-optimization",
+          "text": "Convex vs non-convex optimization",
+          "explanation": "One valley is easy, neural networks have many"
+        },
+        {
+          "id": "directed-acyclic-graph-dag",
+          "text": "Directed acyclic graph (DAG)",
+          "explanation": "Arrows without loops, used for causes and steps"
+        },
+        {
+          "id": "martingale",
+          "text": "Martingale",
+          "explanation": "Fair game whose expected next value is today's value"
+        },
+        {
+          "id": "nat",
+          "text": "Nat",
+          "explanation": "Information unit like the bit, using the number e"
+        },
+        {
+          "id": "evidence-lower-bound-elbo",
+          "text": "Evidence lower bound (ELBO)",
+          "explanation": "Stand-in goal for training variational autoencoders"
+        },
+        {
+          "id": "rank-of-a-matrix",
+          "text": "Rank of a matrix",
+          "explanation": "Number of truly different directions, low rank is behind LoRA"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: computer science",
+      "items": [
+        {
+          "id": "no-free-lunch-theorem",
+          "text": "No free lunch theorem",
+          "explanation": "No learning method is best on all problems"
+        },
+        {
+          "id": "statistical-learning-theory",
+          "text": "Statistical learning theory",
+          "explanation": "PAC learning, VC dimension: when learning from examples works"
+        },
+        {
+          "id": "kolmogorov-complexity",
+          "text": "Kolmogorov complexity",
+          "explanation": "Length of the shortest program that produces something"
+        },
+        {
+          "id": "simulated-annealing",
+          "text": "Simulated annealing",
+          "explanation": "Search that accepts some worse steps early to avoid getting stuck"
+        },
+        {
+          "id": "np-hardness",
+          "text": "NP-hardness",
+          "explanation": "Hardest problems among those whose answers are quick to check"
+        },
+        {
+          "id": "channel-capacity",
+          "text": "Channel capacity",
+          "explanation": "Most information a line can carry, used in hidden-message arguments"
+        },
+        {
+          "id": "turing-completeness",
+          "text": "Turing completeness",
+          "explanation": "A system able to compute everything any computer can"
+        },
+        {
+          "id": "busy-beaver",
+          "text": "Busy beaver",
+          "explanation": "Function that grows faster than anything computable"
+        },
+        {
+          "id": "church-turing-thesis",
+          "text": "Church-Turing thesis",
+          "explanation": "Everything computable can be computed by a simple ideal machine"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

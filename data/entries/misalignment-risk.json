@@ -1,0 +1,86 @@
+{
+  "name": "Misalignment risk",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-risk"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "alignment-problem",
+          "text": "Alignment problem",
+          "explanation": "Getting AI to pursue what its designers, users or humanity actually want, not something that looks similar"
+        },
+        {
+          "id": "outer-alignment-specification-problem",
+          "text": "Outer alignment (specification problem)",
+          "explanation": "Choosing a training objective that really captures what we want"
+        },
+        {
+          "id": "inner-alignment",
+          "text": "Inner alignment",
+          "explanation": "Making sure the trained system actually pursues the objective it was trained on, and not a stand-in that worked just as well during training"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "competence-failures-vs-alignment-failures",
+          "text": "Competence failures vs alignment failures",
+          "explanation": "The difference between a system that fails because it is not able and one that does something else on purpose"
+        },
+        {
+          "id": "heavy-tailed-misalignment-risk",
+          "text": "Heavy-tailed misalignment risk",
+          "explanation": "Argument of 2026 that a few rare severe incidents make up most of the total harm"
+        },
+        {
+          "id": "spread-of-misalignment-during-use",
+          "text": "Spread of misalignment during use",
+          "explanation": "Bad aims may pass from copy to copy after release"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-reward-seekers-are-the-likeliest-bad-outcome",
+          "text": "Whether reward seekers are the likeliest bad outcome",
+          "explanation": "Yes: it is what we already see and follows directly from training; no: aims that reach beyond training are worse"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "unfriendly-ai-ufai",
+          "text": "Unfriendly AI (UFAI)",
+          "explanation": "Superintelligence whose goals ignore human welfare"
+        },
+        {
+          "id": "infrastructure-profusion",
+          "text": "Infrastructure profusion",
+          "explanation": "Nick Bostrom: AI turns the world into machinery for a narrow goal",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "stamp-collector",
+          "text": "Stamp collector",
+          "explanation": "Rob Miles: machine turning the world into stamps, like the paperclip maximizer",
+          "resources": [
+            "deadly-truth-of-general-ai"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

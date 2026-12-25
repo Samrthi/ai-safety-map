@@ -1,0 +1,239 @@
+{
+  "name": "Goals",
+  "also_known_as": [],
+  "falls_under": [
+    "model-psychology"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "agency-goal-directedness",
+          "text": "Agency (goal-directedness)",
+          "explanation": "How far a system pursues goals by itself, through planning and action"
+        },
+        {
+          "id": "heuristic-goal-directedness",
+          "text": "Heuristic goal-directedness",
+          "explanation": "Pursuing goals by learned rules of thumb, without planning"
+        },
+        {
+          "id": "orthogonality-thesis",
+          "text": "Orthogonality thesis",
+          "explanation": "Almost any level of intelligence can be combined with almost any final goal, so being smart does not make an AI good"
+        },
+        {
+          "id": "shard-theory",
+          "text": "Shard theory",
+          "explanation": "Alex Turner and Quintin Pope's view that training creates many context-dependent drives (\"shards\") instead of one goal"
+        },
+        {
+          "id": "utility-engineering",
+          "text": "Utility engineering",
+          "explanation": "2025 study by Mantas Mazeika and others that claims large models have increasingly coherent preferences, some of them unwelcome"
+        },
+        {
+          "id": "long-term-consequentialism",
+          "text": "Long-term consequentialism",
+          "explanation": "Caring only about far-off results and about nothing on the way; the feared kind of goal"
+        }
+      ]
+    },
+    {
+      "list": "Kinds of goals",
+      "items": [
+        {
+          "id": "terminal-goal",
+          "text": "Terminal goal",
+          "explanation": "Something wanted for its own sake"
+        },
+        {
+          "id": "instrumental-goal",
+          "text": "Instrumental goal",
+          "explanation": "Something wanted because it helps to reach another goal"
+        },
+        {
+          "id": "proxy-goal",
+          "text": "Proxy goal",
+          "explanation": "A stand-in for what we really care about that is easier to measure"
+        },
+        {
+          "id": "beyond-episode-goal",
+          "text": "Beyond-episode goal",
+          "explanation": "A goal whose results lie after the training episode, which gives a model a reason to scheme"
+        },
+        {
+          "id": "behavioral-objective",
+          "text": "Behavioral objective",
+          "explanation": "The goal one would guess from what a system does"
+        }
+      ]
+    },
+    {
+      "list": "How goals change",
+      "items": [
+        {
+          "id": "goal-crystallization",
+          "text": "Goal crystallization",
+          "explanation": "Idea that a model's goals settle during training and then stop changing"
+        },
+        {
+          "id": "goal-drift",
+          "text": "Goal drift",
+          "explanation": "Goals shift bit by bit through further training, long tasks or reflection"
+        },
+        {
+          "id": "ontological-crisis",
+          "text": "Ontological crisis",
+          "explanation": "What happens to an agent's goals when its picture of the world changes"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "emergent-goal-directed-behavior",
+          "text": "Emergent goal-directed behavior",
+          "explanation": "Behavior aimed at a goal that nobody trained on purpose"
+        }
+      ]
+    },
+    {
+      "list": "About the orthogonality thesis",
+      "items": [
+        {
+          "id": "moral-realism-objection",
+          "text": "Moral realism objection",
+          "explanation": "Objection that if objective moral truths exist, a smart AI would find and follow them"
+        },
+        {
+          "id": "correlation-of-intelligence-and-kindness-in-humans",
+          "text": "Correlation of intelligence and kindness in humans",
+          "explanation": "Argument that cleverer people are often kinder, so clever AI might be too; other kinds of minds need not follow this"
+        },
+        {
+          "id": "too-weak-to-matter-objection",
+          "text": "'Too weak to matter' objection",
+          "explanation": "Objection that the thesis only says what is possible, not what is likely"
+        },
+        {
+          "id": "evidence-from-goal-misgeneralization",
+          "text": "Evidence from goal misgeneralization",
+          "explanation": "Experiments such as the CoinRun agent that learned to run right instead of getting the coin"
+        },
+        {
+          "id": "common-misreadings-of-the-thesis",
+          "text": "Common misreadings of the thesis",
+          "explanation": "It does not say that AI will have bad goals, only that intelligence does not guarantee good ones"
+        },
+        {
+          "id": "weak-vs-strong-orthogonality-thesis",
+          "text": "Weak vs strong orthogonality thesis",
+          "explanation": "Weak: some mind with any goal is possible. Strong: such a mind is no harder to build"
+        },
+        {
+          "id": "argument-that-an-agent-can-be-built-for-any-goal",
+          "text": "Argument that an agent can be built for any goal",
+          "explanation": "On paper one can write down an agent that pursues whatever you like; support for the orthogonality thesis"
+        },
+        {
+          "id": "objection-that-real-intelligence-questions-its-goals",
+          "text": "Objection that real intelligence questions its goals",
+          "explanation": "Objection that a really smart agent would examine its goals and might change them"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-language-models-have-goals-of-their-own",
+          "text": "Whether language models have goals of their own",
+          "explanation": "They can play any character, which speaks against it; training on long tasks seems to make them more goal-driven"
+        },
+        {
+          "id": "whether-smarter-minds-become-more-goal-driven-coherence-argu",
+          "text": "Whether smarter minds become more goal-driven (coherence arguments)",
+          "explanation": "The claim that agents without consistent preferences can be exploited, so advanced agents will look like utility maximizers; critics say it proves little"
+        },
+        {
+          "id": "whether-future-models-will-care-about-results-in-the-world",
+          "text": "Whether future models will care about results in the world",
+          "explanation": "Yes: long tasks reward planning for outcomes; not necessarily: models follow instructions and habits, and training can keep it so"
+        },
+        {
+          "id": "whether-models-have-values-or-only-imitate-them",
+          "text": "Whether models have values or only imitate them",
+          "explanation": "A model's answers about its values may not show what really guides its behavior"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "murder-gandhi",
+          "text": "Murder-Gandhi",
+          "explanation": "Scott Alexander: small steps that change one's values completely",
+          "resources": [
+            "schelling-fences-on-slippery-slopes"
+          ]
+        },
+        {
+          "id": "wantingness",
+          "text": "Wantingness",
+          "explanation": "Yudkowsky & Soares: acting as if one had goals",
+          "resources": [
+            "if-anyone-builds-it-everyone-dies"
+          ]
+        },
+        {
+          "id": "obliqueness-thesis",
+          "text": "Obliqueness thesis",
+          "explanation": "Jessica Taylor: intelligence and goals are neither separate nor tied",
+          "resources": [
+            "the-obliqueness-thesis"
+          ]
+        },
+        {
+          "id": "humean-theory-of-motivation",
+          "text": "Humean theory of motivation",
+          "explanation": "Knowledge alone moves nobody; used for orthogonality thesis"
+        },
+        {
+          "id": "general-purpose-search",
+          "text": "General-purpose search",
+          "explanation": "Retargetable search, one search process into which any goal fits"
+        },
+        {
+          "id": "intrinsification",
+          "text": "Intrinsification",
+          "explanation": "A means becomes a goal in itself"
+        },
+        {
+          "id": "kludge",
+          "text": "Kludge",
+          "explanation": "A mix of rules of thumb instead of one goal"
+        },
+        {
+          "id": "goal-slot",
+          "text": "Goal slot",
+          "explanation": "Idea that a model keeps its goal in one place, so it could be swapped"
+        },
+        {
+          "id": "prediction-orthogonality-thesis",
+          "text": "Prediction orthogonality thesis",
+          "explanation": "A text predictor can play agents with any goal"
+        },
+        {
+          "id": "direction-of-fit",
+          "text": "Direction of fit",
+          "explanation": "Beliefs should fit the world, wishes push the world to fit them"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

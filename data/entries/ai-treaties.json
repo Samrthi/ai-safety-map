@@ -1,0 +1,294 @@
+{
+  "name": "AI treaties",
+  "also_known_as": [],
+  "falls_under": [
+    "international-community"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "red-lines",
+          "text": "Red lines",
+          "explanation": "A limit that must never be crossed"
+        },
+        {
+          "id": "ai-non-proliferation",
+          "text": "AI non-proliferation",
+          "explanation": "Stopping dangerous AI from spreading to more states and actors, as the NPT does for nuclear weapons"
+        },
+        {
+          "id": "arms-control",
+          "text": "Arms control",
+          "explanation": "Agreements that limit weapons, with lessons on trust and checking"
+        },
+        {
+          "id": "confidence-building-measures-cbms",
+          "text": "Confidence-building measures (CBMs)",
+          "explanation": "Small steps such as hotlines that lower the danger of war"
+        },
+        {
+          "id": "reciprocal-snap-back-limits",
+          "text": "Reciprocal snap-back limits",
+          "explanation": "Limits that both sides lift together and that come back when one side breaks the deal"
+        },
+        {
+          "id": "breakout-time",
+          "text": "Breakout time",
+          "explanation": "How long a state would need to get a dangerous ability after leaving a treaty"
+        },
+        {
+          "id": "trust-but-verify-reagan",
+          "text": "Trust but verify (Reagan)",
+          "explanation": "Reagan's Russian proverb, the motto for treaties that need inspections",
+          "resources": [
+            "remarks-on-signing-the-intermediate-range-nuclear-forces"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "council-of-europe-framework-convention-on-ai-council-of-euro",
+          "text": "Council of Europe Framework Convention on AI (Council of Europe AI treaty)",
+          "explanation": "First binding international treaty on AI, opened for signature in September 2024"
+        },
+        {
+          "id": "conditional-ai-safety-treaty",
+          "text": "Conditional AI Safety Treaty",
+          "explanation": "Proposal that states agree to stop when evaluations show danger",
+          "resources": [
+            "there-is-a-solution-to-ais-existential-risk-problem"
+          ]
+        },
+        {
+          "id": "draft-treaty-against-premature-superintelligence-miri-2025",
+          "text": "Draft treaty against premature superintelligence (MIRI, 2025)",
+          "explanation": "It would limit the size of training runs and track AI chips to check this",
+          "resources": [
+            "an-international-agreement-to-prevent-the-premature-creation"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Treaty precedents",
+      "items": [
+        {
+          "id": "nuclear-non-proliferation-treaty-npt-treaty-on-the-non-proli",
+          "text": "Nuclear Non-Proliferation Treaty (NPT, Treaty on the Non-Proliferation of Nuclear Weapons)",
+          "explanation": "Deal between nuclear and non-nuclear states, used as a model and as a warning"
+        },
+        {
+          "id": "comprehensive-nuclear-test-ban-treaty-ctbt",
+          "text": "Comprehensive Nuclear-Test-Ban Treaty (CTBT)",
+          "explanation": "Treaty of 1996 against all nuclear tests; it is not in force, but its network of sensors works"
+        },
+        {
+          "id": "chemical-weapons-convention-cwc",
+          "text": "Chemical Weapons Convention (CWC)",
+          "explanation": "Treaty of 1993 with an inspection body, a model for controlling AI"
+        },
+        {
+          "id": "montreal-protocol",
+          "text": "Montreal Protocol",
+          "explanation": "The 1987 treaty that saved the ozone layer, the usual example of success"
+        },
+        {
+          "id": "baruch-plan",
+          "text": "Baruch Plan",
+          "explanation": "Failed US plan of 1946 to put atomic energy under international control, a common comparison"
+        },
+        {
+          "id": "biological-weapons-convention-bwc",
+          "text": "Biological Weapons Convention (BWC)",
+          "explanation": "1972 treaty that bans bioweapons but has no inspections"
+        },
+        {
+          "id": "organisation-for-the-prohibition-of-chemical-weapons-opcw",
+          "text": "Organisation for the Prohibition of Chemical Weapons (OPCW)",
+          "explanation": "Agency that inspects chemical plants, a model for checking AI"
+        },
+        {
+          "id": "outer-space-treaty-1967",
+          "text": "Outer Space Treaty (1967)",
+          "explanation": "Treaty of 1967 that bans nuclear weapons in space, a model for agreeing before a race gets hot"
+        },
+        {
+          "id": "cold-war-arms-control-salt-start-inf",
+          "text": "Cold War arms control (SALT, START, INF)",
+          "explanation": "Models for how rivals can limit weapons and check each other"
+        },
+        {
+          "id": "international-health-regulations",
+          "text": "International Health Regulations",
+          "explanation": "States must report dangerous outbreaks to the WHO; a model for reporting AI incidents"
+        },
+        {
+          "id": "basel-committee",
+          "text": "Basel Committee",
+          "explanation": "Central banks agree there on rules for all large banks without a treaty; a model for AI"
+        },
+        {
+          "id": "budapest-convention-computer-crime",
+          "text": "Budapest Convention (computer crime)",
+          "explanation": "The Council of Europe's treaty on computer crime, 2001"
+        },
+        {
+          "id": "kyoto-protocol-and-paris-agreement-climate",
+          "text": "Kyoto Protocol and Paris Agreement (climate)",
+          "explanation": "Climate treaties, cited for what world agreements can and can't do"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "global-call-for-ai-red-lines-2025",
+          "text": "Global Call for AI Red Lines (2025)",
+          "explanation": "Appeal at the UN in September 2025 for agreed bans by the end of 2026",
+          "resources": [
+            "global-call-for-ai-red-lines"
+          ]
+        },
+        {
+          "id": "gaps-in-the-council-of-europe-treaty-companies-armies",
+          "text": "Gaps in the Council of Europe treaty (companies, armies)",
+          "explanation": "Critics say that companies and armies are mostly left out"
+        },
+        {
+          "id": "huderia",
+          "text": "HUDERIA",
+          "explanation": "The Council of Europe's method for judging how an AI system affects human rights, democracy and the rule of law"
+        },
+        {
+          "id": "signing-vs-ratifying",
+          "text": "Signing vs ratifying",
+          "explanation": "A state that has only signed a treaty is not yet fully bound by it"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "escape-clause",
+          "text": "Escape clause",
+          "explanation": "Rule for leaving an agreement"
+        },
+        {
+          "id": "acheson-lilienthal-report",
+          "text": "Acheson-Lilienthal Report",
+          "explanation": "1946 US plan for world control of atomic energy",
+          "resources": [
+            "acheson-lilienthal-report"
+          ]
+        },
+        {
+          "id": "franck-report",
+          "text": "Franck Report",
+          "explanation": "1945 Manhattan Project scientists warn against using the bomb unannounced",
+          "resources": [
+            "franck-report"
+          ]
+        },
+        {
+          "id": "customary-law-and-jus-cogens",
+          "text": "Customary law and jus cogens",
+          "explanation": "Rules binding without a treaty; some never to be broken"
+        },
+        {
+          "id": "secure-chips-agreement",
+          "text": "Secure Chips Agreement",
+          "explanation": "NPT for AI: advanced chips only to states with checked AI rules",
+          "resources": [
+            "domestic-frontier-ai-regulation-an-iaea-for-ai-an-npt-for-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: treaties for comparison",
+      "items": [
+        {
+          "id": "hague-conventions",
+          "text": "Hague Conventions",
+          "explanation": "1899 and 1907 treaties on what is allowed in war"
+        },
+        {
+          "id": "washington-naval-treaty",
+          "text": "Washington Naval Treaty",
+          "explanation": "1922 limits on warships, rivals slowing a race"
+        },
+        {
+          "id": "antarctic-treaty",
+          "text": "Antarctic Treaty",
+          "explanation": "1959: keeps a continent free of armies, with inspection"
+        },
+        {
+          "id": "partial-test-ban-treaty",
+          "text": "Partial Test Ban Treaty",
+          "explanation": "1963 ban on nuclear tests above ground"
+        },
+        {
+          "id": "abm-treaty",
+          "text": "ABM Treaty",
+          "explanation": "1972 US-Soviet limit on missile defenses; US left"
+        },
+        {
+          "id": "law-of-the-sea",
+          "text": "Law of the Sea",
+          "explanation": "Treaty on oceans nobody owns, pattern for shared areas"
+        },
+        {
+          "id": "inf-treaty",
+          "text": "INF Treaty",
+          "explanation": "1987: US and Soviet Union gave up a class of missiles"
+        },
+        {
+          "id": "missile-technology-control-regime",
+          "text": "Missile Technology Control Regime",
+          "explanation": "MTCR: states agree not to sell large missiles; model for chip limits"
+        },
+        {
+          "id": "ottawa-treaty",
+          "text": "Ottawa Treaty",
+          "explanation": "1997 landmine ban pushed by citizens and small states"
+        },
+        {
+          "id": "rome-statute",
+          "text": "Rome Statute",
+          "explanation": "Treaty behind the International Criminal Court"
+        },
+        {
+          "id": "proliferation-security-initiative",
+          "text": "Proliferation Security Initiative",
+          "explanation": "States agree to stop ships carrying weapons of mass destruction"
+        },
+        {
+          "id": "un-declaration-on-human-cloning",
+          "text": "UN Declaration on Human Cloning",
+          "explanation": "2005 non-binding text, sign the world can agree not to build",
+          "resources": [
+            "united-nations-declaration-on-human-cloning"
+          ]
+        },
+        {
+          "id": "nationally-determined-contributions",
+          "text": "Nationally determined contributions",
+          "explanation": "Climate deal where each state sets its own goal"
+        },
+        {
+          "id": "treaty-on-the-prohibition-of-nuclear-weapons",
+          "text": "Treaty on the Prohibition of Nuclear Weapons",
+          "explanation": "TPNW: complete ban, in force since 2021"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

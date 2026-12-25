@@ -1,0 +1,117 @@
+{
+  "name": "Foundation model",
+  "also_known_as": [],
+  "falls_under": [
+    "training"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "multimodal-model-large-multimodal-model-lmm",
+          "text": "Multimodal model (Large multimodal model, LMM)",
+          "explanation": "A model that handles text together with images, sound or video"
+        },
+        {
+          "id": "frontier-model-frontier-ai",
+          "text": "Frontier model (Frontier AI)",
+          "explanation": "The most capable general models at a given time, which policy focuses on because new dangers show up there first"
+        },
+        {
+          "id": "general-purpose-ai-gpai",
+          "text": "General-purpose AI (GPAI)",
+          "explanation": "AI that can do many different tasks; the legal term of the EU AI Act"
+        },
+        {
+          "id": "modality",
+          "text": "Modality",
+          "explanation": "Kind of data, such as text, image, sound or video"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "large-language-models-llms-gpt-4-claude",
+          "text": "Large language models (LLMs: GPT-4, Claude)",
+          "explanation": "A very large neural network trained to predict text, the engine behind chatbots and most agents",
+          "mentions": [
+            "large-language-models"
+          ]
+        },
+        {
+          "id": "vision-models-dall-e-3-stable-diffusion",
+          "text": "Vision models (DALL-E 3, Stable Diffusion)",
+          "explanation": "Models that work with pictures; DALL-E 3 and Stable Diffusion turn text into images",
+          "mentions": [
+            "ai-applications"
+          ]
+        },
+        {
+          "id": "multimodal-models-gpt-4v-gemini",
+          "text": "Multimodal models (GPT-4V, Gemini)",
+          "explanation": "A model that handles text together with images, sound or video"
+        },
+        {
+          "id": "gato-generalist-agent",
+          "text": "Gato (generalist agent)",
+          "explanation": "DeepMind's 2022 model that did hundreds of tasks from games to robot control"
+        },
+        {
+          "id": "clip",
+          "text": "CLIP",
+          "explanation": "Model of 2021 that connects pictures and texts; basis of many image tools and safety studies"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "why-they-emerged-gpus-transformers-online-data",
+          "text": "Why they emerged (GPUs, transformers, online data)",
+          "explanation": "Cheap GPUs, the transformer design and huge amounts of online data made large models possible",
+          "mentions": [
+            "transformers"
+          ]
+        },
+        {
+          "id": "risks-power-centralization-homogenization-dual-use-capabilit",
+          "text": "Risks (power centralization, homogenization, dual-use capabilities, misalignment)",
+          "explanation": "One base model stands under many products, so its faults and its owner's power reach all of them",
+          "mentions": [
+            "misuse-risk",
+            "concentration-of-power"
+          ]
+        },
+        {
+          "id": "safety-challenges-of-training-limited-control-preserving-saf",
+          "text": "Safety challenges of training (limited control, preserving safety through adaptation, auditing)",
+          "explanation": "Makers control little of what a model learns, and later changes can remove its safety",
+          "mentions": [
+            "pre-training",
+            "post-training"
+          ]
+        },
+        {
+          "id": "frontier-versus-foundation-models-alphafold",
+          "text": "Frontier versus foundation models (AlphaFold)",
+          "explanation": "Foundation models are broad models adaptable to many tasks; frontier models are the most capable at a given time"
+        },
+        {
+          "id": "on-the-opportunities-and-risks-of-foundation-models-stanford",
+          "text": "On the Opportunities and Risks of Foundation Models (Stanford, 2021)",
+          "explanation": "2021 Stanford report that coined foundation model",
+          "resources": [
+            "on-the-opportunities-and-risks-of-foundation-models"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models"
+  ]
+}

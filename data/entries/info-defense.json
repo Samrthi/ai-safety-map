@@ -1,0 +1,202 @@
+{
+  "name": "Info-defense",
+  "also_known_as": [
+    "Protecting the information environment"
+  ],
+  "falls_under": [
+    "society"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "deepfake-detection",
+          "text": "Deepfake detection",
+          "explanation": "Finding faked images, voices or videos, a race that detectors often lose"
+        },
+        {
+          "id": "content-provenance-c2pa-standard",
+          "text": "Content provenance (C2PA standard)",
+          "explanation": "Industry standard that attaches a signed history to images and videos"
+        },
+        {
+          "id": "proof-of-personhood",
+          "text": "Proof of personhood",
+          "explanation": "Ways to prove that there is a human behind an account"
+        },
+        {
+          "id": "world-id",
+          "text": "World ID",
+          "explanation": "Sam Altman's project that proves a person is human by a scan of the eye"
+        },
+        {
+          "id": "watermarks-vs-provenance-data",
+          "text": "Watermarks vs provenance data",
+          "explanation": "A signal inside the picture, and a signed history attached to the file"
+        },
+        {
+          "id": "ai-for-epistemics",
+          "text": "AI for epistemics",
+          "explanation": "AI tools that help people find out what is true"
+        },
+        {
+          "id": "collective-intelligence-polis-taiwan",
+          "text": "Collective intelligence (Polis, Taiwan)",
+          "explanation": "Tools that help large groups to understand each other and decide, with Taiwan as the example"
+        },
+        {
+          "id": "reliability-tracking",
+          "text": "Reliability tracking",
+          "explanation": "Compare what public figures said with what happened, and publish their score"
+        },
+        {
+          "id": "epistemic-virtue-evaluations",
+          "text": "Epistemic virtue evaluations",
+          "explanation": "Tests of whether an AI helps people think well: honest, calibrated and without flattery"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-watermarks-and-labels-help",
+          "text": "Whether watermarks and labels help",
+          "explanation": "Yes: people and platforms can see where a picture comes from; hardly: marks are easy to remove, and liars don't use them"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "epistemic-extortion",
+          "text": "Epistemic extortion",
+          "explanation": "Shoshana Zuboff: accept today's harms to be saved from future doom"
+        },
+        {
+          "id": "synthid",
+          "text": "SynthID",
+          "explanation": "Google's watermark for AI content"
+        },
+        {
+          "id": "ai-text-detector",
+          "text": "AI text detector",
+          "explanation": "Guesses whether text is from AI, many false alarms"
+        },
+        {
+          "id": "metadata-stripping",
+          "text": "Metadata stripping",
+          "explanation": "Files lose their proof of origin when sent"
+        },
+        {
+          "id": "analog-hole",
+          "text": "Analog hole",
+          "explanation": "A photo of a screen carries no label"
+        },
+        {
+          "id": "community-notes",
+          "text": "Community notes",
+          "explanation": "Users correct false posts together"
+        },
+        {
+          "id": "paper-mills",
+          "text": "Paper mills",
+          "explanation": "Businesses selling fake research papers, now helped by AI"
+        },
+        {
+          "id": "cognitive-warfare",
+          "text": "Cognitive warfare",
+          "explanation": "Attacks on how people think and decide"
+        },
+        {
+          "id": "generative-engine-optimization-geo",
+          "text": "Generative engine optimization (GEO)",
+          "explanation": "Writing pages so chatbots quote them"
+        },
+        {
+          "id": "vegetative-electron-microscopy",
+          "text": "Vegetative electron microscopy",
+          "explanation": "Nonsense phrase that spread from training data into papers"
+        },
+        {
+          "id": "scigen",
+          "text": "SCIgen",
+          "explanation": "MIT students' program that writes nonsense papers, some got accepted"
+        },
+        {
+          "id": "oil-spill-in-the-information-world",
+          "text": "Oil spill in the information world",
+          "explanation": "Emily Bender: flood of false AI texts",
+          "resources": [
+            "ensuring-safe-secure-and-trustworthy-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of: public debate",
+      "items": [
+        {
+          "id": "truth-decay",
+          "text": "Truth decay",
+          "explanation": "RAND: the shrinking role of facts in public life",
+          "resources": [
+            "truth-decay"
+          ]
+        },
+        {
+          "id": "marketplace-of-ideas",
+          "text": "Marketplace of ideas",
+          "explanation": "Truth wins when ideas compete freely"
+        },
+        {
+          "id": "public-sphere",
+          "text": "Public sphere",
+          "explanation": "Habermas: shared space where citizens discuss public matters",
+          "resources": [
+            "the-structural-transformation-of-the-public-sphere"
+          ]
+        },
+        {
+          "id": "spiral-of-silence",
+          "text": "Spiral of silence",
+          "explanation": "Noelle-Neumann: people hide views they think are unpopular",
+          "resources": [
+            "the-spiral-of-silence"
+          ]
+        },
+        {
+          "id": "false-balance",
+          "text": "False balance",
+          "explanation": "Two sides shown as equal although evidence favors one"
+        },
+        {
+          "id": "information-overload",
+          "text": "Information overload",
+          "explanation": "So much information that people understand less and decide worse"
+        },
+        {
+          "id": "media-literacy",
+          "text": "Media literacy",
+          "explanation": "Ability to find, judge and create information in media"
+        },
+        {
+          "id": "inoculation-theory",
+          "text": "Inoculation theory",
+          "explanation": "Prebunking, warn people in advance so they resist manipulation"
+        },
+        {
+          "id": "infosphere",
+          "text": "Infosphere",
+          "explanation": "Luciano Floridi: the whole world of information",
+          "resources": [
+            "the-fourth-revolution"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

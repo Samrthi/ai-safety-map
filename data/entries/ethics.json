@@ -1,0 +1,250 @@
+{
+  "name": "Ethics",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-safety-field"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "three-laws-of-robotics",
+          "text": "Three Laws of Robotics",
+          "explanation": "Isaac Asimov's fictional rules; the stories themselves show that they do not work",
+          "resources": [
+            "i-robot"
+          ]
+        },
+        {
+          "id": "techno-solutionism",
+          "text": "Techno-solutionism",
+          "explanation": "Belief that technology solves social problems"
+        },
+        {
+          "id": "sociotechnical-imaginary",
+          "text": "Sociotechnical imaginary",
+          "explanation": "Shared picture of the future, such as \"the race to AGI\", that steers money and laws"
+        },
+        {
+          "id": "moral-distance",
+          "text": "Moral distance",
+          "explanation": "The further away the people a decision hits, the less responsible one feels"
+        },
+        {
+          "id": "explicability",
+          "text": "Explicability",
+          "explanation": "Fifth principle next to the classic four of medical ethics: AI must be understandable, and somebody must answer for it"
+        },
+        {
+          "id": "moral-enhancement-by-ai",
+          "text": "Moral enhancement by AI",
+          "explanation": "Idea that AI could help people to make better moral choices"
+        }
+      ]
+    },
+    {
+      "list": "Directions in AI ethics",
+      "items": [
+        {
+          "id": "machine-ethics",
+          "text": "Machine ethics",
+          "explanation": "How to build machines that make moral decisions"
+        },
+        {
+          "id": "robot-ethics",
+          "text": "Robot ethics",
+          "explanation": "Ethics of building and using robots, for example in care, war and at home"
+        },
+        {
+          "id": "responsible-ai-rai",
+          "text": "Responsible AI (RAI)",
+          "explanation": "Corporate and academic umbrella term for building AI ethically, with a focus on fairness, privacy, transparency and accountability"
+        },
+        {
+          "id": "human-centered-ai-hcai",
+          "text": "Human-centered AI (HCAI)",
+          "explanation": "Movement that wants AI built around human control and human needs"
+        },
+        {
+          "id": "trustworthy-ai",
+          "text": "Trustworthy AI",
+          "explanation": "Policy umbrella term for AI that is lawful, robust, fair, explainable and accountable, used above all in the EU and by NIST"
+        },
+        {
+          "id": "fairness-accountability-and-transparency-facct",
+          "text": "Fairness, accountability and transparency (FAccT)",
+          "explanation": "Research community around the ACM FAccT conference"
+        },
+        {
+          "id": "critical-ai-studies",
+          "text": "Critical AI studies",
+          "explanation": "Research that looks at AI as a matter of power, labor and politics"
+        },
+        {
+          "id": "science-and-technology-studies-sts",
+          "text": "Science and technology studies (STS)",
+          "explanation": "Field that studies how society and technology shape each other"
+        },
+        {
+          "id": "feminist-decolonial-and-indigenous-ai-ethics",
+          "text": "Feminist, decolonial and indigenous AI ethics",
+          "explanation": "Schools that ask whose knowledge and interests count"
+        }
+      ]
+    },
+    {
+      "list": "Well-known texts",
+      "items": [
+        {
+          "id": "computer-power-and-human-reason-weizenbaum-1976",
+          "text": "Computer Power and Human Reason (Weizenbaum, 1976)",
+          "explanation": "Weizenbaum's book of 1976: machines should not replace judges, carers or therapists",
+          "resources": [
+            "computer-power-and-human-reason"
+          ]
+        },
+        {
+          "id": "belmont-report",
+          "text": "Belmont Report",
+          "explanation": "American report of 1979 with the basic rules for research on people: respect, do good, be fair",
+          "resources": [
+            "the-belmont-report"
+          ]
+        },
+        {
+          "id": "do-artifacts-have-politics-winner-1980",
+          "text": "Do Artifacts Have Politics? (Winner, 1980)",
+          "explanation": "Langdon Winner's essay of 1980: the way things are built already contains power",
+          "resources": [
+            "do-artifacts-have-politics"
+          ]
+        },
+        {
+          "id": "the-californian-ideology-1995",
+          "text": "The Californian Ideology (1995)",
+          "explanation": "Essay of 1995 on Silicon Valley's mix of free market faith and hippie ideals",
+          "resources": [
+            "the-californian-ideology"
+          ]
+        },
+        {
+          "id": "weapons-of-math-destruction-o-neil-2016",
+          "text": "Weapons of Math Destruction (O'Neil, 2016)",
+          "explanation": "Cathy O'Neil's 2016 book on unfair scoring",
+          "resources": [
+            "weapons-of-math-destruction"
+          ]
+        },
+        {
+          "id": "ethics-guidelines-for-trustworthy-ai-eu-2019",
+          "text": "Ethics Guidelines for Trustworthy AI (EU, 2019)",
+          "explanation": "Seven demands of an EU expert group in 2019, the forerunner of the AI Act",
+          "resources": [
+            "ethics-guidelines-for-trustworthy-ai"
+          ]
+        },
+        {
+          "id": "on-the-dangers-of-stochastic-parrots-bender-gebru-et-al-2021",
+          "text": "On the Dangers of Stochastic Parrots (Bender, Gebru et al., 2021)",
+          "explanation": "2021 paper by Emily Bender, Timnit Gebru and others on size, bias, cost and false meaning in language models",
+          "resources": [
+            "on-the-dangers-of-stochastic-parrots"
+          ]
+        },
+        {
+          "id": "the-ethics-of-advanced-ai-assistants-google-deepmind-2024",
+          "text": "The Ethics of Advanced AI Assistants (Google DeepMind, 2024)",
+          "explanation": "Long report by Iason Gabriel and others on assistants that act for people",
+          "resources": [
+            "the-ethics-of-advanced-ai-assistants"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "ai-ethics-vs-ai-safety",
+          "text": "AI ethics vs. AI safety",
+          "explanation": "Tension between people who work on future catastrophe and people who work on present harm, over money, attention and politics"
+        },
+        {
+          "id": "principles-of-ai-ethics",
+          "text": "Principles of AI ethics",
+          "explanation": "Hundreds of lists that agree on transparency, fairness, no harm, responsibility and privacy"
+        },
+        {
+          "id": "gap-between-principles-and-practice",
+          "text": "Gap between principles and practice",
+          "explanation": "Difficulty of turning such lists into real decisions"
+        },
+        {
+          "id": "top-down-vs-bottom-up-machine-ethics",
+          "text": "Top-down vs bottom-up machine ethics",
+          "explanation": "Giving a machine moral rules, or letting it learn morals from examples"
+        },
+        {
+          "id": "firing-of-timnit-gebru-google-2020",
+          "text": "Firing of Timnit Gebru (Google, 2020)",
+          "explanation": "Google's dismissal of the co-leader of its ethics team in December 2020, over the paper on \"stochastic parrots\""
+        },
+        {
+          "id": "broader-impact-statements-neurips-2020",
+          "text": "Broader impact statements (NeurIPS, 2020)",
+          "explanation": "In 2020 the conference NeurIPS asked authors to write about harms of their work; later softened to a checklist"
+        },
+        {
+          "id": "who-speaks-for-those-affected",
+          "text": "Who speaks for those affected",
+          "explanation": "How can people take part in decisions without being used as decoration?"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-ethical-principles-for-ai-change-anything",
+          "text": "Whether ethical principles for AI change anything",
+          "explanation": "No: nobody enforces them; yes: they are being turned step by step into rules and checks"
+        },
+        {
+          "id": "whether-present-harms-or-future-risks-come-first",
+          "text": "Whether present harms or future risks come first",
+          "explanation": "Present: real people are hurt now; future: extinction would end everything; many say the same tools help with both"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "safety-theater",
+          "text": "Safety theater",
+          "explanation": "Measures that only look like care"
+        },
+        {
+          "id": "moor-s-four-kinds-of-ethical-agents",
+          "text": "Moor's four kinds of ethical agents",
+          "explanation": "From mere effects to full moral judgment"
+        },
+        {
+          "id": "philosophy-with-a-deadline",
+          "text": "Philosophy with a deadline",
+          "explanation": "Nick Bostrom: old moral questions AI forces us to answer soon",
+          "resources": [
+            "superintelligence-book"
+          ]
+        },
+        {
+          "id": "actor-network-theory",
+          "text": "Actor-network theory",
+          "explanation": "Studies people, machines and papers as one web"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

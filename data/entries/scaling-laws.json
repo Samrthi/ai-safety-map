@@ -1,0 +1,158 @@
+{
+  "name": "Scaling laws",
+  "also_known_as": [],
+  "falls_under": [
+    "ai-progress"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "kaplan-et-al-scaling-laws-openai-2020",
+          "text": "Kaplan et al. scaling laws (OpenAI, 2020)",
+          "explanation": "Paper showing that model loss falls smoothly, as a power law, with more size, data and compute",
+          "resources": [
+            "scaling-laws-for-neural-language-models"
+          ]
+        },
+        {
+          "id": "chinchilla-optimality-hoffmann-et-al-2022",
+          "text": "Chinchilla optimality (Hoffmann et al., 2022)",
+          "explanation": "Paper showing that model size and data should grow together; many models were too big and undertrained",
+          "resources": [
+            "training-compute-optimal-large-language-models"
+          ]
+        },
+        {
+          "id": "broken-neural-scaling-laws-bnsl-caballero-et-al-2023",
+          "text": "Broken neural scaling laws (BNSL, Caballero et al., 2023)",
+          "explanation": "Formula for performance that jumps, stalls or gets worse before it gets better",
+          "resources": [
+            "broken-neural-scaling-laws"
+          ]
+        },
+        {
+          "id": "power-laws",
+          "text": "Power laws",
+          "explanation": "A fixed relative change in one quantity gives a fixed relative change in another; the shape of scaling laws"
+        },
+        {
+          "id": "doubling-time",
+          "text": "Doubling time",
+          "explanation": "How long it takes for something, such as training compute or task length, to double"
+        },
+        {
+          "id": "overtraining",
+          "text": "Overtraining",
+          "explanation": "Training a small model on more data than needed, because it is cheap to use later"
+        },
+        {
+          "id": "c-6nd",
+          "text": "C = 6ND",
+          "explanation": "Training compute is about six times the number of parameters times the number of tokens"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "variables-compute-parameters-data-accuracy",
+          "text": "Variables (Compute, Parameters, Data, Accuracy)",
+          "explanation": "The four quantities that scaling laws connect",
+          "mentions": [
+            "ai-progress",
+            "pre-training"
+          ]
+        },
+        {
+          "id": "why-labs-need-them-resource-allocation",
+          "text": "Why labs need them (resource allocation)",
+          "explanation": "Labs use them to decide how to split compute between model size and data",
+          "mentions": [
+            "ai-investment"
+          ]
+        },
+        {
+          "id": "growth-trends-parameters-data-compute",
+          "text": "Growth trends (parameters, data, compute)",
+          "explanation": "How fast the largest models grow; their training compute has grown about four to five times a year (Epoch AI)",
+          "mentions": [
+            "data-centers"
+          ]
+        },
+        {
+          "id": "data-efficiency-of-larger-models-kaplan-et-al-2020",
+          "text": "Data efficiency of larger models (Kaplan et al., 2020)",
+          "explanation": "Kaplan found that larger models reach the same loss with fewer training examples",
+          "resources": [
+            "scaling-laws-for-neural-language-models"
+          ]
+        },
+        {
+          "id": "limitations",
+          "text": "Limitations",
+          "explanation": "They predict the average error, not which abilities appear or how useful a model is"
+        },
+        {
+          "id": "three-kinds-of-scaling-pre-training-post-training-test-time",
+          "text": "Three kinds of scaling (pre-training, post-training, test-time)",
+          "explanation": "Making models better by more pretraining, more post-training or more thinking at answer time"
+        },
+        {
+          "id": "open-question-of-why-scaling-laws-hold",
+          "text": "Open question of why scaling laws hold",
+          "explanation": "No agreed theory explains the smooth curves"
+        },
+        {
+          "id": "scaling-of-reinforcement-learning",
+          "text": "Scaling of reinforcement learning",
+          "explanation": "Newer models spend much more computing power on learning by trial, whose limits are unclear"
+        },
+        {
+          "id": "training-inference-trade-off",
+          "text": "Training-inference trade-off",
+          "explanation": "One can train less and think longer, or the other way round"
+        },
+        {
+          "id": "how-training-compute-is-estimated-epoch-ai",
+          "text": "How training compute is estimated (Epoch AI)",
+          "explanation": "Count the operations in training, or multiply chips, days and use; Epoch AI collects the results",
+          "resources": [
+            "estimating-training-compute-of-deep-learning-models"
+          ]
+        },
+        {
+          "id": "pretraining-loss-as-a-measure-of-progress",
+          "text": "Pretraining loss as a measure of progress",
+          "explanation": "Companies now show how well their raw models guess the next word; at OpenAI the error has fallen fast since early 2026"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-reinforcement-learning-scales-as-well-as-pre-trainin",
+          "text": "Whether reinforcement learning scales as well as pre-training",
+          "explanation": "No: each long attempt teaches the model only little; others say the gains follow a curve that small runs can foretell"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "isoflop",
+          "text": "IsoFLOP",
+          "explanation": "Train models of several sizes at equal cost to find the best size"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

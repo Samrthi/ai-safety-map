@@ -1,0 +1,21 @@
+{
+  "title": "Appendix: Discussion on LLMs",
+  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+  "by": [],
+  "platform": "AI Safety Atlas",
+  "type": "article",
+  "published": null,
+  "words": 4252,
+  "minutes": null,
+  "explains": [
+    "large-language-models",
+    "machine-understanding",
+    "hallucination",
+    "reasoning",
+    "learning-paradigms",
+    "scaffolding",
+    "robustness"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

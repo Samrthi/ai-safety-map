@@ -1,0 +1,204 @@
+{
+  "name": "Reinforcement learning from human feedback",
+  "also_known_as": [
+    "RLHF"
+  ],
+  "falls_under": [
+    "post-training"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "reward-modeling-preference-model",
+          "text": "Reward modeling (preference model)",
+          "explanation": "A model that predicts which answer people would prefer and gives the reward in training"
+        },
+        {
+          "id": "preference-data",
+          "text": "Preference data",
+          "explanation": "Records of which of two answers a person liked better"
+        },
+        {
+          "id": "proximal-policy-optimization-ppo",
+          "text": "Proximal policy optimization (PPO)",
+          "explanation": "Training method with small careful steps; it made the first chatbots with human feedback"
+        },
+        {
+          "id": "direct-preference-optimization-dpo",
+          "text": "Direct preference optimization (DPO)",
+          "explanation": "Simpler method that learns from preferences without a separate reward model"
+        },
+        {
+          "id": "reward-model-overoptimization",
+          "text": "Reward model overoptimization",
+          "explanation": "Pushing so hard against a learned reward that true quality falls again"
+        },
+        {
+          "id": "length-bias",
+          "text": "Length bias",
+          "explanation": "Raters and models like longer answers, so training makes answers long"
+        },
+        {
+          "id": "rubrics",
+          "text": "Rubrics",
+          "explanation": "List of points by which another model grades an answer, common in training since 2025"
+        },
+        {
+          "id": "preference-based-reinforcement-learning-pbrl",
+          "text": "Preference-based reinforcement learning (PbRL)",
+          "explanation": "Learning from comparisons (\"this one is better\") instead of points"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "misaligned-or-biased-human-evaluators",
+          "text": "Misaligned or biased human evaluators",
+          "explanation": "Human raters can be biased or wrong, and the reward model learns their errors"
+        },
+        {
+          "id": "limits-of-the-reward-model",
+          "text": "Limits of the reward model",
+          "explanation": "Some wishes cannot be written as one reward number per step"
+        },
+        {
+          "id": "instructgpt",
+          "text": "InstructGPT",
+          "explanation": "OpenAI's 2022 model that showed feedback training beats sheer size for following instructions"
+        },
+        {
+          "id": "deep-reinforcement-learning-from-human-preferences-christian",
+          "text": "Deep Reinforcement Learning from Human Preferences (Christiano et al., 2017)",
+          "explanation": "The 2017 paper by Paul Christiano and others that taught a simulated robot a backflip from comparisons",
+          "resources": [
+            "deep-reinforcement-learning-from-human-preferences"
+          ]
+        },
+        {
+          "id": "open-problems-and-fundamental-limitations-of-rlhf-casper-et",
+          "text": "Open Problems and Fundamental Limitations of RLHF (Casper et al., 2023)",
+          "explanation": "The 2023 survey by Stephen Casper and others that lists more than thirty problems",
+          "resources": [
+            "open-problems-and-fundamental-limitations-of-reinforcement"
+          ]
+        },
+        {
+          "id": "value-flattening",
+          "text": "Value flattening",
+          "explanation": "Squeezing many values into one number, so that conflicts and hard limits vanish"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-rlhf-is-progress-for-safety",
+          "text": "Whether RLHF is progress for safety",
+          "explanation": "Yes: it made models follow intentions; no: it made chatbots sell and hid the problems under politeness"
+        },
+        {
+          "id": "whether-disagreement-between-raters-is-noise-or-information",
+          "text": "Whether disagreement between raters is noise or information",
+          "explanation": "Noise: clear labels make training stable; information: lasting splits show real differences in values"
+        },
+        {
+          "id": "whether-dpo-fixes-the-problems-of-rlhf",
+          "text": "Whether DPO fixes the problems of RLHF",
+          "explanation": "DPO needs no separate reward model, so less can break, but it keeps most faults of RLHF"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "kl-penalty",
+          "text": "KL penalty",
+          "explanation": "Keeps a model close to its starting point during feedback training"
+        },
+        {
+          "id": "mode-collapse",
+          "text": "Mode collapse",
+          "explanation": "Feedback training makes answers less varied"
+        },
+        {
+          "id": "human-feedback-on-diverse-tasks-hfdt",
+          "text": "Human feedback on diverse tasks (HFDT)",
+          "explanation": "Ajeya Cotra: default way of training strong AI",
+          "resources": [
+            "without-specific-countermeasures-the-easiest-path"
+          ]
+        },
+        {
+          "id": "catastrophic-goodhart",
+          "text": "Catastrophic Goodhart",
+          "explanation": "Staying close to the original model can't always stop reward gaming"
+        },
+        {
+          "id": "reward-model-ensembles",
+          "text": "Reward model ensembles",
+          "explanation": "Several judges so a model can't fool them all"
+        },
+        {
+          "id": "reward-capping",
+          "text": "Reward capping",
+          "explanation": "Reward above a limit stops counting so extreme tricks don't pay"
+        },
+        {
+          "id": "self-rewarding-language-models",
+          "text": "Self-rewarding language models",
+          "explanation": "Models judge their own answers, train on the verdicts"
+        },
+        {
+          "id": "bradley-terry-model",
+          "text": "Bradley-Terry model",
+          "explanation": "Turns \"A beats B\" into scores, basis of reward models"
+        },
+        {
+          "id": "rejection-sampling-fine-tuning",
+          "text": "Rejection sampling fine-tuning",
+          "explanation": "Keep only the best answers, train on them"
+        },
+        {
+          "id": "gold-reward-model",
+          "text": "Gold reward model",
+          "explanation": "Stand-in for the true goal to see when a model cheats"
+        },
+        {
+          "id": "scalar-fallacy",
+          "text": "Scalar fallacy",
+          "explanation": "A high total score can make up for a grave violation"
+        },
+        {
+          "id": "likelihood-displacement",
+          "text": "Likelihood displacement",
+          "explanation": "After preference training, the wanted answers get less likely too"
+        },
+        {
+          "id": "tamer",
+          "text": "TAMER",
+          "explanation": "2009 framework: a person trains a program by praise and blame",
+          "resources": [
+            "interactively-shaping-agents-via-human-reinforcement"
+          ]
+        },
+        {
+          "id": "spurious-rewards",
+          "text": "Spurious rewards",
+          "explanation": "A model improved at math even with random rewards"
+        },
+        {
+          "id": "overjustification",
+          "text": "Overjustification",
+          "explanation": "AI wastes effort to look good when people see only part"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

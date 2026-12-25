@@ -1,0 +1,176 @@
+{
+  "name": "AI applications",
+  "also_known_as": [],
+  "falls_under": [
+    "building-on-models"
+  ],
+  "to_know": [
+    {
+      "list": "Software development",
+      "items": [
+        {
+          "id": "vibe-coding",
+          "text": "Vibe coding",
+          "explanation": "Building software by describing it to a model without reading the code; coined by Andrej Karpathy in 2025"
+        },
+        {
+          "id": "claude-code-ai-software-development",
+          "text": "Claude Code (AI software development)",
+          "explanation": "Anthropic's agent that reads, writes and runs code in a real project"
+        },
+        {
+          "id": "agentic-engineering",
+          "text": "Agentic engineering",
+          "explanation": "Building software by directing agents and checking their work"
+        },
+        {
+          "id": "insecure-ai-written-code",
+          "text": "Insecure AI-written code",
+          "explanation": "Models write code with known weaknesses"
+        }
+      ]
+    },
+    {
+      "list": "Content generation (images, video, worlds)",
+      "items": [
+        {
+          "id": "generative-adversarial-networks-gans",
+          "text": "Generative adversarial networks (GANs)",
+          "explanation": "Two networks compete, one makes fakes and one detects them; the first wave of deepfakes came from this"
+        },
+        {
+          "id": "ai-slop",
+          "text": "AI slop",
+          "explanation": "Masses of cheap machine-made content"
+        },
+        {
+          "id": "midjourney",
+          "text": "Midjourney",
+          "explanation": "Popular AI image generator that makes pictures from text prompts"
+        },
+        {
+          "id": "image-editing-e-g-gemini-3-pro-image",
+          "text": "Image editing (e.g. Gemini 3 Pro Image)",
+          "explanation": "Using AI to change parts of an existing picture from a text instruction",
+          "mentions": [
+            "foundation-model"
+          ]
+        },
+        {
+          "id": "sora-2",
+          "text": "Sora 2",
+          "explanation": "OpenAI's video generator of 2025, which also makes sound"
+        },
+        {
+          "id": "interactive-generated-worlds-genie-3",
+          "text": "Interactive generated worlds (Genie 3)",
+          "explanation": "Google DeepMind's 2025 model that turns text into a world one can walk through",
+          "mentions": [
+            "machine-understanding"
+          ]
+        },
+        {
+          "id": "generative-ai-genai",
+          "text": "Generative AI (GenAI)",
+          "explanation": "Models that produce new text, images, sound, video or code"
+        },
+        {
+          "id": "signs-of-ai-writing-wikipedia-s-list",
+          "text": "Signs of AI writing (Wikipedia's list)",
+          "explanation": "Wikipedia's list of habits that give away texts written by AI"
+        }
+      ]
+    },
+    {
+      "list": "Robotics",
+      "items": [
+        {
+          "id": "industrial-robots",
+          "text": "Industrial robots",
+          "explanation": "Robot arms in factories for tasks such as welding and assembly"
+        },
+        {
+          "id": "warehouse-robots-amazon-hercules-boston-dynamics-stretch",
+          "text": "Warehouse robots (Amazon Hercules, Boston Dynamics Stretch)",
+          "explanation": "Robots that lift and move goods in warehouses"
+        },
+        {
+          "id": "humanoid-robots",
+          "text": "Humanoid robots",
+          "explanation": "Robot with a human shape; with language models inside, the way for AI into physical work"
+        },
+        {
+          "id": "robot-control-models-rt-1-rt-2",
+          "text": "Robot control models (RT-1, RT-2)",
+          "explanation": "Google's models of 2022 and 2023 that steer a robot arm from pictures and words"
+        },
+        {
+          "id": "manipulation-learned-from-human-demonstrations",
+          "text": "Manipulation learned from human demonstrations",
+          "explanation": "Robots learn a task by copying recorded human demonstrations"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "workslop",
+          "text": "Workslop",
+          "explanation": "Work that looks good but has no substance"
+        },
+        {
+          "id": "object-detection",
+          "text": "Object detection",
+          "explanation": "Finding things in a picture, used in cars, cameras and weapons"
+        },
+        {
+          "id": "affective-computing",
+          "text": "Affective computing",
+          "explanation": "Machines that read or show feelings"
+        },
+        {
+          "id": "robotic-process-automation-rpa",
+          "text": "Robotic process automation (RPA)",
+          "explanation": "Clicks through office tasks by fixed rules"
+        },
+        {
+          "id": "vision-language-action-model-vla",
+          "text": "Vision-language-action model (VLA)",
+          "explanation": "Turns pictures and instructions into robot movements"
+        },
+        {
+          "id": "mlops",
+          "text": "MLOps",
+          "explanation": "Running learned models in daily use, from updates to monitoring"
+        },
+        {
+          "id": "bicycles-for-the-mind",
+          "text": "Bicycles for the mind",
+          "explanation": "Tools that strengthen people instead of thinking for them"
+        },
+        {
+          "id": "cobot",
+          "text": "Cobot",
+          "explanation": "Collaborative robot that works close to people"
+        },
+        {
+          "id": "google-duplex",
+          "text": "Google Duplex",
+          "explanation": "Phone assistant of 2018 that sounded human"
+        },
+        {
+          "id": "mundane-utility",
+          "text": "Mundane utility",
+          "explanation": "Zvi Mowshowitz: everyday use of today's AI",
+          "resources": [
+            "ai-1-sydney-and-bing"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities"
+  ]
+}

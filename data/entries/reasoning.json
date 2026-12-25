@@ -1,0 +1,147 @@
+{
+  "name": "Reasoning",
+  "also_known_as": [],
+  "falls_under": [
+    "capabilities"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "chain-of-thought-reasoning-chain-of-thought-cot",
+          "text": "Chain-of-thought reasoning (chain of thought, CoT)",
+          "explanation": "The model writes intermediate steps before its answer, which improves results and gives overseers something to read"
+        },
+        {
+          "id": "system-1-and-system-2-reasoning-kahneman",
+          "text": "System 1 and System 2 reasoning (Kahneman)",
+          "explanation": "Kahneman: System 1 is fast and intuitive thinking, System 2 is slow and deliberate",
+          "resources": [
+            "thinking-fast-and-slow"
+          ]
+        },
+        {
+          "id": "reasoning-models-large-reasoning-model-lrm",
+          "text": "Reasoning models (Large reasoning model, LRM)",
+          "explanation": "A model trained with reinforcement learning to think at length before answering, starting with OpenAI's o1 in September 2024"
+        },
+        {
+          "id": "inference-time-scaling-test-time-compute",
+          "text": "Inference-time scaling (Test-time compute)",
+          "explanation": "Spending more computation on each answer instead of on training"
+        },
+        {
+          "id": "thinking-budget",
+          "text": "Thinking budget",
+          "explanation": "Setting for how long a model may think before it answers"
+        },
+        {
+          "id": "verifiers",
+          "text": "Verifiers",
+          "explanation": "A program or model that checks another model's answers"
+        },
+        {
+          "id": "neuralese",
+          "text": "Neuralese",
+          "explanation": "Reasoning in internal vectors instead of words, which people could no longer read"
+        }
+      ]
+    },
+    {
+      "list": "Examples",
+      "items": [
+        {
+          "id": "openai-o1",
+          "text": "OpenAI o1",
+          "explanation": "OpenAI's first reasoning model, released in September 2024"
+        },
+        {
+          "id": "deepseek-r1",
+          "text": "DeepSeek-R1",
+          "explanation": "Chinese open-weight models that shook markets in January 2025 with strong results at low cost"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "thinking-time-versus-accuracy",
+          "text": "Thinking time versus accuracy",
+          "explanation": "Models often do better with more time to think, with diminishing returns"
+        },
+        {
+          "id": "high-compute-versus-low-compute-results",
+          "text": "High-compute versus low-compute results",
+          "explanation": "The same model scores better when it gets much more computing for each question"
+        },
+        {
+          "id": "math-olympiad-results-imo-2025",
+          "text": "Math olympiad results (IMO 2025)",
+          "explanation": "In July 2025 models of OpenAI and Google DeepMind reached gold medal level"
+        },
+        {
+          "id": "depth-limits-of-transformers-del-tang-et-al-2023",
+          "text": "Depth limits of transformers (Delétang et al., 2023)",
+          "explanation": "Paper that tests which kinds of rules transformers can and cannot carry over to longer inputs",
+          "resources": [
+            "neural-networks-and-the-chomsky-hierarchy"
+          ]
+        },
+        {
+          "id": "reinforcement-learning-on-checkable-answers-rl-with-verifiab",
+          "text": "Reinforcement learning on checkable answers (RL with verifiable rewards, RLVR)",
+          "explanation": "Reinforcement learning where the reward comes from an automatic check, such as a correct math answer"
+        },
+        {
+          "id": "how-models-check-their-own-work",
+          "text": "How models check their own work",
+          "explanation": "Reasoning models try a step again, compare results or work backward before they answer"
+        },
+        {
+          "id": "two-step-reasoning-without-writing-it-down",
+          "text": "Two-step reasoning without writing it down",
+          "explanation": "Models can sometimes join two facts without writing anything down"
+        },
+        {
+          "id": "where-reasoning-comes-from-in-training",
+          "text": "Where reasoning comes from in training",
+          "explanation": "Still open: how training on text teaches a model to reason"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-reasoning-models-really-reason-the-illusion-of-think",
+          "text": "Whether reasoning models really reason (The Illusion of Thinking)",
+          "explanation": "Apple's paper of 2025 that reasoning models break down on harder puzzles; the test design was disputed",
+          "resources": [
+            "the-illusion-of-thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "tree-of-thoughts",
+          "text": "Tree of thoughts",
+          "explanation": "Letting a model try several lines of thinking and compare"
+        },
+        {
+          "id": "societies-of-thought",
+          "text": "Societies of thought",
+          "explanation": "Reasoning models let several inner voices argue"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
+    "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms"
+  ]
+}

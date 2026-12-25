@@ -1,0 +1,204 @@
+{
+  "name": "Interpretability",
+  "also_known_as": [],
+  "falls_under": [
+    "alignment-research"
+  ],
+  "to_know": [
+    {
+      "list": "Terms & Concepts",
+      "items": [
+        {
+          "id": "pragmatic-vs-ambitious-interpretability",
+          "text": "Pragmatic vs ambitious interpretability",
+          "explanation": "Pragmatic: useful problems with simple methods (DeepMind, 2025); ambitious: a complete explanation of a model"
+        },
+        {
+          "id": "model-biology",
+          "text": "Model biology",
+          "explanation": "Studying a model like a living thing by looking for surprising behavior and its causes"
+        },
+        {
+          "id": "automated-interpretability",
+          "text": "Automated interpretability",
+          "explanation": "Using language models to explain neurons and features; the helping model may also mislead"
+        },
+        {
+          "id": "model-diffing",
+          "text": "Model diffing",
+          "explanation": "Finding what changed inside a model through fine-tuning"
+        },
+        {
+          "id": "developmental-interpretability",
+          "text": "Developmental interpretability",
+          "explanation": "Studying how structures appear during training, using singular learning theory"
+        },
+        {
+          "id": "enumerative-safety",
+          "text": "Enumerative safety",
+          "explanation": "The hope of listing all features of a model and checking that none is dangerous"
+        },
+        {
+          "id": "concept-ablation-fine-tuning-caft",
+          "text": "Concept ablation fine-tuning (CAFT)",
+          "explanation": "Switching off unwanted concepts during training"
+        },
+        {
+          "id": "top-down-vs-bottom-up-interpretability",
+          "text": "Top-down vs bottom-up interpretability",
+          "explanation": "Starting from high-level concepts, compared with starting from neurons and circuits"
+        },
+        {
+          "id": "alien-concepts",
+          "text": "Alien concepts",
+          "explanation": "Future AI may think in ideas for which people have no words"
+        },
+        {
+          "id": "marr-s-levels-of-analysis",
+          "text": "Marr's levels of analysis",
+          "explanation": "Three questions about any thinking system: what does it compute, how, and in what material?"
+        }
+      ]
+    },
+    {
+      "list": "Things to know about this",
+      "items": [
+        {
+          "id": "how-to-check-interpretability-findings",
+          "text": "How to check interpretability findings",
+          "explanation": "Test the methods on models whose inner workings are known, and on larger ones"
+        },
+        {
+          "id": "interpretability-illusions",
+          "text": "Interpretability illusions",
+          "explanation": "An explanation that looks convincing but is wrong"
+        },
+        {
+          "id": "interpretability-based-evaluations",
+          "text": "Interpretability-based evaluations",
+          "explanation": "Tests that use interpretability tools to check whether a model has hidden goals or flaws"
+        },
+        {
+          "id": "interpretability-guided-training",
+          "text": "Interpretability-guided training",
+          "explanation": "Using interpretability results as a training signal, which is risky because the model may learn to hide"
+        },
+        {
+          "id": "the-urgency-of-interpretability-amodei-2025",
+          "text": "The Urgency of Interpretability (Amodei, 2025)",
+          "explanation": "Dario Amodei's April 2025 essay that wants reliable model \"brain scans\" by 2027",
+          "resources": [
+            "the-urgency-of-interpretability"
+          ]
+        },
+        {
+          "id": "could-a-neuroscientist-understand-a-microprocessor-2017",
+          "text": "Could a Neuroscientist Understand a Microprocessor? (2017)",
+          "explanation": "Test of 2017: the methods of brain research did not explain a simple computer chip",
+          "resources": [
+            "could-a-neuroscientist-understand-a-microprocessor"
+          ]
+        },
+        {
+          "id": "benchmarks-for-interpretability",
+          "text": "Benchmarks for interpretability",
+          "explanation": "Fixed tasks that a good method should solve, so that progress can be measured"
+        },
+        {
+          "id": "training-models-to-report-their-own-inner-states",
+          "text": "Training models to report their own inner states",
+          "explanation": "Teaching a model to say what it computes and checking whether the report is true"
+        },
+        {
+          "id": "proxy-fidelity",
+          "text": "Proxy fidelity",
+          "explanation": "A simpler stand-in may miss what really happens in the model"
+        },
+        {
+          "id": "proving-that-something-is-absent",
+          "text": "Proving that something is absent",
+          "explanation": "Nobody can yet show that a model has no dangerous mechanism"
+        }
+      ]
+    },
+    {
+      "list": "Debates",
+      "items": [
+        {
+          "id": "whether-interpretability-will-deliver",
+          "text": "Whether interpretability will deliver",
+          "explanation": "Yes: the only way to see what a model really wants; partly: simple probes already help; no: few uses after ten years"
+        },
+        {
+          "id": "building-readable-networks-vs-decoding-the-ones-we-have",
+          "text": "Building readable networks vs decoding the ones we have",
+          "explanation": "Decoding a tangled network may never be complete, but companies will use whatever network works best"
+        },
+        {
+          "id": "whether-interpretability-research-also-speeds-up-dangerous-a",
+          "text": "Whether interpretability research also speeds up dangerous AI",
+          "explanation": "Whoever understands models can also make them stronger; little evidence so far"
+        }
+      ]
+    },
+    {
+      "list": "Good to have heard of",
+      "items": [
+        {
+          "id": "most-forbidden-technique",
+          "text": "Most forbidden technique",
+          "explanation": "Zvi Mowshowitz: training on the tools that detect bad behavior",
+          "resources": [
+            "the-most-forbidden-technique"
+          ]
+        },
+        {
+          "id": "dead-salmon-critique",
+          "text": "Dead salmon critique",
+          "explanation": "Finding patterns where there is nothing"
+        },
+        {
+          "id": "microscope-ai",
+          "text": "Microscope AI",
+          "explanation": "Learn from what a trained model knows instead of letting it act"
+        },
+        {
+          "id": "mri-for-ai",
+          "text": "MRI for AI",
+          "explanation": "Image for tools that check a model's inside for lies or bad goals"
+        },
+        {
+          "id": "ai-psychiatry",
+          "text": "AI psychiatry",
+          "explanation": "Studying personas, moods and odd behavior from the inside"
+        },
+        {
+          "id": "streetlight-interpretability",
+          "text": "Streetlight interpretability",
+          "explanation": "Studying what is easy to see, not what matters"
+        },
+        {
+          "id": "global-workspace-in-language-models",
+          "text": "Global workspace in language models",
+          "explanation": "Reportable concepts share one inner space"
+        },
+        {
+          "id": "falsifiable-interpretability",
+          "text": "Falsifiable interpretability",
+          "explanation": "Test explanations with experiments that could refute them"
+        },
+        {
+          "id": "privileged-access-hypothesis",
+          "text": "Privileged access hypothesis",
+          "explanation": "A model explains its own inside better than another model can"
+        },
+        {
+          "id": "universal-lying-mechanism",
+          "text": "Universal lying mechanism",
+          "explanation": "Do all AIs use the same inner parts to deceive?"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}
