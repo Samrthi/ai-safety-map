@@ -79,40 +79,6 @@
       ],
       "exclusiveMinimum": 0
     },
-    "other_versions": {
-      "description": "The same content in another form: a recording of a text, or the text of a recording. The link above leads to the written version, unless the recording is clearly the original.",
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "type",
-          "link"
-        ],
-        "properties": {
-          "type": {
-            "enum": [
-              "audio",
-              "video",
-              "text"
-            ]
-          },
-          "link": {
-            "type": "string",
-            "format": "uri"
-          },
-          "words": {
-            "type": "integer",
-            "minimum": 1
-          },
-          "minutes": {
-            "type": "number",
-            "exclusiveMinimum": 0
-          }
-        }
-      }
-    },
     "explains": {
       "description": "IDs of the entries it explains. The ones it is most about come first.",
       "type": "array",
