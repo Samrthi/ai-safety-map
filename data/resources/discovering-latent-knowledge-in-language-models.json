@@ -1,11 +1,16 @@
 {
   "title": "Discovering Latent Knowledge in Language Models Without Supervision",
   "link": "https://arxiv.org/abs/2212.03827",
-  "by": [],
+  "by": [
+    "collin-burns",
+    "haotian-ye",
+    "dan-klein",
+    "jacob-steinhardt"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2022-12-07",
-  "words": null,
+  "words": 5653,
   "minutes": null,
   "explains": [],
   "comments_on": [],

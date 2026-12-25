@@ -1,11 +1,13 @@
 {
   "title": "Iron Makes Iron",
   "link": "https://www.hyperdimensional.co/p/iron-makes-iron",
-  "by": [],
+  "by": [
+    "dean-w-ball"
+  ],
   "platform": "Hyperdimensional",
   "type": "post",
   "published": "2026-11-10",
-  "words": null,
+  "words": 3552,
   "minutes": null,
   "explains": [
     "recursive-self-improvement"

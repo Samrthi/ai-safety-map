@@ -1,7 +1,16 @@
 {
   "title": "The Moral Machine experiment",
   "link": "https://doi.org/10.1038/s41586-018-0637-6",
-  "by": [],
+  "by": [
+    "edmond-awad",
+    "sohan-dsouza",
+    "richard-kim",
+    "jonathan-schulz",
+    "joseph-henrich",
+    "azim-shariff",
+    "jean-francois-bonnefon",
+    "iyad-rahwan"
+  ],
   "platform": "Nature",
   "type": "paper",
   "published": "2018-10-24",

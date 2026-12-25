@@ -1,11 +1,14 @@
 {
   "title": "The Great Refactor",
   "link": "https://ifp.org/the-great-refactor/",
-  "by": [],
+  "by": [
+    "herbie-bradley",
+    "girish-sastry"
+  ],
   "platform": "Institute for Progress",
   "type": "report",
   "published": "2025-08-11",
-  "words": null,
+  "words": 3764,
   "minutes": null,
   "explains": [],
   "comments_on": [

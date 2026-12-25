@@ -1,11 +1,19 @@
 {
   "title": "How Should the US Prepare for Increasingly Automated AI R&D?",
   "link": "https://ifp.org/preparing-for-ai-research-automation/",
-  "by": [],
+  "by": [
+    "tim-fist",
+    "saif-khan",
+    "tao-burga",
+    "arthur-tellis",
+    "ben-schifman",
+    "jonah-weinbaum",
+    "olivia-scharfman"
+  ],
   "platform": "Institute for Progress",
   "type": "report",
   "published": "2026-08-06",
-  "words": null,
+  "words": 18738,
   "minutes": null,
   "explains": [
     "verification"

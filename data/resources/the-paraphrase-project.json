@@ -1,11 +1,15 @@
 {
   "title": "The Paraphrase Project: Designing defense for an era of synthetic biology",
   "link": "https://www.microsoft.com/en-us/research/story/the-paraphrase-project-designing-defense-for-an-era-of-synthetic-biology/",
-  "by": [],
+  "by": [
+    "eric-horvitz",
+    "bruce-wittmann",
+    "james-diggans"
+  ],
   "platform": "Microsoft",
   "type": "article",
   "published": "2025-10-06",
-  "words": null,
+  "words": 1911,
   "minutes": null,
   "explains": [],
   "comments_on": [],

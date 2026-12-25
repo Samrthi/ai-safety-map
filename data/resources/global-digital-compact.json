@@ -1,7 +1,9 @@
 {
   "title": "Global Digital Compact",
   "link": "https://www.un.org/digital-emerging-technologies/global-digital-compact",
-  "by": [],
+  "by": [
+    "united-nations"
+  ],
   "platform": "United Nations",
   "type": "report",
   "published": "2024-09",

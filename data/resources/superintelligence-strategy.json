@@ -1,11 +1,15 @@
 {
   "title": "Superintelligence Strategy: Expert Version",
   "link": "https://arxiv.org/abs/2503.05628",
-  "by": [],
+  "by": [
+    "dan-hendrycks",
+    "eric-schmidt",
+    "alexandr-wang"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-03-07",
-  "words": null,
+  "words": 16699,
   "minutes": null,
   "explains": [],
   "comments_on": [

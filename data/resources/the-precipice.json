@@ -1,7 +1,9 @@
 {
   "title": "The Precipice",
   "link": "https://theprecipice.com/",
-  "by": [],
+  "by": [
+    "toby-ord"
+  ],
   "platform": null,
   "type": "book",
   "published": "2020",

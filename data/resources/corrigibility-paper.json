@@ -1,11 +1,16 @@
 {
   "title": "Corrigibility",
   "link": "https://intelligence.org/files/Corrigibility.pdf",
-  "by": [],
+  "by": [
+    "nate-soares",
+    "benya-fallenstein",
+    "eliezer-yudkowsky",
+    "stuart-armstrong"
+  ],
   "platform": "MIRI",
   "type": "paper",
   "published": "2015",
-  "words": null,
+  "words": 7469,
   "minutes": null,
   "explains": [
     "corrigibility"

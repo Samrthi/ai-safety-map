@@ -1,7 +1,9 @@
 {
   "title": "A Philosophical Essay on Probabilities",
   "link": "https://www.gutenberg.org/ebooks/58881",
-  "by": [],
+  "by": [
+    "pierre-simon-laplace"
+  ],
   "platform": "Project Gutenberg",
   "type": "book",
   "published": "1814",

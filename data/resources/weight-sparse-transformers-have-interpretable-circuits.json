@@ -1,11 +1,18 @@
 {
   "title": "Weight-sparse transformers have interpretable circuits",
   "link": "https://arxiv.org/abs/2511.13653",
-  "by": [],
+  "by": [
+    "leo-gao",
+    "achyuta-rajaram",
+    "jacob-coxon",
+    "soham-v-govande",
+    "bowen-baker",
+    "dan-mossing"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-11-17",
-  "words": null,
+  "words": 5439,
   "minutes": null,
   "explains": [],
   "comments_on": [],

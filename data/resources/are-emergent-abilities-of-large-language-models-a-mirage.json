@@ -1,11 +1,15 @@
 {
   "title": "Are Emergent Abilities of Large Language Models a Mirage?",
   "link": "https://arxiv.org/abs/2304.15004",
-  "by": [],
+  "by": [
+    "rylan-schaeffer",
+    "brando-miranda",
+    "sanmi-koyejo"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-04-28",
-  "words": null,
+  "words": 3030,
   "minutes": null,
   "explains": [],
   "comments_on": [],

@@ -1,11 +1,19 @@
 {
   "title": "The BIG Argument for AI Safety Cases",
   "link": "https://arxiv.org/abs/2503.11705",
-  "by": [],
+  "by": [
+    "ibrahim-habli",
+    "richard-hawkins",
+    "colin-paterson",
+    "philippa-ryan",
+    "yan-jia",
+    "mark-sujan",
+    "john-mcdermid"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-03-12",
-  "words": null,
+  "words": 9958,
   "minutes": null,
   "explains": [
     "safety-cases"

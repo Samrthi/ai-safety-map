@@ -1,7 +1,9 @@
 {
   "title": "A Brief History of Artificial Intelligence",
   "link": "https://us.macmillan.com/books/9781250770738/abriefhistoryofartificialintelligence/",
-  "by": [],
+  "by": [
+    "michael-wooldridge"
+  ],
   "platform": null,
   "type": "book",
   "published": "2021",

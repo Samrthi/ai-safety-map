@@ -1,11 +1,16 @@
 {
   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
   "link": "https://arxiv.org/abs/2305.04388",
-  "by": [],
+  "by": [
+    "miles-turpin",
+    "julian-michael",
+    "ethan-perez",
+    "samuel-r-bowman"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-05-07",
-  "words": null,
+  "words": 26084,
   "minutes": null,
   "explains": [],
   "comments_on": [],

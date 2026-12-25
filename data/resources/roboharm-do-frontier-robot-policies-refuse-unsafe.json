@@ -1,11 +1,17 @@
 {
   "title": "RoboHarm: Do Frontier Robot Policies Refuse Unsafe Instructions?",
   "link": "https://robocurve.org/roboharm/",
-  "by": [],
+  "by": [
+    "edward-sun",
+    "sravanthi-machcha",
+    "sabrina-zou",
+    "tzu-kit-chan",
+    "jay-chooi"
+  ],
   "platform": "Robocurve",
   "type": "article",
-  "published": "2026",
-  "words": null,
+  "published": "2026-09-18",
+  "words": 5977,
   "minutes": null,
   "explains": [],
   "comments_on": [],

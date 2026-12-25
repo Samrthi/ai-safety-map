@@ -1,7 +1,9 @@
 {
   "title": "Epistemic Injustice",
   "link": "https://academic.oup.com/book/32817",
-  "by": [],
+  "by": [
+    "miranda-fricker"
+  ],
   "platform": null,
   "type": "book",
   "published": "2007",

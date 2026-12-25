@@ -1,7 +1,9 @@
 {
   "title": "The Phenomenon of Man",
   "link": "https://www.harpercollins.com/products/the-phenomenon-of-man-pierre-teilhard-de-chardin",
-  "by": [],
+  "by": [
+    "pierre-teilhard-de-chardin"
+  ],
   "platform": "HarperCollins",
   "type": "book",
   "published": "1955",

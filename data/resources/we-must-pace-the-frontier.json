@@ -1,11 +1,13 @@
 {
   "title": "We Must Pace the Frontier",
   "link": "https://darioamodei.com/post/we-must-pace-the-frontier",
-  "by": [],
+  "by": [
+    "dario-amodei"
+  ],
   "platform": "Dario Amodei",
   "type": "article",
   "published": "2026-09-12",
-  "words": null,
+  "words": 3889,
   "minutes": null,
   "explains": [],
   "comments_on": [

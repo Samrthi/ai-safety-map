@@ -1,11 +1,18 @@
 {
   "title": "Initial results of the Digital Consciousness Model",
   "link": "https://arxiv.org/abs/2601.17060",
-  "by": [],
+  "by": [
+    "derek-shiller",
+    "laura-duffy",
+    "arvo-munoz-moran",
+    "adria-moret",
+    "chris-percy",
+    "hayley-clatterbuck"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2026-01-22",
-  "words": null,
+  "words": 27061,
   "minutes": null,
   "explains": [],
   "comments_on": [],

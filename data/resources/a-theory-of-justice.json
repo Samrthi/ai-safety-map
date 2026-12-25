@@ -1,7 +1,9 @@
 {
   "title": "A Theory of Justice",
   "link": "https://www.hup.harvard.edu/books/9780674000780",
-  "by": [],
+  "by": [
+    "john-rawls"
+  ],
   "platform": "Harvard University Press",
   "type": "book",
   "published": "1971",

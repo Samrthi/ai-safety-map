@@ -1,11 +1,13 @@
 {
   "title": "Anthropic is Not a Safe AI Company",
   "link": "https://safe.ai/news/anthropic-is-not-a-safe-ai-company",
-  "by": [],
+  "by": [
+    "center-for-ai-safety"
+  ],
   "platform": "CAIS",
   "type": "article",
-  "published": null,
-  "words": null,
+  "published": "2026-11-18",
+  "words": 595,
   "minutes": null,
   "explains": [],
   "comments_on": [

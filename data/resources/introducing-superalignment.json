@@ -1,11 +1,13 @@
 {
   "title": "Introducing Superalignment",
   "link": "https://openai.com/index/introducing-superalignment/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "post",
-  "published": "2023",
-  "words": null,
+  "published": "2023-07-05",
+  "words": 1042,
   "minutes": null,
   "explains": [
     "automated-alignment-research"

@@ -1,11 +1,13 @@
 {
   "title": "d/acc: one year later",
   "link": "https://vitalik.eth.limo/general/2025/01/05/dacc2.html",
-  "by": [],
+  "by": [
+    "vitalik-buterin"
+  ],
   "platform": "Vitalik Buterin",
   "type": "post",
-  "published": "2025-01",
-  "words": null,
+  "published": "2025-01-05",
+  "words": 6134,
   "minutes": null,
   "explains": [],
   "comments_on": [

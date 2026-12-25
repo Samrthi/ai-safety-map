@@ -1,11 +1,17 @@
 {
   "title": "Agentic misalignment in summer 2026",
   "link": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
-  "by": [],
+  "by": [
+    "aengus-lynch",
+    "john-hughes",
+    "alex-serrano",
+    "robert-kirk",
+    "samuel-r-bowman"
+  ],
   "platform": "Alignment Science Blog",
   "type": "post",
-  "published": "2026",
-  "words": null,
+  "published": "2026-07-13",
+  "words": 11975,
   "minutes": null,
   "explains": [],
   "comments_on": [],

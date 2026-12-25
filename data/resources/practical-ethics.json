@@ -1,7 +1,9 @@
 {
   "title": "Practical Ethics",
   "link": "https://www.cambridge.org/core/books/practical-ethics/6FEC42E38EA55F75F7EB7C6B0BFE0EA7",
-  "by": [],
+  "by": [
+    "peter-singer"
+  ],
   "platform": "Cambridge University Press",
   "type": "book",
   "published": "1979",

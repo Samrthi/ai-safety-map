@@ -1,7 +1,9 @@
 {
   "title": "What We Owe to Each Other",
   "link": "https://www.hup.harvard.edu/books/9780674004238",
-  "by": [],
+  "by": [
+    "t-m-scanlon"
+  ],
   "platform": "Harvard University Press",
   "type": "book",
   "published": "1998",

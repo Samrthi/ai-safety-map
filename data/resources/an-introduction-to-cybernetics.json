@@ -1,7 +1,9 @@
 {
   "title": "An Introduction to Cybernetics",
   "link": "https://archive.org/details/introductiontocy00ashb",
-  "by": [],
+  "by": [
+    "w-ross-ashby"
+  ],
   "platform": "Internet Archive",
   "type": "book",
   "published": "1956",

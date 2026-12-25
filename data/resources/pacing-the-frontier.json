@@ -4,12 +4,16 @@
   "by": [],
   "platform": null,
   "type": "article",
-  "published": "2026",
-  "words": null,
+  "published": "2026-07",
+  "words": 2217,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "ai-r-d-automation",
+    "ai-race-dynamics"
+  ],
   "comments_on": [
-    "pacing"
+    "pacing",
+    "international-cooperation"
   ],
   "evidence_for": []
 }

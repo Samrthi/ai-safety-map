@@ -1,11 +1,13 @@
 {
   "title": "AI Aftermath Scenarios",
   "link": "https://futureoflife.org/ai/ai-aftermath-scenarios/",
-  "by": [],
+  "by": [
+    "max-tegmark"
+  ],
   "platform": "Future of Life Institute",
   "type": "article",
-  "published": "2017-08",
-  "words": null,
+  "published": "2017-08-28",
+  "words": 740,
   "minutes": null,
   "explains": [
     "positive-futures"

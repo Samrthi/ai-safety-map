@@ -1,7 +1,9 @@
 {
   "title": "The Expanding Circle",
   "link": "https://press.princeton.edu/books/paperback/9780691150697/the-expanding-circle",
-  "by": [],
+  "by": [
+    "peter-singer"
+  ],
   "platform": null,
   "type": "book",
   "published": "1981",

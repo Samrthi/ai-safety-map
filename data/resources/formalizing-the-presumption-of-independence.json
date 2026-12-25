@@ -1,11 +1,15 @@
 {
   "title": "Formalizing the presumption of independence",
   "link": "https://arxiv.org/abs/2211.06738",
-  "by": [],
+  "by": [
+    "paul-christiano",
+    "eric-neyman",
+    "mark-xu"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2022-11-12",
-  "words": null,
+  "words": 24227,
   "minutes": null,
   "explains": [
     "eliciting-latent-knowledge"

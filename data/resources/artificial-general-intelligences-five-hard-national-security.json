@@ -1,11 +1,14 @@
 {
   "title": "Artificial General Intelligence's Five Hard National Security Problems",
   "link": "https://www.rand.org/pubs/perspectives/PEA3691-4.html",
-  "by": [],
+  "by": [
+    "jim-mitre",
+    "joel-b-predd"
+  ],
   "platform": "RAND",
   "type": "report",
-  "published": "2025-02",
-  "words": null,
+  "published": "2025-02-10",
+  "words": 4097,
   "minutes": null,
   "explains": [
     "geopolitics-of-ai"

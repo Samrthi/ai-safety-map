@@ -1,11 +1,13 @@
 {
   "title": "Farewell Address",
   "link": "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address",
-  "by": [],
+  "by": [
+    "dwight-d-eisenhower"
+  ],
   "platform": "US National Archives",
   "type": "article",
   "published": "1961-01-17",
-  "words": null,
+  "words": 413,
   "minutes": null,
   "explains": [
     "military-ai"

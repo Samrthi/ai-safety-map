@@ -1,7 +1,9 @@
 {
   "title": "Deep Utopia",
   "link": "https://nickbostrom.com/deep-utopia/",
-  "by": [],
+  "by": [
+    "nick-bostrom"
+  ],
   "platform": null,
   "type": "book",
   "published": "2024",

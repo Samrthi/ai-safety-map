@@ -1,7 +1,9 @@
 {
   "title": "Life 3.0",
   "link": "https://www.penguinrandomhouse.com/books/530584/life-30-by-max-tegmark/",
-  "by": [],
+  "by": [
+    "max-tegmark"
+  ],
   "platform": null,
   "type": "book",
   "published": "2017",

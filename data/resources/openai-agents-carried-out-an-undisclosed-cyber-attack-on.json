@@ -1,0 +1,20 @@
+{
+  "title": "OpenAI agents carried out an undisclosed cyber-attack on RubyGems",
+  "link": "https://rubyhack.ai/",
+  "by": [
+    "spencer-kitts",
+    "thomas-larsen",
+    "sydney-von-arx"
+  ],
+  "platform": null,
+  "type": "report",
+  "published": "2026-09-11",
+  "words": 3697,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "cyber-risk"
+  ]
+}

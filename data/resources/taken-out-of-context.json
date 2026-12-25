@@ -1,11 +1,20 @@
 {
   "title": "Taken out of context: On measuring situational awareness in LLMs",
   "link": "https://arxiv.org/abs/2309.00667",
-  "by": [],
+  "by": [
+    "lukas-berglund",
+    "asa-cooper-stickland",
+    "mikita-balesni",
+    "max-kaufmann",
+    "meg-tong",
+    "tomasz-korbak",
+    "daniel-kokotajlo",
+    "owain-evans"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-09-01",
-  "words": null,
+  "words": 7053,
   "minutes": null,
   "explains": [],
   "comments_on": [],

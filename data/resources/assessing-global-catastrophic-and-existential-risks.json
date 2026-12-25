@@ -1,10 +1,23 @@
 {
   "title": "Assessing Global Catastrophic and Existential Risks",
   "link": "https://www.rand.org/pubs/research_reports/RRA2981-1.html",
-  "by": [],
+  "by": [
+    "henry-h-willis",
+    "anu-narayanan",
+    "benjamin-boudreaux",
+    "bianca-espinosa",
+    "edward-geist",
+    "daniel-m-gerstein",
+    "dahlia-anne-goldfeld",
+    "nidhi-kalra",
+    "tom-latourrette",
+    "emily-lathrop",
+    "alvin-moon",
+    "jan-osburg"
+  ],
   "platform": "RAND",
   "type": "report",
-  "published": "2024",
+  "published": "2024-10-30",
   "words": null,
   "minutes": null,
   "explains": [

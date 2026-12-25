@@ -1,7 +1,9 @@
 {
   "title": "Adversarial Collaboration: An EDGE Lecture by Daniel Kahneman",
   "link": "https://www.edge.org/adversarial-collaboration-daniel-kahneman",
-  "by": [],
+  "by": [
+    "daniel-kahneman"
+  ],
   "platform": "Edge",
   "type": "video",
   "published": "2022-02",

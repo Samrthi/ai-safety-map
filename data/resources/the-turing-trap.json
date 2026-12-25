@@ -1,15 +1,23 @@
 {
   "title": "The Turing Trap: The Promise & Peril of Human-Like Artificial Intelligence",
   "link": "https://arxiv.org/abs/2201.04200",
-  "by": [],
+  "by": [
+    "erik-brynjolfsson"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2022-01-11",
-  "words": null,
+  "words": 6477,
   "minutes": null,
-  "explains": [],
-  "comments_on": [
-    "technological-unemployment"
+  "explains": [
+    "technological-unemployment",
+    "economic-disruption",
+    "concentration-of-power"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "benefit-sharing"
+  ],
+  "evidence_for": [
+    "economic-inequality"
+  ]
 }

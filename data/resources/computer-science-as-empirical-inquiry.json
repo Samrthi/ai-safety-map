@@ -1,7 +1,10 @@
 {
   "title": "Computer science as empirical inquiry",
   "link": "https://doi.org/10.1145/360018.360022",
-  "by": [],
+  "by": [
+    "allen-newell",
+    "herbert-a-simon"
+  ],
   "platform": "Communications of the ACM",
   "type": "paper",
   "published": "1976-03",

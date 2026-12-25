@@ -1,7 +1,10 @@
 {
   "title": "The Book of Why",
   "link": "https://bayes.cs.ucla.edu/WHY/",
-  "by": [],
+  "by": [
+    "judea-pearl",
+    "dana-mackenzie"
+  ],
   "platform": null,
   "type": "book",
   "published": "2018",

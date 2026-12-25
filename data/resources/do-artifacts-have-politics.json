@@ -1,7 +1,9 @@
 {
   "title": "Do Artifacts Have Politics?",
   "link": "https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf",
-  "by": [],
+  "by": [
+    "langdon-winner"
+  ],
   "platform": "Daedalus",
   "type": "paper",
   "published": "1980",

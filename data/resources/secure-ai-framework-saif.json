@@ -1,7 +1,9 @@
 {
   "title": "Secure AI Framework (SAIF)",
   "link": "https://saif.google/",
-  "by": [],
+  "by": [
+    "google"
+  ],
   "platform": "Google",
   "type": "report",
   "published": "2023",

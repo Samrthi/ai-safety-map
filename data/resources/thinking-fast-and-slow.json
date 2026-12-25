@@ -1,7 +1,9 @@
 {
   "title": "Thinking, Fast and Slow",
   "link": "https://us.macmillan.com/books/9780374533557/thinkingfastandslow/",
-  "by": [],
+  "by": [
+    "daniel-kahneman"
+  ],
   "platform": null,
   "type": "book",
   "published": "2011",

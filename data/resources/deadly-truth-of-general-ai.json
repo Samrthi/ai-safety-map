@@ -1,12 +1,14 @@
 {
   "title": "Deadly Truth of General AI?",
   "link": "https://www.youtube.com/watch?v=tcdVC4e6EV4",
-  "by": [],
+  "by": [
+    "rob-miles"
+  ],
   "platform": "YouTube",
   "type": "video",
-  "published": "2015",
+  "published": "2015-06-17",
   "words": null,
-  "minutes": null,
+  "minutes": 8,
   "explains": [
     "misalignment-risk"
   ],

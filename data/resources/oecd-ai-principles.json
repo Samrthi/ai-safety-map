@@ -1,7 +1,9 @@
 {
   "title": "OECD AI Principles",
   "link": "https://oecd.ai/en/ai-principles",
-  "by": [],
+  "by": [
+    "oecd"
+  ],
   "platform": "OECD",
   "type": "report",
   "published": "2019",

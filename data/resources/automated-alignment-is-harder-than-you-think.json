@@ -1,7 +1,12 @@
 {
   "title": "Automated Alignment is Harder Than You Think",
   "link": "https://lesswrong.com/posts/gpuYFbMNH8PJXpmny/automated-alignment-is-harder-than-you-think-1",
-  "by": [],
+  "by": [
+    "aleksandr-bowkis",
+    "marie-davidsen-buhl",
+    "jacob-pfau",
+    "geoffrey-irving"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2026-05-14",

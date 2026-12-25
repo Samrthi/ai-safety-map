@@ -1,15 +1,25 @@
 {
   "title": "The Intelligence Curse",
   "link": "https://intelligence-curse.ai/",
-  "by": [],
+  "by": [
+    "luke-drago",
+    "rudolf-laine"
+  ],
   "platform": null,
   "type": "article",
-  "published": "2025",
-  "words": null,
+  "published": "2025-04",
+  "words": 21349,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "economic-disruption",
+    "technological-unemployment",
+    "gradual-disempowerment",
+    "ai-diffusion",
+    "alignment-research"
+  ],
   "comments_on": [
-    "concentration-of-power"
+    "concentration-of-power",
+    "economic-inequality"
   ],
   "evidence_for": []
 }

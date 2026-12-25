@@ -1,10 +1,12 @@
 {
   "title": "OpenAI Model Spec",
   "link": "https://model-spec.openai.com/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "report",
-  "published": "2026",
+  "published": "2024-05",
   "words": null,
   "minutes": null,
   "explains": [

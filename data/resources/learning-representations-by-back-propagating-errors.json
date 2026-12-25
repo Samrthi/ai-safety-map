@@ -1,7 +1,11 @@
 {
   "title": "Learning representations by back-propagating errors",
   "link": "https://doi.org/10.1038/323533a0",
-  "by": [],
+  "by": [
+    "david-e-rumelhart",
+    "geoffrey-hinton",
+    "ronald-j-williams"
+  ],
   "platform": "Nature",
   "type": "paper",
   "published": "1986-10",

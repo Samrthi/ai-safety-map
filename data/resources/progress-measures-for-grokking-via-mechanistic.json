@@ -1,11 +1,17 @@
 {
   "title": "Progress measures for grokking via mechanistic interpretability",
   "link": "https://arxiv.org/abs/2301.05217",
-  "by": [],
+  "by": [
+    "neel-nanda",
+    "lawrence-chan",
+    "tom-lieberum",
+    "jess-smith",
+    "jacob-steinhardt"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-01-12",
-  "words": null,
+  "words": 4721,
   "minutes": null,
   "explains": [],
   "comments_on": [],

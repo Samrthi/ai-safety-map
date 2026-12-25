@@ -1,11 +1,13 @@
 {
   "title": "OpenAI Charter",
   "link": "https://openai.com/charter/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "article",
   "published": "2018",
-  "words": null,
+  "words": 433,
   "minutes": null,
   "explains": [
     "corporate-governance"

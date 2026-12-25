@@ -1,0 +1,25 @@
+{
+  "title": "Current AIs seem pretty misaligned to me",
+  "link": "https://www.lesswrong.com/posts/WewsByywWNhX9rtwi/current-ais-seem-pretty-misaligned-to-me",
+  "by": [
+    "ryan-greenblatt"
+  ],
+  "platform": "LessWrong",
+  "type": "post",
+  "published": "2026-04-15",
+  "words": 11468,
+  "minutes": null,
+  "explains": [
+    "misalignment-risk",
+    "monitoring"
+  ],
+  "comments_on": [
+    "honesty",
+    "automated-alignment-research"
+  ],
+  "evidence_for": [
+    "reward-hacking",
+    "ai-agents",
+    "scaffolding"
+  ]
+}

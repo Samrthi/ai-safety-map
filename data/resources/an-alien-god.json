@@ -1,7 +1,9 @@
 {
   "title": "An Alien God",
   "link": "https://www.lesswrong.com/posts/pLRogvJLPPg6Mrvg4/an-alien-god",
-  "by": [],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2007-11-02",

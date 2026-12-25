@@ -1,17 +1,22 @@
 {
   "title": "AGI Ruin: A List of Lethalities",
   "link": "https://www.alignmentforum.org/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities",
-  "by": [],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
   "platform": "Alignment Forum",
   "type": "post",
   "published": "2022-06-05",
   "words": 9087,
   "minutes": null,
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "alignment-difficulty",
+    "misalignment-risk"
+  ],
+  "comments_on": [
     "existential-risk",
-    "endgame-strategies"
+    "endgame-strategies",
+    "interpretability"
   ],
   "evidence_for": []
 }

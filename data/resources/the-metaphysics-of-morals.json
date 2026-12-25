@@ -1,7 +1,9 @@
 {
   "title": "The Metaphysics of Morals",
   "link": "https://www.cambridge.org/highereducation/books/kant-the-metaphysics-of-morals/7D1394D56E177B8BE620B4B9D7A22301",
-  "by": [],
+  "by": [
+    "immanuel-kant"
+  ],
   "platform": "Cambridge University Press",
   "type": "book",
   "published": "1797",

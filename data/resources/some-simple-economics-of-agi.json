@@ -1,11 +1,15 @@
 {
   "title": "Some Simple Economics of AGI",
   "link": "https://arxiv.org/abs/2602.20946",
-  "by": [],
+  "by": [
+    "christian-catalini",
+    "xiang-hui",
+    "jane-wu"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2026-02-24",
-  "words": null,
+  "words": 40010,
   "minutes": null,
   "explains": [
     "ai-driven-economic-growth"

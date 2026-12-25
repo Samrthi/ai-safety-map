@@ -1,14 +1,20 @@
 {
   "title": "The Basic AI Drives",
   "link": "https://selfawaresystems.com/2007/11/30/paper-on-the-basic-ai-drives/",
-  "by": [],
+  "by": [
+    "stephen-m-omohundro"
+  ],
   "platform": "Self-Aware Systems",
   "type": "paper",
   "published": "2008",
-  "words": null,
+  "words": 5696,
   "minutes": null,
   "explains": [
-    "power-seeking"
+    "power-seeking",
+    "misalignment-risk",
+    "reward-hacking",
+    "recursive-self-improvement",
+    "agent-foundations"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -1,11 +1,14 @@
 {
   "title": "Excavating AI",
   "link": "https://excavating.ai/",
-  "by": [],
+  "by": [
+    "kate-crawford",
+    "trevor-paglen"
+  ],
   "platform": null,
   "type": "article",
-  "published": "2019",
-  "words": null,
+  "published": "2019-09-19",
+  "words": 8789,
   "minutes": null,
   "explains": [],
   "comments_on": [

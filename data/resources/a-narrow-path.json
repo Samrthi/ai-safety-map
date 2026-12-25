@@ -1,7 +1,12 @@
 {
   "title": "A Narrow Path",
   "link": "https://www.narrowpath.co/",
-  "by": [],
+  "by": [
+    "andrea-miotti",
+    "tolga-bilge",
+    "dave-kasten",
+    "james-newport"
+  ],
   "platform": null,
   "type": "report",
   "published": "2024",

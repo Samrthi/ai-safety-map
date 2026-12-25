@@ -1,11 +1,15 @@
 {
   "title": "Cartesian Frames",
   "link": "https://arxiv.org/abs/2109.10996",
-  "by": [],
+  "by": [
+    "scott-garrabrant",
+    "daniel-a-herrmann",
+    "josiah-lopez-wild"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2021-09-22",
-  "words": null,
+  "words": 10031,
   "minutes": null,
   "explains": [
     "agent-foundations"

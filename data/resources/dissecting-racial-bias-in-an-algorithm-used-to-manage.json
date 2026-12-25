@@ -1,7 +1,12 @@
 {
   "title": "Dissecting racial bias in an algorithm used to manage the health of populations",
   "link": "https://doi.org/10.1126/science.aax2342",
-  "by": [],
+  "by": [
+    "ziad-obermeyer",
+    "brian-powers",
+    "christine-vogeli",
+    "sendhil-mullainathan"
+  ],
   "platform": "Science",
   "type": "paper",
   "published": "2019-10-25",

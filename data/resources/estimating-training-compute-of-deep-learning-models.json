@@ -1,11 +1,18 @@
 {
   "title": "Estimating training compute of deep learning models",
   "link": "https://epoch.ai/blog/estimating-training-compute",
-  "by": [],
+  "by": [
+    "jaime-sevilla",
+    "lennart-heim",
+    "marius-hobbhahn",
+    "tamay-besiroglu",
+    "anson-ho",
+    "pablo-villalobos"
+  ],
   "platform": "Epoch AI",
   "type": "article",
   "published": "2022-01-20",
-  "words": null,
+  "words": 4479,
   "minutes": null,
   "explains": [
     "scaling-laws"

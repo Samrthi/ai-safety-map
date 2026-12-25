@@ -1,10 +1,15 @@
 {
   "title": "Leveraging Scale",
   "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
-  "by": [],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
   "platform": "AI Safety Atlas",
   "type": "article",
-  "published": null,
+  "published": "2025",
   "words": 2239,
   "minutes": null,
   "explains": [

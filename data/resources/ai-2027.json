@@ -1,15 +1,32 @@
 {
   "title": "AI 2027",
   "link": "https://ai-2027.com/",
-  "by": [],
+  "by": [
+    "daniel-kokotajlo",
+    "scott-alexander",
+    "thomas-larsen",
+    "eli-lifland",
+    "romeo-dean"
+  ],
   "platform": null,
   "type": "article",
-  "published": "2025-04",
-  "words": null,
+  "published": "2025-04-03",
+  "words": 14221,
   "minutes": null,
-  "explains": [],
-  "comments_on": [
-    "ai-timelines"
+  "explains": [
+    "ai-timelines",
+    "misalignment-risk",
+    "ai-futures",
+    "ai-r-d-automation",
+    "alignment-difficulty",
+    "geopolitics-of-ai",
+    "ai-takeoff",
+    "alignment-research",
+    "model-weight-security",
+    "intelligence-explosion",
+    "goals",
+    "ai-race-dynamics"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

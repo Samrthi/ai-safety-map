@@ -1,11 +1,13 @@
 {
   "title": "Why the Future Doesn't Need Us",
   "link": "https://www.wired.com/2000/04/joy-2/",
-  "by": [],
+  "by": [
+    "bill-joy"
+  ],
   "platform": "WIRED",
   "type": "article",
   "published": "2000-04-01",
-  "words": null,
+  "words": 12055,
   "minutes": null,
   "explains": [],
   "comments_on": [

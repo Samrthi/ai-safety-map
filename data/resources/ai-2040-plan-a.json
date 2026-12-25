@@ -1,15 +1,37 @@
 {
   "title": "AI 2040: Plan A",
   "link": "https://ai-2040.com",
-  "by": [],
+  "by": [
+    "thomas-larsen",
+    "romeo-dean",
+    "brendan-halstead",
+    "eli-lifland",
+    "ryan-greenblatt",
+    "daniel-kokotajlo"
+  ],
   "platform": null,
   "type": "article",
   "published": "2026",
-  "words": null,
+  "words": 6228,
   "minutes": null,
-  "explains": [],
-  "comments_on": [
-    "pacing"
+  "explains": [
+    "pacing",
+    "ai-treaties",
+    "global-moratorium",
+    "existential-risk",
+    "concentration-of-power",
+    "international-cooperation",
+    "compute-governance",
+    "internal-deployment",
+    "transparency",
+    "verification",
+    "us-china-relations",
+    "ai-timelines"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "policymaking"
+  ],
+  "evidence_for": [
+    "export-controls"
+  ]
 }

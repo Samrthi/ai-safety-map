@@ -1,11 +1,17 @@
 {
   "title": "Optimal Policies Tend to Seek Power",
   "link": "https://arxiv.org/abs/1912.01683",
-  "by": [],
+  "by": [
+    "alexander-matt-turner",
+    "logan-smith",
+    "rohin-shah",
+    "andrew-critch",
+    "prasad-tadepalli"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2019-12-03",
-  "words": null,
+  "words": 14209,
   "minutes": null,
   "explains": [
     "power-seeking"

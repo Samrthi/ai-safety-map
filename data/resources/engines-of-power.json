@@ -1,7 +1,10 @@
 {
   "title": "Engines of Power: Electricity, AI, and General-Purpose Military Transformations",
   "link": "https://arxiv.org/abs/2106.04338",
-  "by": [],
+  "by": [
+    "jeffrey-ding",
+    "allan-dafoe"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2021-06-08",

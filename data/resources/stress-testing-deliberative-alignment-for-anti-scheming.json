@@ -1,0 +1,41 @@
+{
+  "title": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+  "link": "https://arxiv.org/abs/2509.15541",
+  "by": [
+    "bronson-schoen",
+    "evgenia-nitishinskaya",
+    "mikita-balesni",
+    "axel-hjmark",
+    "felix-hofstatter",
+    "jeremy-scheurer",
+    "alexander-meinke",
+    "jason-wolfe",
+    "teun-van-der-weij",
+    "alex-lloyd",
+    "nicholas-goldowsky-dill",
+    "angela-fan",
+    "andrei-matveiakin",
+    "rusheb-shah",
+    "marcus-williams",
+    "amelia-glaese",
+    "boaz-barak",
+    "wojciech-zaremba",
+    "marius-hobbhahn"
+  ],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2025-09-19",
+  "words": 50847,
+  "minutes": null,
+  "explains": [
+    "scheming",
+    "situational-awareness",
+    "propensity-evaluations",
+    "evaluation-gaming",
+    "chain-of-thought-monitoring",
+    "generalization",
+    "deception"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

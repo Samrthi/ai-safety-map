@@ -1,7 +1,9 @@
 {
   "title": "The Lights in the Tunnel",
   "link": "http://www.thelightsinthetunnel.com/",
-  "by": [],
+  "by": [
+    "martin-ford"
+  ],
   "platform": null,
   "type": "book",
   "published": "2009",

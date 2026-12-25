@@ -1,7 +1,20 @@
 {
   "title": "AI can help humans find common ground in democratic deliberation",
   "link": "https://doi.org/10.1126/science.adq2852",
-  "by": [],
+  "by": [
+    "michael-henry-tessler",
+    "michiel-a-bakker",
+    "daniel-jarrett",
+    "hannah-sheahan",
+    "martin-j-chadwick",
+    "raphael-koster",
+    "georgina-evans",
+    "lucy-campbell-gillingham",
+    "tantum-collins",
+    "david-c-parkes",
+    "matthew-botvinick",
+    "christopher-summerfield"
+  ],
   "platform": "Science",
   "type": "paper",
   "published": "2024-10-18",

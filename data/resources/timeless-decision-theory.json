@@ -1,11 +1,13 @@
 {
   "title": "Timeless Decision Theory",
   "link": "https://intelligence.org/files/TDT.pdf",
-  "by": [],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
   "platform": "MIRI",
   "type": "paper",
   "published": "2010",
-  "words": null,
+  "words": 53818,
   "minutes": null,
   "explains": [
     "decision-theory"

@@ -1,7 +1,11 @@
 {
   "title": "Eliciting Latent Knowledge: How to Tell if Your Eyes Deceive You",
   "link": "https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/",
-  "by": [],
+  "by": [
+    "paul-christiano",
+    "ajeya-cotra",
+    "mark-xu"
+  ],
   "platform": "ARC",
   "type": "report",
   "published": "2021-12-14",

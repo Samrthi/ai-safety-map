@@ -1,11 +1,18 @@
 {
   "title": "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms",
   "link": "https://arxiv.org/abs/2609.04170",
-  "by": [],
+  "by": [
+    "davide-paglieri",
+    "logan-cross",
+    "tim-genewein",
+    "joel-z-leibo",
+    "nenad-tomasev",
+    "alexander-sasha-vezhnevets"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2026-09-03",
-  "words": null,
+  "words": 4171,
   "minutes": null,
   "explains": [],
   "comments_on": [],

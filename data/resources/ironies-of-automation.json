@@ -1,7 +1,9 @@
 {
   "title": "Ironies of automation",
   "link": "https://doi.org/10.1016/0005-1098(83)90046-8",
-  "by": [],
+  "by": [
+    "lisanne-bainbridge"
+  ],
   "platform": "Automatica",
   "type": "paper",
   "published": "1983-11",

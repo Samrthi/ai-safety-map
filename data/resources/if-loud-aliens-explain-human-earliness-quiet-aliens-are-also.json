@@ -1,11 +1,16 @@
 {
   "title": "If Loud Aliens Explain Human Earliness, Quiet Aliens Are Also Rare",
   "link": "https://arxiv.org/abs/2102.01522",
-  "by": [],
+  "by": [
+    "robin-hanson",
+    "daniel-martin",
+    "calvin-mccarter",
+    "jonathan-paulson"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2021-02-01",
-  "words": null,
+  "words": 10794,
   "minutes": null,
   "explains": [
     "existential-risk"

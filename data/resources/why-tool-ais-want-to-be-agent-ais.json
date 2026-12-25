@@ -1,11 +1,13 @@
 {
   "title": "Why Tool AIs Want to Be Agent AIs",
   "link": "https://gwern.net/tool-ai",
-  "by": [],
+  "by": [
+    "gwern-branwen"
+  ],
   "platform": "Gwern.net",
   "type": "article",
-  "published": "2016",
-  "words": null,
+  "published": "2016-09-07",
+  "words": 9533,
   "minutes": null,
   "explains": [],
   "comments_on": [

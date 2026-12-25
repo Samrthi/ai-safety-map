@@ -1,11 +1,13 @@
 {
   "title": "My AI Opinions",
   "link": "https://www.astralcodexten.com/p/my-ai-opinions",
-  "by": [],
+  "by": [
+    "scott-alexander"
+  ],
   "platform": "Astral Codex Ten",
   "type": "post",
   "published": "2026-06-11",
-  "words": null,
+  "words": 6270,
   "minutes": null,
   "explains": [],
   "comments_on": [

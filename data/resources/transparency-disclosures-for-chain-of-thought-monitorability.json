@@ -1,11 +1,14 @@
 {
   "title": "Transparency Disclosures for Chain-of-Thought Monitorability",
   "link": "https://www.iaps.ai/research/transparency-disclosures-for-chain-of-thought-monitorability",
-  "by": [],
+  "by": [
+    "theo-bearman",
+    "jacob-davies"
+  ],
   "platform": "IAPS",
   "type": "report",
   "published": "2026-11-10",
-  "words": null,
+  "words": 1067,
   "minutes": null,
   "explains": [],
   "comments_on": [

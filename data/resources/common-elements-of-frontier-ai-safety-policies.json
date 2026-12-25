@@ -1,11 +1,13 @@
 {
   "title": "Common Elements of Frontier AI Safety Policies",
   "link": "https://metr.org/common-elements",
-  "by": [],
+  "by": [
+    "metr"
+  ],
   "platform": "METR",
   "type": "report",
-  "published": null,
-  "words": null,
+  "published": "2024-08",
+  "words": 21620,
   "minutes": null,
   "explains": [
     "frontier-safety-frameworks"

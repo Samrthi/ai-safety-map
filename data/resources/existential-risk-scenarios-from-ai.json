@@ -1,7 +1,20 @@
 {
   "title": "Existential Risk Scenarios from AI",
   "link": "https://airisk.mit.edu/existential-risks",
-  "by": [],
+  "by": [
+    "hugo-save",
+    "peter-slattery",
+    "michael-noetel",
+    "risto-uuk",
+    "martin-veron",
+    "david-africa",
+    "peter-barnett",
+    "jonathan-barry",
+    "ze-shen-chin",
+    "antoni-lorente",
+    "malcolm-murray",
+    "simon-mylius"
+  ],
   "platform": "MIT AI Risk Repository",
   "type": "report",
   "published": "2026",

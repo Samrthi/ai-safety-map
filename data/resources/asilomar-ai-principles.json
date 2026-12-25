@@ -1,11 +1,13 @@
 {
   "title": "Asilomar AI Principles",
   "link": "https://futureoflife.org/open-letter/ai-principles/",
-  "by": [],
+  "by": [
+    "future-of-life-institute"
+  ],
   "platform": "Future of Life Institute",
   "type": "article",
-  "published": "2017",
-  "words": null,
+  "published": "2017-08-11",
+  "words": 1157,
   "minutes": null,
   "explains": [],
   "comments_on": [

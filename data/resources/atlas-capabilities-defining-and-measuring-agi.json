@@ -1,10 +1,15 @@
 {
   "title": "Defining and Measuring AGI",
   "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi",
-  "by": [],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
   "platform": "AI Safety Atlas",
   "type": "article",
-  "published": null,
+  "published": "2025",
   "words": 3883,
   "minutes": null,
   "explains": [

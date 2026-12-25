@@ -1,11 +1,24 @@
 {
   "title": "Visibility into AI Agents",
   "link": "https://arxiv.org/abs/2401.13138",
-  "by": [],
+  "by": [
+    "alan-chan",
+    "carson-ezell",
+    "max-kaufmann",
+    "kevin-wei",
+    "lewis-hammond",
+    "herbie-bradley",
+    "emma-bluemke",
+    "nitarshan-rajkumar",
+    "david-krueger",
+    "noam-kolt",
+    "lennart-heim",
+    "markus-anderljung"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-01-23",
-  "words": null,
+  "words": 16559,
   "minutes": null,
   "explains": [
     "agent-governance"

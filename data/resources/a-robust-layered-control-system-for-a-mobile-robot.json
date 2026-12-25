@@ -1,7 +1,9 @@
 {
   "title": "A Robust Layered Control System for a Mobile Robot",
   "link": "https://dspace.mit.edu/handle/1721.1/6432",
-  "by": [],
+  "by": [
+    "rodney-a-brooks"
+  ],
   "platform": "MIT AI Memo",
   "type": "paper",
   "published": "1985-09",

@@ -1,7 +1,9 @@
 {
   "title": "Capitalism and Freedom",
   "link": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo68666099.html",
-  "by": [],
+  "by": [
+    "milton-friedman"
+  ],
   "platform": "University of Chicago Press",
   "type": "book",
   "published": "1962",

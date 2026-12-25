@@ -1,11 +1,13 @@
 {
   "title": "Temporal Inference with Finite Factored Sets",
   "link": "https://arxiv.org/abs/2109.11513",
-  "by": [],
+  "by": [
+    "scott-garrabrant"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2021-09-23",
-  "words": null,
+  "words": 13859,
   "minutes": null,
   "explains": [
     "agent-foundations"

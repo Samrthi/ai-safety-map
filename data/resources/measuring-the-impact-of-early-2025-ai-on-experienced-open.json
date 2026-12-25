@@ -1,11 +1,16 @@
 {
   "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
   "link": "https://arxiv.org/abs/2507.09089",
-  "by": [],
+  "by": [
+    "joel-becker",
+    "nate-rush",
+    "elizabeth-barnes",
+    "david-rein"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-07-12",
-  "words": null,
+  "words": 15419,
   "minutes": null,
   "explains": [],
   "comments_on": [],

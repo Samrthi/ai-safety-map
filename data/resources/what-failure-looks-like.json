@@ -1,7 +1,9 @@
 {
   "title": "What failure looks like",
   "link": "https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like",
-  "by": [],
+  "by": [
+    "paul-christiano"
+  ],
   "platform": "Alignment Forum",
   "type": "post",
   "published": "2019-03-17",
@@ -10,7 +12,10 @@
   "explains": [
     "power-seeking",
     "gradual-disempowerment",
-    "loss-of-control"
+    "loss-of-control",
+    "misalignment-risk",
+    "specification-gaming",
+    "existential-risk"
   ],
   "comments_on": [],
   "evidence_for": []

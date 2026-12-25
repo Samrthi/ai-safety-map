@@ -1,0 +1,30 @@
+{
+  "title": "Risk Report: February 2026",
+  "link": "https://www-cdn.anthropic.com/08eca2757081e850ed2ad490e5253e940240ca4f.pdf",
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "type": "report",
+  "published": "2026-02",
+  "words": 34891,
+  "minutes": null,
+  "explains": [
+    "ai-r-d-automation",
+    "biological-risk",
+    "frontier-safety-frameworks",
+    "misalignment-risk",
+    "risk-assessment",
+    "model-weight-security",
+    "misuse-prevention",
+    "deception",
+    "safety-cases",
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "propensity-evaluations",
+    "model-organisms",
+    "capability-evaluations"
+  ]
+}

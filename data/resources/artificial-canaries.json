@@ -1,7 +1,10 @@
 {
   "title": "Artificial Canaries: Early Warning Signs for Anticipatory and Democratic Governance of AI",
   "link": "https://doi.org/10.9781/ijimai.2021.02.011",
-  "by": [],
+  "by": [
+    "carla-zoe-cremer",
+    "jess-whittlestone"
+  ],
   "platform": "International Journal of Interactive Multimedia and Artificial Intelligence",
   "type": "paper",
   "published": "2021-03-01",

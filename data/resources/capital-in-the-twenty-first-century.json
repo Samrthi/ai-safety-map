@@ -1,7 +1,9 @@
 {
   "title": "Capital in the Twenty-First Century",
   "link": "https://www.hup.harvard.edu/books/9780674979857",
-  "by": [],
+  "by": [
+    "thomas-piketty"
+  ],
   "platform": null,
   "type": "book",
   "published": "2013",

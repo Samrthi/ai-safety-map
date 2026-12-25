@@ -1,7 +1,9 @@
 {
   "title": "The Anthropic Economic Index",
   "link": "https://www.anthropic.com/economic-index",
-  "by": [],
+  "by": [
+    "anthropic"
+  ],
   "platform": "Anthropic",
   "type": "report",
   "published": null,

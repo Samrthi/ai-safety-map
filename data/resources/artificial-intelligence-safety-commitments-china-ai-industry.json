@@ -1,11 +1,13 @@
 {
   "title": "Artificial Intelligence Safety Commitments (China AI Industry Alliance)",
   "link": "https://agora.eto.tech/instrument/1831",
-  "by": [],
+  "by": [
+    "ai-industry-alliance-aiia"
+  ],
   "platform": "AGORA",
   "type": "report",
-  "published": "2024-12",
-  "words": null,
+  "published": "2024-12-01",
+  "words": 2598,
   "minutes": null,
   "explains": [
     "frontier-safety-frameworks"

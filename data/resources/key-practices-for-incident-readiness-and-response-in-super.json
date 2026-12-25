@@ -1,7 +1,11 @@
 {
   "title": "Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation",
   "link": "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training",
-  "by": [],
+  "by": [
+    "caissi",
+    "national-security-agency-nsa",
+    "cisa"
+  ],
   "platform": "NIST",
   "type": "report",
   "published": "2026-10-16",

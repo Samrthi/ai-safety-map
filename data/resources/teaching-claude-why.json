@@ -1,15 +1,33 @@
 {
   "title": "Teaching Claude why",
   "link": "https://alignment.anthropic.com/2026/teaching-claude-why/",
-  "by": [],
+  "by": [
+    "jonathan-kutasov",
+    "adam-jermyn",
+    "julius-steen",
+    "minh-le",
+    "samuel-r-bowman",
+    "samuel-marks",
+    "jan-leike",
+    "amanda-askell",
+    "chris-olah",
+    "evan-hubinger",
+    "sara-price"
+  ],
   "platform": "Alignment Science Blog",
   "type": "post",
-  "published": "2026",
-  "words": null,
+  "published": "2026-05-08",
+  "words": 11367,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "post-training",
+    "alignment-research",
+    "generalization",
+    "model-specifications",
+    "pre-training",
+    "personas",
+    "constitutional-ai"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "post-training"
-  ]
+  "evidence_for": []
 }

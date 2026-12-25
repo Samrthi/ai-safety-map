@@ -1,0 +1,24 @@
+{
+  "title": "Measurements for understanding the pace of AI development inside frontier labs",
+  "link": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+  "by": [
+    "marina-favaro",
+    "phillie-wright"
+  ],
+  "platform": "Anthropic",
+  "type": "article",
+  "published": "2026-09-17",
+  "words": 4411,
+  "minutes": null,
+  "explains": [
+    "ai-agents"
+  ],
+  "comments_on": [
+    "transparency",
+    "compute-governance"
+  ],
+  "evidence_for": [
+    "ai-r-d-automation",
+    "monitoring"
+  ]
+}

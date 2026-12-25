@@ -1,7 +1,9 @@
 {
   "title": "Artificial You",
   "link": "https://press.princeton.edu/books/hardcover/9780691180144/artificial-you",
-  "by": [],
+  "by": [
+    "susan-schneider"
+  ],
   "platform": null,
   "type": "book",
   "published": "2019",

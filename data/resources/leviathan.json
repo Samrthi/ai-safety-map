@@ -1,7 +1,9 @@
 {
   "title": "Leviathan",
   "link": "https://www.gutenberg.org/ebooks/3207",
-  "by": [],
+  "by": [
+    "thomas-hobbes"
+  ],
   "platform": "Project Gutenberg",
   "type": "book",
   "published": "1651",

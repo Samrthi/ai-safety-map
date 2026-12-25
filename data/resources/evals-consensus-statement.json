@@ -1,7 +1,9 @@
 {
   "title": "Evals Consensus statement",
   "link": "https://evals-consensus.ai/endorse/",
-  "by": [],
+  "by": [
+    "evals-consensus"
+  ],
   "platform": null,
   "type": "report",
   "published": "2026",

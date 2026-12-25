@@ -1,7 +1,9 @@
 {
   "title": "Anthropic Bias",
   "link": "https://anthropic-principle.com/anthropic-bias/",
-  "by": [],
+  "by": [
+    "nick-bostrom"
+  ],
   "platform": null,
   "type": "book",
   "published": "2002",

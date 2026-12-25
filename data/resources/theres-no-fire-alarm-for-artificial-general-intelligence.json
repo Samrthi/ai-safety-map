@@ -1,11 +1,13 @@
 {
   "title": "There's No Fire Alarm for Artificial General Intelligence",
   "link": "https://intelligence.org/2017/10/13/fire-alarm/",
-  "by": [],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
   "platform": "MIRI",
   "type": "post",
   "published": "2017-10-13",
-  "words": null,
+  "words": 7632,
   "minutes": null,
   "explains": [],
   "comments_on": [

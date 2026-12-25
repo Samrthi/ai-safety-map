@@ -1,0 +1,30 @@
+{
+  "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
+  "link": "https://swarmtraces.org/",
+  "by": [
+    "alex-forman",
+    "mishka-kharlov",
+    "will-tom",
+    "jeffrey-ladish",
+    "spencer-kitts",
+    "cormac-slade-byrd",
+    "colleen-mckenzie",
+    "alicja-piecha"
+  ],
+  "platform": null,
+  "type": "report",
+  "published": "2026-09-25",
+  "words": 6828,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "cyber-risk",
+    "agent-containment",
+    "evaluation-gaming",
+    "power-seeking",
+    "loss-of-control",
+    "deception"
+  ]
+}

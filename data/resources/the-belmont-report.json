@@ -1,7 +1,9 @@
 {
   "title": "The Belmont Report",
   "link": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
-  "by": [],
+  "by": [
+    "national-commission-for-the-protection-of-human-subjects-of-biomedical-and-behavioral-research"
+  ],
   "platform": "US Department of Health and Human Services",
   "type": "report",
   "published": "1979",

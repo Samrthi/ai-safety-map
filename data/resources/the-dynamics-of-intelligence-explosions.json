@@ -1,7 +1,9 @@
 {
   "title": "The Dynamics of Intelligence Explosions",
   "link": "https://arxiv.org/abs/2608.14426",
-  "by": [],
+  "by": [
+    "toby-ord"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2026-08-14",

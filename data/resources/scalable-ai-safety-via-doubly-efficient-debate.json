@@ -1,11 +1,15 @@
 {
   "title": "Scalable AI Safety via Doubly-Efficient Debate",
   "link": "https://arxiv.org/abs/2311.14125",
-  "by": [],
+  "by": [
+    "jonah-brown-cohen",
+    "geoffrey-irving",
+    "georgios-piliouras"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-11-23",
-  "words": null,
+  "words": 5721,
   "minutes": null,
   "explains": [
     "ai-safety-via-debate"

@@ -1,7 +1,9 @@
 {
   "title": "The Evolution of Cooperation",
   "link": "https://www.hachettebookgroup.com/titles/robert-axelrod/the-evolution-of-cooperation/9781541606845/",
-  "by": [],
+  "by": [
+    "robert-axelrod"
+  ],
   "platform": null,
   "type": "book",
   "published": "1984",

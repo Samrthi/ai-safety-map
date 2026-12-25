@@ -1,11 +1,18 @@
 {
   "title": "Evidence of Learned Look-Ahead in a Chess-Playing Neural Network",
   "link": "https://arxiv.org/abs/2406.00877",
-  "by": [],
+  "by": [
+    "erik-jenner",
+    "shreyas-kapur",
+    "vasil-georgiev",
+    "cameron-allen",
+    "scott-emmons",
+    "stuart-russell"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-06-02",
-  "words": null,
+  "words": 5030,
   "minutes": null,
   "explains": [],
   "comments_on": [],

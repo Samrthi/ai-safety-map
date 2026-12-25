@@ -1,11 +1,13 @@
 {
   "title": "Long-Term Growth as a Sequence of Exponential Modes",
   "link": "https://mason.gmu.edu/~rhanson/longgrow.pdf",
-  "by": [],
+  "by": [
+    "robin-hanson"
+  ],
   "platform": "George Mason University",
   "type": "paper",
   "published": "2000",
-  "words": null,
+  "words": 6211,
   "minutes": null,
   "explains": [
     "explosive-growth"

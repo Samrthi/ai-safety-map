@@ -1,11 +1,14 @@
 {
   "title": "TASRA: a Taxonomy and Analysis of Societal-Scale Risks from AI",
   "link": "https://arxiv.org/abs/2306.06924",
-  "by": [],
+  "by": [
+    "andrew-critch",
+    "stuart-russell"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-06-12",
-  "words": null,
+  "words": 9057,
   "minutes": null,
   "explains": [
     "ai-risk"

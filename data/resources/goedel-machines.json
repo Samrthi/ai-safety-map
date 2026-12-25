@@ -1,11 +1,13 @@
 {
   "title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
   "link": "https://arxiv.org/abs/cs/0309048",
-  "by": [],
+  "by": [
+    "juergen-schmidhuber"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2003-09-25",
-  "words": null,
+  "words": 10918,
   "minutes": null,
   "explains": [
     "recursive-self-improvement"

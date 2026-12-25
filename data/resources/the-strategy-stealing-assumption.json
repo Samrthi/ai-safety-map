@@ -1,7 +1,9 @@
 {
   "title": "The strategy-stealing assumption",
   "link": "https://www.lesswrong.com/posts/nRAMpjnb6Z4Qv3imF/the-strategy-stealing-assumption",
-  "by": [],
+  "by": [
+    "paul-christiano"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2019-09-16",

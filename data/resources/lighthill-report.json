@@ -1,11 +1,13 @@
 {
   "title": "Lighthill report",
   "link": "http://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm",
-  "by": [],
+  "by": [
+    "james-lighthill"
+  ],
   "platform": null,
   "type": "report",
   "published": "1973",
-  "words": null,
+  "words": 10008,
   "minutes": null,
   "explains": [],
   "comments_on": [

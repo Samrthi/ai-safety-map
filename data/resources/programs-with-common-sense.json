@@ -1,7 +1,9 @@
 {
   "title": "Programs with Common Sense",
   "link": "http://jmc.stanford.edu/articles/mcc59.html",
-  "by": [],
+  "by": [
+    "john-mccarthy"
+  ],
   "platform": null,
   "type": "paper",
   "published": "1959",

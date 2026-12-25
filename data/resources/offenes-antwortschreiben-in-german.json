@@ -1,11 +1,13 @@
 {
   "title": "Offenes Antwortschreiben (in German)",
   "link": "https://www.marxists.org/deutsch/referenz/lassalle/1863/03/antwortschreiben.htm",
-  "by": [],
+  "by": [
+    "ferdinand-lassalle"
+  ],
   "platform": "Marxists Internet Archive",
   "type": "article",
   "published": "1863-03",
-  "words": null,
+  "words": 12035,
   "minutes": null,
   "explains": [
     "technological-unemployment"

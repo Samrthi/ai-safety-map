@@ -1,7 +1,9 @@
 {
   "title": "A Path Towards Autonomous Machine Intelligence",
   "link": "https://openreview.net/forum?id=BZ5a1r-kVsf",
-  "by": [],
+  "by": [
+    "yann-lecun"
+  ],
   "platform": "OpenReview",
   "type": "paper",
   "published": "2022",

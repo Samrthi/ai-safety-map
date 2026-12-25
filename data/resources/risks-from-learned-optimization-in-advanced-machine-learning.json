@@ -1,11 +1,17 @@
 {
   "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
   "link": "https://arxiv.org/abs/1906.01820",
-  "by": [],
+  "by": [
+    "evan-hubinger",
+    "chris-van-merwijk",
+    "vladimir-mikulik",
+    "joar-skalse",
+    "scott-garrabrant"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2019-06-05",
-  "words": null,
+  "words": 17519,
   "minutes": null,
   "explains": [
     "mesa-optimization"

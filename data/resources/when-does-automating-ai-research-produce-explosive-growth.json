@@ -1,7 +1,12 @@
 {
   "title": "When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks",
   "link": "https://www.nber.org/papers/w35155",
-  "by": [],
+  "by": [
+    "tom-davidson",
+    "basil-halperin",
+    "tom-houlden",
+    "anton-korinek"
+  ],
   "platform": "NBER",
   "type": "paper",
   "published": "2026-04-30",

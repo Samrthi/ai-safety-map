@@ -1,11 +1,18 @@
 {
   "title": "Deep reinforcement learning from human preferences",
   "link": "https://arxiv.org/abs/1706.03741",
-  "by": [],
+  "by": [
+    "paul-christiano",
+    "jan-leike",
+    "tom-b-brown",
+    "miljan-martic",
+    "shane-legg",
+    "dario-amodei"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2017-06-12",
-  "words": null,
+  "words": 5135,
   "minutes": null,
   "explains": [
     "reinforcement-learning-from-human-feedback"

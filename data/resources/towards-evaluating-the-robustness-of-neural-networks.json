@@ -1,11 +1,14 @@
 {
   "title": "Towards Evaluating the Robustness of Neural Networks",
   "link": "https://arxiv.org/abs/1608.04644",
-  "by": [],
+  "by": [
+    "nicholas-carlini",
+    "david-wagner"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2016-08-16",
-  "words": null,
+  "words": 10896,
   "minutes": null,
   "explains": [],
   "comments_on": [],

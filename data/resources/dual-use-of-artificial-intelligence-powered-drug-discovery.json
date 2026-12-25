@@ -1,14 +1,23 @@
 {
   "title": "Dual use of artificial-intelligence-powered drug discovery",
   "link": "https://doi.org/10.1038/s42256-022-00465-9",
-  "by": [],
+  "by": [
+    "fabio-urbina",
+    "filippa-lentzos",
+    "cedric-invernizzi",
+    "sean-ekins"
+  ],
   "platform": "Nature Machine Intelligence",
   "type": "paper",
   "published": "2022-03-07",
-  "words": null,
+  "words": 2626,
   "minutes": null,
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "misuse-risk"
+  ],
+  "comments_on": [
+    "misuse-prevention"
+  ],
   "evidence_for": [
     "biological-risk"
   ]

@@ -1,7 +1,9 @@
 {
   "title": "Guiding Principles on Business and Human Rights",
   "link": "https://www.ohchr.org/sites/default/files/documents/publications/guidingprinciplesbusinesshr_en.pdf",
-  "by": [],
+  "by": [
+    "united-nations"
+  ],
   "platform": "United Nations",
   "type": "report",
   "published": "2011",

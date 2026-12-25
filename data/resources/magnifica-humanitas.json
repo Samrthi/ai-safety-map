@@ -1,11 +1,13 @@
 {
   "title": "Magnifica Humanitas",
   "link": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
-  "by": [],
+  "by": [
+    "pope-leo-xiv"
+  ],
   "platform": "The Holy See",
   "type": "report",
   "published": "2026-05-15",
-  "words": null,
+  "words": 42724,
   "minutes": null,
   "explains": [],
   "comments_on": [

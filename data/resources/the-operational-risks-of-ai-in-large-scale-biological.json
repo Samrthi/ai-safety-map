@@ -1,0 +1,20 @@
+{
+  "title": "The Operational Risks of AI in Large-Scale Biological Attacks: Results of a Red-Team Study",
+  "link": "https://www.rand.org/pubs/research_reports/RRA2977-2.html",
+  "by": [
+    "christopher-a-mouton",
+    "caleb-lucas",
+    "ella-guest"
+  ],
+  "platform": "RAND",
+  "type": "report",
+  "published": "2024-01-25",
+  "words": null,
+  "minutes": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "biological-risk",
+    "red-teaming"
+  ]
+}

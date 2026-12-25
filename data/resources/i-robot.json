@@ -1,7 +1,9 @@
 {
   "title": "I, Robot",
   "link": "https://www.penguinrandomhouse.com/books/5681/i-robot-by-isaac-asimov/",
-  "by": [],
+  "by": [
+    "isaac-asimov"
+  ],
   "platform": "Penguin Random House",
   "type": "book",
   "published": "1950",

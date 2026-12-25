@@ -1,11 +1,13 @@
 {
   "title": "Future Risks of Frontier AI",
   "link": "https://assets.publishing.service.gov.uk/media/653bc393d10f3500139a6ac5/future-risks-of-frontier-ai-annex-a.pdf",
-  "by": [],
+  "by": [
+    "uk-government"
+  ],
   "platform": "GOV.UK",
   "type": "report",
   "published": "2023-10",
-  "words": null,
+  "words": 14921,
   "minutes": null,
   "explains": [
     "ai-timelines"

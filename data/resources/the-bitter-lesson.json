@@ -1,11 +1,13 @@
 {
   "title": "The Bitter Lesson",
   "link": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
-  "by": [],
+  "by": [
+    "rich-sutton"
+  ],
   "platform": null,
   "type": "article",
-  "published": "2019",
-  "words": null,
+  "published": "2019-03-13",
+  "words": 892,
   "minutes": null,
   "explains": [],
   "comments_on": [

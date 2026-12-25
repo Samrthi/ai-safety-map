@@ -1,11 +1,13 @@
 {
   "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
   "link": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
-  "by": [],
+  "by": [
+    "the-white-house"
+  ],
   "platform": "The White House",
   "type": "report",
   "published": "2026",
-  "words": null,
+  "words": 1706,
   "minutes": null,
   "explains": [],
   "comments_on": [

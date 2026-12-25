@@ -1,7 +1,9 @@
 {
   "title": "Intelligent Machinery, A Heretical Theory",
   "link": "https://doi.org/10.1093/philmat/4.3.256",
-  "by": [],
+  "by": [
+    "alan-turing"
+  ],
   "platform": "Philosophia Mathematica",
   "type": "paper",
   "published": "1951",

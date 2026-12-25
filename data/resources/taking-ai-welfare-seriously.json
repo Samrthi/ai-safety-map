@@ -1,11 +1,22 @@
 {
   "title": "Taking AI Welfare Seriously",
   "link": "https://arxiv.org/abs/2411.00986",
-  "by": [],
+  "by": [
+    "robert-long",
+    "jeff-sebo",
+    "patrick-butlin",
+    "kathleen-finlinson",
+    "kyle-fish",
+    "jacqueline-harding",
+    "jacob-pfau",
+    "toni-sims",
+    "jonathan-birch",
+    "david-chalmers"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-11-04",
-  "words": null,
+  "words": 24732,
   "minutes": null,
   "explains": [],
   "comments_on": [

@@ -1,0 +1,24 @@
+{
+  "title": "Teaching Claude why",
+  "link": "https://www.anthropic.com/research/teaching-claude-why",
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "type": "article",
+  "published": "2026-05-08",
+  "words": 2117,
+  "minutes": null,
+  "explains": [
+    "post-training",
+    "model-specifications",
+    "misalignment-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "constitutional-ai",
+    "generalization",
+    "reinforcement-learning",
+    "propensity-evaluations"
+  ]
+}

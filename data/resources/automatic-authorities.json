@@ -1,7 +1,9 @@
 {
   "title": "Automatic Authorities: Power and AI",
   "link": "https://arxiv.org/abs/2404.05990",
-  "by": [],
+  "by": [
+    "seth-lazar"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-04-09",

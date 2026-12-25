@@ -1,0 +1,20 @@
+{
+  "title": "Trends in AI",
+  "link": "https://epoch.ai/trends",
+  "by": [
+    "epoch-ai"
+  ],
+  "platform": "Epoch AI",
+  "type": "article",
+  "published": null,
+  "words": 576,
+  "minutes": null,
+  "explains": [
+    "ai-progress"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "compute-hardware",
+    "scaling-laws"
+  ]
+}

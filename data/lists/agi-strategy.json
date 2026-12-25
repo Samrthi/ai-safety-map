@@ -1,0 +1,420 @@
+{
+  "title": "AGI Strategy",
+  "link": "https://bluedot.org/courses/agi-strategy",
+  "by": [
+    "bluedot-impact"
+  ],
+  "checked_on": "2026-12-25",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Unit 1: The Race to AGI",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "What’s at stake?",
+          "link": "https://bluedot.org/courses/agi-strategy/1/1",
+          "resources": [
+            "personal-statement-on-ai-risk"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "the-most-important-century-in-a-nutshell",
+                "machines-of-loving-grace",
+                "introducing-better-futures",
+                "the-gentle-singularity",
+                "the-choices-we-make-about-ai-now-are-critical"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "What future do you want?",
+          "link": "https://bluedot.org/courses/agi-strategy/1/2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "actually-possible-thoughts-on-utopia",
+                "post-agi-we-are-all-jobless-aristocrats",
+                "the-fun-theory-sequence",
+                "im-from-a-parallel-earth-with-much-higher-coordination-ama"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Competition and coordination problems",
+          "link": "https://bluedot.org/courses/agi-strategy/1/3",
+          "resources": [
+            "racing-through-a-minefield-the-ai-deployment-problem",
+            "the-scramble-getting-in-position-to-pace-the-frontier"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "in-search-of-a-dynamist-vision-for-safe-superhuman-ai",
+                "its-practically-impossible-to-run-a-big-ai-company-ethically",
+                "seeking-stability-in-the-competition-for-ai-advantage",
+                "the-intelligence-age",
+                "the-most-dangerous-fiction-the-rhetoric-and-reality-of-the"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Responding to the Hugging Face incident",
+          "link": "https://bluedot.org/courses/agi-strategy/1/4",
+          "resources": [
+            "the-rise-and-fall-of-agent-civilizations"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "ajeya-cotra-inside-the-openai-agent-swarm-that-hacked",
+                "discovery-of-a-new-openai-agent-message-board",
+                "openai-agents-carried-out-an-undisclosed-cyber-attack-on",
+                "gemini-hacked-three-companies-in-first-known-breakout-by",
+                "revealing-the-details-of-how-openai-agents-hacked-hugging",
+                "pacing-the-frontier"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Drivers of AI Progress",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "What drives AI progress?",
+          "link": "https://bluedot.org/courses/agi-strategy/2/1",
+          "resources": [
+            "the-case-for-agi-by-2030",
+            "what-will-ai-look-like-in-2030"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "can-ai-scaling-continue-through-2030",
+                "scaling-laws-for-neural-language-models",
+                "will-we-run-out-of-data-limits-of-llm-scaling-based-on-human",
+                "the-case-for-multi-decade-ai-timelines",
+                "the-state-of-ai-safety-in-four-fake-graphs",
+                "dario-amodei-we-are-near-the-end-of-the-exponential"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "What can increasingly capable AI systems do?",
+          "link": "https://bluedot.org/courses/agi-strategy/2/2",
+          "resources": [
+            "trends-in-ai",
+            "epoch-capabilities-index",
+            "benchmarks",
+            "frontier-risk-report-february-to-march-2026",
+            "measurements-for-understanding-the-pace-of-ai-development"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "paperbench-evaluating-ais-ability-to-replicate-ai-research",
+                "vending-bench-2",
+                "openais-gpt-6-astra-on-arc-agi-3",
+                "what-a-100-year-old-horse-teaches-us-about-ai"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "How could progress accelerate from here?",
+          "link": "https://bluedot.org/courses/agi-strategy/2/3",
+          "resources": [
+            "ai-2027",
+            "independent-assessment-of-ai-r-d-acceleration-at-anthropic",
+            "q3-5-timelines-update-looks-like-the-intelligence-explosion",
+            "the-economics-of-recursive-self-improvement"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "ai-strategy-nearcasting",
+                "thousands-of-ai-authors-on-the-future-of-ai",
+                "the-turing-trap",
+                "the-simple-macroeconomics-of-ai",
+                "gate-model-documentation-and-interactive-playground",
+                "toward-an-o-net-for-ai-r-d",
+                "carl-shulman-pt-1-intelligence-explosion-primate-evolution",
+                "q2-5-2026-timelines-update-uplift-and-revenue",
+                "scenarios-for-our-economic-future",
+                "the-goodhart-singularity",
+                "musings-on-recursive-self-improvement"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Pathways to Harm",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Loss of Control",
+          "link": "https://bluedot.org/courses/agi-strategy/3/2",
+          "resources": [
+            "ai-could-defeat-all-of-us-combined",
+            "the-loss-of-control-playbook-degrees-dynamics-and",
+            "what-failure-looks-like",
+            "why-ai-alignment-could-be-hard-with-modern-deep-learning",
+            "why-would-ai-aim-to-defeat-humanity"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "rob-bensinger-responds-to-objections-to-ai-risk-and",
+                "counterarguments-to-the-basic-ai-x-risk-case",
+                "the-basic-ai-drives",
+                "coherence-arguments-do-not-entail-goal-directed-behavior",
+                "training-a-misaligned-reward-seeker",
+                "current-ais-seem-pretty-misaligned-to-me",
+                "emergent-misalignment-paper",
+                "sleeper-agents",
+                "natural-selection-favors-ais-over-humans",
+                "how-ai-takeover-might-happen-in-two-years",
+                "without-specific-countermeasures-the-easiest-path",
+                "agi-ruin-a-list-of-lethalities",
+                "goal-misgeneralization-how-a-tiny-change-could-end",
+                "my-objections-to-were-all-gonna-die-with-eliezer-yudkowsky"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Authoritarianism",
+          "link": "https://bluedot.org/courses/agi-strategy/3/3",
+          "resources": [
+            "extreme-power-concentration"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "what-will-be-scarce",
+                "ai-enabled-coups",
+                "agi-and-lock-in",
+                "the-intelligence-curse",
+                "gradual-disempowerment-concrete-research-projects",
+                "ai-out-persuades-expert-humans-in-text-based-dialogue",
+                "could-a-global-dictatorship-last-forever"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Biological Misuse",
+          "link": "https://bluedot.org/courses/agi-strategy/3/4",
+          "resources": [
+            "on-civilization-threatening-bioweapons",
+            "building-a-defense-in-depth-biosecurity-strategy-for-the-ai"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "mother-nature-is-not-the-ultimate-bioterrorist",
+                "dual-use-of-artificial-intelligence-powered-drug-discovery",
+                "the-operational-risks-of-ai-in-large-scale-biological"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Strategies for the AGI Transition",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Orienting to the strategy",
+          "link": "https://bluedot.org/courses/agi-strategy/4/1",
+          "resources": [
+            "ai-2040-summary-of-plan-a"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "The technical challenge",
+          "link": "https://bluedot.org/courses/agi-strategy/4/2",
+          "resources": [
+            "an-approach-to-technical-agi-safety-and-security",
+            "alignment-remains-a-hard-unsolved-problem",
+            "teaching-claude-why-2026"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "the-case-for-ensuring-that-powerful-ais-are-controlled",
+                "teaching-claude-why",
+                "safety-cases-how-to-justify-the-safety-of-advanced-ai",
+                "the-open-agency-model",
+                "ngo-and-yudkowsky-on-alignment-difficulty",
+                "automated-alignment-researchers-using-large-language-models",
+                "automated-researchers-can-mitigate-well-characterized",
+                "an-overview-of-control-measures",
+                "stress-testing-deliberative-alignment-for-anti-scheming",
+                "risk-report-february-2026",
+                "review-of-the-anthropic-sabotage-risk-report-claude-opus-4-6",
+                "mapping-the-mind-of-a-large-language-model",
+                "circuit-tracing-revealing-computational-graphs-in-language",
+                "natural-language-autoencoders-turning-claudes-thoughts-into",
+                "a-toy-model-of-mechanistic-un-faithfulness",
+                "would-this-change-your-answer-evaluating-explanations-of-llm",
+                "the-engineers-interpretability-sequence",
+                "a-birds-eye-view-of-arcs-research",
+                "conditioning-predictive-models-risks-and-strategies",
+                "safety-from-honesty-in-a-disinterested-ai-predictor",
+                "towards-guaranteed-safe-ai-a-framework-for-ensuring-robust",
+                "introduction-to-ai-safety-ethics-and-society"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Following the transition",
+          "link": "https://bluedot.org/courses/agi-strategy/4/3",
+          "resources": [
+            "ai-2040-plan-a"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "ai-behind-closed-doors",
+                "third-party-compliance-reviews-for-frontier-ai-safety",
+                "international-governance-of-civilian-ai-a-jurisdictional",
+                "the-best-approaches-for-mitigating-the-intelligence-curse-or",
+                "moral-public-goods-are-a-big-deal-for-whether-we-get-a-good",
+                "ai-for-ai-safety",
+                "exploring-model-welfare",
+                "the-stakes-of-ai-moral-status",
+                "artificial-intelligence-values-and-alignment",
+                "the-value-of-moral-diversity",
+                "lecture-i-governing-the-algorithmic-city"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Pacing and alternative strategies",
+          "link": "https://bluedot.org/courses/agi-strategy/4/4",
+          "resources": [
+            "ai-2040-capability-scaling-strategy",
+            "ai-2040-comparing-possible-plans",
+            "pacing-the-frontier"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "broad-timelines",
+                "policy-on-the-ai-exponential",
+                "nearcast-based-deployment-problem-analysis",
+                "chips-for-peace-how-the-u-s-and-its-allies-can-lead-on-safe",
+                "pause-giant-ai-experiments",
+                "ai-governance-to-avoid-extinction-the-strategic-landscape",
+                "technical-requirements-for-halting-dangerous-ai-activities",
+                "tort-law-should-be-the-centerpiece-of-ai-governance",
+                "the-limits-of-liability",
+                "pacing-the-frontier-an-agenda",
+                "pause-for-thought",
+                "jake-mendel-on-alignment-progress-and-pacing-ai"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Examining the objections",
+          "link": "https://bluedot.org/courses/agi-strategy/4/5",
+          "resources": [
+            "plan-as-problem-with-dry-tinder",
+            "selective-optimism-a-critique-of-ai-2040"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "do-ai-risks-require-extraordinary-government-intervention",
+                "my-response-to-ai-2027",
+                "international-control-of-powerful-technology-lessons-from",
+                "otherness-and-control-in-the-age-of-agi",
+                "how-to-pace-the-us-frontier"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Start Contributing",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Choose your focus",
+          "link": "https://bluedot.org/courses/agi-strategy/5/1",
+          "resources": [
+            "become-a-person-who-actually-does-things",
+            "project-tailwind-initiatives"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "ai-safetys-biggest-talent-gap-isnt-researchers-its",
+                "concrete-generalist-projects-in-ai-safety-and-how-to-do-them",
+                "ai-safety-advocacy"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Optional advice",
+          "link": "https://bluedot.org/courses/agi-strategy/5/5",
+          "resources": [
+            "agi-safety-career-advice",
+            "ai-policy-and-strategy-research",
+            "ai-safety-technical-research"
+          ],
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}

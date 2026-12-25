@@ -1,11 +1,13 @@
 {
   "title": "Paris Call for AI Safety and Security",
   "link": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
-  "by": [],
+  "by": [
+    "government-of-france"
+  ],
   "platform": "Élysée",
   "type": "report",
   "published": "2026-11-09",
-  "words": null,
+  "words": 1079,
   "minutes": null,
   "explains": [
     "international-cooperation"

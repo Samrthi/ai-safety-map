@@ -1,11 +1,13 @@
 {
   "title": "International AI Safety Report 2026",
   "link": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
-  "by": [],
+  "by": [
+    "yoshua-bengio"
+  ],
   "platform": null,
   "type": "report",
-  "published": "2026",
-  "words": null,
+  "published": "2026-02-03",
+  "words": 109688,
   "minutes": null,
   "explains": [
     "ai-risk",

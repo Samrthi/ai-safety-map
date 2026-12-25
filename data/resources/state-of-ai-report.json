@@ -1,7 +1,9 @@
 {
   "title": "State of AI Report",
   "link": "https://www.stateof.ai/",
-  "by": [],
+  "by": [
+    "nathan-benaich"
+  ],
   "platform": null,
   "type": "report",
   "published": null,

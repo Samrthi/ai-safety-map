@@ -1,7 +1,9 @@
 {
   "title": "Computer Power and Human Reason",
   "link": "https://archive.org/details/computerpowerhum0000weiz_v0i3",
-  "by": [],
+  "by": [
+    "joseph-weizenbaum"
+  ],
   "platform": null,
   "type": "book",
   "published": "1976",

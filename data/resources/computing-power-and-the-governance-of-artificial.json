@@ -1,11 +1,31 @@
 {
   "title": "Computing Power and the Governance of Artificial Intelligence",
   "link": "https://arxiv.org/abs/2402.08797",
-  "by": [],
+  "by": [
+    "girish-sastry",
+    "lennart-heim",
+    "haydn-belfield",
+    "markus-anderljung",
+    "miles-brundage",
+    "julian-hazell",
+    "cullen-okeefe",
+    "gillian-k-hadfield",
+    "richard-ngo",
+    "konstantin-pilz",
+    "george-gor",
+    "emma-bluemke",
+    "sarah-shoker",
+    "janet-egan",
+    "robert-f-trager",
+    "shahar-avin",
+    "adrian-weller",
+    "yoshua-bengio",
+    "diane-coyle"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-02-13",
-  "words": null,
+  "words": 28405,
   "minutes": null,
   "explains": [
     "compute-governance"

@@ -1,11 +1,15 @@
 {
   "title": "Energy and Policy Considerations for Deep Learning in NLP",
   "link": "https://arxiv.org/abs/1906.02243",
-  "by": [],
+  "by": [
+    "emma-strubell",
+    "ananya-ganesh",
+    "andrew-mccallum"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2019-06-05",
-  "words": null,
+  "words": 3188,
   "minutes": null,
   "explains": [],
   "comments_on": [],

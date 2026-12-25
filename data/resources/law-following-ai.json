@@ -1,11 +1,16 @@
 {
   "title": "Law-Following AI",
   "link": "https://fordhamlawreview.org/wp-content/uploads/2025/09/Vol-94_Issue-1_2_OKeefe-et-al.-57-129.pdf",
-  "by": [],
+  "by": [
+    "cullen-okeefe",
+    "ketan-ramakrishnan",
+    "janna-tay",
+    "christoph-winter"
+  ],
   "platform": "Fordham Law Review",
   "type": "paper",
   "published": "2025",
-  "words": null,
+  "words": 36557,
   "minutes": null,
   "explains": [],
   "comments_on": [

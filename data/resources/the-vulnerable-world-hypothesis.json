@@ -1,10 +1,12 @@
 {
   "title": "The Vulnerable World Hypothesis",
   "link": "https://nickbostrom.com/papers/vulnerable.pdf",
-  "by": [],
+  "by": [
+    "nick-bostrom"
+  ],
   "platform": "Global Policy",
   "type": "paper",
-  "published": "2019",
+  "published": "2019-11",
   "words": null,
   "minutes": null,
   "explains": [

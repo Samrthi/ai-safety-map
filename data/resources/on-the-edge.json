@@ -1,7 +1,9 @@
 {
   "title": "On the Edge",
   "link": "https://www.penguinrandomhouse.com/books/529280/on-the-edge-by-nate-silver/",
-  "by": [],
+  "by": [
+    "nate-silver"
+  ],
   "platform": null,
   "type": "book",
   "published": "2024",

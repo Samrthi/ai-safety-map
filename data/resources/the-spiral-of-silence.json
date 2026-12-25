@@ -1,7 +1,9 @@
 {
   "title": "The Spiral of Silence: A Theory of Public Opinion",
   "link": "https://doi.org/10.1111/j.1460-2466.1974.tb00367.x",
-  "by": [],
+  "by": [
+    "elisabeth-noelle-neumann"
+  ],
   "platform": "Journal of Communication",
   "type": "paper",
   "published": "1974-06-01",

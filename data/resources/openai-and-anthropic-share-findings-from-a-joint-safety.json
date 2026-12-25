@@ -1,11 +1,13 @@
 {
   "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
   "link": "https://openai.com/index/openai-anthropic-safety-evaluation/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "post",
-  "published": "2025",
-  "words": null,
+  "published": "2025-08-27",
+  "words": 11502,
   "minutes": null,
   "explains": [],
   "comments_on": [],

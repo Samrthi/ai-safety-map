@@ -1,11 +1,13 @@
 {
   "title": "The Pro-Human AI Declaration",
   "link": "https://futureoflife.org/pro-human-ai-declaration",
-  "by": [],
+  "by": [
+    "future-of-life-institute"
+  ],
   "platform": "Future of Life Institute",
   "type": "article",
   "published": "2026",
-  "words": null,
+  "words": 956,
   "minutes": null,
   "explains": [],
   "comments_on": [

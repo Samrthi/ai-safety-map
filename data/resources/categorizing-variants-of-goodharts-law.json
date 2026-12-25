@@ -1,11 +1,14 @@
 {
   "title": "Categorizing Variants of Goodhart's Law",
   "link": "https://arxiv.org/abs/1803.04585",
-  "by": [],
+  "by": [
+    "david-manheim",
+    "scott-garrabrant"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2018-03-13",
-  "words": null,
+  "words": 3615,
   "minutes": null,
   "explains": [
     "specification-gaming"

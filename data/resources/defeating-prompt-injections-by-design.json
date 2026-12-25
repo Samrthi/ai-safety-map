@@ -1,11 +1,22 @@
 {
   "title": "Defeating Prompt Injections by Design",
   "link": "https://arxiv.org/abs/2503.18813",
-  "by": [],
+  "by": [
+    "edoardo-debenedetti",
+    "ilia-shumailov",
+    "tianqi-fan",
+    "jamie-hayes",
+    "nicholas-carlini",
+    "daniel-fabian",
+    "christoph-kern",
+    "chongyang-shi",
+    "andreas-terzis",
+    "florian-tramer"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-03-24",
-  "words": null,
+  "words": 18528,
   "minutes": null,
   "explains": [
     "prompt-injection"

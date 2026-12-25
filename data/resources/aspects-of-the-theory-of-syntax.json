@@ -1,7 +1,9 @@
 {
   "title": "Aspects of the Theory of Syntax",
   "link": "https://mitpress.mit.edu/9780262527408/aspects-of-the-theory-of-syntax/",
-  "by": [],
+  "by": [
+    "noam-chomsky"
+  ],
   "platform": "MIT Press",
   "type": "book",
   "published": "1965",

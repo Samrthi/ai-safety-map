@@ -1,7 +1,9 @@
 {
   "title": "2026 AI Forecasting Survey",
   "link": "https://forecast2026.ai",
-  "by": [],
+  "by": [
+    "ai-digest"
+  ],
   "platform": null,
   "type": "report",
   "published": "2026",

@@ -1,7 +1,9 @@
 {
   "title": "Regulating Artificial Intelligence Systems: Risks, Challenges, Competencies, and Strategies",
   "link": "https://jolt.law.harvard.edu/articles/pdf/v29/29HarvJLTech353.pdf",
-  "by": [],
+  "by": [
+    "matthew-scherer"
+  ],
   "platform": "Harvard Journal of Law & Technology",
   "type": "paper",
   "published": "2016",

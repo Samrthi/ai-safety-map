@@ -68,6 +68,11 @@
           "type": "string",
           "minLength": 1
         },
+        "link": {
+          "description": "The chapter's own page, if it has one.",
+          "type": "string",
+          "format": "uri"
+        },
         "resources": {
           "description": "IDs of the resources in this chapter, in its own order.",
           "type": "array",

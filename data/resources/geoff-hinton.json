@@ -1,12 +1,14 @@
 {
   "title": "Geoff Hinton: On Radiology",
   "link": "https://www.youtube.com/watch?v=2HMPRXstSvQ",
-  "by": [],
+  "by": [
+    "geoffrey-hinton"
+  ],
   "platform": "YouTube",
   "type": "video",
-  "published": "2016-11",
+  "published": "2016-11-24",
   "words": null,
-  "minutes": null,
+  "minutes": 1,
   "explains": [],
   "comments_on": [
     "technological-unemployment"

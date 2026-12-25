@@ -1,15 +1,24 @@
 {
   "title": "Training a misaligned reward seeker",
   "link": "https://alignment.anthropic.com/2026/reward-seeker/",
-  "by": [],
+  "by": [
+    "richard-qi",
+    "benjamin-wright",
+    "monte-macdiarmid",
+    "evan-hubinger"
+  ],
   "platform": "Alignment Science Blog",
   "type": "post",
-  "published": "2026",
-  "words": null,
+  "published": "2026-08-31",
+  "words": 29355,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "reward-hacking"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "reward-hacking"
+    "misalignment-risk",
+    "model-organisms",
+    "emergent-misalignment"
   ]
 }

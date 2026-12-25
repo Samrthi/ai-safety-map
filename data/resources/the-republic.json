@@ -1,7 +1,9 @@
 {
   "title": "The Republic",
   "link": "https://www.gutenberg.org/ebooks/1497",
-  "by": [],
+  "by": [
+    "plato"
+  ],
   "platform": "Project Gutenberg",
   "type": "book",
   "published": null,

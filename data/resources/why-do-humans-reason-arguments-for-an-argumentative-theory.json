@@ -1,7 +1,10 @@
 {
   "title": "Why do humans reason? Arguments for an argumentative theory",
   "link": "https://doi.org/10.1017/S0140525X10000968",
-  "by": [],
+  "by": [
+    "hugo-mercier",
+    "dan-sperber"
+  ],
   "platform": "Behavioral and Brain Sciences",
   "type": "paper",
   "published": "2011-03-29",

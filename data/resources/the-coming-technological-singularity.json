@@ -1,11 +1,13 @@
 {
   "title": "The Coming Technological Singularity",
   "link": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
-  "by": [],
+  "by": [
+    "vernor-vinge"
+  ],
   "platform": null,
   "type": "article",
   "published": "1993",
-  "words": null,
+  "words": 5747,
   "minutes": null,
   "explains": [],
   "comments_on": [

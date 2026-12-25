@@ -1,7 +1,9 @@
 {
   "title": "That Alien Message",
   "link": "https://www.lesswrong.com/posts/5wMcKNAwB6X4mp9og/that-alien-message",
-  "by": [],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2008-05-22",

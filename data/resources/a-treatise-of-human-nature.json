@@ -1,7 +1,9 @@
 {
   "title": "A Treatise of Human Nature",
   "link": "https://www.gutenberg.org/ebooks/4705",
-  "by": [],
+  "by": [
+    "david-hume"
+  ],
   "platform": "Project Gutenberg",
   "type": "book",
   "published": "1739",

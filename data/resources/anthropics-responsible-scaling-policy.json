@@ -1,11 +1,13 @@
 {
   "title": "Anthropic's Responsible Scaling Policy",
   "link": "https://www.anthropic.com/responsible-scaling-policy",
-  "by": [],
+  "by": [
+    "anthropic"
+  ],
   "platform": "Anthropic",
   "type": "report",
-  "published": null,
-  "words": null,
+  "published": "2023-09",
+  "words": 3782,
   "minutes": null,
   "explains": [
     "frontier-safety-frameworks"

@@ -1,7 +1,9 @@
 {
   "title": "AI Cyber Security Code of Practice",
   "link": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice",
-  "by": [],
+  "by": [
+    "uk-government"
+  ],
   "platform": "GOV.UK",
   "type": "report",
   "published": "2025-01-31",

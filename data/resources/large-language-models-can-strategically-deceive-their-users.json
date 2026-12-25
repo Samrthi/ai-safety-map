@@ -1,11 +1,15 @@
 {
   "title": "Large Language Models can Strategically Deceive their Users when Put Under Pressure",
   "link": "https://arxiv.org/abs/2311.07590",
-  "by": [],
+  "by": [
+    "jeremy-scheurer",
+    "mikita-balesni",
+    "marius-hobbhahn"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-11-09",
-  "words": null,
+  "words": 3621,
   "minutes": null,
   "explains": [],
   "comments_on": [],

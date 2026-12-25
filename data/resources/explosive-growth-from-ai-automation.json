@@ -1,11 +1,14 @@
 {
   "title": "Explosive growth from AI automation: A review of the arguments",
   "link": "https://arxiv.org/abs/2309.11690",
-  "by": [],
+  "by": [
+    "ege-erdil",
+    "tamay-besiroglu"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-09-20",
-  "words": null,
+  "words": 14405,
   "minutes": null,
   "explains": [
     "explosive-growth"

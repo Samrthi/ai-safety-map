@@ -1,11 +1,13 @@
 {
   "title": "Carolina Principles",
   "link": "https://g20.utoronto.ca/2026/260902-carolina-principles.html",
-  "by": [],
+  "by": [
+    "g20"
+  ],
   "platform": "G20 Research Group",
   "type": "report",
-  "published": "2026-09",
-  "words": null,
+  "published": "2026-09-02",
+  "words": 1262,
   "minutes": null,
   "explains": [
     "international-cooperation"

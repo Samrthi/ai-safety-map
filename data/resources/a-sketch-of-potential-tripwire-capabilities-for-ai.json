@@ -1,11 +1,13 @@
 {
   "title": "A Sketch of Potential Tripwire Capabilities for AI",
   "link": "https://carnegieendowment.org/research/2024/12/a-sketch-of-potential-tripwire-capabilities-for-ai",
-  "by": [],
+  "by": [
+    "holden-karnofsky"
+  ],
   "platform": "Carnegie",
   "type": "report",
   "published": "2024-12-10",
-  "words": null,
+  "words": 9686,
   "minutes": null,
   "explains": [
     "capability-evaluations"

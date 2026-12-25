@@ -1,11 +1,13 @@
 {
   "title": "Why AI is Harder Than We Think",
   "link": "https://arxiv.org/abs/2104.12871",
-  "by": [],
+  "by": [
+    "melanie-mitchell"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2021-04-26",
-  "words": null,
+  "words": 5607,
   "minutes": null,
   "explains": [],
   "comments_on": [

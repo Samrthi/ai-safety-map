@@ -1,10 +1,16 @@
 {
   "title": "Achieving AI Model Weight Security Level 3 (SL3)",
   "link": "https://www.rand.org/pubs/research_reports/RRA4704-1.html",
-  "by": [],
+  "by": [
+    "jair-aguirre",
+    "phillip-robertson",
+    "steven-f-comer",
+    "matthew-j-malone",
+    "wesley-hurd"
+  ],
   "platform": "RAND",
   "type": "report",
-  "published": "2026",
+  "published": "2026-08-25",
   "words": null,
   "minutes": null,
   "explains": [

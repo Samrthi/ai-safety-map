@@ -1,11 +1,20 @@
 {
   "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
   "link": "https://arxiv.org/abs/2502.17424",
-  "by": [],
+  "by": [
+    "jan-betley",
+    "daniel-tan",
+    "niels-warncke",
+    "anna-sztyber-betley",
+    "xuchan-bao",
+    "martin-soto",
+    "nathan-labenz",
+    "owain-evans"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-02-24",
-  "words": null,
+  "words": 6595,
   "minutes": null,
   "explains": [],
   "comments_on": [],

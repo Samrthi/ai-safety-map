@@ -1,11 +1,18 @@
 {
   "title": "Avoiding Obfuscation with Prover-Estimator Debate",
   "link": "https://arxiv.org/abs/2506.13609",
-  "by": [],
+  "by": [
+    "jonah-brown-cohen",
+    "geoffrey-irving",
+    "georgios-piliouras",
+    "lijie-chen",
+    "jiawei-li",
+    "zhiyang-xun"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-06-16",
-  "words": null,
+  "words": 7579,
   "minutes": null,
   "explains": [
     "ai-safety-via-debate"

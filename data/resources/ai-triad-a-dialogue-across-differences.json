@@ -1,7 +1,10 @@
 {
   "title": "AI Triad: A Dialogue Across Differences",
   "link": "https://cyber.harvard.edu/events/ai-triad-dialogue-across-differences",
-  "by": [],
+  "by": [
+    "berkman-klein-center",
+    "jonathan-zittrain"
+  ],
   "platform": "Berkman Klein Center",
   "type": "video",
   "published": "2025-11-05",

@@ -1,10 +1,12 @@
 {
   "title": "Opinion on AI R&D Automation and Recursive Self-Improvement",
   "link": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
-  "by": [],
+  "by": [
+    "eu-ai-scientific-panel"
+  ],
   "platform": "European Commission",
   "type": "report",
-  "published": "2026",
+  "published": "2026-12-17",
   "words": null,
   "minutes": null,
   "explains": [],

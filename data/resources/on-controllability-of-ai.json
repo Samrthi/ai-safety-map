@@ -1,7 +1,9 @@
 {
   "title": "On Controllability of AI",
   "link": "https://arxiv.org/abs/2008.04071",
-  "by": [],
+  "by": [
+    "roman-yampolskiy"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2020-07-19",

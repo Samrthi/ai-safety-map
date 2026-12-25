@@ -1,11 +1,13 @@
 {
   "title": "Collective Constitutional AI",
   "link": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
-  "by": [],
+  "by": [
+    "anthropic"
+  ],
   "platform": "Anthropic",
   "type": "post",
   "published": "2023-10-17",
-  "words": null,
+  "words": 3361,
   "minutes": null,
   "explains": [],
   "comments_on": [],

@@ -1,11 +1,13 @@
 {
   "title": "When Will Computer Hardware Match the Human Brain?",
   "link": "https://www.jetpress.org/volume1/moravec.htm",
-  "by": [],
+  "by": [
+    "hans-moravec"
+  ],
   "platform": "Journal of Evolution and Technology",
   "type": "paper",
   "published": "1998",
-  "words": null,
+  "words": 6328,
   "minutes": null,
   "explains": [
     "unexpected-capabilities"

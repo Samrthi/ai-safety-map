@@ -1,0 +1,34 @@
+{
+  "title": "International Governance of Civilian AI: A Jurisdictional Certification Approach",
+  "link": "https://www.governance.ai/research-paper/international-governance-of-civilian-ai",
+  "by": [
+    "robert-f-trager",
+    "ben-harack",
+    "anka-reuel",
+    "allison-carnegie",
+    "lennart-heim",
+    "lewis-ho",
+    "sarah-kreps",
+    "ranjit-lall",
+    "owen-larter",
+    "sean-o-heigeartaigh",
+    "simon-staffell",
+    "jose-jaime-villalobos"
+  ],
+  "platform": "GovAI",
+  "type": "report",
+  "published": "2023-08-30",
+  "words": 19186,
+  "minutes": null,
+  "explains": [
+    "international-institutions-for-ai",
+    "export-controls",
+    "compute-governance",
+    "ai-regulation",
+    "verification"
+  ],
+  "comments_on": [
+    "international-cooperation"
+  ],
+  "evidence_for": []
+}

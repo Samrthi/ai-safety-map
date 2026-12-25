@@ -1,7 +1,9 @@
 {
   "title": "NIST Cybersecurity Framework",
   "link": "https://www.nist.gov/cyberframework",
-  "by": [],
+  "by": [
+    "nist"
+  ],
   "platform": "NIST",
   "type": "report",
   "published": "2013-11-12",

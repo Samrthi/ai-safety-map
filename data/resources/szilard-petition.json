@@ -1,11 +1,13 @@
 {
   "title": "Szilárd petition",
   "link": "https://www.atomicarchive.com/resources/documents/manhattan-project/szilard-petition.html",
-  "by": [],
+  "by": [
+    "leo-szilard"
+  ],
   "platform": "Atomic Archive",
   "type": "article",
   "published": "1945",
-  "words": null,
+  "words": 647,
   "minutes": null,
   "explains": [],
   "comments_on": [

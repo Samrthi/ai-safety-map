@@ -1,11 +1,19 @@
 {
   "title": "Franck Report",
   "link": "https://www.atomicarchive.com/resources/documents/manhattan-project/franck-report.html",
-  "by": [],
+  "by": [
+    "james-franck",
+    "donald-j-hughes",
+    "j-j-nickson",
+    "eugene-rabinowitch",
+    "glenn-t-seaborg",
+    "j-c-stearns",
+    "leo-szilard"
+  ],
   "platform": null,
   "type": "report",
   "published": "1945",
-  "words": null,
+  "words": 4811,
   "minutes": null,
   "explains": [],
   "comments_on": [

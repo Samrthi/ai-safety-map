@@ -1,7 +1,9 @@
 {
   "title": "Political Liberalism",
   "link": "https://cup.columbia.edu/book/political-liberalism/9780231130899",
-  "by": [],
+  "by": [
+    "john-rawls"
+  ],
   "platform": "Columbia University Press",
   "type": "book",
   "published": "1993",

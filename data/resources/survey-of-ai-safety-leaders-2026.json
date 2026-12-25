@@ -1,11 +1,13 @@
 {
   "title": "Survey of AI safety leaders 2026",
   "link": "https://www.quorumai.org/research/download?report=survey-ai-safety-leaders-2026",
-  "by": [],
+  "by": [
+    "quorum-ai"
+  ],
   "platform": "Quorum AI",
   "type": "report",
-  "published": "2026",
-  "words": null,
+  "published": "2026-02",
+  "words": 2198,
   "minutes": null,
   "explains": [],
   "comments_on": [],

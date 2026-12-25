@@ -1,11 +1,15 @@
 {
   "title": "Pitfalls of Evidence-Based AI Policy",
   "link": "https://arxiv.org/abs/2502.09618",
-  "by": [],
+  "by": [
+    "stephen-casper",
+    "david-krueger",
+    "dylan-hadfield-menell"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-02-13",
-  "words": null,
+  "words": 5810,
   "minutes": null,
   "explains": [],
   "comments_on": [

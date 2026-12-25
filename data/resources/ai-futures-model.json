@@ -1,7 +1,9 @@
 {
   "title": "AI Futures Model",
   "link": "https://www.aifuturesmodel.com/",
-  "by": [],
+  "by": [
+    "ai-futures-project"
+  ],
   "platform": "AI Futures Project",
   "type": "article",
   "published": null,

@@ -1,11 +1,15 @@
 {
   "title": "Conservative Agency via Attainable Utility Preservation",
   "link": "https://arxiv.org/abs/1902.09725",
-  "by": [],
+  "by": [
+    "alexander-matt-turner",
+    "dylan-hadfield-menell",
+    "prasad-tadepalli"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2019-02-26",
-  "words": null,
+  "words": 4287,
   "minutes": null,
   "explains": [
     "safe-by-design-ai"

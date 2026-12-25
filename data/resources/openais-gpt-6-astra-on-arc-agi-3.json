@@ -1,0 +1,20 @@
+{
+  "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
+  "link": "https://arcprize.org/blog/astra",
+  "by": [
+    "greg-kamradt"
+  ],
+  "platform": "ARC Prize",
+  "type": "article",
+  "published": "2026-09-03",
+  "words": 1803,
+  "minutes": null,
+  "explains": [
+    "benchmarks",
+    "agi"
+  ],
+  "comments_on": [
+    "capability-evaluations"
+  ],
+  "evidence_for": []
+}

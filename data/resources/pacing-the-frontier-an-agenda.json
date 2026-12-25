@@ -1,14 +1,35 @@
 {
   "title": "Pacing the Frontier: An Agenda",
   "link": "https://pacing.tech/",
-  "by": [],
+  "by": [
+    "raymond-douglas",
+    "charles-dillon",
+    "nikola-moore",
+    "gavin-leech",
+    "mathias-kirk-bonde",
+    "rohit-krishnan",
+    "noah-perez",
+    "nathan-young",
+    "cormac-slade-byrd",
+    "stephen-casper",
+    "jan-kulveit",
+    "david-duvenaud",
+    "shahar-avin"
+  ],
   "platform": null,
   "type": "article",
   "published": "2026",
-  "words": null,
+  "words": 19000,
   "minutes": null,
   "explains": [
-    "pacing"
+    "pacing",
+    "compute-governance",
+    "ai-investment",
+    "ai-regulation",
+    "global-moratorium",
+    "collective-action-problems",
+    "release-strategy",
+    "international-cooperation"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -1,0 +1,35 @@
+{
+  "title": "Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems",
+  "link": "https://arxiv.org/abs/2405.06624",
+  "by": [
+    "david-davidad-dalrymple",
+    "joar-skalse",
+    "yoshua-bengio",
+    "stuart-russell",
+    "max-tegmark",
+    "sanjit-seshia",
+    "stephen-m-omohundro",
+    "christian-szegedy",
+    "ben-goldhaber",
+    "nora-ammann",
+    "alessandro-abate",
+    "joe-halpern",
+    "clark-barrett",
+    "ding-zhao",
+    "tan-zhi-xuan",
+    "jeannette-wing",
+    "joshua-tenenbaum"
+  ],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2024-05-10",
+  "words": 14068,
+  "minutes": null,
+  "explains": [
+    "safe-by-design-ai"
+  ],
+  "comments_on": [
+    "safety-cases"
+  ],
+  "evidence_for": []
+}

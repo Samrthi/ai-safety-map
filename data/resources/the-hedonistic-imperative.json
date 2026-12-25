@@ -1,7 +1,9 @@
 {
   "title": "The Hedonistic Imperative",
   "link": "https://www.hedweb.com/",
-  "by": [],
+  "by": [
+    "david-pearce"
+  ],
   "platform": null,
   "type": "book",
   "published": "1995",

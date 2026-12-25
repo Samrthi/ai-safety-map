@@ -1,0 +1,24 @@
+{
+  "title": "Review of the Anthropic Sabotage Risk Report: Claude Opus 4.6",
+  "link": "https://metr.org/assets/sabotage-risk-report-opus-4-6-review-feb-2026.pdf",
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "type": "report",
+  "published": "2026-02",
+  "words": 7121,
+  "minutes": null,
+  "explains": [
+    "evaluation-gaming",
+    "ai-auditing"
+  ],
+  "comments_on": [
+    "safety-cases",
+    "misalignment-risk",
+    "evaluation-validity",
+    "capability-evaluations",
+    "propensity-evaluations"
+  ],
+  "evidence_for": []
+}

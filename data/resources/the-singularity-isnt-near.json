@@ -1,11 +1,14 @@
 {
   "title": "The Singularity Isn't Near",
   "link": "https://www.technologyreview.com/2011/10/12/190773/paul-allen-the-singularity-isnt-near/",
-  "by": [],
+  "by": [
+    "paul-allen",
+    "mark-greaves"
+  ],
   "platform": "MIT Technology Review",
   "type": "article",
   "published": "2011-10-12",
-  "words": null,
+  "words": 2881,
   "minutes": null,
   "explains": [],
   "comments_on": [

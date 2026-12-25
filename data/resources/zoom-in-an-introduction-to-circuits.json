@@ -1,11 +1,18 @@
 {
   "title": "Zoom In: An Introduction to Circuits",
   "link": "https://distill.pub/2020/circuits/zoom-in/",
-  "by": [],
+  "by": [
+    "chris-olah",
+    "nick-cammarata",
+    "ludwig-schubert",
+    "gabriel-goh",
+    "michael-petrov",
+    "shan-carter"
+  ],
   "platform": "Distill",
   "type": "paper",
-  "published": "2020-03",
-  "words": null,
+  "published": "2020-03-10",
+  "words": 6542,
   "minutes": null,
   "explains": [
     "mechanistic-interpretability"

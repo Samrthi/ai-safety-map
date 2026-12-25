@@ -1,7 +1,9 @@
 {
   "title": "OWASP Top 10 for LLM Applications",
   "link": "https://genai.owasp.org/llm-top-10/",
-  "by": [],
+  "by": [
+    "owasp"
+  ],
   "platform": "OWASP",
   "type": "report",
   "published": null,

@@ -1,11 +1,17 @@
 {
   "title": "Societal Adaptation to Advanced AI",
   "link": "https://arxiv.org/abs/2405.10295",
-  "by": [],
+  "by": [
+    "jamie-bernardi",
+    "gabriel-mukobi",
+    "hilary-greaves",
+    "lennart-heim",
+    "markus-anderljung"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-05-16",
-  "words": null,
+  "words": 7119,
   "minutes": null,
   "explains": [
     "society"

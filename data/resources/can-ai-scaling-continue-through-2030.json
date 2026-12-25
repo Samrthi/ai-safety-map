@@ -1,13 +1,27 @@
 {
   "title": "Can AI scaling continue through 2030?",
   "link": "https://epoch.ai/blog/can-ai-scaling-continue-through-2030",
-  "by": [],
+  "by": [
+    "jaime-sevilla",
+    "tamay-besiroglu",
+    "ben-cottier",
+    "josh-you",
+    "edu-roldan",
+    "pablo-villalobos",
+    "ege-erdil"
+  ],
   "platform": "Epoch AI",
   "type": "report",
   "published": "2024-08-20",
-  "words": null,
+  "words": 27809,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "scaling-hypothesis",
+    "forecasting",
+    "data-centers",
+    "semiconductor-supply-chain",
+    "scaling-laws"
+  ],
   "comments_on": [],
   "evidence_for": [
     "ai-timelines"

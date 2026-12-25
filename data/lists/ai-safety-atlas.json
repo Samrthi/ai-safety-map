@@ -1,7 +1,12 @@
 {
   "title": "AI Safety Atlas",
   "link": "https://ai-safety-atlas.com",
-  "by": [],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
   "checked_on": "2026-12-18",
   "resources": [],
   "chapters": [

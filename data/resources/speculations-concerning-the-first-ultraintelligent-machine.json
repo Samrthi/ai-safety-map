@@ -1,7 +1,9 @@
 {
   "title": "Speculations Concerning the First Ultraintelligent Machine",
   "link": "https://doi.org/10.1016/S0065-2458(08)60418-0",
-  "by": [],
+  "by": [
+    "irving-john-good"
+  ],
   "platform": "Advances in Computers",
   "type": "paper",
   "published": "1966",

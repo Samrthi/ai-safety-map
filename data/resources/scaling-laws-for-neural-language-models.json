@@ -1,15 +1,30 @@
 {
   "title": "Scaling Laws for Neural Language Models",
   "link": "https://arxiv.org/abs/2001.08361",
-  "by": [],
+  "by": [
+    "jared-kaplan",
+    "sam-mccandlish",
+    "tom-henighan",
+    "tom-b-brown",
+    "benjamin-chess",
+    "rewon-child",
+    "scott-gray",
+    "alec-radford",
+    "jeffrey-wu",
+    "dario-amodei"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2020-01-23",
-  "words": null,
+  "words": 9186,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "scaling-laws",
+    "large-language-models"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "scaling-laws"
+    "generalization",
+    "scaling-hypothesis"
   ]
 }

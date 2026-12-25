@@ -80,7 +80,7 @@
       "exclusiveMinimum": 0
     },
     "explains": {
-      "description": "IDs of the entries it explains.",
+      "description": "IDs of the entries it explains. The ones it is most about come first.",
       "type": "array",
       "uniqueItems": true,
       "items": {
@@ -89,7 +89,7 @@
       }
     },
     "comments_on": {
-      "description": "IDs of the entries it comments on or takes a position on.",
+      "description": "IDs of the entries it comments on or takes a position on. The ones it is most about come first.",
       "type": "array",
       "uniqueItems": true,
       "items": {
@@ -98,7 +98,7 @@
       }
     },
     "evidence_for": {
-      "description": "IDs of the entries it gives evidence for.",
+      "description": "IDs of the entries it gives evidence for. The ones it is most about come first.",
       "type": "array",
       "uniqueItems": true,
       "items": {

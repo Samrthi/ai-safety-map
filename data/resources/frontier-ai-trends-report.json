@@ -1,11 +1,13 @@
 {
   "title": "Frontier AI Trends Report",
   "link": "https://www.aisi.gov.uk/frontier-ai-trends-report",
-  "by": [],
+  "by": [
+    "uk-ai-security-institute"
+  ],
   "platform": "UK AISI",
   "type": "report",
   "published": null,
-  "words": null,
+  "words": 8881,
   "minutes": null,
   "explains": [],
   "comments_on": [],

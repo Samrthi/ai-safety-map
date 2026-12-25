@@ -1,7 +1,9 @@
 {
   "title": "OWASP Top 10 for Agentic Applications for 2026",
   "link": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
-  "by": [],
+  "by": [
+    "owasp"
+  ],
   "platform": "OWASP",
   "type": "report",
   "published": "2025-12-10",

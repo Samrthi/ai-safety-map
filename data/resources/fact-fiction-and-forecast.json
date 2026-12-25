@@ -1,7 +1,9 @@
 {
   "title": "Fact, Fiction, and Forecast",
   "link": "https://www.hup.harvard.edu/books/9780674290716",
-  "by": [],
+  "by": [
+    "nelson-goodman"
+  ],
   "platform": "Harvard University Press",
   "type": "book",
   "published": "1955",

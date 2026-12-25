@@ -1,11 +1,13 @@
 {
   "title": "The Adolescence of Technology",
   "link": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
-  "by": [],
+  "by": [
+    "dario-amodei"
+  ],
   "platform": "Dario Amodei",
   "type": "article",
   "published": "2026-01-26",
-  "words": null,
+  "words": 24201,
   "minutes": null,
   "explains": [],
   "comments_on": [

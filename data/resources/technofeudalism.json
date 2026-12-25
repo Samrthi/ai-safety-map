@@ -1,7 +1,9 @@
 {
   "title": "Technofeudalism",
   "link": "https://www.penguin.co.uk/books/451795/technofeudalism-by-varoufakis-yanis/9781529926095",
-  "by": [],
+  "by": [
+    "yanis-varoufakis"
+  ],
   "platform": null,
   "type": "book",
   "published": "2023",

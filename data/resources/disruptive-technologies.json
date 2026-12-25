@@ -1,7 +1,10 @@
 {
   "title": "Disruptive Technologies: Catching the Wave",
   "link": "https://hbr.org/1995/01/disruptive-technologies-catching-the-wave",
-  "by": [],
+  "by": [
+    "joseph-l-bower",
+    "clayton-m-christensen"
+  ],
   "platform": "Harvard Business Review",
   "type": "article",
   "published": "1995-01",

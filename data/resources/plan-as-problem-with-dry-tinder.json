@@ -1,15 +1,25 @@
 {
   "title": "Plan A's problem with dry tinder",
   "link": "https://www.lesswrong.com/posts/8iDZnQwmvwuxZo3Wx/plan-a-s-problem-with-dry-tinder",
-  "by": [],
+  "by": [
+    "tom-davidson"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2026-07-10",
   "words": 2529,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "global-moratorium",
+    "intelligence-explosion",
+    "ai-treaties",
+    "compute-governance",
+    "ai-race-dynamics"
+  ],
   "comments_on": [
-    "global-moratorium"
+    "verification",
+    "deterrence",
+    "us-china-relations"
   ],
   "evidence_for": []
 }

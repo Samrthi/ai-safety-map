@@ -1,7 +1,9 @@
 {
   "title": "Human Compatible",
   "link": "https://people.eecs.berkeley.edu/~russell/hc.html",
-  "by": [],
+  "by": [
+    "stuart-russell"
+  ],
   "platform": null,
   "type": "book",
   "published": "2019",

@@ -1,11 +1,20 @@
 {
   "title": "Multimodal Neurons in Artificial Neural Networks",
   "link": "https://distill.pub/2021/multimodal-neurons/",
-  "by": [],
+  "by": [
+    "gabriel-goh",
+    "nick-cammarata",
+    "chelsea-voss",
+    "shan-carter",
+    "michael-petrov",
+    "ludwig-schubert",
+    "alec-radford",
+    "chris-olah"
+  ],
   "platform": "Distill",
   "type": "paper",
-  "published": "2021",
-  "words": null,
+  "published": "2021-03-04",
+  "words": 1872,
   "minutes": null,
   "explains": [],
   "comments_on": [],

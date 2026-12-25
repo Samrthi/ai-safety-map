@@ -1,11 +1,14 @@
 {
   "title": "An Economy of AI Agents",
   "link": "https://arxiv.org/abs/2509.01063",
-  "by": [],
+  "by": [
+    "gillian-k-hadfield",
+    "andrew-koh"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-09-01",
-  "words": null,
+  "words": 7903,
   "minutes": null,
   "explains": [
     "multi-agent-alignment"

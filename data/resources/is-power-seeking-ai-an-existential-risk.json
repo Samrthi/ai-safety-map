@@ -1,11 +1,13 @@
 {
   "title": "Is Power-Seeking AI an Existential Risk?",
   "link": "https://arxiv.org/abs/2206.13353",
-  "by": [],
+  "by": [
+    "joe-carlsmith"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2022-06-16",
-  "words": null,
+  "words": 36087,
   "minutes": null,
   "explains": [
     "power-seeking"

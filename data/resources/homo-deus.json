@@ -1,7 +1,9 @@
 {
   "title": "Homo Deus",
   "link": "https://www.ynharari.com/book/homo-deus/",
-  "by": [],
+  "by": [
+    "yuval-noah-harari"
+  ],
   "platform": null,
   "type": "book",
   "published": "2015",

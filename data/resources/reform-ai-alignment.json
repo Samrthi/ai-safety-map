@@ -1,11 +1,13 @@
 {
   "title": "Reform AI Alignment",
   "link": "https://scottaaronson.blog/?p=6821",
-  "by": [],
+  "by": [
+    "scott-aaronson"
+  ],
   "platform": "Shtetl-Optimized",
   "type": "post",
   "published": "2022-11-20",
-  "words": null,
+  "words": 1089,
   "minutes": null,
   "explains": [],
   "comments_on": [

@@ -1,11 +1,16 @@
 {
   "title": "Frontier AI systems have surpassed the self-replicating red line",
   "link": "https://arxiv.org/abs/2412.12140",
-  "by": [],
+  "by": [
+    "xudong-pan",
+    "jiarun-dai",
+    "yihe-fan",
+    "min-yang"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-12-09",
-  "words": null,
+  "words": 5097,
   "minutes": null,
   "explains": [],
   "comments_on": [],

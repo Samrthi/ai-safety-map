@@ -1,16 +1,33 @@
 {
   "title": "Thousands of AI Authors on the Future of AI",
   "link": "https://arxiv.org/abs/2401.02843",
-  "by": [],
+  "by": [
+    "katja-grace",
+    "harlan-stewart",
+    "julia-fabienne-sandkuhler",
+    "stephen-thomas",
+    "ben-weinstein-raun",
+    "jan-brauner",
+    "richard-c-korzekwa"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2024-01-05",
-  "words": null,
+  "words": 10477,
   "minutes": null,
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "ai-futures",
+    "agi"
+  ],
+  "comments_on": [
+    "forecasting"
+  ],
   "evidence_for": [
     "human-extinction",
-    "ai-timelines"
+    "ai-timelines",
+    "intelligence-explosion",
+    "existential-risk",
+    "ai-risk",
+    "alignment-difficulty"
   ]
 }

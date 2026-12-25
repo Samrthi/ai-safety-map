@@ -1,7 +1,9 @@
 {
   "title": "Canada Campaign Statement",
   "link": "https://controlai.com/canada-statement/en",
-  "by": [],
+  "by": [
+    "controlai"
+  ],
   "platform": "ControlAI",
   "type": "article",
   "published": "2026",

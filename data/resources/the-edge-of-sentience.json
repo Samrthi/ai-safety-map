@@ -1,7 +1,9 @@
 {
   "title": "The Edge of Sentience",
   "link": "https://academic.oup.com/book/57949",
-  "by": [],
+  "by": [
+    "jonathan-birch"
+  ],
   "platform": null,
   "type": "book",
   "published": "2024",

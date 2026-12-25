@@ -1,11 +1,13 @@
 {
   "title": "Emergent Introspective Awareness in Large Language Models",
   "link": "https://transformer-circuits.pub/2025/introspection/index.html",
-  "by": [],
+  "by": [
+    "jack-lindsey"
+  ],
   "platform": "Transformer Circuits",
   "type": "paper",
-  "published": "2025",
-  "words": null,
+  "published": "2025-10-29",
+  "words": 13382,
   "minutes": null,
   "explains": [],
   "comments_on": [],

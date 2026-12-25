@@ -1,11 +1,13 @@
 {
   "title": "Darwin among the Machines",
   "link": "https://www.gutenberg.org/ebooks/3279",
-  "by": [],
+  "by": [
+    "samuel-butler"
+  ],
   "platform": null,
   "type": "article",
   "published": "1863",
-  "words": null,
+  "words": 554,
   "minutes": null,
   "explains": [],
   "comments_on": [

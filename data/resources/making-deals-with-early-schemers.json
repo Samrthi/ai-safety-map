@@ -1,7 +1,11 @@
 {
   "title": "Making deals with early schemers",
   "link": "https://www.lesswrong.com/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers",
-  "by": [],
+  "by": [
+    "julian-stastny",
+    "olli-jarviniemi",
+    "buck-shlegeris"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2025-06-20",

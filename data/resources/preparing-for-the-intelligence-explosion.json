@@ -1,11 +1,14 @@
 {
   "title": "Preparing for the Intelligence Explosion",
   "link": "https://www.forethought.org/research/preparing-for-the-intelligence-explosion",
-  "by": [],
+  "by": [
+    "william-macaskill",
+    "fin-moorhouse"
+  ],
   "platform": "Forethought",
   "type": "paper",
-  "published": "2025",
-  "words": null,
+  "published": "2025-03-11",
+  "words": 20126,
   "minutes": null,
   "explains": [],
   "comments_on": [

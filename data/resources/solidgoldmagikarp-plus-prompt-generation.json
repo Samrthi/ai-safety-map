@@ -1,10 +1,13 @@
 {
   "title": "SolidGoldMagikarp (plus, prompt generation)",
   "link": "https://www.lesswrong.com/posts/aPeJE8bSo6rAFoLqg/solidgoldmagikarp-plus-prompt-generation",
-  "by": [],
+  "by": [
+    "jessica-rumbelow",
+    "matthew-watkins"
+  ],
   "platform": "LessWrong",
   "type": "post",
-  "published": "2023-02",
+  "published": "2023-02-05",
   "words": 3639,
   "minutes": null,
   "explains": [

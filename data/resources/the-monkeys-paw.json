@@ -1,7 +1,9 @@
 {
   "title": "The Monkey's Paw",
   "link": "https://www.gutenberg.org/ebooks/12122",
-  "by": [],
+  "by": [
+    "w-w-jacobs"
+  ],
   "platform": "Project Gutenberg",
   "type": "book",
   "published": "1902",

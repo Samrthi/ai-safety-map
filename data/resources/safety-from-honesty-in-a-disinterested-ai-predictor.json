@@ -1,0 +1,38 @@
+{
+  "title": "Safety from Honesty in a Disinterested AI Predictor",
+  "link": "https://arxiv.org/abs/2606.29657",
+  "by": [
+    "yoshua-bengio",
+    "oliver-richardson",
+    "tomas-gavenciak",
+    "michael-cohen",
+    "rory-svarc",
+    "damiano-fornasiere",
+    "gael-gendron",
+    "david-hyland",
+    "aton-kamanda",
+    "adam-oberman",
+    "francis-rhys-ward",
+    "anna-gavenciak",
+    "jacob-livingston-slosser",
+    "vincent-mai",
+    "iulian-serban",
+    "joumana-ghosn"
+  ],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2026-06-28",
+  "words": 18811,
+  "minutes": null,
+  "explains": [
+    "honesty",
+    "safe-by-design-ai",
+    "misalignment-risk",
+    "eliciting-latent-knowledge",
+    "goals",
+    "safety-cases",
+    "deception"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

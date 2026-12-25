@@ -1,7 +1,9 @@
 {
   "title": "The Cambridge Declaration on Consciousness",
   "link": "https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf",
-  "by": [],
+  "by": [
+    "philip-low"
+  ],
   "platform": "Francis Crick Memorial Conference",
   "type": "article",
   "published": "2012",

@@ -1,0 +1,22 @@
+{
+  "title": "Natural Language Autoencoders: Turning Claude’s thoughts into text",
+  "link": "https://www.anthropic.com/research/natural-language-autoencoders",
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "type": "article",
+  "published": "2026-05-07",
+  "words": 1779,
+  "minutes": null,
+  "explains": [
+    "interpretability",
+    "model-internals"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "situational-awareness"
+  ]
+}

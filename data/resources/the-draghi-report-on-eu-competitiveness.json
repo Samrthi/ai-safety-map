@@ -1,10 +1,12 @@
 {
   "title": "The Draghi report on EU competitiveness",
   "link": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en",
-  "by": [],
+  "by": [
+    "mario-draghi"
+  ],
   "platform": "European Commission",
   "type": "report",
-  "published": "2024",
+  "published": "2024-09-09",
   "words": null,
   "minutes": null,
   "explains": [],

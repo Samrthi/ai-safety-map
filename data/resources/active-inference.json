@@ -1,10 +1,16 @@
 {
   "title": "Active Inference: A Process Theory",
   "link": "https://doi.org/10.1162/NECO_a_00912",
-  "by": [],
+  "by": [
+    "karl-friston",
+    "thomas-fitzgerald",
+    "francesco-rigoli",
+    "philipp-schwartenbeck",
+    "giovanni-pezzulo"
+  ],
   "platform": "Neural Computation",
   "type": "paper",
-  "published": "2017",
+  "published": "2017-01",
   "words": null,
   "minutes": null,
   "explains": [

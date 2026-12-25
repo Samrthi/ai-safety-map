@@ -1,15 +1,31 @@
 {
   "title": "Frontier Risk Report (February to March 2026)",
   "link": "https://metr.org/blog/2026-05-19-frontier-risk-report",
-  "by": [],
+  "by": [
+    "metr"
+  ],
   "platform": "METR",
   "type": "report",
   "published": "2026-05-19",
-  "words": null,
+  "words": 89222,
   "minutes": null,
-  "explains": [],
+  "explains": [
+    "loss-of-control",
+    "ai-agents",
+    "internal-deployment",
+    "monitoring"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "ai-auditing"
+    "ai-auditing",
+    "reward-hacking",
+    "deception",
+    "misalignment-risk",
+    "rogue-agent-incidents",
+    "red-teaming",
+    "chain-of-thought-monitoring",
+    "evaluation-gaming",
+    "situational-awareness",
+    "power-seeking"
   ]
 }

@@ -1,11 +1,13 @@
 {
   "title": "How do AI models persuade?",
   "link": "https://www.aisi.gov.uk/blog/how-do-ai-models-persuade-exploring-the-levers-of-ai-enabled-persuasion-through-large-scale-experiments",
-  "by": [],
+  "by": [
+    "uk-ai-security-institute"
+  ],
   "platform": "UK AISI",
   "type": "post",
-  "published": "2025",
-  "words": null,
+  "published": "2025-12-04",
+  "words": 838,
   "minutes": null,
   "explains": [],
   "comments_on": [],

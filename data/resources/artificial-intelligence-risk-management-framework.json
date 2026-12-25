@@ -1,7 +1,9 @@
 {
   "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
   "link": "https://doi.org/10.6028/NIST.AI.600-1",
-  "by": [],
+  "by": [
+    "nist"
+  ],
   "platform": "NIST",
   "type": "report",
   "published": "2024-07-26",

@@ -1,0 +1,23 @@
+{
+  "title": "Technical Requirements for Halting Dangerous AI Activities",
+  "link": "https://arxiv.org/abs/2507.09801",
+  "by": [
+    "peter-barnett",
+    "aaron-scher",
+    "david-abecassis"
+  ],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2025-07-13",
+  "words": 3275,
+  "minutes": null,
+  "explains": [
+    "global-moratorium",
+    "technical-ai-governance",
+    "compute-governance",
+    "semiconductor-supply-chain",
+    "verification"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

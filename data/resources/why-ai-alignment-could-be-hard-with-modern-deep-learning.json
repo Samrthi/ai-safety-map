@@ -1,15 +1,21 @@
 {
   "title": "Why AI alignment could be hard with modern deep learning",
   "link": "https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/",
-  "by": [],
+  "by": [
+    "ajeya-cotra"
+  ],
   "platform": "Cold Takes",
   "type": "post",
   "published": "2021-09-21",
-  "words": null,
+  "words": 4324,
   "minutes": null,
   "explains": [
-    "goal-misgeneralization"
+    "goal-misgeneralization",
+    "alignment-difficulty",
+    "scheming"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "misalignment-risk"
+  ],
   "evidence_for": []
 }

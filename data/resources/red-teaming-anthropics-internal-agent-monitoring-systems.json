@@ -1,11 +1,13 @@
 {
   "title": "Red-Teaming Anthropic's Internal Agent Monitoring Systems",
   "link": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring",
-  "by": [],
+  "by": [
+    "david-rein"
+  ],
   "platform": "METR",
   "type": "report",
   "published": "2026-03-25",
-  "words": null,
+  "words": 1500,
   "minutes": null,
   "explains": [],
   "comments_on": [],

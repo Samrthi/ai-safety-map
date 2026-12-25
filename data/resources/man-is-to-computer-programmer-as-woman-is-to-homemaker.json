@@ -1,11 +1,17 @@
 {
   "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
   "link": "https://arxiv.org/abs/1607.06520",
-  "by": [],
+  "by": [
+    "tolga-bolukbasi",
+    "kai-wei-chang",
+    "james-zou",
+    "venkatesh-saligrama",
+    "adam-tauman-kalai"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2016-07-21",
-  "words": null,
+  "words": 7887,
   "minutes": null,
   "explains": [],
   "comments_on": [],

@@ -1,7 +1,9 @@
 {
   "title": "What Multipolar Failure Looks Like, and Robust Agent-Agnostic Processes (RAAPs)",
   "link": "https://www.lesswrong.com/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic",
-  "by": [],
+  "by": [
+    "andrew-critch"
+  ],
   "platform": "LessWrong",
   "type": "post",
   "published": "2021-03-31",

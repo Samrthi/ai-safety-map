@@ -1,7 +1,9 @@
 {
   "title": "What We Talk to When We Talk to Language Models",
   "link": "https://philpapers.org/archive/CHAWWT-8.pdf",
-  "by": [],
+  "by": [
+    "david-chalmers"
+  ],
   "platform": "PhilPapers",
   "type": "paper",
   "published": null,

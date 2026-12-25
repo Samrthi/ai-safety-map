@@ -1,7 +1,18 @@
 {
   "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
   "link": "https://doi.org/10.1056/AIoa2400802",
-  "by": [],
+  "by": [
+    "michael-v-heinz",
+    "daniel-m-mackin",
+    "brianna-m-trudeau",
+    "sukanya-bhattacharya",
+    "yinzhou-wang",
+    "haley-a-banta",
+    "abi-d-jewett",
+    "abigail-j-salzhauer",
+    "tess-z-griffin",
+    "nicholas-c-jacobson"
+  ],
   "platform": "NEJM AI",
   "type": "paper",
   "published": "2025-03-27",

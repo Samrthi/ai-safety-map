@@ -1,15 +1,28 @@
 {
   "title": "AI-Enabled Coups: How a Small Group Could Use AI to Seize Power",
   "link": "https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power",
-  "by": [],
+  "by": [
+    "tom-davidson",
+    "lukas-finnveden",
+    "rose-hadshar"
+  ],
   "platform": "Forethought",
   "type": "report",
-  "published": "2025",
-  "words": null,
+  "published": "2025-04-15",
+  "words": 16212,
   "minutes": null,
   "explains": [
-    "concentration-of-power"
+    "concentration-of-power",
+    "misuse-risk",
+    "military-ai",
+    "autonomous-weapons",
+    "ai-auditing",
+    "model-specifications",
+    "cyber-risk",
+    "deception"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "transparency"
+  ],
   "evidence_for": []
 }

@@ -1,11 +1,20 @@
 {
   "title": "Attention Is All You Need",
   "link": "https://arxiv.org/abs/1706.03762",
-  "by": [],
+  "by": [
+    "ashish-vaswani",
+    "noam-shazeer",
+    "niki-parmar",
+    "jakob-uszkoreit",
+    "llion-jones",
+    "aidan-n-gomez",
+    "lukasz-kaiser",
+    "illia-polosukhin"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2017-06-12",
-  "words": null,
+  "words": 4301,
   "minutes": null,
   "explains": [
     "transformers"

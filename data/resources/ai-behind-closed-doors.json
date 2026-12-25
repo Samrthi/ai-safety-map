@@ -1,16 +1,42 @@
 {
   "title": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
   "link": "https://arxiv.org/abs/2504.12170",
-  "by": [],
+  "by": [
+    "charlotte-stix",
+    "matteo-pistillo",
+    "girish-sastry",
+    "marius-hobbhahn",
+    "alejandro-ortega",
+    "mikita-balesni",
+    "annika-hallensleben",
+    "nicholas-goldowsky-dill",
+    "lee-sharkey"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-04-16",
-  "words": null,
+  "words": 29184,
   "minutes": null,
   "explains": [
     "internal-deployment",
-    "ai-r-d-automation"
+    "ai-r-d-automation",
+    "loss-of-control",
+    "concentration-of-power",
+    "transparency",
+    "intelligence-explosion",
+    "scheming",
+    "corporate-governance",
+    "ai-regulation",
+    "misalignment-risk",
+    "eu-ai-act",
+    "us-state-ai-laws",
+    "power-seeking",
+    "ai-timelines"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "frontier-safety-frameworks",
+    "ai-race-dynamics",
+    "evaluations"
+  ],
   "evidence_for": []
 }

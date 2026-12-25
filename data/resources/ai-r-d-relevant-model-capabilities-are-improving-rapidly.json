@@ -1,11 +1,13 @@
 {
   "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
   "link": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-  "by": [],
+  "by": [
+    "metr"
+  ],
   "platform": "METR",
   "type": "report",
   "published": "2026-11-20",
-  "words": null,
+  "words": 26784,
   "minutes": null,
   "explains": [
     "ai-r-d-automation"

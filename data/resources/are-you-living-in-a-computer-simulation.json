@@ -1,11 +1,13 @@
 {
   "title": "Are You Living in a Computer Simulation?",
   "link": "https://simulation-argument.com/simulation/",
-  "by": [],
+  "by": [
+    "nick-bostrom"
+  ],
   "platform": "The Philosophical Quarterly",
   "type": "paper",
   "published": "2003",
-  "words": null,
+  "words": 5660,
   "minutes": null,
   "explains": [
     "existential-risk"

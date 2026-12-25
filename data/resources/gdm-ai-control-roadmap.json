@@ -1,11 +1,19 @@
 {
   "title": "GDM AI Control Roadmap",
   "link": "https://arxiv.org/abs/2607.13087",
-  "by": [],
+  "by": [
+    "mary-phuong",
+    "erik-jenner",
+    "laurent-simon",
+    "lewis-ho",
+    "rohin-shah",
+    "sebastian-farquhar",
+    "scott-coull"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2026-07-13",
-  "words": null,
+  "words": 16445,
   "minutes": null,
   "explains": [
     "ai-control"

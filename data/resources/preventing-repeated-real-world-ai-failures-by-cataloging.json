@@ -1,11 +1,13 @@
 {
   "title": "Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database",
   "link": "https://arxiv.org/abs/2011.08512",
-  "by": [],
+  "by": [
+    "sean-mcgregor"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2020-11-17",
-  "words": null,
+  "words": 2304,
   "minutes": null,
   "explains": [
     "incident-reporting"

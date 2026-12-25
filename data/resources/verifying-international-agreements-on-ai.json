@@ -1,11 +1,17 @@
 {
   "title": "Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment",
   "link": "https://arxiv.org/abs/2507.15916",
-  "by": [],
+  "by": [
+    "mauricio-baker",
+    "gabriel-kulp",
+    "oliver-marks",
+    "miles-brundage",
+    "lennart-heim"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-07-21",
-  "words": null,
+  "words": 36803,
   "minutes": null,
   "explains": [
     "verification"

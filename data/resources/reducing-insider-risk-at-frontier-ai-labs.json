@@ -1,10 +1,15 @@
 {
   "title": "Reducing Insider Risk at Frontier AI Labs",
   "link": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
-  "by": [],
+  "by": [
+    "ian-mitch",
+    "matthew-j-malone",
+    "james-gimbi",
+    "henry-alexander-bradley"
+  ],
   "platform": "RAND",
   "type": "report",
-  "published": "2026",
+  "published": "2026-12-10",
   "words": null,
   "minutes": null,
   "explains": [

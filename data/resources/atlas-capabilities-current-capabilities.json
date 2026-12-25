@@ -1,10 +1,15 @@
 {
   "title": "Current Capabilities",
   "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
-  "by": [],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
   "platform": "AI Safety Atlas",
   "type": "article",
-  "published": null,
+  "published": "2025",
   "words": 3011,
   "minutes": null,
   "explains": [

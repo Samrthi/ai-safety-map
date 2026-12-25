@@ -1,0 +1,30 @@
+{
+  "title": "Safety Cases: How to Justify the Safety of Advanced AI Systems",
+  "link": "https://arxiv.org/abs/2403.10462",
+  "by": [
+    "joshua-clymer",
+    "nick-gabrieli",
+    "david-krueger",
+    "thomas-larsen"
+  ],
+  "platform": "arXiv",
+  "type": "paper",
+  "published": "2024-03-15",
+  "words": 13606,
+  "minutes": null,
+  "explains": [
+    "safety-cases",
+    "scheming",
+    "multi-agent-risks",
+    "capability-evaluations",
+    "ai-control",
+    "eliciting-latent-knowledge",
+    "risk-analysis",
+    "interpretability",
+    "scalable-oversight"
+  ],
+  "comments_on": [
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

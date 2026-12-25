@@ -1,10 +1,15 @@
 {
   "title": "Appendix: Discussion on LLMs",
   "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
-  "by": [],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
   "platform": "AI Safety Atlas",
   "type": "article",
-  "published": null,
+  "published": "2025",
   "words": 4252,
   "minutes": null,
   "explains": [

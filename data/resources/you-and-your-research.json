@@ -1,11 +1,13 @@
 {
   "title": "You and Your Research",
   "link": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
-  "by": [],
+  "by": [
+    "richard-hamming"
+  ],
   "platform": null,
   "type": "article",
   "published": "1986",
-  "words": null,
+  "words": 14444,
   "minutes": null,
   "explains": [],
   "comments_on": [

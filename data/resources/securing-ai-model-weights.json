@@ -1,10 +1,17 @@
 {
   "title": "Securing AI Model Weights",
   "link": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
-  "by": [],
+  "by": [
+    "sella-nevo",
+    "dan-lahav",
+    "ajay-karpur",
+    "yogev-bar-on",
+    "henry-alexander-bradley",
+    "jeff-alstott"
+  ],
   "platform": "RAND",
   "type": "report",
-  "published": "2024-05",
+  "published": "2024-05-30",
   "words": null,
   "minutes": null,
   "explains": [

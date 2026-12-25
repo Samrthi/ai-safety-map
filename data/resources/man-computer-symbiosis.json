@@ -1,11 +1,13 @@
 {
   "title": "Man-Computer Symbiosis",
   "link": "https://groups.csail.mit.edu/medg/people/psz/Licklider.html",
-  "by": [],
+  "by": [
+    "j-c-r-licklider"
+  ],
   "platform": "IRE Transactions on Human Factors in Electronics",
   "type": "paper",
   "published": "1960",
-  "words": null,
+  "words": 6311,
   "minutes": null,
   "explains": [
     "history-of-ai"

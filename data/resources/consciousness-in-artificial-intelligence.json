@@ -1,11 +1,31 @@
 {
   "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
   "link": "https://arxiv.org/abs/2308.08708",
-  "by": [],
+  "by": [
+    "patrick-butlin",
+    "robert-long",
+    "eric-elmoznino",
+    "yoshua-bengio",
+    "jonathan-birch",
+    "axel-constant",
+    "george-deane",
+    "stephen-m-fleming",
+    "chris-frith",
+    "xu-ji",
+    "ryota-kanai",
+    "colin-klein",
+    "grace-lindsay",
+    "matthias-michel",
+    "liad-mudrik",
+    "megan-a-k-peters",
+    "eric-schwitzgebel",
+    "jonathan-simon",
+    "rufin-vanrullen"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2023-08-17",
-  "words": null,
+  "words": 33052,
   "minutes": null,
   "explains": [
     "ai-consciousness"

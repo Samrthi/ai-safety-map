@@ -1,7 +1,11 @@
 {
   "title": "Experimental evidence of massive-scale emotional contagion through social networks",
   "link": "https://doi.org/10.1073/pnas.1320040111",
-  "by": [],
+  "by": [
+    "adam-d-i-kramer",
+    "jamie-e-guillory",
+    "jeffrey-t-hancock"
+  ],
   "platform": "Proceedings of the National Academy of Sciences",
   "type": "paper",
   "published": "2014-06-02",

@@ -1,12 +1,14 @@
 {
   "title": "Geoffrey Hinton at Ai4 2025",
   "link": "https://www.youtube.com/watch?v=8Dt2Kj7Wb6A",
-  "by": [],
+  "by": [
+    "geoffrey-hinton"
+  ],
   "platform": "YouTube",
   "type": "video",
-  "published": "2025-08",
+  "published": "2025-09-22",
   "words": null,
-  "minutes": null,
+  "minutes": 4,
   "explains": [
     "alignment-research"
   ],

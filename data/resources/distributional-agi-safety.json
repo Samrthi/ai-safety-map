@@ -1,11 +1,17 @@
 {
   "title": "Distributional AGI Safety",
   "link": "https://arxiv.org/abs/2512.16856",
-  "by": [],
+  "by": [
+    "nenad-tomasev",
+    "matija-franklin",
+    "julian-jacobs",
+    "sebastien-krier",
+    "simon-osindero"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2025-12-18",
-  "words": null,
+  "words": 9114,
   "minutes": null,
   "explains": [
     "multi-agent-alignment"

@@ -1,12 +1,14 @@
 {
   "title": "Machine learning has become alchemy (NIPS 2017 Test of Time Award talk)",
   "link": "https://www.youtube.com/watch?v=x7psGHgatGM",
-  "by": [],
+  "by": [
+    "ali-rahimi"
+  ],
   "platform": "YouTube",
   "type": "video",
   "published": "2017",
   "words": null,
-  "minutes": null,
+  "minutes": 23,
   "explains": [],
   "comments_on": [
     "machine-learning"

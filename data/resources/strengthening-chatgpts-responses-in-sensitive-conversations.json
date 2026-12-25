@@ -1,11 +1,13 @@
 {
   "title": "Strengthening ChatGPT's responses in sensitive conversations",
   "link": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "post",
-  "published": "2025",
-  "words": null,
+  "published": "2025-10-27",
+  "words": 2849,
   "minutes": null,
   "explains": [],
   "comments_on": [],

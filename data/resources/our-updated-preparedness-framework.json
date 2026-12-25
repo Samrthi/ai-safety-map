@@ -1,11 +1,13 @@
 {
   "title": "Our updated Preparedness Framework",
   "link": "https://openai.com/index/updating-our-preparedness-framework/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "report",
   "published": "2025-04-15",
-  "words": null,
+  "words": 929,
   "minutes": null,
   "explains": [
     "frontier-safety-frameworks"

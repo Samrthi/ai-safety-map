@@ -1,11 +1,16 @@
 {
   "title": "Broken Neural Scaling Laws",
   "link": "https://arxiv.org/abs/2210.14891",
-  "by": [],
+  "by": [
+    "ethan-caballero",
+    "kshitij-gupta",
+    "irina-rish",
+    "david-krueger"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2022-10-26",
-  "words": null,
+  "words": 10208,
   "minutes": null,
   "explains": [],
   "comments_on": [],

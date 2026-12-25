@@ -1,0 +1,25 @@
+{
+  "title": "Automated Researchers Can Mitigate Well-Characterized Alignment Failures",
+  "link": "https://alignment.anthropic.com/2026/automated-alignment-researchers/",
+  "by": [
+    "chen-yueh-han",
+    "jiaxin-wen",
+    "jan-hendrik-kirchner"
+  ],
+  "platform": "Alignment Science Blog",
+  "type": "post",
+  "published": "2026-08-28",
+  "words": 19341,
+  "minutes": null,
+  "explains": [
+    "automated-alignment-research",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "evaluation-gaming",
+    "jailbreaks",
+    "ai-r-d-automation",
+    "sycophancy"
+  ]
+}

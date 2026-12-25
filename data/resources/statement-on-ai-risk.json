@@ -1,7 +1,9 @@
 {
   "title": "Statement on AI Risk",
   "link": "https://aistatement.com/",
-  "by": [],
+  "by": [
+    "center-for-ai-safety"
+  ],
   "platform": "Center for AI Safety",
   "type": "article",
   "published": "2023-05",

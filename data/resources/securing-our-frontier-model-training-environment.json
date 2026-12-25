@@ -1,11 +1,13 @@
 {
   "title": "Securing our frontier model training environment",
   "link": "https://openai.com/index/securing-our-frontier-model-training-environment/",
-  "by": [],
+  "by": [
+    "openai"
+  ],
   "platform": "OpenAI",
   "type": "article",
   "published": "2026-10-23",
-  "words": null,
+  "words": 3159,
   "minutes": null,
   "explains": [
     "agent-containment"

@@ -1,11 +1,13 @@
 {
   "title": "Voyager 1's Pale Blue Dot",
   "link": "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/",
-  "by": [],
+  "by": [
+    "nasa"
+  ],
   "platform": "NASA",
   "type": "article",
-  "published": null,
-  "words": null,
+  "published": "2024-04-10",
+  "words": 1348,
   "minutes": null,
   "explains": [
     "existential-risk"

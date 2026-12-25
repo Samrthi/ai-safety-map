@@ -1,15 +1,21 @@
 {
   "title": "Artificial Intelligence, Values and Alignment",
   "link": "https://arxiv.org/abs/2001.09768",
-  "by": [],
+  "by": [
+    "iason-gabriel"
+  ],
   "platform": "arXiv",
   "type": "paper",
   "published": "2020-01-13",
-  "words": null,
+  "words": 12776,
   "minutes": null,
   "explains": [
-    "alignment-targets"
+    "alignment-targets",
+    "alignment-research",
+    "human-values"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ethics"
+  ],
   "evidence_for": []
 }

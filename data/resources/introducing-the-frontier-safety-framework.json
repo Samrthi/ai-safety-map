@@ -1,11 +1,15 @@
 {
   "title": "Introducing the Frontier Safety Framework",
   "link": "https://deepmind.google/discover/blog/introducing-the-frontier-safety-framework/",
-  "by": [],
+  "by": [
+    "anca-dragan",
+    "helen-king",
+    "allan-dafoe"
+  ],
   "platform": "Google DeepMind",
   "type": "report",
   "published": "2024-05-17",
-  "words": null,
+  "words": 1038,
   "minutes": null,
   "explains": [
     "frontier-safety-frameworks"

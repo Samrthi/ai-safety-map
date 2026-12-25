@@ -1,11 +1,13 @@
 {
   "title": "Reflections on Trusting Trust",
   "link": "https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf",
-  "by": [],
+  "by": [
+    "ken-thompson"
+  ],
   "platform": "Communications of the ACM",
   "type": "paper",
   "published": "1984",
-  "words": null,
+  "words": 1900,
   "minutes": null,
   "explains": [],
   "comments_on": [
