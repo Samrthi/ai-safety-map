@@ -7,44 +7,57 @@
 <title>AI safety map</title>
 
 <style>
-:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui }
-body { margin: 1rem }
+:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --blue: light-dark(#0a58ca, #8ab4f8) }
+body { margin: 1rem; overflow-wrap: break-word }
 header, article { max-width: 38rem; margin: auto }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem }
-header a { margin-right: auto; font-weight: 600 }
+header nav { display: flex; gap: 1.25rem; margin-right: auto }
+[aria-current] { font-weight: 600; border-bottom: 3px solid var(--blue) }
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
+button + button { margin-left: .75rem }
 input { flex: 1 100% }
 a { color: inherit; text-decoration: none; padding: .6rem 0 }
 a:hover { text-decoration: underline }
-article :is(h2, div, summary) a { color: light-dark(#0a58ca, #8ab4f8) }
+article :is(h1, h2, div, summary) a { color: var(--blue) }
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
 p { margin: 0 }
-p, summary::before { opacity: .65 }
-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
+p, summary::before, header a:not([aria-current]) { color: light-dark(#595959, #adadad) }
+main > nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
+article > nav { margin-top: 1rem }
 nav summary ~ * { margin-left: 1.25rem }
-nav [open] > summary { font-weight: 600 }
 div, summary { padding: .4rem 0 }
+div p { font-size: .95rem; line-height: 1.4 }
+div p a { padding: .2rem 0 }
+[data-levels="1"] div p + p { display: none }
 summary { list-style: none; cursor: pointer }
 :not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem }
+[open] > summary:not(:has(+ p)) { font-weight: 600 }
 summary + p { margin: -.4rem 0 .4rem }
 article:empty::before { content: "Nothing found" }
 </style>
 
 <header>
-  <a href="#">AI safety map</a>
-  <button id="less">Less</button>
-  <button id="more">More</button>
+  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#curriculums">Curriculums</a></nav>
+  <span><button id="less">Less</button><button id="more">More</button></span>
   <input id="search" type="search" placeholder="Search" autocorrect="off" spellcheck="false">
 </header>
 <main id="page"></main>
 
 <script>
 // GitHub Pages puts in everything under data/ when it builds the site.
-const { entries, resources } = {{ site.data | jsonify | replace: "<", "\u003c" }}
+const { entries, resources, lists, 'people-and-orgs': people } = {{ site.data | jsonify | replace: "<", "\u003c" }}
 const order = id => entries[id].order ?? Infinity
 const ids = Object.keys(entries).sort((a, b) => order(a) - order(b) || entries[a].name.localeCompare(entries[b].name))
 const under = id => ids.filter(child => entries[child].falls_under.includes(id))
+const curriculums = Object.keys(lists).sort((a, b) => lists[a].title.localeCompare(lists[b].title))
+
+// All texts of a curriculum or chapter, each only once.
+const textsOf = ({ resources, chapters }) => [...new Set([...resources, ...chapters.flatMap(textsOf)])]
+// The more curriculums have a text, the more it is core reading. So these come first, then A to Z.
+const chosen = Object.groupBy(curriculums.flatMap(id => textsOf(lists[id])), id => id)
+const times = id => chosen[id]?.length ?? 0
+const texts = Object.keys(resources).sort((a, b) => times(b) - times(a) || resources[a].title.localeCompare(resources[b].title))
 
 // Every element is made here. append() takes strings as plain text, never as HTML.
 const make = (tag, inside, props) => {
@@ -53,7 +66,7 @@ const make = (tag, inside, props) => {
   return node
 }
 const link = id => make('a', entries[id].name, { href: '#' + id })
-const source = (id, show) => make('a', resources[id][show], { href: resources[id].link, title: resources[id].title })
+const source = id => make('a', resources[id].type, { href: resources[id].link, title: resources[id].title })
 const list = (title, rows) => rows.length ? [make('h2', title), ...rows] : []
 // A row can be folded if there is something inside it.
 const row = (head, inside) => inside.length
@@ -63,23 +76,57 @@ const row = (head, inside) => inside.length
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
 
+// A text looks the same everywhere: the title opens it, then come the facts, then what it does for which entries.
+// The spaces in a date and before "min" are the kind that does not break, so that these stay on one line.
+const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
+const months = ' Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
+const date = ([year, month, day]) => [+day, months[+month], year].filter(Boolean).join(' ')
+const names = by => by.slice(0, 3).map(id => people[id].name).join(', ') + (by.length > 3 ? ' and others' : '')
+const facts = (...parts) => make('p', parts.filter(Boolean).join(' · '))
+const text = id => {
+  const it = resources[id], minutes = Math.ceil(it.minutes ?? it.words / 200)
+  return make('div', [
+    make('a', it.title, { href: it.link }),
+    facts(names(it.by), date(it.published?.split('-') ?? []), it.type, minutes && (minutes > 90 ? Math.round(minutes / 60) + ' h' : minutes + ' min')),
+    ...Object.keys(does).filter(way => it[way].length).map(way =>
+      make('p', [does[way], ...it[way].flatMap((id, i) => [i ? ', ' : '', link(id)])]))
+  ])
+}
+
 // The way from the tree down to an entry. An entry shows all its direct parents, and above each of them only one way up.
 const path = id => id ? [...path(entries[id].falls_under[0]), link(id), ' › '] : [make('a', 'Map', { href: '#' }), ' › ']
 const otherNames = id => make('p', entries[id].also_known_as.length ? 'Also called ' + entries[id].also_known_as.join(', ') : '')
 const lines = id => entries[id].to_know.flatMap(list => list.items)
 const line = ({ text, explanation, mentions = [], resources = [] }) => row(
-  [text, ...mentions.map(link), ...resources.map(id => source(id, 'type'))].flatMap(part => [part, ' ']),
+  [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
   explanation ? [make('p', explanation)] : [])
-// Texts about the whole entry, without those that are already on one of its lines.
-const toRead = id => Object.keys(resources).filter(text =>
-  resources[text].explains.includes(id) && !lines(id).some(line => line.resources?.includes(text)))
+// Closed at first, and Less and More leave it alone, so that an entry does not get longer.
+// A text names the entries it is most about first. So the earlier it names this one, the earlier it comes here.
+const toRead = id => {
+  const place = it => Object.keys(does).flatMap(way => resources[it][way]).indexOf(id)
+  const rows = texts.filter(it => place(it) >= 0).sort((a, b) => place(a) - place(b)).map(text)
+  return rows.length ? [make('details', [make('summary', `To read (${rows.length})`), ...rows], { className: 'by-hand' })] : []
+}
 const entry = id => [
   ...(entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent))),
   make('h1', entries[id].name),
   otherNames(id),
   ...under(id).map(child => make('div', link(child))),
-  ...list('To read', toRead(id).map(text => make('div', [source(text, 'title'), ` (${resources[text].platform ?? resources[text].type})`]))),
+  ...toRead(id),
   ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(line)))
+]
+
+const course = id => make('a', lists[id].title, { href: '#curriculums/' + id })
+const about = id => facts(names(lists[id].by), textsOf(lists[id]).length.toLocaleString('en') + ' texts')
+const inside = ({ resources, chapters }) => [...resources.map(text), ...chapters.map(chapter)]
+// A chapter opens its page in the course, if it has one. "Optional" alone says little, so it tells how many texts are in it.
+const chapter = part => row(part.link ? make('a', part.title, { href: part.link })
+  : part.title == 'Optional' ? `Optional (${part.resources.length})` : part.title, inside(part))
+const curriculum = id => [
+  make('p', [make('a', 'Curriculums', { href: '#curriculums' }), ' › ']),
+  make('h1', make('a', lists[id].title, { href: lists[id].link })),
+  about(id),
+  make('nav', inside(lists[id]))
 ]
 
 // Search looks at words without upper case, accents and punctuation. Each word typed has to begin a word.
@@ -95,27 +142,59 @@ const results = words => {
   return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
     list(link(id), hits.map(hit => hit.item ? line(hit.item) : otherNames(id))))
 }
+// A text is found by its title, authors, type, platform and year.
+const has = words => id => {
+  const it = resources[id], topics = Object.keys(does).flatMap(way => it[way]).map(id => entries[id].name)
+  const text = plain([it.title, ...it.by.map(id => people[id].name), it.type, it.platform, it.published?.slice(0, 4), ...topics].join(' '))
+  return words.every(word => text.includes(' ' + word))
+}
+const find = {
+  '': results,
+  resources: words => [...Map.groupBy(texts.filter(has(words)), times)].flatMap(([n, ids]) =>
+    list(`In ${n || 'no'} curriculum${n > 1 ? 's' : ''}`, ids.map(text))),
+  curriculums: words => curriculums.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(text)))
+}
 
-// Less and More change how many levels are open. Remembered once for the tree and once for all entries.
+// Less and More change how many levels are open. The lowest level also hides what a text does.
+// Remembered once for the tree, once for all entries and once for each other tab.
+let tab
 const fold = step => {
-  const [key, max] = page.firstChild == tree ? ['tree-levels', 5] : ['entry-levels', 2]
+  const view = page.firstChild, kind = view == tree ? 'tree' : tab || 'entry'
+  const key = kind + '-levels', max = { tree: 5, curriculums: 4 }[kind] ?? 2
   const levels = localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
-  for (const details of page.querySelectorAll('details')) details.open = !details.matches('details '.repeat(levels))
+  // What was opened by hand stays open on the way back, unless Less or More was used since.
+  if (!step && view.dataset.levels == levels) return
+  view.dataset.levels = levels
+  for (const details of view.querySelectorAll('details:not(.by-hand)')) details.open = !details.matches('details '.repeat(levels))
 }
 less.onclick = () => fold(-1)
 more.onclick = () => fold(1)
 
-// The address says what to show: #entry-id, #?words to search for, or nothing for the tree.
+// Every address that has a page of its own. A page is made once and then kept as it was left.
+const article = rows => make('article', rows)
+const pages = {
+  '': () => tree,
+  resources: () => article(find.resources([])),
+  curriculums: () => article(curriculums.map(id => make('div', [course(id), about(id)])))
+}
+for (const id of ids) pages[id] = () => article(entry(id))
+for (const id of curriculums) pages['curriculums/' + id] = () => article(curriculum(id))
+const kept = {}
+
+// The address says what to show, and after a question mark the words to search for in that tab. An address that is gone is searched for, too.
 const show = () => {
-  const id = decodeURIComponent(location.hash.slice(1)), words = plain(id).trim()
-  search.value = entries[id] ? '' : id.replace('?', '')
-  page.replaceChildren(entries[id] ? make('article', entry(id)) : words.length > 1 ? make('article', results(words.split(' '))) : tree)
-  if (entries[id]) fold(0)
+  const [place, typed = pages[place] ? '' : place] = location.hash.slice(1).split('?').map(decodeURIComponent)
+  const words = plain(typed).trim(), start = place.split('/')[0]
+  tab = find[start] ? start : ''
+  for (const a of document.querySelectorAll('header a')) a.ariaCurrent = a.hash.slice(1) == tab ? 'page' : null
+  search.value = typed
+  const view = words.length > 1 ? article(find[tab](words.split(' '))) : kept[place] ??= (pages[place] ?? pages[tab])()
+  if (!view.isConnected) page.replaceChildren(view)
+  // Lines found on the map always come with their explanation.
+  if (tab || words.length < 2) fold(0)
   scrollTo(0, 0)
 }
-search.oninput = () => location[location.hash[1] == '?' ? 'replace' : 'assign']('#?' + encodeURIComponent(search.value))
+search.oninput = () => location[location.hash.includes('?') ? 'replace' : 'assign'](`#${tab}?` + encodeURIComponent(search.value))
 onpopstate = show
-page.append(tree)
-fold(0)
 show()
 </script>
