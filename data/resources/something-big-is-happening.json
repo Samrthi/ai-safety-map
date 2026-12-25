@@ -5,6 +5,11 @@
       "type": "post",
       "url": "https://shumer.dev/something-big-is-happening",
       "words": 4897
+    },
+    {
+      "type": "podcast",
+      "url": "https://bigquestions-calfussman.libsyn.com/something-big-is-happening",
+      "minutes": 39
     }
   ],
   "by": [

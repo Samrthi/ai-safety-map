@@ -102,7 +102,7 @@ const date = written => {
 }
 const names = by => by.map(id => people[id].name)
 const { format } = new Intl.NumberFormat('en', { maximumSignificantDigits: 2 })
-const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + ' min' : ''
+const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + '\u00a0min' : ''
 const facts = (id, course) => {
   const { by, published, links: [link, ...others] } = resources[id]
   return {

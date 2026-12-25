@@ -5,6 +5,11 @@
       "type": "post",
       "url": "https://www.dwarkesh.com/p/openai-huggingface",
       "words": 4282
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-rise-and-fall-of-agent-civilizations/id1516093381?i=1000787053246",
+      "minutes": 25
     }
   ],
   "by": [

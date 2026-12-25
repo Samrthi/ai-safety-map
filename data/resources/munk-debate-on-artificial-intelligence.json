@@ -5,6 +5,11 @@
       "type": "video",
       "url": "https://www.youtube.com/watch?v=144uOfr4SYA",
       "minutes": 107
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/be-it-resolved-ai-research-and-development-poses/id1486184902?i=1000618755495",
+      "minutes": 93
     }
   ],
   "by": [

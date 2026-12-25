@@ -3,7 +3,13 @@
   "links": [
     {
       "type": "podcast",
-      "url": "https://www.dwarkesh.com/p/ajeya-cotra"
+      "url": "https://www.dwarkesh.com/p/ajeya-cotra",
+      "minutes": 141
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=X50zezLFWWI",
+      "minutes": 141
     }
   ],
   "by": [

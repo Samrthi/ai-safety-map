@@ -5,6 +5,11 @@
       "type": "post",
       "url": "https://www.lesswrong.com/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment",
       "words": 1881
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/four-llm-loss-functions-four-flavors-of-llm/id1630783021?i=1000782117971",
+      "minutes": 14
     }
   ],
   "by": [

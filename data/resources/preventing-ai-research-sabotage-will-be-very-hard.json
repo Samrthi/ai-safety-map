@@ -5,10 +5,15 @@
       "type": "post",
       "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
       "words": 5368
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/preventing-ai-research-sabotage-will-be-very-hard-by-keshav/id1806316198?i=1000805176628",
+      "minutes": 37
     }
   ],
   "by": [
-    "ryan-greenblatt"
+    "keshav-shenoy"
   ],
   "platform": "Redwood Research",
   "published": "2026-12-02",

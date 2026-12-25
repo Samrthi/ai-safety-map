@@ -3,7 +3,13 @@
   "links": [
     {
       "type": "podcast",
-      "url": "https://www.dwarkesh.com/p/carl-shulman"
+      "url": "https://www.dwarkesh.com/p/carl-shulman",
+      "minutes": 164
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=_kRg-ZP1vQc",
+      "minutes": 164
     }
   ],
   "by": [

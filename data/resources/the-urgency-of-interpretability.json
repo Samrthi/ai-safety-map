@@ -5,6 +5,11 @@
       "type": "article",
       "url": "https://www.darioamodei.com/post/the-urgency-of-interpretability",
       "words": 5723
+    },
+    {
+      "type": "podcast",
+      "url": "https://askwhocastsai.substack.com/p/the-urgency-of-interpretability-by",
+      "minutes": 32
     }
   ],
   "by": [

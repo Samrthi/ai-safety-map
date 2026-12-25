@@ -4,6 +4,16 @@
     {
       "type": "podcast",
       "url": "https://lexfridman.com/roman-yampolskiy-transcript/"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=NNr6gPelJ3E",
+      "minutes": 136
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/431-roman-yampolskiy-dangers-of-superintelligent-ai/id1434243584?i=1000657594418",
+      "minutes": 143
     }
   ],
   "by": [

@@ -3,7 +3,13 @@
   "links": [
     {
       "type": "podcast",
-      "url": "https://www.dwarkesh.com/p/dario-amodei-2"
+      "url": "https://www.dwarkesh.com/p/dario-amodei-2",
+      "minutes": 142
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=n1E9IZfvGMA",
+      "minutes": 142
     }
   ],
   "by": [

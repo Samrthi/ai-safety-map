@@ -5,6 +5,11 @@
       "type": "post",
       "url": "https://www.astralcodexten.com/p/my-ai-opinions",
       "words": 6270
+    },
+    {
+      "type": "podcast",
+      "url": "https://sscpodcast.libsyn.com/my-ai-opinions",
+      "minutes": 37
     }
   ],
   "by": [

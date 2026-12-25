@@ -5,6 +5,11 @@
       "type": "post",
       "url": "https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling",
       "words": 1930
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/swarm-scaling-by-toby-ord/id1630783021?i=1000791134790",
+      "minutes": 16
     }
   ],
   "by": [

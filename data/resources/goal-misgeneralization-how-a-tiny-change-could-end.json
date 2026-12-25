@@ -5,6 +5,11 @@
       "type": "video",
       "url": "https://www.youtube.com/watch?v=K8p8_VlFHUk",
       "minutes": 12
+    },
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/PCd4Rh4s2wnJ256Mt/our-new-video-about-goal-misgeneralization-plus-an-apology",
+      "words": 2100
     }
   ],
   "by": [
