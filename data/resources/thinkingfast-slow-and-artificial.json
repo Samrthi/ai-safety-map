@@ -1,15 +1,17 @@
 {
   "title": "Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender",
-  "link": "https://doi.org/10.2139/ssrn.6097646",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.2139/ssrn.6097646"
+    }
+  ],
   "by": [
     "steven-d-shaw",
     "gideon-nave"
   ],
   "platform": "SSRN",
-  "type": "paper",
   "published": "2026",
-  "words": null,
-  "minutes": null,
   "explains": [
     "enfeeblement"
   ],

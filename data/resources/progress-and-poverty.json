@@ -1,14 +1,16 @@
 {
   "title": "Progress and Poverty",
-  "link": "https://www.gutenberg.org/ebooks/55308",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.gutenberg.org/ebooks/55308"
+    }
+  ],
   "by": [
     "henry-george"
   ],
   "platform": null,
-  "type": "book",
   "published": "1879",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "benefit-sharing"

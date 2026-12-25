@@ -1,14 +1,17 @@
 {
   "title": "Democratic inputs to AI",
-  "link": "https://openai.com/index/democratic-inputs-to-ai/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://openai.com/index/democratic-inputs-to-ai/",
+      "words": 1895
+    }
+  ],
   "by": [
     "openai"
   ],
   "platform": "OpenAI",
-  "type": "post",
   "published": "2023-05-25",
-  "words": 1895,
-  "minutes": null,
   "explains": [
     "alignment-targets"
   ],

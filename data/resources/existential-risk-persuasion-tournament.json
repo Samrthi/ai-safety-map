@@ -1,14 +1,16 @@
 {
   "title": "Existential Risk Persuasion Tournament",
-  "link": "https://forecastingresearch.org/research/existential-risk-persuasion-tournament",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://forecastingresearch.org/research/existential-risk-persuasion-tournament"
+    }
+  ],
   "by": [
     "forecasting-research-institute"
   ],
   "platform": "Forecasting Research Institute",
-  "type": "report",
   "published": "2023-07-10",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

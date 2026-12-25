@@ -1,6 +1,12 @@
 {
   "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
-  "link": "https://arxiv.org/abs/2504.01848",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2504.01848",
+      "words": 6402
+    }
+  ],
   "by": [
     "giulio-starace",
     "oliver-jaffe",
@@ -17,10 +23,7 @@
     "tejal-patwardhan"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-04-02",
-  "words": 6402,
-  "minutes": null,
   "explains": [
     "benchmarks",
     "capability-evaluations",

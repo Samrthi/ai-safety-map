@@ -1,6 +1,12 @@
 {
   "title": "Teaching Claude why",
-  "link": "https://alignment.anthropic.com/2026/teaching-claude-why/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2026/teaching-claude-why/",
+      "words": 11367
+    }
+  ],
   "by": [
     "jonathan-kutasov",
     "adam-jermyn",
@@ -15,10 +21,7 @@
     "sara-price"
   ],
   "platform": "Alignment Science Blog",
-  "type": "post",
   "published": "2026-05-08",
-  "words": 11367,
-  "minutes": null,
   "explains": [
     "post-training",
     "alignment-research",

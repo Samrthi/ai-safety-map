@@ -1,6 +1,12 @@
 {
   "title": "Alignment faking in large language models",
-  "link": "https://arxiv.org/abs/2412.14093",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2412.14093",
+      "words": 52953
+    }
+  ],
   "by": [
     "ryan-greenblatt",
     "carson-denison",
@@ -24,10 +30,7 @@
     "evan-hubinger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-12-18",
-  "words": 52953,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

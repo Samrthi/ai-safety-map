@@ -1,14 +1,17 @@
 {
   "title": "Making Beliefs Pay Rent (in Anticipated Experiences)",
-  "link": "https://www.lesswrong.com/posts/a7n8GdKiAZRX86T5A/making-beliefs-pay-rent-in-anticipated-experiences",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/a7n8GdKiAZRX86T5A/making-beliefs-pay-rent-in-anticipated-experiences",
+      "words": 1112
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2007-07-28",
-  "words": 1112,
-  "minutes": null,
   "explains": [
     "epistemics"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "My Objections to \"We’re All Gonna Die with Eliezer Yudkowsky\"",
-  "link": "https://www.lesswrong.com/posts/wAczufCpMdaamF9fy/my-objections-to-we-re-all-gonna-die-with-eliezer-yudkowsky",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/wAczufCpMdaamF9fy/my-objections-to-we-re-all-gonna-die-with-eliezer-yudkowsky",
+      "words": 12202
+    }
+  ],
   "by": [
     "quintin-pope"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2023-03-21",
-  "words": 12202,
-  "minutes": null,
   "explains": [
     "alignment-research"
   ],

@@ -1,6 +1,11 @@
 {
   "title": "Existential Risk Scenarios from AI",
-  "link": "https://airisk.mit.edu/existential-risks",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://airisk.mit.edu/existential-risks"
+    }
+  ],
   "by": [
     "hugo-save",
     "peter-slattery",
@@ -16,10 +21,7 @@
     "simon-mylius"
   ],
   "platform": "MIT AI Risk Repository",
-  "type": "report",
   "published": "2026",
-  "words": null,
-  "minutes": null,
   "explains": [
     "existential-risk"
   ],

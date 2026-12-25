@@ -1,6 +1,12 @@
 {
   "title": "Frontier Models are Capable of In-context Scheming",
-  "link": "https://arxiv.org/abs/2412.04984",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2412.04984",
+      "words": 19554
+    }
+  ],
   "by": [
     "alexander-meinke",
     "bronson-schoen",
@@ -10,10 +16,7 @@
     "marius-hobbhahn"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-12-06",
-  "words": 19554,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

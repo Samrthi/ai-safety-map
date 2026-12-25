@@ -1,14 +1,17 @@
 {
   "title": "AI 2040: Comparing Possible Plans",
-  "link": "https://ai-2040.com/supplements/comparing-possible-plans",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-2040.com/supplements/comparing-possible-plans",
+      "words": 2852
+    }
+  ],
   "by": [
     "eli-lifland"
   ],
   "platform": null,
-  "type": "article",
   "published": "2026",
-  "words": 2852,
-  "minutes": null,
   "explains": [
     "endgame-strategies",
     "pacing",

@@ -1,14 +1,17 @@
 {
   "title": "d/acc: one year later",
-  "link": "https://vitalik.eth.limo/general/2025/01/05/dacc2.html",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://vitalik.eth.limo/general/2025/01/05/dacc2.html",
+      "words": 6134
+    }
+  ],
   "by": [
     "vitalik-buterin"
   ],
   "platform": "Vitalik Buterin",
-  "type": "post",
   "published": "2025-01-05",
-  "words": 6134,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "global-moratorium"

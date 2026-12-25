@@ -1,14 +1,17 @@
 {
   "title": "The Rocket Alignment Problem",
-  "link": "https://intelligence.org/2018/10/03/rocket-alignment/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://intelligence.org/2018/10/03/rocket-alignment/",
+      "words": 4723
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "MIRI",
-  "type": "post",
   "published": "2018-10-03",
-  "words": 4723,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "risk-communication"

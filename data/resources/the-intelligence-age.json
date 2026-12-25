@@ -1,14 +1,17 @@
 {
   "title": "The Intelligence Age",
-  "link": "https://ia.samaltman.com/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://ia.samaltman.com/",
+      "words": 1119
+    }
+  ],
   "by": [
     "sam-altman"
   ],
   "platform": "Sam Altman",
-  "type": "post",
   "published": "2024-09-23",
-  "words": 1119,
-  "minutes": null,
   "explains": [
     "positive-futures",
     "scaling-laws"

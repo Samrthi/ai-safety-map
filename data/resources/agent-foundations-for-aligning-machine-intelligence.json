@@ -1,15 +1,17 @@
 {
   "title": "Agent Foundations for Aligning Machine Intelligence with Human Interests: A Technical Research Agenda",
-  "link": "https://intelligence.org/files/TechnicalAgenda.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://intelligence.org/files/TechnicalAgenda.pdf"
+    }
+  ],
   "by": [
     "nate-soares",
     "benya-fallenstein"
   ],
   "platform": "MIRI",
-  "type": "paper",
   "published": "2017",
-  "words": null,
-  "minutes": null,
   "explains": [
     "agent-foundations"
   ],

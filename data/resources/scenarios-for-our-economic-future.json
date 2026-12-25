@@ -1,14 +1,17 @@
 {
   "title": "Scenarios for our Economic Future",
-  "link": "https://www.anthropic.com/institute/econ-scenarios",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/institute/econ-scenarios",
+      "words": 2963
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "report",
   "published": "2026-09-09",
-  "words": 2963,
-  "minutes": null,
   "explains": [
     "economic-disruption",
     "ai-driven-economic-growth",

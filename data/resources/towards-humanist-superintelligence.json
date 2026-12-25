@@ -1,14 +1,17 @@
 {
   "title": "Towards Humanist Superintelligence",
-  "link": "https://microsoft.ai/news/towards-humanist-superintelligence/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://microsoft.ai/news/towards-humanist-superintelligence/",
+      "words": 2924
+    }
+  ],
   "by": [
     "mustafa-suleyman"
   ],
   "platform": "Microsoft AI",
-  "type": "post",
   "published": "2025-11-06",
-  "words": 2924,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "superintelligence"

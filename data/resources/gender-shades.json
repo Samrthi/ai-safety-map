@@ -1,15 +1,17 @@
 {
   "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
-  "link": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+    }
+  ],
   "by": [
     "joy-buolamwini",
     "timnit-gebru"
   ],
   "platform": "PMLR",
-  "type": "paper",
   "published": "2018-01-21",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

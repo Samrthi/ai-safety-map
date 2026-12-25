@@ -1,6 +1,12 @@
 {
   "title": "Unsolved Problems in ML Safety",
-  "link": "https://arxiv.org/abs/2109.13916",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2109.13916",
+      "words": 14810
+    }
+  ],
   "by": [
     "dan-hendrycks",
     "nicholas-carlini",
@@ -8,10 +14,7 @@
     "jacob-steinhardt"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2021-09-28",
-  "words": 14810,
-  "minutes": null,
   "explains": [
     "ai-safety-field"
   ],

@@ -1,14 +1,16 @@
 {
   "title": "Famine, Affluence, and Morality",
-  "link": "https://www.jstor.org/stable/2265052",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.jstor.org/stable/2265052"
+    }
+  ],
   "by": [
     "peter-singer"
   ],
   "platform": null,
-  "type": "paper",
   "published": "1972",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "prioritization"

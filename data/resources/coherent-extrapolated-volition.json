@@ -1,14 +1,16 @@
 {
   "title": "Coherent Extrapolated Volition",
-  "link": "https://intelligence.org/files/CEV.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://intelligence.org/files/CEV.pdf"
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "MIRI",
-  "type": "paper",
   "published": "2004",
-  "words": null,
-  "minutes": null,
   "explains": [
     "alignment-targets"
   ],

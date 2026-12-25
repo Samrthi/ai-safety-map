@@ -1,14 +1,17 @@
 {
   "title": "In search of a dynamist vision for safe superhuman AI",
-  "link": "https://helentoner.substack.com/p/dynamism-vs-stasis",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://helentoner.substack.com/p/dynamism-vs-stasis",
+      "words": 2515
+    }
+  ],
   "by": [
     "helen-toner"
   ],
   "platform": "Helen Toner",
-  "type": "post",
   "published": "2025-05-12",
-  "words": 2515,
-  "minutes": null,
   "explains": [
     "positive-futures"
   ],

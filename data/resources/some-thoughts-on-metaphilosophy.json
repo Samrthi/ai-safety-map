@@ -1,14 +1,17 @@
 {
   "title": "Some Thoughts on Metaphilosophy",
-  "link": "https://www.lesswrong.com/posts/EByDsY9S3EDhhfFzC/some-thoughts-on-metaphilosophy",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/EByDsY9S3EDhhfFzC/some-thoughts-on-metaphilosophy",
+      "words": 1336
+    }
+  ],
   "by": [
     "wei-dai"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2019-02-10",
-  "words": 1336,
-  "minutes": null,
   "explains": [
     "epistemics"
   ],

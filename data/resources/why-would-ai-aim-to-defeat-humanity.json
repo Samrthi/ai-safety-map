@@ -1,14 +1,17 @@
 {
   "title": "Why Would AI \"Aim\" To Defeat Humanity?",
-  "link": "https://www.cold-takes.com/why-would-ai-aim-to-defeat-humanity/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.cold-takes.com/why-would-ai-aim-to-defeat-humanity/",
+      "words": 9740
+    }
+  ],
   "by": [
     "holden-karnofsky"
   ],
   "platform": "Cold Takes",
-  "type": "post",
   "published": "2022-11-29",
-  "words": 9740,
-  "minutes": null,
   "explains": [
     "misalignment-risk",
     "deception",

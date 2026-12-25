@@ -1,6 +1,12 @@
 {
   "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
-  "link": "https://arxiv.org/abs/2308.08708",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2308.08708",
+      "words": 33052
+    }
+  ],
   "by": [
     "patrick-butlin",
     "robert-long",
@@ -23,10 +29,7 @@
     "rufin-vanrullen"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-08-17",
-  "words": 33052,
-  "minutes": null,
   "explains": [
     "ai-consciousness"
   ],

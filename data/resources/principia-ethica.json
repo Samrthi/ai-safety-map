@@ -1,14 +1,16 @@
 {
   "title": "Principia Ethica",
-  "link": "https://www.gutenberg.org/ebooks/53430",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.gutenberg.org/ebooks/53430"
+    }
+  ],
   "by": [
     "g-e-moore"
   ],
   "platform": "Project Gutenberg",
-  "type": "book",
   "published": "1903",
-  "words": null,
-  "minutes": null,
   "explains": [
     "moral-theories"
   ],

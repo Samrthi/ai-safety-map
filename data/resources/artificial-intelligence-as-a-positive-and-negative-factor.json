@@ -1,14 +1,17 @@
 {
   "title": "Artificial Intelligence as a Positive and Negative Factor in Global Risk",
-  "link": "https://intelligence.org/files/AIPosNegFactor.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://intelligence.org/files/AIPosNegFactor.pdf",
+      "words": 20353
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "MIRI",
-  "type": "paper",
   "published": "2008",
-  "words": 20353,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "human-extinction",

@@ -1,6 +1,12 @@
 {
   "title": "Zoom In: An Introduction to Circuits",
-  "link": "https://distill.pub/2020/circuits/zoom-in/",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://distill.pub/2020/circuits/zoom-in/",
+      "words": 6542
+    }
+  ],
   "by": [
     "chris-olah",
     "nick-cammarata",
@@ -10,10 +16,7 @@
     "shan-carter"
   ],
   "platform": "Distill",
-  "type": "paper",
   "published": "2020-03-10",
-  "words": 6542,
-  "minutes": null,
   "explains": [
     "mechanistic-interpretability"
   ],

@@ -1,14 +1,16 @@
 {
   "title": "What We Owe the Future",
-  "link": "https://whatweowethefuture.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://whatweowethefuture.com/"
+    }
+  ],
   "by": [
     "william-macaskill"
   ],
   "platform": null,
-  "type": "book",
   "published": "2022",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "prioritization"

@@ -1,14 +1,16 @@
 {
   "title": "State of AI Report",
-  "link": "https://www.stateof.ai/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.stateof.ai/"
+    }
+  ],
   "by": [
     "nathan-benaich"
   ],
   "platform": null,
-  "type": "report",
   "published": null,
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-progress"
   ],

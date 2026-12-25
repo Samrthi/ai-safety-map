@@ -1,14 +1,16 @@
 {
   "title": "Programs with Common Sense",
-  "link": "http://jmc.stanford.edu/articles/mcc59.html",
+  "links": [
+    {
+      "type": "paper",
+      "url": "http://jmc.stanford.edu/articles/mcc59.html"
+    }
+  ],
   "by": [
     "john-mccarthy"
   ],
   "platform": null,
-  "type": "paper",
   "published": "1959",
-  "words": null,
-  "minutes": null,
   "explains": [
     "history-of-ai"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "Thousands of AI Authors on the Future of AI",
-  "link": "https://arxiv.org/abs/2401.02843",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2401.02843",
+      "words": 10477
+    }
+  ],
   "by": [
     "katja-grace",
     "harlan-stewart",
@@ -11,10 +17,7 @@
     "richard-c-korzekwa"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-01-05",
-  "words": 10477,
-  "minutes": null,
   "explains": [
     "ai-futures",
     "agi"

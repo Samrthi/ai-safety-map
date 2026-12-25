@@ -1,14 +1,17 @@
 {
   "title": "AI Principles",
-  "link": "https://ai.google/principles/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai.google/principles/",
+      "words": 664
+    }
+  ],
   "by": [
     "google"
   ],
   "platform": "Google",
-  "type": "article",
   "published": "2025",
-  "words": 664,
-  "minutes": null,
   "explains": [
     "corporate-governance"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "Epoch Capabilities Index",
-  "link": "https://epoch.ai/benchmarks/eci#overview",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/benchmarks/eci#overview",
+      "words": 1050
+    }
+  ],
   "by": [
     "epoch-ai"
   ],
   "platform": "Epoch AI",
-  "type": "article",
   "published": null,
-  "words": 1050,
-  "minutes": null,
   "explains": [
     "capability-evaluations",
     "benchmarks"

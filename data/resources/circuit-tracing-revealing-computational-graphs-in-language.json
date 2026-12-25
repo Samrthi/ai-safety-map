@@ -1,6 +1,12 @@
 {
   "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
-  "link": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+      "words": 29657
+    }
+  ],
   "by": [
     "emmanuel-ameisen",
     "jack-lindsey",
@@ -31,10 +37,7 @@
     "joshua-batson"
   ],
   "platform": "Transformer Circuits",
-  "type": "paper",
   "published": "2025-03-27",
-  "words": 29657,
-  "minutes": null,
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

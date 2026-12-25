@@ -1,14 +1,16 @@
 {
   "title": "AI Futures Model",
-  "link": "https://www.aifuturesmodel.com/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aifuturesmodel.com/"
+    }
+  ],
   "by": [
     "ai-futures-project"
   ],
   "platform": "AI Futures Project",
-  "type": "article",
   "published": null,
-  "words": null,
-  "minutes": null,
   "explains": [
     "agi",
     "ai-timelines"

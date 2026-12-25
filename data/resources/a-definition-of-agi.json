@@ -1,6 +1,12 @@
 {
   "title": "A Definition of AGI",
-  "link": "https://arxiv.org/abs/2510.18212",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2510.18212",
+      "words": 19251
+    }
+  ],
   "by": [
     "dan-hendrycks",
     "dawn-song",
@@ -37,10 +43,7 @@
     "yoshua-bengio"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-10-21",
-  "words": 19251,
-  "minutes": null,
   "explains": [
     "agi"
   ],

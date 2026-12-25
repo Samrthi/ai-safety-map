@@ -1,14 +1,17 @@
 {
   "title": "Selective Optimism: a critique of AI 2040",
-  "link": "https://www.mindthefuture.info/p/selective-optimism-a-critique-of",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.mindthefuture.info/p/selective-optimism-a-critique-of",
+      "words": 2538
+    }
+  ],
   "by": [
     "richard-ngo"
   ],
   "platform": "Mind the Future",
-  "type": "post",
   "published": "2026-07-09",
-  "words": 2538,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-race-dynamics",

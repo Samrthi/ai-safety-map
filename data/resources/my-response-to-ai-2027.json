@@ -1,14 +1,17 @@
 {
   "title": "My response to AI 2027",
-  "link": "https://vitalik.eth.limo/general/2025/07/10/2027.html",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://vitalik.eth.limo/general/2025/07/10/2027.html",
+      "words": 3653
+    }
+  ],
   "by": [
     "vitalik-buterin"
   ],
   "platform": "Vitalik Buterin",
-  "type": "post",
   "published": "2025-07-10",
-  "words": 3653,
-  "minutes": null,
   "explains": [
     "pandemic-preparedness",
     "info-defense",

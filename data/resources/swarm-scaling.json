@@ -1,14 +1,17 @@
 {
   "title": "Swarm Scaling",
-  "link": "https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling",
+      "words": 1930
+    }
+  ],
   "by": [
     "toby-ord"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-09-21",
-  "words": 1930,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "intelligence-explosion"

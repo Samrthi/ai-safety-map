@@ -1,6 +1,12 @@
 {
   "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
-  "link": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "words": 19045
+    }
+  ],
   "by": [
     "adly-templeton",
     "tom-conerly",
@@ -30,10 +36,7 @@
     "tom-henighan"
   ],
   "platform": "Transformer Circuits",
-  "type": "paper",
   "published": "2024-05-21",
-  "words": 19045,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

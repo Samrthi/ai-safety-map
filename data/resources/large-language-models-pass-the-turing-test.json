@@ -1,15 +1,18 @@
 {
   "title": "Large Language Models Pass the Turing Test",
-  "link": "https://arxiv.org/abs/2503.23674",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.23674",
+      "words": 7446
+    }
+  ],
   "by": [
     "cameron-r-jones",
     "benjamin-k-bergen"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-03-31",
-  "words": 7446,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

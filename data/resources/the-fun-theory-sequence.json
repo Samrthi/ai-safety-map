@@ -1,14 +1,17 @@
 {
   "title": "The Fun Theory Sequence",
-  "link": "https://www.lesswrong.com/posts/K4aGvLnHvYgX9pZHS/the-fun-theory-sequence",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/K4aGvLnHvYgX9pZHS/the-fun-theory-sequence",
+      "words": 4029
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2009-01-25",
-  "words": 4029,
-  "minutes": null,
   "explains": [
     "positive-futures",
     "human-values"

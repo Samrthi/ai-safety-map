@@ -1,14 +1,16 @@
 {
   "title": "Homo Deus",
-  "link": "https://www.ynharari.com/book/homo-deus/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.ynharari.com/book/homo-deus/"
+    }
+  ],
   "by": [
     "yuval-noah-harari"
   ],
   "platform": null,
-  "type": "book",
   "published": "2015",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-futures"

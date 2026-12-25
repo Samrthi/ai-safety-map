@@ -1,14 +1,17 @@
 {
   "title": "Creating Friendly AI",
-  "link": "https://intelligence.org/files/CFAI.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://intelligence.org/files/CFAI.pdf",
+      "words": 124172
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "MIRI",
-  "type": "paper",
   "published": "2001",
-  "words": 124172,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "alignment-targets"

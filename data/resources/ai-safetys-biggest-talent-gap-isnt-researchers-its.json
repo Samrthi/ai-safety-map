@@ -1,16 +1,19 @@
 {
   "title": "AI Safety's Biggest Talent Gap Isn't Researchers. It's Generalists.",
-  "link": "https://www.lesswrong.com/posts/QCrT2DTJNfvuqtppB/ai-safety-s-biggest-talent-gap-isn-t-researchers-it-s",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/QCrT2DTJNfvuqtppB/ai-safety-s-biggest-talent-gap-isn-t-researchers-it-s",
+      "words": 2158
+    }
+  ],
   "by": [
     "neav-topaz",
     "agustin-covarrubias",
     "alexandra-bates"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-04-13",
-  "words": 2158,
-  "minutes": null,
   "explains": [
     "field-building"
   ],

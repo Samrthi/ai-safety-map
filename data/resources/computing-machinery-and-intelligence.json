@@ -1,14 +1,16 @@
 {
   "title": "Computing Machinery and Intelligence",
-  "link": "https://doi.org/10.1093/mind/LIX.236.433",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1093/mind/LIX.236.433"
+    }
+  ],
   "by": [
     "alan-turing"
   ],
   "platform": "Mind",
-  "type": "paper",
   "published": "1950-10-01",
-  "words": null,
-  "minutes": null,
   "explains": [
     "history-of-ai"
   ],

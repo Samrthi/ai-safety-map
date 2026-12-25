@@ -1,6 +1,12 @@
 {
   "title": "Thought Anchors: Which LLM Reasoning Steps Matter?",
-  "link": "https://arxiv.org/abs/2506.19143",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2506.19143",
+      "words": 11583
+    }
+  ],
   "by": [
     "paul-c-bogdan",
     "uzay-macar",
@@ -8,10 +14,7 @@
     "arthur-conmy"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-06-23",
-  "words": 11583,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

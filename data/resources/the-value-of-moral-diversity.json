@@ -1,14 +1,17 @@
 {
   "title": "The value of moral diversity",
-  "link": "https://newsletter.forethought.org/p/the-value-of-moral-diversity",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://newsletter.forethought.org/p/the-value-of-moral-diversity",
+      "words": 3444
+    }
+  ],
   "by": [
     "mia-taylor"
   ],
   "platform": "Forethought",
-  "type": "post",
   "published": "2026-04-14",
-  "words": 3444,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "concentration-of-power"

@@ -1,16 +1,19 @@
 {
   "title": "An Ethical Governor for Constraining Lethal Action in an Autonomous System",
-  "link": "https://sites.cc.gatech.edu/ai/robot-lab/online-publications/GIT-GVU-09-02.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://sites.cc.gatech.edu/ai/robot-lab/online-publications/GIT-GVU-09-02.pdf",
+      "words": 5237
+    }
+  ],
   "by": [
     "ronald-c-arkin",
     "patrick-ulam",
     "brittany-duncan"
   ],
   "platform": "Georgia Tech",
-  "type": "report",
   "published": "2009",
-  "words": 5237,
-  "minutes": null,
   "explains": [
     "autonomous-weapons"
   ],

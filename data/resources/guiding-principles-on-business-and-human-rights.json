@@ -1,14 +1,16 @@
 {
   "title": "Guiding Principles on Business and Human Rights",
-  "link": "https://www.ohchr.org/sites/default/files/documents/publications/guidingprinciplesbusinesshr_en.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.ohchr.org/sites/default/files/documents/publications/guidingprinciplesbusinesshr_en.pdf"
+    }
+  ],
   "by": [
     "united-nations"
   ],
   "platform": "United Nations",
-  "type": "report",
   "published": "2011",
-  "words": null,
-  "minutes": null,
   "explains": [
     "industry-self-regulation"
   ],

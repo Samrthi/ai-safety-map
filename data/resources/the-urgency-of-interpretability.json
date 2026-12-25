@@ -1,14 +1,17 @@
 {
   "title": "The Urgency of Interpretability",
-  "link": "https://www.darioamodei.com/post/the-urgency-of-interpretability",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.darioamodei.com/post/the-urgency-of-interpretability",
+      "words": 5723
+    }
+  ],
   "by": [
     "dario-amodei"
   ],
   "platform": "Dario Amodei",
-  "type": "article",
   "published": "2025-04-24",
-  "words": 5723,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "interpretability"

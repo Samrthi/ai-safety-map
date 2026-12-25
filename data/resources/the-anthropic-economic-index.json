@@ -1,14 +1,16 @@
 {
   "title": "The Anthropic Economic Index",
-  "link": "https://www.anthropic.com/economic-index",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/economic-index"
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "report",
   "published": null,
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

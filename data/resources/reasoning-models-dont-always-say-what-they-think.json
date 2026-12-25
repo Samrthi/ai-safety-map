@@ -1,6 +1,12 @@
 {
   "title": "Reasoning Models Don't Always Say What They Think",
-  "link": "https://arxiv.org/abs/2505.05410",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2505.05410",
+      "words": 5564
+    }
+  ],
   "by": [
     "yanda-chen",
     "joe-benton",
@@ -19,10 +25,7 @@
     "ethan-perez"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-05-08",
-  "words": 5564,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

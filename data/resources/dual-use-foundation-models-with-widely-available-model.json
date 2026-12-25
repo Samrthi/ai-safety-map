@@ -1,14 +1,16 @@
 {
   "title": "Dual-Use Foundation Models with Widely Available Model Weights Report",
-  "link": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report"
+    }
+  ],
   "by": [
     "national-telecommunications-and-information-administration-ntia"
   ],
   "platform": "NTIA",
-  "type": "report",
   "published": "2024-07-30",
-  "words": null,
-  "minutes": null,
   "explains": [
     "model-release"
   ],

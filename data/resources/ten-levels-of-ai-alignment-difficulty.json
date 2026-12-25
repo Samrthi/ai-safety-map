@@ -1,14 +1,17 @@
 {
   "title": "Ten Levels of AI Alignment Difficulty",
-  "link": "https://www.lesswrong.com/posts/EjgfreeibTXRx9Ham/ten-levels-of-ai-alignment-difficulty",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/EjgfreeibTXRx9Ham/ten-levels-of-ai-alignment-difficulty",
+      "words": 3515
+    }
+  ],
   "by": [
     "sammy-martin"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2023-07-03",
-  "words": 3515,
-  "minutes": null,
   "explains": [
     "alignment-difficulty"
   ],

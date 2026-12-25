@@ -1,14 +1,16 @@
 {
   "title": "Language and Machines (ALPAC report)",
-  "link": "https://nap.nationalacademies.org/catalog/9547/language-and-machines-computers-in-translation-and-linguistics",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://nap.nationalacademies.org/catalog/9547/language-and-machines-computers-in-translation-and-linguistics"
+    }
+  ],
   "by": [
     "automatic-language-processing-advisory-committee"
   ],
   "platform": "National Academies Press",
-  "type": "report",
   "published": "1966",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "history-of-ai"

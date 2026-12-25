@@ -1,6 +1,12 @@
 {
   "title": "Who's in Charge? Disempowerment Patterns in Real-World LLM Usage",
-  "link": "https://arxiv.org/abs/2601.19062",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2601.19062",
+      "words": 10445
+    }
+  ],
   "by": [
     "mrinank-sharma",
     "miles-mccain",
@@ -8,10 +14,7 @@
     "david-duvenaud"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-01-27",
-  "words": 10445,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

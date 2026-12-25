@@ -1,14 +1,16 @@
 {
   "title": "The Logic of Scientific Discovery",
-  "link": "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper/p/book/9780415278447",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper/p/book/9780415278447"
+    }
+  ],
   "by": [
     "karl-popper"
   ],
   "platform": null,
-  "type": "book",
   "published": "1934",
-  "words": null,
-  "minutes": null,
   "explains": [
     "research-culture"
   ],

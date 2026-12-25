@@ -1,6 +1,12 @@
 {
   "title": "Foundation Models",
-  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/foundation-models",
+      "words": 1519
+    }
+  ],
   "by": [
     "markov-grey",
     "charbel-raphael-segerie",
@@ -8,10 +14,7 @@
     "jeanne-salle"
   ],
   "platform": "AI Safety Atlas",
-  "type": "article",
   "published": "2025",
-  "words": 1519,
-  "minutes": null,
   "explains": [
     "foundation-model",
     "pre-training",

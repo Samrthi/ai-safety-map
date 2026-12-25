@@ -1,6 +1,12 @@
 {
   "title": "Model evaluation for extreme risks",
-  "link": "https://arxiv.org/abs/2305.15324",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2305.15324",
+      "words": 6579
+    }
+  ],
   "by": [
     "toby-shevlane",
     "sebastian-farquhar",
@@ -25,10 +31,7 @@
     "allan-dafoe"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-05-24",
-  "words": 6579,
-  "minutes": null,
   "explains": [
     "capability-evaluations"
   ],

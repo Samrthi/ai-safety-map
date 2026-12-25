@@ -1,14 +1,16 @@
 {
   "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
-  "link": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/"
+    }
+  ],
   "by": [
     "elinor-ostrom"
   ],
   "platform": "The Nobel Prize",
-  "type": "article",
   "published": "2009",
-  "words": null,
-  "minutes": null,
   "explains": [
     "policymaking"
   ],

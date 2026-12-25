@@ -1,6 +1,12 @@
 {
   "title": "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs",
-  "link": "https://arxiv.org/abs/2508.06601",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2508.06601",
+      "words": 8556
+    }
+  ],
   "by": [
     "kyle-obrien",
     "stephen-casper",
@@ -14,10 +20,7 @@
     "stella-biderman"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-08-08",
-  "words": 8556,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

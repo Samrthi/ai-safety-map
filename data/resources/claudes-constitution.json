@@ -1,14 +1,17 @@
 {
   "title": "Claude's constitution",
-  "link": "https://www.anthropic.com/constitution",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/constitution",
+      "words": 16523
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "report",
   "published": "2026-01",
-  "words": 16523,
-  "minutes": null,
   "explains": [
     "model-specifications",
     "corrigibility"

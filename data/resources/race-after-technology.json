@@ -1,14 +1,16 @@
 {
   "title": "Race After Technology",
-  "link": "https://www.ruhabenjamin.com/race-after-technology",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.ruhabenjamin.com/race-after-technology"
+    }
+  ],
   "by": [
     "ruha-benjamin"
   ],
   "platform": null,
-  "type": "book",
   "published": "2019",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "algorithmic-bias"

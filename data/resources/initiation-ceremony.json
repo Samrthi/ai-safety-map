@@ -1,14 +1,17 @@
 {
   "title": "Initiation Ceremony",
-  "link": "https://www.lesswrong.com/posts/fnEWQAYxcRnaYBqaZ/initiation-ceremony",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/fnEWQAYxcRnaYBqaZ/initiation-ceremony",
+      "words": 1023
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2008-03-28",
-  "words": 1023,
-  "minutes": null,
   "explains": [
     "ai-safety-community"
   ],

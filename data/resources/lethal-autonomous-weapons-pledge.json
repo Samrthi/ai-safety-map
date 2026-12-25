@@ -1,14 +1,17 @@
 {
   "title": "Lethal Autonomous Weapons Pledge",
-  "link": "https://futureoflife.org/open-letter/lethal-autonomous-weapons-pledge/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://futureoflife.org/open-letter/lethal-autonomous-weapons-pledge/",
+      "words": 1063
+    }
+  ],
   "by": [
     "future-of-life-institute"
   ],
   "platform": "Future of Life Institute",
-  "type": "article",
   "published": "2018-06-06",
-  "words": 1063,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "autonomous-weapons"

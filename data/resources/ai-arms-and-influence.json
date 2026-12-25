@@ -1,14 +1,17 @@
 {
   "title": "AI Arms and Influence: Frontier Models Exhibit Sophisticated Reasoning in Simulated Nuclear Crises",
-  "link": "https://arxiv.org/abs/2602.14740",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2602.14740",
+      "words": 13032
+    }
+  ],
   "by": [
     "kenneth-payne"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-02-16",
-  "words": 13032,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

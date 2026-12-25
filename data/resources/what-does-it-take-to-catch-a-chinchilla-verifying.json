@@ -1,14 +1,17 @@
 {
   "title": "What does it take to catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring",
-  "link": "https://arxiv.org/abs/2303.11341",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2303.11341",
+      "words": 11143
+    }
+  ],
   "by": [
     "yonadav-shavit"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-03-20",
-  "words": 11143,
-  "minutes": null,
   "explains": [
     "verification"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "The Bitter Lesson",
-  "link": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "words": 892
+    }
+  ],
   "by": [
     "rich-sutton"
   ],
   "platform": null,
-  "type": "article",
   "published": "2019-03-13",
-  "words": 892,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "scaling-hypothesis"

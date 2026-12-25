@@ -1,14 +1,16 @@
 {
   "title": "Agnosticism About Artificial Consciousness",
-  "link": "https://arxiv.org/abs/2412.13145",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2412.13145"
+    }
+  ],
   "by": [
     "tom-mcclelland"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-12-17",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-consciousness"

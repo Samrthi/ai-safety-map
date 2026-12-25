@@ -1,6 +1,12 @@
 {
   "title": "Sabotage Evaluations for Frontier Models",
-  "link": "https://arxiv.org/abs/2410.21514",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2410.21514",
+      "words": 14673
+    }
+  ],
   "by": [
     "joe-benton",
     "misha-wagner",
@@ -20,10 +26,7 @@
     "david-duvenaud"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-10-28",
-  "words": 14673,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

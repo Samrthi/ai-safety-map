@@ -1,15 +1,18 @@
 {
   "title": "Andrew Ng: Why \"Deep Learning\" Is a Mandate for Humans, Not Just Machines",
-  "link": "https://web.archive.org/web/20240220182048/https://www.wired.com/brandlab/2015/05/andrew-ng-deep-learning-mandate-humans-not-just-machines/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://web.archive.org/web/20240220182048/https://www.wired.com/brandlab/2015/05/andrew-ng-deep-learning-mandate-humans-not-just-machines/",
+      "words": 1121
+    }
+  ],
   "by": [
     "andrew-ng",
     "caleb-garling"
   ],
   "platform": "WIRED",
-  "type": "article",
   "published": "2015-05-05",
-  "words": 1121,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

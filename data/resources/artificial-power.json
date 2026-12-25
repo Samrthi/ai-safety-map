@@ -1,16 +1,18 @@
 {
   "title": "Artificial Power: 2025 Landscape Report",
-  "link": "https://ainowinstitute.org/publications/research/ai-now-2025-landscape-report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://ainowinstitute.org/publications/research/ai-now-2025-landscape-report"
+    }
+  ],
   "by": [
     "kate-brennan",
     "amba-kak",
     "sarah-myers-west"
   ],
   "platform": "AI Now Institute",
-  "type": "report",
   "published": "2025-06",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

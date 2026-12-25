@@ -1,15 +1,17 @@
 {
   "title": "Dangers of Superintelligent AI: Roman Yampolskiy (episode 431)",
-  "link": "https://lexfridman.com/roman-yampolskiy-transcript/",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://lexfridman.com/roman-yampolskiy-transcript/"
+    }
+  ],
   "by": [
     "lex-fridman",
     "roman-yampolskiy"
   ],
   "platform": "Lex Fridman Podcast",
-  "type": "podcast",
   "published": "2024-06-03",
-  "words": null,
-  "minutes": null,
   "explains": [
     "gradual-disempowerment"
   ],

@@ -1,16 +1,18 @@
 {
   "title": "Occupational, industry, and geographic exposure to artificial intelligence: A novel dataset and its potential uses",
-  "link": "https://doi.org/10.1002/smj.3286",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1002/smj.3286"
+    }
+  ],
   "by": [
     "edward-felten",
     "manav-raj",
     "robert-seamans"
   ],
   "platform": "Strategic Management Journal",
-  "type": "paper",
   "published": "2021-05-08",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

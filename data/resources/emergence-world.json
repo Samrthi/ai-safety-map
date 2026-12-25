@@ -1,6 +1,12 @@
 {
   "title": "Emergence World: A Platform for Evaluating Long-Horizon Multi-Agent Autonomy",
-  "link": "https://arxiv.org/abs/2606.08367",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2606.08367",
+      "words": 16013
+    }
+  ],
   "by": [
     "deepak-akkil",
     "ravi-kokku",
@@ -10,10 +16,7 @@
     "satya-nitta"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-06-06",
-  "words": 16013,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

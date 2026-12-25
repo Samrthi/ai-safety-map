@@ -1,14 +1,17 @@
 {
   "title": "Four LLM loss functions → four flavors of LLM misalignment",
-  "link": "https://www.lesswrong.com/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment",
+      "words": 1881
+    }
+  ],
   "by": [
     "steven-byrnes"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-08-10",
-  "words": 1881,
-  "minutes": null,
   "explains": [
     "alignment-difficulty"
   ],

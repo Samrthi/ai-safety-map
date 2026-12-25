@@ -1,6 +1,12 @@
 {
   "title": "Will we run out of data? Limits of LLM scaling based on human-generated data",
-  "link": "https://arxiv.org/abs/2211.04325",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2211.04325",
+      "words": 6612
+    }
+  ],
   "by": [
     "pablo-villalobos",
     "anson-ho",
@@ -10,10 +16,7 @@
     "marius-hobbhahn"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2022-10-26",
-  "words": 6612,
-  "minutes": null,
   "explains": [
     "forecasting",
     "large-language-models",

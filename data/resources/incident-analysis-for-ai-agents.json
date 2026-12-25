@@ -1,16 +1,19 @@
 {
   "title": "Incident Analysis for AI Agents",
-  "link": "https://arxiv.org/abs/2508.14231",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2508.14231",
+      "words": 8930
+    }
+  ],
   "by": [
     "carson-ezell",
     "xavier-roberts-gaal",
     "alan-chan"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-08-19",
-  "words": 8930,
-  "minutes": null,
   "explains": [
     "incident-reporting"
   ],

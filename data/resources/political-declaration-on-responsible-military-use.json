@@ -1,14 +1,17 @@
 {
   "title": "Political Declaration on Responsible Military Use of Artificial Intelligence and Autonomy",
-  "link": "https://www.state.gov/political-declaration-on-responsible-military-use-of-artificial-intelligence-and-autonomy-2/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.state.gov/political-declaration-on-responsible-military-use-of-artificial-intelligence-and-autonomy-2/",
+      "words": 819
+    }
+  ],
   "by": [
     "us-department-of-state"
   ],
   "platform": "US Department of State",
-  "type": "report",
   "published": "2023-11",
-  "words": 819,
-  "minutes": null,
   "explains": [
     "autonomous-weapons"
   ],

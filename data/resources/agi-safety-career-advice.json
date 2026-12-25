@@ -1,14 +1,17 @@
 {
   "title": "AGI safety career advice",
-  "link": "https://www.alignmentforum.org/posts/ho63vCb2MNFijinzY/agi-safety-career-advice",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/ho63vCb2MNFijinzY/agi-safety-career-advice",
+      "words": 3814
+    }
+  ],
   "by": [
     "richard-ngo"
   ],
   "platform": "Alignment Forum",
-  "type": "post",
   "published": "2023-05-02",
-  "words": 3814,
-  "minutes": null,
   "explains": [
     "alignment-research",
     "ai-safety-community",

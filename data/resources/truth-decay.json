@@ -1,15 +1,17 @@
 {
   "title": "Truth Decay",
-  "link": "https://www.rand.org/pubs/research_reports/RR2314.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/pubs/research_reports/RR2314.html"
+    }
+  ],
   "by": [
     "jennifer-kavanagh",
     "michael-d-rich"
   ],
   "platform": "RAND",
-  "type": "report",
   "published": "2018-01-15",
-  "words": null,
-  "minutes": null,
   "explains": [
     "info-defense"
   ],

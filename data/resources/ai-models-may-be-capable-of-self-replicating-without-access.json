@@ -1,14 +1,17 @@
 {
   "title": "AI models may be capable of self-replicating without access to a datacenter",
-  "link": "https://www.anthropic.com/research/self-replicating-ai",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.anthropic.com/research/self-replicating-ai",
+      "words": 5447
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "post",
   "published": "2026-10-12",
-  "words": 5447,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

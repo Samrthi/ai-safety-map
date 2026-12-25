@@ -1,6 +1,12 @@
 {
   "title": "Generative Agents: Interactive Simulacra of Human Behavior",
-  "link": "https://arxiv.org/abs/2304.03442",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2304.03442",
+      "words": 19663
+    }
+  ],
   "by": [
     "joon-sung-park",
     "joseph-c-obrien",
@@ -10,10 +16,7 @@
     "michael-s-bernstein"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-04-07",
-  "words": 19663,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

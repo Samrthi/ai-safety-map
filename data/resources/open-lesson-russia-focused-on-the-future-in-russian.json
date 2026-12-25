@@ -1,14 +1,17 @@
 {
   "title": "Open lesson \"Russia Focused on the Future\" (in Russian)",
-  "link": "http://kremlin.ru/events/president/news/55493",
+  "links": [
+    {
+      "type": "article",
+      "url": "http://kremlin.ru/events/president/news/55493",
+      "words": 4802
+    }
+  ],
   "by": [
     "vladimir-putin"
   ],
   "platform": "President of Russia",
-  "type": "article",
   "published": "2017-09-01",
-  "words": 4802,
-  "minutes": null,
   "explains": [
     "ai-race-dynamics"
   ],

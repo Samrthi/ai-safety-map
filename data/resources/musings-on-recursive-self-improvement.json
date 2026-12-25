@@ -1,14 +1,17 @@
 {
   "title": "Musings on Recursive Self-Improvement",
-  "link": "https://technologik.substack.com/p/musings-on-recursive-self-improvement",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://technologik.substack.com/p/musings-on-recursive-self-improvement",
+      "words": 2407
+    }
+  ],
   "by": [
     "sebastien-krier"
   ],
   "platform": "Technologik",
-  "type": "post",
   "published": "2026-04-10",
-  "words": 2407,
-  "minutes": null,
   "explains": [
     "recursive-self-improvement",
     "ai-r-d-automation",

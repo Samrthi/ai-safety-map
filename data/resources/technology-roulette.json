@@ -1,14 +1,16 @@
 {
   "title": "Technology Roulette: Managing Loss of Control as Many Militaries Pursue Technological Superiority",
-  "link": "https://www.cnas.org/publications/reports/technology-roulette",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.cnas.org/publications/reports/technology-roulette"
+    }
+  ],
   "by": [
     "richard-danzig"
   ],
   "platform": "CNAS",
-  "type": "report",
   "published": "2018",
-  "words": null,
-  "minutes": null,
   "explains": [
     "military-ai"
   ],

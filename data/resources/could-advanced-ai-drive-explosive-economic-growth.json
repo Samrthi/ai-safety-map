@@ -1,14 +1,16 @@
 {
   "title": "Could Advanced AI Drive Explosive Economic Growth?",
-  "link": "https://coefficientgiving.org/research/could-advanced-ai-drive-explosive-economic-growth/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://coefficientgiving.org/research/could-advanced-ai-drive-explosive-economic-growth/"
+    }
+  ],
   "by": [
     "tom-davidson"
   ],
   "platform": "Coefficient Giving",
-  "type": "report",
   "published": "2021",
-  "words": null,
-  "minutes": null,
   "explains": [
     "explosive-growth"
   ],

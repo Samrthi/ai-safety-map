@@ -1,14 +1,16 @@
 {
   "title": "The Precipice",
-  "link": "https://theprecipice.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://theprecipice.com/"
+    }
+  ],
   "by": [
     "toby-ord"
   ],
   "platform": null,
-  "type": "book",
   "published": "2020",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "existential-risk"

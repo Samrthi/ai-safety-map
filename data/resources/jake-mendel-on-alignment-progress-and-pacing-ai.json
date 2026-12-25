@@ -1,14 +1,16 @@
 {
   "title": "Jake Mendel on alignment progress and pacing AI",
-  "link": "https://x.com/jakemendel99/status/2100976069083832506",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://x.com/jakemendel99/status/2100976069083832506"
+    }
+  ],
   "by": [
     "jake-mendel"
   ],
   "platform": "X",
-  "type": "post",
   "published": "2026-09-18",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": []

@@ -1,14 +1,17 @@
 {
   "title": "Counterarguments to the basic AI x-risk case",
-  "link": "https://www.lesswrong.com/posts/LDRQ5Zfqwi8GjzPYG/counterarguments-to-the-basic-ai-x-risk-case",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/LDRQ5Zfqwi8GjzPYG/counterarguments-to-the-basic-ai-x-risk-case",
+      "words": 10299
+    }
+  ],
   "by": [
     "katja-grace"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-10-14",
-  "words": 10299,
-  "minutes": null,
   "explains": [
     "ai-risk-skepticism"
   ],

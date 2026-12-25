@@ -1,6 +1,12 @@
 {
   "title": "Scaling Laws For Scalable Oversight",
-  "link": "https://arxiv.org/abs/2504.18530",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2504.18530",
+      "words": 4525
+    }
+  ],
   "by": [
     "joshua-engels",
     "david-d-baek",
@@ -8,10 +14,7 @@
     "max-tegmark"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-04-25",
-  "words": 4525,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

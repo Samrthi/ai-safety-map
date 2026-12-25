@@ -1,14 +1,17 @@
 {
   "title": "Summary of the NATO Artificial Intelligence Strategy",
-  "link": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2021/10/22/summary-of-the-nato-artificial-intelligence-strategy",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2021/10/22/summary-of-the-nato-artificial-intelligence-strategy",
+      "words": 1343
+    }
+  ],
   "by": [
     "nato"
   ],
   "platform": "NATO",
-  "type": "report",
   "published": "2021-10-22",
-  "words": 1343,
-  "minutes": null,
   "explains": [
     "military-ai"
   ],

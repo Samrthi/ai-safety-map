@@ -1,14 +1,16 @@
 {
   "title": "On the Edge",
-  "link": "https://www.penguinrandomhouse.com/books/529280/on-the-edge-by-nate-silver/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.penguinrandomhouse.com/books/529280/on-the-edge-by-nate-silver/"
+    }
+  ],
   "by": [
     "nate-silver"
   ],
   "platform": null,
-  "type": "book",
   "published": "2024",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-timelines"

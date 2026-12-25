@@ -1,15 +1,17 @@
 {
   "title": "Carl Shulman (Pt 1) - Intelligence Explosion, Primate Evolution, Robot Doublings, & Alignment",
-  "link": "https://www.dwarkesh.com/p/carl-shulman",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/carl-shulman"
+    }
+  ],
   "by": [
     "carl-shulman",
     "dwarkesh-patel"
   ],
   "platform": "Dwarkesh Podcast",
-  "type": "podcast",
   "published": "2023-06-14",
-  "words": null,
-  "minutes": null,
   "explains": [
     "intelligence-explosion",
     "recursive-self-improvement",

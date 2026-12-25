@@ -1,15 +1,17 @@
 {
   "title": "AI: Racing Toward the Brink (transcript)",
-  "link": "https://intelligence.org/2018/02/28/sam-harris-and-eliezer-yudkowsky/",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://intelligence.org/2018/02/28/sam-harris-and-eliezer-yudkowsky/"
+    }
+  ],
   "by": [
     "sam-harris",
     "eliezer-yudkowsky"
   ],
   "platform": "MIRI",
-  "type": "podcast",
   "published": "2018-02-28",
-  "words": null,
-  "minutes": null,
   "explains": [
     "alignment-difficulty"
   ],

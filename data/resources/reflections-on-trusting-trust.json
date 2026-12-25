@@ -1,14 +1,17 @@
 {
   "title": "Reflections on Trusting Trust",
-  "link": "https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf",
+      "words": 1900
+    }
+  ],
   "by": [
     "ken-thompson"
   ],
   "platform": "Communications of the ACM",
-  "type": "paper",
   "published": "1984",
-  "words": 1900,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "supply-chain-security"

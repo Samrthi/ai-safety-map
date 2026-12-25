@@ -1,6 +1,12 @@
 {
   "title": "On the Opportunities and Risks of Foundation Models",
-  "link": "https://arxiv.org/abs/2108.07258",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2108.07258",
+      "words": 80875
+    }
+  ],
   "by": [
     "rishi-bommasani",
     "drew-a-hudson",
@@ -118,10 +124,7 @@
     "percy-liang"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2021-08-16",
-  "words": 80875,
-  "minutes": null,
   "explains": [
     "foundation-model"
   ],

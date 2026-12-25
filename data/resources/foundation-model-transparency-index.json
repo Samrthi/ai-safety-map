@@ -1,14 +1,16 @@
 {
   "title": "Foundation Model Transparency Index",
-  "link": "https://crfm.stanford.edu/fmti/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://crfm.stanford.edu/fmti/"
+    }
+  ],
   "by": [
     "stanford-crfm"
   ],
   "platform": "Stanford CRFM",
-  "type": "report",
   "published": "2023-10",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

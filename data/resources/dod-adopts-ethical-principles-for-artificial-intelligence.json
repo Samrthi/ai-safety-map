@@ -1,14 +1,16 @@
 {
   "title": "DOD Adopts Ethical Principles for Artificial Intelligence",
-  "link": "https://www.war.gov/News/Releases/Release/Article/2091996/dod-adopts-ethical-principles-for-artificial-intelligence/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.war.gov/News/Releases/Release/Article/2091996/dod-adopts-ethical-principles-for-artificial-intelligence/"
+    }
+  ],
   "by": [
     "us-department-of-defense"
   ],
   "platform": "US Department of Defense",
-  "type": "article",
   "published": "2020-02-24",
-  "words": null,
-  "minutes": null,
   "explains": [
     "military-ai"
   ],

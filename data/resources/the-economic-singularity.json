@@ -1,14 +1,16 @@
 {
   "title": "The Economic Singularity",
-  "link": "https://www.calumchace.com/the-economic-singularity/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.calumchace.com/the-economic-singularity/"
+    }
+  ],
   "by": [
     "calum-chace"
   ],
   "platform": null,
-  "type": "book",
   "published": "2016",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "technological-unemployment"

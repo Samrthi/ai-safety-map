@@ -1,14 +1,16 @@
 {
   "title": "What We Owe to Each Other",
-  "link": "https://www.hup.harvard.edu/books/9780674004238",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.hup.harvard.edu/books/9780674004238"
+    }
+  ],
   "by": [
     "t-m-scanlon"
   ],
   "platform": "Harvard University Press",
-  "type": "book",
   "published": "1998",
-  "words": null,
-  "minutes": null,
   "explains": [
     "moral-theories"
   ],

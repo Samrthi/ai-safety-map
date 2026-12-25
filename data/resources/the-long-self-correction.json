@@ -1,14 +1,17 @@
 {
   "title": "The Long (Self-)Correction",
-  "link": "https://www.lesswrong.com/posts/2iCmDWewnZWQxxwtt/the-long-self-correction-2",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/2iCmDWewnZWQxxwtt/the-long-self-correction-2",
+      "words": 596
+    }
+  ],
   "by": [
     "wei-dai"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-07-24",
-  "words": 596,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

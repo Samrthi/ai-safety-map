@@ -1,14 +1,17 @@
 {
   "title": "The stakes of AI moral status",
-  "link": "https://joecarlsmith.com/2025/05/21/the-stakes-of-ai-moral-status/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://joecarlsmith.com/2025/05/21/the-stakes-of-ai-moral-status/",
+      "words": 4848
+    }
+  ],
   "by": [
     "joe-carlsmith"
   ],
   "platform": "Joe Carlsmith",
-  "type": "post",
   "published": "2025-05-21",
-  "words": 4848,
-  "minutes": null,
   "explains": [
     "ai-moral-status"
   ],

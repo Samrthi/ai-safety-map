@@ -1,14 +1,17 @@
 {
   "title": "Google \"We Have No Moat, And Neither Does OpenAI\"",
-  "link": "https://semianalysis.com/2023/05/04/google-we-have-no-moat-and-neither/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://semianalysis.com/2023/05/04/google-we-have-no-moat-and-neither/",
+      "words": 2836
+    }
+  ],
   "by": [
     "dylan-patel"
   ],
   "platform": "SemiAnalysis",
-  "type": "article",
   "published": "2023-05-04",
-  "words": 2836,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "open-weight-models"

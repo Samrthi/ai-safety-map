@@ -1,6 +1,11 @@
 {
   "title": "Artificial Superintelligence: U.S. Strategy for an Uncertain Future",
-  "link": "https://www.rand.org/pubs/perspectives/PEA5105-1.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/pubs/perspectives/PEA5105-1.html"
+    }
+  ],
   "by": [
     "joel-b-predd",
     "benjamin-boudreaux",
@@ -16,10 +21,7 @@
     "tobias-sytsma"
   ],
   "platform": "RAND",
-  "type": "report",
   "published": "2026-09-15",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

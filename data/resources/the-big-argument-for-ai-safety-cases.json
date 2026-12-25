@@ -1,6 +1,12 @@
 {
   "title": "The BIG Argument for AI Safety Cases",
-  "link": "https://arxiv.org/abs/2503.11705",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.11705",
+      "words": 9958
+    }
+  ],
   "by": [
     "ibrahim-habli",
     "richard-hawkins",
@@ -11,10 +17,7 @@
     "john-mcdermid"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-03-12",
-  "words": 9958,
-  "minutes": null,
   "explains": [
     "safety-cases"
   ],

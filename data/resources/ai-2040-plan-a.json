@@ -1,6 +1,12 @@
 {
   "title": "AI 2040: Plan A",
-  "link": "https://ai-2040.com",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-2040.com",
+      "words": 6228
+    }
+  ],
   "by": [
     "thomas-larsen",
     "romeo-dean",
@@ -10,10 +16,7 @@
     "daniel-kokotajlo"
   ],
   "platform": null,
-  "type": "article",
   "published": "2026",
-  "words": 6228,
-  "minutes": null,
   "explains": [
     "pacing",
     "ai-treaties",

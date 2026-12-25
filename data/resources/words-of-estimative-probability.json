@@ -1,14 +1,16 @@
 {
   "title": "Words of Estimative Probability",
-  "link": "https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf"
+    }
+  ],
   "by": [
     "sherman-kent"
   ],
   "platform": "Studies in Intelligence",
-  "type": "paper",
   "published": "1964",
-  "words": null,
-  "minutes": null,
   "explains": [
     "forecasting"
   ],

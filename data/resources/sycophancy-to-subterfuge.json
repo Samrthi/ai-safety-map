@@ -1,6 +1,12 @@
 {
   "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
-  "link": "https://arxiv.org/abs/2406.10162",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2406.10162",
+      "words": 7859
+    }
+  ],
   "by": [
     "carson-denison",
     "monte-macdiarmid",
@@ -18,10 +24,7 @@
     "evan-hubinger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-06-14",
-  "words": 7859,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

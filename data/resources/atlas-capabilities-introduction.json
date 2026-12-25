@@ -1,6 +1,12 @@
 {
   "title": "Introduction",
-  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/introduction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/introduction",
+      "words": 649
+    }
+  ],
   "by": [
     "markov-grey",
     "charbel-raphael-segerie",
@@ -8,10 +14,7 @@
     "jeanne-salle"
   ],
   "platform": "AI Safety Atlas",
-  "type": "article",
   "published": "2025",
-  "words": 649,
-  "minutes": null,
   "explains": [
     "agi",
     "foundation-model",

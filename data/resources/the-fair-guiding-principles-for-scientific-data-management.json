@@ -1,6 +1,11 @@
 {
   "title": "The FAIR Guiding Principles for scientific data management and stewardship",
-  "link": "https://doi.org/10.1038/sdata.2016.18",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1038/sdata.2016.18"
+    }
+  ],
   "by": [
     "mark-d-wilkinson",
     "michel-dumontier",
@@ -57,10 +62,7 @@
     "barend-mons"
   ],
   "platform": "Scientific Data",
-  "type": "paper",
   "published": "2016-03-15",
-  "words": null,
-  "minutes": null,
   "explains": [
     "data-governance"
   ],

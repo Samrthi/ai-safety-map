@@ -1,14 +1,17 @@
 {
   "title": "Agentic misalignment: LLMs as insider threats",
-  "link": "https://anthropic.com/research/agentic-misalignment",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://anthropic.com/research/agentic-misalignment",
+      "words": 7991
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "post",
   "published": "2025-06-20",
-  "words": 7991,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

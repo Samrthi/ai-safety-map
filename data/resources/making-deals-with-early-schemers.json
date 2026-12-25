@@ -1,16 +1,19 @@
 {
   "title": "Making deals with early schemers",
-  "link": "https://www.lesswrong.com/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers",
+      "words": 4591
+    }
+  ],
   "by": [
     "julian-stastny",
     "olli-jarviniemi",
     "buck-shlegeris"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-06-20",
-  "words": 4591,
-  "minutes": null,
   "explains": [
     "ai-control"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "Safety from Honesty in a Disinterested AI Predictor",
-  "link": "https://arxiv.org/abs/2606.29657",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2606.29657",
+      "words": 18811
+    }
+  ],
   "by": [
     "yoshua-bengio",
     "oliver-richardson",
@@ -20,10 +26,7 @@
     "joumana-ghosn"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-06-28",
-  "words": 18811,
-  "minutes": null,
   "explains": [
     "honesty",
     "safe-by-design-ai",

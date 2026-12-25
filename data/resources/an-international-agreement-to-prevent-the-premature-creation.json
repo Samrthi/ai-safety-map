@@ -1,6 +1,12 @@
 {
   "title": "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
-  "link": "https://arxiv.org/abs/2511.10783",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2511.10783",
+      "words": 33454
+    }
+  ],
   "by": [
     "aaron-scher",
     "david-abecassis",
@@ -8,10 +14,7 @@
     "brian-abeyta"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-11-13",
-  "words": 33454,
-  "minutes": null,
   "explains": [
     "ai-treaties"
   ],

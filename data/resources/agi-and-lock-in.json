@@ -1,16 +1,19 @@
 {
   "title": "AGI and Lock-in",
-  "link": "https://www.forethought.org/research/agi-and-lock-in",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.forethought.org/research/agi-and-lock-in",
+      "words": 15840
+    }
+  ],
   "by": [
     "lukas-finnveden",
     "jess-riedel",
     "carl-shulman"
   ],
   "platform": "Forethought",
-  "type": "report",
   "published": "2022-10-08",
-  "words": 15840,
-  "minutes": null,
   "explains": [
     "value-lock-in",
     "concentration-of-power",

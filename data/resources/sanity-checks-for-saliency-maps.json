@@ -1,6 +1,12 @@
 {
   "title": "Sanity Checks for Saliency Maps",
-  "link": "https://arxiv.org/abs/1810.03292",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1810.03292",
+      "words": 4375
+    }
+  ],
   "by": [
     "julius-adebayo",
     "justin-gilmer",
@@ -10,10 +16,7 @@
     "been-kim"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2018-10-08",
-  "words": 4375,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

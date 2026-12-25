@@ -1,6 +1,12 @@
 {
   "title": "Towards Understanding Sycophancy in Language Models",
-  "link": "https://arxiv.org/abs/2310.13548",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2310.13548",
+      "words": 14772
+    }
+  ],
   "by": [
     "mrinank-sharma",
     "meg-tong",
@@ -23,10 +29,7 @@
     "ethan-perez"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-10-20",
-  "words": 14772,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

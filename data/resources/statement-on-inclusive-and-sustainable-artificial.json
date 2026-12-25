@@ -1,12 +1,15 @@
 {
   "title": "Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet",
-  "link": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
+      "words": 1170
+    }
+  ],
   "by": [],
   "platform": "Élysée",
-  "type": "report",
   "published": "2025-02-11",
-  "words": 1170,
-  "minutes": null,
   "explains": [
     "international-community"
   ],

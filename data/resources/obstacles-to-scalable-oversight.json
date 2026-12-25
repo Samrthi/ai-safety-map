@@ -1,15 +1,18 @@
 {
   "title": "Obstacles to Scalable Oversight",
-  "link": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1",
+      "words": 8333
+    }
+  ],
   "by": [
     "geoffrey-irving",
     "yams"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-12-16",
-  "words": 8333,
-  "minutes": null,
   "explains": [
     "scalable-oversight"
   ],

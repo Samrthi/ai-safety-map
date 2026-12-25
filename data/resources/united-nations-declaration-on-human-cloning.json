@@ -1,14 +1,16 @@
 {
   "title": "United Nations Declaration on Human Cloning",
-  "link": "https://docs.un.org/en/A/RES/59/280",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://docs.un.org/en/A/RES/59/280"
+    }
+  ],
   "by": [
     "united-nations-general-assembly"
   ],
   "platform": "United Nations",
-  "type": "report",
   "published": "2005-03-08",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-treaties"
   ],

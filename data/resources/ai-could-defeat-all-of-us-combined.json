@@ -1,14 +1,17 @@
 {
   "title": "AI Could Defeat All Of Us Combined",
-  "link": "https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/",
+      "words": 4983
+    }
+  ],
   "by": [
     "holden-karnofsky"
   ],
   "platform": "Cold Takes",
-  "type": "post",
   "published": "2022-06-09",
-  "words": 4983,
-  "minutes": null,
   "explains": [
     "loss-of-control",
     "misalignment-risk",

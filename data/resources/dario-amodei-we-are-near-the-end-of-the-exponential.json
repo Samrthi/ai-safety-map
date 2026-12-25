@@ -1,15 +1,17 @@
 {
   "title": "Dario Amodei — \"We are near the end of the exponential\"",
-  "link": "https://www.dwarkesh.com/p/dario-amodei-2",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/dario-amodei-2"
+    }
+  ],
   "by": [
     "dwarkesh-patel",
     "dario-amodei"
   ],
   "platform": "Dwarkesh Podcast",
-  "type": "podcast",
   "published": "2026-02-13",
-  "words": null,
-  "minutes": null,
   "explains": [
     "scaling-hypothesis",
     "ai-timelines",

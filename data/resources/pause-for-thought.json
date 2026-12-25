@@ -1,14 +1,17 @@
 {
   "title": "Pause For Thought: The AI Pause Debate",
-  "link": "https://www.astralcodexten.com/p/pause-for-thought-the-ai-pause-debate",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.astralcodexten.com/p/pause-for-thought-the-ai-pause-debate",
+      "words": 5019
+    }
+  ],
   "by": [
     "scott-alexander"
   ],
   "platform": "Astral Codex Ten",
-  "type": "post",
   "published": "2023-10-05",
-  "words": 5019,
-  "minutes": null,
   "explains": [
     "global-moratorium",
     "pacing",

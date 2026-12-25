@@ -1,15 +1,18 @@
 {
   "title": "International Control of Powerful Technology: Lessons from the Baruch Plan for Nuclear Weapons",
-  "link": "https://www.governance.ai/research-paper/international-control-of-powerful-technology-lessons-from-the-baruch-plan-for-nuclear-weapons",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.governance.ai/research-paper/international-control-of-powerful-technology-lessons-from-the-baruch-plan-for-nuclear-weapons",
+      "words": 25651
+    }
+  ],
   "by": [
     "waqar-zaidi",
     "allan-dafoe"
   ],
   "platform": "GovAI",
-  "type": "report",
   "published": "2021-03-16",
-  "words": 25651,
-  "minutes": null,
   "explains": [
     "international-cooperation",
     "ai-treaties",

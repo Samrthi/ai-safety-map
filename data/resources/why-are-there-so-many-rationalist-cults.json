@@ -1,14 +1,17 @@
 {
   "title": "Why Are There So Many Rationalist Cults?",
-  "link": "https://asteriskmag.com/issues/11/why-are-there-so-many-rationalist-cults",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://asteriskmag.com/issues/11/why-are-there-so-many-rationalist-cults",
+      "words": 5566
+    }
+  ],
   "by": [
     "ozy-brennan"
   ],
   "platform": "Asterisk",
-  "type": "article",
   "published": "2025-08-06",
-  "words": 5566,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

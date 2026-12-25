@@ -1,15 +1,18 @@
 {
   "title": "Rishi Sunak & Elon Musk: Talk AI, Tech & the Future",
-  "link": "https://www.youtube.com/watch?v=R2meHtrO1n8",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=R2meHtrO1n8",
+      "minutes": 51
+    }
+  ],
   "by": [
     "elon-musk",
     "rishi-sunak"
   ],
   "platform": "YouTube",
-  "type": "video",
   "published": "2023-11-03",
-  "words": null,
-  "minutes": 51,
   "explains": [
     "benefit-sharing"
   ],

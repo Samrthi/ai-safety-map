@@ -1,14 +1,17 @@
 {
   "title": "Vending-Bench 2",
-  "link": "https://andonlabs.com/evals/vending-bench-2",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://andonlabs.com/evals/vending-bench-2",
+      "words": 1806
+    }
+  ],
   "by": [
     "andon-labs"
   ],
   "platform": "Andon Labs",
-  "type": "report",
   "published": "2025",
-  "words": 1806,
-  "minutes": null,
   "explains": [
     "benchmarks",
     "capability-evaluations"

@@ -1,14 +1,17 @@
 {
   "title": "This is the Dream Time",
-  "link": "https://www.overcomingbias.com/p/this-is-the-dream-timehtml",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.overcomingbias.com/p/this-is-the-dream-timehtml",
+      "words": 1601
+    }
+  ],
   "by": [
     "robin-hanson"
   ],
   "platform": "Overcoming Bias",
-  "type": "post",
   "published": "2009-09-29",
-  "words": 1601,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "positive-futures"

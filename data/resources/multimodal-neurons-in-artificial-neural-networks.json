@@ -1,6 +1,12 @@
 {
   "title": "Multimodal Neurons in Artificial Neural Networks",
-  "link": "https://distill.pub/2021/multimodal-neurons/",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://distill.pub/2021/multimodal-neurons/",
+      "words": 1872
+    }
+  ],
   "by": [
     "gabriel-goh",
     "nick-cammarata",
@@ -12,10 +18,7 @@
     "chris-olah"
   ],
   "platform": "Distill",
-  "type": "paper",
   "published": "2021-03-04",
-  "words": 1872,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

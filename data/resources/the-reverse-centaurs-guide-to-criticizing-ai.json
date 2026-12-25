@@ -1,14 +1,17 @@
 {
   "title": "The Reverse-Centaur's Guide to Criticizing AI",
-  "link": "https://pluralistic.net/2025/12/05/pop-that-bubble/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://pluralistic.net/2025/12/05/pop-that-bubble/",
+      "words": 8747
+    }
+  ],
   "by": [
     "cory-doctorow"
   ],
   "platform": "Pluralistic",
-  "type": "post",
   "published": "2025-12-05",
-  "words": 8747,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "technological-unemployment"

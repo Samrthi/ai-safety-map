@@ -1,14 +1,16 @@
 {
   "title": "Should Humanity Build a Global AI Nanny to Delay the Singularity Until It's Better Understood?",
-  "link": "https://www.ingentaconnect.com/content/imp/jcs/2012/00000019/f0020001/art00006",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.ingentaconnect.com/content/imp/jcs/2012/00000019/f0020001/art00006"
+    }
+  ],
   "by": [
     "ben-goertzel"
   ],
   "platform": "Journal of Consciousness Studies",
-  "type": "paper",
   "published": "2012",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

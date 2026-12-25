@@ -1,6 +1,11 @@
 {
   "title": "A Narrow Path",
-  "link": "https://www.narrowpath.co/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.narrowpath.co/"
+    }
+  ],
   "by": [
     "andrea-miotti",
     "tolga-bilge",
@@ -8,10 +13,7 @@
     "james-newport"
   ],
   "platform": null,
-  "type": "report",
   "published": "2024",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "global-moratorium"

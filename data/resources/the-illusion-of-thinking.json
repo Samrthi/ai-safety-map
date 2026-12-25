@@ -1,6 +1,12 @@
 {
   "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
-  "link": "https://arxiv.org/abs/2506.06941",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2506.06941",
+      "words": 12007
+    }
+  ],
   "by": [
     "parshin-shojaee",
     "iman-mirzadeh",
@@ -10,10 +16,7 @@
     "mehrdad-farajtabar"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-06-07",
-  "words": 12007,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

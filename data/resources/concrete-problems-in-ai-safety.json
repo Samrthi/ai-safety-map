@@ -1,6 +1,12 @@
 {
   "title": "Concrete Problems in AI Safety",
-  "link": "https://arxiv.org/abs/1606.06565",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1606.06565",
+      "words": 13654
+    }
+  ],
   "by": [
     "dario-amodei",
     "chris-olah",
@@ -10,10 +16,7 @@
     "dan-mane"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2016-06-21",
-  "words": 13654,
-  "minutes": null,
   "explains": [
     "alignment-research"
   ],

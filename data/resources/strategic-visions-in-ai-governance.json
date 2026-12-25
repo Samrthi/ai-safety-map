@@ -1,14 +1,17 @@
 {
   "title": "Strategic Visions in AI Governance",
-  "link": "https://oscardelaney.substack.com/p/strategic-visions-in-ai-governance",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://oscardelaney.substack.com/p/strategic-visions-in-ai-governance",
+      "words": 2917
+    }
+  ],
   "by": [
     "oscar-delaney"
   ],
   "platform": "Oscar Delaney",
-  "type": "post",
   "published": "2026-01-29",
-  "words": 2917,
-  "minutes": null,
   "explains": [
     "endgame-strategies"
   ],

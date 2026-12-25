@@ -1,14 +1,17 @@
 {
   "title": "Ten people on the inside",
-  "link": "https://blog.redwoodresearch.org/p/ten-people-on-the-inside",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.redwoodresearch.org/p/ten-people-on-the-inside",
+      "words": 1138
+    }
+  ],
   "by": [
     "buck-shlegeris"
   ],
   "platform": "Redwood Research",
-  "type": "post",
   "published": "2025-01-28",
-  "words": 1138,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

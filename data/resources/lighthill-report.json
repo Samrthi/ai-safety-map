@@ -1,14 +1,17 @@
 {
   "title": "Lighthill report",
-  "link": "http://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm",
+  "links": [
+    {
+      "type": "report",
+      "url": "http://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm",
+      "words": 10008
+    }
+  ],
   "by": [
     "james-lighthill"
   ],
   "platform": null,
-  "type": "report",
   "published": "1973",
-  "words": 10008,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "history-of-ai"

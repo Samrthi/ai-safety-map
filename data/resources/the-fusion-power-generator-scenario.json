@@ -1,14 +1,17 @@
 {
   "title": "The Fusion Power Generator Scenario",
-  "link": "https://www.lesswrong.com/posts/2NaAhMPGub8F2Pbr7/the-fusion-power-generator-scenario",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/2NaAhMPGub8F2Pbr7/the-fusion-power-generator-scenario",
+      "words": 938
+    }
+  ],
   "by": [
     "john-wentworth"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2020-08-08",
-  "words": 938,
-  "minutes": null,
   "explains": [
     "alignment-difficulty"
   ],

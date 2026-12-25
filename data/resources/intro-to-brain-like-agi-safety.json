@@ -1,14 +1,16 @@
 {
   "title": "Intro to Brain-Like-AGI Safety",
-  "link": "https://www.lesswrong.com/s/HzcM2dkCq7fwXBej8",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/s/HzcM2dkCq7fwXBej8"
+    }
+  ],
   "by": [
     "steven-byrnes"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-01-26",
-  "words": null,
-  "minutes": null,
   "explains": [
     "alignment-research"
   ],

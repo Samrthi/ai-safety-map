@@ -1,6 +1,12 @@
 {
   "title": "The Iceberg Index: Measuring Skills-centered Exposure in the AI Economy",
-  "link": "https://arxiv.org/abs/2510.25137",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2510.25137",
+      "words": 4789
+    }
+  ],
   "by": [
     "ayush-chopra",
     "santanu-bhattacharya",
@@ -14,10 +20,7 @@
     "prasanna-balaprakash"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-10-29",
-  "words": 4789,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

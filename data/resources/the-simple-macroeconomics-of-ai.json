@@ -1,14 +1,17 @@
 {
   "title": "The Simple Macroeconomics of AI",
-  "link": "https://www.nber.org/papers/w32487",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.nber.org/papers/w32487",
+      "words": 19767
+    }
+  ],
   "by": [
     "daron-acemoglu"
   ],
   "platform": "NBER",
-  "type": "paper",
   "published": "2024-05-23",
-  "words": 19767,
-  "minutes": null,
   "explains": [
     "ai-driven-economic-growth",
     "economic-disruption",

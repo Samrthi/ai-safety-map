@@ -1,14 +1,17 @@
 {
   "title": "Tesla's Elon Musk: We're 'Summoning the Demon' with Artificial Intelligence",
-  "link": "https://www.youtube.com/watch?v=Tzb_CSRO-0g",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Tzb_CSRO-0g",
+      "minutes": 1
+    }
+  ],
   "by": [
     "elon-musk"
   ],
   "platform": "YouTube",
-  "type": "video",
   "published": "2014-10",
-  "words": null,
-  "minutes": 1,
   "explains": [],
   "comments_on": [
     "risk-communication"

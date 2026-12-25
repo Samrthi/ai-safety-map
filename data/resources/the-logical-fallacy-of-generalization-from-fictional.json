@@ -1,14 +1,17 @@
 {
   "title": "The Logical Fallacy of Generalization from Fictional Evidence",
-  "link": "https://www.lesswrong.com/posts/rHBdcHGLJ7KvLJQPk/the-logical-fallacy-of-generalization-from-fictional",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/rHBdcHGLJ7KvLJQPk/the-logical-fallacy-of-generalization-from-fictional",
+      "words": 1862
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2007-10-16",
-  "words": 1862,
-  "minutes": null,
   "explains": [
     "cognitive-biases"
   ],

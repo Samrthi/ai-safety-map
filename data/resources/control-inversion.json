@@ -1,14 +1,16 @@
 {
   "title": "Control Inversion",
-  "link": "https://control-inversion.ai/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://control-inversion.ai/"
+    }
+  ],
   "by": [
     "anthony-aguirre"
   ],
   "platform": null,
-  "type": "report",
   "published": "2025-11-06",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "loss-of-control"

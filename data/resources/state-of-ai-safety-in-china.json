@@ -1,14 +1,16 @@
 {
   "title": "State of AI Safety in China",
-  "link": "https://concordia-ai.com/research/state-of-ai-safety-in-china/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://concordia-ai.com/research/state-of-ai-safety-in-china/"
+    }
+  ],
   "by": [
     "concordia-ai"
   ],
   "platform": "Concordia AI",
-  "type": "report",
   "published": "2025-07-10",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-governance-in-china"
   ],

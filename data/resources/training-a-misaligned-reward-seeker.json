@@ -1,6 +1,12 @@
 {
   "title": "Training a misaligned reward seeker",
-  "link": "https://alignment.anthropic.com/2026/reward-seeker/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "words": 29355
+    }
+  ],
   "by": [
     "richard-qi",
     "benjamin-wright",
@@ -8,10 +14,7 @@
     "evan-hubinger"
   ],
   "platform": "Alignment Science Blog",
-  "type": "post",
   "published": "2026-08-31",
-  "words": 29355,
-  "minutes": null,
   "explains": [
     "reward-hacking"
   ],

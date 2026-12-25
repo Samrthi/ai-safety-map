@@ -1,6 +1,12 @@
 {
   "title": "Can AI scaling continue through 2030?",
-  "link": "https://epoch.ai/blog/can-ai-scaling-continue-through-2030",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://epoch.ai/blog/can-ai-scaling-continue-through-2030",
+      "words": 27809
+    }
+  ],
   "by": [
     "jaime-sevilla",
     "tamay-besiroglu",
@@ -11,10 +17,7 @@
     "ege-erdil"
   ],
   "platform": "Epoch AI",
-  "type": "report",
   "published": "2024-08-20",
-  "words": 27809,
-  "minutes": null,
   "explains": [
     "scaling-hypothesis",
     "forecasting",

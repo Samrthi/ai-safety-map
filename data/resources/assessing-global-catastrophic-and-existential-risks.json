@@ -1,6 +1,11 @@
 {
   "title": "Assessing Global Catastrophic and Existential Risks",
-  "link": "https://www.rand.org/pubs/research_reports/RRA2981-1.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/pubs/research_reports/RRA2981-1.html"
+    }
+  ],
   "by": [
     "henry-h-willis",
     "anu-narayanan",
@@ -16,10 +21,7 @@
     "jan-osburg"
   ],
   "platform": "RAND",
-  "type": "report",
   "published": "2024-10-30",
-  "words": null,
-  "minutes": null,
   "explains": [
     "risk-analysis"
   ],

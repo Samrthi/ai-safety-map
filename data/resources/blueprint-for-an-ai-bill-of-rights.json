@@ -1,14 +1,16 @@
 {
   "title": "Blueprint for an AI Bill of Rights",
-  "link": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/"
+    }
+  ],
   "by": [
     "the-white-house"
   ],
   "platform": "The White House",
-  "type": "report",
   "published": "2022-10-04",
-  "words": null,
-  "minutes": null,
   "explains": [
     "us-federal-ai-policy"
   ],

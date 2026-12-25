@@ -1,6 +1,12 @@
 {
   "title": "AI Control: Improving Safety Despite Intentional Subversion",
-  "link": "https://arxiv.org/abs/2312.06942",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2312.06942",
+      "words": 8036
+    }
+  ],
   "by": [
     "ryan-greenblatt",
     "buck-shlegeris",
@@ -8,10 +14,7 @@
     "fabien-roger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-12-12",
-  "words": 8036,
-  "minutes": null,
   "explains": [
     "ai-control"
   ],

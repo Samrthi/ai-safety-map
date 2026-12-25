@@ -1,14 +1,17 @@
 {
   "title": "\"Godfather of AI\" Geoffrey Hinton warns AI could take control from humans",
-  "link": "https://www.cbsnews.com/news/godfather-of-ai-geoffrey-hinton-ai-warning/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.cbsnews.com/news/godfather-of-ai-geoffrey-hinton-ai-warning/",
+      "words": 560
+    }
+  ],
   "by": [
     "geoffrey-hinton"
   ],
   "platform": "CBS News",
-  "type": "article",
   "published": "2025-04-26",
-  "words": 560,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "risk-communication"

@@ -1,14 +1,17 @@
 {
   "title": "Existential Risks: Analyzing Human Extinction Scenarios and Related Hazards",
-  "link": "https://nickbostrom.com/existential/risks",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/existential/risks",
+      "words": 13964
+    }
+  ],
   "by": [
     "nick-bostrom"
   ],
   "platform": "Journal of Evolution and Technology",
-  "type": "paper",
   "published": "2001",
-  "words": 13964,
-  "minutes": null,
   "explains": [
     "existential-risk"
   ],

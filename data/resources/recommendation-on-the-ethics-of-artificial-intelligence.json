@@ -1,14 +1,16 @@
 {
   "title": "Recommendation on the Ethics of Artificial Intelligence",
-  "link": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"
+    }
+  ],
   "by": [
     "unesco"
   ],
   "platform": "UNESCO",
-  "type": "report",
   "published": "2022-03-09",
-  "words": null,
-  "minutes": null,
   "explains": [
     "international-cooperation"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
-  "link": "https://transformer-circuits.pub/2023/monosemantic-features",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features",
+      "words": 18695
+    }
+  ],
   "by": [
     "trenton-bricken",
     "adly-templeton",
@@ -28,10 +34,7 @@
     "chris-olah"
   ],
   "platform": "Transformer Circuits",
-  "type": "paper",
   "published": "2023-10-04",
-  "words": 18695,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

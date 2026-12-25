@@ -1,6 +1,11 @@
 {
   "title": "The 2026 Singapore Consensus on Global AI Safety Research Priorities",
-  "link": "https://arxiv.org/abs/2608.14611",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://arxiv.org/abs/2608.14611"
+    }
+  ],
   "by": [
     "stephen-casper",
     "oskar-galeev",
@@ -124,10 +129,7 @@
     "soren-mindermann"
   ],
   "platform": "arXiv",
-  "type": "report",
   "published": "2026-07-09",
-  "words": null,
-  "minutes": null,
   "explains": [
     "agent-governance"
   ],

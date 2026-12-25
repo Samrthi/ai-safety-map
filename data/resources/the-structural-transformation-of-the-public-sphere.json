@@ -1,14 +1,16 @@
 {
   "title": "The Structural Transformation of the Public Sphere",
-  "link": "https://mitpress.mit.edu/9780262581080/the-structural-transformation-of-the-public-sphere/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://mitpress.mit.edu/9780262581080/the-structural-transformation-of-the-public-sphere/"
+    }
+  ],
   "by": [
     "jurgen-habermas"
   ],
   "platform": null,
-  "type": "book",
   "published": "1962",
-  "words": null,
-  "minutes": null,
   "explains": [
     "info-defense"
   ],

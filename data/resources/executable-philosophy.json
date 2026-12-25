@@ -1,14 +1,17 @@
 {
   "title": "Executable philosophy",
-  "link": "https://arbital.greaterwrong.com/p/executable_philosophy",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://arbital.greaterwrong.com/p/executable_philosophy",
+      "words": 1987
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "Arbital",
-  "type": "article",
   "published": "2015-07-31",
-  "words": 1987,
-  "minutes": null,
   "explains": [
     "agent-foundations"
   ],

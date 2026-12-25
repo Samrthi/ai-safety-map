@@ -1,6 +1,12 @@
 {
   "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
-  "link": "https://arxiv.org/abs/2505.22954",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2505.22954",
+      "words": 14906
+    }
+  ],
   "by": [
     "jenny-zhang",
     "shengran-hu",
@@ -9,10 +15,7 @@
     "jeff-clune"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-05-29",
-  "words": 14906,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

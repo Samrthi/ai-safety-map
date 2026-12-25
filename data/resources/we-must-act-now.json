@@ -1,12 +1,15 @@
 {
   "title": "We Must Act Now",
-  "link": "https://www.wemustactnow.ai/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.wemustactnow.ai/",
+      "words": 1230
+    }
+  ],
   "by": [],
   "platform": null,
-  "type": "article",
   "published": "2026",
-  "words": 1230,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "economic-disruption"

@@ -1,14 +1,17 @@
 {
   "title": "What failure looks like",
-  "link": "https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like",
+      "words": 2529
+    }
+  ],
   "by": [
     "paul-christiano"
   ],
   "platform": "Alignment Forum",
-  "type": "post",
   "published": "2019-03-17",
-  "words": 2529,
-  "minutes": null,
   "explains": [
     "power-seeking",
     "gradual-disempowerment",

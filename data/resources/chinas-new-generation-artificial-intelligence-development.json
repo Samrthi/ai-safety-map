@@ -1,14 +1,16 @@
 {
   "title": "China's New Generation Artificial Intelligence Development Plan (full translation)",
-  "link": "https://digichina.stanford.edu/work/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://digichina.stanford.edu/work/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/"
+    }
+  ],
   "by": [
     "state-council-of-china"
   ],
   "platform": "DigiChina",
-  "type": "report",
   "published": "2017",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-governance-in-china"
   ],

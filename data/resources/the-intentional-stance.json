@@ -1,14 +1,16 @@
 {
   "title": "The Intentional Stance",
-  "link": "https://mitpress.mit.edu/9780262540537/the-intentional-stance/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://mitpress.mit.edu/9780262540537/the-intentional-stance/"
+    }
+  ],
   "by": [
     "daniel-dennett"
   ],
   "platform": null,
-  "type": "book",
   "published": "1987",
-  "words": null,
-  "minutes": null,
   "explains": [
     "machine-understanding"
   ],

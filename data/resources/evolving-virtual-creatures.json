@@ -1,14 +1,17 @@
 {
   "title": "Evolving Virtual Creatures",
-  "link": "https://www.karlsims.com/papers/siggraph94.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.karlsims.com/papers/siggraph94.pdf",
+      "words": 6711
+    }
+  ],
   "by": [
     "karl-sims"
   ],
   "platform": "SIGGRAPH",
-  "type": "paper",
   "published": "1994",
-  "words": 6711,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

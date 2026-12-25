@@ -1,14 +1,17 @@
 {
   "title": "Natural Selection Favors AIs over Humans",
-  "link": "https://arxiv.org/abs/2303.16200",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2303.16200",
+      "words": 23140
+    }
+  ],
   "by": [
     "dan-hendrycks"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-03-28",
-  "words": 23140,
-  "minutes": null,
   "explains": [
     "misalignment-risk",
     "specification-gaming",

@@ -1,14 +1,17 @@
 {
   "title": "Jailbreak Rating Framework for Frontier Cyber Threats",
-  "link": "https://www.frontiermodelforum.org/specifications/jailbreak-rating-framework-for-frontier-cyber-threats/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.frontiermodelforum.org/specifications/jailbreak-rating-framework-for-frontier-cyber-threats/",
+      "words": 2945
+    }
+  ],
   "by": [
     "frontier-model-forum"
   ],
   "platform": "Frontier Model Forum",
-  "type": "report",
   "published": "2026-11-05",
-  "words": 2945,
-  "minutes": null,
   "explains": [
     "jailbreaks"
   ],

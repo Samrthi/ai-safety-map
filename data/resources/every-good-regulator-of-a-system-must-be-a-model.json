@@ -1,15 +1,17 @@
 {
   "title": "Every good regulator of a system must be a model of that system",
-  "link": "https://doi.org/10.1080/00207727008920220",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1080/00207727008920220"
+    }
+  ],
   "by": [
     "roger-c-conant",
     "w-ross-ashby"
   ],
   "platform": "International Journal of Systems Science",
-  "type": "paper",
   "published": "1970-10",
-  "words": null,
-  "minutes": null,
   "explains": [
     "agent-foundations"
   ],

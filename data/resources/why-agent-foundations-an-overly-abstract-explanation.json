@@ -1,14 +1,17 @@
 {
   "title": "Why Agent Foundations? An Overly Abstract Explanation",
-  "link": "https://www.lesswrong.com/posts/FWvzwCDRgcjb9sigb/why-agent-foundations-an-overly-abstract-explanation",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/FWvzwCDRgcjb9sigb/why-agent-foundations-an-overly-abstract-explanation",
+      "words": 2353
+    }
+  ],
   "by": [
     "john-wentworth"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-03-25",
-  "words": 2353,
-  "minutes": null,
   "explains": [
     "agent-foundations"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "AI safety advocacy",
-  "link": "https://80000hours.org/career-reviews/ai-safety-advocacy/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://80000hours.org/career-reviews/ai-safety-advocacy/",
+      "words": 5965
+    }
+  ],
   "by": [
     "matt-beard"
   ],
   "platform": "80,000 Hours",
-  "type": "article",
   "published": "2026-05-20",
-  "words": 5965,
-  "minutes": null,
   "explains": [
     "advocacy",
     "us-state-ai-laws",

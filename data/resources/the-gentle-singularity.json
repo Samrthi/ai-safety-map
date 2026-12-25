@@ -1,14 +1,17 @@
 {
   "title": "The Gentle Singularity",
-  "link": "https://blog.samaltman.com/the-gentle-singularity",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.samaltman.com/the-gentle-singularity",
+      "words": 1745
+    }
+  ],
   "by": [
     "sam-altman"
   ],
   "platform": "Sam Altman",
-  "type": "post",
   "published": "2025-06-10",
-  "words": 1745,
-  "minutes": null,
   "explains": [
     "superintelligence",
     "ai-takeoff",

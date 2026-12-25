@@ -1,12 +1,14 @@
 {
   "title": "The New York Declaration on Animal Consciousness",
-  "link": "https://sites.google.com/nyu.edu/nydeclaration/declaration",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://sites.google.com/nyu.edu/nydeclaration/declaration"
+    }
+  ],
   "by": [],
   "platform": null,
-  "type": "article",
   "published": "2024-04-19",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-consciousness"

@@ -1,14 +1,17 @@
 {
   "title": "Multiple stage fallacy",
-  "link": "https://arbital.greaterwrong.com/p/multiple_stage_fallacy",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://arbital.greaterwrong.com/p/multiple_stage_fallacy",
+      "words": 776
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "Arbital",
-  "type": "article",
   "published": "2016-06-19",
-  "words": 776,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "forecasting"

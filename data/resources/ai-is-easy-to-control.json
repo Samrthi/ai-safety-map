@@ -1,15 +1,18 @@
 {
   "title": "AI is easy to control",
-  "link": "https://optimists.ai/2023/11/28/ai-is-easy-to-control/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://optimists.ai/2023/11/28/ai-is-easy-to-control/",
+      "words": 6630
+    }
+  ],
   "by": [
     "nora-belrose",
     "quintin-pope"
   ],
   "platform": "AI Optimism",
-  "type": "post",
   "published": "2023-11-29",
-  "words": 6630,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "alignment-difficulty"

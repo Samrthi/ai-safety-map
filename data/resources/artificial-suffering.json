@@ -1,14 +1,16 @@
 {
   "title": "Artificial Suffering: An Argument for a Global Moratorium on Synthetic Phenomenology",
-  "link": "https://doi.org/10.1142/S270507852150003X",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1142/S270507852150003X"
+    }
+  ],
   "by": [
     "thomas-metzinger"
   ],
   "platform": "Journal of Artificial Intelligence and Consciousness",
-  "type": "paper",
   "published": "2021-02-19",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-welfare"

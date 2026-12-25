@@ -1,14 +1,17 @@
 {
   "title": "The Stop AI Now (SAIN) Plan",
-  "link": "https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+      "words": 7086
+    }
+  ],
   "by": [
     "david-krueger"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-12-10",
-  "words": 7086,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "global-moratorium"

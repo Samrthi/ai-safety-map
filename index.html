@@ -59,6 +59,8 @@ const ids = Object.keys(entries).sort((a, b) => entries[a].name.localeCompare(en
 const under = id => ids.filter(child => entries[child].falls_under.includes(id))
 const curriculums = Object.keys(lists).sort((a, b) => lists[a].title.localeCompare(lists[b].title))
 
+const main = id => resources[id].links[0]
+
 // All texts of a curriculum or chapter, each only once.
 const textsOf = ({ resources, chapters }) => [...new Set([...resources, ...chapters.flatMap(textsOf)])]
 // The more curriculums have a text, the more it is core reading. So these come first, then A to Z.
@@ -66,7 +68,7 @@ const chosen = Object.groupBy(curriculums.flatMap(id => textsOf(lists[id])), id 
 const times = id => chosen[id]?.length ?? 0
 const texts = Object.keys(resources).sort((a, b) => times(b) - times(a) || resources[a].title.localeCompare(resources[b].title))
 // The pages of a curriculum itself: their address begins with that of the curriculum. All other texts in it are external.
-const own = (id, course) => resources[id].link.startsWith(lists[course].link.replace(/\/?$/, '/'))
+const own = (id, course) => main(id).url.startsWith(lists[course].link.replace(/\/?$/, '/'))
 const home = {}
 const settle = (part, course, path) => {
   for (const id of part.resources) if (own(id, course)) home[id] = { path, by: lists[course].by }
@@ -81,7 +83,7 @@ const make = (tag, inside, props) => {
   return node
 }
 const link = id => make('a', entries[id].name, { href: '#' + id })
-const source = id => make('a', resources[id].type, { href: resources[id].link, title: resources[id].title })
+const source = id => make('a', main(id).type, { href: main(id).url, title: resources[id].title })
 const list = (title, rows) => rows.length ? [make('h2', title), ...rows] : []
 const joined = (parts, between) => parts.filter(Boolean).flatMap((part, i) => i ? [between, part] : part)
 // A row can be folded if there is something inside it.
@@ -102,21 +104,21 @@ const names = by => by.map(id => people[id].name)
 const { format } = new Intl.NumberFormat('en', { maximumSignificantDigits: 2 })
 const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + ' min' : ''
 const facts = (id, course) => {
-  const { by, published, type, other_versions = [] } = resources[id]
+  const { by, published, links: [link, ...others] } = resources[id]
   return {
     place: course && own(id, course) ? '' : home[id]?.path,
     by: String(by) == String(home[id]?.by) ? '' : names(by.slice(0, 3)).join(', ') + (by.length > 3 ? ' and others' : ''),
     date: date(published),
-    type: home[id] ? '' : type,
-    length: howLong(resources[id]),
-    others: other_versions.map(other => make('span', [make('a', other.type, { href: other.link }), ' ' + howLong(other)]))
+    type: home[id] ? '' : link.type,
+    length: howLong(link),
+    others: others.map(other => make('span', [make('a', other.type, { href: other.url }), ' ' + howLong(other)]))
   }
 }
 
 // A text looks the same everywhere. A tap next to its title shows what it does for which entries.
 const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
 const text = (id, shown = facts(id), mark = '') => row(
-  [make('a', resources[id].title + mark, { href: resources[id].link }), make('p', joined(Object.values(shown).flat(), ' · '))],
+  [make('a', resources[id].title + mark, { href: main(id).url }), make('p', joined(Object.values(shown).flat(), ' · '))],
   Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')])),
   { className: 'by-hand' })
 
@@ -124,7 +126,7 @@ const text = (id, shown = facts(id), mark = '') => row(
 const columns = {
   Text: id => resources[id].title,
   Date: id => resources[id].published,
-  Length: id => resources[id].words ?? resources[id].minutes,
+  Length: id => main(id).words ?? main(id).minutes,
   'Curri\u00adculums': times
 }
 const { compare } = new Intl.Collator('en', { numeric: true })
@@ -200,7 +202,7 @@ const results = words => {
 // A text is found by its title, authors, types, platform, year and entries, a page of a curriculum also by its chapter.
 const has = words => id => {
   const it = resources[id], topics = Object.keys(does).flatMap(way => it[way]).map(id => entries[id].name)
-  const text = plain([it.title, ...names(it.by), it.type, ...(it.other_versions ?? []).map(other => other.type), it.platform, home[id]?.path, it.published?.slice(0, 4), ...topics].join(' '))
+  const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.type), it.platform, home[id]?.path, it.published?.slice(0, 4), ...topics].join(' '))
   return words.every(word => text.includes(' ' + word))
 }
 const find = {

@@ -1,6 +1,12 @@
 {
   "title": "From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training",
-  "link": "https://arxiv.org/abs/2508.09224",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2508.09224",
+      "words": 5730
+    }
+  ],
   "by": [
     "yuan-yuan",
     "tina-sriskandarajah",
@@ -11,10 +17,7 @@
     "saachi-jain"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-08-12",
-  "words": 5730,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

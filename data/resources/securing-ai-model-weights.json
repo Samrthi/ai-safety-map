@@ -1,6 +1,11 @@
 {
   "title": "Securing AI Model Weights",
-  "link": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html"
+    }
+  ],
   "by": [
     "sella-nevo",
     "dan-lahav",
@@ -10,10 +15,7 @@
     "jeff-alstott"
   ],
   "platform": "RAND",
-  "type": "report",
   "published": "2024-05-30",
-  "words": null,
-  "minutes": null,
   "explains": [
     "model-weight-security"
   ],

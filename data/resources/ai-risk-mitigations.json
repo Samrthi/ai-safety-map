@@ -1,6 +1,12 @@
 {
   "title": "AI Risk Mitigations",
-  "link": "https://airisk.mit.edu/ai-risk-mitigations",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://airisk.mit.edu/ai-risk-mitigations",
+      "words": 1404
+    }
+  ],
   "by": [
     "alexander-k-saeri",
     "kun-zhao",
@@ -58,10 +64,7 @@
     "neil-thompson"
   ],
   "platform": "MIT AI Risk Repository",
-  "type": "report",
   "published": "2026",
-  "words": 1404,
-  "minutes": null,
   "explains": [
     "ai-risk-mitigation"
   ],

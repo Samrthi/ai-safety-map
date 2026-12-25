@@ -1,15 +1,17 @@
 {
   "title": "Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face",
-  "link": "https://www.dwarkesh.com/p/ajeya-cotra",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/ajeya-cotra"
+    }
+  ],
   "by": [
     "dwarkesh-patel",
     "ajeya-cotra"
   ],
   "platform": "Dwarkesh Podcast",
-  "type": "podcast",
   "published": "2026-09-01",
-  "words": null,
-  "minutes": null,
   "explains": [
     "reward-hacking",
     "rogue-agent-incidents",

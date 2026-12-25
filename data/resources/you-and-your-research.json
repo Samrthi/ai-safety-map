@@ -1,14 +1,17 @@
 {
   "title": "You and Your Research",
-  "link": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+      "words": 14444
+    }
+  ],
   "by": [
     "richard-hamming"
   ],
   "platform": null,
-  "type": "article",
   "published": "1986",
-  "words": 14444,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "prioritization"

@@ -1,15 +1,18 @@
 {
   "title": "The Russell-Einstein Manifesto",
-  "link": "https://pugwash.org/1955/07/09/statement-manifesto/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://pugwash.org/1955/07/09/statement-manifesto/",
+      "words": 1166
+    }
+  ],
   "by": [
     "bertrand-russell",
     "albert-einstein"
   ],
   "platform": "Pugwash Conferences",
-  "type": "article",
   "published": "1955-07-09",
-  "words": 1166,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "public-awareness"

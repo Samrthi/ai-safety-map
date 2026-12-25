@@ -1,16 +1,19 @@
 {
   "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
-  "link": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+      "words": 30653
+    }
+  ],
   "by": [
     "ryan-greenblatt",
     "ajeya-cotra",
     "hjalmar-wijk"
   ],
   "platform": "METR",
-  "type": "report",
   "published": "2026-08-26",
-  "words": 30653,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

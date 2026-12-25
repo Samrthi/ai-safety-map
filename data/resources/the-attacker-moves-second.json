@@ -1,6 +1,12 @@
 {
   "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections",
-  "link": "https://arxiv.org/abs/2510.09023",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2510.09023",
+      "words": 13892
+    }
+  ],
   "by": [
     "milad-nasr",
     "nicholas-carlini",
@@ -18,10 +24,7 @@
     "florian-tramer"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-10-10",
-  "words": 13892,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

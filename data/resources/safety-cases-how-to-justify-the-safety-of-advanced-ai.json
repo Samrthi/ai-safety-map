@@ -1,6 +1,12 @@
 {
   "title": "Safety Cases: How to Justify the Safety of Advanced AI Systems",
-  "link": "https://arxiv.org/abs/2403.10462",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2403.10462",
+      "words": 13606
+    }
+  ],
   "by": [
     "joshua-clymer",
     "nick-gabrieli",
@@ -8,10 +14,7 @@
     "thomas-larsen"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-03-15",
-  "words": 13606,
-  "minutes": null,
   "explains": [
     "safety-cases",
     "scheming",

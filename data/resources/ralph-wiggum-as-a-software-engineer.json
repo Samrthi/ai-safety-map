@@ -1,14 +1,17 @@
 {
   "title": "Ralph Wiggum as a \"software engineer\"",
-  "link": "https://ghuntley.com/ralph/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://ghuntley.com/ralph/",
+      "words": 5289
+    }
+  ],
   "by": [
     "geoffrey-huntley"
   ],
   "platform": "Geoffrey Huntley",
-  "type": "post",
   "published": "2025-07-14",
-  "words": 5289,
-  "minutes": null,
   "explains": [
     "scaffolding"
   ],

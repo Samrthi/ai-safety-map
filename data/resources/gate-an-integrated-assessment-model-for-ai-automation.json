@@ -1,6 +1,12 @@
 {
   "title": "GATE: An Integrated Assessment Model for AI Automation",
-  "link": "https://arxiv.org/abs/2503.04941",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.04941",
+      "words": 19405
+    }
+  ],
   "by": [
     "ege-erdil",
     "andrei-potlogea",
@@ -13,10 +19,7 @@
     "robert-sandler"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-03-06",
-  "words": 19405,
-  "minutes": null,
   "explains": [
     "recursive-self-improvement",
     "ai-timelines"

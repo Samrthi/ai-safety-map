@@ -1,16 +1,19 @@
 {
   "title": "Generative AI at Work",
-  "link": "https://arxiv.org/abs/2304.11771",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2304.11771",
+      "words": 16476
+    }
+  ],
   "by": [
     "erik-brynjolfsson",
     "danielle-li",
     "lindsey-raymond"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-04-23",
-  "words": 16476,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

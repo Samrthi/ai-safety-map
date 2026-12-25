@@ -1,14 +1,17 @@
 {
   "title": "A bird's eye view of ARC's research",
-  "link": "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
+      "words": 2084
+    }
+  ],
   "by": [
     "jacob-hilton"
   ],
   "platform": "Alignment Research Center",
-  "type": "post",
   "published": "2024-10-23",
-  "words": 2084,
-  "minutes": null,
   "explains": [
     "eliciting-latent-knowledge",
     "alignment-research",

@@ -1,6 +1,11 @@
 {
   "title": "The Malicious Use of Artificial Intelligence: Forecasting, Prevention, and Mitigation",
-  "link": "https://arxiv.org/abs/1802.07228",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1802.07228"
+    }
+  ],
   "by": [
     "miles-brundage",
     "shahar-avin",
@@ -30,10 +35,7 @@
     "dario-amodei"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2018-02-20",
-  "words": null,
-  "minutes": null,
   "explains": [
     "misuse-risk"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "Lessons from a Chimp: AI \"Scheming\" and the Quest for Ape Language",
-  "link": "https://arxiv.org/abs/2507.03409",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2507.03409",
+      "words": 9134
+    }
+  ],
   "by": [
     "christopher-summerfield",
     "lennart-luettgau",
@@ -16,10 +22,7 @@
     "cozmin-ududec"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-07-04",
-  "words": 9134,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "propensity-evaluations"

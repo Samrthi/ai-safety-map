@@ -1,6 +1,12 @@
 {
   "title": "LLM Novice Uplift on Dual-Use, In Silico Biology Tasks",
-  "link": "https://arxiv.org/abs/2602.23329",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2602.23329",
+      "words": 11897
+    }
+  ],
   "by": [
     "chen-bo-calvin-zhang",
     "christina-q-knight",
@@ -23,10 +29,7 @@
     "julian-michael"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-02-26",
-  "words": 11897,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

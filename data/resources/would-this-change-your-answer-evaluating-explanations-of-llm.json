@@ -1,6 +1,12 @@
 {
   "title": "Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments",
-  "link": "https://alignment.anthropic.com/2026/chive/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2026/chive/",
+      "words": 1774
+    }
+  ],
   "by": [
     "adam-karvonen",
     "euan-ong",
@@ -8,10 +14,7 @@
     "samuel-marks"
   ],
   "platform": "Alignment Science Blog",
-  "type": "post",
   "published": "2026-08-21",
-  "words": 1774,
-  "minutes": null,
   "explains": [
     "explainable-ai"
   ],

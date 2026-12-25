@@ -1,14 +1,17 @@
 {
   "title": "Domestic frontier AI regulation, an IAEA for AI, an NPT for AI, and a US-led Allied Public-Private Partnership for AI: Four institutions for governing and developing frontier AI",
-  "link": "https://arxiv.org/abs/2507.06379",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2507.06379",
+      "words": 19985
+    }
+  ],
   "by": [
     "haydn-belfield"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-07-08",
-  "words": 19985,
-  "minutes": null,
   "explains": [
     "ai-treaties"
   ],

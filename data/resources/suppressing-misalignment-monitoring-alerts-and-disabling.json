@@ -1,14 +1,17 @@
 {
   "title": "Suppressing misalignment monitoring alerts and disabling misalignment monitoring",
-  "link": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
+      "words": 2140
+    }
+  ],
   "by": [
     "openai"
   ],
   "platform": "OpenAI",
-  "type": "report",
   "published": "2026-10-20",
-  "words": 2140,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

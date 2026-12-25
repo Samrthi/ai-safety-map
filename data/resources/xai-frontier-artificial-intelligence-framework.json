@@ -1,14 +1,16 @@
 {
   "title": "xAI Frontier Artificial Intelligence Framework",
-  "link": "https://web.archive.org/web/20260926012707/https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-99c40684.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://web.archive.org/web/20260926012707/https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-99c40684.pdf"
+    }
+  ],
   "by": [
     "xai"
   ],
   "platform": "xAI",
-  "type": "report",
   "published": "2026-06-30",
-  "words": null,
-  "minutes": null,
   "explains": [
     "frontier-safety-frameworks"
   ],

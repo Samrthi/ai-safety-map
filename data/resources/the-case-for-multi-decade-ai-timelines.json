@@ -1,14 +1,17 @@
 {
   "title": "The case for multi-decade AI timelines",
-  "link": "https://epochai.substack.com/p/the-case-for-multi-decade-ai-timelines",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://epochai.substack.com/p/the-case-for-multi-decade-ai-timelines",
+      "words": 3009
+    }
+  ],
   "by": [
     "ege-erdil"
   ],
   "platform": "Gradient Updates",
-  "type": "post",
   "published": "2025-04-26",
-  "words": 3009,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-timelines",

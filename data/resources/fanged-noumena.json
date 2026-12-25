@@ -1,14 +1,16 @@
 {
   "title": "Fanged Noumena",
-  "link": "https://www.urbanomic.com/book/fanged-noumena/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.urbanomic.com/book/fanged-noumena/"
+    }
+  ],
   "by": [
     "nick-land"
   ],
   "platform": "Urbanomic",
-  "type": "book",
   "published": "2011",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-politics"
   ],

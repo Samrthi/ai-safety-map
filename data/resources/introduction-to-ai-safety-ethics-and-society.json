@@ -1,14 +1,17 @@
 {
   "title": "Introduction to AI Safety, Ethics, and Society",
-  "link": "https://www.aisafetybook.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.aisafetybook.com/",
+      "words": 223209
+    }
+  ],
   "by": [
     "dan-hendrycks"
   ],
   "platform": null,
-  "type": "book",
   "published": "2024",
-  "words": 223209,
-  "minutes": null,
   "explains": [
     "ai-risk",
     "misuse-risk",

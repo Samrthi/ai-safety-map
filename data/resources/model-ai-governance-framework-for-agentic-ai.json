@@ -1,14 +1,16 @@
 {
   "title": "Model AI Governance Framework for Agentic AI",
-  "link": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+    }
+  ],
   "by": [
     "infocomm-media-development-authority-singapore"
   ],
   "platform": "IMDA Singapore",
-  "type": "report",
   "published": "2026-05-20",
-  "words": null,
-  "minutes": null,
   "explains": [
     "agent-governance"
   ],

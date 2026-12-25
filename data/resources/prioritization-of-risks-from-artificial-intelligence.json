@@ -1,6 +1,11 @@
 {
   "title": "Prioritization of Risks from Artificial Intelligence: A Delphi Study of 272 International Experts",
-  "link": "https://arxiv.org/abs/2606.04490",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2606.04490"
+    }
+  ],
   "by": [
     "alexander-k-saeri",
     "jess-graham",
@@ -192,10 +197,7 @@
     "neil-thompson"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-06-03",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

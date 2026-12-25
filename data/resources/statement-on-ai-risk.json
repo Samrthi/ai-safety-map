@@ -1,14 +1,16 @@
 {
   "title": "Statement on AI Risk",
-  "link": "https://aistatement.com/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://aistatement.com/"
+    }
+  ],
   "by": [
     "center-for-ai-safety"
   ],
   "platform": "Center for AI Safety",
-  "type": "article",
   "published": "2023-05",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "public-awareness"

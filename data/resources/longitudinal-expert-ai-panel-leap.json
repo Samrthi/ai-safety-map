@@ -1,14 +1,16 @@
 {
   "title": "Longitudinal Expert AI Panel (LEAP)",
-  "link": "https://leap.forecastingresearch.org/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://leap.forecastingresearch.org/"
+    }
+  ],
   "by": [
     "forecasting-research-institute"
   ],
   "platform": "Forecasting Research Institute",
-  "type": "report",
   "published": null,
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

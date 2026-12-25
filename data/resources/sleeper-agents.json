@@ -1,6 +1,12 @@
 {
   "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
-  "link": "https://arxiv.org/abs/2401.05566",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2401.05566",
+      "words": 16753
+    }
+  ],
   "by": [
     "evan-hubinger",
     "carson-denison",
@@ -43,10 +49,7 @@
     "ethan-perez"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-01-10",
-  "words": 16753,
-  "minutes": null,
   "explains": [
     "model-organisms",
     "deception",

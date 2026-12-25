@@ -1,14 +1,17 @@
 {
   "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-  "link": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "words": 11867
+    }
+  ],
   "by": [
     "metr"
   ],
   "platform": "METR",
-  "type": "report",
   "published": "2026-11-05",
-  "words": 11867,
-  "minutes": null,
   "explains": [
     "ai-auditing",
     "recursive-self-improvement"

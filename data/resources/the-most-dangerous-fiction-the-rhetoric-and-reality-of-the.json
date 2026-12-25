@@ -1,14 +1,16 @@
 {
   "title": "The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race",
-  "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644"
+    }
+  ],
   "by": [
     "sean-o-heigeartaigh"
   ],
   "platform": "SSRN",
-  "type": "paper",
   "published": "2025",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": []

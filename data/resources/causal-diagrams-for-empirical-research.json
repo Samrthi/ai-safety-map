@@ -1,14 +1,16 @@
 {
   "title": "Causal diagrams for empirical research",
-  "link": "https://doi.org/10.1093/biomet/82.4.669",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1093/biomet/82.4.669"
+    }
+  ],
   "by": [
     "judea-pearl"
   ],
   "platform": "Biometrika",
-  "type": "paper",
   "published": "1995",
-  "words": null,
-  "minutes": null,
   "explains": [
     "statistics"
   ],

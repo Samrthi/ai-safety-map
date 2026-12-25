@@ -1,12 +1,15 @@
 {
   "title": "A Right to Warn about Advanced Artificial Intelligence",
-  "link": "https://righttowarn.ai/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://righttowarn.ai/",
+      "words": 610
+    }
+  ],
   "by": [],
   "platform": null,
-  "type": "article",
   "published": "2024-06-04",
-  "words": 610,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "whistleblowing"

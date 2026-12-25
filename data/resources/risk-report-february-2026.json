@@ -1,14 +1,17 @@
 {
   "title": "Risk Report: February 2026",
-  "link": "https://www-cdn.anthropic.com/08eca2757081e850ed2ad490e5253e940240ca4f.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www-cdn.anthropic.com/08eca2757081e850ed2ad490e5253e940240ca4f.pdf",
+      "words": 34891
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "report",
   "published": "2026-02",
-  "words": 34891,
-  "minutes": null,
   "explains": [
     "ai-r-d-automation",
     "biological-risk",

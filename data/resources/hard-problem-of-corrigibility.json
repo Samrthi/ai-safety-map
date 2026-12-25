@@ -1,14 +1,17 @@
 {
   "title": "Hard problem of corrigibility",
-  "link": "https://arbital.greaterwrong.com/p/hard_corrigibility",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://arbital.greaterwrong.com/p/hard_corrigibility",
+      "words": 817
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "Arbital",
-  "type": "article",
   "published": "2016-05-18",
-  "words": 817,
-  "minutes": null,
   "explains": [
     "corrigibility"
   ],

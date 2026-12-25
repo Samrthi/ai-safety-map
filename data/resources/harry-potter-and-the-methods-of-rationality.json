@@ -1,14 +1,16 @@
 {
   "title": "Harry Potter and the Methods of Rationality",
-  "link": "https://hpmor.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://hpmor.com/"
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": null,
-  "type": "book",
   "published": "2010",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-safety-community"

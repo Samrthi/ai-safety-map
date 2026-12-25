@@ -1,6 +1,12 @@
 {
   "title": "Visibility into AI Agents",
-  "link": "https://arxiv.org/abs/2401.13138",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2401.13138",
+      "words": 16559
+    }
+  ],
   "by": [
     "alan-chan",
     "carson-ezell",
@@ -16,10 +22,7 @@
     "markus-anderljung"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-01-23",
-  "words": 16559,
-  "minutes": null,
   "explains": [
     "agent-governance"
   ],

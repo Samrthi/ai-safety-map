@@ -1,6 +1,12 @@
 {
   "title": "Holistic Evaluation of Language Models",
-  "link": "https://arxiv.org/abs/2211.09110",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2211.09110",
+      "words": 42672
+    }
+  ],
   "by": [
     "percy-liang",
     "rishi-bommasani",
@@ -54,10 +60,7 @@
     "yuta-koreeda"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2022-11-16",
-  "words": 42672,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

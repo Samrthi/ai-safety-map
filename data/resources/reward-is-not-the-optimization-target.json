@@ -1,14 +1,17 @@
 {
   "title": "Reward is not the optimization target",
-  "link": "https://www.lesswrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target",
+      "words": 3211
+    }
+  ],
   "by": [
     "alexander-matt-turner"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-07-25",
-  "words": 3211,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "reward-hacking"

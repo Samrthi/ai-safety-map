@@ -1,14 +1,17 @@
 {
   "title": "The Pro-Human AI Declaration",
-  "link": "https://futureoflife.org/pro-human-ai-declaration",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://futureoflife.org/pro-human-ai-declaration",
+      "words": 956
+    }
+  ],
   "by": [
     "future-of-life-institute"
   ],
   "platform": "Future of Life Institute",
-  "type": "article",
   "published": "2026",
-  "words": 956,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-moral-status"

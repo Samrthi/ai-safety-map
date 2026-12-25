@@ -1,6 +1,12 @@
 {
   "title": "Open Problems in Technical AI Governance",
-  "link": "https://arxiv.org/abs/2407.14981",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2407.14981",
+      "words": 23604
+    }
+  ],
   "by": [
     "anka-reuel",
     "ben-bucknall",
@@ -37,10 +43,7 @@
     "robert-f-trager"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-07-20",
-  "words": 23604,
-  "minutes": null,
   "explains": [
     "technical-ai-governance"
   ],

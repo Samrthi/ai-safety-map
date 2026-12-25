@@ -1,14 +1,17 @@
 {
   "title": "The Artilect War",
-  "link": "https://agi-conf.org/2008/artilectwar.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://agi-conf.org/2008/artilectwar.pdf",
+      "words": 3765
+    }
+  ],
   "by": [
     "hugo-de-garis"
   ],
   "platform": "AGI-08 conference",
-  "type": "paper",
   "published": "2008",
-  "words": 3765,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-futures"

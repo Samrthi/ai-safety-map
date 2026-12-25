@@ -1,16 +1,19 @@
 {
   "title": "Learning to Generate Reviews and Discovering Sentiment",
-  "link": "https://arxiv.org/abs/1704.01444",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1704.01444",
+      "words": 3872
+    }
+  ],
   "by": [
     "alec-radford",
     "rafal-jozefowicz",
     "ilya-sutskever"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2017-04-05",
-  "words": 3872,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

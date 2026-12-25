@@ -1,14 +1,16 @@
 {
   "title": "Computer Power and Human Reason",
-  "link": "https://archive.org/details/computerpowerhum0000weiz_v0i3",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://archive.org/details/computerpowerhum0000weiz_v0i3"
+    }
+  ],
   "by": [
     "joseph-weizenbaum"
   ],
   "platform": null,
-  "type": "book",
   "published": "1976",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ethics"

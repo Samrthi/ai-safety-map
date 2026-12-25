@@ -1,14 +1,16 @@
 {
   "title": "From Bacteria to Bach and Back",
-  "link": "https://wwnorton.com/books/9780393355505",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://wwnorton.com/books/9780393355505"
+    }
+  ],
   "by": [
     "daniel-dennett"
   ],
   "platform": "W. W. Norton",
-  "type": "book",
   "published": "2017",
-  "words": null,
-  "minutes": null,
   "explains": [
     "machine-understanding"
   ],

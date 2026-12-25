@@ -1,14 +1,17 @@
 {
   "title": "The Design Space of Minds-In-General",
-  "link": "https://www.lesswrong.com/posts/tnWRXkcDi5Tw9rzXw/the-design-space-of-minds-in-general",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/tnWRXkcDi5Tw9rzXw/the-design-space-of-minds-in-general",
+      "words": 764
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2008-06-25",
-  "words": 764,
-  "minutes": null,
   "explains": [
     "intelligence"
   ],

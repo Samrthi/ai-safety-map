@@ -1,14 +1,17 @@
 {
   "title": "Global AI Governance Initiative",
-  "link": "https://sydney.china-consulate.gov.cn/eng/ggl/202310/t20231025_11167948.htm",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://sydney.china-consulate.gov.cn/eng/ggl/202310/t20231025_11167948.htm",
+      "words": 931
+    }
+  ],
   "by": [
     "ministry-of-foreign-affairs-of-china"
   ],
   "platform": "Ministry of Foreign Affairs of China",
-  "type": "report",
   "published": "2023-10",
-  "words": 931,
-  "minutes": null,
   "explains": [
     "ai-governance-in-china"
   ],

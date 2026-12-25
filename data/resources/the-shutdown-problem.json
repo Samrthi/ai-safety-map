@@ -1,14 +1,17 @@
 {
   "title": "The Shutdown Problem: Incomplete Preferences as a Solution",
-  "link": "https://www.alignmentforum.org/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution",
+      "words": 12400
+    }
+  ],
   "by": [
     "elliott-thornley"
   ],
   "platform": "Alignment Forum",
-  "type": "post",
   "published": "2024-02-23",
-  "words": 12400,
-  "minutes": null,
   "explains": [
     "corrigibility"
   ],

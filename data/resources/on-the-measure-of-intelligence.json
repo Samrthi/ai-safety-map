@@ -1,14 +1,17 @@
 {
   "title": "On the Measure of Intelligence",
-  "link": "https://arxiv.org/abs/1911.01547",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1911.01547",
+      "words": 24267
+    }
+  ],
   "by": [
     "francois-chollet"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2019-11-05",
-  "words": 24267,
-  "minutes": null,
   "explains": [
     "intelligence",
     "machine-understanding"

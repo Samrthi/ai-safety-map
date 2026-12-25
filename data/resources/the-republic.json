@@ -1,14 +1,16 @@
 {
   "title": "The Republic",
-  "link": "https://www.gutenberg.org/ebooks/1497",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.gutenberg.org/ebooks/1497"
+    }
+  ],
   "by": [
     "plato"
   ],
   "platform": "Project Gutenberg",
-  "type": "book",
   "published": null,
-  "words": null,
-  "minutes": null,
   "explains": [
     "endgame-strategies",
     "evaluation-gaming"

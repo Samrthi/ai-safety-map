@@ -1,6 +1,12 @@
 {
   "title": "Multi-Agent Risks from Advanced AI",
-  "link": "https://arxiv.org/abs/2502.14143",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2502.14143",
+      "words": 31826
+    }
+  ],
   "by": [
     "lewis-hammond",
     "alan-chan",
@@ -48,10 +54,7 @@
     "iyad-rahwan"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-02-19",
-  "words": 31826,
-  "minutes": null,
   "explains": [
     "multi-agent-risks"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "Iterated Development and Study of Schemers (IDSS)",
-  "link": "https://blog.redwoodresearch.org/p/iterated-scheming-testbed-development",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.redwoodresearch.org/p/iterated-scheming-testbed-development",
+      "words": 2445
+    }
+  ],
   "by": [
     "ryan-greenblatt"
   ],
   "platform": "Redwood Research",
-  "type": "post",
   "published": "2025-10-10",
-  "words": 2445,
-  "minutes": null,
   "explains": [
     "ai-control"
   ],

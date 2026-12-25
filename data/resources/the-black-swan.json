@@ -1,14 +1,16 @@
 {
   "title": "The Black Swan",
-  "link": "https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/"
+    }
+  ],
   "by": [
     "nassim-nicholas-taleb"
   ],
   "platform": null,
-  "type": "book",
   "published": "2007",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "uncertainty"

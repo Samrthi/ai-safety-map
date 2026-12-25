@@ -1,6 +1,12 @@
 {
   "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
-  "link": "https://arxiv.org/abs/2511.18397",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2511.18397",
+      "words": 13548
+    }
+  ],
   "by": [
     "monte-macdiarmid",
     "benjamin-wright",
@@ -26,10 +32,7 @@
     "evan-hubinger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-11-23",
-  "words": 13548,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

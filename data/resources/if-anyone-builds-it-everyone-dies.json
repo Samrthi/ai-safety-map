@@ -1,15 +1,17 @@
 {
   "title": "If Anyone Builds It, Everyone Dies",
-  "link": "https://ifanyonebuildsit.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://ifanyonebuildsit.com/"
+    }
+  ],
   "by": [
     "eliezer-yudkowsky",
     "nate-soares"
   ],
   "platform": null,
-  "type": "book",
   "published": "2025",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "goals",

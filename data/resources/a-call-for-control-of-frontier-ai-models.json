@@ -1,14 +1,17 @@
 {
   "title": "A Call for Control of Frontier AI Models",
-  "link": "https://www.presidentti.fi/en/a-call-for-control-of-frontier-ai-models/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.presidentti.fi/en/a-call-for-control-of-frontier-ai-models/",
+      "words": 757
+    }
+  ],
   "by": [
     "virpi-pekkarinen"
   ],
   "platform": "President of Finland",
-  "type": "article",
   "published": "2026-09-21",
-  "words": 757,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "international-cooperation"

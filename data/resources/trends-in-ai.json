@@ -1,14 +1,17 @@
 {
   "title": "Trends in AI",
-  "link": "https://epoch.ai/trends",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/trends",
+      "words": 576
+    }
+  ],
   "by": [
     "epoch-ai"
   ],
   "platform": "Epoch AI",
-  "type": "article",
   "published": null,
-  "words": 576,
-  "minutes": null,
   "explains": [
     "ai-progress"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "The Open Agency Model",
-  "link": "https://www.alignmentforum.org/posts/5hApNw5f7uG8RXxGS/the-open-agency-model",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/5hApNw5f7uG8RXxGS/the-open-agency-model",
+      "words": 1361
+    }
+  ],
   "by": [
     "k-eric-drexler"
   ],
   "platform": "Alignment Forum",
-  "type": "post",
   "published": "2023-02-22",
-  "words": 1361,
-  "minutes": null,
   "explains": [
     "ai-agents",
     "scaffolding",

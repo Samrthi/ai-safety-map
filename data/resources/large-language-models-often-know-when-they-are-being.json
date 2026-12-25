@@ -1,6 +1,12 @@
 {
   "title": "Large Language Models Often Know When They Are Being Evaluated",
-  "link": "https://arxiv.org/abs/2505.23836",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2505.23836",
+      "words": 3802
+    }
+  ],
   "by": [
     "joe-needham",
     "giles-edkins",
@@ -9,10 +15,7 @@
     "marius-hobbhahn"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-05-28",
-  "words": 3802,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

@@ -1,14 +1,16 @@
 {
   "title": "The Fragile World Hypothesis: Complexity, Fragility, and Systemic Existential Risk",
-  "link": "https://doi.org/10.1016/j.futures.2020.102570",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1016/j.futures.2020.102570"
+    }
+  ],
   "by": [
     "david-manheim"
   ],
   "platform": "Futures",
-  "type": "paper",
   "published": "2020-09",
-  "words": null,
-  "minutes": null,
   "explains": [
     "existential-risk"
   ],

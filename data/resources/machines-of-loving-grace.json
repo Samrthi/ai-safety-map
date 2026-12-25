@@ -1,14 +1,17 @@
 {
   "title": "Machines of Loving Grace",
-  "link": "https://darioamodei.com/essay/machines-of-loving-grace",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://darioamodei.com/essay/machines-of-loving-grace",
+      "words": 16028
+    }
+  ],
   "by": [
     "dario-amodei"
   ],
   "platform": "Dario Amodei",
-  "type": "article",
   "published": "2024-10",
-  "words": 16028,
-  "minutes": null,
   "explains": [
     "positive-futures",
     "agi",

@@ -1,6 +1,12 @@
 {
   "title": "Auditing language models for hidden objectives",
-  "link": "https://arxiv.org/abs/2503.10965",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.10965",
+      "words": 25909
+    }
+  ],
   "by": [
     "samuel-marks",
     "johannes-treutlein",
@@ -39,10 +45,7 @@
     "evan-hubinger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-03-14",
-  "words": 25909,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

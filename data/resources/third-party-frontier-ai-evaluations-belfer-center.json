@@ -1,6 +1,12 @@
 {
   "title": "Third-party frontier AI evaluations (Belfer Center)",
-  "link": "https://www.belfercenter.org/sites/default/files/2026-11/Belfer_Third-party%20frontier%20AI%20evaluations_3.1.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.belfercenter.org/sites/default/files/2026-11/Belfer_Third-party%20frontier%20AI%20evaluations_3.1.pdf",
+      "words": 16106
+    }
+  ],
   "by": [
     "kunal-singh",
     "max-kamachee",
@@ -8,10 +14,7 @@
     "stephen-casper"
   ],
   "platform": "Belfer Center",
-  "type": "report",
   "published": "2026-11",
-  "words": 16106,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

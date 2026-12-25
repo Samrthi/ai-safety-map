@@ -1,6 +1,12 @@
 {
   "title": "Acheson-Lilienthal Report",
-  "link": "https://fissilematerials.org/library/ach46.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://fissilematerials.org/library/ach46.pdf",
+      "words": 25752
+    }
+  ],
   "by": [
     "chester-i-barnard",
     "j-r-oppenheimer",
@@ -9,10 +15,7 @@
     "david-e-lilienthal"
   ],
   "platform": null,
-  "type": "report",
   "published": "1946",
-  "words": 25752,
-  "minutes": null,
   "explains": [
     "ai-treaties"
   ],

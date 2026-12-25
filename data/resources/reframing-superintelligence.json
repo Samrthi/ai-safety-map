@@ -1,14 +1,16 @@
 {
   "title": "Reframing Superintelligence: Comprehensive AI Services as General Intelligence",
-  "link": "https://owainevans.github.io/pdfs/Reframing_Superintelligence_FHI-TR-2019.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://owainevans.github.io/pdfs/Reframing_Superintelligence_FHI-TR-2019.pdf"
+    }
+  ],
   "by": [
     "k-eric-drexler"
   ],
   "platform": "Future of Humanity Institute",
-  "type": "report",
   "published": "2019",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "safe-by-design-ai"

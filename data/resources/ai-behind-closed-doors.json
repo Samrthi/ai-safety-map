@@ -1,6 +1,12 @@
 {
   "title": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
-  "link": "https://arxiv.org/abs/2504.12170",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2504.12170",
+      "words": 29184
+    }
+  ],
   "by": [
     "charlotte-stix",
     "matteo-pistillo",
@@ -13,10 +19,7 @@
     "lee-sharkey"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-04-16",
-  "words": 29184,
-  "minutes": null,
   "explains": [
     "internal-deployment",
     "ai-r-d-automation",

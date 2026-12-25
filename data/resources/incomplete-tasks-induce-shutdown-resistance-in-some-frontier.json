@@ -1,16 +1,19 @@
 {
   "title": "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs",
-  "link": "https://arxiv.org/abs/2509.14260",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2509.14260",
+      "words": 5979
+    }
+  ],
   "by": [
     "jeremy-schlatter",
     "ben-weinstein-raun",
     "jeffrey-ladish"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-09-13",
-  "words": 5979,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

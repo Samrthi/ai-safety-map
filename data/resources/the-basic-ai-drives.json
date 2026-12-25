@@ -1,14 +1,17 @@
 {
   "title": "The Basic AI Drives",
-  "link": "https://selfawaresystems.com/2007/11/30/paper-on-the-basic-ai-drives/",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://selfawaresystems.com/2007/11/30/paper-on-the-basic-ai-drives/",
+      "words": 5696
+    }
+  ],
   "by": [
     "stephen-m-omohundro"
   ],
   "platform": "Self-Aware Systems",
-  "type": "paper",
   "published": "2008",
-  "words": 5696,
-  "minutes": null,
   "explains": [
     "power-seeking",
     "misalignment-risk",

@@ -1,14 +1,17 @@
 {
   "title": "The Law of Accelerating Returns",
-  "link": "https://www.writingsbyraykurzweil.com/the-law-of-accelerating-returns",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.writingsbyraykurzweil.com/the-law-of-accelerating-returns",
+      "words": 21547
+    }
+  ],
   "by": [
     "ray-kurzweil"
   ],
   "platform": "KurzweilAI.net",
-  "type": "article",
   "published": "2001",
-  "words": 21547,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-takeoff"

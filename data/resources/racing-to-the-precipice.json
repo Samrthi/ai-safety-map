@@ -1,16 +1,18 @@
 {
   "title": "Racing to the precipice: a model of artificial intelligence development",
-  "link": "https://doi.org/10.1007/s00146-015-0590-y",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1007/s00146-015-0590-y"
+    }
+  ],
   "by": [
     "stuart-armstrong",
     "nick-bostrom",
     "carl-shulman"
   ],
   "platform": "AI & Society",
-  "type": "paper",
   "published": "2015-08-01",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-race-dynamics"
   ],

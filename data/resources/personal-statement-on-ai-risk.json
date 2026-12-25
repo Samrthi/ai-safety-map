@@ -1,14 +1,17 @@
 {
   "title": "Personal Statement on AI Risk",
-  "link": "https://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vQNl3SEX5IyA6d9qHjjFZN-qzGRZNFI6b63g-yu1Fy-ZYkVfCWm7i9WXRXw63m6yDB_auDuPLyQ7jBm/pub",
+      "words": 1837
+    }
+  ],
   "by": [
     "daniel-selsam"
   ],
   "platform": null,
-  "type": "article",
   "published": "2026-09-14",
-  "words": 1837,
-  "minutes": null,
   "explains": [
     "situational-awareness"
   ],

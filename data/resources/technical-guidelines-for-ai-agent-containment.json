@@ -1,14 +1,17 @@
 {
   "title": "Technical Guidelines for AI Agent Containment",
-  "link": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+      "words": 10940
+    }
+  ],
   "by": [
     "government-of-canada"
   ],
   "platform": "Government of Canada",
-  "type": "report",
   "published": "2026-11-30",
-  "words": 10940,
-  "minutes": null,
   "explains": [
     "agent-containment"
   ],

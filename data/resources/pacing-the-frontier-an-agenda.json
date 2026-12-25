@@ -1,6 +1,12 @@
 {
   "title": "Pacing the Frontier: An Agenda",
-  "link": "https://pacing.tech/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://pacing.tech/",
+      "words": 19000
+    }
+  ],
   "by": [
     "raymond-douglas",
     "charles-dillon",
@@ -17,10 +23,7 @@
     "shahar-avin"
   ],
   "platform": null,
-  "type": "article",
   "published": "2026",
-  "words": 19000,
-  "minutes": null,
   "explains": [
     "pacing",
     "compute-governance",

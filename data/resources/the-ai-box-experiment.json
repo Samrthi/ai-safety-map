@@ -1,14 +1,17 @@
 {
   "title": "The AI-Box Experiment",
-  "link": "https://www.yudkowsky.net/singularity/aibox",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.yudkowsky.net/singularity/aibox",
+      "words": 2444
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": null,
-  "type": "article",
   "published": "2002",
-  "words": 2444,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-control"

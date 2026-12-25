@@ -7,13 +7,10 @@
   "additionalProperties": false,
   "required": [
     "title",
-    "link",
+    "links",
     "by",
     "platform",
-    "type",
     "published",
-    "words",
-    "minutes",
     "explains",
     "comments_on",
     "evidence_for"
@@ -23,9 +20,45 @@
       "type": "string",
       "minLength": 1
     },
-    "link": {
-      "type": "string",
-      "format": "uri"
+    "links": {
+      "description": "Where to find it, the main version first.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "url"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "article",
+              "post",
+              "paper",
+              "report",
+              "video",
+              "podcast",
+              "book"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "words": {
+            "description": "Its length in words, for something you read.",
+            "type": "integer",
+            "minimum": 1
+          },
+          "minutes": {
+            "description": "Its running time, for something you watch or listen to.",
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
     },
     "by": {
       "description": "IDs of the people and organisations who made it.",
@@ -44,17 +77,6 @@
       ],
       "minLength": 1
     },
-    "type": {
-      "enum": [
-        "article",
-        "post",
-        "paper",
-        "report",
-        "video",
-        "podcast",
-        "book"
-      ]
-    },
     "published": {
       "description": "When it was published: YYYY, YYYY-MM or YYYY-MM-DD. null if unknown.",
       "type": [
@@ -62,22 +84,6 @@
         "null"
       ],
       "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
-    },
-    "words": {
-      "description": "Its length in words, for something you read. null otherwise.",
-      "type": [
-        "integer",
-        "null"
-      ],
-      "minimum": 1
-    },
-    "minutes": {
-      "description": "Its running time, for something you watch or listen to. null otherwise.",
-      "type": [
-        "number",
-        "null"
-      ],
-      "exclusiveMinimum": 0
     },
     "explains": {
       "description": "IDs of the entries it explains. The ones it is most about come first.",

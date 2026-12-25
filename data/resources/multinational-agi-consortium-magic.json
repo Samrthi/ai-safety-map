@@ -1,16 +1,19 @@
 {
   "title": "Multinational AGI Consortium (MAGIC): A Proposal for International Coordination on AI",
-  "link": "https://arxiv.org/abs/2310.09217",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2310.09217",
+      "words": 4047
+    }
+  ],
   "by": [
     "jason-hausenloy",
     "andrea-miotti",
     "claire-dennis"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-10-13",
-  "words": 4047,
-  "minutes": null,
   "explains": [
     "international-institutions-for-ai"
   ],

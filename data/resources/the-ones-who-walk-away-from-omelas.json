@@ -1,14 +1,16 @@
 {
   "title": "The Ones Who Walk Away from Omelas",
-  "link": "https://www.ursulakleguin.com/the-ones-who-walk-away-from-omelas",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.ursulakleguin.com/the-ones-who-walk-away-from-omelas"
+    }
+  ],
   "by": [
     "ursula-k-le-guin"
   ],
   "platform": null,
-  "type": "book",
   "published": "1973",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "moral-theories"

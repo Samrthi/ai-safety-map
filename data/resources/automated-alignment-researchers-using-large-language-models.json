@@ -1,14 +1,17 @@
 {
   "title": "Automated Alignment Researchers: Using large language models to scale scalable oversight",
-  "link": "https://www.anthropic.com/news/automated-alignment-researchers",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/news/automated-alignment-researchers",
+      "words": 2077
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "article",
   "published": "2026-04-14",
-  "words": 2077,
-  "minutes": null,
   "explains": [
     "weak-to-strong-generalization",
     "scalable-oversight"

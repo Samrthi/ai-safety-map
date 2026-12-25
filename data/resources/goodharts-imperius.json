@@ -1,14 +1,17 @@
 {
   "title": "Goodhart's Imperius",
-  "link": "https://www.lesswrong.com/posts/hBKnkx8xvmhGZPdmg/goodhart-s-imperius-1",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/hBKnkx8xvmhGZPdmg/goodhart-s-imperius-1",
+      "words": 2279
+    }
+  ],
   "by": [
     "duncan-sabien"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2021-10-29",
-  "words": 2279,
-  "minutes": null,
   "explains": [
     "cognitive-biases"
   ],

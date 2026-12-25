@@ -1,14 +1,17 @@
 {
   "title": "AI Governance: Opportunity and Theory of Impact",
-  "link": "https://www.allandafoe.com/opportunity",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.allandafoe.com/opportunity",
+      "words": 4034
+    }
+  ],
   "by": [
     "allan-dafoe"
   ],
   "platform": null,
-  "type": "post",
   "published": "2020-09",
-  "words": 4034,
-  "minutes": null,
   "explains": [
     "ai-race-dynamics"
   ],

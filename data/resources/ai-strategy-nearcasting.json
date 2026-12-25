@@ -1,14 +1,17 @@
 {
   "title": "AI strategy nearcasting",
-  "link": "https://www.lesswrong.com/posts/Qo2EkG3dEMv8GnX8d/ai-strategy-nearcasting",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/Qo2EkG3dEMv8GnX8d/ai-strategy-nearcasting",
+      "words": 2846
+    }
+  ],
   "by": [
     "holden-karnofsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-08-25",
-  "words": 2846,
-  "minutes": null,
   "explains": [
     "ai-futures"
   ],

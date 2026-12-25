@@ -1,14 +1,17 @@
 {
   "title": "Mother Nature is not 'the ultimate bioterrorist'",
-  "link": "https://www.statnews.com/2021/01/08/mother-nature-is-not-the-ultimate-bioterrorist/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.statnews.com/2021/01/08/mother-nature-is-not-the-ultimate-bioterrorist/",
+      "words": 1205
+    }
+  ],
   "by": [
     "chris-bakerlee"
   ],
   "platform": "STAT",
-  "type": "article",
   "published": "2021-01-08",
-  "words": 1205,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "biological-risk",

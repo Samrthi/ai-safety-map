@@ -1,15 +1,18 @@
 {
   "title": "Ngo and Yudkowsky on alignment difficulty",
-  "link": "https://www.lesswrong.com/posts/7im8at9PmhbT4JHsW/ngo-and-yudkowsky-on-alignment-difficulty",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/7im8at9PmhbT4JHsW/ngo-and-yudkowsky-on-alignment-difficulty",
+      "words": 29134
+    }
+  ],
   "by": [
     "richard-ngo",
     "eliezer-yudkowsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2021-11-15",
-  "words": 29134,
-  "minutes": null,
   "explains": [
     "alignment-difficulty",
     "endgame-strategies"

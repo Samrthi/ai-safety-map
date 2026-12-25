@@ -1,15 +1,18 @@
 {
   "title": "The Great Refactor",
-  "link": "https://ifp.org/the-great-refactor/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://ifp.org/the-great-refactor/",
+      "words": 3764
+    }
+  ],
   "by": [
     "herbie-bradley",
     "girish-sastry"
   ],
   "platform": "Institute for Progress",
-  "type": "report",
   "published": "2025-08-11",
-  "words": 3764,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "cyber-defense"

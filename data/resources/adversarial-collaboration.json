@@ -1,14 +1,16 @@
 {
   "title": "Adversarial Collaboration: An EDGE Lecture by Daniel Kahneman",
-  "link": "https://www.edge.org/adversarial-collaboration-daniel-kahneman",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.edge.org/adversarial-collaboration-daniel-kahneman"
+    }
+  ],
   "by": [
     "daniel-kahneman"
   ],
   "platform": "Edge",
-  "type": "video",
   "published": "2022-02",
-  "words": null,
-  "minutes": null,
   "explains": [
     "epistemics"
   ],

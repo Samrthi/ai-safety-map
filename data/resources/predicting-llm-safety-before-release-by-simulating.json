@@ -1,6 +1,12 @@
 {
   "title": "Predicting LLM Safety Before Release by Simulating Deployment",
-  "link": "https://arxiv.org/abs/2607.07184",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2607.07184",
+      "words": 5820
+    }
+  ],
   "by": [
     "marcus-williams",
     "hannah-sheahan",
@@ -15,10 +21,7 @@
     "micah-carroll"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-07-08",
-  "words": 5820,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

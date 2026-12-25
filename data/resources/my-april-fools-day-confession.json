@@ -1,14 +1,17 @@
 {
   "title": "My April Fools' Day Confession",
-  "link": "https://yudkowsky.tumblr.com/post/81447230971/my-april-fools-day-confession",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://yudkowsky.tumblr.com/post/81447230971/my-april-fools-day-confession",
+      "words": 6649
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "Tumblr",
-  "type": "post",
   "published": "2014-04-01",
-  "words": 6649,
-  "minutes": null,
   "explains": [
     "positive-futures"
   ],

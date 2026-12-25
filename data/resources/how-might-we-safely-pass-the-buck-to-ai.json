@@ -1,14 +1,17 @@
 {
   "title": "How might we safely pass the buck to AI?",
-  "link": "https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai",
+      "words": 9178
+    }
+  ],
   "by": [
     "joshua-clymer"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-02-19",
-  "words": 9178,
-  "minutes": null,
   "explains": [
     "automated-alignment-research"
   ],

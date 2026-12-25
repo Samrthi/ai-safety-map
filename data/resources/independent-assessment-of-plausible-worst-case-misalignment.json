@@ -1,6 +1,12 @@
 {
   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-  "link": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "words": 116873
+    }
+  ],
   "by": [
     "ryan-greenblatt",
     "ajeya-cotra",
@@ -9,10 +15,7 @@
     "hjalmar-wijk"
   ],
   "platform": "METR",
-  "type": "report",
   "published": "2026-12-22",
-  "words": 116873,
-  "minutes": null,
   "explains": [
     "propensity-evaluations"
   ],

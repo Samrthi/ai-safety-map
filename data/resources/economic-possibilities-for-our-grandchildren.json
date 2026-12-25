@@ -1,14 +1,16 @@
 {
   "title": "Economic Possibilities for our Grandchildren",
-  "link": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
+  "links": [
+    {
+      "type": "article",
+      "url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf"
+    }
+  ],
   "by": [
     "john-maynard-keynes"
   ],
   "platform": null,
-  "type": "article",
   "published": "1930",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "technological-unemployment"

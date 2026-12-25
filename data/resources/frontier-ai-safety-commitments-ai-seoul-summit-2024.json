@@ -1,15 +1,18 @@
 {
   "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024",
-  "link": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+      "words": 1060
+    }
+  ],
   "by": [
     "uk-government",
     "government-of-south-korea"
   ],
   "platform": "GOV.UK",
-  "type": "report",
   "published": "2024-05-21",
-  "words": 1060,
-  "minutes": null,
   "explains": [
     "frontier-safety-frameworks"
   ],

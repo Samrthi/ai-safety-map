@@ -1,15 +1,18 @@
 {
   "title": "AI Governance to Avoid Extinction: The Strategic Landscape and Actionable Research Questions",
-  "link": "https://intelligence.org/2025/05/01/ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://intelligence.org/2025/05/01/ai-governance-to-avoid-extinction-the-strategic-landscape-and-actionable-research-questions/",
+      "words": 2493
+    }
+  ],
   "by": [
     "peter-barnett",
     "aaron-scher"
   ],
   "platform": "MIRI",
-  "type": "article",
   "published": "2025-05-01",
-  "words": 2493,
-  "minutes": null,
   "explains": [
     "global-moratorium",
     "endgame-strategies",

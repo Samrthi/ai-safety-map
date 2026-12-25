@@ -1,6 +1,12 @@
 {
   "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
-  "link": "https://swarmtraces.org/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://swarmtraces.org/",
+      "words": 6828
+    }
+  ],
   "by": [
     "alex-forman",
     "mishka-kharlov",
@@ -12,10 +18,7 @@
     "alicja-piecha"
   ],
   "platform": null,
-  "type": "report",
   "published": "2026-09-25",
-  "words": 6828,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

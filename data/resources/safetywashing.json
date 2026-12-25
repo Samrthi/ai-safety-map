@@ -1,6 +1,12 @@
 {
   "title": "Safetywashing: Do AI Safety Benchmarks Actually Measure Safety Progress?",
-  "link": "https://arxiv.org/abs/2407.21792",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2407.21792",
+      "words": 14410
+    }
+  ],
   "by": [
     "richard-ren",
     "steven-basart",
@@ -16,10 +22,7 @@
     "dan-hendrycks"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-07-31",
-  "words": 14410,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

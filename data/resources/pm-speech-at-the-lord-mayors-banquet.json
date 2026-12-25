@@ -1,14 +1,17 @@
 {
   "title": "PM speech at the Lord Mayor's Banquet",
-  "link": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
+      "words": 3184
+    }
+  ],
   "by": [
     "andy-burnham"
   ],
   "platform": "GOV.UK",
-  "type": "article",
   "published": "2026-11-16",
-  "words": 3184,
-  "minutes": null,
   "explains": [
     "international-cooperation"
   ],

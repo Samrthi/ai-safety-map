@@ -1,14 +1,17 @@
 {
   "title": "The Bletchley Declaration",
-  "link": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+      "words": 1362
+    }
+  ],
   "by": [
     "uk-government"
   ],
   "platform": "GOV.UK",
-  "type": "report",
   "published": "2023-11-01",
-  "words": 1362,
-  "minutes": null,
   "explains": [
     "international-cooperation"
   ],

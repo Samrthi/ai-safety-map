@@ -1,14 +1,17 @@
 {
   "title": "The Future of Humanity",
-  "link": "https://nickbostrom.com/papers/the-future-of-humanity/",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/papers/the-future-of-humanity/",
+      "words": 13162
+    }
+  ],
   "by": [
     "nick-bostrom"
   ],
   "platform": null,
-  "type": "paper",
   "published": "2009",
-  "words": 13162,
-  "minutes": null,
   "explains": [
     "existential-risk"
   ],

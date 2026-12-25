@@ -1,14 +1,17 @@
 {
   "title": "Slaughterbots",
-  "link": "https://www.youtube.com/watch?v=9CO6M2HsoIA",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=9CO6M2HsoIA",
+      "minutes": 8
+    }
+  ],
   "by": [
     "future-of-life-institute"
   ],
   "platform": "YouTube",
-  "type": "video",
   "published": "2017-11-12",
-  "words": null,
-  "minutes": 8,
   "explains": [],
   "comments_on": [
     "autonomous-weapons"

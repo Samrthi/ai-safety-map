@@ -1,14 +1,16 @@
 {
   "title": "What We Talk to When We Talk to Language Models",
-  "link": "https://philpapers.org/archive/CHAWWT-8.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://philpapers.org/archive/CHAWWT-8.pdf"
+    }
+  ],
   "by": [
     "david-chalmers"
   ],
   "platform": "PhilPapers",
-  "type": "paper",
   "published": null,
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-consciousness"

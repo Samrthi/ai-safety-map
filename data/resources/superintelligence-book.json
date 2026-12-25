@@ -1,14 +1,16 @@
 {
   "title": "Superintelligence: Paths, Dangers, Strategies",
-  "link": "https://global.oup.com/academic/product/superintelligence-9780199678112",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://global.oup.com/academic/product/superintelligence-9780199678112"
+    }
+  ],
   "by": [
     "nick-bostrom"
   ],
   "platform": null,
-  "type": "book",
   "published": "2014",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "superintelligence",

@@ -1,14 +1,17 @@
 {
   "title": "Alignment remains a hard, unsolved problem",
-  "link": "https://www.lesswrong.com/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem",
+      "words": 4025
+    }
+  ],
   "by": [
     "evan-hubinger"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-11-27",
-  "words": 4025,
-  "minutes": null,
   "explains": [
     "alignment-difficulty",
     "alignment-research",

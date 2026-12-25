@@ -1,14 +1,16 @@
 {
   "title": "Ethics guidelines for trustworthy AI",
-  "link": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+    }
+  ],
   "by": [
     "european-commission"
   ],
   "platform": "European Commission",
-  "type": "report",
   "published": "2019-04-08",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ethics"
   ],

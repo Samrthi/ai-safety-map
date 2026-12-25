@@ -1,14 +1,16 @@
 {
   "title": "OECD AI Principles",
-  "link": "https://oecd.ai/en/ai-principles",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://oecd.ai/en/ai-principles"
+    }
+  ],
   "by": [
     "oecd"
   ],
   "platform": "OECD",
-  "type": "report",
   "published": "2019",
-  "words": null,
-  "minutes": null,
   "explains": [
     "international-cooperation"
   ],

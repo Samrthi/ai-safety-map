@@ -1,15 +1,18 @@
 {
   "title": "Universal Intelligence: A Definition of Machine Intelligence",
-  "link": "https://arxiv.org/abs/0712.3329",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/0712.3329",
+      "words": 22135
+    }
+  ],
   "by": [
     "shane-legg",
     "marcus-hutter"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2007-12-20",
-  "words": 22135,
-  "minutes": null,
   "explains": [
     "intelligence"
   ],

@@ -1,14 +1,16 @@
 {
   "title": "Artificial You",
-  "link": "https://press.princeton.edu/books/hardcover/9780691180144/artificial-you",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://press.princeton.edu/books/hardcover/9780691180144/artificial-you"
+    }
+  ],
   "by": [
     "susan-schneider"
   ],
   "platform": null,
-  "type": "book",
   "published": "2019",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-consciousness"

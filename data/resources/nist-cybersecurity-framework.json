@@ -1,14 +1,16 @@
 {
   "title": "NIST Cybersecurity Framework",
-  "link": "https://www.nist.gov/cyberframework",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.nist.gov/cyberframework"
+    }
+  ],
   "by": [
     "nist"
   ],
   "platform": "NIST",
-  "type": "report",
   "published": "2013-11-12",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-security"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
-  "link": "https://arxiv.org/abs/2303.10130",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2303.10130",
+      "words": 12125
+    }
+  ],
   "by": [
     "tyna-eloundou",
     "sam-manning",
@@ -8,10 +14,7 @@
     "daniel-rock"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-03-17",
-  "words": 12125,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

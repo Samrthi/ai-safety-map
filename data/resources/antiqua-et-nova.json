@@ -1,14 +1,17 @@
 {
   "title": "Antiqua et nova",
-  "link": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+      "words": 19026
+    }
+  ],
   "by": [
     "holy-see"
   ],
   "platform": "The Holy See",
-  "type": "report",
   "published": "2025-01-28",
-  "words": 19026,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "international-cooperation"

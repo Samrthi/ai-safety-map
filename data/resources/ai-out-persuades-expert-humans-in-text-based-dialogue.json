@@ -1,6 +1,12 @@
 {
   "title": "AI out-persuades expert humans in text-based dialogue",
-  "link": "https://arxiv.org/abs/2606.16475",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2606.16475",
+      "words": 61392
+    }
+  ],
   "by": [
     "kobi-hackenburg",
     "caroline-wagner",
@@ -12,10 +18,7 @@
     "christopher-summerfield"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-06-15",
-  "words": 61392,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

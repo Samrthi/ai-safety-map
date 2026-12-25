@@ -1,6 +1,12 @@
 {
   "title": "Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems",
-  "link": "https://arxiv.org/abs/2405.06624",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2405.06624",
+      "words": 14068
+    }
+  ],
   "by": [
     "david-davidad-dalrymple",
     "joar-skalse",
@@ -21,10 +27,7 @@
     "joshua-tenenbaum"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-05-10",
-  "words": 14068,
-  "minutes": null,
   "explains": [
     "safe-by-design-ai"
   ],

@@ -1,14 +1,16 @@
 {
   "title": "On the Overwhelming Importance of Shaping the Far Future",
-  "link": "https://rucore.libraries.rutgers.edu/rutgers-lib/40469/",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://rucore.libraries.rutgers.edu/rutgers-lib/40469/"
+    }
+  ],
   "by": [
     "nick-beckstead"
   ],
   "platform": "Rutgers University",
-  "type": "paper",
   "published": "2013",
-  "words": null,
-  "minutes": null,
   "explains": [
     "prioritization"
   ],

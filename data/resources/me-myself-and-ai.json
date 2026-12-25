@@ -1,6 +1,12 @@
 {
   "title": "Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs",
-  "link": "https://arxiv.org/abs/2407.04694",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2407.04694",
+      "words": 30318
+    }
+  ],
   "by": [
     "rudolf-laine",
     "bilal-chughtai",
@@ -13,10 +19,7 @@
     "owain-evans"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-07-05",
-  "words": 30318,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

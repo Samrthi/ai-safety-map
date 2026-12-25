@@ -1,14 +1,16 @@
 {
   "title": "The Cambridge Declaration on Consciousness",
-  "link": "https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf"
+    }
+  ],
   "by": [
     "philip-low"
   ],
   "platform": "Francis Crick Memorial Conference",
-  "type": "article",
   "published": "2012",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-moral-status"

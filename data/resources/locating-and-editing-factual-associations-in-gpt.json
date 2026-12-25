@@ -1,6 +1,12 @@
 {
   "title": "Locating and Editing Factual Associations in GPT",
-  "link": "https://arxiv.org/abs/2202.05262",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2202.05262",
+      "words": 4984
+    }
+  ],
   "by": [
     "kevin-meng",
     "david-bau",
@@ -8,10 +14,7 @@
     "yonatan-belinkov"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2022-02-10",
-  "words": 4984,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

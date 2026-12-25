@@ -1,14 +1,17 @@
 {
   "title": "Bootleggers and Baptists: The Education of a Regulatory Economist",
-  "link": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/1983/5/v7n3-3.pdf",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/1983/5/v7n3-3.pdf",
+      "words": 3412
+    }
+  ],
   "by": [
     "bruce-yandle"
   ],
   "platform": "Regulation",
-  "type": "article",
   "published": "1983",
-  "words": 3412,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "policymaking"

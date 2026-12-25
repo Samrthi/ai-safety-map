@@ -1,6 +1,12 @@
 {
   "title": "Defeating Prompt Injections by Design",
-  "link": "https://arxiv.org/abs/2503.18813",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.18813",
+      "words": 18528
+    }
+  ],
   "by": [
     "edoardo-debenedetti",
     "ilia-shumailov",
@@ -14,10 +20,7 @@
     "florian-tramer"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-03-24",
-  "words": 18528,
-  "minutes": null,
   "explains": [
     "prompt-injection"
   ],

@@ -1,15 +1,18 @@
 {
   "title": "Einstein-Szilard letter",
-  "link": "https://www.atomicarchive.com/resources/documents/beginnings/einstein.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.atomicarchive.com/resources/documents/beginnings/einstein.html",
+      "words": 579
+    }
+  ],
   "by": [
     "albert-einstein",
     "leo-szilard"
   ],
   "platform": "Atomic Archive",
-  "type": "article",
   "published": "1939",
-  "words": 579,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-race-dynamics"

@@ -1,15 +1,18 @@
 {
   "title": "Radical Optionality: Governing Transformative AI Under Uncertainty",
-  "link": "https://radical-optionality.ai/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://radical-optionality.ai/",
+      "words": 12126
+    }
+  ],
   "by": [
     "christoph-winter",
     "charlie-bullock"
   ],
   "platform": null,
-  "type": "report",
   "published": "2026-04-23",
-  "words": 12126,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

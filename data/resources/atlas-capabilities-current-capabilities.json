@@ -1,6 +1,12 @@
 {
   "title": "Current Capabilities",
-  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
+      "words": 3011
+    }
+  ],
   "by": [
     "markov-grey",
     "charbel-raphael-segerie",
@@ -8,10 +14,7 @@
     "jeanne-salle"
   ],
   "platform": "AI Safety Atlas",
-  "type": "article",
   "published": "2025",
-  "words": 3011,
-  "minutes": null,
   "explains": [
     "narrow-ai",
     "large-language-models",

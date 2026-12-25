@@ -1,14 +1,17 @@
 {
   "title": "Pause Giant AI Experiments: An Open Letter",
-  "link": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "words": 1294
+    }
+  ],
   "by": [
     "future-of-life-institute"
   ],
   "platform": "Future of Life Institute",
-  "type": "article",
   "published": "2023-03-22",
-  "words": 1294,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "global-moratorium",

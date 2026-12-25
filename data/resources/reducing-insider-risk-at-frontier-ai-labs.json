@@ -1,6 +1,11 @@
 {
   "title": "Reducing Insider Risk at Frontier AI Labs",
-  "link": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html"
+    }
+  ],
   "by": [
     "ian-mitch",
     "matthew-j-malone",
@@ -8,10 +13,7 @@
     "henry-alexander-bradley"
   ],
   "platform": "RAND",
-  "type": "report",
   "published": "2026-12-10",
-  "words": null,
-  "minutes": null,
   "explains": [
     "insider-threat"
   ],

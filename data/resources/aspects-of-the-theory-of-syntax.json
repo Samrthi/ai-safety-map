@@ -1,14 +1,16 @@
 {
   "title": "Aspects of the Theory of Syntax",
-  "link": "https://mitpress.mit.edu/9780262527408/aspects-of-the-theory-of-syntax/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://mitpress.mit.edu/9780262527408/aspects-of-the-theory-of-syntax/"
+    }
+  ],
   "by": [
     "noam-chomsky"
   ],
   "platform": "MIT Press",
-  "type": "book",
   "published": "1965",
-  "words": null,
-  "minutes": null,
   "explains": [
     "machine-understanding"
   ],

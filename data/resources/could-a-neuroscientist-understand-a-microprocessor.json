@@ -1,15 +1,18 @@
 {
   "title": "Could a Neuroscientist Understand a Microprocessor?",
-  "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268",
+      "words": 9147
+    }
+  ],
   "by": [
     "eric-jonas",
     "konrad-kording"
   ],
   "platform": "PLOS Computational Biology",
-  "type": "paper",
   "published": "2017",
-  "words": 9147,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "interpretability"

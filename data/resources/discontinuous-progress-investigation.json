@@ -1,6 +1,12 @@
 {
   "title": "Discontinuous progress investigation",
-  "link": "https://aiimpacts.org/discontinuous-progress-investigation/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://aiimpacts.org/discontinuous-progress-investigation/",
+      "words": 4568
+    }
+  ],
   "by": [
     "katja-grace",
     "rick-korzekwa",
@@ -8,10 +14,7 @@
     "daniel-kokotajlo"
   ],
   "platform": "AI Impacts",
-  "type": "report",
   "published": "2015-02-02",
-  "words": 4568,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

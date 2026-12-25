@@ -1,6 +1,11 @@
 {
   "title": "Understanding deep learning requires rethinking generalization",
-  "link": "https://arxiv.org/abs/1611.03530",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1611.03530"
+    }
+  ],
   "by": [
     "chiyuan-zhang",
     "samy-bengio",
@@ -9,10 +14,7 @@
     "oriol-vinyals"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2016-11-10",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

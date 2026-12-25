@@ -1,14 +1,17 @@
 {
   "title": "The Most Forbidden Technique",
-  "link": "https://thezvi.substack.com/p/the-most-forbidden-technique",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://thezvi.substack.com/p/the-most-forbidden-technique",
+      "words": 4996
+    }
+  ],
   "by": [
     "zvi-mowshowitz"
   ],
   "platform": "Don't Worry About the Vase",
-  "type": "post",
   "published": "2025-03-12",
-  "words": 4996,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "interpretability"

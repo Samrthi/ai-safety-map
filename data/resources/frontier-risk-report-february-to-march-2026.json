@@ -1,14 +1,17 @@
 {
   "title": "Frontier Risk Report (February to March 2026)",
-  "link": "https://metr.org/blog/2026-05-19-frontier-risk-report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report",
+      "words": 89222
+    }
+  ],
   "by": [
     "metr"
   ],
   "platform": "METR",
-  "type": "report",
   "published": "2026-05-19",
-  "words": 89222,
-  "minutes": null,
   "explains": [
     "loss-of-control",
     "ai-agents",

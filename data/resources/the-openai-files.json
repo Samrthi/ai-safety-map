@@ -1,15 +1,17 @@
 {
   "title": "The OpenAI Files",
-  "link": "https://www.openaifiles.org/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.openaifiles.org/"
+    }
+  ],
   "by": [
     "the-midas-project",
     "the-tech-oversight-project"
   ],
   "platform": null,
-  "type": "report",
   "published": "2025-06-18",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "corporate-governance"

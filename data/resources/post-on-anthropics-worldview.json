@@ -1,14 +1,16 @@
 {
   "title": "Post on Anthropic's worldview",
-  "link": "https://x.com/hlntnr/status/2068051164357431431",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://x.com/hlntnr/status/2068051164357431431"
+    }
+  ],
   "by": [
     "helen-toner"
   ],
   "platform": "X",
-  "type": "post",
   "published": "2026-06-19",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "risk-communication"

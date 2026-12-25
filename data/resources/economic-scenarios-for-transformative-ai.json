@@ -1,6 +1,12 @@
 {
   "title": "Economic Scenarios for Transformative AI",
-  "link": "https://www-cdn.anthropic.com/files/4zrzovbb/website/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
+      "words": 6652
+    }
+  ],
   "by": [
     "anton-korinek",
     "charles-i-jones",
@@ -9,10 +15,7 @@
     "peter-mccrory"
   ],
   "platform": "The Anthropic Institute",
-  "type": "report",
   "published": "2026-09",
-  "words": 6652,
-  "minutes": null,
   "explains": [
     "ai-driven-economic-growth"
   ],

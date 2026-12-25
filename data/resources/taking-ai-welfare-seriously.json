@@ -1,6 +1,12 @@
 {
   "title": "Taking AI Welfare Seriously",
-  "link": "https://arxiv.org/abs/2411.00986",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2411.00986",
+      "words": 24732
+    }
+  ],
   "by": [
     "robert-long",
     "jeff-sebo",
@@ -14,10 +20,7 @@
     "david-chalmers"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-11-04",
-  "words": 24732,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-welfare"

@@ -1,6 +1,11 @@
 {
   "title": "The Ethics of Advanced AI Assistants",
-  "link": "https://arxiv.org/abs/2404.16244",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2404.16244"
+    }
+  ],
   "by": [
     "iason-gabriel",
     "arianna-manzini",
@@ -61,10 +66,7 @@
     "james-manyika"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-04-24",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ethics"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
-  "link": "https://arxiv.org/abs/2307.15217",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2307.15217",
+      "words": 11048
+    }
+  ],
   "by": [
     "stephen-casper",
     "xander-davies",
@@ -36,10 +42,7 @@
     "dylan-hadfield-menell"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-07-27",
-  "words": 11048,
-  "minutes": null,
   "explains": [
     "reinforcement-learning-from-human-feedback"
   ],

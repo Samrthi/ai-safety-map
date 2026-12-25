@@ -1,14 +1,17 @@
 {
   "title": "Elephants Don't Play Chess",
-  "link": "https://people.csail.mit.edu/brooks/papers/elephants.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://people.csail.mit.edu/brooks/papers/elephants.pdf",
+      "words": 7776
+    }
+  ],
   "by": [
     "rodney-a-brooks"
   ],
   "platform": "Robotics and Autonomous Systems",
-  "type": "paper",
   "published": "1990",
-  "words": 7776,
-  "minutes": null,
   "explains": [
     "history-of-ai"
   ],

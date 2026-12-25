@@ -1,14 +1,17 @@
 {
   "title": "Future Shock Levels",
-  "link": "http://sl4.org/shocklevels.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "http://sl4.org/shocklevels.html",
+      "words": 636
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": "SL4",
-  "type": "article",
   "published": "1999",
-  "words": 636,
-  "minutes": null,
   "explains": [
     "ai-safety-community"
   ],

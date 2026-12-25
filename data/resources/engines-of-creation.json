@@ -1,14 +1,16 @@
 {
   "title": "Engines of Creation",
-  "link": "https://web.archive.org/web/20150107180903/http://e-drexler.com/d/06/00/EOC/EOC_Table_of_Contents.html",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://web.archive.org/web/20150107180903/http://e-drexler.com/d/06/00/EOC/EOC_Table_of_Contents.html"
+    }
+  ],
   "by": [
     "k-eric-drexler"
   ],
   "platform": null,
-  "type": "book",
   "published": "1986",
-  "words": null,
-  "minutes": null,
   "explains": [
     "existential-risk"
   ],

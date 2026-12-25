@@ -1,6 +1,12 @@
 {
   "title": "The Loss of Control Playbook: Degrees, Dynamics, and Preparedness",
-  "link": "https://lossofcontrol.ai/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://lossofcontrol.ai/",
+      "words": 23178
+    }
+  ],
   "by": [
     "charlotte-stix",
     "annika-hallensleben",
@@ -8,10 +14,7 @@
     "matteo-pistillo"
   ],
   "platform": "Apollo Research",
-  "type": "report",
   "published": "2025-11-19",
-  "words": 23178,
-  "minutes": null,
   "explains": [
     "loss-of-control",
     "agent-governance",

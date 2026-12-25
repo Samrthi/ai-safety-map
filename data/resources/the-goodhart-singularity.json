@@ -1,14 +1,17 @@
 {
   "title": "The Goodhart Singularity",
-  "link": "https://meagreprotestanthistory.substack.com/p/the-goodhart-singularity",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://meagreprotestanthistory.substack.com/p/the-goodhart-singularity",
+      "words": 4268
+    }
+  ],
   "by": [
     "tom-reed"
   ],
   "platform": null,
-  "type": "post",
   "published": "2026-05-07",
-  "words": 4268,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-r-d-automation",

@@ -1,15 +1,18 @@
 {
   "title": "The behavioral selection model for predicting AI motivations",
-  "link": "https://www.lesswrong.com/posts/FeaJcWkC6fuRAMsfp/the-behavioral-selection-model-for-predicting-ai-motivations-1",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/FeaJcWkC6fuRAMsfp/the-behavioral-selection-model-for-predicting-ai-motivations-1",
+      "words": 4745
+    }
+  ],
   "by": [
     "alex-mallen",
     "buck-shlegeris"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-12-04",
-  "words": 4745,
-  "minutes": null,
   "explains": [
     "goal-misgeneralization"
   ],

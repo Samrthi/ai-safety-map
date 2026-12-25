@@ -1,14 +1,17 @@
 {
   "title": "On Pessimization",
-  "link": "https://www.mindthefuture.info/p/on-pessimization",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.mindthefuture.info/p/on-pessimization",
+      "words": 3097
+    }
+  ],
   "by": [
     "richard-ngo"
   ],
   "platform": "Mind the Future",
-  "type": "post",
   "published": "2025-08-16",
-  "words": 3097,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "theory-of-change"

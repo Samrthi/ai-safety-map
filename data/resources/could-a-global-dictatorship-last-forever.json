@@ -1,14 +1,17 @@
 {
   "title": "Could a Global Dictatorship Last Forever?",
-  "link": "https://www.youtube.com/watch?v=2Wv3p9WCs6M",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=2Wv3p9WCs6M",
+      "minutes": 20
+    }
+  ],
   "by": [
     "rational-animations"
   ],
   "platform": "YouTube",
-  "type": "video",
   "published": "2026-08-22",
-  "words": null,
-  "minutes": 20,
   "explains": [
     "concentration-of-power",
     "mass-surveillance",

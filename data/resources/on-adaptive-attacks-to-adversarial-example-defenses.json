@@ -1,6 +1,12 @@
 {
   "title": "On Adaptive Attacks to Adversarial Example Defenses",
-  "link": "https://arxiv.org/abs/2002.08347",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2002.08347",
+      "words": 18499
+    }
+  ],
   "by": [
     "florian-tramer",
     "nicholas-carlini",
@@ -8,10 +14,7 @@
     "aleksander-madry"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2020-02-19",
-  "words": 18499,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

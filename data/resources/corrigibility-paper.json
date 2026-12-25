@@ -1,6 +1,12 @@
 {
   "title": "Corrigibility",
-  "link": "https://intelligence.org/files/Corrigibility.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://intelligence.org/files/Corrigibility.pdf",
+      "words": 7469
+    }
+  ],
   "by": [
     "nate-soares",
     "benya-fallenstein",
@@ -8,10 +14,7 @@
     "stuart-armstrong"
   ],
   "platform": "MIRI",
-  "type": "paper",
   "published": "2015",
-  "words": 7469,
-  "minutes": null,
   "explains": [
     "corrigibility"
   ],

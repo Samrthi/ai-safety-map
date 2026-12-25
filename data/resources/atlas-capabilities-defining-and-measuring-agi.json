@@ -1,6 +1,12 @@
 {
   "title": "Defining and Measuring AGI",
-  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/defining-and-measuring-agi",
+      "words": 3883
+    }
+  ],
   "by": [
     "markov-grey",
     "charbel-raphael-segerie",
@@ -8,10 +14,7 @@
     "jeanne-salle"
   ],
   "platform": "AI Safety Atlas",
-  "type": "article",
   "published": "2025",
-  "words": 3883,
-  "minutes": null,
   "explains": [
     "agi",
     "narrow-ai",

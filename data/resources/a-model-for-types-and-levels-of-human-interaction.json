@@ -1,16 +1,18 @@
 {
   "title": "A model for types and levels of human interaction with automation",
-  "link": "https://doi.org/10.1109/3468.844354",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1109/3468.844354"
+    }
+  ],
   "by": [
     "r-parasuraman",
     "t-b-sheridan",
     "c-d-wickens"
   ],
   "platform": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
-  "type": "paper",
   "published": "2000-05",
-  "words": null,
-  "minutes": null,
   "explains": [
     "human-oversight"
   ],

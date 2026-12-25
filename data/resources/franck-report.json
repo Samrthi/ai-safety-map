@@ -1,6 +1,12 @@
 {
   "title": "Franck Report",
-  "link": "https://www.atomicarchive.com/resources/documents/manhattan-project/franck-report.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.atomicarchive.com/resources/documents/manhattan-project/franck-report.html",
+      "words": 4811
+    }
+  ],
   "by": [
     "james-franck",
     "donald-j-hughes",
@@ -11,10 +17,7 @@
     "leo-szilard"
   ],
   "platform": null,
-  "type": "report",
   "published": "1945",
-  "words": 4811,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-treaties"

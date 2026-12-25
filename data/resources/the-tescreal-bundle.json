@@ -1,15 +1,17 @@
 {
   "title": "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence",
-  "link": "https://firstmonday.org/ojs/index.php/fm/article/view/13636",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://firstmonday.org/ojs/index.php/fm/article/view/13636"
+    }
+  ],
   "by": [
     "timnit-gebru",
     "emile-p-torres"
   ],
   "platform": "First Monday",
-  "type": "paper",
   "published": "2024-04-14",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

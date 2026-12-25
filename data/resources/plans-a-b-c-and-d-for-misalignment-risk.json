@@ -1,14 +1,17 @@
 {
   "title": "Plans A, B, C, and D for misalignment risk",
-  "link": "https://www.lesswrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk",
+      "words": 1899
+    }
+  ],
   "by": [
     "ryan-greenblatt"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-10-08",
-  "words": 1899,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

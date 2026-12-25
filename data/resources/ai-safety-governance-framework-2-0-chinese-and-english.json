@@ -1,14 +1,17 @@
 {
   "title": "AI Safety Governance Framework 2.0 (Chinese and English)",
-  "link": "https://sesec.eu/wp-content/uploads/2025/10/CN-Bilingual-AI-safety-governance-framework-2.0.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://sesec.eu/wp-content/uploads/2025/10/CN-Bilingual-AI-safety-governance-framework-2.0.pdf",
+      "words": 10805
+    }
+  ],
   "by": [
     "tc260"
   ],
   "platform": null,
-  "type": "report",
   "published": "2025-09",
-  "words": 10805,
-  "minutes": null,
   "explains": [
     "ai-governance-in-china"
   ],

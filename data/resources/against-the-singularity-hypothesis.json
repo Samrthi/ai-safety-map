@@ -1,14 +1,16 @@
 {
   "title": "Against the singularity hypothesis",
-  "link": "https://doi.org/10.1007/s11098-024-02143-5",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1007/s11098-024-02143-5"
+    }
+  ],
   "by": [
     "david-thorstad"
   ],
   "platform": "Philosophical Studies",
-  "type": "paper",
   "published": "2024-05-10",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

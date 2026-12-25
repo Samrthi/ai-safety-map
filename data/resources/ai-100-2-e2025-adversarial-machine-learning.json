@@ -1,6 +1,11 @@
 {
   "title": "AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
-  "link": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+    }
+  ],
   "by": [
     "apostol-vassilev",
     "alina-oprea",
@@ -10,10 +15,7 @@
     "maia-hamin"
   ],
   "platform": "NIST",
-  "type": "report",
   "published": "2025-03-24",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-security"
   ],

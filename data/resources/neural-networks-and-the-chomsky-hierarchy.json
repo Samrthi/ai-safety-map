@@ -1,6 +1,12 @@
 {
   "title": "Neural Networks and the Chomsky Hierarchy",
-  "link": "https://arxiv.org/abs/2207.02098",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2207.02098",
+      "words": 15147
+    }
+  ],
   "by": [
     "gregoire-deletang",
     "anian-ruoss",
@@ -15,10 +21,7 @@
     "pedro-a-ortega"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2022-07-05",
-  "words": 15147,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

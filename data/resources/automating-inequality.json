@@ -1,14 +1,16 @@
 {
   "title": "Automating Inequality",
-  "link": "https://virginia-eubanks.com/automating-inequality/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://virginia-eubanks.com/automating-inequality/"
+    }
+  ],
   "by": [
     "virginia-eubanks"
   ],
   "platform": null,
-  "type": "book",
   "published": "2018",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "algorithmic-bias"

@@ -1,14 +1,17 @@
 {
   "title": "Our framework for reporting model misalignment",
-  "link": "https://openai.com/index/model-misalignment-reporting-framework/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://openai.com/index/model-misalignment-reporting-framework/",
+      "words": 1843
+    }
+  ],
   "by": [
     "openai"
   ],
   "platform": "OpenAI",
-  "type": "post",
   "published": "2026-12-23",
-  "words": 1843,
-  "minutes": null,
   "explains": [
     "industry-self-regulation"
   ],

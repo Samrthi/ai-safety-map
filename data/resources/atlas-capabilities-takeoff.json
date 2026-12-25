@@ -1,6 +1,12 @@
 {
   "title": "Takeoff",
-  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/takeoff",
+      "words": 2540
+    }
+  ],
   "by": [
     "markov-grey",
     "charbel-raphael-segerie",
@@ -8,10 +14,7 @@
     "jeanne-salle"
   ],
   "platform": "AI Safety Atlas",
-  "type": "article",
   "published": "2025",
-  "words": 2540,
-  "minutes": null,
   "explains": [
     "ai-takeoff",
     "ai-r-d-automation",

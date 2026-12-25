@@ -1,14 +1,17 @@
 {
   "title": "Munk Debate on Artificial Intelligence",
-  "link": "https://www.youtube.com/watch?v=144uOfr4SYA",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=144uOfr4SYA",
+      "minutes": 107
+    }
+  ],
   "by": [
     "munk-debates"
   ],
   "platform": "YouTube",
-  "type": "video",
   "published": "2023-06-24",
-  "words": null,
-  "minutes": 107,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

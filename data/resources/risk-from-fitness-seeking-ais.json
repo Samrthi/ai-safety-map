@@ -1,14 +1,17 @@
 {
   "title": "Risk from fitness-seeking AIs: mechanisms and mitigations",
-  "link": "https://lesswrong.com/posts/9YCJZBtqr3FYL8rDp/risk-from-fitness-seeking-ais-mechanisms-and-mitigations",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://lesswrong.com/posts/9YCJZBtqr3FYL8rDp/risk-from-fitness-seeking-ais-mechanisms-and-mitigations",
+      "words": 9472
+    }
+  ],
   "by": [
     "alex-mallen"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-05-01",
-  "words": 9472,
-  "minutes": null,
   "explains": [
     "reward-hacking"
   ],

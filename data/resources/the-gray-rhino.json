@@ -1,14 +1,16 @@
 {
   "title": "The Gray Rhino",
-  "link": "https://www.wucker.com/writing/the-gray-rhino/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.wucker.com/writing/the-gray-rhino/"
+    }
+  ],
   "by": [
     "michele-wucker"
   ],
   "platform": null,
-  "type": "book",
   "published": "2016",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "risk-analysis"

@@ -1,14 +1,17 @@
 {
   "title": "How AI Takeover Might Happen in Two Years",
-  "link": "https://joshclymer.substack.com/p/how-ai-takeover-might-happen-in-two",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://joshclymer.substack.com/p/how-ai-takeover-might-happen-in-two",
+      "words": 8522
+    }
+  ],
   "by": [
     "joshua-clymer"
   ],
   "platform": null,
-  "type": "post",
   "published": "2025-02-08",
-  "words": 8522,
-  "minutes": null,
   "explains": [
     "loss-of-control",
     "existential-risk",

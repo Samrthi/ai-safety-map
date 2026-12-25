@@ -1,15 +1,18 @@
 {
   "title": "The case for ensuring that powerful AIs are controlled",
-  "link": "https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled",
+      "words": 8415
+    }
+  ],
   "by": [
     "buck-shlegeris",
     "ryan-greenblatt"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2024-01-24",
-  "words": 8415,
-  "minutes": null,
   "explains": [
     "ai-control",
     "scheming",

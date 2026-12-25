@@ -1,6 +1,11 @@
 {
   "title": "On the Dangers of Stochastic Parrots",
-  "link": "https://doi.org/10.1145/3442188.3445922",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1145/3442188.3445922"
+    }
+  ],
   "by": [
     "emily-m-bender",
     "timnit-gebru",
@@ -8,10 +13,7 @@
     "shmargaret-shmitchell"
   ],
   "platform": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
-  "type": "paper",
   "published": "2021-03",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ethics"

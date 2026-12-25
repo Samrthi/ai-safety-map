@@ -1,14 +1,17 @@
 {
   "title": "The Myth of a Superhuman AI",
-  "link": "https://www.wired.com/2017/04/the-myth-of-a-superhuman-ai/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.wired.com/2017/04/the-myth-of-a-superhuman-ai/",
+      "words": 5327
+    }
+  ],
   "by": [
     "kevin-kelly"
   ],
   "platform": "WIRED",
-  "type": "article",
   "published": "2017-04-25",
-  "words": 5327,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism"

@@ -1,6 +1,12 @@
 {
   "title": "Toy Models of Superposition",
-  "link": "https://transformer-circuits.pub/2022/toy_model/index.html",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://transformer-circuits.pub/2022/toy_model/index.html",
+      "words": 18035
+    }
+  ],
   "by": [
     "nelson-elhage",
     "tristan-hume",
@@ -20,10 +26,7 @@
     "chris-olah"
   ],
   "platform": "Transformer Circuits",
-  "type": "paper",
   "published": "2022-09-14",
-  "words": 18035,
-  "minutes": null,
   "explains": [
     "mechanistic-interpretability"
   ],

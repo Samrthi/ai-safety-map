@@ -1,6 +1,12 @@
 {
   "title": "Appendix: Discussion on LLMs",
-  "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-discussion-on-llms",
+      "words": 4252
+    }
+  ],
   "by": [
     "markov-grey",
     "charbel-raphael-segerie",
@@ -8,10 +14,7 @@
     "jeanne-salle"
   ],
   "platform": "AI Safety Atlas",
-  "type": "article",
   "published": "2025",
-  "words": 4252,
-  "minutes": null,
   "explains": [
     "large-language-models",
     "machine-understanding",

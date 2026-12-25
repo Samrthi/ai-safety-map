@@ -1,15 +1,17 @@
 {
   "title": "Existential Risk and Growth",
-  "link": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf"
+    }
+  ],
   "by": [
     "leopold-aschenbrenner",
     "phil-trammell"
   ],
   "platform": "Philip Trammell",
-  "type": "paper",
   "published": "2026-01-05",
-  "words": null,
-  "minutes": null,
   "explains": [
     "explosive-growth"
   ],

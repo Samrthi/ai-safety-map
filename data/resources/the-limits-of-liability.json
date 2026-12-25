@@ -1,14 +1,16 @@
 {
   "title": "The Limits of Liability",
-  "link": "https://law-ai.org/the-limits-of-liability/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://law-ai.org/the-limits-of-liability/"
+    }
+  ],
   "by": [
     "gabriel-weil"
   ],
   "platform": "LawAI",
-  "type": "article",
   "published": "2024-08",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": []

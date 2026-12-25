@@ -1,14 +1,17 @@
 {
   "title": "Broad Timelines",
-  "link": "https://www.tobyord.com/writing/broad-timelines",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.tobyord.com/writing/broad-timelines",
+      "words": 4845
+    }
+  ],
   "by": [
     "toby-ord"
   ],
   "platform": "Toby Ord",
-  "type": "post",
   "published": "2026-03-09",
-  "words": 4845,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-timelines",

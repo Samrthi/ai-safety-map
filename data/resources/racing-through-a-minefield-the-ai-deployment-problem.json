@@ -1,14 +1,17 @@
 {
   "title": "Racing through a minefield: the AI deployment problem",
-  "link": "https://www.cold-takes.com/racing-through-a-minefield-the-ai-deployment-problem/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.cold-takes.com/racing-through-a-minefield-the-ai-deployment-problem/",
+      "words": 4008
+    }
+  ],
   "by": [
     "holden-karnofsky"
   ],
   "platform": "Cold Takes",
-  "type": "post",
   "published": "2022-12-22",
-  "words": 4008,
-  "minutes": null,
   "explains": [
     "ai-race-dynamics",
     "ai-risk-mitigation",

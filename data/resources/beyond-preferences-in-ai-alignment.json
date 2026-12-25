@@ -1,6 +1,12 @@
 {
   "title": "Beyond Preferences in AI Alignment",
-  "link": "https://arxiv.org/abs/2408.16984",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2408.16984",
+      "words": 28904
+    }
+  ],
   "by": [
     "tan-zhi-xuan",
     "micah-carroll",
@@ -8,10 +14,7 @@
     "hal-ashton"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-08-30",
-  "words": 28904,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "human-values"

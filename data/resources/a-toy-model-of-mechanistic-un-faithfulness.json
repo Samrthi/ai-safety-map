@@ -1,14 +1,17 @@
 {
   "title": "A Toy Model of Mechanistic (Un)Faithfulness",
-  "link": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
+      "words": 2871
+    }
+  ],
   "by": [
     "chris-olah"
   ],
   "platform": "Transformer Circuits",
-  "type": "post",
   "published": "2025-08-07",
-  "words": 2871,
-  "minutes": null,
   "explains": [
     "sparse-autoencoders",
     "mechanistic-interpretability"

@@ -1,16 +1,18 @@
 {
   "title": "Ignition of the Atmosphere with Nuclear Bombs (LA-602)",
-  "link": "https://sgp.fas.org/othergov/doe/lanl/docs1/00329010.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://sgp.fas.org/othergov/doe/lanl/docs1/00329010.pdf"
+    }
+  ],
   "by": [
     "emil-konopinski",
     "cloyd-marvin",
     "edward-teller"
   ],
   "platform": "Los Alamos",
-  "type": "report",
   "published": "1946",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

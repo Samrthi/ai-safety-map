@@ -1,6 +1,12 @@
 {
   "title": "Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming",
-  "link": "https://arxiv.org/abs/2501.18837",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2501.18837",
+      "words": 25823
+    }
+  ],
   "by": [
     "mrinank-sharma",
     "meg-tong",
@@ -47,10 +53,7 @@
     "ethan-perez"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-01-31",
-  "words": 25823,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

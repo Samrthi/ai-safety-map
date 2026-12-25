@@ -1,14 +1,16 @@
 {
   "title": "Psychologism and Behaviorism",
-  "link": "https://doi.org/10.2307/2184371",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.2307/2184371"
+    }
+  ],
   "by": [
     "ned-block"
   ],
   "platform": "The Philosophical Review",
-  "type": "paper",
   "published": "1981-01",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "machine-understanding"

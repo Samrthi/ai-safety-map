@@ -1,14 +1,16 @@
 {
   "title": "Ironies of automation",
-  "link": "https://doi.org/10.1016/0005-1098(83)90046-8",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1016/0005-1098(83)90046-8"
+    }
+  ],
   "by": [
     "lisanne-bainbridge"
   ],
   "platform": "Automatica",
-  "type": "paper",
   "published": "1983-11",
-  "words": null,
-  "minutes": null,
   "explains": [
     "human-oversight"
   ],

@@ -1,6 +1,12 @@
 {
   "title": "The AI Agent Index",
-  "link": "https://arxiv.org/abs/2502.01635",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2502.01635",
+      "words": 4612
+    }
+  ],
   "by": [
     "stephen-casper",
     "luke-bailey",
@@ -19,10 +25,7 @@
     "noam-kolt"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-02-03",
-  "words": 4612,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

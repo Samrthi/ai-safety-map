@@ -1,14 +1,17 @@
 {
   "title": "How fast is autonomous AI cyber capability advancing?",
-  "link": "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+      "words": 1689
+    }
+  ],
   "by": [
     "uk-ai-security-institute"
   ],
   "platform": "UK AI Security Institute",
-  "type": "article",
   "published": "2026-05-13",
-  "words": 1689,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

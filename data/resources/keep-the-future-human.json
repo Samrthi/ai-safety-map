@@ -1,14 +1,16 @@
 {
   "title": "Keep the Future Human",
-  "link": "https://keepthefuturehuman.ai/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://keepthefuturehuman.ai/"
+    }
+  ],
   "by": [
     "anthony-aguirre"
   ],
   "platform": null,
-  "type": "article",
   "published": "2025-03-06",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "agi",

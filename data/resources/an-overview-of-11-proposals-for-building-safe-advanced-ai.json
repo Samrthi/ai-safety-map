@@ -1,14 +1,17 @@
 {
   "title": "An overview of 11 proposals for building safe advanced AI",
-  "link": "https://arxiv.org/abs/2012.07532",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2012.07532",
+      "words": 11253
+    }
+  ],
   "by": [
     "evan-hubinger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2020-12-04",
-  "words": 11253,
-  "minutes": null,
   "explains": [
     "alignment-research"
   ],

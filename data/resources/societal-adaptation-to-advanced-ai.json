@@ -1,6 +1,12 @@
 {
   "title": "Societal Adaptation to Advanced AI",
-  "link": "https://arxiv.org/abs/2405.10295",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2405.10295",
+      "words": 7119
+    }
+  ],
   "by": [
     "jamie-bernardi",
     "gabriel-mukobi",
@@ -9,10 +15,7 @@
     "markus-anderljung"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-05-16",
-  "words": 7119,
-  "minutes": null,
   "explains": [
     "society"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "Optimal Timing for Superintelligence",
-  "link": "https://nickbostrom.com/optimal.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/optimal.pdf",
+      "words": 12951
+    }
+  ],
   "by": [
     "nick-bostrom"
   ],
   "platform": "Nick Bostrom",
-  "type": "paper",
   "published": "2026",
-  "words": 12951,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "global-moratorium"

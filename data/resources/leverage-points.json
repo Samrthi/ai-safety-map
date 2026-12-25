@@ -1,14 +1,17 @@
 {
   "title": "Leverage Points: Places to Intervene in a System",
-  "link": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+      "words": 9442
+    }
+  ],
   "by": [
     "donella-meadows"
   ],
   "platform": "The Donella Meadows Project",
-  "type": "article",
   "published": "1999",
-  "words": 9442,
-  "minutes": null,
   "explains": [
     "safety-engineering"
   ],

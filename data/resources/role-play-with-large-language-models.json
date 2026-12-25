@@ -1,16 +1,19 @@
 {
   "title": "Role-Play with Large Language Models",
-  "link": "https://arxiv.org/abs/2305.16367",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2305.16367",
+      "words": 5680
+    }
+  ],
   "by": [
     "murray-shanahan",
     "kyle-mcdonell",
     "laria-reynolds"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-05-25",
-  "words": 5680,
-  "minutes": null,
   "explains": [
     "personas"
   ],

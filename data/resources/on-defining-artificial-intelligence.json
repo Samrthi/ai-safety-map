@@ -1,14 +1,16 @@
 {
   "title": "On Defining Artificial Intelligence",
-  "link": "https://doi.org/10.2478/jagi-2019-0002",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.2478/jagi-2019-0002"
+    }
+  ],
   "by": [
     "pei-wang"
   ],
   "platform": "Journal of Artificial General Intelligence",
-  "type": "paper",
   "published": "2019-01-01",
-  "words": null,
-  "minutes": null,
   "explains": [
     "intelligence"
   ],

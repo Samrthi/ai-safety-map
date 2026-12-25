@@ -1,14 +1,17 @@
 {
   "title": "AI for AI safety",
-  "link": "https://joecarlsmith.substack.com/p/ai-for-ai-safety",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://joecarlsmith.substack.com/p/ai-for-ai-safety",
+      "words": 6378
+    }
+  ],
   "by": [
     "joe-carlsmith"
   ],
   "platform": "Joe Carlsmith",
-  "type": "post",
   "published": "2025-03-14",
-  "words": 6378,
-  "minutes": null,
   "explains": [
     "automated-alignment-research",
     "alignment-research",

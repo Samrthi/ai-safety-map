@@ -1,14 +1,16 @@
 {
   "title": "DeepSeek AI Systemic Risk Management Policy",
-  "link": "https://web.archive.org/web/20261204024659/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://web.archive.org/web/20261204024659/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    }
+  ],
   "by": [
     "deepseek"
   ],
   "platform": "DeepSeek",
-  "type": "report",
   "published": "2026-12",
-  "words": null,
-  "minutes": null,
   "explains": [
     "frontier-safety-frameworks"
   ],

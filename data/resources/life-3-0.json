@@ -1,14 +1,16 @@
 {
   "title": "Life 3.0",
-  "link": "https://www.penguinrandomhouse.com/books/530584/life-30-by-max-tegmark/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.penguinrandomhouse.com/books/530584/life-30-by-max-tegmark/"
+    }
+  ],
   "by": [
     "max-tegmark"
   ],
   "platform": null,
-  "type": "book",
   "published": "2017",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "concentration-of-power"

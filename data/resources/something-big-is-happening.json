@@ -1,14 +1,17 @@
 {
   "title": "Something Big Is Happening",
-  "link": "https://shumer.dev/something-big-is-happening",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://shumer.dev/something-big-is-happening",
+      "words": 4897
+    }
+  ],
   "by": [
     "matt-shumer"
   ],
   "platform": null,
-  "type": "post",
   "published": "2026-02-09",
-  "words": 4897,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "history-of-ai-safety"

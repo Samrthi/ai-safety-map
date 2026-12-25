@@ -1,14 +1,16 @@
 {
   "title": "Practices for Automated Benchmark Evaluations of Language Models",
-  "link": "https://doi.org/10.6028/NIST.AI.800-2.ipd",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://doi.org/10.6028/NIST.AI.800-2.ipd"
+    }
+  ],
   "by": [
     "nist"
   ],
   "platform": "NIST",
-  "type": "report",
   "published": "2026-01",
-  "words": null,
-  "minutes": null,
   "explains": [
     "evaluation-methods"
   ],

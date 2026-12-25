@@ -1,6 +1,12 @@
 {
   "title": "Training Compute-Optimal Large Language Models",
-  "link": "https://arxiv.org/abs/2203.15556",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "words": 6238
+    }
+  ],
   "by": [
     "jordan-hoffmann",
     "sebastian-borgeaud",
@@ -26,10 +32,7 @@
     "laurent-sifre"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2022-03-29",
-  "words": 6238,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

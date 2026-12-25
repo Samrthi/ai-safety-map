@@ -1,15 +1,18 @@
 {
   "title": "AI as Normal Technology",
-  "link": "https://knightcolumbia.org/content/ai-as-normal-technology",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+      "words": 18785
+    }
+  ],
   "by": [
     "arvind-narayanan",
     "sayash-kapoor"
   ],
   "platform": "Knight First Amendment Institute",
-  "type": "article",
   "published": "2025-04-15",
-  "words": 18785,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-diffusion"

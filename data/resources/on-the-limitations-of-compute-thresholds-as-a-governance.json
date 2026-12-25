@@ -1,14 +1,17 @@
 {
   "title": "On the Limitations of Compute Thresholds as a Governance Strategy",
-  "link": "https://arxiv.org/abs/2407.05694",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2407.05694",
+      "words": 19732
+    }
+  ],
   "by": [
     "sara-hooker"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2024-07-08",
-  "words": 19732,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "compute-governance"

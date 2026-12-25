@@ -1,14 +1,17 @@
 {
   "title": "Universal Declaration of Human Rights",
-  "link": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "words": 1902
+    }
+  ],
   "by": [
     "united-nations"
   ],
   "platform": "United Nations",
-  "type": "report",
   "published": "1948-12-10",
-  "words": 1902,
-  "minutes": null,
   "explains": [
     "international-cooperation"
   ],

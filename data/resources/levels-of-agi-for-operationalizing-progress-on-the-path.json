@@ -1,6 +1,12 @@
 {
   "title": "Levels of AGI for Operationalizing Progress on the Path to AGI",
-  "link": "https://arxiv.org/abs/2311.02462",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2311.02462",
+      "words": 7157
+    }
+  ],
   "by": [
     "meredith-ringel-morris",
     "jascha-sohl-dickstein",
@@ -12,10 +18,7 @@
     "shane-legg"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-11-04",
-  "words": 7157,
-  "minutes": null,
   "explains": [
     "agi"
   ],

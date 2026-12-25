@@ -1,14 +1,17 @@
 {
   "title": "Remarks on Signing the Intermediate-Range Nuclear Forces Treaty",
-  "link": "https://www.reaganlibrary.gov/archives/speech/remarks-signing-intermediate-range-nuclear-forces-treaty",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.reaganlibrary.gov/archives/speech/remarks-signing-intermediate-range-nuclear-forces-treaty",
+      "words": 1026
+    }
+  ],
   "by": [
     "ronald-reagan"
   ],
   "platform": "Reagan Library",
-  "type": "article",
   "published": "1987-12-08",
-  "words": 1026,
-  "minutes": null,
   "explains": [
     "ai-treaties"
   ],

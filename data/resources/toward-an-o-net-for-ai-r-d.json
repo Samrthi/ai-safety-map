@@ -1,16 +1,19 @@
 {
   "title": "Toward an O*NET for AI R&D",
-  "link": "https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d",
+      "words": 2312
+    }
+  ],
   "by": [
     "js-denain",
     "joe-kwon",
     "anson-ho"
   ],
   "platform": "Gradient Updates",
-  "type": "post",
   "published": "2026-06-17",
-  "words": 2312,
-  "minutes": null,
   "explains": [
     "ai-r-d-automation"
   ],

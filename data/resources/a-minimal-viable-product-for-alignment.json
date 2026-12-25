@@ -1,14 +1,17 @@
 {
   "title": "A minimal viable product for alignment",
-  "link": "https://aligned.substack.com/p/alignment-mvp",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://aligned.substack.com/p/alignment-mvp",
+      "words": 911
+    }
+  ],
   "by": [
     "jan-leike"
   ],
   "platform": "Musings on the Alignment Problem",
-  "type": "post",
   "published": "2022-03-29",
-  "words": 911,
-  "minutes": null,
   "explains": [
     "automated-alignment-research"
   ],

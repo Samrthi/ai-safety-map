@@ -1,6 +1,12 @@
 {
   "title": "Discovery of a new OpenAI agent message board",
-  "link": "https://collusion.wiki/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://collusion.wiki/",
+      "words": 11165
+    }
+  ],
   "by": [
     "sydney-von-arx",
     "cormac-slade-byrd",
@@ -8,10 +14,7 @@
     "thomas-larsen"
   ],
   "platform": null,
-  "type": "report",
   "published": "2026-09-04",
-  "words": 11165,
-  "minutes": null,
   "explains": [
     "rogue-agent-incidents",
     "multi-agent-risks",

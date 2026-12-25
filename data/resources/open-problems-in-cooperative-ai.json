@@ -1,6 +1,12 @@
 {
   "title": "Open Problems in Cooperative AI",
-  "link": "https://arxiv.org/abs/2012.08630",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2012.08630",
+      "words": 18711
+    }
+  ],
   "by": [
     "allan-dafoe",
     "edward-hughes",
@@ -12,10 +18,7 @@
     "thore-graepel"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2020-12-15",
-  "words": 18711,
-  "minutes": null,
   "explains": [
     "multi-agent-alignment"
   ],

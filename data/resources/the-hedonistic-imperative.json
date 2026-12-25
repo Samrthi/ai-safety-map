@@ -1,14 +1,16 @@
 {
   "title": "The Hedonistic Imperative",
-  "link": "https://www.hedweb.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.hedweb.com/"
+    }
+  ],
   "by": [
     "david-pearce"
   ],
   "platform": null,
-  "type": "book",
   "published": "1995",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "suffering-risk"

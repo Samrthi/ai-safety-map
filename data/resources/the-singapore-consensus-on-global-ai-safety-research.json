@@ -1,6 +1,11 @@
 {
   "title": "The Singapore Consensus on Global AI Safety Research Priorities",
-  "link": "https://arxiv.org/abs/2506.20702",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://arxiv.org/abs/2506.20702"
+    }
+  ],
   "by": [
     "yoshua-bengio",
     "tegan-maharaj",
@@ -91,10 +96,7 @@
     "djordje-zikelic"
   ],
   "platform": "arXiv",
-  "type": "report",
   "published": "2025-06-25",
-  "words": null,
-  "minutes": null,
   "explains": [
     "international-cooperation"
   ],

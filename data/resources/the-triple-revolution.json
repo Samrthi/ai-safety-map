@@ -1,14 +1,17 @@
 {
   "title": "The Triple Revolution",
-  "link": "https://www.marxists.org/history/etol/newspape/isr/vol25/no03/adhoc.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.marxists.org/history/etol/newspape/isr/vol25/no03/adhoc.html",
+      "words": 5962
+    }
+  ],
   "by": [
     "ad-hoc-committee-on-the-triple-revolution"
   ],
   "platform": null,
-  "type": "article",
   "published": "1964",
-  "words": 5962,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "history-of-ai-safety"

@@ -1,14 +1,17 @@
 {
   "title": "The Four Pillars: A Hypothesis for Countering Catastrophic Biological Risk",
-  "link": "https://defensesindepth.bio/the-four-pillars-a-hypothesis-for-countering-catastrophic-biological-risk/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://defensesindepth.bio/the-four-pillars-a-hypothesis-for-countering-catastrophic-biological-risk/",
+      "words": 4505
+    }
+  ],
   "by": [
     "andrew-snyder-beattie"
   ],
   "platform": "Defenses in Depth",
-  "type": "post",
   "published": "2025-10-01",
-  "words": 4505,
-  "minutes": null,
   "explains": [
     "pandemic-preparedness"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "Planning for Extreme AI Risks",
-  "link": "https://blog.redwoodresearch.org/p/planning-for-extreme-ai-risks",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.redwoodresearch.org/p/planning-for-extreme-ai-risks",
+      "words": 5586
+    }
+  ],
   "by": [
     "joshua-clymer"
   ],
   "platform": "Redwood Research",
-  "type": "post",
   "published": "2025-01-29",
-  "words": 5586,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

@@ -1,14 +1,16 @@
 {
   "title": "The Draghi report on EU competitiveness",
-  "link": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en"
+    }
+  ],
   "by": [
     "mario-draghi"
   ],
   "platform": "European Commission",
-  "type": "report",
   "published": "2024-09-09",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-governance-in-the-european-union"

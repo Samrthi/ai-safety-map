@@ -1,6 +1,12 @@
 {
   "title": "Verification for International AI Governance",
-  "link": "https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Verification_for_International_AI_Governance.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Verification_for_International_AI_Governance.pdf",
+      "words": 76981
+    }
+  ],
   "by": [
     "ben-harack",
     "robert-f-trager",
@@ -31,10 +37,7 @@
     "amro-awad"
   ],
   "platform": "Oxford Martin AI Governance Initiative",
-  "type": "report",
   "published": "2025",
-  "words": 76981,
-  "minutes": null,
   "explains": [
     "verification"
   ],

@@ -1,14 +1,16 @@
 {
   "title": "Rationality: From AI to Zombies (The Sequences)",
-  "link": "https://www.readthesequences.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.readthesequences.com/"
+    }
+  ],
   "by": [
     "eliezer-yudkowsky"
   ],
   "platform": null,
-  "type": "book",
   "published": "2015",
-  "words": null,
-  "minutes": null,
   "explains": [
     "epistemics"
   ],

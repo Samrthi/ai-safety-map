@@ -1,14 +1,17 @@
 {
   "title": "How do we become confident in the safety of a machine learning system?",
-  "link": "https://www.lesswrong.com/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine",
+      "words": 9442
+    }
+  ],
   "by": [
     "evan-hubinger"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2021-11-08",
-  "words": 9442,
-  "minutes": null,
   "explains": [
     "goal-misgeneralization"
   ],

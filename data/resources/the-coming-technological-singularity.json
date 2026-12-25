@@ -1,14 +1,17 @@
 {
   "title": "The Coming Technological Singularity",
-  "link": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
+      "words": 5747
+    }
+  ],
   "by": [
     "vernor-vinge"
   ],
   "platform": null,
-  "type": "article",
   "published": "1993",
-  "words": 5747,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "history-of-ai-safety"

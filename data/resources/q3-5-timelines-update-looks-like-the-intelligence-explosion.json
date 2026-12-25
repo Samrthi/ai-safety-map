@@ -1,6 +1,12 @@
 {
   "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-  "link": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the",
+      "words": 18653
+    }
+  ],
   "by": [
     "eli-lifland",
     "brendan-halstead",
@@ -10,10 +16,7 @@
     "lukas-finnveden"
   ],
   "platform": "AI Futures Project",
-  "type": "post",
   "published": "2026-11-10",
-  "words": 18653,
-  "minutes": null,
   "explains": [
     "ai-r-d-automation",
     "ai-timelines",

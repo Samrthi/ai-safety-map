@@ -1,14 +1,17 @@
 {
   "title": "The case for AGI by 2030",
-  "link": "https://80000hours.org/ai/guide/when-will-agi-arrive/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://80000hours.org/ai/guide/when-will-agi-arrive/",
+      "words": 10262
+    }
+  ],
   "by": [
     "benjamin-todd"
   ],
   "platform": "80,000 Hours",
-  "type": "article",
   "published": "2025-03-21",
-  "words": 10262,
-  "minutes": null,
   "explains": [
     "agi",
     "ai-timelines",

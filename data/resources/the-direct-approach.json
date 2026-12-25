@@ -1,15 +1,18 @@
 {
   "title": "The Direct Approach",
-  "link": "https://epoch.ai/blog/the-direct-approach",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://epoch.ai/blog/the-direct-approach",
+      "words": 2599
+    }
+  ],
   "by": [
     "matthew-barnett",
     "tamay-besiroglu"
   ],
   "platform": "Epoch AI",
-  "type": "report",
   "published": "2023-04-25",
-  "words": 2599,
-  "minutes": null,
   "explains": [
     "ai-timelines"
   ],

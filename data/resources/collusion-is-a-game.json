@@ -1,14 +1,17 @@
 {
   "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
-  "link": "https://arxiv.org/abs/2612.16607",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2612.16607",
+      "words": 8065
+    }
+  ],
   "by": [
     "feng-wei"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-12-10",
-  "words": 8065,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

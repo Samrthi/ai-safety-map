@@ -1,14 +1,17 @@
 {
   "title": "Plan A's problem with dry tinder",
-  "link": "https://www.lesswrong.com/posts/8iDZnQwmvwuxZo3Wx/plan-a-s-problem-with-dry-tinder",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/8iDZnQwmvwuxZo3Wx/plan-a-s-problem-with-dry-tinder",
+      "words": 2529
+    }
+  ],
   "by": [
     "tom-davidson"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-07-10",
-  "words": 2529,
-  "minutes": null,
   "explains": [
     "global-moratorium",
     "intelligence-explosion",

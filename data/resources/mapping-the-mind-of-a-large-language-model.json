@@ -1,14 +1,17 @@
 {
   "title": "Mapping the mind of a large language model",
-  "link": "https://www.anthropic.com/news/mapping-mind-language-model",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/news/mapping-mind-language-model",
+      "words": 1932
+    }
+  ],
   "by": [
     "anthropic"
   ],
   "platform": "Anthropic",
-  "type": "article",
   "published": "2024-05-21",
-  "words": 1932,
-  "minutes": null,
   "explains": [
     "sparse-autoencoders",
     "mechanistic-interpretability",

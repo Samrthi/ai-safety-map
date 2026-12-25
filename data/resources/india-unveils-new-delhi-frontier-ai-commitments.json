@@ -1,14 +1,17 @@
 {
   "title": "India Unveils New Delhi Frontier AI Commitments",
-  "link": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2230201&reg=3&lang=1",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2230201&reg=3&lang=1",
+      "words": 649
+    }
+  ],
   "by": [
     "government-of-india"
   ],
   "platform": "Press Information Bureau",
-  "type": "article",
   "published": "2026-02-19",
-  "words": 649,
-  "minutes": null,
   "explains": [
     "international-community"
   ],

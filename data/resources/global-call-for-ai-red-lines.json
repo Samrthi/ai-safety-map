@@ -1,16 +1,18 @@
 {
   "title": "Global Call for AI Red Lines",
-  "link": "https://red-lines.ai/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://red-lines.ai/"
+    }
+  ],
   "by": [
     "cesia",
     "the-future-society",
     "center-for-human-compatible-ai-chai"
   ],
   "platform": null,
-  "type": "article",
   "published": "2025-09",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-treaties"

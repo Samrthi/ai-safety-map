@@ -1,14 +1,16 @@
 {
   "title": "A Defense of Abortion",
-  "link": "https://www.jstor.org/stable/2265091",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.jstor.org/stable/2265091"
+    }
+  ],
   "by": [
     "judith-jarvis-thomson"
   ],
   "platform": null,
-  "type": "paper",
   "published": "1971",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "moral-theories"

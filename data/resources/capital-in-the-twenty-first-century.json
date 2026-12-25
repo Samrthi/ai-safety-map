@@ -1,14 +1,16 @@
 {
   "title": "Capital in the Twenty-First Century",
-  "link": "https://www.hup.harvard.edu/books/9780674979857",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.hup.harvard.edu/books/9780674979857"
+    }
+  ],
   "by": [
     "thomas-piketty"
   ],
   "platform": null,
-  "type": "book",
   "published": "2013",
-  "words": null,
-  "minutes": null,
   "explains": [
     "economic-inequality"
   ],

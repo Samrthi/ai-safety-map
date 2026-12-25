@@ -1,14 +1,17 @@
 {
   "title": "Putting up Bumpers",
-  "link": "https://www.alignmentforum.org/posts/HXJXPjzWyS5aAoRCw/putting-up-bumpers",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/HXJXPjzWyS5aAoRCw/putting-up-bumpers",
+      "words": 603
+    }
+  ],
   "by": [
     "samuel-r-bowman"
   ],
   "platform": "Alignment Forum",
-  "type": "post",
   "published": "2025-04-23",
-  "words": 603,
-  "minutes": null,
   "explains": [
     "alignment-research"
   ],

@@ -1,6 +1,11 @@
 {
   "title": "Four Principles of Explainable Artificial Intelligence",
-  "link": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence"
+    }
+  ],
   "by": [
     "p-jonathon-phillips",
     "carina-hahn",
@@ -11,10 +16,7 @@
     "mark-a-przybocki"
   ],
   "platform": "NIST",
-  "type": "report",
   "published": "2021-09-29",
-  "words": null,
-  "minutes": null,
   "explains": [
     "explainable-ai"
   ],

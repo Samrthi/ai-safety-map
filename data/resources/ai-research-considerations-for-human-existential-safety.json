@@ -1,15 +1,18 @@
 {
   "title": "AI Research Considerations for Human Existential Safety (ARCHES)",
-  "link": "https://arxiv.org/abs/2006.04948",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2006.04948",
+      "words": 48345
+    }
+  ],
   "by": [
     "andrew-critch",
     "david-krueger"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2020-05-30",
-  "words": 48345,
-  "minutes": null,
   "explains": [
     "multi-agent-alignment"
   ],

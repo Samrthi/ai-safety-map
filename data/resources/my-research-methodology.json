@@ -1,14 +1,17 @@
 {
   "title": "My research methodology",
-  "link": "https://www.alignmentforum.org/posts/EF5M6CmKRd6qZk27Z/my-research-methodology",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/EF5M6CmKRd6qZk27Z/my-research-methodology",
+      "words": 4711
+    }
+  ],
   "by": [
     "paul-christiano"
   ],
   "platform": "Alignment Forum",
-  "type": "post",
   "published": "2021-03-22",
-  "words": 4711,
-  "minutes": null,
   "explains": [
     "eliciting-latent-knowledge"
   ],

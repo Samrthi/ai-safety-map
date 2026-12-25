@@ -1,16 +1,19 @@
 {
   "title": "Moral public goods are a big deal for whether we get a good future",
-  "link": "https://www.forethought.org/research/moral-public-goods-are-a-big-deal-for-whether-we-get-a-good-future",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.forethought.org/research/moral-public-goods-are-a-big-deal-for-whether-we-get-a-good-future",
+      "words": 7976
+    }
+  ],
   "by": [
     "tom-davidson",
     "william-macaskill",
     "mia-taylor"
   ],
   "platform": "Forethought",
-  "type": "report",
   "published": "2026-02-23",
-  "words": 7976,
-  "minutes": null,
   "explains": [
     "collective-action-problems",
     "positive-futures"

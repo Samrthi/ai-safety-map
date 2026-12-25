@@ -1,15 +1,18 @@
 {
   "title": "No Easy Eutopia: Why Great Futures Are Hard to Achieve",
-  "link": "https://www.forethought.org/research/no-easy-eutopia",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.forethought.org/research/no-easy-eutopia",
+      "words": 11285
+    }
+  ],
   "by": [
     "william-macaskill",
     "fin-moorhouse"
   ],
   "platform": "Forethought",
-  "type": "report",
   "published": "2025-08-03",
-  "words": 11285,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "positive-futures"

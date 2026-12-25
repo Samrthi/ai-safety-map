@@ -1,6 +1,12 @@
 {
   "title": "Third-party compliance reviews for frontier AI safety frameworks",
-  "link": "https://arxiv.org/abs/2505.01643",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2505.01643",
+      "words": 13846
+    }
+  ],
   "by": [
     "aidan-homewood",
     "sophie-williams",
@@ -18,10 +24,7 @@
     "jonas-schuett"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-05-03",
-  "words": 13846,
-  "minutes": null,
   "explains": [
     "ai-auditing",
     "frontier-safety-frameworks",

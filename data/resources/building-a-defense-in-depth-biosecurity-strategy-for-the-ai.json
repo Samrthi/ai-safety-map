@@ -1,6 +1,12 @@
 {
   "title": "Building a Defense-in-Depth Biosecurity Strategy for the AI Era",
-  "link": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4900/RRA4999-1/RAND_RRA4999-1.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4900/RRA4999-1/RAND_RRA4999-1.pdf",
+      "words": 30378
+    }
+  ],
   "by": [
     "steph-guerra",
     "aurelia-attal-juncqua",
@@ -10,10 +16,7 @@
     "david-glickstein"
   ],
   "platform": "RAND",
-  "type": "report",
   "published": "2026-08-18",
-  "words": 30378,
-  "minutes": null,
   "explains": [
     "pandemic-preparedness",
     "misuse-risk",

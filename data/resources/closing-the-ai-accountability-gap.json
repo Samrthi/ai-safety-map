@@ -1,6 +1,12 @@
 {
   "title": "Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing",
-  "link": "https://arxiv.org/abs/2001.00973",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2001.00973",
+      "words": 9173
+    }
+  ],
   "by": [
     "inioluwa-deborah-raji",
     "andrew-smart",
@@ -13,10 +19,7 @@
     "parker-barnes"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2020-01-03",
-  "words": 9173,
-  "minutes": null,
   "explains": [
     "ai-auditing"
   ],

@@ -1,16 +1,19 @@
 {
   "title": "Superintelligence Strategy: Expert Version",
-  "link": "https://arxiv.org/abs/2503.05628",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.05628",
+      "words": 16699
+    }
+  ],
   "by": [
     "dan-hendrycks",
     "eric-schmidt",
     "alexandr-wang"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2025-03-07",
-  "words": 16699,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "deterrence"

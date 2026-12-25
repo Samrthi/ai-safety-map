@@ -1,15 +1,18 @@
 {
   "title": "Thinking About Risks From AI: Accidents, Misuse and Structure",
-  "link": "https://www.lawfaremedia.org/article/thinking-about-risks-ai-accidents-misuse-and-structure",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.lawfaremedia.org/article/thinking-about-risks-ai-accidents-misuse-and-structure",
+      "words": 3135
+    }
+  ],
   "by": [
     "remco-zwetsloot",
     "allan-dafoe"
   ],
   "platform": "Lawfare",
-  "type": "article",
   "published": "2019-02-11",
-  "words": 3135,
-  "minutes": null,
   "explains": [
     "ai-risk"
   ],

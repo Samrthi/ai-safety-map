@@ -1,14 +1,17 @@
 {
   "title": "What will be scarce?",
-  "link": "https://aleximas.substack.com/p/what-will-be-scarce",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://aleximas.substack.com/p/what-will-be-scarce",
+      "words": 5436
+    }
+  ],
   "by": [
     "alex-imas"
   ],
   "platform": null,
-  "type": "post",
   "published": "2026-04-14",
-  "words": 5436,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "technological-unemployment",

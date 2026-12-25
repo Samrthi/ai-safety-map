@@ -1,6 +1,12 @@
 {
   "title": "International Governance of Civilian AI: A Jurisdictional Certification Approach",
-  "link": "https://www.governance.ai/research-paper/international-governance-of-civilian-ai",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.governance.ai/research-paper/international-governance-of-civilian-ai",
+      "words": 19186
+    }
+  ],
   "by": [
     "robert-f-trager",
     "ben-harack",
@@ -16,10 +22,7 @@
     "jose-jaime-villalobos"
   ],
   "platform": "GovAI",
-  "type": "report",
   "published": "2023-08-30",
-  "words": 19186,
-  "minutes": null,
   "explains": [
     "international-institutions-for-ai",
     "export-controls",

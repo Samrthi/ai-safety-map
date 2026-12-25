@@ -1,14 +1,17 @@
 {
   "title": "The Obliqueness Thesis",
-  "link": "https://www.lesswrong.com/posts/vdATCfuxdtdqM2wh9/the-obliqueness-thesis",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/vdATCfuxdtdqM2wh9/the-obliqueness-thesis",
+      "words": 5011
+    }
+  ],
   "by": [
     "jessica-taylor"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2024-09-19",
-  "words": 5011,
-  "minutes": null,
   "explains": [
     "goals"
   ],

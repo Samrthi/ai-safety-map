@@ -1,14 +1,17 @@
 {
   "title": "NSCAI Final Report",
-  "link": "https://cybercemetery.unt.edu/nscai/20211005231038mp_/https:/www.nscai.gov/wp-content/uploads/2021/03/Full-Report-Digital-1.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://cybercemetery.unt.edu/nscai/20211005231038mp_/https:/www.nscai.gov/wp-content/uploads/2021/03/Full-Report-Digital-1.pdf",
+      "words": 271475
+    }
+  ],
   "by": [
     "national-security-commission-on-artificial-intelligence"
   ],
   "platform": null,
-  "type": "report",
   "published": "2021-03",
-  "words": 271475,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "us-federal-ai-policy"

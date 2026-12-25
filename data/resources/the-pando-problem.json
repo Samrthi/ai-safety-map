@@ -1,14 +1,17 @@
 {
   "title": "The Pando Problem: Rethinking AI Individuality",
-  "link": "https://www.lesswrong.com/posts/wQKskToGofs4osdJ3/the-pando-problem-rethinking-ai-individuality",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/wQKskToGofs4osdJ3/the-pando-problem-rethinking-ai-individuality",
+      "words": 3944
+    }
+  ],
   "by": [
     "jan-kulveit"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-03-28",
-  "words": 3944,
-  "minutes": null,
   "explains": [
     "ai-moral-status"
   ],

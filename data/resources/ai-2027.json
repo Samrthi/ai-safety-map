@@ -1,6 +1,12 @@
 {
   "title": "AI 2027",
-  "link": "https://ai-2027.com/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-2027.com/",
+      "words": 14221
+    }
+  ],
   "by": [
     "daniel-kokotajlo",
     "scott-alexander",
@@ -9,10 +15,7 @@
     "romeo-dean"
   ],
   "platform": null,
-  "type": "article",
   "published": "2025-04-03",
-  "words": 14221,
-  "minutes": null,
   "explains": [
     "ai-timelines",
     "misalignment-risk",

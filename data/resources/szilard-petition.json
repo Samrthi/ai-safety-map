@@ -1,14 +1,17 @@
 {
   "title": "Szilárd petition",
-  "link": "https://www.atomicarchive.com/resources/documents/manhattan-project/szilard-petition.html",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.atomicarchive.com/resources/documents/manhattan-project/szilard-petition.html",
+      "words": 647
+    }
+  ],
   "by": [
     "leo-szilard"
   ],
   "platform": "Atomic Archive",
-  "type": "article",
   "published": "1945",
-  "words": 647,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "agenda-setting"

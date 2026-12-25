@@ -1,14 +1,17 @@
 {
   "title": "Preventing AI research sabotage will be very hard",
-  "link": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
+      "words": 5368
+    }
+  ],
   "by": [
     "ryan-greenblatt"
   ],
   "platform": "Redwood Research",
-  "type": "post",
   "published": "2026-12-02",
-  "words": 5368,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "ai-control"

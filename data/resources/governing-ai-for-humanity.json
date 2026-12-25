@@ -1,14 +1,17 @@
 {
   "title": "Governing AI for Humanity",
-  "link": "https://www.un.org/sites/un2.un.org/files/governing_ai_for_humanity_final_report_en.pdf",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.un.org/sites/un2.un.org/files/governing_ai_for_humanity_final_report_en.pdf",
+      "words": 41366
+    }
+  ],
   "by": [
     "united-nations"
   ],
   "platform": "United Nations",
-  "type": "report",
   "published": "2024-09",
-  "words": 41366,
-  "minutes": null,
   "explains": [
     "international-institutions-for-ai"
   ],

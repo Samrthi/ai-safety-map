@@ -1,14 +1,16 @@
 {
   "title": "An Introduction to Cybernetics",
-  "link": "https://archive.org/details/introductiontocy00ashb",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://archive.org/details/introductiontocy00ashb"
+    }
+  ],
   "by": [
     "w-ross-ashby"
   ],
   "platform": "Internet Archive",
-  "type": "book",
   "published": "1956",
-  "words": null,
-  "minutes": null,
   "explains": [
     "human-oversight"
   ],

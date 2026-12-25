@@ -1,14 +1,17 @@
 {
   "title": "State of AI Assessment - 2026 Q2-Q3",
-  "link": "https://stateofaiassessment.averi.org/",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://stateofaiassessment.averi.org/",
+      "words": 5721
+    }
+  ],
   "by": [
     "averi"
   ],
   "platform": "AVERI",
-  "type": "report",
   "published": "2026-12-21",
-  "words": 5721,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

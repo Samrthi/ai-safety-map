@@ -1,6 +1,12 @@
 {
   "title": "Constitutional AI: Harmlessness from AI Feedback",
-  "link": "https://arxiv.org/abs/2212.08073",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2212.08073",
+      "words": 7969
+    }
+  ],
   "by": [
     "yuntao-bai",
     "saurav-kadavath",
@@ -55,10 +61,7 @@
     "jared-kaplan"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2022-12-15",
-  "words": 7969,
-  "minutes": null,
   "explains": [
     "constitutional-ai"
   ],

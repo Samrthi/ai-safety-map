@@ -1,14 +1,17 @@
 {
   "title": "The state of AI safety in four fake graphs",
-  "link": "https://windowsontheory.org/2026/03/30/the-state-of-ai-safety-in-four-fake-graphs/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://windowsontheory.org/2026/03/30/the-state-of-ai-safety-in-four-fake-graphs/",
+      "words": 652
+    }
+  ],
   "by": [
     "boaz-barak"
   ],
   "platform": "Windows On Theory",
-  "type": "post",
   "published": "2026-03-30",
-  "words": 652,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "alignment-research",

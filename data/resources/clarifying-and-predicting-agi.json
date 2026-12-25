@@ -1,14 +1,17 @@
 {
   "title": "Clarifying and predicting AGI",
-  "link": "https://www.lesswrong.com/posts/BoA3agdkAzL6HQtQP/clarifying-and-predicting-agi",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/BoA3agdkAzL6HQtQP/clarifying-and-predicting-agi",
+      "words": 1202
+    }
+  ],
   "by": [
     "richard-ngo"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2023-05-04",
-  "words": 1202,
-  "minutes": null,
   "explains": [
     "agi"
   ],

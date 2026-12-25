@@ -1,14 +1,17 @@
 {
   "title": "A Global Convention for the Intelligence Explosion",
-  "link": "https://www.forethought.org/research/a-global-convention-to-govern-the-intelligence-explosion",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.forethought.org/research/a-global-convention-to-govern-the-intelligence-explosion",
+      "words": 2783
+    }
+  ],
   "by": [
     "william-macaskill"
   ],
   "platform": "Forethought",
-  "type": "report",
   "published": "2026-01-26",
-  "words": 2783,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "endgame-strategies"

@@ -1,14 +1,17 @@
 {
   "title": "Autonomous Weapons Open Letter: AI & Robotics Researchers",
-  "link": "https://futureoflife.org/open-letter/open-letter-autonomous-weapons-ai-robotics/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://futureoflife.org/open-letter/open-letter-autonomous-weapons-ai-robotics/",
+      "words": 952
+    }
+  ],
   "by": [
     "future-of-life-institute"
   ],
   "platform": "Future of Life Institute",
-  "type": "article",
   "published": "2015",
-  "words": 952,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "history-of-ai-safety"

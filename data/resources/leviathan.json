@@ -1,14 +1,16 @@
 {
   "title": "Leviathan",
-  "link": "https://www.gutenberg.org/ebooks/3207",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://www.gutenberg.org/ebooks/3207"
+    }
+  ],
   "by": [
     "thomas-hobbes"
   ],
   "platform": "Project Gutenberg",
-  "type": "book",
   "published": "1651",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "collective-action-problems",

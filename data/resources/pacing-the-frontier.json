@@ -1,12 +1,15 @@
 {
   "title": "Pacing the Frontier",
-  "link": "https://www.pacingthefrontier.com/",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.pacingthefrontier.com/",
+      "words": 2217
+    }
+  ],
   "by": [],
   "platform": null,
-  "type": "article",
   "published": "2026-07",
-  "words": 2217,
-  "minutes": null,
   "explains": [
     "ai-r-d-automation",
     "ai-race-dynamics"

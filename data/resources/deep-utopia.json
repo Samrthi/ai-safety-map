@@ -1,14 +1,16 @@
 {
   "title": "Deep Utopia",
-  "link": "https://nickbostrom.com/deep-utopia/",
+  "links": [
+    {
+      "type": "book",
+      "url": "https://nickbostrom.com/deep-utopia/"
+    }
+  ],
   "by": [
     "nick-bostrom"
   ],
   "platform": null,
-  "type": "book",
   "published": "2024",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "positive-futures"

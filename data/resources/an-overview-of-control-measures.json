@@ -1,14 +1,17 @@
 {
   "title": "An overview of control measures",
-  "link": "https://blog.redwoodresearch.org/p/an-overview-of-control-measures",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.redwoodresearch.org/p/an-overview-of-control-measures",
+      "words": 7663
+    }
+  ],
   "by": [
     "ryan-greenblatt"
   ],
   "platform": "Redwood Research",
-  "type": "post",
   "published": "2025-04-06",
-  "words": 7663,
-  "minutes": null,
   "explains": [
     "ai-control",
     "ai-security",

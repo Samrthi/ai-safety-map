@@ -1,6 +1,12 @@
 {
   "title": "Recursive self-improvement of AI research agents",
-  "link": "https://arxiv.org/abs/2609.26457",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2609.26457",
+      "words": 12625
+    }
+  ],
   "by": [
     "dhruv-srikanth",
     "bingchen-zhao",
@@ -9,10 +15,7 @@
     "zhengyao-jiang"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-09-22",
-  "words": 12625,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

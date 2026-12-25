@@ -1,6 +1,12 @@
 {
   "title": "The Economics of Recursive Self-Improvement",
-  "link": "https://elasticity.institute/rsi-paper.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://elasticity.institute/rsi-paper.pdf",
+      "words": 10993
+    }
+  ],
   "by": [
     "tom-cunningham",
     "lukas-althoff",
@@ -13,10 +19,7 @@
     "cheryl-wu"
   ],
   "platform": null,
-  "type": "paper",
   "published": "2026-07-13",
-  "words": 10993,
-  "minutes": null,
   "explains": [
     "recursive-self-improvement",
     "algorithmic-progress",

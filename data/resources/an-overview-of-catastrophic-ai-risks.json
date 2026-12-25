@@ -1,16 +1,19 @@
 {
   "title": "An Overview of Catastrophic AI Risks",
-  "link": "https://arxiv.org/abs/2306.12001",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2306.12001",
+      "words": 24894
+    }
+  ],
   "by": [
     "dan-hendrycks",
     "mantas-mazeika",
     "thomas-woodside"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2023-06-21",
-  "words": 24894,
-  "minutes": null,
   "explains": [
     "ai-risk"
   ],

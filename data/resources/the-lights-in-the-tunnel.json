@@ -1,14 +1,16 @@
 {
   "title": "The Lights in the Tunnel",
-  "link": "http://www.thelightsinthetunnel.com/",
+  "links": [
+    {
+      "type": "book",
+      "url": "http://www.thelightsinthetunnel.com/"
+    }
+  ],
   "by": [
     "martin-ford"
   ],
   "platform": null,
-  "type": "book",
   "published": "2009",
-  "words": null,
-  "minutes": null,
   "explains": [
     "technological-unemployment"
   ],

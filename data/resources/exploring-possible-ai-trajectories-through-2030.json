@@ -1,14 +1,16 @@
 {
   "title": "Exploring Possible AI Trajectories Through 2030",
-  "link": "https://www.oecd.org/en/publications/exploring-possible-ai-trajectories-through-2030_cb41117a-en.html",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.oecd.org/en/publications/exploring-possible-ai-trajectories-through-2030_cb41117a-en.html"
+    }
+  ],
   "by": [
     "oecd"
   ],
   "platform": "OECD",
-  "type": "report",
   "published": "2026-02",
-  "words": null,
-  "minutes": null,
   "explains": [
     "ai-timelines"
   ],

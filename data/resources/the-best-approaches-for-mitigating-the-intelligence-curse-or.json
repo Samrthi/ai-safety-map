@@ -1,14 +1,17 @@
 {
   "title": "The best approaches for mitigating \"the intelligence curse\" (or gradual disempowerment); my quick guesses at the best object-level interventions",
-  "link": "https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or",
+      "words": 1510
+    }
+  ],
   "by": [
     "ryan-greenblatt"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2025-05-31",
-  "words": 1510,
-  "minutes": null,
   "explains": [
     "gradual-disempowerment"
   ],

@@ -1,14 +1,17 @@
 {
   "title": "Existential Risk Prevention as Global Priority",
-  "link": "https://existential-risk.com/concept.pdf",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://existential-risk.com/concept.pdf",
+      "words": 12034
+    }
+  ],
   "by": [
     "nick-bostrom"
   ],
   "platform": "Global Policy",
-  "type": "paper",
   "published": "2012",
-  "words": 12034,
-  "minutes": null,
   "explains": [
     "risk-analysis"
   ],

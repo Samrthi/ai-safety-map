@@ -1,14 +1,17 @@
 {
   "title": "Nearcast-based \"deployment problem\" analysis",
-  "link": "https://www.lesswrong.com/posts/vZzg8NS7wBtqcwhoJ/nearcast-based-deployment-problem-analysis",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/vZzg8NS7wBtqcwhoJ/nearcast-based-deployment-problem-analysis",
+      "words": 7492
+    }
+  ],
   "by": [
     "holden-karnofsky"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-09-21",
-  "words": 7492,
-  "minutes": null,
   "explains": [
     "international-institutions-for-ai",
     "frontier-labs",

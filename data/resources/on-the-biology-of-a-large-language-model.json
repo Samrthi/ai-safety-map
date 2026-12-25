@@ -1,6 +1,12 @@
 {
   "title": "On the Biology of a Large Language Model",
-  "link": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+      "words": 23104
+    }
+  ],
   "by": [
     "jack-lindsey",
     "wes-gurnee",
@@ -31,10 +37,7 @@
     "joshua-batson"
   ],
   "platform": "Transformer Circuits",
-  "type": "paper",
   "published": "2025-03-27",
-  "words": 23104,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

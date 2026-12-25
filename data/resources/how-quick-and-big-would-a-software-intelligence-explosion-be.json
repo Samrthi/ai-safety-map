@@ -1,15 +1,18 @@
 {
   "title": "How quick and big would a software intelligence explosion be?",
-  "link": "https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be",
+      "words": 10124
+    }
+  ],
   "by": [
     "tom-davidson",
     "tom-houlden"
   ],
   "platform": "Forethought",
-  "type": "report",
   "published": "2025-08-04",
-  "words": 10124,
-  "minutes": null,
   "explains": [
     "intelligence-explosion"
   ],

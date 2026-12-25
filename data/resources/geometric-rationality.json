@@ -1,14 +1,16 @@
 {
   "title": "Geometric Rationality",
-  "link": "https://www.lesswrong.com/s/4hmf7rdfuXDJkxhfg",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/s/4hmf7rdfuXDJkxhfg"
+    }
+  ],
   "by": [
     "scott-garrabrant"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2022-11-21",
-  "words": null,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "decision-theory"

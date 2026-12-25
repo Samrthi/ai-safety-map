@@ -1,14 +1,17 @@
 {
   "title": "A Worthy Successor: The Purpose of AGI",
-  "link": "https://danfaggella.com/worthy/",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://danfaggella.com/worthy/",
+      "words": 2973
+    }
+  ],
   "by": [
     "daniel-faggella"
   ],
   "platform": "Daniel Faggella",
-  "type": "post",
   "published": "2023-11-24",
-  "words": 2973,
-  "minutes": null,
   "explains": [],
   "comments_on": [
     "positive-futures"

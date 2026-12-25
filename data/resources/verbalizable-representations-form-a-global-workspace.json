@@ -1,6 +1,12 @@
 {
   "title": "Verbalizable Representations Form a Global Workspace in Language Models",
-  "link": "https://arxiv.org/abs/2607.15495",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2607.15495",
+      "words": 43928
+    }
+  ],
   "by": [
     "wes-gurnee",
     "nicholas-sofroniew",
@@ -20,10 +26,7 @@
     "jack-lindsey"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2026-07-16",
-  "words": 43928,
-  "minutes": null,
   "explains": [],
   "comments_on": [],
   "evidence_for": [

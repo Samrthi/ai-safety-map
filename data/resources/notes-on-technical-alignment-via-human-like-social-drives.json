@@ -1,14 +1,17 @@
 {
   "title": "Notes on technical alignment via human-like social drives",
-  "link": "https://lesswrong.com/posts/rKdS7i4StaMmFzYRo/notes-on-technical-alignment-via-human-like-social-drives",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://lesswrong.com/posts/rKdS7i4StaMmFzYRo/notes-on-technical-alignment-via-human-like-social-drives",
+      "words": 12733
+    }
+  ],
   "by": [
     "steven-byrnes"
   ],
   "platform": "LessWrong",
-  "type": "post",
   "published": "2026-07-08",
-  "words": 12733,
-  "minutes": null,
   "explains": [
     "alignment-targets"
   ],

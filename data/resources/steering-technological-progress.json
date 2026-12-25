@@ -1,15 +1,17 @@
 {
   "title": "Steering Technological Progress",
-  "link": "https://www.nber.org/papers/w34994",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.nber.org/papers/w34994"
+    }
+  ],
   "by": [
     "anton-korinek",
     "joseph-e-stiglitz"
   ],
   "platform": "NBER",
-  "type": "paper",
   "published": "2026-03-30",
-  "words": null,
-  "minutes": null,
   "explains": [
     "benefit-sharing"
   ],

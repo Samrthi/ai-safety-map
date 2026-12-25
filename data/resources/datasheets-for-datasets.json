@@ -1,6 +1,12 @@
 {
   "title": "Datasheets for Datasets",
-  "link": "https://arxiv.org/abs/1803.09010",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1803.09010",
+      "words": 4443
+    }
+  ],
   "by": [
     "timnit-gebru",
     "jamie-morgenstern",
@@ -11,10 +17,7 @@
     "kate-crawford"
   ],
   "platform": "arXiv",
-  "type": "paper",
   "published": "2018-03-23",
-  "words": 4443,
-  "minutes": null,
   "explains": [
     "transparency"
   ],
