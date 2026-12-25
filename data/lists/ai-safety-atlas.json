@@ -12,8 +12,9 @@
   "chapters": [
     {
       "title": "Chapter 1: Capabilities",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-capabilities",
       "resources": [
-        "atlas-capabilities",
+        "atlas-capabilities-introduction",
         "atlas-capabilities-current-capabilities",
         "atlas-capabilities-foundation-models",
         "atlas-capabilities-defining-and-measuring-agi",
