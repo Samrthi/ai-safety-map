@@ -18,7 +18,7 @@ button + button { margin-left: .75rem }
 input { flex: 1 100% }
 a { color: inherit; text-decoration: none; padding: .6rem 0 }
 a:hover { text-decoration: underline }
-article :is(h1, h2, div, summary) a { color: var(--blue) }
+article :is(h1, h2, div, summary, .by-hand) a { color: var(--blue) }
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
 p { margin: 0 }
@@ -27,13 +27,21 @@ main > nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem
 article > nav { margin-top: 1rem }
 nav summary ~ * { margin-left: 1.25rem }
 div, summary { padding: .4rem 0 }
-div p { font-size: .95rem; line-height: 1.4 }
-div p a { padding: .2rem 0 }
-[data-levels="1"] div p + p { display: none }
+:is(div, summary, .by-hand) > p { font-size: .95em; line-height: 1.4 }
+:is(div, summary, .by-hand) > p a { padding: .2rem 0 }
 summary { list-style: none; cursor: pointer }
 :not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem }
 [open] > summary:not(:has(+ p)) { font-weight: 600 }
-summary + p { margin: -.4rem 0 .4rem }
+summary + p { margin-top: -.4rem }
+details > p:last-child { margin-bottom: .4rem }
+table { width: 100%; border-spacing: 0 }
+th, td { padding: 0; text-align: left; vertical-align: top; border-bottom: 1px solid light-dark(#ddd, #444) }
+th { position: sticky; top: 0; background: Canvas; font-weight: normal }
+td { font-size: .9rem; line-height: 1.4 }
+td:first-child { width: 100%; overflow-wrap: anywhere }
+td + td { padding: .4rem 0 0 .5rem; font-size: .85rem; color: light-dark(#595959, #adadad) }
+th button { border: 0; padding: .3rem 0; font-size: .85rem; text-align: left }
+th + th button { padding-left: .5rem }
 article:empty::before { content: "Nothing found" }
 </style>
 
@@ -68,29 +76,63 @@ const make = (tag, inside, props) => {
 const link = id => make('a', entries[id].name, { href: '#' + id })
 const source = id => make('a', resources[id].type, { href: resources[id].link, title: resources[id].title })
 const list = (title, rows) => rows.length ? [make('h2', title), ...rows] : []
+const joined = (parts, between) => parts.filter(Boolean).flatMap((part, i) => i ? [between, part] : part)
 // A row can be folded if there is something inside it.
-const row = (head, inside) => inside.length
-  ? make('details', [make('summary', head), ...inside], { open: true })
+const row = (head, inside, props = { open: true }) => inside.length
+  ? make('details', [make('summary', head), ...inside], props)
   : make('div', head)
 
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
 
-// A text looks the same everywhere: the title opens it, then come the facts, then what it does for which entries.
-// The spaces in a date and before "min" are the kind that does not break, so that these stay on one line.
-const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
+// The facts about a text. The authors are left out if they are those of the curriculum around it.
 const months = ' Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
-const date = ([year, month, day]) => [+day, months[+month], year].filter(Boolean).join(' ')
-const names = by => by.slice(0, 3).map(id => people[id].name).join(', ') + (by.length > 3 ? ' and others' : '')
-const facts = (...parts) => make('p', parts.filter(Boolean).join(' · '))
-const text = id => {
-  const it = resources[id], minutes = Math.ceil(it.minutes ?? it.words / 200)
-  return make('div', [
-    make('a', it.title, { href: it.link }),
-    facts(names(it.by), date(it.published?.split('-') ?? []), it.type, minutes && (minutes > 90 ? Math.round(minutes / 60) + ' h' : minutes + ' min')),
-    ...Object.keys(does).filter(way => it[way].length).map(way =>
-      make('p', [does[way], ...it[way].flatMap((id, i) => [i ? ', ' : '', link(id)])]))
-  ])
+const date = written => {
+  const [year, month, day] = (written ?? '').split('-')
+  return `${+day || ''}\u00a0${months[+month] ?? ''} ${year}`.trim()
+}
+const names = by => by.map(id => people[id].name)
+const { format } = new Intl.NumberFormat('en', { maximumSignificantDigits: 2 })
+const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + ' min' : ''
+const facts = (id, course) => {
+  const { by, published, type, other_versions = [] } = resources[id]
+  return {
+    by: String(by) == String(course?.by) ? '' : names(by.slice(0, 3)).join(', ') + (by.length > 3 ? ' and others' : ''),
+    date: date(published),
+    type,
+    length: howLong(resources[id]),
+    others: other_versions.map(other => make('span', [make('a', other.type, { href: other.link }), ' ' + howLong(other)]))
+  }
+}
+
+// A text looks the same everywhere. A tap next to its title shows what it does for which entries.
+const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
+const text = (id, shown = facts(id)) => row(
+  [make('a', resources[id].title, { href: resources[id].link }), make('p', joined(Object.values(shown).flat(), ' · '))],
+  Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')])),
+  { className: 'by-hand' })
+
+// The table of texts. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last.
+const columns = {
+  Text: id => resources[id].title,
+  Date: id => resources[id].published,
+  Length: id => resources[id].words ?? resources[id].minutes,
+  'Curri\u00adculums': times
+}
+const { compare } = new Intl.Collator('en', { numeric: true })
+let sorted = times, up = false
+const table = ids => {
+  const head = Object.entries(columns).map(([name, value]) => make('th', make('button', (value == sorted ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
+    up = value == sorted ? !up : name == 'Text' || name == 'Length'
+    sorted = value
+    delete kept.resources
+    show()
+  } })))
+  const rows = ids.sort((a, b) => (sorted(a) == null) - (sorted(b) == null) || (up ? 1 : -1) * compare(sorted(a), sorted(b))).map(id => {
+    const { date, length, ...rest } = facts(id)
+    return make('tr', [text(id, rest), date, length, times(id)].map(cell => make('td', cell)))
+  })
+  return rows.length ? [make('table', [make('tr', head), ...rows])] : []
 }
 
 // The way from the tree down to an entry. An entry shows all its direct parents, and above each of them only one way up.
@@ -104,7 +146,7 @@ const line = ({ text, explanation, mentions = [], resources = [] }) => row(
 // A text names the entries it is most about first. So the earlier it names this one, the earlier it comes here.
 const toRead = id => {
   const place = it => Object.keys(does).flatMap(way => resources[it][way]).indexOf(id)
-  const rows = texts.filter(it => place(it) >= 0).sort((a, b) => place(a) - place(b)).map(text)
+  const rows = texts.filter(it => place(it) >= 0).sort((a, b) => place(a) - place(b)).map(id => text(id))
   return rows.length ? [make('details', [make('summary', `To read (${rows.length})`), ...rows], { className: 'by-hand' })] : []
 }
 const entry = id => [
@@ -117,16 +159,18 @@ const entry = id => [
 ]
 
 const course = id => make('a', lists[id].title, { href: '#curriculums/' + id })
-const about = id => facts(names(lists[id].by), textsOf(lists[id]).length.toLocaleString('en') + ' texts')
-const inside = ({ resources, chapters }) => [...resources.map(text), ...chapters.map(chapter)]
+const about = id => make('p', joined([names(lists[id].by).join(', '), textsOf(lists[id]).length + ' texts', 'list updated ' + date(lists[id].checked_on)], ' · '))
 // A chapter opens its page in the course, if it has one. "Optional" alone says little, so it tells how many texts are in it.
-const chapter = part => row(part.link ? make('a', part.title, { href: part.link })
-  : part.title == 'Optional' ? `Optional (${part.resources.length})` : part.title, inside(part))
+const inside = (part, course) => [
+  ...part.resources.map(id => text(id, facts(id, course))),
+  ...part.chapters.map(chapter => row(chapter.link ? make('a', chapter.title, { href: chapter.link })
+    : chapter.title == 'Optional' ? `Optional (${chapter.resources.length})` : chapter.title, inside(chapter, course)))
+]
 const curriculum = id => [
   make('p', [make('a', 'Curriculums', { href: '#curriculums' }), ' › ']),
   make('h1', make('a', lists[id].title, { href: lists[id].link })),
   about(id),
-  make('nav', inside(lists[id]))
+  make('nav', inside(lists[id], lists[id]))
 ]
 
 // Search looks at words without upper case, accents and punctuation. Each word typed has to begin a word.
@@ -142,21 +186,19 @@ const results = words => {
   return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
     list(link(id), hits.map(hit => hit.item ? line(hit.item) : otherNames(id))))
 }
-// A text is found by its title, authors, type, platform and year.
+// A text is found by its title, authors, types, platform, year and entries.
 const has = words => id => {
   const it = resources[id], topics = Object.keys(does).flatMap(way => it[way]).map(id => entries[id].name)
-  const text = plain([it.title, ...it.by.map(id => people[id].name), it.type, it.platform, it.published?.slice(0, 4), ...topics].join(' '))
+  const text = plain([it.title, ...names(it.by), it.type, ...(it.other_versions ?? []).map(other => other.type), it.platform, it.published?.slice(0, 4), ...topics].join(' '))
   return words.every(word => text.includes(' ' + word))
 }
 const find = {
   '': results,
-  resources: words => [...Map.groupBy(texts.filter(has(words)), times)].flatMap(([n, ids]) =>
-    list(`In ${n || 'no'} curriculum${n > 1 ? 's' : ''}`, ids.map(text))),
-  curriculums: words => curriculums.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(text)))
+  resources: words => table(texts.filter(has(words))),
+  curriculums: words => curriculums.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id))))
 }
 
-// Less and More change how many levels are open. The lowest level also hides what a text does.
-// Remembered once for the tree, once for all entries and once for each other tab.
+// Less and More change how many levels are open. Remembered once for the tree, once for all entries and once for all curriculums.
 let tab
 const fold = step => {
   const view = page.firstChild, kind = view == tree ? 'tree' : tab || 'entry'
@@ -190,6 +232,7 @@ const show = () => {
   search.value = typed
   const view = words.length > 1 ? article(find[tab](words.split(' '))) : kept[place] ??= (pages[place] ?? pages[tab])()
   if (!view.isConnected) page.replaceChildren(view)
+  less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
   // Lines found on the map always come with their explanation.
   if (tab || words.length < 2) fold(0)
   scrollTo(0, 0)
