@@ -36,11 +36,6 @@
         "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
       }
     },
-    "order": {
-      "description": "Its place among the entries with the same parent, starting at 1. Entries without one come last, A to Z.",
-      "type": "integer",
-      "minimum": 1
-    },
     "to_know": {
       "description": "Named lists of things to know, in the order they are shown.",
       "type": "array",
