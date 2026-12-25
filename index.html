@@ -42,7 +42,8 @@ article:empty::before { content: "Nothing found" }
 <script>
 // GitHub Pages puts in everything under data/ when it builds the site.
 const { entries, resources } = {{ site.data | jsonify | replace: "<", "\u003c" }}
-const ids = Object.keys(entries).sort((a, b) => entries[a].name.localeCompare(entries[b].name))
+const order = id => entries[id].order ?? Infinity
+const ids = Object.keys(entries).sort((a, b) => order(a) - order(b) || entries[a].name.localeCompare(entries[b].name))
 const under = id => ids.filter(child => entries[child].falls_under.includes(id))
 
 // Every element is made here. append() takes strings as plain text, never as HTML.

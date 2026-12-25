@@ -6,6 +6,7 @@
   "falls_under": [
     "risk-communication"
   ],
+  "order": 2,
   "to_know": [
     {
       "list": "About AI risk",

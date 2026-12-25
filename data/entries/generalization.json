@@ -4,6 +4,7 @@
   "falls_under": [
     "machine-learning"
   ],
+  "order": 5,
   "to_know": [
     {
       "list": "When the data changes",
