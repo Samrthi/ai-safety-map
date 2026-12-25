@@ -55,8 +55,7 @@ article:empty::before { content: "Nothing found" }
 <script>
 // GitHub Pages puts in everything under data/ when it builds the site.
 const { entries, resources, lists, 'people-and-orgs': people } = {{ site.data | jsonify | replace: "<", "\u003c" }}
-const order = id => entries[id].order ?? Infinity
-const ids = Object.keys(entries).sort((a, b) => order(a) - order(b) || entries[a].name.localeCompare(entries[b].name))
+const ids = Object.keys(entries).sort((a, b) => entries[a].name.localeCompare(entries[b].name))
 const under = id => ids.filter(child => entries[child].falls_under.includes(id))
 const curriculums = Object.keys(lists).sort((a, b) => lists[a].title.localeCompare(lists[b].title))
 
@@ -66,6 +65,14 @@ const textsOf = ({ resources, chapters }) => [...new Set([...resources, ...chapt
 const chosen = Object.groupBy(curriculums.flatMap(id => textsOf(lists[id])), id => id)
 const times = id => chosen[id]?.length ?? 0
 const texts = Object.keys(resources).sort((a, b) => times(b) - times(a) || resources[a].title.localeCompare(resources[b].title))
+// The pages of a curriculum itself: their address begins with that of the curriculum. All other texts in it are external.
+const own = (id, course) => resources[id].link.startsWith(lists[course].link.replace(/\/?$/, '/'))
+const home = {}
+const settle = (part, course, path) => {
+  for (const id of part.resources) if (own(id, course)) home[id] = { path, by: lists[course].by }
+  for (const chapter of part.chapters) settle(chapter, course, path + ' › ' + chapter.title)
+}
+for (const id of curriculums) settle(lists[id], id, lists[id].title)
 
 // Every element is made here. append() takes strings as plain text, never as HTML.
 const make = (tag, inside, props) => {
@@ -85,7 +92,7 @@ const row = (head, inside, props = { open: true }) => inside.length
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
 
-// The facts about a text. The authors are left out if they are those of the curriculum around it.
+// The facts about a text. A page of a curriculum says where it stands, and names its authors only if they are not those of the curriculum.
 const months = ' Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 const date = written => {
   const [year, month, day] = (written ?? '').split('-')
@@ -97,9 +104,10 @@ const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minut
 const facts = (id, course) => {
   const { by, published, type, other_versions = [] } = resources[id]
   return {
-    by: String(by) == String(course?.by) ? '' : names(by.slice(0, 3)).join(', ') + (by.length > 3 ? ' and others' : ''),
+    place: course && own(id, course) ? '' : home[id]?.path,
+    by: String(by) == String(home[id]?.by) ? '' : names(by.slice(0, 3)).join(', ') + (by.length > 3 ? ' and others' : ''),
     date: date(published),
-    type,
+    type: home[id] ? '' : type,
     length: howLong(resources[id]),
     others: other_versions.map(other => make('span', [make('a', other.type, { href: other.link }), ' ' + howLong(other)]))
   }
@@ -107,8 +115,8 @@ const facts = (id, course) => {
 
 // A text looks the same everywhere. A tap next to its title shows what it does for which entries.
 const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
-const text = (id, shown = facts(id)) => row(
-  [make('a', resources[id].title, { href: resources[id].link }), make('p', joined(Object.values(shown).flat(), ' · '))],
+const text = (id, shown = facts(id), mark = '') => row(
+  [make('a', resources[id].title + mark, { href: resources[id].link }), make('p', joined(Object.values(shown).flat(), ' · '))],
   Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')])),
   { className: 'by-hand' })
 
@@ -159,10 +167,13 @@ const entry = id => [
 ]
 
 const course = id => make('a', lists[id].title, { href: '#curriculums/' + id })
-const about = id => make('p', joined([names(lists[id].by).join(', '), textsOf(lists[id]).length + ' texts', 'list updated ' + date(lists[id].checked_on)], ' · '))
+const about = id => {
+  const all = textsOf(lists[id]), pages = all.filter(text => own(text, id)).length, external = all.length - pages
+  return make('p', joined([names(lists[id].by).join(', '), pages && pages + ' pages', external && external + ' external texts ↗', 'list updated ' + date(lists[id].checked_on)], ' · '))
+}
 // A chapter opens its page in the course, if it has one. "Optional" alone says little, so it tells how many texts are in it.
 const inside = (part, course) => [
-  ...part.resources.map(id => text(id, facts(id, course))),
+  ...part.resources.map(id => text(id, facts(id, course), own(id, course) ? '' : '\u00a0↗')),
   ...part.chapters.map(chapter => row(chapter.link ? make('a', chapter.title, { href: chapter.link })
     : chapter.title == 'Optional' ? `Optional (${chapter.resources.length})` : chapter.title, inside(chapter, course)))
 ]
@@ -170,7 +181,7 @@ const curriculum = id => [
   make('p', [make('a', 'Curriculums', { href: '#curriculums' }), ' › ']),
   make('h1', make('a', lists[id].title, { href: lists[id].link })),
   about(id),
-  make('nav', inside(lists[id], lists[id]))
+  make('nav', inside(lists[id], id))
 ]
 
 // Search looks at words without upper case, accents and punctuation. Each word typed has to begin a word.
@@ -186,10 +197,10 @@ const results = words => {
   return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
     list(link(id), hits.map(hit => hit.item ? line(hit.item) : otherNames(id))))
 }
-// A text is found by its title, authors, types, platform, year and entries.
+// A text is found by its title, authors, types, platform, year and entries, a page of a curriculum also by its chapter.
 const has = words => id => {
   const it = resources[id], topics = Object.keys(does).flatMap(way => it[way]).map(id => entries[id].name)
-  const text = plain([it.title, ...names(it.by), it.type, ...(it.other_versions ?? []).map(other => other.type), it.platform, it.published?.slice(0, 4), ...topics].join(' '))
+  const text = plain([it.title, ...names(it.by), it.type, ...(it.other_versions ?? []).map(other => other.type), it.platform, home[id]?.path, it.published?.slice(0, 4), ...topics].join(' '))
   return words.every(word => text.includes(' ' + word))
 }
 const find = {
