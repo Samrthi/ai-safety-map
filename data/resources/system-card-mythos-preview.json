@@ -24,7 +24,8 @@
     "frontier-safety-frameworks",
     "capability-evaluations",
     "prompt-injection",
-    "internal-deployment"
+    "internal-deployment",
+    "risk-assessment"
   ],
   "comments_on": [],
   "evidence_for": [
@@ -33,6 +34,7 @@
     "situational-awareness",
     "biological-risk",
     "cyber-risk",
-    "deception"
+    "deception",
+    "interpretability"
   ]
 }

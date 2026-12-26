@@ -271,16 +271,10 @@
     },
     {
       "title": "Unit 6: Finding Your Leverage Point",
-      "resources": [],
+      "resources": [
+        "finding-your-leverage-point"
+      ],
       "chapters": [
-        {
-          "title": "Finding Your Leverage Point",
-          "link": "https://bluedot.org/courses/ai-governance/6/1",
-          "resources": [
-            "finding-your-leverage-point"
-          ],
-          "chapters": []
-        },
         {
           "title": "More Career Resources",
           "link": "https://bluedot.org/courses/ai-governance/6/2",

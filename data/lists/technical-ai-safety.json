@@ -9,16 +9,10 @@
   "chapters": [
     {
       "title": "Unit 1: The technical challenge with AI",
-      "resources": [],
+      "resources": [
+        "making-ai-go-well"
+      ],
       "chapters": [
-        {
-          "title": "Making AI go well",
-          "link": "https://bluedot.org/courses/technical-ai-safety/1/1",
-          "resources": [
-            "making-ai-go-well"
-          ],
-          "chapters": []
-        },
         {
           "title": "What might success look like?",
           "link": "https://bluedot.org/courses/technical-ai-safety/1/2",
@@ -326,16 +320,10 @@
     },
     {
       "title": "Unit 6: Start contributing",
-      "resources": [],
+      "resources": [
+        "your-next-steps"
+      ],
       "chapters": [
-        {
-          "title": "Your next steps",
-          "link": "https://bluedot.org/courses/technical-ai-safety/6/1",
-          "resources": [
-            "your-next-steps"
-          ],
-          "chapters": []
-        },
         {
           "title": "Choose your focus",
           "link": "https://bluedot.org/courses/technical-ai-safety/6/2",

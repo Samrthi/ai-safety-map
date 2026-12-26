@@ -37,7 +37,8 @@
     "evaluation-gaming",
     "chain-of-thought-monitoring",
     "generalization",
-    "deception"
+    "deception",
+    "post-training"
   ],
   "comments_on": [],
   "evidence_for": []

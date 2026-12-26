@@ -131,16 +131,10 @@
     },
     {
       "title": "Unit 4: Write up and share your work",
-      "resources": [],
+      "resources": [
+        "prioritise-writing-and-sharing"
+      ],
       "chapters": [
-        {
-          "title": "Prioritise writing and sharing",
-          "link": "https://bluedot.org/courses/technical-ai-safety-project/4/1",
-          "resources": [
-            "prioritise-writing-and-sharing"
-          ],
-          "chapters": []
-        },
         {
           "title": "How to write well",
           "link": "https://bluedot.org/courses/technical-ai-safety-project/4/2",
@@ -172,16 +166,10 @@
     },
     {
       "title": "Unit 5: Project demo",
-      "resources": [],
+      "resources": [
+        "evaluation-criteria"
+      ],
       "chapters": [
-        {
-          "title": "Evaluation criteria",
-          "link": "https://bluedot.org/courses/technical-ai-safety-project/5/1",
-          "resources": [
-            "evaluation-criteria"
-          ],
-          "chapters": []
-        },
         {
           "title": "Submit your project",
           "link": "https://bluedot.org/courses/technical-ai-safety-project/5/2",

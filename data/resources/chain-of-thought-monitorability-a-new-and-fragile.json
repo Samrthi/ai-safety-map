@@ -53,7 +53,8 @@
   "platform": "arXiv",
   "published": "2025-07-15",
   "explains": [
-    "chain-of-thought-monitoring"
+    "chain-of-thought-monitoring",
+    "reasoning"
   ],
   "comments_on": [
     "monitoring"

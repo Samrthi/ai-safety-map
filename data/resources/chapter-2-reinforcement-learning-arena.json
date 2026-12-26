@@ -13,7 +13,8 @@
   "platform": "ARENA",
   "published": null,
   "explains": [
-    "reinforcement-learning"
+    "reinforcement-learning",
+    "post-training"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -14,7 +14,9 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
-  "explains": [],
+  "explains": [
+    "transformers"
+  ],
   "comments_on": [],
   "evidence_for": [
     "mechanistic-interpretability",
