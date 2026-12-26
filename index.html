@@ -11,7 +11,7 @@
 body { margin: 1rem; overflow-wrap: break-word }
 header, article { max-width: 38rem; margin: auto }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem }
-header nav { display: flex; gap: 1.25rem; margin-right: auto }
+header nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-right: auto }
 [aria-current] { font-weight: 600; border-bottom: 3px solid var(--blue) }
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
 button + button { margin-left: .75rem }
@@ -19,15 +19,16 @@ input { flex: 1 100% }
 a { color: inherit; text-decoration: none; padding: .6rem 0 }
 a:hover { text-decoration: underline }
 article :is(h1, h2, div, summary, .by-hand) a { color: var(--blue) }
+:is(p, span) > a[href^="#people/"] { padding: .2rem 0; color: inherit; text-decoration: underline #888; text-underline-offset: .2em } /* not blue, so that titles stand out */
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
 p { margin: 0 }
 p, summary::before, header a:not([aria-current]) { color: light-dark(#595959, #adadad) }
 main > nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
-article > nav { margin-top: 1rem }
+article > nav, * + table { margin-top: 1rem }
 nav summary ~ * { margin-left: 1.25rem }
 div, summary { padding: .4rem 0 }
-:is(div, summary, .by-hand) > p { font-size: .95em; line-height: 1.4 }
+:is(div, summary, .by-hand) > p { font-size: .95em; line-height: 1.6 }
 :is(div, summary, .by-hand) > p a { padding: .2rem 0 }
 summary { list-style: none; cursor: pointer }
 :not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem; position: relative } /* above the title, so that a tap on it never hits the link */
@@ -36,22 +37,23 @@ summary + p { margin-top: -.4rem }
 details > p:last-child { margin-bottom: .4rem }
 table { width: 100%; border-spacing: 0 }
 th, td { padding: 0; text-align: left; vertical-align: top; border-bottom: 1px solid light-dark(#ddd, #444) }
-th { position: sticky; top: 0; background: Canvas; font-weight: normal }
+th { position: sticky; top: 0; z-index: 1; background: Canvas; font-weight: normal } /* above every +, or Safari needs seconds to draw a long table */
 td { font-size: .9rem; line-height: 1.4 }
 td:first-child { width: 100%; overflow-wrap: anywhere }
+td:nth-child(2):where(:nth-last-child(2)) { min-width: 7.2rem } /* so that the longest type of an organisation takes two lines, not four */
 @media (min-width: 60rem) {
-  body:has(table) :is(header, article) { max-width: 75rem }
+  body:has(td:nth-child(4)) :is(header, article) { max-width: 75rem }
   td:nth-child(2) { min-width: 16rem }
   th, td:nth-child(n+3) { white-space: nowrap }
 }
-td + td { padding: .4rem 0 0 .5rem; font-size: .85rem; color: light-dark(#595959, #adadad) }
+td + td { padding: .4rem 0 .4rem .5rem; font-size: .85rem; color: light-dark(#595959, #adadad) }
 th button { border: 0; padding: .3rem 0; font-size: .85rem; text-align: left }
 th + th button { padding-left: .5rem }
 article:empty::before { content: "Nothing found" }
 </style>
 
 <header>
-  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a></nav>
+  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a><a href="#people">People</a></nav>
   <span><button id="less">Less</button><button id="more">More</button></span>
   <input id="search" type="search" placeholder="Search" autocorrect="off" spellcheck="false">
 </header>
@@ -72,6 +74,11 @@ const textsOf = ({ resources, chapters }) => [...new Set([...resources, ...chapt
 const chosen = Object.groupBy(collections.flatMap(id => textsOf(lists[id])), id => id)
 const times = id => chosen[id]?.length ?? 0
 const texts = Object.keys(resources).sort((a, b) => times(b) - times(a) || resources[a].title.localeCompare(resources[b].title))
+// The texts of each person and organisation. Those with the most texts come first, then A to Z.
+const textsBy = {}
+for (const id of texts) for (const author of resources[id].by) (textsBy[author] ??= []).push(id)
+const count = id => textsBy[id]?.length ?? 0
+const everybody = Object.keys(people).sort((a, b) => count(b) - count(a) || people[a].name.localeCompare(people[b].name))
 // The pages of a collection itself: their address begins with that of the collection. All other texts in it are external.
 const own = (id, course) => main(id).url.startsWith(lists[course].link.replace(/\/?$/, '/'))
 const home = {}
@@ -89,6 +96,7 @@ const make = (tag, inside, props) => {
   return node
 }
 const link = id => make('a', entries[id].name, { href: '#' + id })
+const author = id => make('a', people[id].name, { href: '#people/' + id })
 const source = id => make('a', main(id).type, { href: main(id).url, title: resources[id].title })
 const list = (title, rows) => rows.length ? [make('h2', title), ...rows] : []
 const joined = (parts, between) => parts.filter(Boolean).flatMap((part, i) => i ? [between, part] : part)
@@ -109,14 +117,15 @@ const date = written => {
 const names = by => by.map(id => people[id].name)
 const { format } = new Intl.NumberFormat('en', { maximumSignificantDigits: 2 })
 const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + '\u00a0min' : ''
-const authors = id => names(resources[id].by.slice(0, 3)).join(', ') + (resources[id].by.length > 3 ? ' and others' : '')
+// A row names three authors at most. The others are behind the +.
+const authors = (id, { by } = resources[id]) => by.length ? make('span', [...joined(by.slice(0, 3).map(author), ', '), by.length > 3 ? ' and others' : '']) : ''
 const facts = (id, course) => {
   const { by, published, links: [link, ...others] } = resources[id]
   return {
     place: course && own(id, course) ? '' : home[id]?.path,
     by: String(by) == String(home[id]?.by) ? '' : authors(id),
     date: date(published),
-    type: home[id] ? '' : link.type,
+    type: link.type,
     length: howLong(link),
     others: others.map(other => make('span', [make('a', other.type, { href: other.url }), ' ' + howLong(other)]))
   }
@@ -128,42 +137,47 @@ const text = (id, shown = facts(id), mark = '') => row(
   [make('a', resources[id].title + mark, { href: main(id).url }), make('p', joined(Object.values(shown).flat(), ' · '))],
   [
     ...(resources[id].about ? [make('p', resources[id].about)] : []),
-    ...Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')]))
+    ...Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')])),
+    ...(resources[id].by.length > 3 ? [make('p', ['Other authors: ', ...joined(resources[id].by.slice(3).map(author), ', ')])] : [])
   ],
   { className: 'by-hand' })
 
-// The table of texts. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last.
-// Where there is little room, authors and type stand below the title.
-const wide = matchMedia('(min-width: 60rem)')
-const columns = {
-  Text: id => resources[id].title,
-  Authors: id => authors(id) || null,
-  Type: id => facts(id).type || null,
-  Date: id => resources[id].published,
-  Length: id => main(id).words ?? (main(id).minutes && main(id).minutes * 200), // a minute of audio is about 200 words
-  'Collec\u00adtions': times
-}
+// A table. A row has for each column what it sorts by and, if that is something else, what it shows. At first the last column counts, the most first.
+// A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order.
 const { compare } = new Intl.Collator('en', { numeric: true })
-let sorted = times, up = false
-const table = ids => {
-  const head = Object.entries(columns).filter(([name]) => wide.matches || name != 'Authors' && name != 'Type').map(([name, value]) => make('th', make('button', (value == sorted ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
-    up = value == sorted ? !up : name != 'Date' && value != times
-    sorted = value
-    renew()
+const orders = {}
+const table = (address, rows) => {
+  if (!rows.length) return []
+  const columns = Object.keys(rows[0]), most = columns.at(-1)
+  const { by, up } = columns.includes(orders[address]?.by) ? orders[address] : { by: most }
+  const head = columns.map(name => make('th', make('button', (name == by ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
+    orders[address] = { by: name, up: name == by ? !up : name != 'Date' && name != most }
+    renew([address])
   } })))
-  const rows = ids.sort((a, b) => (sorted(a) == null) - (sorted(b) == null) || (up ? 1 : -1) * compare(sorted(a), sorted(b))).map(id => {
-    const { place, by, type, others, date, length } = facts(id)
-    const first = wide.matches ? [text(id, { place, others }), authors(id), type] : [text(id, { place, by, type, others })]
-    return make('tr', [...first, date, length, times(id)].map(cell => make('td', cell)))
-  })
-  return rows.length ? [make('table', [make('tr', head), ...rows])] : []
+  const value = row => row[by][0]
+  rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
+  return [make('table', [make('tr', head), ...rows.map(row => make('tr', Object.values(row).map(cell => make('td', cell.at(-1)))))])]
 }
-const renew = () => {
-  delete kept.resources
+const renew = addresses => {
+  for (const address of addresses) delete kept[address]
   last = {}
   show()
 }
-wide.onchange = renew
+// Where there is little room, authors and type stand below the title. The page of a person names authors only if there are others, too.
+const wide = matchMedia('(min-width: 60rem)')
+wide.onchange = () => renew(Object.keys(kept).filter(address => kept[address].querySelector('table')))
+const textRow = person => id => {
+  const { place, by, date, type, length, others } = facts(id), { words, minutes } = main(id)
+  return {
+    Text: [resources[id].title, text(id, wide.matches ? { place, others } : { place, by: String(resources[id].by) == person ? '' : by, type, others })],
+    ...(wide.matches && { Authors: [names(resources[id].by).join(', ') || null, authors(id)], Type: [type] }),
+    Date: [resources[id].published, date],
+    Length: [words ?? (minutes && minutes * 200), length], // a minute of audio is about 200 words
+    'Collec\u00adtions': [times(id)]
+  }
+}
+const kinds = id => people[id].types.join(', ').replaceAll('-', ' ')
+const personRow = id => ({ Name: [people[id].name, make('div', author(id))], Type: [kinds(id)], Texts: [count(id)] })
 
 // The way from the tree down to an entry. An entry shows all its direct parents, and above each of them only one way up.
 const path = id => id ? [...path(entries[id].falls_under[0]), link(id), ' › '] : [make('a', 'Map', { href: '#' }), ' › ']
@@ -194,7 +208,7 @@ const entry = id => [
 const course = id => make('a', lists[id].title, { href: '#collections/' + id })
 const about = (id, updated) => {
   const all = textsOf(lists[id]), pages = all.filter(text => own(text, id)).length, external = all.length - pages
-  return make('p', joined([names(lists[id].by).join(', '), pages && pages + ' pages', external && external + ' external texts\u00a0↗', updated], ' · '))
+  return make('p', joined([lists[id].by.length && joined(lists[id].by.map(author), ', '), pages && pages + ' pages', external && external + ' external texts\u00a0↗', updated], ' · '))
 }
 // A chapter opens its page in the course, if it has one. If that page is also one of its texts, the chapter tells its length and it is not listed again.
 // "Optional" alone says little, so it tells how many texts are in it.
@@ -209,6 +223,16 @@ const collection = id => [
   make('h1', make('a', lists[id].title, { href: lists[id].link })),
   about(id, 'list updated ' + date(lists[id].checked_on)),
   make('nav', inside(lists[id], id))
+]
+
+// The page of a person or an organisation. The name leads to the home page, if there is one.
+const person = (id, { name, link, about } = people[id]) => [
+  make('p', [make('a', 'People', { href: '#people' }), ' › ']),
+  make('h1', link ? make('a', name, { href: link }) : name),
+  make('p', kinds(id)),
+  ...(about ? [make('div', about)] : []),
+  ...list('Collections', collections.filter(it => lists[it].by.includes(id)).map(it => make('div', course(it)))),
+  ...table('people/' + id, (textsBy[id] ?? []).map(textRow(id)))
 ]
 
 // Search looks at words without upper case, accents and punctuation. Each word typed has to begin a word.
@@ -232,8 +256,9 @@ const has = words => id => {
 }
 const find = {
   '': results,
-  resources: words => table(texts.filter(has(words))),
-  collections: words => collections.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id))))
+  resources: words => table('resources', texts.filter(has(words)).map(textRow())),
+  collections: words => collections.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id)))),
+  people: words => table('people', everybody.filter(id => words.every(word => plain(people[id].name + ' ' + kinds(id)).includes(' ' + word))).map(personRow))
 }
 
 // Less and More change how many levels are open. Remembered once for the tree and once for all collections.
@@ -257,10 +282,12 @@ const article = rows => make('article', rows)
 const pages = {
   '': () => tree,
   resources: () => article(find.resources([])),
-  collections: () => article(collections.map(id => make('div', [course(id), about(id)])))
+  collections: () => article(collections.map(id => make('div', [course(id), about(id)]))),
+  people: () => article(find.people([]))
 }
 for (const id of ids) pages[id] = () => article(entry(id))
 for (const id of collections) pages['collections/' + id] = () => article(collection(id))
+for (const id of everybody) pages['people/' + id] = () => article(person(id))
 const kept = {}
 let last = {}
 
