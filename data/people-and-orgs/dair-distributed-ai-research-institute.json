@@ -2,5 +2,12 @@
   "name": "DAIR (Distributed AI Research Institute)",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://dair-institute.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Institute of academics, activists and engineers who do AI research rooted in communities",
+  "sources": [
+    "https://dair-institute.org/"
   ]
 }

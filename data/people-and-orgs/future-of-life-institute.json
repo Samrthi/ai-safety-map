@@ -2,5 +2,12 @@
   "name": "Future of Life Institute",
   "types": [
     "advocacy-group"
+  ],
+  "link": "https://futureoflife.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Works to reduce extreme risks from powerful technologies, above all from AI",
+  "sources": [
+    "https://futureoflife.org/"
   ]
 }

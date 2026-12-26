@@ -2,5 +2,12 @@
   "name": "AI Futures Project",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.aifutures.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Small research group that forecasts the future of AI",
+  "sources": [
+    "https://www.aifutures.org/"
   ]
 }

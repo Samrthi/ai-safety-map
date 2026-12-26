@@ -2,5 +2,12 @@
   "name": "World Health Organization",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.who.int/",
+  "picture": null,
+  "works_on": [],
+  "about": "UN agency for health",
+  "sources": [
+    "https://www.who.int/"
   ]
 }

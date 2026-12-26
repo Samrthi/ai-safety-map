@@ -2,5 +2,12 @@
   "name": "Center for AI Safety",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://safe.ai/",
+  "picture": null,
+  "works_on": [],
+  "about": "Works to reduce large-scale risks from AI through research, field-building and safety standards",
+  "sources": [
+    "https://safe.ai/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "The Tech Oversight Project",
   "types": [
     "advocacy-group"
+  ],
+  "link": "https://techoversight.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Campaign group against the power of the big technology companies",
+  "sources": [
+    "https://techoversight.org/"
   ]
 }

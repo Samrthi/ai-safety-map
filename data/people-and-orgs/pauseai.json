@@ -2,5 +2,12 @@
   "name": "PauseAI",
   "types": [
     "advocacy-group"
+  ],
+  "link": "https://pauseai.info/",
+  "picture": null,
+  "works_on": [],
+  "about": "Campaign for an international pause in building advanced AI until it is safe",
+  "sources": [
+    "https://pauseai.info/"
   ]
 }

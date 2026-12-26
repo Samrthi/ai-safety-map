@@ -2,5 +2,12 @@
   "name": "Manifund",
   "types": [
     "funder"
+  ],
+  "link": "https://manifund.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Platform where people fund charitable projects quickly and in the open",
+  "sources": [
+    "https://manifund.org/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "FutureSearch",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://futuresearch.ai/",
+  "picture": null,
+  "works_on": [],
+  "about": "Company that makes forecasts with AI and publishes its track record",
+  "sources": [
+    "https://futuresearch.ai/"
   ]
 }

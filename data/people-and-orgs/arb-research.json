@@ -2,5 +2,12 @@
   "name": "Arb Research",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://arbresearch.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Consultancy that does research on forecasting, machine learning, theory and policy",
+  "sources": [
+    "https://arbresearch.com/"
   ]
 }

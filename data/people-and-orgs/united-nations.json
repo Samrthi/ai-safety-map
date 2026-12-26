@@ -2,5 +2,12 @@
   "name": "United Nations",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.un.org/en/",
+  "picture": null,
+  "works_on": [],
+  "about": "International organisation of nearly all countries, for peace, human rights and development",
+  "sources": [
+    "https://www.un.org/en/"
   ]
 }

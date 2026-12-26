@@ -2,5 +2,12 @@
   "name": "Andon Labs",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://andonlabs.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Lets AI models run organisations in the real world and tests how they behave",
+  "sources": [
+    "https://andonlabs.com/"
   ]
 }

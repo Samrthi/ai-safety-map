@@ -2,5 +2,12 @@
   "name": "Automatic Language Processing Advisory Committee",
   "types": [
     "government-or-international-body"
+  ],
+  "link": null,
+  "picture": null,
+  "works_on": [],
+  "about": "US advisory committee of the 1960s whose report assessed machine translation",
+  "sources": [
+    "https://nap.nationalacademies.org/catalog/9547/language-and-machines-computers-in-translation-and-linguistics"
   ]
 }

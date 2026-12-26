@@ -2,5 +2,12 @@
   "name": "CAISSI",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.nist.gov/caissi",
+  "picture": null,
+  "works_on": [],
+  "about": "US government center at NIST that develops evaluations and standards for advanced AI",
+  "sources": [
+    "https://www.nist.gov/caissi"
   ]
 }

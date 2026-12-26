@@ -2,5 +2,12 @@
   "name": "US Department of State",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.state.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "US foreign ministry",
+  "sources": [
+    "https://www.state.gov/"
   ]
 }

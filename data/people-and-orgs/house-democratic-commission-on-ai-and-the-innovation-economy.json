@@ -2,5 +2,12 @@
   "name": "House Democratic Commission on AI and the Innovation Economy",
   "types": [
     "government-or-international-body"
+  ],
+  "link": null,
+  "picture": null,
+  "works_on": [],
+  "about": "Commission of Democrats in the US House of Representatives that works on AI policy",
+  "sources": [
+    "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf"
   ]
 }

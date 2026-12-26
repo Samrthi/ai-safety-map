@@ -2,5 +2,12 @@
   "name": "The Midas Project",
   "types": [
     "advocacy-group"
+  ],
+  "link": "https://www.themidasproject.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonprofit watchdog that wants AI to benefit everybody, not just the companies that develop it",
+  "sources": [
+    "https://www.themidasproject.com/"
   ]
 }

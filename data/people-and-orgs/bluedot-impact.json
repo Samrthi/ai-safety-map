@@ -2,5 +2,12 @@
   "name": "BlueDot Impact",
   "types": [
     "field-building"
+  ],
+  "link": "https://bluedot.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Offers free courses, grants and programmes to people who want to help make AI go well",
+  "sources": [
+    "https://bluedot.org/"
   ]
 }

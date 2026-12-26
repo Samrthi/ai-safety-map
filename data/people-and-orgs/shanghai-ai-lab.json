@@ -2,5 +2,12 @@
   "name": "Shanghai AI Lab",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.shlab.org.cn/en",
+  "picture": null,
+  "works_on": [],
+  "about": "AI research laboratory in Shanghai",
+  "sources": [
+    "https://www.shlab.org.cn/en"
   ]
 }

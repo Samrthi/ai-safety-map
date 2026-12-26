@@ -2,5 +2,12 @@
   "name": "The Rockefeller Foundation",
   "types": [
     "funder"
+  ],
+  "link": "https://www.rockefellerfoundation.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "US foundation that works for good jobs, food, health and livelihoods worldwide",
+  "sources": [
+    "https://www.rockefellerfoundation.org/"
   ]
 }

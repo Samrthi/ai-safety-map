@@ -2,5 +2,12 @@
   "name": "LASR Labs",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.arcadiaimpact.org/lasr",
+  "picture": null,
+  "works_on": [],
+  "about": "London research programme on technical AI safety, part of Arcadia Impact",
+  "sources": [
+    "https://www.arcadiaimpact.org/lasr"
   ]
 }

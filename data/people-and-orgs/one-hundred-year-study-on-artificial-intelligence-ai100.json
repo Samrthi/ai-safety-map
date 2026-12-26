@@ -2,5 +2,12 @@
   "name": "One Hundred Year Study on Artificial Intelligence (AI100)",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://ai100.stanford.edu/",
+  "picture": null,
+  "works_on": [],
+  "about": "Stanford project that publishes a study on the state of AI every five years",
+  "sources": [
+    "https://ai100.stanford.edu/"
   ]
 }

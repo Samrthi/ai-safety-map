@@ -2,5 +2,12 @@
   "name": "Anthropic",
   "types": [
     "frontier-lab"
+  ],
+  "link": "https://www.anthropic.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "AI company that develops the Claude models and does research on AI safety",
+  "sources": [
+    "https://www.anthropic.com/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "Center for Human-Compatible AI (CHAI)",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://humancompatible.ai/",
+  "picture": null,
+  "works_on": [],
+  "about": "Technical research lab on the theory, practice and policy of beneficial AI",
+  "sources": [
+    "https://humancompatible.ai/"
   ]
 }

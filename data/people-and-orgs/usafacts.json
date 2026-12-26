@@ -2,5 +2,12 @@
   "name": "USAFacts",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://usafacts.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonpartisan site that makes US government data easy to understand",
+  "sources": [
+    "https://usafacts.org/"
   ]
 }

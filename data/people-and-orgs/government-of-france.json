@@ -2,5 +2,10 @@
   "name": "Government of France",
   "types": [
     "government-or-international-body"
-  ]
+  ],
+  "link": "https://www.info.gouv.fr/",
+  "picture": null,
+  "works_on": [],
+  "about": null,
+  "sources": []
 }

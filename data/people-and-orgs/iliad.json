@@ -2,5 +2,12 @@
   "name": "Iliad",
   "types": [
     "field-building"
+  ],
+  "link": "https://www.iliad.ac/",
+  "picture": null,
+  "works_on": [],
+  "about": "Works on the basic problems of technical AI alignment and trains new researchers",
+  "sources": [
+    "https://www.iliad.ac/"
   ]
 }

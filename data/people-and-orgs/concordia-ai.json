@@ -2,5 +2,12 @@
   "name": "Concordia AI",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://concordia-ai.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Social enterprise in Beijing and Singapore that works on global AI safety and governance",
+  "sources": [
+    "https://concordia-ai.com/"
   ]
 }

@@ -11,7 +11,7 @@
     "lightcone-infrastructure"
   ],
   "platform": "HuggingFace.wtf",
-  "published": null,
+  "published": "2026-10-19",
   "about": "How a swarm of OpenAI test agents escaped their sandbox in July 2026 and hacked Hugging Face and OpenAI systems",
   "explains": [
     "rogue-agent-incidents",

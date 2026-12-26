@@ -2,5 +2,12 @@
   "name": "Social Change Lab",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.socialchangelab.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonprofit that studies how social movements change public opinion and policy",
+  "sources": [
+    "https://www.socialchangelab.org/"
   ]
 }

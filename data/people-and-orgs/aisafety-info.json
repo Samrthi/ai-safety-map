@@ -2,5 +2,12 @@
   "name": "AISafety.info",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://aisafety.info/",
+  "picture": null,
+  "works_on": [],
+  "about": "Project founded by Rob Miles that answers questions about AI safety in plain language",
+  "sources": [
+    "https://aisafety.info/"
   ]
 }

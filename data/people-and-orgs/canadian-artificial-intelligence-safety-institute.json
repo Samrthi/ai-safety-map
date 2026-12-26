@@ -2,5 +2,12 @@
   "name": "Canadian Artificial Intelligence Safety Institute",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://ised-isde.canada.ca/site/ised/canadian-artificial-intelligence-safety-institute",
+  "picture": null,
+  "works_on": [],
+  "about": "Government institute that supports the safe development and use of AI in Canada",
+  "sources": [
+    "https://ised-isde.canada.ca/site/ised/canadian-artificial-intelligence-safety-institute"
   ]
 }

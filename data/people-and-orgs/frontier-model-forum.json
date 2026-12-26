@@ -2,5 +2,12 @@
   "name": "Frontier Model Forum",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.frontiermodelforum.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Industry body founded by Anthropic, Google, Microsoft and OpenAI to make frontier AI safer",
+  "sources": [
+    "https://www.frontiermodelforum.org/"
   ]
 }

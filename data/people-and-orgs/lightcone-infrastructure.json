@@ -2,5 +2,12 @@
   "name": "Lightcone Infrastructure",
   "types": [
     "field-building"
+  ],
+  "link": "https://www.lightconeinfrastructure.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Builds services, places and community for people who help humanity through this century, for example LessWrong",
+  "sources": [
+    "https://www.lightconeinfrastructure.com/"
   ]
 }

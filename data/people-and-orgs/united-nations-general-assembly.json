@@ -2,5 +2,12 @@
   "name": "United Nations General Assembly",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.un.org/en/ga/",
+  "picture": null,
+  "works_on": [],
+  "about": "Assembly of all member states of the United Nations",
+  "sources": [
+    "https://www.un.org/en/ga/"
   ]
 }

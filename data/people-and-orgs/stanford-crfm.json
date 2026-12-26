@@ -2,5 +2,12 @@
   "name": "Stanford CRFM",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://crfm.stanford.edu/",
+  "picture": null,
+  "works_on": [],
+  "about": "Stanford research center on foundation models",
+  "sources": [
+    "https://crfm.stanford.edu/"
   ]
 }

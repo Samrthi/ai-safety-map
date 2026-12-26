@@ -2,5 +2,12 @@
   "name": "Renaissance Philanthropy",
   "types": [
     "funder"
+  ],
+  "link": "https://www.renaissancephilanthropy.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonprofit that sets up philanthropic funds for science and technology, each for a limited time",
+  "sources": [
+    "https://www.renaissancephilanthropy.org/"
   ]
 }

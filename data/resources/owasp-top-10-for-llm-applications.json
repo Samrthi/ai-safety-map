@@ -10,7 +10,7 @@
     "owasp"
   ],
   "platform": "OWASP",
-  "published": null,
+  "published": "2024-11-17",
   "explains": [
     "ai-security",
     "prompt-injection",

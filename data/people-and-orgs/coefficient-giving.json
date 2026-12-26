@@ -2,5 +2,12 @@
   "name": "Coefficient Giving",
   "types": [
     "funder"
+  ],
+  "link": "https://coefficientgiving.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Philanthropic funder and adviser, until 2025 called Open Philanthropy",
+  "sources": [
+    "https://coefficientgiving.org/about-us/"
   ]
 }

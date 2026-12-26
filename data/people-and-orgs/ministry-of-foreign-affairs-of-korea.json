@@ -2,5 +2,12 @@
   "name": "Ministry of Foreign Affairs of Korea",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.mofa.go.kr/eng/index.do",
+  "picture": null,
+  "works_on": [],
+  "about": "South Korea's foreign ministry",
+  "sources": [
+    "https://www.mofa.go.kr/eng/index.do"
   ]
 }

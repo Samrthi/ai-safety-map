@@ -2,5 +2,12 @@
   "name": "AI Impacts",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://aiimpacts.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Research project on when AI reaches human level and what follows, known for its large surveys of AI researchers",
+  "sources": [
+    "https://aiimpacts.org/"
   ]
 }

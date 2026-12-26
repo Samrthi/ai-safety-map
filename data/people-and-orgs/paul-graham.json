@@ -2,5 +2,10 @@
   "name": "Paul Graham",
   "types": [
     "person"
-  ]
+  ],
+  "link": null,
+  "picture": null,
+  "works_on": [],
+  "about": null,
+  "sources": []
 }

@@ -2,5 +2,12 @@
   "name": "Department for Science, Innovation and Technology",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology",
+  "picture": null,
+  "works_on": [],
+  "about": "UK government department that existed until 2026, when its tasks were split between other departments",
+  "sources": [
+    "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology"
   ]
 }

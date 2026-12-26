@@ -2,5 +2,12 @@
   "name": "State Council of China",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://english.www.gov.cn/",
+  "picture": null,
+  "works_on": [],
+  "about": "China's central government",
+  "sources": [
+    "https://english.www.gov.cn/"
   ]
 }

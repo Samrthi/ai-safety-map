@@ -2,5 +2,12 @@
   "name": "CISA",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.cisa.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "US agency for cybersecurity and the protection of critical infrastructure",
+  "sources": [
+    "https://www.cisa.gov/"
   ]
 }

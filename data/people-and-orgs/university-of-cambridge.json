@@ -2,5 +2,12 @@
   "name": "University of Cambridge",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.cam.ac.uk/",
+  "picture": null,
+  "works_on": [],
+  "about": "Research university in Cambridge, England",
+  "sources": [
+    "https://www.cam.ac.uk/"
   ]
 }

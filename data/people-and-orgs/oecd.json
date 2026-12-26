@@ -2,5 +2,12 @@
   "name": "OECD",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.oecd.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Organisation of mostly wealthy countries that works on economic and social policy",
+  "sources": [
+    "https://www.oecd.org/"
   ]
 }

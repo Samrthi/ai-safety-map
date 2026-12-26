@@ -2,5 +2,12 @@
   "name": "Google",
   "types": [
     "frontier-lab"
+  ],
+  "link": "https://about.google/",
+  "picture": null,
+  "works_on": [],
+  "about": "Technology company behind Google Search, Android and the Gemini models",
+  "sources": [
+    "https://about.google/"
   ]
 }

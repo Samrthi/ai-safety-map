@@ -2,5 +2,12 @@
   "name": "ARENA",
   "types": [
     "field-building"
+  ],
+  "link": "https://www.arena.education/",
+  "picture": null,
+  "works_on": [],
+  "about": "Programme that trains people for work in technical AI safety",
+  "sources": [
+    "https://www.arena.education/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "NATO",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.nato.int/en",
+  "picture": null,
+  "works_on": [],
+  "about": "Defence alliance of 32 countries in Europe and North America",
+  "sources": [
+    "https://www.nato.int/en"
   ]
 }

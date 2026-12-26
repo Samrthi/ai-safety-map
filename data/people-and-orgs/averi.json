@@ -2,5 +2,12 @@
   "name": "AVERI",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.averi.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Institute that works to make audits of frontier AI effective and universal",
+  "sources": [
+    "https://www.averi.org/"
   ]
 }

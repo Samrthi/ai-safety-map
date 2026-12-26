@@ -6,7 +6,12 @@
   "additionalProperties": false,
   "required": [
     "name",
-    "types"
+    "types",
+    "link",
+    "picture",
+    "works_on",
+    "about",
+    "sources"
   ],
   "properties": {
     "name": {
@@ -28,7 +33,49 @@
           "field-building"
         ]
       }
+    },
+    "link": {
+      "description": "Home page of the organisation. null for people.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "picture": {
+      "description": "A headshot or a logo. null if there is none.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "works_on": {
+      "description": "IDs of the entries they work on, each the highest-level entry it can be.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "about": {
+      "description": "Free text: for example a summary of the organisation, or some personal context on the person. null if there is none.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "sources": {
+      "description": "Where the content came from.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
     }
   },
-  "description": "Public part: name and type only. Picture, works on, about and sources are in the private repo, in a file with the same ID."
+  "description": "For people, everything except name and type stays empty."
 }

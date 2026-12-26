@@ -2,5 +2,12 @@
   "name": "Oxford China Policy Lab",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://oxfordchinapolicylab.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Group of researchers in Oxford and London who study the risks from US-China relations",
+  "sources": [
+    "https://oxfordchinapolicylab.org/"
   ]
 }

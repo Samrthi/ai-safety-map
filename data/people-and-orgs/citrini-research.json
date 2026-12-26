@@ -2,5 +2,12 @@
   "name": "Citrini Research",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.citriniresearch.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Newsletter on stock market themes and global macro trading",
+  "sources": [
+    "https://www.citriniresearch.com/"
   ]
 }

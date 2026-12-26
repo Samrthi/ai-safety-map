@@ -2,5 +2,12 @@
   "name": "Meta",
   "types": [
     "frontier-lab"
+  ],
+  "link": "https://about.meta.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Technology company behind Facebook, Instagram, WhatsApp and Threads",
+  "sources": [
+    "https://about.meta.com/"
   ]
 }

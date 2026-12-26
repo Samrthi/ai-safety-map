@@ -2,5 +2,12 @@
   "name": "xAI",
   "types": [
     "frontier-lab"
+  ],
+  "link": "https://x.ai/",
+  "picture": null,
+  "works_on": [],
+  "about": "AI company that develops the Grok models",
+  "sources": [
+    "https://x.ai/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "Horizon Institute for Public Service",
   "types": [
     "field-building"
+  ],
+  "link": "https://horizonpublicservice.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonprofit that brings technology experts into US government jobs",
+  "sources": [
+    "https://horizonpublicservice.org/"
   ]
 }

@@ -2,5 +2,10 @@
   "name": "Government of South Korea",
   "types": [
     "government-or-international-body"
-  ]
+  ],
+  "link": "https://www.korea.kr/",
+  "picture": null,
+  "works_on": [],
+  "about": null,
+  "sources": []
 }

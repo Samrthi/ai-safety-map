@@ -2,5 +2,12 @@
   "name": "RAND Corporation",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://www.rand.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "US nonprofit that does research and analysis for better policy, from health to national security",
+  "sources": [
+    "https://www.rand.org/"
   ]
 }

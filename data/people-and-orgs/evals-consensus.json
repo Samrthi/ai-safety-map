@@ -2,5 +2,12 @@
   "name": "Evals Consensus",
   "types": [
     "research-organisation"
+  ],
+  "link": null,
+  "picture": null,
+  "works_on": [],
+  "about": "Group of experts who agreed on 27 practices for good AI evaluations",
+  "sources": [
+    "https://evals-consensus.ai/endorse/"
   ]
 }

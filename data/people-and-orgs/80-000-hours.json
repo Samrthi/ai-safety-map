@@ -2,5 +2,12 @@
   "name": "80,000 Hours",
   "types": [
     "field-building"
+  ],
+  "link": "https://80000hours.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Gives career advice, with research, a podcast and advisors, to people who want to reduce the risks from AI",
+  "sources": [
+    "https://80000hours.org/"
   ]
 }

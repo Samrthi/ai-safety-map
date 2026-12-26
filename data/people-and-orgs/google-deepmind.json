@@ -2,5 +2,12 @@
   "name": "Google DeepMind",
   "types": [
     "frontier-lab"
+  ],
+  "link": "https://deepmind.google/",
+  "picture": null,
+  "works_on": [],
+  "about": "Google's AI research lab, which develops the Gemini models",
+  "sources": [
+    "https://deepmind.google/"
   ]
 }

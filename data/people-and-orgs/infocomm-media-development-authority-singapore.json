@@ -2,5 +2,12 @@
   "name": "Infocomm Media Development Authority (Singapore)",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.imda.gov.sg/",
+  "picture": null,
+  "works_on": [],
+  "about": "Singapore's agency for developing and regulating the digital economy",
+  "sources": [
+    "https://www.imda.gov.sg/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "National Security Commission on Artificial Intelligence",
   "types": [
     "government-or-international-body"
+  ],
+  "link": null,
+  "picture": null,
+  "works_on": [],
+  "about": "US commission whose final report of 2021 deals with AI and national security",
+  "sources": [
+    "https://cybercemetery.unt.edu/nscai/20211005231038mp_/https:/www.nscai.gov/wp-content/uploads/2021/03/Full-Report-Digital-1.pdf"
   ]
 }

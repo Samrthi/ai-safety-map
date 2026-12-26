@@ -2,5 +2,12 @@
   "name": "NASA",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.nasa.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "US space agency",
+  "sources": [
+    "https://www.nasa.gov/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "The White House",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.whitehouse.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "Office of the US President",
+  "sources": [
+    "https://www.whitehouse.gov/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "Global Nobel Laureates Assembly",
   "types": [
     "advocacy-group"
+  ],
+  "link": "https://globalnobelassembly.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Assembly of Nobel laureates that met in July 2026 on disarming AI and building peace",
+  "sources": [
+    "https://globalnobelassembly.org/"
   ]
 }

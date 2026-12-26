@@ -2,5 +2,12 @@
   "name": "National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research",
   "types": [
     "government-or-international-body"
+  ],
+  "link": null,
+  "picture": null,
+  "works_on": [],
+  "about": "US commission of the 1970s that wrote the Belmont Report on ethics in research with people",
+  "sources": [
+    "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
   ]
 }

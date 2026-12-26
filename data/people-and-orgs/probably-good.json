@@ -2,5 +2,12 @@
   "name": "Probably Good",
   "types": [
     "field-building"
+  ],
+  "link": "https://probablygood.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonprofit with free guides for finding a career that does good",
+  "sources": [
+    "https://probablygood.org/"
   ]
 }

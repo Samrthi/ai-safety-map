@@ -2,5 +2,12 @@
   "name": "TC260",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.tc260.org.cn/",
+  "picture": null,
+  "works_on": [],
+  "about": "China's national committee for cybersecurity standards",
+  "sources": [
+    "https://www.tc260.org.cn/"
   ]
 }

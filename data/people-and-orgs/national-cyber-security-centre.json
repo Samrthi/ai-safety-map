@@ -2,5 +2,12 @@
   "name": "National Cyber Security Centre",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.ncsc.gov.uk/",
+  "picture": null,
+  "works_on": [],
+  "about": "UK government centre for cybersecurity, part of the intelligence agency GCHQ",
+  "sources": [
+    "https://www.ncsc.gov.uk/"
   ]
 }

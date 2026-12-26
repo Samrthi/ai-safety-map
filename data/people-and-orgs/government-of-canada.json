@@ -2,5 +2,10 @@
   "name": "Government of Canada",
   "types": [
     "government-or-international-body"
-  ]
+  ],
+  "link": "https://www.canada.ca/en.html",
+  "picture": null,
+  "works_on": [],
+  "about": null,
+  "sources": []
 }

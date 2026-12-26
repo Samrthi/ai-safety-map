@@ -2,5 +2,10 @@
   "name": "UK Government",
   "types": [
     "government-or-international-body"
-  ]
+  ],
+  "link": "https://www.gov.uk/",
+  "picture": null,
+  "works_on": [],
+  "about": null,
+  "sources": []
 }

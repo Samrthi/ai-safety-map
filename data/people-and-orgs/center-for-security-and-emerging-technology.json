@@ -2,5 +2,12 @@
   "name": "Center for Security and Emerging Technology",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://cset.georgetown.edu/",
+  "picture": null,
+  "works_on": [],
+  "about": "Research center at Georgetown University that studies what new technologies mean for security",
+  "sources": [
+    "https://cset.georgetown.edu/"
   ]
 }

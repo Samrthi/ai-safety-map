@@ -2,5 +2,12 @@
   "name": "CeSIA",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://cesia.org/en/",
+  "picture": null,
+  "works_on": [],
+  "about": "French think tank that works to prevent major risks from AI, with research, education and policy advice",
+  "sources": [
+    "https://cesia.org/en/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "Rational Animations",
   "types": [
     "field-building"
+  ],
+  "link": "https://www.rationalanimations.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Animation studio that makes videos on complex topics",
+  "sources": [
+    "https://www.rationalanimations.com/"
   ]
 }

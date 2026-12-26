@@ -2,5 +2,12 @@
   "name": "G20",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://g20.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Forum of the world's largest economies",
+  "sources": [
+    "https://g20.org/"
   ]
 }

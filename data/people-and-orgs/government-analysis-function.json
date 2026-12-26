@@ -2,5 +2,12 @@
   "name": "Government Analysis Function",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://analysisfunction.civilservice.gov.uk/",
+  "picture": null,
+  "works_on": [],
+  "about": "Network of UK civil servants who work in government analysis",
+  "sources": [
+    "https://analysisfunction.civilservice.gov.uk/"
   ]
 }

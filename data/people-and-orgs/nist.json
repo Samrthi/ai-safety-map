@@ -2,5 +2,12 @@
   "name": "NIST",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.nist.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "US agency for measurement science, standards and technology",
+  "sources": [
+    "https://www.nist.gov/"
   ]
 }

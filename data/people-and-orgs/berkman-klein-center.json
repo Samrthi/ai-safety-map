@@ -2,5 +2,12 @@
   "name": "Berkman Klein Center",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://cyber.harvard.edu/",
+  "picture": null,
+  "works_on": [],
+  "about": "Harvard research center that studies the internet: its development, its norms and its need for laws",
+  "sources": [
+    "https://cyber.harvard.edu/"
   ]
 }

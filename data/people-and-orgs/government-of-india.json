@@ -2,5 +2,10 @@
   "name": "Government of India",
   "types": [
     "government-or-international-body"
-  ]
+  ],
+  "link": "https://www.india.gov.in/",
+  "picture": null,
+  "works_on": [],
+  "about": null,
+  "sources": []
 }

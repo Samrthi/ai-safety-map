@@ -2,5 +2,12 @@
   "name": "Holy See",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.vatican.va/",
+  "picture": null,
+  "works_on": [],
+  "about": "Government of the Catholic Church, headed by the Pope",
+  "sources": [
+    "https://www.vatican.va/"
   ]
 }

@@ -2,5 +2,12 @@
   "name": "National Telecommunications and Information Administration (NTIA)",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.ntia.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "US agency that advises the President on telecommunications and the internet",
+  "sources": [
+    "https://www.ntia.gov/"
   ]
 }

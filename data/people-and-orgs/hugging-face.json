@@ -2,5 +2,12 @@
   "name": "Hugging Face",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://huggingface.co/",
+  "picture": null,
+  "works_on": [],
+  "about": "Platform where developers share AI models, datasets and apps",
+  "sources": [
+    "https://huggingface.co/"
   ]
 }

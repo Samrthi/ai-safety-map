@@ -2,5 +2,12 @@
   "name": "HM Treasury",
   "types": [
     "government-or-international-body"
+  ],
+  "link": "https://www.gov.uk/government/organisations/hm-treasury",
+  "picture": null,
+  "works_on": [],
+  "about": "UK ministry for public spending and economic policy",
+  "sources": [
+    "https://www.gov.uk/government/organisations/hm-treasury"
   ]
 }

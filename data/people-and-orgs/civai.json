@@ -2,5 +2,12 @@
   "name": "CivAI",
   "types": [
     "research-organisation"
+  ],
+  "link": "https://civai.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Nonprofit that uses live software demos to show the public what AI can do and where it is dangerous",
+  "sources": [
+    "https://civai.org/about"
   ]
 }

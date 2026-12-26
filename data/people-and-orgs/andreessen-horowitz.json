@@ -2,5 +2,12 @@
   "name": "Andreessen Horowitz",
   "types": [
     "funder"
+  ],
+  "link": "https://a16z.com/",
+  "picture": null,
+  "works_on": [],
+  "about": "Venture capital firm in Silicon Valley that invests in technology companies",
+  "sources": [
+    "https://a16z.com/"
   ]
 }
