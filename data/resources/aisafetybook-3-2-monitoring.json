@@ -1,0 +1,30 @@
+{
+  "title": "Monitoring",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/monitoring",
+      "words": 6887
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "monitoring",
+    "interpretability",
+    "unexpected-capabilities",
+    "mechanistic-interpretability",
+    "representation-engineering",
+    "explainable-ai",
+    "goals",
+    "mesa-optimization"
+  ],
+  "comments_on": [
+    "evaluations",
+    "transparency"
+  ],
+  "evidence_for": []
+}

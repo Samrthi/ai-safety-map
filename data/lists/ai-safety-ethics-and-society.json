@@ -1,0 +1,159 @@
+{
+  "title": "Introduction to AI Safety, Ethics, and Society",
+  "link": "https://www.aisafetybook.com",
+  "by": [
+    "dan-hendrycks"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Preface",
+      "resources": [
+        "aisafetybook-0-1-preface"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 1: Overview of Catastrophic AI Risks",
+      "resources": [
+        "aisafetybook-1-1-overview-of-catastrophic-ai-risks",
+        "aisafetybook-1-2-malicious-use",
+        "aisafetybook-1-3-ai-race",
+        "aisafetybook-1-4-organizational-risks",
+        "aisafetybook-1-5-rogue-ais",
+        "aisafetybook-1-6-discussion-of-connections-between-risks"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 2: AI Fundamentals",
+      "resources": [
+        "aisafetybook-2-1-ai-fundamentals",
+        "aisafetybook-2-2-artificial-intelligence-machine-learning",
+        "aisafetybook-2-3-deep-learning",
+        "aisafetybook-2-4-scaling-laws",
+        "aisafetybook-2-5-speed-of-ai-development",
+        "aisafetybook-2-6-ai-fundamentals-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 3: Single Agent Safety",
+      "resources": [
+        "aisafetybook-3-1-single-agent-safety",
+        "aisafetybook-3-2-monitoring",
+        "aisafetybook-3-3-robustness",
+        "aisafetybook-3-4-alignment",
+        "aisafetybook-3-5-systemic-safety",
+        "aisafetybook-3-6-safety-and-general-capabilities",
+        "aisafetybook-3-7-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 4: Safety Engineering",
+      "resources": [
+        "aisafetybook-4-1-safety-engineering",
+        "aisafetybook-4-2-risk-decomposition",
+        "aisafetybook-4-3-nines-of-reliability",
+        "aisafetybook-4-4-safe-design-principles",
+        "aisafetybook-4-5-component-failure-accident-models-and",
+        "aisafetybook-4-6-systemic-factors",
+        "aisafetybook-4-7-tail-events-and-black-swans",
+        "aisafetybook-4-8-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 5: Complex Systems",
+      "resources": [
+        "aisafetybook-5-1-complex-systems",
+        "aisafetybook-5-2-introduction-to-complex-systems",
+        "aisafetybook-5-3-complex-systems-for-ai-safety",
+        "aisafetybook-5-4-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 6: Beneficial AI and Machine Ethics",
+      "resources": [
+        "aisafetybook-6-1-beneficial-ai-and-machine-ethics",
+        "aisafetybook-6-2-law",
+        "aisafetybook-6-3-fairness",
+        "aisafetybook-6-4-the-economic-engine",
+        "aisafetybook-6-5-wellbeing",
+        "aisafetybook-6-6-preferences",
+        "aisafetybook-6-7-happiness",
+        "aisafetybook-6-8-social-welfare-functions",
+        "aisafetybook-6-9-moral-uncertainty"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 7: Collective Action Problems",
+      "resources": [
+        "aisafetybook-7-1-collective-action-problems",
+        "aisafetybook-7-2-game-theory",
+        "aisafetybook-7-3-cooperation",
+        "aisafetybook-7-4-conflict",
+        "aisafetybook-7-5-evolutionary-pressures",
+        "aisafetybook-7-6-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 8: Governance",
+      "resources": [
+        "aisafetybook-8-1-governance",
+        "aisafetybook-8-2-growth",
+        "aisafetybook-8-3-distribution",
+        "aisafetybook-8-4-corporate-governance",
+        "aisafetybook-8-5-national-governance",
+        "aisafetybook-8-6-international-governance",
+        "aisafetybook-8-7-compute-governance",
+        "aisafetybook-8-8-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Appendices",
+      "resources": [
+        "aisafetybook-9-1-app-a-normative-ethics",
+        "aisafetybook-10-1-app-b-utility-functions"
+      ],
+      "chapters": [
+        {
+          "title": "App. C: Reinforcement Learning",
+          "link": "https://www.aisafetybook.com/textbook/appendix-reinforcement-learning",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "App. D: Long-Tailed and Thin-Tailed Distributions",
+          "link": "https://www.aisafetybook.com/textbook/appendix-long-tailed-and-thin-tailed-distributions",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "App. E: Evolutionary Game Theory",
+          "link": "https://www.aisafetybook.com/textbook/appendix-evolutionary-game-theory",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "App. F: Other Cooperation Mechanisms",
+          "link": "https://www.aisafetybook.com/textbook/appendix-other-cooperation-mechanisms",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "App. G: Intrasystem Conflict Causes",
+          "link": "https://www.aisafetybook.com/textbook/appendix-intrasystem-conflict-causes",
+          "resources": [],
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Artificial Intelligence & Machine Learning",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/artificial-intelligence-and-machine-learning",
+      "words": 10823
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "machine-learning",
+    "history-of-ai",
+    "ai-fundamentals",
+    "learning-paradigms",
+    "intelligence",
+    "narrow-ai",
+    "agi",
+    "superintelligence"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

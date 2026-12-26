@@ -1,0 +1,23 @@
+{
+  "title": "Introduction to Complex Systems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/introduction-to-complex-systems",
+      "words": 10804
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "systemic-risk",
+    "organizational-risk"
+  ],
+  "comments_on": [
+    "interpretability"
+  ],
+  "evidence_for": []
+}

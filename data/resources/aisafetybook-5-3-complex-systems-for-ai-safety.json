@@ -1,0 +1,24 @@
+{
+  "title": "Complex Systems for AI Safety",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/complex-systems-for-ai-safety",
+      "words": 7013
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "systemic-risk",
+    "unexpected-capabilities",
+    "organizational-risk"
+  ],
+  "comments_on": [
+    "ai-race-dynamics"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Speed of AI Development",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/development-speed",
+      "words": 1475
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "ai-timelines",
+    "ai-progress",
+    "ai-investment"
+  ],
+  "comments_on": [
+    "agi"
+  ],
+  "evidence_for": []
+}

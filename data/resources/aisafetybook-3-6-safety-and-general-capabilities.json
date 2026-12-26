@@ -1,0 +1,22 @@
+{
+  "title": "Safety and General Capabilities",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/safety-and-general-capabilities",
+      "words": 1086
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "research-culture"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "robustness"
+  ]
+}

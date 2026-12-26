@@ -1,0 +1,22 @@
+{
+  "title": "Risk Decomposition",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/risk-decomposition",
+      "words": 2731
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "risk-analysis",
+    "risk-assessment",
+    "safety-engineering"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

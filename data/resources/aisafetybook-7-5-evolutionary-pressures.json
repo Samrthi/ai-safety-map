@@ -1,0 +1,23 @@
+{
+  "title": "Evolutionary Pressures",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/evolutionary-pressures",
+      "words": 6904
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "multi-agent-risks",
+    "collective-action-problems",
+    "misalignment-risk",
+    "ai-race-dynamics"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Moral Uncertainty",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/moral-uncertainty",
+      "words": 5167
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "moral-uncertainty",
+    "ethics",
+    "moral-theories"
+  ],
+  "comments_on": [
+    "human-values",
+    "alignment-targets"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,21 @@
+{
+  "title": "AI Fundamentals",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/ai-fundamentals",
+      "words": 724
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "ai-fundamentals",
+    "machine-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

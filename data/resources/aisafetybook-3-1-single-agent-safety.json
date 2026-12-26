@@ -1,0 +1,20 @@
+{
+  "title": "Single Agent Safety",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/single-agent-safety",
+      "words": 619
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

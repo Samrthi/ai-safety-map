@@ -1,0 +1,25 @@
+{
+  "title": "Collective Action Problems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/collective-action-problems",
+      "words": 2036
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "collective-action-problems",
+    "multi-agent-risks",
+    "multi-agent-alignment",
+    "systemic-risk",
+    "military-ai",
+    "ai-race-dynamics"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

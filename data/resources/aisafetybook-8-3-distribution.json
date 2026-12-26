@@ -1,0 +1,29 @@
+{
+  "title": "Distribution",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/distribution",
+      "words": 5237
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "concentration-of-power",
+    "technological-unemployment",
+    "multi-agent-risks",
+    "economic-disruption",
+    "release-strategy",
+    "economic-inequality",
+    "misuse-risk",
+    "takeoff-polarity"
+  ],
+  "comments_on": [
+    "open-weight-models"
+  ],
+  "evidence_for": []
+}

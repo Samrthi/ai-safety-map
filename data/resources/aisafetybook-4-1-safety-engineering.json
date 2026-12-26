@@ -1,0 +1,20 @@
+{
+  "title": "Safety Engineering",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/safety-engineering",
+      "words": 204
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "safety-engineering"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

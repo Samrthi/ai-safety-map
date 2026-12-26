@@ -1,0 +1,23 @@
+{
+  "title": "App. B: Utility Functions",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/appendix-utility-functions",
+      "words": 13430
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "decision-theory",
+    "corrigibility"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cognitive-biases"
+  ]
+}

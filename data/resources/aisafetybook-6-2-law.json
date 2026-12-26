@@ -1,0 +1,24 @@
+{
+  "title": "Law",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisafetybook.com/textbook/law",
+      "words": 3277
+    }
+  ],
+  "by": [
+    "dan-hendrycks"
+  ],
+  "platform": "AI Safety, Ethics, and Society",
+  "published": "2024",
+  "explains": [
+    "human-values",
+    "specification-gaming"
+  ],
+  "comments_on": [
+    "alignment-targets",
+    "ethics"
+  ],
+  "evidence_for": []
+}
