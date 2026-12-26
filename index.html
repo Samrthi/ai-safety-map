@@ -30,7 +30,7 @@ div, summary { padding: .4rem 0 }
 :is(div, summary, .by-hand) > p { font-size: .95em; line-height: 1.4 }
 :is(div, summary, .by-hand) > p a { padding: .2rem 0 }
 summary { list-style: none; cursor: pointer }
-:not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem }
+:not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem; position: relative } /* above the title, so that a tap on it never hits the link */
 [open] > summary:not(:has(+ p)) { font-weight: 600 }
 summary + p { margin-top: -.4rem }
 details > p:last-child { margin-bottom: .4rem }
@@ -173,10 +173,12 @@ const about = id => {
   const all = textsOf(lists[id]), pages = all.filter(text => own(text, id)).length, external = all.length - pages
   return make('p', joined([names(lists[id].by).join(', '), pages && pages + ' pages', external && external + ' external texts ↗', 'list updated ' + date(lists[id].checked_on)], ' · '))
 }
-// A chapter opens its page in the course, if it has one. "Optional" alone says little, so it tells how many texts are in it.
+// A chapter opens its page in the course, if it has one. If that page is also one of its texts, the chapter tells its length and it is not listed again.
+// "Optional" alone says little, so it tells how many texts are in it.
 const inside = (part, course) => [
-  ...part.resources.map(id => text(id, facts(id, course), own(id, course) ? '' : '\u00a0↗')),
-  ...part.chapters.map(chapter => row(chapter.link ? make('a', chapter.title, { href: chapter.link })
+  ...part.resources.filter(id => main(id).url != part.link).map(id => text(id, facts(id, course), own(id, course) ? '' : '\u00a0↗')),
+  ...part.chapters.map(chapter => row(chapter.link
+    ? [make('a', chapter.title, { href: chapter.link }), ...chapter.resources.filter(id => main(id).url == chapter.link).map(id => make('p', howLong(main(id))))]
     : chapter.title == 'Optional' ? `Optional (${chapter.resources.length})` : chapter.title, inside(chapter, course)))
 ]
 const curriculum = id => [
