@@ -11,7 +11,7 @@
     "bluedot-impact"
   ],
   "platform": "BlueDot Impact",
-  "published": null,
+  "published": "2026",
   "about": "An introduction to an AI safety course on making AI go well, covering progress drivers, threat pathways and defences",
   "explains": [
     "ai-safety-field"

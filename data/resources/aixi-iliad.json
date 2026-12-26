@@ -11,7 +11,7 @@
     "david-quarel"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-09-30",
   "about": "AIXI, the Bayes optimal agent over a universal mixture of environments, with proofs of its value convergence and resistance to being fooled",
   "explains": [
     "reinforcement-learning",

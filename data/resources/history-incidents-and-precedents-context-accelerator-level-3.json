@@ -11,7 +11,7 @@
     "lens-academy"
   ],
   "platform": "Lens Academy",
-  "published": null,
+  "published": "2026-12-23",
   "about": "A reading list on AI history and safety, covering real AI-agent incidents and past rules for dangerous technologies",
   "explains": [
     "rogue-agent-incidents",

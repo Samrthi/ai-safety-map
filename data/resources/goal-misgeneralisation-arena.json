@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "A notebook on goal misgeneralisation in reinforcement learning, contrasted with reward hacking, using a grid-world example",
   "explains": [
     "goal-misgeneralization",

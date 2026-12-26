@@ -11,7 +11,7 @@
     "garrett-baker"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-09-16",
   "about": "How LLMs are trained, the alignment failures this produces, and how evals and AI control detect and contain them",
   "explains": [
     "post-training",

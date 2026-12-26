@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-23",
   "about": "Tutorial on fine-tuning a base language model with RLHF using GRPO against a reward function, plus LoRA for parameter-efficient tuning",
   "explains": [
     "reinforcement-learning-from-human-feedback",

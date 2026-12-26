@@ -11,7 +11,7 @@
     "bluedot-impact"
   ],
   "platform": "BlueDot Impact",
-  "published": null,
+  "published": "2026",
   "about": "Asks how a frontier AI developer's framework should handle a dangerous capability through limits, protections, evaluations, and accountability",
   "explains": [
     "frontier-safety-frameworks"

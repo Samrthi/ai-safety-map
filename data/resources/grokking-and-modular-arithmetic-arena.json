@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "How a small transformer learns modular addition, using a Fourier basis circuit that can be reverse engineered",
   "explains": [
     "mechanistic-interpretability",

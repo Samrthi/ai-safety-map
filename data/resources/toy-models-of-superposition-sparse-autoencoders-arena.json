@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "Explains superposition and sparse autoencoders for interpreting neural networks, using toy models and feature geometry",
   "explains": [
     "sparse-autoencoders",

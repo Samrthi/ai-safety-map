@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "How SGD, RMSprop and Adam train deep learning models, and what loss landscapes look like",
   "explains": [
     "training"

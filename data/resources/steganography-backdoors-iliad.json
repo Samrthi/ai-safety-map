@@ -13,7 +13,7 @@
     "julian-schulz"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-11-27",
   "about": "How messages can be hidden in innocent-looking text and how backdoors can be concealed in neural network weights",
   "explains": [
     "chain-of-thought-monitoring",

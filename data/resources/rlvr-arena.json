@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "How reinforcement learning on checkable answers teaches a small language model new skills, and whether it adds abilities or only reveals them",
   "explains": [
     "reinforcement-learning",

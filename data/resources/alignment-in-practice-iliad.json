@@ -13,7 +13,7 @@
     "evzen-wybitul"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-11-04",
   "about": "How AI labs make models aligned in practice, through training, deployment safety cases, red-teaming, evals, and AI control",
   "explains": [
     "alignment-research",

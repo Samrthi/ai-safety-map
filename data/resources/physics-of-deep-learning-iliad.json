@@ -14,7 +14,7 @@
     "charles-renshaw-whitman"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-11-12",
   "about": "Lecture notes on the physics of deep learning, covering large-width limits, grokking and neural scaling laws",
   "explains": [
     "neural-networks",

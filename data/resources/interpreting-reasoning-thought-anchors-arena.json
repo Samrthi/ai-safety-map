@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-23",
   "about": "How to split chain-of-thought traces into sentences and find thought anchors using resampling and attention methods",
   "explains": [
     "interpretability",

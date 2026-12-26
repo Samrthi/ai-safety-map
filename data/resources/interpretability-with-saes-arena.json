@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "How to do interpretability research with sparse autoencoders, using SAELens and Neuronpedia for latent interpretation and SAE training",
   "explains": [
     "sparse-autoencoders",

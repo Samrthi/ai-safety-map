@@ -11,7 +11,7 @@
     "guillaume-corlouer"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-11-27",
   "about": "Explains how deep linear networks train, covering gradient flow, SGD noise and implicit bias, and why this matters for AI generalization",
   "explains": [
     "training",

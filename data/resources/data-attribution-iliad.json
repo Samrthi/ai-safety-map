@@ -11,7 +11,7 @@
     "louis-jaburi"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-07-28",
   "about": "How to find which training examples caused a model to behave as it does, and which methods can do this",
   "explains": [
     "interpretability",

@@ -12,7 +12,7 @@
     "adam-newgas"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-09-07",
   "about": "How to learn ML and LLM basics in PyTorch, set up compute for research, and use Claude Code for research tasks",
   "explains": [
     "machine-learning",

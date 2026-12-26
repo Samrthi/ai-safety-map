@@ -11,7 +11,7 @@
     "fernando-e-rosas"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-09-24",
   "about": "Formalises world models for reinforcement learning agents, and how agents build abstractions as coarse-grainings of them",
   "explains": [
     "reinforcement-learning",

@@ -13,7 +13,7 @@
     "paul-riechers"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-11-27",
   "about": "Course module on computational mechanics, hidden Markov models and belief states, and whether transformers encode belief-state geometry",
   "explains": [
     "mechanistic-interpretability",

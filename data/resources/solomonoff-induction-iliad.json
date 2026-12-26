@@ -12,7 +12,7 @@
     "leon-lang"
   ],
   "platform": "Iliad Intensive",
-  "published": null,
+  "published": "2026-10-09",
   "about": "How Solomonoff induction predicts sequences by mixing computable environments weighted by description length",
   "explains": [
     "agent-foundations",

@@ -11,7 +11,7 @@
     "bluedot-impact"
   ],
   "platform": "BlueDot Impact",
-  "published": null,
+  "published": "2026",
   "about": "How researchers use interpretability tools to understand models, and how that understanding improves training and evaluations",
   "explains": [
     "interpretability"

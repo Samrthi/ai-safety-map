@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "How to run LLM evaluations with the UK AISI Inspect library, covering solvers, scorers, tasks and eval design, using a power-seeking dataset",
   "explains": [
     "evaluations",

@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-23",
   "about": "Outlines course tutorials on reinforcement learning, from tabular methods and PPO to the techniques used in LLM post-training",
   "explains": [
     "reinforcement-learning",

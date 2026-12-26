@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "An exercise on steering language models by intervening on their residual stream with function and steering vectors",
   "explains": [
     "mechanistic-interpretability",

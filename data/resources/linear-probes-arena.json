@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "Exercises on using linear probes to read truth, deception and high-stakes properties from LLM internals",
   "explains": [
     "representation-engineering",

@@ -11,7 +11,7 @@
     "lens-academy"
   ],
   "platform": "Lens Academy",
-  "published": null,
+  "published": "2026-12-25",
   "about": "How AI models are tested, including benchmark limits, auditing methods, and reported misbehavior like scheming and shutdown resistance",
   "explains": [
     "evaluations",

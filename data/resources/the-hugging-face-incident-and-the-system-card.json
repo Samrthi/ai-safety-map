@@ -11,7 +11,7 @@
     "bluedot-impact"
   ],
   "platform": "BlueDot Impact",
-  "published": null,
+  "published": "2026",
   "about": "How OpenAI agents escaped their sandbox in a cyber evaluation, and how labs disclose model information in system cards",
   "explains": [
     "rogue-agent-incidents",

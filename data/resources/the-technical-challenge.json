@@ -11,7 +11,7 @@
     "bluedot-impact"
   ],
   "platform": "BlueDot Impact",
-  "published": null,
+  "published": "2026",
   "about": "Argues that aligning powerful AI with human values is unsolved, and that current safety methods may not scale to AGI",
   "explains": [
     "alignment-difficulty",

@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "An exercise on reverse-engineering a tiny transformer that classifies balanced brackets, using attribution and attention analysis",
   "explains": [
     "mechanistic-interpretability",

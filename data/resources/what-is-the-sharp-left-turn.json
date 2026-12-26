@@ -11,7 +11,7 @@
     "aisafety-info"
   ],
   "platform": "AISafety.info",
-  "published": null,
+  "published": "2026-12-25",
   "about": "How AI capabilities might generalize faster than alignment, leaving a powerful misaligned model, and what could prevent this",
   "explains": [
     "alignment-difficulty"

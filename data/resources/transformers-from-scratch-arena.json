@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-23",
   "about": "Walks through building a GPT-2 style transformer from scratch in PyTorch, training it on TinyStories and sampling from it",
   "explains": [
     "transformers",

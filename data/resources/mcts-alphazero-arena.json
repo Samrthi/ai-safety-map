@@ -11,7 +11,7 @@
     "arena"
   ],
   "platform": "ARENA",
-  "published": null,
+  "published": "2026-12-22",
   "about": "A tutorial on how Monte Carlo Tree Search and AlphaZero guide planning and learn from self-play in Connect 4",
   "explains": [
     "reinforcement-learning"
