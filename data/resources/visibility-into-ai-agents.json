@@ -24,7 +24,9 @@
   "platform": "arXiv",
   "published": "2024-01-23",
   "explains": [
-    "agent-governance"
+    "agent-governance",
+    "agent-infrastructure",
+    "monitoring"
   ],
   "comments_on": [],
   "evidence_for": []

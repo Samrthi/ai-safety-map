@@ -16,7 +16,11 @@
   "platform": "arXiv",
   "published": "2021-09-28",
   "explains": [
-    "ai-safety-field"
+    "ai-safety-field",
+    "robustness",
+    "monitoring",
+    "alignment-research",
+    "society"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -12,7 +12,9 @@
   "platform": "NIST",
   "published": "2024-07-26",
   "explains": [
-    "ai-risk"
+    "ai-risk",
+    "risk-assessment",
+    "us-federal-ai-policy"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -18,7 +18,12 @@
   "platform": "arXiv",
   "published": "2016-06-21",
   "explains": [
-    "alignment-research"
+    "alignment-research",
+    "reward-hacking",
+    "specification-gaming",
+    "scalable-oversight",
+    "reinforcement-learning",
+    "generalization"
   ],
   "comments_on": [],
   "evidence_for": []

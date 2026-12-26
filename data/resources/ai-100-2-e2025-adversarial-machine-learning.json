@@ -17,7 +17,10 @@
   "platform": "NIST",
   "published": "2025-03-24",
   "explains": [
-    "ai-security"
+    "adversarial-attacks",
+    "ai-security",
+    "prompt-injection",
+    "jailbreaks"
   ],
   "comments_on": [],
   "evidence_for": []

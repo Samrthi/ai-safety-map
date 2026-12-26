@@ -19,6 +19,7 @@
   ],
   "evidence_for": [
     "organizational-risk",
-    "alignment-difficulty"
+    "alignment-difficulty",
+    "personas"
   ]
 }

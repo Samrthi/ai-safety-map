@@ -28,6 +28,8 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "jailbreaks"
+    "jailbreaks",
+    "adversarial-attacks",
+    "prompt-injection"
   ]
 }

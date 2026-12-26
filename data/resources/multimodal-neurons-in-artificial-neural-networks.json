@@ -22,6 +22,7 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "model-internals"
+    "model-internals",
+    "mechanistic-interpretability"
   ]
 }

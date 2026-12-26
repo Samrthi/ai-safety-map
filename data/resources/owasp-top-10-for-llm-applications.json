@@ -12,7 +12,9 @@
   "platform": "OWASP",
   "published": null,
   "explains": [
-    "ai-security"
+    "ai-security",
+    "prompt-injection",
+    "supply-chain-security"
   ],
   "comments_on": [],
   "evidence_for": []

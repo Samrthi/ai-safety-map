@@ -12,7 +12,8 @@
   "platform": "NIST",
   "published": "2023-01-26",
   "explains": [
-    "us-federal-ai-policy"
+    "us-federal-ai-policy",
+    "risk-assessment"
   ],
   "comments_on": [],
   "evidence_for": []

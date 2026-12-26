@@ -18,6 +18,7 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "honesty"
+    "honesty",
+    "chain-of-thought-monitoring"
   ]
 }

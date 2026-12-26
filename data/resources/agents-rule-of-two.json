@@ -12,7 +12,8 @@
   "platform": "Meta AI",
   "published": "2025-10-31",
   "explains": [
-    "prompt-injection"
+    "prompt-injection",
+    "ai-security"
   ],
   "comments_on": [],
   "evidence_for": []

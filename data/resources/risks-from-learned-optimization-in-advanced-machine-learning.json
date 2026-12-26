@@ -17,7 +17,9 @@
   "platform": "arXiv",
   "published": "2019-06-05",
   "explains": [
-    "mesa-optimization"
+    "mesa-optimization",
+    "scheming",
+    "misalignment-risk"
   ],
   "comments_on": [],
   "evidence_for": []

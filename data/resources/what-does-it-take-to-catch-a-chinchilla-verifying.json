@@ -13,7 +13,9 @@
   "platform": "arXiv",
   "published": "2023-03-20",
   "explains": [
-    "verification"
+    "verification",
+    "compute-governance",
+    "on-chip-controls"
   ],
   "comments_on": [],
   "evidence_for": []

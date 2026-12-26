@@ -37,7 +37,10 @@
   "platform": "arXiv",
   "published": "2018-02-20",
   "explains": [
-    "misuse-risk"
+    "misuse-risk",
+    "cyber-risk",
+    "misuse-prevention",
+    "disinformation"
   ],
   "comments_on": [],
   "evidence_for": []

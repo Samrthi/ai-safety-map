@@ -57,6 +57,8 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "misuse-prevention"
+    "misuse-prevention",
+    "jailbreaks",
+    "red-teaming"
   ]
 }

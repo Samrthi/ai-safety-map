@@ -14,7 +14,9 @@
   "platform": "Lawfare",
   "published": "2019-02-11",
   "explains": [
-    "ai-risk"
+    "ai-risk",
+    "systemic-risk",
+    "misuse-risk"
   ],
   "comments_on": [],
   "evidence_for": []

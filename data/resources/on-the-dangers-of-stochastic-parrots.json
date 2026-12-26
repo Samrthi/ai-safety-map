@@ -16,7 +16,10 @@
   "published": "2021-03",
   "explains": [],
   "comments_on": [
-    "ethics"
+    "ethics",
+    "machine-understanding",
+    "environmental-impact",
+    "algorithmic-bias"
   ],
   "evidence_for": []
 }

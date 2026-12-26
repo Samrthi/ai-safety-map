@@ -14,7 +14,9 @@
   "published": "2018-10-03",
   "explains": [],
   "comments_on": [
-    "risk-communication"
+    "risk-communication",
+    "agent-foundations",
+    "alignment-difficulty"
   ],
   "evidence_for": []
 }

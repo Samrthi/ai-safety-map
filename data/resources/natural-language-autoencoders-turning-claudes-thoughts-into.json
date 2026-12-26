@@ -13,6 +13,7 @@
   "platform": "Anthropic",
   "published": "2026-05-07",
   "explains": [
+    "representation-engineering",
     "interpretability",
     "model-internals"
   ],

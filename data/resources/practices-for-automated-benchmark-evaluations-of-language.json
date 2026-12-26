@@ -12,7 +12,8 @@
   "platform": "NIST",
   "published": "2026-01",
   "explains": [
-    "evaluation-methods"
+    "evaluation-methods",
+    "benchmarks"
   ],
   "comments_on": [],
   "evidence_for": []

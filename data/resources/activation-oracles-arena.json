@@ -13,6 +13,7 @@
   "platform": "ARENA",
   "published": null,
   "explains": [
+    "representation-engineering",
     "interpretability"
   ],
   "comments_on": [],

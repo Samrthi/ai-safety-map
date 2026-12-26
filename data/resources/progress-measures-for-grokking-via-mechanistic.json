@@ -19,6 +19,7 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "generalization"
   ]
 }

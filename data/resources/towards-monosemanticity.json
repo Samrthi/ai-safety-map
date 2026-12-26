@@ -38,6 +38,8 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "sparse-autoencoders"
+    "sparse-autoencoders",
+    "mechanistic-interpretability",
+    "model-internals"
   ]
 }

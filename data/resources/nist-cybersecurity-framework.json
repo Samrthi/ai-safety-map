@@ -12,7 +12,8 @@
   "platform": "NIST",
   "published": "2013-11-12",
   "explains": [
-    "ai-security"
+    "ai-security",
+    "cyber-defense"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -12,7 +12,9 @@
   "platform": "NTIA",
   "published": "2024-07-30",
   "explains": [
-    "model-release"
+    "open-weight-models",
+    "model-release",
+    "us-federal-ai-policy"
   ],
   "comments_on": [],
   "evidence_for": []

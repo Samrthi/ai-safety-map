@@ -13,7 +13,9 @@
   "platform": "DeepMind Safety Research",
   "published": "2018-09-27",
   "explains": [
-    "alignment-research"
+    "alignment-research",
+    "robustness",
+    "specification-gaming"
   ],
   "comments_on": [],
   "evidence_for": []
