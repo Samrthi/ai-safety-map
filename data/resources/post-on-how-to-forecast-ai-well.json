@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/DKokotajlo/status/2070966653643591749"
+      "url": "https://x.com/DKokotajlo/status/2070966653643591749",
+      "words": 420
     }
   ],
   "by": [
@@ -11,10 +12,11 @@
   ],
   "platform": "X",
   "published": "2026-06-27",
-  "about": "Gives advice for forecasting AI well: don't discount sci-fi-sounding outcomes, extrapolate trends boldly, build explicit and scenario models, and distrust hype in short-term events",
-  "explains": [
-    "forecasting"
+  "about": "Advice for forecasting AI: extrapolate trends boldly, build explicit models and scenarios, and don't discount outcomes that sound like science fiction",
+  "explains": [],
+  "comments_on": [
+    "forecasting",
+    "epistemics"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

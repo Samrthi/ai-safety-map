@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://time.com/7171432/conditional-ai-safety-treaty-trump/"
+      "url": "https://time.com/7171432/conditional-ai-safety-treaty-trump/",
+      "words": 850
     }
   ],
   "by": [
@@ -11,10 +12,11 @@
   ],
   "platform": "TIME",
   "published": "2024-11-15",
-  "about": "Proposes a Conditional AI Safety Treaty in which signatories halt unsafe training once evaluations show AI is too close to loss of control",
+  "about": "Proposes a Conditional AI Safety Treaty: signatories halt unsafe training once evaluations show that AI is too close to loss of control",
   "explains": [],
   "comments_on": [
-    "ai-treaties"
+    "ai-treaties",
+    "loss-of-control"
   ],
   "evidence_for": []
 }

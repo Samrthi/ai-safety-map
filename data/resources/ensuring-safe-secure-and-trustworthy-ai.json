@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://medium.com/@emilymenonbender/ensuring-safe-secure-and-trustworthy-ai-what-those-seven-companies-avoided-committing-to-8c297f9d71a"
+      "url": "https://medium.com/@emilymenonbender/ensuring-safe-secure-and-trustworthy-ai-what-those-seven-companies-avoided-committing-to-8c297f9d71a",
+      "words": 1500
     }
   ],
   "by": [
@@ -15,8 +16,10 @@
   "explains": [],
   "comments_on": [
     "industry-self-regulation",
+    "us-federal-ai-policy",
     "info-defense",
-    "us-federal-ai-policy"
+    "transparency",
+    "ai-risk-skepticism"
   ],
   "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://www.aifuturesmodel.com/"
+      "url": "https://www.aifuturesmodel.com/",
+      "words": 11500
     }
   ],
   "by": [
@@ -11,9 +12,14 @@
   ],
   "platform": "AI Futures Project",
   "published": null,
-  "about": "Describes a quantitative model forecasting AI timelines and takeoff from METR time-horizon trends, effective compute, coding automation and AI research taste, with superexponential growth",
+  "about": "How a quantitative model forecasts AI timelines and takeoff from time horizons, effective compute, coding automation and research taste",
   "explains": [
     "ai-timelines",
+    "ai-r-d-automation",
+    "task-time-horizons",
+    "forecasting",
+    "algorithmic-progress",
+    "recursive-self-improvement",
     "agi"
   ],
   "comments_on": [],

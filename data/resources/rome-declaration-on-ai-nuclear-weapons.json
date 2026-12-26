@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://globalnobelassembly.org/rome-declaration"
+      "url": "https://globalnobelassembly.org/rome-declaration",
+      "words": 900
     }
   ],
   "by": [
@@ -15,6 +16,10 @@
   "explains": [],
   "comments_on": [
     "nuclear-risk",
+    "military-ai",
+    "ai-race-dynamics",
+    "pacing",
+    "ai-treaties",
     "history-of-ai-safety"
   ],
   "evidence_for": []

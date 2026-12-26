@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/So8res/status/2057268698071863711"
+      "url": "https://x.com/So8res/status/2057268698071863711",
+      "words": 330
     }
   ],
   "by": [
@@ -14,7 +15,9 @@
   "about": "Argues that Anthropic lacks a solemn effort to find an alternative to racing, while a global shutdown is needed",
   "explains": [],
   "comments_on": [
-    "risk-communication"
+    "risk-communication",
+    "ai-race-dynamics",
+    "global-moratorium"
   ],
   "evidence_for": []
 }

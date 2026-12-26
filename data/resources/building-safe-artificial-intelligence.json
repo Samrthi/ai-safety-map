@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://deepmindsafetyresearch.medium.com/building-safe-artificial-intelligence-52f5f75058f1"
+      "url": "https://deepmindsafetyresearch.medium.com/building-safe-artificial-intelligence-52f5f75058f1",
+      "words": 1900
     }
   ],
   "by": [
@@ -16,7 +17,9 @@
   "explains": [
     "alignment-research",
     "robustness",
-    "specification-gaming"
+    "specification-gaming",
+    "monitoring",
+    "corrigibility"
   ],
   "comments_on": [],
   "evidence_for": []

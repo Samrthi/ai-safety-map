@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://ai.meta.com/blog/practical-ai-agent-security/"
+      "url": "https://ai.meta.com/blog/practical-ai-agent-security/",
+      "words": 1500
     }
   ],
   "by": [
@@ -14,6 +15,8 @@
   "about": "Proposes that an AI agent should combine at most two of untrusted input, sensitive access and external actions, to limit prompt injection",
   "explains": [
     "prompt-injection",
+    "agent-containment",
+    "ai-agents",
     "ai-security"
   ],
   "comments_on": [],

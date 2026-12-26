@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic"
+      "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+      "words": 1500
     }
   ],
   "by": [
@@ -12,10 +13,12 @@
   ],
   "platform": "Axios",
   "published": "2025-05-28",
-  "about": "Reports Dario Amodei's warning that AI could eliminate half of entry-level white-collar jobs and push unemployment to 10-20 percent within one to five years, with proposed responses",
-  "explains": [
-    "technological-unemployment"
+  "about": "Reports Dario Amodei's warning that AI could wipe out half of entry-level white-collar jobs within one to five years, with proposed responses",
+  "explains": [],
+  "comments_on": [
+    "technological-unemployment",
+    "economic-disruption",
+    "economic-inequality"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

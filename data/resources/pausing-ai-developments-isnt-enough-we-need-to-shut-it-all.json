@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/"
+      "url": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/",
+      "words": 1900
     }
   ],
   "by": [
@@ -14,7 +15,11 @@
   "about": "Argues that a six-month pause is too weak and that superhuman AI would likely kill everyone, so an indefinite worldwide shutdown of large training runs is needed",
   "explains": [],
   "comments_on": [
-    "global-moratorium"
+    "global-moratorium",
+    "human-extinction",
+    "alignment-difficulty",
+    "compute-governance",
+    "superintelligence"
   ],
   "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://www.war.gov/News/Releases/Release/Article/2091996/dod-adopts-ethical-principles-for-artificial-intelligence/"
+      "url": "https://www.war.gov/News/Releases/Release/Article/2091996/dod-adopts-ethical-principles-for-artificial-intelligence/",
+      "words": 560
     }
   ],
   "by": [
@@ -11,8 +12,10 @@
   ],
   "platform": "US Department of Defense",
   "published": "2020-02-24",
+  "about": "The US Defense Department adopts five ethical principles for AI in combat and elsewhere: responsible, equitable, traceable, reliable and governable",
   "explains": [
-    "military-ai"
+    "military-ai",
+    "us-federal-ai-policy"
   ],
   "comments_on": [],
   "evidence_for": []

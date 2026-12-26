@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france"
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
+      "words": 1800
     }
   ],
   "by": [
@@ -11,12 +12,13 @@
   ],
   "platform": "The American Presidency Project",
   "published": "2025-02-11",
-  "about": "Argues that the US will prioritise AI opportunity over safety: light regulation, American chip leadership, no ideological bias, blocking adversaries, and pro-worker AI policy",
+  "about": "JD Vance argues that the US will put AI opportunity before safety, with light regulation, American chips and pro-worker policies",
   "explains": [],
   "comments_on": [
+    "us-federal-ai-policy",
     "ai-regulation",
-    "history-of-ai-safety",
-    "us-federal-ai-policy"
+    "geopolitics-of-ai",
+    "history-of-ai-safety"
   ],
   "evidence_for": []
 }

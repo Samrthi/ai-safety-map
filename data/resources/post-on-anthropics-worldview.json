@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/hlntnr/status/2068051164357431431"
+      "url": "https://x.com/hlntnr/status/2068051164357431431",
+      "words": 170
     }
   ],
   "by": [
@@ -11,10 +12,12 @@
   ],
   "platform": "X",
   "published": "2026-06-19",
-  "about": "Explains Anthropic's worldview as a monsters-in-the-forest story: others will race anyway, so Anthropic goes first, builds containment and reports back, though this looks suspicious",
-  "explains": [],
-  "comments_on": [
+  "about": "Explains Anthropic's worldview as a story of monsters in the forest: others will go anyway, so Anthropic goes first and reports back",
+  "explains": [
+    "frontier-labs",
+    "ai-race-dynamics",
     "risk-communication"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

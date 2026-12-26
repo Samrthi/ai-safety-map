@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/elonmusk/status/496012177103663104"
+      "url": "https://x.com/elonmusk/status/496012177103663104",
+      "words": 20
     }
   ],
   "by": [
@@ -11,10 +12,10 @@
   ],
   "platform": "X",
   "published": "2014-08-03",
-  "about": "Warns that humanity may be only a biological boot loader for digital superintelligence, and calls that outcome increasingly probable",
-  "explains": [
+  "about": "Elon Musk's worry that humanity may only be the biological boot loader for digital superintelligence",
+  "explains": [],
+  "comments_on": [
     "superintelligence"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

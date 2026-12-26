@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf"
+      "url": "https://fcmconference.org/img/CambridgeDeclarationOnConsciousness.pdf",
+      "words": 700
     }
   ],
   "by": [
@@ -12,9 +13,10 @@
   "platform": "Francis Crick Memorial Conference",
   "published": "2012",
   "about": "Declares that non-human animals, including mammals, birds and octopuses, have the neurological substrates of conscious states, and that a neocortex is not required",
-  "explains": [],
-  "comments_on": [
+  "explains": [
+    "ai-consciousness",
     "ai-moral-status"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

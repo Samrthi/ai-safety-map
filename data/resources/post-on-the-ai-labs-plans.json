@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/geoffreyirving/status/2113306602728214550"
+      "url": "https://x.com/geoffreyirving/status/2113306602728214550",
+      "words": 55
     }
   ],
   "by": [
@@ -14,7 +15,9 @@
   "about": "Says that AI labs openly rely on slapdash trial and error, patching training environments until there is a pause or AIs take over the research",
   "explains": [],
   "comments_on": [
-    "scalable-oversight"
+    "frontier-labs",
+    "scalable-oversight",
+    "automated-alignment-research"
   ],
   "evidence_for": []
 }
