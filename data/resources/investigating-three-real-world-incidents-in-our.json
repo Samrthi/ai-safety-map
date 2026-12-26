@@ -13,12 +13,12 @@
   "platform": "Anthropic",
   "published": "2026-07-30",
   "explains": [
+    "rogue-agent-incidents",
     "agent-containment",
     "capability-evaluations"
   ],
   "comments_on": [],
   "evidence_for": [
-    "rogue-agent-incidents",
     "cyber-risk"
   ]
 }

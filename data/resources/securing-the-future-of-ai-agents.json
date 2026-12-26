@@ -14,8 +14,8 @@
   "platform": "Google DeepMind",
   "published": "2026-06-18",
   "explains": [
-    "ai-agents",
     "ai-control",
+    "ai-agents",
     "ai-security",
     "monitoring"
   ],

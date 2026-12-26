@@ -18,12 +18,11 @@
   ],
   "platform": "Epoch AI",
   "published": "2025-06-13",
-  "explains": [
-    "benchmarks"
-  ],
+  "explains": [],
   "comments_on": [
     "biological-risk",
-    "evaluation-validity"
+    "evaluation-validity",
+    "benchmarks"
   ],
   "evidence_for": []
 }

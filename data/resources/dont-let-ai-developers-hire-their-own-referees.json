@@ -17,12 +17,11 @@
   ],
   "platform": "AI Frontiers",
   "published": "2026-07-29",
-  "explains": [
-    "ai-regulation"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-auditing",
-    "liability"
+    "liability",
+    "ai-regulation"
   ],
   "evidence_for": []
 }

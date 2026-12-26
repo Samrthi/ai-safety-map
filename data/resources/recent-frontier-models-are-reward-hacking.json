@@ -12,12 +12,13 @@
   ],
   "platform": "METR",
   "published": "2025-06-05",
-  "explains": [],
+  "explains": [
+    "reward-hacking"
+  ],
   "comments_on": [
     "alignment-difficulty"
   ],
   "evidence_for": [
-    "reward-hacking",
     "chain-of-thought-monitoring"
   ]
 }

@@ -14,11 +14,10 @@
   "platform": "Asterisk",
   "published": "2026-04",
   "explains": [
+    "ai-timelines",
     "semiconductor-supply-chain",
     "forecasting"
   ],
-  "comments_on": [
-    "ai-timelines"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

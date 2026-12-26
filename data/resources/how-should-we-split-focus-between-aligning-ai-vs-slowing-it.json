@@ -13,16 +13,15 @@
   ],
   "platform": "LessWrong",
   "published": "2026-11-28",
-  "explains": [
-    "public-awareness"
-  ],
+  "explains": [],
   "comments_on": [
-    "pacing",
     "prioritization",
+    "pacing",
     "alignment-research",
     "global-moratorium",
     "advocacy",
-    "ai-race-dynamics"
+    "ai-race-dynamics",
+    "public-awareness"
   ],
   "evidence_for": []
 }

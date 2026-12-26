@@ -19,6 +19,7 @@
   ],
   "comments_on": [],
   "evidence_for": [
-    "goal-misgeneralization"
+    "goal-misgeneralization",
+    "emergent-misalignment"
   ]
 }

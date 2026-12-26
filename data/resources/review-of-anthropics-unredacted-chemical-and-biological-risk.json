@@ -13,13 +13,13 @@
   "platform": "SecureBio",
   "published": "2026-07-28",
   "explains": [
+    "biological-risk",
     "frontier-safety-frameworks"
   ],
   "comments_on": [
     "jailbreaks"
   ],
   "evidence_for": [
-    "biological-risk",
     "misuse-prevention",
     "ai-auditing"
   ]

@@ -13,10 +13,9 @@
   "platform": "Tom's Hardware",
   "published": "2026-04-30",
   "explains": [
+    "rogue-agent-incidents",
     "agent-infrastructure"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "rogue-agent-incidents"
-  ]
+  "evidence_for": []
 }

@@ -13,10 +13,9 @@
   "platform": "OpenAI",
   "published": "2024-06-27",
   "explains": [
+    "scalable-oversight",
     "reinforcement-learning-from-human-feedback"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "scalable-oversight"
-  ]
+  "evidence_for": []
 }

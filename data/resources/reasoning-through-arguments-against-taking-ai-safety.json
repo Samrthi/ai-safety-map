@@ -12,9 +12,7 @@
   ],
   "platform": "Yoshua Bengio",
   "published": "2024-07-09",
-  "explains": [
-    "us-china-relations"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-risk-skepticism",
     "existential-risk",
@@ -23,7 +21,8 @@
     "ai-treaties",
     "alignment-difficulty",
     "ai-race-dynamics",
-    "ai-regulation"
+    "ai-regulation",
+    "us-china-relations"
   ],
   "evidence_for": []
 }

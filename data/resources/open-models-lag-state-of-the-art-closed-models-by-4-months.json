@@ -14,10 +14,9 @@
   "platform": "Epoch AI",
   "published": "2026-05-29",
   "explains": [
+    "open-weight-models",
     "capability-evaluations"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "open-weight-models"
-  ]
+  "evidence_for": []
 }

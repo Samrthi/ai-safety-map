@@ -13,11 +13,11 @@
   "platform": "LessWrong",
   "published": "2022-04-02",
   "explains": [
+    "ai-agents",
     "loss-of-control",
     "recursive-self-improvement"
   ],
   "comments_on": [
-    "ai-agents",
     "existential-risk",
     "misalignment-risk"
   ],

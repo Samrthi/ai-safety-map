@@ -13,11 +13,11 @@
   "platform": "METR",
   "published": "2026-05-19",
   "explains": [
+    "risk-assessment",
     "loss-of-control",
     "ai-agents",
     "internal-deployment",
-    "monitoring",
-    "risk-assessment"
+    "monitoring"
   ],
   "comments_on": [],
   "evidence_for": [

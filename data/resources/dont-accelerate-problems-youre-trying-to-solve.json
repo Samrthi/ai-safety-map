@@ -13,10 +13,9 @@
   ],
   "platform": "LessWrong",
   "published": "2023-02-15",
-  "explains": [
-    "ai-progress"
-  ],
+  "explains": [],
   "comments_on": [
+    "ai-progress",
     "research-culture",
     "unexpected-capabilities",
     "reinforcement-learning-from-human-feedback",

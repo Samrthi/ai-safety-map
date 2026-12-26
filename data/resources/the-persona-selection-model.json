@@ -13,8 +13,8 @@
   "platform": "Anthropic",
   "published": "2026-02-23",
   "explains": [
-    "model-psychology",
     "personas",
+    "model-psychology",
     "pre-training",
     "post-training"
   ],

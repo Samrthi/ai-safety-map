@@ -13,11 +13,11 @@
   "platform": "LessWrong",
   "published": "2019-08-07",
   "explains": [
+    "safe-by-design-ai",
     "ai-agents"
   ],
   "comments_on": [
-    "collective-action-problems",
-    "safe-by-design-ai"
+    "collective-action-problems"
   ],
   "evidence_for": []
 }

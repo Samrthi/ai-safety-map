@@ -13,13 +13,12 @@
   ],
   "platform": "LessWrong",
   "published": "2024-02-27",
-  "explains": [
-    "goals"
-  ],
+  "explains": [],
   "comments_on": [
     "scheming",
     "ai-risk-skepticism",
-    "mesa-optimization"
+    "mesa-optimization",
+    "goals"
   ],
   "evidence_for": [
     "generalization"

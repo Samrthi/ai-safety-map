@@ -14,8 +14,8 @@
   "platform": "Fortune",
   "published": "2026-12-19",
   "explains": [
-    "evaluations",
     "ai-safety-community",
+    "evaluations",
     "ai-auditing",
     "ai-control"
   ],

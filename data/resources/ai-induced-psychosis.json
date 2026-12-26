@@ -21,5 +21,7 @@
   "comments_on": [
     "alignment-difficulty"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "misalignment-risk"
+  ]
 }

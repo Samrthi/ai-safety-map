@@ -20,7 +20,9 @@
     "scalable-oversight",
     "agi",
     "safety-cases",
-    "ai-control"
+    "ai-control",
+    "monitoring",
+    "interpretability"
   ],
   "comments_on": [],
   "evidence_for": []

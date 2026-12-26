@@ -13,9 +13,9 @@
   "platform": "Jacob Steinhardt",
   "published": "2023-06-07",
   "explains": [
+    "capabilities",
     "forecasting",
     "large-language-models",
-    "capabilities",
     "ai-progress",
     "scaling-laws"
   ],

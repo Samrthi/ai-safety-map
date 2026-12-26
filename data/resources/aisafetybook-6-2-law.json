@@ -13,11 +13,11 @@
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "explains": [
+    "alignment-targets",
     "human-values",
     "specification-gaming"
   ],
   "comments_on": [
-    "alignment-targets",
     "ethics"
   ],
   "evidence_for": []

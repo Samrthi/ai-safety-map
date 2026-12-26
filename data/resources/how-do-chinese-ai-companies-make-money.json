@@ -14,10 +14,9 @@
   "platform": "Epoch AI",
   "published": "2026-10-06",
   "explains": [
+    "open-weight-models",
     "ai-applications"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "open-weight-models"
-  ]
+  "evidence_for": []
 }

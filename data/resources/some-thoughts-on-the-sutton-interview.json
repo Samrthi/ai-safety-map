@@ -17,14 +17,13 @@
   ],
   "platform": "Dwarkesh Podcast",
   "published": "2025-10-04",
-  "explains": [
-    "learning-paradigms"
-  ],
+  "explains": [],
   "comments_on": [
     "imitation-learning",
     "reinforcement-learning",
     "large-language-models",
-    "pre-training"
+    "pre-training",
+    "learning-paradigms"
   ],
   "evidence_for": []
 }

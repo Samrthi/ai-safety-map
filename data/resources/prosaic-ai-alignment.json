@@ -13,12 +13,12 @@
   "platform": "Alignment Forum",
   "published": "2018-11-20",
   "explains": [
-    "agi"
+    "alignment-research"
   ],
   "comments_on": [
-    "alignment-research",
     "alignment-difficulty",
-    "prioritization"
+    "prioritization",
+    "agi"
   ],
   "evidence_for": []
 }

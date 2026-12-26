@@ -12,9 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-12-02",
-  "explains": [
-    "reinforcement-learning"
-  ],
+  "explains": [],
   "comments_on": [
     "alignment-research",
     "misalignment-risk",
@@ -22,7 +20,8 @@
     "human-values",
     "specification-gaming",
     "alignment-difficulty",
-    "robustness"
+    "robustness",
+    "reinforcement-learning"
   ],
   "evidence_for": []
 }

@@ -12,12 +12,11 @@
   ],
   "platform": "State Council of China",
   "published": "2026-07-17",
-  "explains": [
-    "ai-governance-in-china"
-  ],
+  "explains": [],
   "comments_on": [
     "international-cooperation",
-    "international-institutions-for-ai"
+    "international-institutions-for-ai",
+    "ai-governance-in-china"
   ],
   "evidence_for": []
 }

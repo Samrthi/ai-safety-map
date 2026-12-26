@@ -12,11 +12,10 @@
   ],
   "platform": "LessWrong",
   "published": "2026-07-22",
-  "explains": [
-    "ai-safety-community"
-  ],
+  "explains": [],
   "comments_on": [
-    "field-building"
+    "field-building",
+    "ai-safety-community"
   ],
   "evidence_for": []
 }

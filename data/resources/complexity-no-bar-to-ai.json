@@ -12,14 +12,13 @@
   ],
   "platform": "Gwern.net",
   "published": "2014-06-01",
-  "explains": [
-    "intelligence"
-  ],
+  "explains": [],
   "comments_on": [
     "intelligence-explosion",
     "ai-risk-skepticism",
     "ai-takeoff",
-    "recursive-self-improvement"
+    "recursive-self-improvement",
+    "intelligence"
   ],
   "evidence_for": []
 }

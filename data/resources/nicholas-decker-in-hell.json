@@ -17,13 +17,12 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2026-09-01",
-  "explains": [
-    "rogue-agent-incidents"
-  ],
+  "explains": [],
   "comments_on": [
     "alignment-difficulty"
   ],
   "evidence_for": [
-    "reward-hacking"
+    "reward-hacking",
+    "rogue-agent-incidents"
   ]
 }

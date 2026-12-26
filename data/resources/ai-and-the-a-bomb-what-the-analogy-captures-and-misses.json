@@ -13,15 +13,14 @@
   ],
   "platform": "Bulletin of the Atomic Scientists",
   "published": "2024-09-09",
-  "explains": [
+  "explains": [],
+  "comments_on": [
+    "international-cooperation",
+    "governments",
+    "ai-regulation",
+    "us-china-relations",
     "compute-governance",
     "ai-treaties"
-  ],
-  "comments_on": [
-    "governments",
-    "international-cooperation",
-    "ai-regulation",
-    "us-china-relations"
   ],
   "evidence_for": []
 }

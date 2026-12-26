@@ -12,15 +12,14 @@
   ],
   "platform": "EA Forum",
   "published": "2023-09-16",
-  "explains": [
-    "ai-takeoff"
-  ],
+  "explains": [],
   "comments_on": [
     "global-moratorium",
     "pacing",
     "alignment-research",
     "compute-hardware",
-    "alignment-difficulty"
+    "alignment-difficulty",
+    "ai-takeoff"
   ],
   "evidence_for": []
 }

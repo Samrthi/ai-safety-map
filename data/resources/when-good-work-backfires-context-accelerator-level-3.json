@@ -20,7 +20,8 @@
   "comments_on": [
     "research-culture",
     "field-building",
-    "reinforcement-learning-from-human-feedback"
+    "reinforcement-learning-from-human-feedback",
+    "interpretability"
   ],
   "evidence_for": []
 }

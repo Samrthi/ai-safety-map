@@ -12,13 +12,12 @@
   ],
   "platform": "Michael Nielsen",
   "published": "2026-01-28",
-  "explains": [
-    "misuse-risk"
-  ],
+  "explains": [],
   "comments_on": [
     "existential-risk",
     "alignment-research",
-    "mass-surveillance"
+    "mass-surveillance",
+    "misuse-risk"
   ],
   "evidence_for": [
     "biological-risk"

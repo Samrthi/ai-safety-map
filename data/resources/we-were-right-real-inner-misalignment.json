@@ -13,11 +13,10 @@
   "platform": "YouTube",
   "published": "2021-10-10",
   "explains": [
-    "interpretability",
-    "mesa-optimization"
+    "goal-misgeneralization",
+    "mesa-optimization",
+    "interpretability"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "goal-misgeneralization"
-  ]
+  "evidence_for": []
 }

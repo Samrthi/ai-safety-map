@@ -13,11 +13,11 @@
   "platform": "Anthropic",
   "published": "2025-08",
   "explains": [
+    "misuse-risk",
     "misuse-prevention"
   ],
   "comments_on": [],
   "evidence_for": [
-    "cyber-risk",
-    "misuse-risk"
+    "cyber-risk"
   ]
 }

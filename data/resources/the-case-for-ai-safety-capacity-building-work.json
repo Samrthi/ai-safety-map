@@ -17,11 +17,10 @@
   ],
   "platform": "EA Forum",
   "published": "2026-03-10",
-  "explains": [
-    "ai-safety-community"
-  ],
+  "explains": [],
   "comments_on": [
-    "field-building"
+    "field-building",
+    "ai-safety-community"
   ],
   "evidence_for": []
 }

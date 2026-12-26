@@ -26,12 +26,13 @@
   ],
   "platform": "OpenAI",
   "published": "2026-11-10",
-  "explains": [],
+  "explains": [
+    "chain-of-thought-monitoring"
+  ],
   "comments_on": [
     "evaluation-validity"
   ],
   "evidence_for": [
-    "chain-of-thought-monitoring",
     "reinforcement-learning",
     "pre-training"
   ]

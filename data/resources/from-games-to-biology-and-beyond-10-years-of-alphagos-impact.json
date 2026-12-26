@@ -13,10 +13,11 @@
   "platform": "Google DeepMind",
   "published": "2026-03-10",
   "explains": [
+    "ai-for-science",
+    "reinforcement-learning"
+  ],
+  "comments_on": [
     "agi"
   ],
-  "comments_on": [],
-  "evidence_for": [
-    "ai-for-science"
-  ]
+  "evidence_for": []
 }

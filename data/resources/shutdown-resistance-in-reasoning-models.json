@@ -20,12 +20,11 @@
   "platform": "LessWrong",
   "published": "2025-07-06",
   "explains": [
+    "corrigibility",
     "power-seeking"
   ],
   "comments_on": [
     "loss-of-control"
   ],
-  "evidence_for": [
-    "corrigibility"
-  ]
+  "evidence_for": []
 }

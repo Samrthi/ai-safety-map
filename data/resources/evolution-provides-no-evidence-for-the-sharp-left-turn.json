@@ -14,11 +14,11 @@
   "published": "2023-04-11",
   "explains": [],
   "comments_on": [
+    "alignment-difficulty",
     "ai-takeoff",
     "ai-r-d-automation",
     "goal-misgeneralization",
-    "mesa-optimization",
-    "alignment-difficulty"
+    "mesa-optimization"
   ],
   "evidence_for": []
 }

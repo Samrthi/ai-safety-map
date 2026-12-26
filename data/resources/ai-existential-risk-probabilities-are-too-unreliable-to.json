@@ -13,15 +13,14 @@
   ],
   "platform": "AI as Normal Technology",
   "published": "2024-07-26",
-  "explains": [
-    "risk-analysis"
-  ],
+  "explains": [],
   "comments_on": [
     "forecasting",
     "existential-risk",
     "ai-risk-skepticism",
     "policymaking",
-    "ai-timelines"
+    "ai-timelines",
+    "risk-analysis"
   ],
   "evidence_for": []
 }

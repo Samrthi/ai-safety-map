@@ -13,12 +13,11 @@
   "platform": "MIT FutureTech",
   "published": "2026-01-08",
   "explains": [
+    "algorithmic-progress",
     "ai-progress",
     "pre-training",
     "scaling-laws"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "algorithmic-progress"
-  ]
+  "evidence_for": []
 }

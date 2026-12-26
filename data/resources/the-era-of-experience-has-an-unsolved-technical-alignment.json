@@ -13,11 +13,11 @@
   "platform": "LessWrong",
   "published": "2025-04-24",
   "explains": [
+    "reinforcement-learning",
     "specification-gaming",
     "goal-misgeneralization"
   ],
   "comments_on": [
-    "reinforcement-learning",
     "alignment-difficulty"
   ],
   "evidence_for": []

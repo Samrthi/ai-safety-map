@@ -20,12 +20,12 @@
   "platform": "arXiv",
   "published": "2026-06-22",
   "explains": [
+    "reinforcement-learning",
     "emergent-misalignment",
     "personas"
   ],
   "comments_on": [],
   "evidence_for": [
-    "reinforcement-learning",
     "generalization",
     "alignment-research",
     "robustness"

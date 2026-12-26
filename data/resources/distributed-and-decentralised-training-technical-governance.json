@@ -15,11 +15,10 @@
   "platform": "arXiv",
   "published": "2025-07-10",
   "explains": [
-    "algorithmic-progress",
-    "training"
+    "compute-governance",
+    "training",
+    "algorithmic-progress"
   ],
-  "comments_on": [
-    "compute-governance"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

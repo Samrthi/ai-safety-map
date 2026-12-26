@@ -13,10 +13,9 @@
   "platform": "Anthropic",
   "published": "2025-10-09",
   "explains": [
+    "adversarial-attacks",
     "pre-training"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "adversarial-attacks"
-  ]
+  "evidence_for": []
 }

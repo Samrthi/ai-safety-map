@@ -13,10 +13,10 @@
   "platform": "The Rockefeller Foundation",
   "published": "2026-11-24",
   "explains": [
-    "regulatory-instruments"
+    "ai-regulation",
+    "regulatory-instruments",
+    "ai-safety-community"
   ],
-  "comments_on": [
-    "ai-regulation"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

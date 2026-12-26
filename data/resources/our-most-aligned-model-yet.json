@@ -17,15 +17,14 @@
   ],
   "platform": "LessWrong",
   "published": "2026-11-10",
-  "explains": [
-    "safety-cases"
-  ],
+  "explains": [],
   "comments_on": [
     "evaluation-validity",
     "evaluations",
     "ai-auditing",
     "evaluation-gaming",
-    "misalignment-risk"
+    "misalignment-risk",
+    "safety-cases"
   ],
   "evidence_for": []
 }

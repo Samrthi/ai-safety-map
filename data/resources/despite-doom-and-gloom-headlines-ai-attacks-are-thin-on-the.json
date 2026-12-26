@@ -13,10 +13,9 @@
   "platform": "CSO",
   "published": "2026-11-25",
   "explains": [
+    "cyber-risk",
     "cyber-defense"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "cyber-risk"
-  ]
+  "evidence_for": []
 }

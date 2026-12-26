@@ -13,12 +13,11 @@
   "platform": "Anthropic",
   "published": "2025-04-21",
   "explains": [
+    "propensity-evaluations",
     "alignment-targets"
   ],
   "comments_on": [
     "sycophancy"
   ],
-  "evidence_for": [
-    "propensity-evaluations"
-  ]
+  "evidence_for": []
 }

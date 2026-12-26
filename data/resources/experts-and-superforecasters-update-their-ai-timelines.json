@@ -13,12 +13,12 @@
   "platform": "Forecasting Research Institute",
   "published": "2026-06-02",
   "explains": [
+    "ai-timelines",
+    "forecasting",
     "agi"
   ],
   "comments_on": [],
   "evidence_for": [
-    "forecasting",
-    "ai-timelines",
     "task-time-horizons"
   ]
 }

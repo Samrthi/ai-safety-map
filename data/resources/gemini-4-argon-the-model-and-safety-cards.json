@@ -18,9 +18,9 @@
   "platform": "LessWrong",
   "published": "2026-10-26",
   "explains": [
+    "evaluations",
     "chain-of-thought-monitoring",
     "frontier-safety-frameworks",
-    "evaluations",
     "evaluation-gaming",
     "loss-of-control",
     "capability-evaluations"

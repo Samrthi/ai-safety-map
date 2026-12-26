@@ -12,14 +12,13 @@
   ],
   "platform": "Marginal Revolution",
   "published": "2025-02-23",
-  "explains": [
-    "ai-diffusion"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-takeoff",
     "economic-disruption",
     "ai-driven-economic-growth",
-    "explosive-growth"
+    "explosive-growth",
+    "ai-diffusion"
   ],
   "evidence_for": []
 }

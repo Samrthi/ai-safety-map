@@ -13,11 +13,10 @@
   "platform": "Anthropic",
   "published": "2025-11-13",
   "explains": [
+    "cyber-risk",
     "misuse-risk",
     "ai-agents"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "cyber-risk"
-  ]
+  "evidence_for": []
 }

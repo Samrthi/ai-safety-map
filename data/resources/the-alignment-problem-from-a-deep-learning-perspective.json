@@ -15,8 +15,8 @@
   "platform": "arXiv",
   "published": "2022-08-30",
   "explains": [
-    "power-seeking",
     "misalignment-risk",
+    "power-seeking",
     "scheming",
     "reward-hacking",
     "situational-awareness",

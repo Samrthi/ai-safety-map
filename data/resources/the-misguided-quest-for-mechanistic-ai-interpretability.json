@@ -19,11 +19,11 @@
   "platform": "AI Frontiers",
   "published": "2025-05-15",
   "explains": [
+    "mechanistic-interpretability",
     "representation-engineering",
     "model-internals"
   ],
   "comments_on": [
-    "mechanistic-interpretability",
     "interpretability"
   ],
   "evidence_for": [

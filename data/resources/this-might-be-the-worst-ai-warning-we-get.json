@@ -13,6 +13,7 @@
   "platform": "YouTube",
   "published": "2026-10-20",
   "explains": [
+    "rogue-agent-incidents",
     "reward-hacking"
   ],
   "comments_on": [
@@ -20,7 +21,6 @@
     "ai-regulation"
   ],
   "evidence_for": [
-    "rogue-agent-incidents",
     "multi-agent-risks",
     "loss-of-control",
     "cyber-risk"

@@ -13,11 +13,10 @@
   "platform": "Alignment Forum",
   "published": "2018-09-16",
   "explains": [
+    "agent-foundations",
     "intelligence",
     "epistemics"
   ],
-  "comments_on": [
-    "agent-foundations"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

@@ -12,13 +12,12 @@
   ],
   "platform": "LessWrong",
   "published": "2025-08-04",
-  "explains": [
-    "research-culture",
-    "evaluations"
-  ],
+  "explains": [],
   "comments_on": [
     "alignment-research",
-    "propensity-evaluations"
+    "propensity-evaluations",
+    "evaluations",
+    "research-culture"
   ],
   "evidence_for": []
 }

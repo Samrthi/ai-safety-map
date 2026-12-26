@@ -20,12 +20,11 @@
   ],
   "platform": "arXiv",
   "published": "2024-09-19",
-  "explains": [
-    "reward-hacking"
-  ],
+  "explains": [],
   "comments_on": [],
   "evidence_for": [
     "reinforcement-learning-from-human-feedback",
+    "reward-hacking",
     "ai-persuasion",
     "evaluation-validity"
   ]

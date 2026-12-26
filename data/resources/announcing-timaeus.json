@@ -21,8 +21,8 @@
   "platform": "LessWrong",
   "published": "2023-10-22",
   "explains": [
-    "alignment-research",
     "interpretability",
+    "alignment-research",
     "mathematics-for-machine-learning",
     "field-building"
   ],

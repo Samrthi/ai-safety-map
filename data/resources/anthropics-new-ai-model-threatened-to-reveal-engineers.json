@@ -13,11 +13,11 @@
   "platform": "Fortune",
   "published": "2025-05-23",
   "explains": [
+    "misalignment-risk",
     "frontier-safety-frameworks"
   ],
   "comments_on": [],
   "evidence_for": [
-    "misalignment-risk",
     "deception",
     "scheming"
   ]

@@ -13,14 +13,13 @@
   ],
   "platform": "IDAIS",
   "published": "2024-09-24",
-  "explains": [
-    "us-china-relations"
-  ],
+  "explains": [],
   "comments_on": [
     "international-cooperation",
     "misuse-risk",
     "ai-treaties",
-    "loss-of-control"
+    "loss-of-control",
+    "us-china-relations"
   ],
   "evidence_for": [
     "deception"

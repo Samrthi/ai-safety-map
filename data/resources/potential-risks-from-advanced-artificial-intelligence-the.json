@@ -13,13 +13,14 @@
   "platform": "Coefficient Giving",
   "published": "2016-05-06",
   "explains": [
-    "field-building",
+    "ai-risk",
     "misalignment-risk",
     "alignment-research",
     "misuse-risk"
   ],
   "comments_on": [
-    "prioritization"
+    "prioritization",
+    "field-building"
   ],
   "evidence_for": []
 }

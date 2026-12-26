@@ -19,6 +19,7 @@
   "platform": "80,000 Hours",
   "published": "2026-06-02",
   "explains": [
+    "misalignment-risk",
     "chain-of-thought-monitoring",
     "reward-hacking",
     "ai-auditing",
@@ -29,7 +30,6 @@
     "theory-of-change"
   ],
   "comments_on": [
-    "misalignment-risk",
     "industry-self-regulation",
     "intelligence-explosion",
     "ai-r-d-automation",

@@ -13,8 +13,8 @@
   "platform": "Lens Academy",
   "published": null,
   "explains": [
-    "alignment-research",
     "research-culture",
+    "alignment-research",
     "compute-governance",
     "emergent-misalignment",
     "interpretability"

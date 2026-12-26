@@ -16,12 +16,12 @@
   "platform": "AI Safety Atlas",
   "published": "2025",
   "explains": [
-    "narrow-ai",
+    "capabilities",
     "large-language-models",
     "scaffolding",
     "reasoning",
     "foundation-model",
-    "capabilities"
+    "narrow-ai"
   ],
   "comments_on": [],
   "evidence_for": [

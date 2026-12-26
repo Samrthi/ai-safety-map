@@ -12,15 +12,14 @@
   ],
   "platform": "arXiv",
   "published": "2025-04-15",
-  "explains": [
-    "compute-governance",
-    "misuse-risk"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-regulation",
     "liability",
     "export-controls",
-    "international-cooperation"
+    "international-cooperation",
+    "compute-governance",
+    "misuse-risk"
   ],
   "evidence_for": []
 }

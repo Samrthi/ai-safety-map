@@ -17,12 +17,11 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2024-01-16",
-  "explains": [
+  "explains": [],
+  "comments_on": [
+    "epistemics",
     "risk-analysis",
     "agenda-setting"
-  ],
-  "comments_on": [
-    "epistemics"
   ],
   "evidence_for": []
 }

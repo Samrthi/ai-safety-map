@@ -13,10 +13,10 @@
   "platform": "LessWrong",
   "published": "2024-08-10",
   "explains": [
+    "regulatory-instruments",
     "compute-governance",
     "ai-regulation",
     "on-chip-controls",
-    "regulatory-instruments",
     "ai-auditing",
     "whistleblowing",
     "ai-security",
@@ -24,7 +24,9 @@
     "incident-reporting",
     "red-teaming",
     "misuse-prevention",
-    "policymaking"
+    "policymaking",
+    "safety-cases",
+    "transparency"
   ],
   "comments_on": [],
   "evidence_for": []

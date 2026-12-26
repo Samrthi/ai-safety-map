@@ -12,9 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2012-05-11",
-  "explains": [
-    "goals"
-  ],
+  "explains": [],
   "comments_on": [
     "alignment-research",
     "misalignment-risk",
@@ -22,7 +20,8 @@
     "alignment-difficulty",
     "existential-risk",
     "ai-safety-community",
-    "ai-takeoff"
+    "ai-takeoff",
+    "goals"
   ],
   "evidence_for": []
 }

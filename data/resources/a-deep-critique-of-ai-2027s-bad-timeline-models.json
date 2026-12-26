@@ -17,14 +17,13 @@
   ],
   "platform": "LessWrong",
   "published": "2025-06-19",
-  "explains": [
-    "task-time-horizons",
-    "ai-takeoff"
-  ],
+  "explains": [],
   "comments_on": [
     "forecasting",
     "ai-timelines",
-    "ai-r-d-automation"
+    "ai-r-d-automation",
+    "task-time-horizons",
+    "ai-takeoff"
   ],
   "evidence_for": []
 }

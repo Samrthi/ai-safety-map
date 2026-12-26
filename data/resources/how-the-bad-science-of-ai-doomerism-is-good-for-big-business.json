@@ -12,14 +12,13 @@
   ],
   "platform": "Bulletin of the Atomic Scientists",
   "published": "2026-09-30",
-  "explains": [
-    "ai-safety-community"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-risk-skepticism",
     "existential-risk",
     "industry-self-regulation",
-    "risk-communication"
+    "risk-communication",
+    "ai-safety-community"
   ],
   "evidence_for": []
 }

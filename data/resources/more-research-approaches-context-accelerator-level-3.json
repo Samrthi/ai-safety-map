@@ -15,7 +15,8 @@
   "explains": [
     "chain-of-thought-monitoring",
     "agent-foundations",
-    "automated-alignment-research"
+    "automated-alignment-research",
+    "agent-containment"
   ],
   "comments_on": [],
   "evidence_for": []

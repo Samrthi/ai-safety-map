@@ -12,15 +12,14 @@
   ],
   "platform": "LessWrong",
   "published": "2025-08-15",
-  "explains": [
-    "collective-action-problems"
-  ],
+  "explains": [],
   "comments_on": [
     "gradual-disempowerment",
     "honesty",
     "economic-disruption",
     "concentration-of-power",
-    "ai-race-dynamics"
+    "ai-race-dynamics",
+    "collective-action-problems"
   ],
   "evidence_for": []
 }

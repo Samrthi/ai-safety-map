@@ -13,10 +13,7 @@
   "platform": "GOV.UK",
   "published": "2024-12-17",
   "explains": [
-    "evaluations",
-    "evaluation-methods",
-    "ai-applications",
-    "evaluation-validity"
+    "ai-applications"
   ],
   "comments_on": [],
   "evidence_for": []

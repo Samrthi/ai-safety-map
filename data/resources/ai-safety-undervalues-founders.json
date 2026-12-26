@@ -12,12 +12,11 @@
   ],
   "platform": "LessWrong",
   "published": "2025-11-16",
-  "explains": [
-    "history-of-ai-safety"
-  ],
+  "explains": [],
   "comments_on": [
     "field-building",
-    "ai-safety-community"
+    "ai-safety-community",
+    "history-of-ai-safety"
   ],
   "evidence_for": []
 }

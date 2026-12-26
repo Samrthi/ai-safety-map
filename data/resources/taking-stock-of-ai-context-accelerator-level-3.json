@@ -13,12 +13,15 @@
   "platform": "Lens Academy",
   "published": null,
   "explains": [
-    "ai-risk-skepticism",
     "capabilities",
     "chain-of-thought-monitoring",
     "pre-training",
-    "reasoning"
+    "reasoning",
+    "post-training",
+    "hallucination"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-risk-skepticism"
+  ],
   "evidence_for": []
 }

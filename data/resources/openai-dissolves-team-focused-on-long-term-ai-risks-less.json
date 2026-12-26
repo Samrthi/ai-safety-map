@@ -13,11 +13,10 @@
   "platform": "NBC News",
   "published": "2024-05-17",
   "explains": [
+    "frontier-labs",
     "corporate-governance",
     "alignment-research"
   ],
-  "comments_on": [
-    "frontier-labs"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

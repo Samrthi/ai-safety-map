@@ -13,15 +13,15 @@
   "platform": "METR",
   "published": "2025-01-17",
   "explains": [
-    "misuse-risk"
+    "internal-deployment"
   ],
   "comments_on": [
-    "internal-deployment",
     "frontier-labs",
     "model-weight-security",
     "transparency",
     "frontier-safety-frameworks",
-    "evaluations"
+    "evaluations",
+    "misuse-risk"
   ],
   "evidence_for": []
 }

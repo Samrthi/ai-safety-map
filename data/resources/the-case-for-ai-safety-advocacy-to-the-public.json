@@ -12,14 +12,13 @@
   ],
   "platform": "EA Forum",
   "published": "2023-09-20",
-  "explains": [
-    "theory-of-change"
-  ],
+  "explains": [],
   "comments_on": [
-    "global-moratorium",
     "advocacy",
+    "global-moratorium",
     "risk-communication",
-    "ai-politics"
+    "ai-politics",
+    "theory-of-change"
   ],
   "evidence_for": [
     "public-awareness"

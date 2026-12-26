@@ -15,13 +15,12 @@
   "platform": "arXiv",
   "published": "2026-03-08",
   "explains": [
+    "safety-cases",
     "safety-engineering",
     "risk-assessment",
     "scheming",
     "risk-analysis"
   ],
-  "comments_on": [
-    "safety-cases"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

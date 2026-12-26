@@ -19,11 +19,13 @@
   "platform": "80,000 Hours",
   "published": "2026-04-22",
   "explains": [
+    "personas",
     "positive-futures",
     "population-ethics",
     "power-seeking",
     "collective-action-problems",
-    "corrigibility"
+    "corrigibility",
+    "alignment-targets"
   ],
   "comments_on": [
     "concentration-of-power",

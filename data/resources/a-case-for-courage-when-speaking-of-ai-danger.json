@@ -17,13 +17,12 @@
   ],
   "platform": "LessWrong",
   "published": "2025-06-27",
-  "explains": [
-    "public-awareness"
-  ],
+  "explains": [],
   "comments_on": [
     "risk-communication",
     "advocacy",
-    "agenda-setting"
+    "agenda-setting",
+    "public-awareness"
   ],
   "evidence_for": [
     "ai-politics"

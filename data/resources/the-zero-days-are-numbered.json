@@ -12,11 +12,11 @@
   ],
   "platform": "Mozilla",
   "published": "2026-04-21",
-  "explains": [],
+  "explains": [
+    "cyber-defense"
+  ],
   "comments_on": [
     "cyber-risk"
   ],
-  "evidence_for": [
-    "cyber-defense"
-  ]
+  "evidence_for": []
 }

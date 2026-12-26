@@ -13,10 +13,10 @@
   "platform": "Anthony Aguirre",
   "published": "2025-03-05",
   "explains": [
-    "ai-persuasion",
-    "info-defense",
     "safe-by-design-ai",
-    "human-oversight"
+    "human-oversight",
+    "ai-persuasion",
+    "info-defense"
   ],
   "comments_on": [
     "agi",

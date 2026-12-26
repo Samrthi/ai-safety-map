@@ -12,14 +12,16 @@
   ],
   "platform": "NPR",
   "published": "2026-12-19",
-  "explains": [],
+  "explains": [
+    "corporate-governance"
+  ],
   "comments_on": [
     "ai-r-d-automation",
     "organizational-risk"
   ],
   "evidence_for": [
-    "corporate-governance",
     "ai-race-dynamics",
-    "model-weight-security"
+    "model-weight-security",
+    "whistleblowing"
   ]
 }

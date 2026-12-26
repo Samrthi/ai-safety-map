@@ -13,10 +13,9 @@
   "platform": "LessWrong",
   "published": "2026-04-15",
   "explains": [
+    "ai-timelines",
     "forecasting"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "ai-timelines"
-  ]
+  "evidence_for": []
 }

@@ -13,12 +13,12 @@
   "platform": "Carnegie",
   "published": "2026-05-05",
   "explains": [
+    "export-controls",
     "compute-governance",
     "us-federal-ai-policy",
     "us-china-relations"
   ],
   "comments_on": [
-    "export-controls",
     "geopolitics-of-ai"
   ],
   "evidence_for": []

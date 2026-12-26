@@ -12,12 +12,11 @@
   ],
   "platform": "Linch Zhang",
   "published": "2025-11-09",
-  "explains": [
-    "theory-of-change"
-  ],
+  "explains": [],
   "comments_on": [
     "risk-communication",
-    "prioritization"
+    "prioritization",
+    "theory-of-change"
   ],
   "evidence_for": []
 }

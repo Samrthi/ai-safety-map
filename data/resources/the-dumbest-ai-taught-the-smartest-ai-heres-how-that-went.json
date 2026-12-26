@@ -13,10 +13,9 @@
   "platform": "YouTube",
   "published": "2026-03-07",
   "explains": [
+    "weak-to-strong-generalization",
     "scalable-oversight"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "weak-to-strong-generalization"
-  ]
+  "evidence_for": []
 }

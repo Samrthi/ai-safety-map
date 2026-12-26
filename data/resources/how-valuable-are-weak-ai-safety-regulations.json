@@ -17,7 +17,10 @@
     "regulatory-instruments"
   ],
   "comments_on": [
-    "capability-evaluations"
+    "capability-evaluations",
+    "export-controls",
+    "incident-reporting",
+    "model-weight-security"
   ],
   "evidence_for": []
 }

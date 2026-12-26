@@ -13,12 +13,11 @@
   "platform": "80,000 Hours",
   "published": "2025-06-06",
   "explains": [
+    "ai-timelines",
     "agi",
     "ai-progress",
     "scaling-hypothesis"
   ],
-  "comments_on": [
-    "ai-timelines"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

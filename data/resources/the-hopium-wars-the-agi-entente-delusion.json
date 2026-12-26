@@ -12,9 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-10-13",
-  "explains": [
-    "agi"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-race-dynamics",
     "geopolitics-of-ai",
@@ -22,7 +20,8 @@
     "loss-of-control",
     "ai-regulation",
     "international-cooperation",
-    "us-china-relations"
+    "us-china-relations",
+    "agi"
   ],
   "evidence_for": []
 }

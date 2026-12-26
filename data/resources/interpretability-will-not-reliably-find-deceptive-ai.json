@@ -17,14 +17,13 @@
   ],
   "platform": "LessWrong",
   "published": "2025-05-04",
-  "explains": [
-    "monitoring",
-    "evaluations"
-  ],
+  "explains": [],
   "comments_on": [
     "interpretability",
     "mechanistic-interpretability",
-    "deception"
+    "deception",
+    "monitoring",
+    "evaluations"
   ],
   "evidence_for": []
 }

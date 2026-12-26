@@ -12,9 +12,9 @@
   ],
   "platform": "UC Berkeley News",
   "published": "2019-10-24",
-  "explains": [
-    "algorithmic-bias"
-  ],
+  "explains": [],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "algorithmic-bias"
+  ]
 }

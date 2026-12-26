@@ -12,14 +12,13 @@
   ],
   "platform": "YouTube",
   "published": "2025-10-02",
-  "explains": [
-    "alignment-difficulty"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-risk",
     "ai-race-dynamics"
   ],
   "evidence_for": [
-    "organizational-risk"
+    "organizational-risk",
+    "alignment-difficulty"
   ]
 }

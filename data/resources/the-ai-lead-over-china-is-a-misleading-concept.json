@@ -12,17 +12,16 @@
   ],
   "platform": "Jake Steckler",
   "published": "2026-12-21",
-  "explains": [
-    "cyber-risk",
-    "ai-diffusion"
-  ],
+  "explains": [],
   "comments_on": [
-    "military-ai",
     "geopolitics-of-ai",
+    "military-ai",
     "ai-race-dynamics",
     "benchmarks",
     "us-china-relations",
-    "recursive-self-improvement"
+    "recursive-self-improvement",
+    "cyber-risk",
+    "ai-diffusion"
   ],
   "evidence_for": []
 }

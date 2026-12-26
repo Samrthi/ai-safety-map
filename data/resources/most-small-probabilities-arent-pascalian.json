@@ -12,13 +12,13 @@
   ],
   "platform": "EA Forum",
   "published": "2022-08-07",
-  "explains": [
-    "safety-engineering",
-    "risk-analysis"
-  ],
+  "explains": [],
   "comments_on": [
     "decision-theory",
-    "existential-risk"
+    "existential-risk",
+    "ai-risk-skepticism",
+    "risk-analysis",
+    "safety-engineering"
   ],
   "evidence_for": []
 }

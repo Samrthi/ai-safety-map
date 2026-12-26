@@ -12,12 +12,11 @@
   ],
   "platform": "OpenAI",
   "published": "2026-02-23",
-  "explains": [
-    "capability-evaluations"
-  ],
+  "explains": [],
   "comments_on": [
     "benchmarks",
-    "evaluation-validity"
+    "evaluation-validity",
+    "capability-evaluations"
   ],
   "evidence_for": []
 }

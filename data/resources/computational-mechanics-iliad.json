@@ -15,11 +15,11 @@
   "platform": "Iliad Intensive",
   "published": null,
   "explains": [
+    "mechanistic-interpretability",
     "transformers"
   ],
   "comments_on": [],
   "evidence_for": [
-    "mechanistic-interpretability",
     "model-internals"
   ]
 }

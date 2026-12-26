@@ -12,14 +12,13 @@
   ],
   "platform": "LessWrong",
   "published": "2023-10-05",
-  "explains": [
-    "human-values",
-    "specification-gaming"
-  ],
+  "explains": [],
   "comments_on": [
     "alignment-difficulty",
     "goals",
-    "history-of-ai-safety"
+    "history-of-ai-safety",
+    "human-values",
+    "specification-gaming"
   ],
   "evidence_for": []
 }
