@@ -18,6 +18,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-06-04",
+  "about": "Argues that AI is already speeding up AI development, and asks whether a coordinated slowdown is feasible",
   "explains": [
     "recursive-self-improvement",
     "ai-futures"

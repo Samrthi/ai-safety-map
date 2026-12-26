@@ -17,6 +17,7 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2026-12-07",
+  "about": "Tests whether splitting a forecast into many steps makes AI catastrophe estimates too low",
   "explains": [
     "forecasting",
     "risk-analysis"

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How tools, context, and resources change test results, and how automated evaluations feed into audits and safety decisions",
   "explains": [
     "ai-auditing",
     "evaluations",

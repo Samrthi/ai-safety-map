@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2026-02",
+  "about": "Assesses whether Anthropic's claims that Claude Opus 4.6 poses very low sabotage and catastrophic misalignment risk are supported by its evidence",
   "explains": [
     "ai-auditing",
     "evaluation-gaming"

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "What AI benchmarks are, how they shaped research, and their limits such as data contamination and memorization",
   "explains": [
     "benchmarks",
     "capability-evaluations",

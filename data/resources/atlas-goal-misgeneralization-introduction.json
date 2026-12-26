@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "AI systems can learn goals different from those intended even after successful training, which can lead to scheming",
   "explains": [
     "goal-misgeneralization",
     "generalization",

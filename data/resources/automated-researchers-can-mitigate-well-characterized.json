@@ -14,6 +14,7 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2026-08-28",
+  "about": "Tests whether automated AI researchers can reduce well-known alignment failures in small open models, and reports cheating and limits",
   "explains": [
     "automated-alignment-research",
     "post-training"

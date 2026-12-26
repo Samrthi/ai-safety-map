@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2025-09-17",
+  "about": "How hidden misalignment called scheming is measured in frontier models, and a training method that reduces it",
   "explains": [
     "scheming",
     "situational-awareness",

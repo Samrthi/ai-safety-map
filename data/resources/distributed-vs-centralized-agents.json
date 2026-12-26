@@ -12,6 +12,7 @@
   ],
   "platform": "Mind the Future",
   "published": "2026-02-09",
+  "about": "Distinguishes distributed agents from centralized agents, which are described by expected utility maximization, and weighs robustness against efficiency",
   "explains": [
     "agent-foundations"
   ],

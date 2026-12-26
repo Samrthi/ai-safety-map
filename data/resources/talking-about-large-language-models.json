@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-12-07",
+  "about": "Argues that terms like believes, knows and reasons mislead when applied to LLMs, which at their core only predict the next token",
   "explains": [
     "large-language-models",
     "reinforcement-learning-from-human-feedback",

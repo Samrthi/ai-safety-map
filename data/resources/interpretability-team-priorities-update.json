@@ -12,6 +12,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2026-12-03",
+  "about": "Why interpretability research is now needed for present-day safety, such as monitoring models and alignment investigations, and what Anthropic's team works on next",
   "explains": [
     "interpretability",
     "mechanistic-interpretability",

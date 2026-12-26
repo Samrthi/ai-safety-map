@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2024-08",
+  "about": "Compares twelve frontier AI safety policies and finds the elements they share, such as capability thresholds and halting conditions",
   "explains": [
     "frontier-safety-frameworks",
     "industry-self-regulation",

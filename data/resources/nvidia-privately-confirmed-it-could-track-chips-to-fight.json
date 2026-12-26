@@ -12,6 +12,7 @@
   ],
   "platform": "MIT Technology Review",
   "published": "2026-11-12",
+  "about": "Reports that Nvidia privately said it could technically track AI chips to stop smuggling, despite industry doubts about feasibility",
   "explains": [
     "on-chip-controls",
     "compute-governance",

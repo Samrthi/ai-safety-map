@@ -67,6 +67,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-12-15",
+  "about": "How a model can make its outputs less harmful by critiquing and revising them under a short list of written principles",
   "explains": [
     "constitutional-ai",
     "reinforcement-learning-from-human-feedback",

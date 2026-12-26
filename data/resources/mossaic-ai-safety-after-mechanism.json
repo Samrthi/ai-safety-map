@@ -3,15 +3,23 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://openreview.net/pdf?id=n7WYSJ35FU"
+      "url": "https://openreview.net/pdf?id=n7WYSJ35FU",
+      "words": 9500
     }
   ],
   "by": [],
   "platform": "OpenReview",
   "published": null,
+  "about": "Argues that mechanistic interpretability assumes stable, extrapolable model structure, which breaks under scaffolding, paradigm shifts, self-modification and deception, and proposes substrate-sensitive 'live theory'",
   "explains": [],
   "comments_on": [
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "interpretability",
+    "deception",
+    "recursive-self-improvement",
+    "multi-agent-risks",
+    "agent-foundations",
+    "automated-alignment-research"
   ],
   "evidence_for": []
 }

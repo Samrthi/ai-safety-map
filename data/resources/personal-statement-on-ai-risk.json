@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "2026-09-14",
+  "about": "Argues that situationally aware language models make evaluations unreliable, and that continued progress risks misaligned systems escaping human control",
   "explains": [],
   "comments_on": [
     "misalignment-risk",

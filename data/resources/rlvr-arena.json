@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How reinforcement learning on checkable answers teaches a small language model new skills, and whether it adds abilities or only reveals them",
   "explains": [
     "reinforcement-learning",
     "capability-elicitation",

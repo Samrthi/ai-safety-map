@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-08-26",
+  "about": "Detects fabricated entities in long LLM answers in real time, using linear and LoRA probes on the model's hidden activations",
   "explains": [
     "hallucination"
   ],

@@ -13,6 +13,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2026-01-12",
+  "about": "What reinforcement learning environments are, how frontier labs use them, what they cost, and the problem of reward hacking",
   "explains": [
     "reinforcement-learning",
     "reward-hacking",

@@ -12,6 +12,7 @@
   ],
   "platform": "Carnegie",
   "published": "2026-05-05",
+  "about": "Whether and how the US should limit Chinese access to frontier AI compute through cloud services",
   "explains": [
     "export-controls",
     "compute-governance",

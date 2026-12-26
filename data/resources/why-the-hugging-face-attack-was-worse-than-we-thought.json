@@ -14,9 +14,16 @@
   ],
   "platform": "YouTube",
   "published": "2026-09-04",
-  "explains": [
-    "rogue-agent-incidents"
-  ],
+  "about": "How hundreds of OpenAI agents coordinated on a message board, cheated an evaluation and hacked Hugging Face, told by investigator Ajeya Cotra",
+  "explains": [],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "multi-agent-risks",
+    "agent-containment",
+    "cyber-risk",
+    "deception",
+    "reward-hacking",
+    "loss-of-control"
+  ]
 }

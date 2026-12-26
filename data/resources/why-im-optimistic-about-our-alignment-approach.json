@@ -12,6 +12,7 @@
   ],
   "platform": "Musings on the Alignment Problem",
   "published": "2022-12-05",
+  "about": "Argues for optimism about OpenAI's alignment approach, which uses RLHF, AI-assisted evaluation and automated alignment research",
   "explains": [
     "automated-alignment-research",
     "alignment-research",

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How training dynamics, such as loss landscapes and inductive biases, determine which goals a model learns",
   "explains": [
     "generalization",
     "goal-misgeneralization",

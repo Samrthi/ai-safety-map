@@ -12,9 +12,13 @@
   ],
   "platform": "YouTube",
   "published": "2025-11-15",
+  "about": "Argues that AI benchmarks should be designed and reported like tests in cognitive science, with Clever Hans as a warning that scores can mislead",
   "explains": [
     "evaluation-validity",
-    "benchmarks"
+    "benchmarks",
+    "evaluation-methods",
+    "capability-evaluations",
+    "intelligence"
   ],
   "comments_on": [],
   "evidence_for": []

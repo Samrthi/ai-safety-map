@@ -36,6 +36,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-02-27",
+  "about": "Argues that the societal impact of open-weight foundation models depends on how they are released and proposes a marginal-risk framework",
   "explains": [
     "open-weight-models",
     "release-strategy",

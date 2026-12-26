@@ -12,6 +12,7 @@
   ],
   "platform": "Alignment Forum",
   "published": "2023-02-22",
+  "about": "Proposes open agencies, with human oversight and bounded task agents, as an alternative to the unitary-agent model for applying AI to consequential tasks",
   "explains": [
     "safe-by-design-ai",
     "ai-agents",

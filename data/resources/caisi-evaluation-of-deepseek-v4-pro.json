@@ -12,6 +12,7 @@
   ],
   "platform": "NIST",
   "published": "2026-05-01",
+  "about": "Estimates that the open-weight DeepSeek V4 Pro lags the US AI frontier by about 8 months, using a combined capability score",
   "explains": [
     "capability-evaluations",
     "benchmarks"

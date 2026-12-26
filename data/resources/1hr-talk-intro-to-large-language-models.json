@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2023-11-22",
+  "about": "How large language models are pre-trained and fine-tuned into assistants, and what security attacks they face",
   "explains": [
     "large-language-models",
     "jailbreaks",

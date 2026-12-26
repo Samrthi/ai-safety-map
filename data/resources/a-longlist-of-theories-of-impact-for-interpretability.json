@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-03-11",
+  "about": "Lists ways mechanistic interpretability could reduce existential risk from AI, and asks whether its tools can be used in training without being gamed",
   "explains": [
     "mechanistic-interpretability",
     "interpretability"

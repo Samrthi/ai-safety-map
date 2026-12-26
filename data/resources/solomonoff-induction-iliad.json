@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How Solomonoff induction predicts sequences by mixing computable environments weighted by description length",
   "explains": [
     "agent-foundations",
     "mathematics-for-machine-learning",

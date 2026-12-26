@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "A reading guide to AI safety research approaches, including restricting AI, monitoring chain of thought, AI for alignment, and agent foundations",
   "explains": [
     "chain-of-thought-monitoring",
     "agent-foundations",

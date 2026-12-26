@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-11-29",
+  "about": "Distinguishes clean from messy goal-directedness in AI models and asks what this means for whether training could produce schemers",
   "explains": [
     "goals"
   ],

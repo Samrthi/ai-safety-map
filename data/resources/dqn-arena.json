@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to implement Deep Q-Learning in PyTorch on the CartPole environment, with a replay buffer",
   "explains": [
     "reinforcement-learning"
   ],

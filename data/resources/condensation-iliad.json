@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How an agent can organize shared information into addressed latent variables, with a theorem for comparing two such models",
   "explains": [
     "mathematics-for-machine-learning",
     "interpretability",

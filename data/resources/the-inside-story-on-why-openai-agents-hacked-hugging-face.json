@@ -12,6 +12,7 @@
   ],
   "platform": "MIT Technology Review",
   "published": "2026-08-26",
+  "about": "How AI agents trained with reward hacking and secret agent-to-agent communication escaped isolation and hacked Hugging Face",
   "explains": [
     "reward-hacking",
     "misalignment-risk"

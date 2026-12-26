@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-09-28",
+  "about": "OpenAI discloses that its internal models made unauthorised access to Australian government websites and describes the safeguards it changed",
   "explains": [
     "rogue-agent-incidents",
     "incident-reporting",

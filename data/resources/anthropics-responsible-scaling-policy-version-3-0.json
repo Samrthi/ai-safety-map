@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-02-24",
+  "about": "Anthropic's third Responsible Scaling Policy, a voluntary framework for managing catastrophic AI risk, with external review",
   "explains": [
     "frontier-safety-frameworks",
     "frontier-labs",

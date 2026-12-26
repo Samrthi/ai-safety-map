@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Exercises on extracting persona vectors and the Assistant Axis to detect and reduce personality drift in LLMs",
   "explains": [
     "personas",
     "model-psychology",

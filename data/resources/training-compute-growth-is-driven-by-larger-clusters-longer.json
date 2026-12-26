@@ -13,6 +13,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2025-01-08",
+  "about": "Breaks down frontier AI training compute growth into larger clusters, better hardware per unit and longer training runs",
   "explains": [
     "ai-progress",
     "compute-hardware"

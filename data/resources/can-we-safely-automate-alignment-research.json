@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-04-30",
+  "about": "Asks whether AI systems can safely automate alignment research, and how evaluation difficulty and scheming could make that automation fail",
   "explains": [
     "automated-alignment-research",
     "scheming",

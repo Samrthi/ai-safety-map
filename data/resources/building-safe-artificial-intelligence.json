@@ -12,6 +12,7 @@
   ],
   "platform": "DeepMind Safety Research",
   "published": "2018-09-27",
+  "about": "Sorts technical AI safety into three areas: specification (stating what we want), robustness (withstanding perturbations) and assurance (monitoring and controlling systems)",
   "explains": [
     "alignment-research",
     "robustness",

@@ -17,6 +17,7 @@
   ],
   "platform": "Alignment Forum",
   "published": "2021-08-30",
+  "about": "How machine learning works, from neural networks trained by optimization to how training transfers to real tasks",
   "explains": [
     "machine-learning",
     "neural-networks",

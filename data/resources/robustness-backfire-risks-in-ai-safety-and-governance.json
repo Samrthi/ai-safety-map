@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-10-15",
+  "about": "Catalogs the unintended backfire risks of AI safety and governance measures, such as Goodharting and dual use, and how to monitor and reduce them",
   "explains": [
     "ai-risk-mitigation",
     "specification-gaming",

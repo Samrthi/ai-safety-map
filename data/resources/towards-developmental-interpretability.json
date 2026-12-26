@@ -15,6 +15,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-07-12",
+  "about": "Proposes developmental interpretability, which studies how network structure forms through phase transitions during training",
   "explains": [
     "interpretability",
     "mechanistic-interpretability"

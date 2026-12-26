@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2025-01-17",
+  "about": "Argues that safety rules for pre-release testing miss risks during development, such as theft and internal use",
   "explains": [
     "internal-deployment"
   ],

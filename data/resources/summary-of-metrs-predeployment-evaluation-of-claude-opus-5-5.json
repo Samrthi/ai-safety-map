@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2026-09-22",
+  "about": "Summarizes METR's evaluation of whether Claude Opus 5.5 would dramatically accelerate Anthropic's AI research and development",
   "explains": [
     "ai-r-d-automation",
     "evaluations"

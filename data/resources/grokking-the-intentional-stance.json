@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2021-08-31",
+  "about": "Argues that whether an AI is an agent depends on how well the intentional stance predicts its behavior",
   "explains": [
     "machine-understanding",
     "agent-foundations",

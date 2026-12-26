@@ -12,6 +12,7 @@
   ],
   "platform": "agi.fyi",
   "published": "2026-09-17",
+  "about": "How to judge AI alignment research by examining experiments and their setups before trusting the authors' interpretations",
   "explains": [
     "alignment-research"
   ],

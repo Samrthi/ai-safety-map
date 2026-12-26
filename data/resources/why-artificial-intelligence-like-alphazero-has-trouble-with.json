@@ -12,6 +12,7 @@
   ],
   "platform": "Quanta Magazine",
   "published": "2018-02-21",
+  "about": "How game-playing AIs like AlphaZero may struggle to carry their success over to messy real-world problems",
   "explains": [
     "reinforcement-learning",
     "ai-for-science"

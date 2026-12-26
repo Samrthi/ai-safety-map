@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-05-04",
+  "about": "Argues that interpretability cannot reliably detect deceptive superintelligent AI and should be one imperfect layer in a wider monitoring and evaluation defence",
   "explains": [],
   "comments_on": [
     "interpretability",

@@ -13,6 +13,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2026-05-29",
+  "about": "Measures how many months open-weight AI models trail frontier closed models on the Epoch Capabilities Index",
   "explains": [
     "open-weight-models",
     "capability-evaluations"

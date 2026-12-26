@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How rational, self-interested human and AI agents can reach collectively bad outcomes, as in the Prisoner's Dilemma and AI races",
   "explains": [
     "collective-action-problems",
     "multi-agent-risks",

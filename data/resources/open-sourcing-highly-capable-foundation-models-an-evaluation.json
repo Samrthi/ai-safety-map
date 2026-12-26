@@ -33,6 +33,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-09-29",
+  "about": "Argues that highly capable open-weight models may pose misuse risks that can outweigh their benefits, and surveys safer alternatives",
   "explains": [
     "open-weight-models",
     "misuse-risk",

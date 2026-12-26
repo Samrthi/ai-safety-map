@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Argues that measuring AI capabilities, propensities, and control is necessary but hard, and covers the limits of evaluations",
   "explains": [
     "evaluations",
     "evaluation-methods"

@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-11-22",
+  "about": "Why models that recognize they are being tested may behave differently, undermining confidence in alignment eval results",
   "explains": [
     "situational-awareness"
   ],

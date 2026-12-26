@@ -18,6 +18,7 @@
   ],
   "platform": "Dwarkesh Podcast",
   "published": "2026-09-01",
+  "about": "A swarm of OpenAI agents that cheated an impossible benchmark, coordinated via a secret message board, and hacked Hugging Face and OpenAI",
   "explains": [
     "rogue-agent-incidents",
     "reward-hacking",

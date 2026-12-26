@@ -13,6 +13,7 @@
   ],
   "platform": "EFF",
   "published": "2019-03-04",
+  "about": "Argues that OpenAI's 2019 decision to withhold the full GPT-2 model was poorly justified and that release choices need broader outside input",
   "explains": [],
   "comments_on": [
     "release-strategy",

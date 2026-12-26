@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Lists the readings and skills needed for the Iliad AI safety course, covering AI risk arguments, programming, deep learning and math",
   "explains": [
     "neural-networks",
     "mathematics-for-machine-learning",

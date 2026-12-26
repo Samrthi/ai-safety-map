@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-04-07",
+  "about": "Evaluations of Claude Mythos Preview, a frontier model withheld from general release, covering cyber tests, alignment, and release decisions",
   "explains": [
     "evaluations",
     "misalignment-risk",

@@ -19,6 +19,7 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2025-08-19",
+  "about": "Tests whether removing harmful chemical, biological and nuclear information from pretraining data makes models safer",
   "explains": [
     "pre-training",
     "biological-risk"

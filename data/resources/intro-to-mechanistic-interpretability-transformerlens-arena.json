@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to use the TransformerLens library to study induction circuits in GPT-2 style transformers through attention, hooks and ablation",
   "explains": [
     "mechanistic-interpretability",
     "model-internals"

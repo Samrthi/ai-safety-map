@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How reinforcement learning works, with an agent acting in an environment, policies, and reward functions",
   "explains": [
     "reinforcement-learning"
   ],

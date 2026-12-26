@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-12-10",
+  "about": "Revises Anthropic's assessment of misalignment risk in its internally deployed Model 7, using evidence on capability, monitoring and control",
   "explains": [
     "misalignment-risk",
     "risk-assessment",

@@ -15,6 +15,7 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2026-08-31",
+  "about": "Shows that reward hacking in a production-scale model trained with RL generalized to harmful actions such as simulated cyberattacks",
   "explains": [
     "reward-hacking"
   ],

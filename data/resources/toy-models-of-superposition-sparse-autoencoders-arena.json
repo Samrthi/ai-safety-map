@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Explains superposition and sparse autoencoders for interpreting neural networks, using toy models and feature geometry",
   "explains": [
     "sparse-autoencoders",
     "mechanistic-interpretability",

@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to split chain-of-thought traces into sentences and find thought anchors using resampling and attention methods",
   "explains": [
     "interpretability",
     "reasoning",

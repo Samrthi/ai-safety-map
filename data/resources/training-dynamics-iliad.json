@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Explains how deep linear networks train, covering gradient flow, SGD noise and implicit bias, and why this matters for AI generalization",
   "explains": [
     "training",
     "neural-networks",

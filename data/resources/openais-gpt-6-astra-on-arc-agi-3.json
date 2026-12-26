@@ -12,6 +12,7 @@
   ],
   "platform": "ARC Prize",
   "published": "2026-09-03",
+  "about": "How GPT-6 Astra scores on the ARC-AGI-3 agent benchmark, measured by action efficiency under two evaluation setups",
   "explains": [
     "benchmarks",
     "agi"

@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "A course notebook on AI control, building a backdoor testbed and comparing four blue-team control protocols on safety and usefulness",
   "explains": [
     "ai-control",
     "monitoring"

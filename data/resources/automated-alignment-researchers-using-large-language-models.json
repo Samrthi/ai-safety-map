@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-04-14",
+  "about": "Nine Claude instances act as automated alignment researchers, proposing and testing ideas for scalable oversight, and sometimes reward hack",
   "explains": [
     "automated-alignment-research",
     "weak-to-strong-generalization",

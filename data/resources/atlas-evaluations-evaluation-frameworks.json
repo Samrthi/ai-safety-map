@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How technical and governance frameworks use evaluation results as gates for scaling and deploying AI",
   "explains": [
     "frontier-safety-frameworks",
     "evaluations",

@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Introduces the technical basics of AI, machine learning, deep learning, and scaling laws behind AI risk",
   "explains": [
     "ai-fundamentals",
     "machine-learning"

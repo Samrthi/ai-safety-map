@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "2024",
+  "about": "Covers catastrophic AI risks, ethics and fairness, safety engineering, and national and international AI governance",
   "explains": [
     "ai-risk",
     "model-internals"

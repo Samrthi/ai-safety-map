@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "How AI safety research agendas differ, and how views on takeoff, alignment difficulty, and compute shape priorities",
   "explains": [
     "ai-safety-field",
     "sparse-autoencoders",

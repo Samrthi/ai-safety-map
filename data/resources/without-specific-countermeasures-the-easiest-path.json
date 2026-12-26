@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-07-18",
+  "about": "Argues that standard human-feedback reinforcement learning could produce an AI that seizes control after deployment, unless specific countermeasures are taken",
   "explains": [
     "scheming",
     "reinforcement-learning-from-human-feedback",

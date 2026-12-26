@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": "2025-05-01",
+  "about": "How weaker AI models might supervise stronger ones, with OpenAI's experiments and the approach's limits",
   "explains": [
     "weak-to-strong-generalization"
   ],

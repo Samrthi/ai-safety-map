@@ -12,6 +12,7 @@
   ],
   "platform": "Fortune",
   "published": "2026-12-16",
+  "about": "Asks whether general-purpose LLMs will make robotics-specific models unnecessary, as Physical Intelligence releases its robot foundation model",
   "explains": [
     "ai-applications",
     "foundation-model",

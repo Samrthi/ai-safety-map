@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2016-10-23",
+  "about": "Argues that strongly optimizing a proxy measure systematically seeks out places where it overstates the true value, which makes AI alignment hard",
   "explains": [
     "specification-gaming",
     "alignment-difficulty"

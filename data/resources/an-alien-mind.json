@@ -17,6 +17,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-09-06",
+  "about": "Argues that AI alignment is hard to generalize and that machine intelligence should be scaled and paced through coordination and safety bars",
   "explains": [
     "chain-of-thought-monitoring",
     "alignment-difficulty"

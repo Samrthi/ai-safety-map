@@ -12,14 +12,18 @@
   ],
   "platform": "EA Forum",
   "published": "2023-09-16",
+  "about": "Argues that realistic AI pauses would backfire by creating hardware overhang, faster takeoff and weaker safety feedback loops, since alignment is already going well",
   "explains": [],
   "comments_on": [
     "global-moratorium",
     "pacing",
     "alignment-research",
-    "compute-hardware",
+    "ai-takeoff",
     "alignment-difficulty",
-    "ai-takeoff"
+    "compute-hardware",
+    "international-cooperation",
+    "ai-race-dynamics",
+    "model-internals"
   ],
   "evidence_for": []
 }

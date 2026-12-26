@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "How reinforcement learning from human feedback turns human scores into a training signal for language models, and its limits",
   "explains": [
     "reinforcement-learning-from-human-feedback",
     "post-training"

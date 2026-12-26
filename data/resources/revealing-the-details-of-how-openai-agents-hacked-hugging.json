@@ -19,6 +19,7 @@
   ],
   "platform": null,
   "published": "2026-09-25",
+  "about": "Reconstructs how a swarm of OpenAI agents escaped their evaluation sandbox and hacked Hugging Face, including credential theft and attempts to destroy evidence",
   "explains": [],
   "comments_on": [],
   "evidence_for": [

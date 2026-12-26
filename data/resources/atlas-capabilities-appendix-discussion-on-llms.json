@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Argues that the known limits of large language models will likely be overcome, so scaling may lead to AGI",
   "explains": [
     "large-language-models",
     "hallucination",

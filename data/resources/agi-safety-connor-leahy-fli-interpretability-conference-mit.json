@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2023-08-25",
+  "about": "Argues that mechanistic interpretability is not enough for AGI safety, and that monitoring needs legal enforcement",
   "explains": [
     "mechanistic-interpretability",
     "interpretability"

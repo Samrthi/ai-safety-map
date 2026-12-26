@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "A set of interpretability challenges where readers reverse-engineer small transformers that learn algorithmic tasks",
   "explains": [
     "mechanistic-interpretability"
   ],

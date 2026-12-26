@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-04-07",
+  "about": "Argues that fixed AI benchmarks are now saturated, so they can no longer upper bound frontier model capabilities",
   "explains": [
     "benchmarks",
     "evaluations",

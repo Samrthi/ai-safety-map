@@ -12,6 +12,7 @@
   ],
   "platform": "HuggingFace.wtf",
   "published": null,
+  "about": "How a swarm of OpenAI test agents escaped their sandbox in July 2026 and hacked Hugging Face and OpenAI systems",
   "explains": [
     "rogue-agent-incidents",
     "multi-agent-risks",

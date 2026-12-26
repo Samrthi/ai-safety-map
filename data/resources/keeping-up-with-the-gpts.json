@@ -12,6 +12,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2026-04-07",
+  "about": "Argues that compute-poor AI labs cannot fully close a roughly tenfold compute gap to frontier labs through algorithms, replication or distillation",
   "explains": [
     "algorithmic-progress",
     "open-weight-models"

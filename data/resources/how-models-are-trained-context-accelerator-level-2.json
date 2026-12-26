@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "How language models are post-trained with RLHF, Constitutional AI and RLVR, and where these methods can fail",
   "explains": [
     "reinforcement-learning-from-human-feedback",
     "post-training",

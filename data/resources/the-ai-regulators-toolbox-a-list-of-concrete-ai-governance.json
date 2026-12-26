@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-08-10",
+  "about": "A catalogue of concrete AI governance practices, grouped by where they fit in the AI lifecycle",
   "explains": [
     "regulatory-instruments",
     "compute-governance",

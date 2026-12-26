@@ -38,6 +38,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2025-03-27",
+  "about": "Traces the internal circuits of Claude 3.5 Haiku with attribution graphs to show how it reasons, plans, and refuses",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

@@ -20,6 +20,7 @@
   ],
   "platform": "OpenAI",
   "published": "2025-09-05",
+  "about": "Argues that language models hallucinate because training and accuracy tests reward confident guessing over admitting uncertainty",
   "explains": [
     "hallucination",
     "pre-training"

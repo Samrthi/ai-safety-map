@@ -12,6 +12,7 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2025-01-10",
+  "about": "Open technical AI safety research directions, covering model cognition, chain-of-thought faithfulness, AI control and scalable oversight",
   "explains": [
     "alignment-research",
     "scalable-oversight",

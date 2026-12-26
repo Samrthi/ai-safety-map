@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How breaking complex tasks into smaller checkable subtasks helps humans oversee more capable AI systems",
   "explains": [
     "scalable-oversight"
   ],

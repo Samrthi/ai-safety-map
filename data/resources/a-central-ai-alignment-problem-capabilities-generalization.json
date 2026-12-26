@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-06-15",
+  "about": "Why AI capabilities may generalize faster than alignment, causing a sharp left turn where alignment fails while capabilities jump",
   "explains": [
     "alignment-difficulty",
     "goal-misgeneralization",

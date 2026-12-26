@@ -13,6 +13,7 @@
   ],
   "platform": "Lawfare",
   "published": "2026-07-24",
+  "about": "Argues that mandatory AI incident laws would not clearly cover the Hugging Face sandbox escape, and proposes reporting rules",
   "explains": [
     "incident-reporting",
     "us-state-ai-laws"

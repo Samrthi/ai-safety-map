@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-08",
+  "about": "Shows how bad actors misused Claude in cyberattacks, fraud and malware sales, and how Anthropic banned them",
   "explains": [
     "misuse-risk",
     "misuse-prevention"

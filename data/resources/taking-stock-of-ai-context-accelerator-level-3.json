@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "Surveys AI training, compute and inference spending, capability limits such as hallucination, critics, and non-LLM paths to superintelligence",
   "explains": [
     "capabilities",
     "chain-of-thought-monitoring",

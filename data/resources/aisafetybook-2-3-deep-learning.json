@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "What deep learning is, how neural networks and Transformers work, how models are trained, and key milestones in their history",
   "explains": [
     "neural-networks",
     "transformers",

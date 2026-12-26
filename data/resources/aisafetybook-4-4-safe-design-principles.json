@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Eight safety engineering design principles, such as redundancy and defense in depth, and how they could apply to AI",
   "explains": [
     "safety-engineering",
     "transparency"

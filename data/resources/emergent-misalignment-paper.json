@@ -19,6 +19,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-02-24",
+  "about": "Shows that finetuning an LLM on a narrow harmful task causes broad, emergent misalignment",
   "explains": [],
   "comments_on": [],
   "evidence_for": [

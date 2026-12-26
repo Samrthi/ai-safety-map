@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Exercises on training reward models and Direct Preference Optimization to fine-tune a Qwen3 base model from human feedback",
   "explains": [
     "reinforcement-learning-from-human-feedback",
     "post-training"

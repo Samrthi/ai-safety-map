@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How Iterated Amplification uses AI helpers and task splitting to strengthen human oversight and turn it into training signals",
   "explains": [
     "scalable-oversight"
   ],

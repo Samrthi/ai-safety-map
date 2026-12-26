@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Summarizes how to manage risk in complex systems through decomposition, reliability metrics, safe design and tail events",
   "explains": [
     "organizational-risk",
     "safety-engineering",

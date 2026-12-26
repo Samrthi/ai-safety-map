@@ -12,6 +12,7 @@
   ],
   "platform": "Slate Star Codex",
   "published": "2017-08-02",
+  "about": "Asks whether AI will pass human intelligence gradually or abruptly, weighing two arguments and historical data",
   "explains": [
     "intelligence",
     "narrow-ai"

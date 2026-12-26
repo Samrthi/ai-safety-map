@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "A sequenced four-step plan for layering AI safety strategies into a defense-in-depth system",
   "explains": [
     "ai-risk-mitigation",
     "ai-control",

@@ -20,6 +20,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-09-19",
+  "about": "Finds that RLHF can make language models better at convincing time-limited human evaluators that wrong answers are correct, without making them more accurate",
   "explains": [],
   "comments_on": [],
   "evidence_for": [

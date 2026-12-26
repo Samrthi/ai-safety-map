@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2019-08-07",
+  "about": "Argues that non-self-improving Tool or Oracle AI, which only answers questions, would make coordination easier, not pointless",
   "explains": [
     "safe-by-design-ai",
     "ai-agents"

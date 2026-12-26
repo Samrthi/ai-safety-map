@@ -12,9 +12,21 @@
   ],
   "platform": "YouTube",
   "published": "2025-12-31",
+  "about": "Argues that human-level AI is plausible, would seek power and would lack human values, so slowing down is wise",
   "explains": [
-    "existential-risk"
+    "existential-risk",
+    "power-seeking",
+    "alignment-difficulty",
+    "large-language-models",
+    "neural-networks",
+    "reinforcement-learning",
+    "intelligence"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "loss-of-control",
+    "human-extinction",
+    "pacing",
+    "ai-timelines"
+  ],
   "evidence_for": []
 }

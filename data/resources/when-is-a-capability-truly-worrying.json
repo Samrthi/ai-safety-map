@@ -17,6 +17,7 @@
   ],
   "platform": null,
   "published": "2024-02-05",
+  "about": "Asks how to set thresholds for dangerous AI capabilities, arguing evaluations must reflect real-world misuse",
   "explains": [
     "capability-evaluations",
     "misuse-risk",

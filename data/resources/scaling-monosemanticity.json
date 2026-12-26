@@ -37,6 +37,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2024-05-21",
+  "about": "How sparse autoencoders extract interpretable features from Claude 3 Sonnet that matter for safety, and how steering tests them",
   "explains": [
     "sparse-autoencoders",
     "interpretability",

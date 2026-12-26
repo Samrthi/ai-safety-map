@@ -12,6 +12,7 @@
   ],
   "platform": "Google DeepMind",
   "published": "2026-10-13",
+  "about": "Describes Google's Gemini 4 Argon model, including its architecture, benchmarks and frontier safety assessments",
   "explains": [
     "large-language-models",
     "frontier-safety-frameworks"

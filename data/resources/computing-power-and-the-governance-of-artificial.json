@@ -30,6 +30,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-02-13",
+  "about": "Argues that computing power is an unusually effective lever for governing AI, since it is detectable, excludable and quantifiable",
   "explains": [
     "compute-governance",
     "export-controls",

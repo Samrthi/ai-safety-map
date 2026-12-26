@@ -12,6 +12,7 @@
   ],
   "platform": "Google DeepMind",
   "published": "2026-03-26",
+  "about": "How AI models change people's beliefs and behavior, and a human-participant toolkit to measure this harmful manipulation",
   "explains": [
     "ai-persuasion",
     "evaluations"

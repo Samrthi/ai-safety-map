@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2013-09-06",
+  "about": "Argues that a superintelligent AI may understand human wishes yet not care, so safe AI needs correct values programmed in before self-modification",
   "explains": [
     "alignment-difficulty",
     "misalignment-risk",

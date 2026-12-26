@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://law-ai.org/the-limits-of-liability/"
+      "url": "https://law-ai.org/the-limits-of-liability/",
+      "words": 720
     }
   ],
   "by": [
@@ -11,9 +12,12 @@
   ],
   "platform": "LawAI",
   "published": "2024-08",
-  "explains": [
-    "liability"
+  "about": "Argues that tort liability should be central to AI governance but cannot handle public goods, structural harms, uninsurable risks, regulatory arbitrage or government actors",
+  "explains": [],
+  "comments_on": [
+    "liability",
+    "collective-action-problems",
+    "regulatory-instruments"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

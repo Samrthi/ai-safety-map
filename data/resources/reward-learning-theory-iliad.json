@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Shows how RLHF can reward deceptive inflation and overjustification, and how this motivates assistance games and debate",
   "explains": [
     "reinforcement-learning-from-human-feedback",
     "specification-gaming",

@@ -17,6 +17,7 @@
   ],
   "platform": "Redwood Research",
   "published": "2024-06-03",
+  "about": "Argues that AI catastrophes should be classified by whether they involve a rogue deployment, a model run without its safety measures",
   "explains": [
     "loss-of-control",
     "safety-cases"

@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to use LLMs to generate, score, and quality check an evaluation dataset that measures a chosen model property",
   "explains": [
     "evaluations"
   ],

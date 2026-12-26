@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-03-19",
+  "about": "How OpenAI uses a strong model to review coding agent actions and chains of thought to catch misaligned behavior internally",
   "explains": [
     "monitoring",
     "chain-of-thought-monitoring",

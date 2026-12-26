@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-09-22",
+  "about": "Pre-deployment evaluations of Claude Opus 5.5 for catastrophic risks such as chem, bio and AI R&D, plus cyber, safeguards, alignment and model welfare",
   "explains": [
     "misalignment-risk",
     "evaluations",

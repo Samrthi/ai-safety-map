@@ -20,6 +20,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2024-03-12",
+  "about": "How much the compute needed to train language models has fallen over time, and how that compares with gains from scaling compute and data",
   "explains": [
     "algorithmic-progress",
     "ai-progress"

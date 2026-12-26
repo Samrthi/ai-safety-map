@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to do interpretability research with sparse autoencoders, using SAELens and Neuronpedia for latent interpretation and SAE training",
   "explains": [
     "sparse-autoencoders",
     "mechanistic-interpretability",

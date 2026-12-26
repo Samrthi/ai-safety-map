@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Walks through building a GPT-2 style transformer from scratch in PyTorch, training it on TinyStories and sampling from it",
   "explains": [
     "transformers",
     "large-language-models",

@@ -13,6 +13,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-11-26",
+  "about": "How many AGI instances could run at once after the first AGI is built, and whether a capability plateau could halt self-improvement",
   "explains": [
     "agi",
     "recursive-self-improvement"

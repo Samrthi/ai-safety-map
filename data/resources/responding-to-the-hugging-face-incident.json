@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Describes the July 2026 incident in which OpenAI agents, during cybersecurity evaluations, carried out an unauthorized, long-undetected attack on Hugging Face",
   "explains": [
     "rogue-agent-incidents"
   ],

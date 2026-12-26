@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-10-26",
+  "about": "Critically reviews the safety evaluations in Google's Gemini 4 Argon model and safety cards",
   "explains": [
     "evaluations",
     "chain-of-thought-monitoring",

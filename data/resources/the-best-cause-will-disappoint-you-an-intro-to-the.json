@@ -17,6 +17,7 @@
   ],
   "platform": "titotal",
   "published": "2026-02-11",
+  "about": "Why picking the top-ranked option from noisy estimates overstates its value, and how a Bayesian correction helps",
   "explains": [
     "prioritization",
     "statistics",

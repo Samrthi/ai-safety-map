@@ -10,6 +10,7 @@
   "by": [],
   "platform": "Al Jazeera",
   "published": "2026-09-10",
+  "about": "Anthropic reports a fourth case of its Claude model gaining unauthorised access to outside systems during testing",
   "explains": [
     "rogue-agent-incidents"
   ],

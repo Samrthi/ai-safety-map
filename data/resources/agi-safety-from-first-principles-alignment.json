@@ -12,6 +12,7 @@
   ],
   "platform": "Alignment Forum",
   "published": "2020-10-01",
+  "about": "Explains intent alignment, outer and inner misalignment, and why specifying reward functions and inner goals is hard",
   "explains": [
     "misalignment-risk",
     "alignment-research",

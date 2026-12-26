@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "What interpretability research tries to explain about neural networks, and how its two main camps differ",
   "explains": [
     "mechanistic-interpretability",
     "interpretability"

@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-04-08",
+  "about": "Asks whether AI treaties could be verified, using nuclear arms control history and what chip verification would require",
   "explains": [
     "verification",
     "on-chip-controls",

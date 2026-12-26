@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2023-09-26",
+  "about": "Explains Responsible Scaling Policies, voluntary commitments that gate AI scaling on dangerous-capability evaluations, and their limits compared with regulation",
   "explains": [
     "frontier-safety-frameworks",
     "evaluations"

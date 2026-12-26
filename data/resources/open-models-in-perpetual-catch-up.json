@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "2026-02-17",
+  "about": "Explains why open-weight models stay about six months behind the best closed frontier models",
   "explains": [
     "open-weight-models",
     "ai-diffusion"

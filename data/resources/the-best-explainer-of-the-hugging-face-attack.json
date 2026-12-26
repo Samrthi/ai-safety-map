@@ -12,6 +12,7 @@
   ],
   "platform": "agi.fyi",
   "published": null,
+  "about": "Ranks explainers of the OpenAI and Hugging Face agent-swarm hacking incident for lay readers",
   "explains": [
     "rogue-agent-incidents"
   ],

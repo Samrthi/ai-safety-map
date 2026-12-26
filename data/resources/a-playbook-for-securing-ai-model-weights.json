@@ -22,6 +22,7 @@
   ],
   "platform": "RAND",
   "published": "2024-11-21",
+  "about": "How to protect frontier AI model weights from theft and misuse, using five security levels",
   "explains": [
     "model-weight-security",
     "ai-security",

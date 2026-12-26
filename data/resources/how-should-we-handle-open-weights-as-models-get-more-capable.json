@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Asks how to handle open-weight AI models as they grow more capable, given their benefits and risks such as unsafe variants",
   "explains": [],
   "comments_on": [
     "open-weight-models"

@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Presents a plan to delay superintelligence until it can be made safe, with compute tracking, a training pause, and safety-case rules",
   "explains": [
     "global-moratorium",
     "ai-treaties"

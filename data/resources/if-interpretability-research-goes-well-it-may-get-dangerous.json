@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-04-03",
+  "about": "Argues that some interpretability research may need to stay private, because understanding modern AI could significantly speed up its capabilities",
   "explains": [],
   "comments_on": [
     "interpretability"

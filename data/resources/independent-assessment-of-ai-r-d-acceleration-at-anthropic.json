@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2026-11-05",
+  "about": "Assesses how much AI is speeding up AI research at Anthropic, using capability benchmarks, and what limits that speedup",
   "explains": [
     "ai-r-d-automation",
     "ai-auditing",

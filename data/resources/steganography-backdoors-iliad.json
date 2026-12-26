@@ -14,6 +14,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How messages can be hidden in innocent-looking text and how backdoors can be concealed in neural network weights",
   "explains": [
     "chain-of-thought-monitoring",
     "adversarial-attacks"

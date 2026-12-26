@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Strategies to reduce goal misgeneralization during training, post-training, and deployment, such as runtime monitoring and sandboxing",
   "explains": [
     "goal-misgeneralization",
     "representation-engineering",

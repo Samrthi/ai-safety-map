@@ -18,6 +18,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-01-24",
+  "about": "Argues that AI labs should ensure control over powerful models, with safety measures that work even if the AIs are scheming",
   "explains": [
     "ai-control",
     "scheming",

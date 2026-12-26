@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2021-12-23",
+  "about": "Argues that worst-case assumptions in AI alignment rest on distinct reasons, and that each reason calls for a different response",
   "explains": [
     "alignment-research",
     "misalignment-risk",

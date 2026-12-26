@@ -12,6 +12,7 @@
   ],
   "platform": "Our World in Data",
   "published": "2025-01-20",
+  "about": "Argues that recent AI progress has come mostly from scaling up training data, model parameters and compute",
   "explains": [
     "scaling-laws",
     "scaling-hypothesis",

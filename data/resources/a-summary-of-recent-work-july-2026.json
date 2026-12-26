@@ -13,6 +13,7 @@
   ],
   "platform": "GDM Alignment Blog",
   "published": "2026-07-31",
+  "about": "Google DeepMind's July 2026 safety work on chain-of-thought monitoring, control, and interpretability",
   "explains": [
     "alignment-research",
     "frontier-safety-frameworks",

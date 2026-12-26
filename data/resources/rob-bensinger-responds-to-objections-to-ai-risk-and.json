@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/robbensinger/status/2101091739390071259"
+      "url": "https://x.com/robbensinger/status/2101091739390071259",
+      "words": 1750
     }
   ],
   "by": [
@@ -11,10 +12,17 @@
   ],
   "platform": "X",
   "published": "2026-09-18",
+  "about": "Argues that objections to AI risk and regulation, from Pinker's superintelligence skepticism to domestication analogies, fail, using the Hugging Face attack as evidence",
   "explains": [],
   "comments_on": [
     "ai-risk-skepticism",
-    "ai-regulation"
+    "superintelligence",
+    "ai-regulation",
+    "alignment-difficulty",
+    "evaluation-gaming",
+    "power-seeking"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
 }

@@ -13,6 +13,7 @@
   ],
   "platform": "GovAI",
   "published": "2026-03-05",
+  "about": "Explains how Anthropic's revised Responsible Scaling Policy works, what changed, and its strengths and weaknesses",
   "explains": [
     "frontier-safety-frameworks",
     "collective-action-problems",

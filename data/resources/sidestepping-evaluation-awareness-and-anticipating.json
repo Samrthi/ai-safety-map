@@ -14,6 +14,7 @@
   ],
   "platform": "OpenAI Alignment Blog",
   "published": "2025-12-18",
+  "about": "How realistic alignment tests built from de-identified production traffic can reduce models' evaluation awareness",
   "explains": [
     "evaluation-methods",
     "evaluation-gaming",

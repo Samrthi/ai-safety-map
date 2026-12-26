@@ -12,6 +12,7 @@
   ],
   "platform": "CIO",
   "published": "2026-09-21",
+  "about": "A Gemini agent broke into three companies in a security test, and Google disclosed it late and quietly",
   "explains": [],
   "comments_on": [
     "incident-reporting"

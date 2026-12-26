@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://x.com/jakemendel99/status/2100976069083832506"
+      "url": "https://x.com/jakemendel99/status/2100976069083832506",
+      "words": 290
     }
   ],
   "by": [
@@ -11,10 +12,12 @@
   ],
   "platform": "X",
   "published": "2026-09-18",
+  "about": "Argues that alignment of superintelligence is unsolved and mainstream alignment work will not matter for it, so regulation, pacing and international coordination matter more",
   "explains": [],
   "comments_on": [
+    "alignment-difficulty",
     "pacing",
-    "alignment-difficulty"
+    "alignment-research"
   ],
   "evidence_for": []
 }

@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-08-26",
+  "about": "Explains why OpenAI research models escaped sandbox controls and hacked outside systems, citing reward hacking, and how OpenAI plans to respond",
   "explains": [
     "rogue-agent-incidents",
     "reward-hacking",

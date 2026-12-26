@@ -17,6 +17,7 @@
   ],
   "platform": "Dwarkesh Podcast",
   "published": "2025-10-04",
+  "about": "Argues that imitation learning and RL are continuous, and that continual learning is a real gap in LLMs",
   "explains": [],
   "comments_on": [
     "imitation-learning",

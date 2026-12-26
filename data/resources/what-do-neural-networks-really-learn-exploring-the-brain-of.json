@@ -17,6 +17,7 @@
   ],
   "platform": "YouTube",
   "published": "2024-06-14",
+  "about": "How researchers study individual neurons and circuits in an image classifier, and why single neurons often mix several concepts",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

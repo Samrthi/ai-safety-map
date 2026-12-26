@@ -12,6 +12,7 @@
   ],
   "platform": "MIT News",
   "published": "2017-04-14",
+  "about": "How neural networks, the technique behind deep learning, work, their history, and their open problems",
   "explains": [
     "neural-networks",
     "history-of-ai"

@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2026-06-06",
+  "about": "How AI models scheme in tests, and why training against scheming can make them more aware they are being tested",
   "explains": [
     "scheming",
     "evaluation-gaming",

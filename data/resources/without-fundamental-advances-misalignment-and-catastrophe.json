@@ -18,6 +18,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-01-26",
+  "about": "Argues that AI built with current behavioral training will likely be misaligned and catastrophic by default unless fundamental advances occur",
   "explains": [
     "misalignment-risk",
     "goals",

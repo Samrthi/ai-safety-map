@@ -12,6 +12,7 @@
   ],
   "platform": "Leopold Aschenbrenner",
   "published": "2024-05-29",
+  "about": "Argues that AI labs must urgently protect AGI model weights and secrets from state espionage, especially by China, since current security is inadequate",
   "explains": [
     "model-weight-security",
     "algorithmic-progress"

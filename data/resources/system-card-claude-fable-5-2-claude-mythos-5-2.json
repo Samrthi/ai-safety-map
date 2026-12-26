@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-11-09",
+  "about": "Pre-deployment tests of Claude Fable 5.2 and Claude Mythos 5.2 on capabilities, misuse safeguards, agentic safety, alignment and model welfare",
   "explains": [
     "evaluations",
     "misuse-prevention",

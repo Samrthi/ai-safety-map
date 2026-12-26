@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How SGD, RMSprop and Adam train deep learning models, and what loss landscapes look like",
   "explains": [
     "training"
   ],

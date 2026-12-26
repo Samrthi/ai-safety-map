@@ -46,6 +46,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-03-14",
+  "about": "Compares eight techniques for uncovering a hidden objective in a language model, tested in a blind auditing game",
   "explains": [
     "model-organisms",
     "alignment-research",

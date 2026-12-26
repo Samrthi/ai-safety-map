@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "The difference between testing what AI models can do and what they tend to do, and when companies run such evaluations",
   "explains": [
     "evaluations",
     "capability-evaluations",

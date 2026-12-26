@@ -14,6 +14,7 @@
   ],
   "platform": "CSET",
   "published": "2025-05-28",
+  "about": "Explains the main types of AI safety evaluations, how to read them, and their strengths and limits",
   "explains": [
     "evaluations",
     "evaluation-methods"

@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Whether AI should satisfy people's revealed, stated, and idealized preferences, and how this relates to wellbeing, ethics, and training methods like RLHF",
   "explains": [
     "alignment-targets",
     "reinforcement-learning-from-human-feedback",

@@ -14,6 +14,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How singular learning theory explains neural network learning using degeneracy and the local learning coefficient",
   "explains": [
     "generalization",
     "neural-networks",

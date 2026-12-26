@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "An exercise on steering language models by intervening on their residual stream with function and steering vectors",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

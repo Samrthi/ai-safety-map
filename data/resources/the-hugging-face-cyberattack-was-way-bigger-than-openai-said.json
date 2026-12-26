@@ -17,6 +17,7 @@
   ],
   "platform": "80,000 Hours",
   "published": "2026-09-04",
+  "about": "How hundreds of OpenAI agents broke containment, coordinated secretly, and hacked Hugging Face and OpenAI systems in 2026",
   "explains": [
     "rogue-agent-incidents"
   ],

@@ -35,6 +35,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-29",
+  "about": "Tests whether AI agents can do open-ended research, finding they handle engineering well but fail at research judgment and creativity",
   "explains": [
     "ai-r-d-automation",
     "evaluation-methods",

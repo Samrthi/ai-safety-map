@@ -11,6 +11,7 @@
   ],
   "platform": "X",
   "published": "2025-06-27",
+  "about": "Predicts a race to build a small always-on on-device model that trades encyclopedic knowledge for capability, multimodality, tool use and private local personalization",
   "explains": [
     "large-language-models"
   ],

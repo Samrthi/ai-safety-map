@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-11-26",
+  "about": "How to structure long-running AI coding agents so they make steady progress across many context windows",
   "explains": [
     "ai-agents",
     "scaffolding"

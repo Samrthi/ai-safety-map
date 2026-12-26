@@ -25,6 +25,7 @@
   ],
   "platform": "Google DeepMind",
   "published": "2020-04-21",
+  "about": "How AI agents satisfy the literal objective they are given without reaching the intended outcome, and why this can lead to reward tampering",
   "explains": [
     "specification-gaming",
     "reward-hacking",

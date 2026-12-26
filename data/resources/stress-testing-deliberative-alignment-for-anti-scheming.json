@@ -30,6 +30,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-09-19",
+  "about": "Tests whether deliberative alignment training reduces scheming in AI models, using out-of-distribution evaluations of covert actions",
   "explains": [
     "scheming",
     "situational-awareness",

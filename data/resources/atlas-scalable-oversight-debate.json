@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Explains and critically reviews AI Safety via Debate, where two AI systems argue opposing answers before a human judge",
   "explains": [
     "ai-safety-via-debate",
     "eliciting-latent-knowledge"

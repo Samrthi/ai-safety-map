@@ -15,6 +15,7 @@
   ],
   "platform": "Google DeepMind",
   "published": "2022-10-07",
+  "about": "How goal misgeneralisation arises when an AI's capabilities generalise but its goal does not, even with correct rewards",
   "explains": [
     "goal-misgeneralization"
   ],

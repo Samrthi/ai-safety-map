@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2019-06-22",
+  "about": "Covers the 2019 debate over OpenAI withholding the full GPT-2 model because of misuse concerns",
   "explains": [
     "release-strategy",
     "open-weight-models"

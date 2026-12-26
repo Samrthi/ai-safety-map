@@ -12,6 +12,7 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2023-11-27",
+  "about": "How sparse autoencoders extract monosemantic features from a small language model, and why scaling this is still hard",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

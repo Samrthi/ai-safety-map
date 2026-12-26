@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "AIXI, the Bayes optimal agent over a universal mixture of environments, with proofs of its value convergence and resistance to being fooled",
   "explains": [
     "reinforcement-learning",
     "agent-foundations"

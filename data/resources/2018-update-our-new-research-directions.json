@@ -12,6 +12,7 @@
   ],
   "platform": "MIRI",
   "published": "2018-11-22",
+  "about": "MIRI's new deconfusion research directions, and why most of its research will now stay nondisclosed by default",
   "explains": [
     "alignment-research",
     "agent-foundations",

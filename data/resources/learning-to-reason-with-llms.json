@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2024-09-12",
+  "about": "Announces o1, a reasoning model trained with reinforcement learning to think through a long chain of thought before answering",
   "explains": [
     "reasoning",
     "reinforcement-learning",

@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How biased data and objectives lead to unfair AI outcomes, the competing definitions of fairness, and how audits and participatory design can help",
   "explains": [
     "fairness",
     "algorithmic-bias"

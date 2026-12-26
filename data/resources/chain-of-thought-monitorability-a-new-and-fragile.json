@@ -52,6 +52,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-07-15",
+  "about": "Argues that monitoring AI reasoning chains is a valuable but fragile safety opportunity that training pressure could weaken",
   "explains": [
     "chain-of-thought-monitoring",
     "reasoning"

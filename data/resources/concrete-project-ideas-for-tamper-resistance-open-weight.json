@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": null,
+  "about": "Research ideas for making open-weight AI models resistant to harmful tampering, such as adversarial fine-tuning",
   "explains": [
     "open-weight-models",
     "pre-training",

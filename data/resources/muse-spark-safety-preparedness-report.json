@@ -11,9 +11,19 @@
   ],
   "platform": "Meta AI",
   "published": null,
+  "about": "Reports Meta's pre-deployment evaluations of Muse Spark for chemical, biological, cyber and loss-of-control risk, robustness and behaviour, concluding moderate-or-lower risk with mitigations",
   "explains": [
-    "risk-assessment"
+    "risk-assessment",
+    "frontier-safety-frameworks"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "biological-risk",
+    "cyber-risk",
+    "loss-of-control",
+    "evaluation-gaming",
+    "jailbreaks",
+    "prompt-injection",
+    "safety-benchmarks"
+  ]
 }

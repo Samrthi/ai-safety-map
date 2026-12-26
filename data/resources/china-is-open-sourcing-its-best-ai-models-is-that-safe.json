@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety in China",
   "published": "2026-09-30",
+  "about": "Asks whether China's open-weight AI models are safe, weighing misuse risks against the cyber-defense case for openness",
   "explains": [
     "open-weight-models",
     "misuse-risk",

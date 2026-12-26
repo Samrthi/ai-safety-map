@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Asks students to assess a frontier AI company's safety framework for a dangerous capability, covering limits, protections, early warnings, pauses, and accountability",
   "explains": [
     "frontier-safety-frameworks"
   ],

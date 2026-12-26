@@ -15,6 +15,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-09-09",
+  "about": "A guide for newcomers to technical AI governance research, with reading lists and research advice",
   "explains": [
     "technical-ai-governance",
     "field-building"

@@ -12,6 +12,7 @@
   ],
   "platform": "Lawfare",
   "published": "2019-10-24",
+  "about": "Argues that AI researchers need shared norms for when to withhold or limit releasing powerful models",
   "explains": [
     "release-strategy",
     "risk-analysis",

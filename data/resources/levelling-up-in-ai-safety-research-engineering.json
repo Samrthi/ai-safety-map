@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-09-02",
+  "about": "A level-by-level self-study roadmap for becoming an AI Safety Research Engineer, from software and ML skills to paper reimplementation",
   "explains": [
     "field-building",
     "transformers"

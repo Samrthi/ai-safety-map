@@ -13,6 +13,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-05-05",
+  "about": "Argues that AI safety should be defined as preventing harms from AI systems, not only catastrophic risk or safety engineering",
   "explains": [
     "ai-safety-field",
     "safety-engineering",

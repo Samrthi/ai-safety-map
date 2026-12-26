@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to design an evaluation for a model property, using power-seeking as an example, and how capability and alignment evals differ",
   "explains": [
     "evaluations",
     "power-seeking"

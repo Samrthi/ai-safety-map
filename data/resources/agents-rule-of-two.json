@@ -11,6 +11,7 @@
   ],
   "platform": "Meta AI",
   "published": "2025-10-31",
+  "about": "Proposes that an AI agent should combine at most two of untrusted input, sensitive access and external actions, to limit prompt injection",
   "explains": [
     "prompt-injection",
     "ai-security"

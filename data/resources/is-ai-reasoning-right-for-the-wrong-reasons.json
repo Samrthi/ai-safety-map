@@ -12,6 +12,7 @@
   ],
   "platform": "Quanta Magazine",
   "published": "2026-07-31",
+  "about": "Asks whether AI reasoning models truly reason, focusing on whether their chain of thought faithfully explains their answers",
   "explains": [
     "reasoning"
   ],

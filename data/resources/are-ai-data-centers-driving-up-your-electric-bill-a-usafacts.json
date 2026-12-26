@@ -12,6 +12,7 @@
   ],
   "platform": "USAFacts",
   "published": "2026-08-11",
+  "about": "Asks whether AI data centers are raising US household electricity bills, using price data and demand forecasts",
   "explains": [
     "data-centers"
   ],

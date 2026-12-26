@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-02-03",
+  "about": "Anthropic's Constitutional Classifiers, which filter inputs and outputs to block universal jailbreaks",
   "explains": [
     "misuse-prevention",
     "jailbreaks"

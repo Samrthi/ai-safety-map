@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How deception, power-seeking, and techniques like RLHF and unlearning affect whether AI systems can be kept controllable",
   "explains": [
     "deception",
     "power-seeking",

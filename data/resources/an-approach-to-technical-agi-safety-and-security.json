@@ -41,6 +41,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-04-02",
+  "about": "Google DeepMind's technical approach to preventing severe AGI risks from misuse and misalignment through training, oversight, and control",
   "explains": [
     "ai-risk",
     "endgame-strategies",

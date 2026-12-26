@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Covers decision theories CDT, EDT, FDT and UDT, and cooperation between agents through open source game theory",
   "explains": [
     "decision-theory",
     "multi-agent-alignment"

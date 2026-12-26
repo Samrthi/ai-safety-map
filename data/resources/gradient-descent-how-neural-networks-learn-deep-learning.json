@@ -17,6 +17,7 @@
   ],
   "platform": "YouTube",
   "published": "2017-10-16",
+  "about": "How a neural network learns digit recognition through gradient descent, and why its weights do not show the expected edge patterns",
   "explains": [
     "neural-networks",
     "training",

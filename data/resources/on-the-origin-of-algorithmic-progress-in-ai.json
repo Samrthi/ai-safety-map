@@ -12,6 +12,7 @@
   ],
   "platform": "MIT FutureTech",
   "published": "2026-01-08",
+  "about": "Argues that much of the measured algorithmic progress in AI since 2012 comes from growing compute, not from new algorithms",
   "explains": [
     "algorithmic-progress",
     "ai-progress",

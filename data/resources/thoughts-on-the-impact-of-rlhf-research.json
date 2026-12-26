@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-01-25",
+  "about": "Weighs the claim that RLHF research harmed AI safety, and which alignment work it still sees as valuable",
   "explains": [
     "reinforcement-learning-from-human-feedback"
   ],

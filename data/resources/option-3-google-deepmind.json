@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Reflection questions on how a frontier AI developer handles dangerous capabilities, including scaling limits, protections, evaluations, pauses, and accountability",
   "explains": [
     "frontier-safety-frameworks"
   ],

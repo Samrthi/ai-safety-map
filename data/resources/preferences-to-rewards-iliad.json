@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How preferences over trajectories lead to utility and to the reward and discount form used in reinforcement learning",
   "explains": [
     "decision-theory",
     "reinforcement-learning",

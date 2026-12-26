@@ -12,6 +12,7 @@
   ],
   "platform": "FutureSearch",
   "published": "2026-11-25",
+  "about": "Dated facts on continual learning, such as whether deployed frontier models update their weights from live use",
   "explains": [
     "learning-paradigms",
     "post-training",

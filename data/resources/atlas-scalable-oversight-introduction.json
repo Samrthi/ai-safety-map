@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "What scalable oversight is, and the main methods for keeping AI aligned on tasks beyond human ability to judge",
   "explains": [
     "scalable-oversight",
     "ai-safety-via-debate",

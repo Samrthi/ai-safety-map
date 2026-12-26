@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2015-04-06",
+  "about": "Why patching AI behaviors one at a time fails: blocking a bad behavior makes a very similar one the next optimum, which evades the penalty",
   "explains": [
     "specification-gaming",
     "alignment-difficulty"

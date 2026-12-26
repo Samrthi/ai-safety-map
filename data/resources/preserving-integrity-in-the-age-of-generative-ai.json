@@ -12,6 +12,7 @@
   ],
   "platform": "NCSC",
   "published": "2025-01-29",
+  "about": "Argues that generative AI erodes trust in online content, and that provenance standards and watermarking could help restore it",
   "explains": [
     "info-defense",
     "deepfakes"

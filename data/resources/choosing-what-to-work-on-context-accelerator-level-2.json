@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "Explains how to choose work using expected value, replaceability, and importance-neglectedness-tractability, mostly for AI safety careers",
   "explains": [
     "prioritization",
     "decision-theory"

@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Outlines course tutorials on reinforcement learning, from tabular methods and PPO to the techniques used in LLM post-training",
   "explains": [
     "reinforcement-learning",
     "post-training"

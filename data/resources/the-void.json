@@ -12,6 +12,7 @@
   ],
   "platform": "nostalgebraist",
   "published": "2025-06-08",
+  "about": "Argues that the assistant character of language models is an under-specified void, and criticizes Anthropic's alignment experiments and threat models",
   "explains": [
     "personas",
     "large-language-models",

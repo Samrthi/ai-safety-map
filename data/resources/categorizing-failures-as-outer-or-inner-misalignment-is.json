@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-01-06",
+  "about": "Argues that sorting AI failures into outer and inner misalignment is confused and proposes using these terms as part of a plan for aligned AI",
   "explains": [
     "misalignment-risk",
     "goal-misgeneralization"

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Argues that scale of compute, data, and model size is the main driver of AI progress",
   "explains": [
     "scaling-hypothesis",
     "scaling-laws",

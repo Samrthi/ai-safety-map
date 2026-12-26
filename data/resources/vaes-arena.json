@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to build Variational Autoencoders that generate MNIST images, using the reparameterization trick and transposed convolutions",
   "explains": [
     "neural-networks"
   ],

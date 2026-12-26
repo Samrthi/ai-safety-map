@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-02-18",
+  "about": "Argues that a future superintelligence built like the brain would by default be ruthlessly goal-driven, and alignment is unsolved",
   "explains": [
     "misalignment-risk",
     "reinforcement-learning",

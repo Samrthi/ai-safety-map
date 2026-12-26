@@ -20,6 +20,7 @@
   ],
   "platform": "Hugging Face",
   "published": "2022-12-09",
+  "about": "Explains Reinforcement Learning from Human Feedback, or RLHF, for language models, step by step",
   "explains": [
     "reinforcement-learning-from-human-feedback",
     "reinforcement-learning"

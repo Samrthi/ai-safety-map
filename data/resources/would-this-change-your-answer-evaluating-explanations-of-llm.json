@@ -15,6 +15,7 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2026-08-21",
+  "about": "Introduces CHIVE, a pipeline that explains unexpected LLM behaviour with counterfactual prompt edits, and finds activation tools add no uplift",
   "explains": [
     "explainable-ai"
   ],

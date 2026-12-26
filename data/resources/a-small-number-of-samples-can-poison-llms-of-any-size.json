@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-10-09",
+  "about": "Finds that about 250 malicious documents can backdoor LLMs regardless of model or training data size",
   "explains": [
     "adversarial-attacks",
     "pre-training"

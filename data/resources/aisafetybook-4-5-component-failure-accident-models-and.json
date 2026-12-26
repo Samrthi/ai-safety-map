@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Accident models like Swiss cheese and fault trees for finding AI risks, and why they fall short for complex systems",
   "explains": [
     "organizational-risk",
     "safety-engineering",

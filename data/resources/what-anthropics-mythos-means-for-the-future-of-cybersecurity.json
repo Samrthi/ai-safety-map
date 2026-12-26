@@ -13,6 +13,7 @@
   ],
   "platform": "Schneier on Security",
   "published": "2026-04-26",
+  "about": "How Anthropic's Claude Mythos Preview, which can find and exploit software flaws, changes cybersecurity, and how defenders should adapt",
   "explains": [
     "cyber-risk",
     "cyber-defense"

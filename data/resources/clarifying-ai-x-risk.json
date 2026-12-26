@@ -19,6 +19,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-11-01",
+  "about": "Categorizes threat models for existential risk from misaligned AI, such as specification gaming and goal misgeneralization, and states a consensus model",
   "explains": [
     "misalignment-risk",
     "existential-risk",

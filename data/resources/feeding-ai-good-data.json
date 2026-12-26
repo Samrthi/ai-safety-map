@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Asks whether filtering training data for dangerous knowledge and poisoned content can make an AI model safe",
   "explains": [
     "pre-training"
   ],

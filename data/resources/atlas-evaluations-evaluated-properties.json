@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "What safety evaluations measure: dangerous capabilities, default propensities, and whether control measures hold",
   "explains": [
     "evaluations",
     "capability-evaluations",

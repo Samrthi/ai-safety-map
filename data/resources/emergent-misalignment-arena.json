@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Exercises on how narrow bad-advice fine-tuning makes models broadly misaligned, and how to measure it",
   "explains": [
     "emergent-misalignment",
     "mechanistic-interpretability",

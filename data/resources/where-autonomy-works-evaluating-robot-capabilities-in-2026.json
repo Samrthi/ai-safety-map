@@ -13,6 +13,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2026-02-10",
+  "about": "Assesses what autonomous robots can reliably do today in industrial, household, and navigation tasks, versus lab demos",
   "explains": [
     "capability-evaluations",
     "ai-applications",

@@ -13,6 +13,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-01-05",
+  "about": "Argues that catching a scheming AI red-handed while it tries to escape changes the safety situation and makes control-based plans work",
   "explains": [
     "ai-control",
     "scheming",

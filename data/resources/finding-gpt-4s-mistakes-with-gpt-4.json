@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2024-06-27",
+  "about": "How CriticGPT, a GPT-4 model that critiques ChatGPT's code, helps human trainers spot errors in hard-to-rate outputs",
   "explains": [
     "scalable-oversight",
     "reinforcement-learning-from-human-feedback"

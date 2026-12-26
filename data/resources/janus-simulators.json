@@ -12,6 +12,7 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2023-01-26",
+  "about": "Argues that GPT-style language models are best seen as simulators that play characters, not as agents, oracles or genies",
   "explains": [
     "personas",
     "large-language-models",

@@ -12,6 +12,7 @@
   ],
   "platform": "Alignment Forum",
   "published": "2019-01-05",
+  "about": "Asks whether humans will build goal-directed AI agents, and concludes that AI may develop them by default",
   "explains": [
     "goals",
     "reinforcement-learning"

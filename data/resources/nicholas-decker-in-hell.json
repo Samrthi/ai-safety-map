@@ -17,6 +17,7 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2026-09-01",
+  "about": "Argues that AI alignment will not happen by default, since AI resembles humans more than airplanes and RLHF dynamics make it hard",
   "explains": [],
   "comments_on": [
     "alignment-difficulty"

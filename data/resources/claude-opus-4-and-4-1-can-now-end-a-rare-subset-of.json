@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-08-15",
+  "about": "Claude Opus 4 and 4.1 can now end rare, persistently harmful or abusive chats, as an exploratory AI welfare step",
   "explains": [
     "ai-welfare"
   ],

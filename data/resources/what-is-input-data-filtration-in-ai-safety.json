@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": "2025-06-05",
+  "about": "How removing harmful data from AI training sets works as a safety measure, and where it falls short",
   "explains": [
     "data-governance",
     "pre-training"

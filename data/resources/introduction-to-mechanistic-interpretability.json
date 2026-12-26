@@ -17,6 +17,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": "2024-08-19",
+  "about": "What mechanistic interpretability is, why it could help AI safety, and how sparse autoencoders address polysemanticity",
   "explains": [
     "mechanistic-interpretability",
     "sparse-autoencoders",

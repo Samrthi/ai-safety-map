@@ -15,6 +15,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-12-16",
+  "about": "Argues that scalable oversight and weak-to-strong generalization are compatible ways to train AI when humans cannot judge its outputs",
   "explains": [
     "scalable-oversight",
     "weak-to-strong-generalization",

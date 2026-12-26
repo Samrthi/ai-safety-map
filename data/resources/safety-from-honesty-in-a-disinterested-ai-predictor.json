@@ -27,6 +27,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-06-28",
+  "about": "Argues that a Scientist AI trained toward Bayesian posteriors can predict agents and consequences without pursuing goals of its own",
   "explains": [
     "safe-by-design-ai",
     "honesty",

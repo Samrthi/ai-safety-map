@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Training a stronger AI with supervision from a weaker model, and using this to test methods for oversight",
   "explains": [
     "weak-to-strong-generalization",
     "scalable-oversight"

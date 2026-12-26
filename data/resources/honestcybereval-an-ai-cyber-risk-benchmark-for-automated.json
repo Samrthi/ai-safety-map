@@ -13,6 +13,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-10-29",
+  "about": "How well leading LLMs find and exploit planted vulnerabilities in Nginx, and the cyber-offence risk this shows",
   "explains": [
     "benchmarks",
     "cyber-risk"

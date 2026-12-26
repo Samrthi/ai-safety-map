@@ -12,8 +12,12 @@
   ],
   "platform": "YouTube",
   "published": "2017-12-18",
+  "about": "How algorithms are trained by building, testing and selecting, and why nobody understands how the resulting bots work",
   "explains": [
-    "machine-learning"
+    "machine-learning",
+    "training",
+    "model-internals",
+    "neural-networks"
   ],
   "comments_on": [],
   "evidence_for": []

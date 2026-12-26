@@ -12,6 +12,7 @@
   ],
   "platform": "Stanford HAI",
   "published": "2021-10-20",
+  "about": "Proposes policies that would enable third-party algorithmic audits of AI, mainly in the US, through incident reporting and auditor data access",
   "explains": [
     "ai-auditing"
   ],

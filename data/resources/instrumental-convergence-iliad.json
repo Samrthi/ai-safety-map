@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Formalizes power-seeking in Markov decision processes and proves when trained agents tend to seek power for most reward functions",
   "explains": [
     "power-seeking",
     "reinforcement-learning"

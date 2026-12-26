@@ -16,6 +16,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-10-28",
+  "about": "Argues that safety cases, arguments backed by evidence that a system is safe enough, could help govern frontier AI",
   "explains": [
     "safety-cases",
     "frontier-safety-frameworks"

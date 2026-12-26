@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "Explains scaling laws, the power laws linking model size, data and compute to loss, and their limits as predictors",
   "explains": [
     "scaling-laws"
   ],

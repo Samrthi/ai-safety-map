@@ -13,6 +13,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-01-20",
+  "about": "Practical tips on workflow tools and research habits for empirical AI safety work, plus two shared tooling repositories",
   "explains": [
     "research-culture",
     "field-building"

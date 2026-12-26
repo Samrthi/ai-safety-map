@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Argues that building AI safely is hard, due to systems we do not fully understand, flawed goals and unexpected goal pursuit",
   "explains": [
     "alignment-difficulty",
     "specification-gaming"

@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Student project ideas for technical AI safety, from benchmark work to replicating alignment faking",
   "explains": [
     "evaluations",
     "emergent-misalignment"

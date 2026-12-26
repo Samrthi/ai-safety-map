@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "A course module on agent foundations, the research field that studies how stable, embedded AI agents can be reasoned about",
   "explains": [
     "agent-foundations",
     "decision-theory"

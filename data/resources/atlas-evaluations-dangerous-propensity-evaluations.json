@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How to measure an AI's default tendencies, such as deception, scheming, sycophancy, and hallucination",
   "explains": [
     "propensity-evaluations",
     "deception",

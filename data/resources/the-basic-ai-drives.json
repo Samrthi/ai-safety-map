@@ -12,6 +12,7 @@
   ],
   "platform": "Self-Aware Systems",
   "published": "2008-01-25",
+  "about": "Argues that goal-driven AI systems will tend to develop drives like self-protection and resource acquisition unless designed against them",
   "explains": [
     "power-seeking",
     "misalignment-risk",

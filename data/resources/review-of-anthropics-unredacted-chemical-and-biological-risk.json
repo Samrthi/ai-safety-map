@@ -12,6 +12,7 @@
   ],
   "platform": "SecureBio",
   "published": "2026-07-28",
+  "about": "Assesses Anthropic's unredacted chemical and biological risk report for Claude Opus 4.6, covering misuse risk, safeguards, jailbreak resistance and fit with its scaling policy",
   "explains": [
     "biological-risk",
     "frontier-safety-frameworks"

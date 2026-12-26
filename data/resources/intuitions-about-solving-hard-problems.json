@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-04-25",
+  "about": "Argues that hard problems like AI alignment need an intuitively compelling major insight, and uses this test to judge alignment proposals",
   "explains": [],
   "comments_on": [
     "alignment-research"

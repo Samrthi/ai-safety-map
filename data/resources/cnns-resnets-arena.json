@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to build neural networks in PyTorch, from linear layers and training loops to a ResNet34 with skip connections",
   "explains": [
     "neural-networks"
   ],

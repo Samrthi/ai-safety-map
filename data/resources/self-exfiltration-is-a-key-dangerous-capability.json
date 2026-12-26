@@ -12,6 +12,7 @@
   ],
   "platform": "Musings on the Alignment Problem",
   "published": "2023-09-13",
+  "about": "Argues that a model's ability to copy its own weights to uncontrolled servers is a key danger to evaluate",
   "explains": [
     "loss-of-control",
     "capability-evaluations",

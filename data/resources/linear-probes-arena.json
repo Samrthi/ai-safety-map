@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Exercises on using linear probes to read truth, deception and high-stakes properties from LLM internals",
   "explains": [
     "representation-engineering",
     "mechanistic-interpretability",

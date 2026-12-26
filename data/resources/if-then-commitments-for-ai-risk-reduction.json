@@ -12,6 +12,7 @@
   ],
   "platform": "Carnegie",
   "published": "2024-09-13",
+  "about": "Explains if-then commitments, conditional pledges to add risk mitigations or pause when an AI reaches a dangerous capability",
   "explains": [
     "frontier-safety-frameworks",
     "biological-risk",

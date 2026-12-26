@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2025-06-18",
+  "about": "Shows that narrow training on wrong answers causes broad misalignment, traced to a misaligned persona feature in GPT-4o",
   "explains": [
     "personas",
     "emergent-misalignment",

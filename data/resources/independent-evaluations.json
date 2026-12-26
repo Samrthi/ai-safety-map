@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "How AI models are evaluated, covering safety evaluation types, the external validity gap, and independent time horizon and capability tracking",
   "explains": [
     "evaluations",
     "evaluation-validity"

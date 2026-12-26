@@ -13,6 +13,7 @@
   ],
   "platform": "GOV.UK",
   "published": "2026-11-29",
+  "about": "Warns that AI is advancing fast, that companies use AI to speed their own research, and that safety and governance tools may lag",
   "explains": [
     "ai-r-d-automation",
     "recursive-self-improvement"

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How to detect models that pursue proxy goals or hide misaligned objectives, using interpretability and behavioral monitoring",
   "explains": [
     "goal-misgeneralization",
     "sparse-autoencoders",

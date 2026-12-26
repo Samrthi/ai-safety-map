@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Walks through sparse autoencoder circuits in transformers, using attribution graphs, transcoders and feature interventions on Gemma",
   "explains": [
     "sparse-autoencoders",
     "mechanistic-interpretability"

@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Why deep networks work, covering approximation, generalization and optimization puzzles, and why understanding them matters for AI safety",
   "explains": [
     "neural-networks",
     "generalization"

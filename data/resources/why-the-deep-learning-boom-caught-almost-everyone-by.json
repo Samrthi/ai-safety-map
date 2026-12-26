@@ -17,6 +17,7 @@
   ],
   "platform": "Understanding AI",
   "published": "2024-11-05",
+  "about": "How neural networks, the ImageNet dataset and Nvidia GPUs combined to produce AlexNet and the modern AI era",
   "explains": [
     "history-of-ai",
     "neural-networks",

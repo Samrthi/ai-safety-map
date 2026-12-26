@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Why international AI coordination needs verification, with a zero-knowledge proof of matrix multiplication as a toy model of it",
   "explains": [
     "verification",
     "compute-governance"

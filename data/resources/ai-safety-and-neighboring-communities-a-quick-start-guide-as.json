@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-09-01",
+  "about": "A 2022 guide mapping AI safety and its neighbouring communities, and the core case for misalignment risk",
   "explains": [
     "ai-safety-community",
     "ai-safety-field",

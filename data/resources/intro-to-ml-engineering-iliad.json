@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How to learn ML and LLM basics in PyTorch, set up compute for research, and use Claude Code for research tasks",
   "explains": [
     "machine-learning",
     "ai-agents"

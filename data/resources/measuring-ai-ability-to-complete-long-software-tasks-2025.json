@@ -37,6 +37,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-03-18",
+  "about": "Proposes the 50% task-completion time horizon as an AI capability metric and tests how far AI can handle long software tasks",
   "explains": [
     "task-time-horizons",
     "capability-evaluations",

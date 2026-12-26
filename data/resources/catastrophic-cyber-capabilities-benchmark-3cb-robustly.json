@@ -15,6 +15,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-11-05",
+  "about": "Introduces a benchmark for measuring LLM agents' offensive cyber abilities, finding that frontier models can complete many offensive tasks",
   "explains": [
     "benchmarks",
     "capability-evaluations"

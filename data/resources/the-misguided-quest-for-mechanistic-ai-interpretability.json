@@ -18,6 +18,7 @@
   ],
   "platform": "AI Frontiers",
   "published": "2025-05-15",
+  "about": "Argues that mechanistic interpretability has shown no returns and is unlikely to work for large AI models, so top-down methods should be favored",
   "explains": [
     "mechanistic-interpretability",
     "representation-engineering",

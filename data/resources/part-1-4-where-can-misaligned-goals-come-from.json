@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2025-02-24",
+  "about": "Explains where misaligned AI goals come from, such as specification gaming and goal misgeneralization, and how they can lead to deceptive alignment",
   "explains": [
     "specification-gaming",
     "goal-misgeneralization",

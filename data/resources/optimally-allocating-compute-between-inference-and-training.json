@@ -12,6 +12,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2024-03-29",
+  "about": "Argues that training and inference compute should be roughly equal, based on a trade-off of one order of magnitude between them",
   "explains": [
     "training",
     "scaling-laws"

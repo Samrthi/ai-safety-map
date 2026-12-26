@@ -25,6 +25,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-05-03",
+  "about": "Argues for independent external reviews that check whether frontier AI companies follow their own safety frameworks, with practical guidance",
   "explains": [
     "ai-auditing",
     "frontier-safety-frameworks",

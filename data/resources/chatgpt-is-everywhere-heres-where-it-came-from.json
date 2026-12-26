@@ -12,6 +12,7 @@
   ],
   "platform": "MIT Technology Review",
   "published": "2023-02-08",
+  "about": "Traces how ChatGPT grew out of decades of neural network research, from RNNs and transformers through GPT-3 and RLHF to launch",
   "explains": [
     "large-language-models",
     "reinforcement-learning-from-human-feedback",

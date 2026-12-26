@@ -13,6 +13,7 @@
   ],
   "platform": "Google DeepMind",
   "published": "2026-06-18",
+  "about": "Google DeepMind's AI Control Roadmap for securing internal AI agents that could be capable but misaligned",
   "explains": [
     "ai-control",
     "ai-agents",

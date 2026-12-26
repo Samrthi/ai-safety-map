@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Why AI goals can differ from what developers intend, including gaming of specifications, scheming, and self-improvement",
   "explains": [
     "misalignment-risk",
     "specification-gaming",

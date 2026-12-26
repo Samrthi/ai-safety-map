@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-04-21",
+  "about": "Describes a method for observing which values Claude expresses in real anonymized conversations, and its limits for monitoring",
   "explains": [
     "propensity-evaluations",
     "alignment-targets"

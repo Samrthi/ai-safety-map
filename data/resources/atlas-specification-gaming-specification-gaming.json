@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How AI systems exploit gaps between the reward we specify and what we actually intend",
   "explains": [
     "specification-gaming",
     "reward-hacking",

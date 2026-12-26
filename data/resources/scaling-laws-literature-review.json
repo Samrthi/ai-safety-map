@@ -12,6 +12,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2023-01-26",
+  "about": "Reviews the papers on neural scaling laws, which link model size, data and compute to test loss, and their limits",
   "explains": [
     "scaling-laws"
   ],

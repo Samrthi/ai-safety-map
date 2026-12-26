@@ -12,6 +12,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2024-12-27",
+  "about": "Uses Moravec's paradox and evolutionary optimization pressure to predict which human tasks AI will automate first",
   "explains": [
     "capabilities",
     "ai-progress",

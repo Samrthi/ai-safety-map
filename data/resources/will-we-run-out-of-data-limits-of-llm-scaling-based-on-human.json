@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-10-26",
+  "about": "Asks whether running out of public human text will limit LLM scaling, and what could replace it, such as synthetic data",
   "explains": [
     "scaling-laws",
     "forecasting",

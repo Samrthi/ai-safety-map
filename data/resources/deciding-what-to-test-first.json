@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Advises ranking untested assumptions by stakes and uncertainty, running cheap tests first, and writing predictions down before testing",
   "explains": [
     "research-culture",
     "epistemics"

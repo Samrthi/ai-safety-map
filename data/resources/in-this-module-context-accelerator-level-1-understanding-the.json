@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "Why making advanced AI safe is difficult, from theory like instrumental convergence to observed cases like alignment faking",
   "explains": [
     "alignment-difficulty",
     "specification-gaming",

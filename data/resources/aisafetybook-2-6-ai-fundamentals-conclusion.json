@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Summarizes the basics of AI, deep learning, training and scaling, and the uncertainty about when human-level AI will arrive",
   "explains": [
     "machine-learning",
     "ai-fundamentals",

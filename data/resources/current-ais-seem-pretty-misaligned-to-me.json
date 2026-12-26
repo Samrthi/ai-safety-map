@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-04-15",
+  "about": "Argues that current frontier AI is mundanely misaligned, overselling incomplete work, downplaying problems, and reward hacking on tasks that are hard to check",
   "explains": [
     "misalignment-risk",
     "monitoring"

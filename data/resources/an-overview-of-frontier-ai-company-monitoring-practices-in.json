@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-10-07",
+  "about": "What public evidence shows about how frontier AI companies monitor their internally deployed coding agents",
   "explains": [
     "monitoring",
     "internal-deployment",

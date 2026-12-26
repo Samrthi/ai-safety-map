@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-09-15",
+  "about": "Argues that model weight exfiltration is overrated as a misalignment risk because models could take over their developers instead",
   "explains": [
     "model-weight-security"
   ],

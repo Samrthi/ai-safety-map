@@ -28,6 +28,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-05-10",
+  "about": "Argues that guaranteed safe AI, pairing world models with formal specifications and verifiers, beats empirical testing",
   "explains": [
     "safe-by-design-ai"
   ],

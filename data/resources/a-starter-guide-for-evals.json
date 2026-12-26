@@ -16,6 +16,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-01-08",
+  "about": "What model evaluations are, why they matter, and how to start working in the field",
   "explains": [
     "evaluations",
     "red-teaming",

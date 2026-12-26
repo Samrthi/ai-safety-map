@@ -12,6 +12,7 @@
   ],
   "platform": "Lens Academy",
   "published": null,
+  "about": "A guided reading sequence on why AI risk is feared, covering AGI definitions, misalignment, existential risk, and expert forecasts",
   "explains": [
     "existential-risk",
     "misalignment-risk",

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How to stop people from misusing AI models through access controls, securing model weights, and technical and legal safeguards",
   "explains": [
     "misuse-prevention",
     "release-strategy",

@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "A course section on building and training generative adversarial networks to generate celebrity images",
   "explains": [
     "neural-networks"
   ],

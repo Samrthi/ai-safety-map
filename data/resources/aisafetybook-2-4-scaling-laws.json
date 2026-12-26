@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How model loss follows power laws with size, data and compute, including the Chinchilla result and the limits of these laws",
   "explains": [
     "scaling-laws",
     "scaling-hypothesis"

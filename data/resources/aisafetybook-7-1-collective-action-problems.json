@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How self-interested agents, including AIs, can jointly produce outcomes none of them wants, and what this means for multi-agent AI risk",
   "explains": [
     "collective-action-problems",
     "multi-agent-risks",

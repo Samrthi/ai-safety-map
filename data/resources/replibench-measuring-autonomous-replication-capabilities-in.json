@@ -12,6 +12,7 @@
   ],
   "platform": "UK AISI",
   "published": "2025-04-22",
+  "about": "A benchmark of 20 agentic tests that checks whether frontier AI agents have the skills needed to replicate autonomously",
   "explains": [
     "benchmarks",
     "capability-evaluations"

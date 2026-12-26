@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "A course notebook on building and evaluating LLM agents with Inspect, from simple arithmetic to Wikipedia Game agents",
   "explains": [
     "ai-agents",
     "capability-elicitation",

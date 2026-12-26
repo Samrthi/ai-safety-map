@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2026-01-22",
+  "about": "Clarifies the limits of the time horizon metric for AI capability, including measurement error, benchmark validity, and what conclusions still hold",
   "explains": [
     "task-time-horizons"
   ],

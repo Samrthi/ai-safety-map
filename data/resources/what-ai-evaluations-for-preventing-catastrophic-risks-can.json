@@ -13,6 +13,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-11-26",
+  "about": "Argues that AI capability evaluations can give lower bounds and some misuse evidence, but cannot show upper bounds or reliably forecast capabilities",
   "explains": [
     "evaluations",
     "capability-evaluations"

@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to build a minimal backpropagation framework from scratch and train a network on MNIST with NumPy",
   "explains": [
     "neural-networks"
   ],

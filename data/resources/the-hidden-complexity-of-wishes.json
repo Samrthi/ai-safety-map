@@ -22,6 +22,7 @@
   ],
   "platform": "LessWrong",
   "published": "2007-11-24",
+  "about": "Argues that no simple wish or objective is safe to give a powerful optimizer, because human values are complex and optimizers find unintended paths",
   "explains": [
     "specification-gaming",
     "alignment-difficulty",

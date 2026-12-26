@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to implement Vanilla Policy Gradient on a GPU CartPole task, using a REINFORCE loss with a baseline and probe environments",
   "explains": [
     "reinforcement-learning"
   ],

@@ -13,6 +13,7 @@
   ],
   "platform": "CSET",
   "published": "2026-10-26",
+  "about": "How black-box distillation trains a weaker model on a closed teacher's outputs, and the US-China dispute it has caused",
   "explains": [
     "us-china-relations",
     "post-training",

@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Compares behavioral black-box methods with interpretability-based methods for measuring AI capabilities and propensities",
   "explains": [
     "evaluation-methods",
     "evaluations",

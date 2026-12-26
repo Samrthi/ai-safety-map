@@ -18,6 +18,7 @@
   ],
   "platform": "80,000 Hours",
   "published": "2026-06-02",
+  "about": "Argues that catastrophic misalignment is plausible but not the default, and describes AGI safety work inside a frontier lab",
   "explains": [
     "misalignment-risk",
     "chain-of-thought-monitoring",

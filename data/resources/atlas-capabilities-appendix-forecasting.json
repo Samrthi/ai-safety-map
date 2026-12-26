@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Forecasts AI's effective compute, covering hardware and algorithmic efficiency, chip production, and training costs",
   "explains": [
     "forecasting",
     "compute-hardware",

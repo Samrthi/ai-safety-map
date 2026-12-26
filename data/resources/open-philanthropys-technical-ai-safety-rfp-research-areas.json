@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.openphilanthropy.org/tais-rfp-research-areas/"
+      "url": "https://www.openphilanthropy.org/tais-rfp-research-areas/",
+      "words": 15500
     }
   ],
   "by": [
@@ -11,9 +12,26 @@
   ],
   "platform": "Coefficient Giving",
   "published": null,
+  "about": "Describes 21 technical AI safety research areas the funder wants proposals on, from control evaluations and alignment faking to interpretability, unlearning and theory",
   "explains": [
-    "alignment-research"
+    "alignment-research",
+    "ai-control",
+    "mechanistic-interpretability",
+    "scheming",
+    "chain-of-thought-monitoring",
+    "model-organisms",
+    "monitoring",
+    "evaluation-gaming",
+    "model-psychology",
+    "safe-by-design-ai",
+    "robustness"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "sparse-autoencoders",
+    "jailbreaks",
+    "reward-hacking",
+    "representation-engineering",
+    "goal-misgeneralization"
+  ],
   "evidence_for": []
 }

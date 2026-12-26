@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Why AI evaluations can show risks but not prove their absence, and why negative results are hard to interpret",
   "explains": [
     "evaluation-validity",
     "evaluations",

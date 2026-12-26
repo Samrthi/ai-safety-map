@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-04-05",
+  "about": "How Google DeepMind plans to reduce misuse and misalignment risks from AGI",
   "explains": [
     "misuse-risk",
     "misalignment-risk",

@@ -12,6 +12,7 @@
   ],
   "platform": "Meta",
   "published": "2026-10",
+  "about": "Meta's safety framework setting catastrophic-risk thresholds for frontier models and the evaluation and governance steps before release",
   "explains": [
     "frontier-safety-frameworks",
     "loss-of-control",

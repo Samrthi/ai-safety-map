@@ -12,6 +12,7 @@
   ],
   "platform": "IEEE Spectrum",
   "published": "2026-12-02",
+  "about": "Covers Claude's claimed AI-assisted proof of the Riemann hypothesis, its Lean verification, and whether it counts as proof",
   "explains": [
     "ai-for-science"
   ],

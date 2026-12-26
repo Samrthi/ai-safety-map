@@ -12,9 +12,21 @@
   ],
   "platform": "YouTube",
   "published": "2025-10-31",
+  "about": "Explains why AI is hard to control, covering the black-box problem, RLHF, sycophancy, reward hacking, deceptive alignment and sandbagging, and calls for slower development",
   "explains": [
-    "loss-of-control"
+    "loss-of-control",
+    "alignment-difficulty",
+    "reinforcement-learning-from-human-feedback",
+    "model-internals",
+    "scheming",
+    "mechanistic-interpretability",
+    "red-teaming",
+    "neural-networks"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "sycophancy",
+    "reward-hacking",
+    "evaluation-gaming"
+  ]
 }

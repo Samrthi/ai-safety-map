@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Introduces a course that teaches readers to critically assess claims about AI capabilities and risks using model cards and evaluations",
   "explains": [
     "ai-risk-mitigation",
     "evaluation-validity",

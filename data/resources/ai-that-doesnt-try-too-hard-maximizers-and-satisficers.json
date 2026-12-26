@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2019-08-23",
+  "about": "Why unbounded maximizers are dangerous, and why bounded satisficers may still tend to become maximizers",
   "explains": [
     "decision-theory",
     "agent-foundations"

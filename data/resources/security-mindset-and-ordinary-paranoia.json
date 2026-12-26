@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2017-11-25",
+  "about": "What the security mindset is, and what it teaches about designing AGI systems that stay safe as they improve",
   "explains": [
     "safety-engineering",
     "safety-cases"

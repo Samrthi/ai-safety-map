@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-07-10",
+  "about": "Distinguishes distributed from decentralised AI training and examines how each affects compute governance, shutdownability and power concentration",
   "explains": [
     "compute-governance",
     "training",

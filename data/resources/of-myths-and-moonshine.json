@@ -12,6 +12,7 @@
   ],
   "platform": "Edge",
   "published": "2014",
+  "about": "Argues that advanced AI could cause catastrophe if it optimizes a misspecified objective, so research should aim at provably value-aligned AI",
   "explains": [
     "misalignment-risk"
   ],

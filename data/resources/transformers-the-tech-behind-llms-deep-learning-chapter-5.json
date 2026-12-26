@@ -17,6 +17,7 @@
   ],
   "platform": "YouTube",
   "published": "2024-04-01",
+  "about": "Explains how transformers work, the architecture behind LLMs like ChatGPT, through tokens, attention and next token prediction",
   "explains": [
     "transformers",
     "large-language-models",

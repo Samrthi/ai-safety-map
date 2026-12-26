@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Why computing power is a promising point of control for AI, since it is physical, excludable and quantifiable, and how it can be monitored",
   "explains": [
     "compute-governance",
     "on-chip-controls",

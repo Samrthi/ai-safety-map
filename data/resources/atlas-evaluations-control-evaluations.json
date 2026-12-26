@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Adversarial tests of whether safety protocols still stop a capable AI that actively tries to subvert them",
   "explains": [
     "ai-control",
     "evaluations",

@@ -23,6 +23,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-12-14",
+  "about": "Tests whether weak model supervision can draw out the full abilities of much stronger models, as an analogy for humans overseeing superhuman AI",
   "explains": [
     "weak-to-strong-generalization",
     "generalization",

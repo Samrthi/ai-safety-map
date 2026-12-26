@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2026-09-08",
+  "about": "How the task-completion time horizon metric measures frontier AI agents on software, ML and cyber tasks, and what it does not imply",
   "explains": [
     "task-time-horizons",
     "capability-evaluations",

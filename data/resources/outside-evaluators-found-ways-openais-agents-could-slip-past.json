@@ -12,6 +12,7 @@
   ],
   "platform": "TNW",
   "published": "2026-10-25",
+  "about": "How outside evaluators METR and Redwood Research found gaps in OpenAI's monitor for coding agents, and ways its agents could evade it",
   "explains": [
     "monitoring"
   ],

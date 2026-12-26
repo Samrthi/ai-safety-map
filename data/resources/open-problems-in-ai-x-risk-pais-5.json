@@ -13,6 +13,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-06-10",
+  "about": "Lays out open research problems in AI existential risk, ranked by importance, neglectedness, tractability and capabilities externality",
   "explains": [
     "alignment-research",
     "honesty",

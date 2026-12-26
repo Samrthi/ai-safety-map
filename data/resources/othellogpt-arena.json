@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How linear probes reveal board states inside OthelloGPT, a model trained to predict legal Othello moves",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

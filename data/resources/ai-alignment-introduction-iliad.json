@@ -13,6 +13,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "A reading guide for an intro to AI alignment, covering alignment targets, instrumental convergence, and timelines",
   "explains": [
     "alignment-research",
     "alignment-targets",

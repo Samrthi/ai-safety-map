@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-02-22",
+  "about": "Why AI failures often come from limited inputs and missing context, not from a lack of intelligence",
   "explains": [
     "capabilities",
     "large-language-models"

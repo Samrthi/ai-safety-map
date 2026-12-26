@@ -12,6 +12,7 @@
   ],
   "platform": "TechCrunch",
   "published": "2025-04-15",
+  "about": "How OpenAI's framework lets it adjust safety rules if rivals release risky systems without similar safeguards",
   "explains": [
     "frontier-safety-frameworks",
     "evaluations"

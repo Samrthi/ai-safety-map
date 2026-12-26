@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Reinforcement learning basics: planning with MDPs and the Bellman equation, then temporal difference methods like SARSA and Q-learning",
   "explains": [
     "reinforcement-learning"
   ],

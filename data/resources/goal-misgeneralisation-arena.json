@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "A notebook on goal misgeneralisation in reinforcement learning, contrasted with reward hacking, using a grid-world example",
   "explains": [
     "goal-misgeneralization",
     "specification-gaming",

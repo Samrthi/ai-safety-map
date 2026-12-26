@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Asks the reader to write down their views on AI risk and what they personally should do, given their skills and resources",
   "explains": [
     "prioritization",
     "ai-safety-community"

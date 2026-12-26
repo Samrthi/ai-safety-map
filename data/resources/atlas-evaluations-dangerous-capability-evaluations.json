@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How to test the maximum harm an AI could cause in areas such as cybercrime, deception, and autonomous replication",
   "explains": [
     "capability-evaluations",
     "situational-awareness",

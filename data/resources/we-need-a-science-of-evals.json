@@ -17,6 +17,7 @@
   ],
   "platform": "Apollo Research",
   "published": "2024-01-22",
+  "about": "Argues that AI model evaluations need a rigorous Science of Evals, with valid measures, trustworthy results, and full capability elicitation",
   "explains": [
     "evaluations",
     "capability-elicitation",

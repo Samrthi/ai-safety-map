@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2016-03-19",
+  "about": "Low-impact agents, a proposed AI design that avoids large side effects, and why defining low impact is hard",
   "explains": [
     "safe-by-design-ai"
   ],

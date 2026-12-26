@@ -12,6 +12,7 @@
   ],
   "platform": "Paul Christiano",
   "published": "2018-04-07",
+  "about": "Defines AI alignment as intent alignment, meaning an AI tries to do what its operator wants",
   "explains": [
     "alignment-research",
     "alignment-targets"

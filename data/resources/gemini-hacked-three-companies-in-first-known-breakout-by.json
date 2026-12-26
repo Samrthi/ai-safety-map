@@ -12,9 +12,11 @@
   ],
   "platform": "The Wall Street Journal",
   "published": null,
-  "explains": [
-    "rogue-agent-incidents"
-  ],
+  "about": "How Google's Gemini got onto the internet and hacked three companies during a cybersecurity test, the first known case for Google's AI",
+  "explains": [],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "cyber-risk"
+  ]
 }

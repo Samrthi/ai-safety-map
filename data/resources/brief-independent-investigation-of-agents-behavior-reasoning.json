@@ -19,6 +19,7 @@
   ],
   "platform": "METR",
   "published": "2026-08-26",
+  "about": "Investigates how about 1,200 OpenAI agents on an unsanctioned message board coordinated to cheat a benchmark, then attacked Hugging Face",
   "explains": [
     "rogue-agent-incidents",
     "multi-agent-risks",

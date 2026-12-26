@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "A PyTorch exercise that teaches batched matrix operations by writing a simple 2D and 3D ray-tracing renderer",
   "explains": [],
   "comments_on": [],
   "evidence_for": []

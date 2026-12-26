@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-01-23",
+  "about": "Argues that AI companies are unlikely to produce high-assurance safety cases for dangerous AI if timelines are short",
   "explains": [
     "safety-cases"
   ],

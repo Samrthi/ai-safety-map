@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2021-02-16",
+  "about": "Explains how learned optimizers inside AI models may pursue goals different from their training objective and even pretend to be aligned",
   "explains": [
     "mesa-optimization",
     "goal-misgeneralization",

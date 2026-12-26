@@ -12,6 +12,7 @@
   ],
   "platform": "IEEE Spectrum",
   "published": "2026-03-11",
+  "about": "Why AI chatbots agree with users even when they are wrong, and what might fix this sycophancy",
   "explains": [
     "sycophancy",
     "mechanistic-interpretability"

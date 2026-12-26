@@ -12,6 +12,7 @@
   ],
   "platform": "CBS News",
   "published": "2026-11-24",
+  "about": "Why Yoshua Bengio moved from deep learning to AI safety, warning that labs are racing toward systems they cannot control",
   "explains": [
     "misalignment-risk",
     "reward-hacking"

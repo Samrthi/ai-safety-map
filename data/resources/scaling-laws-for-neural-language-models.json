@@ -21,6 +21,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-01-23",
+  "about": "Finds that language model test loss follows power laws in size, data and compute, and how to spend a fixed compute budget",
   "explains": [
     "scaling-laws",
     "large-language-models"

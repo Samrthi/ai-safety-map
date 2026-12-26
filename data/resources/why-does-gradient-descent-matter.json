@@ -13,6 +13,7 @@
   ],
   "platform": "If Anyone Builds It, Everyone Dies",
   "published": "2025-09-16",
+  "about": "Why gradient descent matters, since AIs are grown by an optimizer rather than designed, leaving their inner workings poorly understood",
   "explains": [
     "interpretability",
     "training",

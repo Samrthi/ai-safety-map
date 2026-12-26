@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2025-12-18",
+  "about": "How Claude handles suicide and self-harm conversations, reduces sycophancy, and requires users to be 18 or older",
   "explains": [
     "sycophancy",
     "emotional-dependence-on-ai"

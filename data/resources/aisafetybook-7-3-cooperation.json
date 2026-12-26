@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How cooperation can arise among AIs and between AIs and humans, and whether it helps or backfires for AI safety",
   "explains": [
     "multi-agent-risks",
     "multi-agent-alignment",

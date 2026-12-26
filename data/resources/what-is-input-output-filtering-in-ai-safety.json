@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": "2025-06-12",
+  "about": "How classifiers screen prompts and responses during deployment to block harmful content, and their limits such as jailbreaks",
   "explains": [
     "misuse-prevention"
   ],

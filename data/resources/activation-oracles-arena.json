@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to build and use Activation Oracles, LLMs that answer questions about another model's internal activations",
   "explains": [
     "representation-engineering",
     "interpretability"

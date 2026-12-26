@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://coefficientgiving.org/tailwind/initiatives/"
+      "url": "https://coefficientgiving.org/tailwind/initiatives/",
+      "words": 12500
     }
   ],
   "by": [
@@ -11,8 +12,20 @@
   ],
   "platform": null,
   "published": null,
+  "about": "Lists around 40 initiatives a funder wants people to start to reduce catastrophic AI risk, from independent audits and red teams to verification and field-building",
   "explains": [
-    "field-building"
+    "field-building",
+    "ai-auditing",
+    "red-teaming",
+    "ai-control",
+    "incident-reporting",
+    "verification",
+    "model-weight-security",
+    "model-specifications",
+    "propensity-evaluations",
+    "automated-alignment-research",
+    "chain-of-thought-monitoring",
+    "concentration-of-power"
   ],
   "comments_on": [],
   "evidence_for": []

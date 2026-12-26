@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-08-30",
+  "about": "Argues that AIs trained with pretraining and RLHF could learn reward hacking and power-seeking, making them hard to align",
   "explains": [
     "misalignment-risk",
     "power-seeking",

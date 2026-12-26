@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "How to tell whether a model's harmful action is scheming or confusion, using two case studies on shutdown resistance and alignment faking",
   "explains": [
     "scheming",
     "misalignment-risk",

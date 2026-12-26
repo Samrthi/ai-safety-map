@@ -12,6 +12,7 @@
   ],
   "platform": "ARENA",
   "published": null,
+  "about": "Implementing Proximal Policy Optimization, a deep reinforcement learning method linked to RLHF and GRPO, and training agents with it",
   "explains": [
     "reinforcement-learning"
   ],

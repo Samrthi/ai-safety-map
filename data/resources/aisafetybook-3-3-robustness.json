@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How AI systems can be gamed or fooled through proxy gaming, adversarial examples, jailbreaks and backdoors",
   "explains": [
     "robustness",
     "adversarial-attacks",

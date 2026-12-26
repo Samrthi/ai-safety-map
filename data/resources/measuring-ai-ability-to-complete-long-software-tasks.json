@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2025-03-19",
+  "about": "Finds AI agents' task completion length doubles about every 7 months, and extrapolates when week-long tasks become possible",
   "explains": [
     "task-time-horizons",
     "forecasting",

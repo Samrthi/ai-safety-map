@@ -17,6 +17,7 @@
   ],
   "platform": "YouTube",
   "published": "2024-01-18",
+  "about": "Retells how a single flipped sign in GPT-2's training code made the model produce sexually explicit output, to illustrate misspecified objectives",
   "explains": [
     "reinforcement-learning-from-human-feedback",
     "specification-gaming",

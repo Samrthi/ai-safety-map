@@ -17,6 +17,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-01-22",
+  "about": "Describes Claude's new constitution, which sets out Claude's values and character, the reasons for them, and how training uses it",
   "explains": [
     "model-specifications"
   ],

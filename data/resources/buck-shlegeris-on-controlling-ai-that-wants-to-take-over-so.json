@@ -18,6 +18,7 @@
   ],
   "platform": "80,000 Hours",
   "published": "2025-04-04",
+  "about": "How companies can safely deploy possibly scheming AI through AI control safeguards, and where that approach falls short",
   "explains": [
     "ai-control",
     "loss-of-control",

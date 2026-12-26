@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Surveys strategies for making human-level AI safe, such as alignment research, monitoring and containment, and chain-of-thought transparency, with critiques of each",
   "explains": [
     "alignment-research",
     "ai-control",

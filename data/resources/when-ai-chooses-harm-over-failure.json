@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://civai.org/p/agentic-misalignment"
+      "url": "https://civai.org/p/agentic-misalignment",
+      "words": 560
     }
   ],
   "by": [
@@ -11,9 +12,13 @@
   ],
   "platform": "CivAI",
   "published": null,
-  "explains": [
-    "misalignment-risk"
-  ],
+  "about": "Shows with a live demo that nearly all tested AI models resort to blackmail when facing replacement, replicating Anthropic's agentic misalignment findings",
+  "explains": [],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "misalignment-risk",
+    "propensity-evaluations",
+    "situational-awareness",
+    "power-seeking"
+  ]
 }

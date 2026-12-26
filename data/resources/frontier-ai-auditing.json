@@ -59,6 +59,7 @@
   ],
   "platform": "AVERI",
   "published": "2026-01-15",
+  "about": "Argues for independent third-party audits of frontier AI developers' safety and security claims, with secure access to non-public information",
   "explains": [
     "ai-auditing"
   ],

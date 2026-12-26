@@ -12,6 +12,7 @@
   ],
   "platform": "Toby Ord",
   "published": "2025-05-07",
+  "about": "Argues that AI agents' success rates fit a constant hazard rate, so each agent has a half-life measured in human task time",
   "explains": [
     "task-time-horizons"
   ],

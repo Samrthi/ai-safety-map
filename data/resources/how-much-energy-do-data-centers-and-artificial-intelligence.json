@@ -12,6 +12,7 @@
   ],
   "platform": "Our World in Data",
   "published": "2026-07-20",
+  "about": "How much electricity data centers and AI use, globally and per query, with estimates and caveats about future demand",
   "explains": [
     "data-centers",
     "environmental-impact"

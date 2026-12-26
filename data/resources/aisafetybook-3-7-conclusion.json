@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "Summarizes three open problems in AI safety: instilling values, predicting capabilities, and evaluating AI reliably",
   "explains": [
     "alignment-difficulty",
     "evaluations",

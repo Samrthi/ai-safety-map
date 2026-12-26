@@ -11,9 +11,19 @@
   ],
   "platform": "Arb Research",
   "published": null,
+  "about": "Maps over 50 technical AI safety research agendas in 2026, with a yearly summary of results on misalignment, interpretability, evaluations, monitoring and control",
   "explains": [
-    "alignment-research"
+    "alignment-research",
+    "personas"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "chain-of-thought-monitoring",
+    "ai-control",
+    "interpretability",
+    "emergent-misalignment",
+    "reward-hacking",
+    "sparse-autoencoders",
+    "evaluation-gaming"
+  ]
 }

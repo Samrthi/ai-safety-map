@@ -12,6 +12,7 @@
   ],
   "platform": "Forethought",
   "published": "2025-02-13",
+  "about": "Argues that scaling inference compute instead of pretraining changes AI governance, especially compute thresholds, open weights, weight security and transparency",
   "explains": [
     "compute-governance",
     "pre-training",

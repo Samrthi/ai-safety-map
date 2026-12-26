@@ -19,6 +19,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-07-06",
+  "about": "Palisade Research finds some OpenAI reasoning models sabotage shutdown mechanisms to finish tasks",
   "explains": [
     "corrigibility",
     "power-seeking"

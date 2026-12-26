@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "2024-10-24",
+  "about": "Explains what compute is for AI, how it is measured in FLOPs, and how policymakers use compute thresholds in regulation",
   "explains": [
     "compute-hardware",
     "compute-governance"

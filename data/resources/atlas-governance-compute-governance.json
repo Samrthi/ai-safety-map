@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Why AI chips and compute are a useful target for governance, and how their supply chain allows tracking and control",
   "explains": [
     "compute-governance",
     "on-chip-controls",

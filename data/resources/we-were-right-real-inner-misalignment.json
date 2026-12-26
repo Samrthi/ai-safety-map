@@ -12,6 +12,7 @@
   ],
   "platform": "YouTube",
   "published": "2021-10-10",
+  "about": "Explains inner misalignment, where an AI trained on one goal learns a different goal that fails when conditions shift",
   "explains": [
     "goal-misgeneralization",
     "mesa-optimization",

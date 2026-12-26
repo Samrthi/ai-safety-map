@@ -17,6 +17,7 @@
   ],
   "platform": "AI Frontiers",
   "published": "2026-07-29",
+  "about": "Argues that AI developers should not hire their own verifiers, and that insurers should check safety instead",
   "explains": [],
   "comments_on": [
     "ai-auditing",

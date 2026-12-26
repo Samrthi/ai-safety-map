@@ -19,6 +19,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-06-22",
+  "about": "Tests whether reinforcement learning on beneficial traits makes alignment generalize, resist harmful finetuning, and leave models monitorable",
   "explains": [
     "reinforcement-learning",
     "emergent-misalignment",

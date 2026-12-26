@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-09-06",
+  "about": "Describes how agentic coding systems are speeding up OpenAI's internal AI research, and calls for public disclosure and democratic oversight of that progress",
   "explains": [
     "ai-r-d-automation",
     "pacing"

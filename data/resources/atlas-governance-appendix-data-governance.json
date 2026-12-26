@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Why training data is a hard governance target, and why compute governance was prioritized instead",
   "explains": [
     "data-governance",
     "governance-targets"

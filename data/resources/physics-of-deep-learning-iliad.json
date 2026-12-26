@@ -15,6 +15,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "Lecture notes on the physics of deep learning, covering large-width limits, grokking and neural scaling laws",
   "explains": [
     "neural-networks",
     "scaling-laws",

@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "A course-style reading plan on mechanistic interpretability, its core concepts, main methods, open problems, and relevance to AI safety",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

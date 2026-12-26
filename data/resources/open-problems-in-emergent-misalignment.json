@@ -13,6 +13,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-03-01",
+  "about": "Lists open research problems and follow-up experiments on how narrow finetuning can make models broadly misaligned",
   "explains": [
     "emergent-misalignment",
     "mechanistic-interpretability",

@@ -12,6 +12,7 @@
   ],
   "platform": "Iliad Intensive",
   "published": null,
+  "about": "How AI debate could serve as scalable oversight, covering its complexity theory, prover-estimator variant and known criticisms",
   "explains": [
     "ai-safety-via-debate",
     "scalable-oversight"

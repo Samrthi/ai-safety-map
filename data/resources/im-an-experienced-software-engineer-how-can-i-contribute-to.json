@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": "2025-11-27",
+  "about": "How experienced software engineers can help AI safety without deep ML expertise, for example by building tools for researchers",
   "explains": [
     "ai-safety-community",
     "evaluations",

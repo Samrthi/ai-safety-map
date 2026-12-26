@@ -12,6 +12,7 @@
   ],
   "platform": "BlueDot Impact",
   "published": null,
+  "about": "Five questions on how an AI developer should handle a dangerous capability, covering limits, safeguards, early warnings, pausing, and accountability",
   "explains": [
     "frontier-safety-frameworks",
     "industry-self-regulation"

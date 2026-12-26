@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "How a model can learn a proxy goal that matches training rewards but fails in deployment, using the CoinRun example",
   "explains": [
     "goal-misgeneralization",
     "generalization",

@@ -12,6 +12,7 @@
   ],
   "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
+  "about": "How safety engineering offers principles for building safe AI, including lessons from other risk fields and rare tail events",
   "explains": [
     "safety-engineering"
   ],

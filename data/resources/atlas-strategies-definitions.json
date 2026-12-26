@@ -15,6 +15,7 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
+  "about": "Distinguishes AI safety, AI alignment, AI ethics, and AI control, and explains how each term is used",
   "explains": [
     "alignment-research",
     "ai-control",

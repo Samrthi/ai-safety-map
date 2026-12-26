@@ -14,6 +14,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-09-18",
+  "about": "How AI persuasion of human overseers could undermine control of AI systems, with a threat model and proposed persuasion evaluations",
   "explains": [
     "ai-persuasion",
     "risk-analysis",

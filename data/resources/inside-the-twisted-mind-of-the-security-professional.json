@@ -12,6 +12,7 @@
   ],
   "platform": "Schneier on Security",
   "published": "2008-03-20",
+  "about": "Argues that a security mindset, thinking like an attacker about how systems fail, is a distinct skill that can be taught",
   "explains": [
     "safety-engineering"
   ],

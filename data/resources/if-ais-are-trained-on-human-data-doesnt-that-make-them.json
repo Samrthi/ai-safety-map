@@ -13,6 +13,7 @@
   ],
   "platform": "If Anyone Builds It, Everyone Dies",
   "published": "2025-09-16",
+  "about": "Argues that training AIs on human data does not reliably make them care about human values, since training yields unpredictable drives",
   "explains": [],
   "comments_on": [
     "alignment-difficulty",

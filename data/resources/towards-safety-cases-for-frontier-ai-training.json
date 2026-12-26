@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-09-28",
+  "about": "Proposes that frontier AI reinforcement learning training runs require structured safety cases and technical safeguards",
   "explains": [
     "safety-cases",
     "frontier-labs",
