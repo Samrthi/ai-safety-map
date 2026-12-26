@@ -1,0 +1,23 @@
+{
+  "title": "LLM Psychology & Persona Vectors",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter4_alignment_science/4_persona_vectors/",
+      "words": 2017
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "personas",
+    "model-psychology",
+    "representation-engineering",
+    "sycophancy"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

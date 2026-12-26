@@ -1,0 +1,23 @@
+{
+  "title": "Linear Probes",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/11_probing/",
+      "words": 2246
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "model-internals",
+    "deception"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

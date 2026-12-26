@@ -1,0 +1,94 @@
+{
+  "title": "ARENA",
+  "link": "https://learn.arena.education",
+  "by": [
+    "arena"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Chapter 0: Fundamentals",
+      "link": "https://learn.arena.education/chapter0_fundamentals/",
+      "resources": [
+        "prerequisites-arena",
+        "ray-tracing-arena",
+        "cnns-resnets-arena",
+        "optimization-hyperparameters-arena",
+        "build-your-own-backpropagation-framework-arena",
+        "vaes-arena",
+        "gans-arena"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 1: Transformer Interpretability",
+      "link": "https://learn.arena.education/chapter1_transformer_interp/",
+      "resources": [
+        "chapter-1-transformer-interpretability-arena",
+        "transformers-from-scratch-arena",
+        "intro-to-mechanistic-interpretability-transformerlens-arena",
+        "linear-probes-arena",
+        "function-vectors-model-steering-arena",
+        "interpretability-with-saes-arena",
+        "activation-oracles-arena",
+        "indirect-object-identification-arena",
+        "sae-circuits-arena",
+        "balanced-bracket-classifier-arena",
+        "grokking-and-modular-arithmetic-arena",
+        "othellogpt-arena",
+        "toy-models-of-superposition-sparse-autoencoders-arena",
+        "monthly-algorithmic-problems-arena"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 2: Reinforcement Learning",
+      "link": "https://learn.arena.education/chapter2_rl/",
+      "resources": [
+        "chapter-2-reinforcement-learning-arena",
+        "intro-to-rl-arena",
+        "dqn-arena",
+        "vpg-arena",
+        "ppo-arena",
+        "goal-misgeneralisation-arena",
+        "rlhf-arena",
+        "rlvr-arena",
+        "reward-models-dpo-arena",
+        "mcts-alphazero-arena"
+      ],
+      "chapters": [
+        {
+          "title": "RLAIF",
+          "link": "https://learn.arena.education/chapter2_rl/043_rlaif/",
+          "resources": [],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3: LLM Evaluations",
+      "link": "https://learn.arena.education/chapter3_llm_evals/",
+      "resources": [
+        "intro-to-evals-arena",
+        "dataset-generation-arena",
+        "running-evals-with-inspect-arena",
+        "llm-agents-arena",
+        "ai-control-arena"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 4: Alignment Science",
+      "link": "https://learn.arena.education/chapter4_alignment_science/",
+      "resources": [
+        "emergent-misalignment-arena",
+        "science-of-misalignment-arena",
+        "interpreting-reasoning-thought-anchors-arena",
+        "llm-psychology-persona-vectors-arena",
+        "investigator-agents-arena"
+      ],
+      "chapters": []
+    }
+  ]
+}

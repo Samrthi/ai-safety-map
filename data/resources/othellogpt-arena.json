@@ -1,0 +1,22 @@
+{
+  "title": "OthelloGPT",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/33_othellogpt/",
+      "words": 1436
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

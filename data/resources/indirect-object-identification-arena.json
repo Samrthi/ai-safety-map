@@ -1,0 +1,22 @@
+{
+  "title": "Indirect Object Identification",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/21_ioi/",
+      "words": 2804
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "model-internals",
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

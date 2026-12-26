@@ -1,0 +1,24 @@
+{
+  "title": "Chapter 1: Transformer Interpretability",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/",
+      "words": 212
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "sparse-autoencoders",
+    "model-internals",
+    "representation-engineering"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

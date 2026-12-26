@@ -1,0 +1,23 @@
+{
+  "title": "Toy Models of Superposition & Sparse Autoencoders",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/34_superposition/",
+      "words": 1999
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "sparse-autoencoders",
+    "mechanistic-interpretability",
+    "interpretability",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

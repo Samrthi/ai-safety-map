@@ -1,0 +1,21 @@
+{
+  "title": "Reward Models & DPO",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter2_rl/044_reward_models_dpo/",
+      "words": 825
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

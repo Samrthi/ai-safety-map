@@ -1,0 +1,21 @@
+{
+  "title": "RLHF",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter2_rl/04_rlhf/",
+      "words": 1374
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

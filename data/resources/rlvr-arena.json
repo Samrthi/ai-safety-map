@@ -1,0 +1,22 @@
+{
+  "title": "RLVR",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter2_rl/042_rlvr/",
+      "words": 1599
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "reinforcement-learning",
+    "capability-elicitation",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

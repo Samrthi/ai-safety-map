@@ -1,0 +1,21 @@
+{
+  "title": "Grokking and Modular Arithmetic",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/32_grokking/",
+      "words": 1215
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

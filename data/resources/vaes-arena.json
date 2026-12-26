@@ -1,0 +1,20 @@
+{
+  "title": "VAEs",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter0_fundamentals/51_vaes/",
+      "words": 913
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "neural-networks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

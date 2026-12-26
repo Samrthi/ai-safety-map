@@ -1,0 +1,20 @@
+{
+  "title": "Intro to RL",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter2_rl/01_intro_rl/",
+      "words": 641
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

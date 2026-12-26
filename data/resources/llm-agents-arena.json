@@ -1,0 +1,22 @@
+{
+  "title": "LLM Agents",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter3_llm_evals/04_llm_agents/",
+      "words": 1192
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "ai-agents",
+    "capability-elicitation",
+    "scaffolding"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

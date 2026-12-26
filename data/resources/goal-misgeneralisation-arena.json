@@ -1,0 +1,23 @@
+{
+  "title": "Goal Misgeneralisation",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter2_rl/032_goal_misgen/",
+      "words": 1580
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "goal-misgeneralization",
+    "specification-gaming",
+    "reward-hacking",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

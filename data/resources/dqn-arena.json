@@ -1,0 +1,20 @@
+{
+  "title": "DQN",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter2_rl/21_dqn/",
+      "words": 355
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

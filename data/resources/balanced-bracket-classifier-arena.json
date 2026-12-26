@@ -1,0 +1,21 @@
+{
+  "title": "Balanced Bracket Classifier",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://learn.arena.education/chapter1_transformer_interp/31_brackets/",
+      "words": 1501
+    }
+  ],
+  "by": [
+    "arena"
+  ],
+  "platform": "ARENA",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}
