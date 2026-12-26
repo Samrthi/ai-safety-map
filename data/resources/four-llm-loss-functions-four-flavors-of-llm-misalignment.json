@@ -18,6 +18,12 @@
   "platform": "LessWrong",
   "published": "2026-08-10",
   "explains": [
+    "misalignment-risk",
+    "sycophancy",
+    "reinforcement-learning-from-human-feedback",
+    "reward-hacking",
+    "post-training",
+    "deception",
     "alignment-difficulty"
   ],
   "comments_on": [],

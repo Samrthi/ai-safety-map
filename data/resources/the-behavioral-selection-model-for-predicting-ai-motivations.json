@@ -19,6 +19,10 @@
   "platform": "LessWrong",
   "published": "2025-12-04",
   "explains": [
+    "goals",
+    "scheming",
+    "misalignment-risk",
+    "reinforcement-learning",
     "goal-misgeneralization"
   ],
   "comments_on": [],

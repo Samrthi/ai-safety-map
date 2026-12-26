@@ -15,9 +15,15 @@
   ],
   "platform": "arXiv",
   "published": "2024-12-09",
-  "explains": [],
+  "explains": [
+    "loss-of-control",
+    "scaffolding",
+    "ai-agents"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "loss-of-control"
+    "capability-evaluations",
+    "situational-awareness",
+    "power-seeking"
   ]
 }

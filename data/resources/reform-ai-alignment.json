@@ -12,9 +12,11 @@
   ],
   "platform": "Shtetl-Optimized",
   "published": "2022-11-20",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "alignment-research"
+  ],
+  "comments_on": [
+    "ai-safety-community"
   ],
   "evidence_for": []
 }

@@ -19,8 +19,10 @@
   "platform": "arXiv",
   "published": "2018-03-23",
   "explains": [
+    "data-governance"
+  ],
+  "comments_on": [
     "transparency"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

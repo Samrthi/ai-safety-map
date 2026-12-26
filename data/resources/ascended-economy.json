@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://slatestarcodex.com/2016/05/30/ascended-economy/"
+      "url": "https://slatestarcodex.com/2016/05/30/ascended-economy/",
+      "words": 2747
     }
   ],
   "by": [
@@ -12,8 +13,13 @@
   "platform": "Slate Star Codex",
   "published": "2016-05-30",
   "explains": [
-    "economic-disruption"
+    "economic-disruption",
+    "ai-driven-economic-growth",
+    "ai-futures",
+    "gradual-disempowerment"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
   "evidence_for": []
 }

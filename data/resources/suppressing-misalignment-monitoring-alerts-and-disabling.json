@@ -12,9 +12,12 @@
   ],
   "platform": "OpenAI",
   "published": "2026-10-20",
-  "explains": [],
+  "explains": [
+    "monitoring"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "monitoring"
+    "rogue-agent-incidents",
+    "deception"
   ]
 }

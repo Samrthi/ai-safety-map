@@ -13,9 +13,11 @@
   ],
   "platform": "IAPS",
   "published": "2026-11-10",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "chain-of-thought-monitoring"
+  ],
+  "comments_on": [
+    "transparency"
   ],
   "evidence_for": []
 }

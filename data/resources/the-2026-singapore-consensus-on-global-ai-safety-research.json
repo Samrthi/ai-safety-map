@@ -132,8 +132,24 @@
   "platform": "arXiv",
   "published": "2026-07-09",
   "explains": [
-    "international-cooperation",
-    "agent-governance"
+    "ai-safety-field",
+    "ai-agents",
+    "risk-assessment",
+    "evaluations",
+    "open-weight-models",
+    "multi-agent-risks",
+    "misuse-risk",
+    "ai-control",
+    "agent-governance",
+    "agent-infrastructure",
+    "agent-containment",
+    "red-teaming",
+    "loss-of-control",
+    "capability-evaluations",
+    "scalable-oversight",
+    "monitoring",
+    "human-oversight",
+    "alignment-research"
   ],
   "comments_on": [],
   "evidence_for": []

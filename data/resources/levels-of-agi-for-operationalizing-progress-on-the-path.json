@@ -20,8 +20,13 @@
   "platform": "arXiv",
   "published": "2023-11-04",
   "explains": [
-    "agi"
+    "agi",
+    "benchmarks",
+    "ai-agents"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "large-language-models",
+    "capability-evaluations"
+  ],
   "evidence_for": []
 }

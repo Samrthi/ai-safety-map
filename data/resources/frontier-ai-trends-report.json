@@ -12,9 +12,24 @@
   ],
   "platform": "UK AISI",
   "published": "2025-12-18",
-  "explains": [],
+  "explains": [
+    "ai-progress",
+    "evaluations",
+    "open-weight-models",
+    "ai-agents",
+    "cyber-risk",
+    "loss-of-control",
+    "red-teaming",
+    "evaluation-gaming",
+    "scaffolding",
+    "misuse-prevention"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "evaluations"
+    "capabilities",
+    "jailbreaks",
+    "biological-risk",
+    "ai-persuasion",
+    "emotional-dependence-on-ai"
   ]
 }

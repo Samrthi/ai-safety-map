@@ -17,7 +17,14 @@
   ],
   "platform": "LessWrong",
   "published": "2021-08-06",
-  "explains": [],
+  "explains": [
+    "ai-futures",
+    "ai-consciousness",
+    "ai-persuasion",
+    "scaffolding",
+    "compute-hardware",
+    "disinformation"
+  ],
   "comments_on": [
     "ai-timelines"
   ],

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.rand.org/pubs/research_reports/RR2314.html"
+      "url": "https://www.rand.org/pubs/research_reports/RR2314.html",
+      "words": 1106
     }
   ],
   "by": [
@@ -13,7 +14,8 @@
   "platform": "RAND",
   "published": "2018-01-15",
   "explains": [
-    "info-defense"
+    "info-defense",
+    "epistemics"
   ],
   "comments_on": [],
   "evidence_for": []

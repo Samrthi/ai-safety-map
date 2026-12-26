@@ -12,9 +12,15 @@
   ],
   "platform": null,
   "published": "1964",
-  "explains": [],
+  "explains": [
+    "technological-unemployment",
+    "economic-disruption",
+    "policymaking"
+  ],
   "comments_on": [
     "history-of-ai-safety"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "economic-inequality"
+  ]
 }

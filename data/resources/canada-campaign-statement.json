@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://controlai.com/canada-statement/en"
+      "url": "https://controlai.com/canada-statement/en",
+      "words": 1139
     }
   ],
   "by": [
@@ -11,9 +12,12 @@
   ],
   "platform": "ControlAI",
   "published": "2026",
-  "explains": [],
+  "explains": [
+    "superintelligence"
+  ],
   "comments_on": [
-    "global-moratorium"
+    "global-moratorium",
+    "agenda-setting"
   ],
   "evidence_for": []
 }

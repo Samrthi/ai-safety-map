@@ -19,8 +19,13 @@
   "platform": "Forethought",
   "published": "2025-08-04",
   "explains": [
-    "intelligence-explosion"
+    "intelligence-explosion",
+    "ai-r-d-automation",
+    "recursive-self-improvement",
+    "ai-takeoff"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "algorithmic-progress"
+  ]
 }

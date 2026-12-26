@@ -12,7 +12,9 @@
   ],
   "platform": "Future of Life Institute",
   "published": "2017-08-11",
-  "explains": [],
+  "explains": [
+    "ethics"
+  ],
   "comments_on": [
     "history-of-ai-safety"
   ],

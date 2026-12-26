@@ -33,10 +33,15 @@
   ],
   "platform": "arXiv",
   "published": "2025-11-23",
-  "explains": [],
+  "explains": [
+    "emergent-misalignment",
+    "reward-hacking",
+    "propensity-evaluations"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "emergent-misalignment",
-    "reward-hacking"
+    "reinforcement-learning-from-human-feedback",
+    "goals",
+    "deception"
   ]
 }

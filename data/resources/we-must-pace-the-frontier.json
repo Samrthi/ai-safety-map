@@ -17,9 +17,18 @@
   ],
   "platform": "Dario Amodei",
   "published": "2026-09-12",
-  "explains": [],
-  "comments_on": [
-    "pacing"
+  "explains": [
+    "pacing",
+    "recursive-self-improvement",
+    "us-china-relations",
+    "global-moratorium",
+    "geopolitics-of-ai"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "ai-auditing",
+    "international-cooperation"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
 }

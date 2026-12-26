@@ -12,9 +12,15 @@
   ],
   "platform": "LessWrong",
   "published": "2023-03-15",
-  "explains": [],
+  "explains": [
+    "evaluations",
+    "scheming"
+  ],
   "comments_on": [
-    "evaluations"
+    "interpretability",
+    "deception",
+    "mechanistic-interpretability",
+    "propensity-evaluations"
   ],
   "evidence_for": []
 }

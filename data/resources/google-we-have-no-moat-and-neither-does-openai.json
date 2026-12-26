@@ -13,9 +13,15 @@
   ],
   "platform": "SemiAnalysis",
   "published": "2023-05-04",
-  "explains": [],
-  "comments_on": [
-    "open-weight-models"
+  "explains": [
+    "open-weight-models",
+    "post-training"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "release-strategy",
+    "ai-race-dynamics"
+  ],
+  "evidence_for": [
+    "algorithmic-progress"
+  ]
 }

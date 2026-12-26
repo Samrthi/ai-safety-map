@@ -13,9 +13,14 @@
   ],
   "platform": "ControlAI",
   "published": "2026-11-06",
-  "explains": [],
+  "explains": [
+    "ai-regulation",
+    "loss-of-control",
+    "recursive-self-improvement"
+  ],
   "comments_on": [
-    "loss-of-control"
+    "existential-risk",
+    "verification"
   ],
   "evidence_for": []
 }

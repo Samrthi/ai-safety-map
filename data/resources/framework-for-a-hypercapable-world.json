@@ -12,8 +12,17 @@
   ],
   "platform": "AI Prospects",
   "published": "2026-01-14",
-  "explains": [],
+  "explains": [
+    "ai-futures",
+    "intelligence",
+    "superintelligence",
+    "transparency"
+  ],
   "comments_on": [
+    "ai-agents",
+    "ai-race-dynamics",
+    "verification",
+    "ai-control",
     "endgame-strategies"
   ],
   "evidence_for": []

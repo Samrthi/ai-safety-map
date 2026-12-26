@@ -20,8 +20,13 @@
   "explains": [
     "existential-risk",
     "risk-analysis",
+    "human-extinction",
+    "moral-theories",
+    "uncertainty",
+    "moral-uncertainty"
+  ],
+  "comments_on": [
     "prioritization"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

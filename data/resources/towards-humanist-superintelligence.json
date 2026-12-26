@@ -12,9 +12,11 @@
   ],
   "platform": "Microsoft AI",
   "published": "2025-11-06",
-  "explains": [],
-  "comments_on": [
-    "superintelligence"
+  "explains": [
+    "superintelligence",
+    "ai-applications",
+    "positive-futures"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://web.archive.org/web/20261204024659/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+      "url": "https://web.archive.org/web/20261204024659/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+      "words": 5381
     }
   ],
   "by": [
@@ -12,8 +13,16 @@
   "platform": "DeepSeek",
   "published": "2026-12",
   "explains": [
-    "frontier-safety-frameworks"
+    "frontier-safety-frameworks",
+    "systemic-risk",
+    "ai-security",
+    "release-strategy",
+    "corporate-governance",
+    "risk-analysis",
+    "risk-assessment"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "open-weight-models"
+  ],
   "evidence_for": []
 }

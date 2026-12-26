@@ -11,10 +11,15 @@
   ],
   "platform": null,
   "published": "2025-03-06",
-  "explains": [],
-  "comments_on": [
+  "explains": [
+    "global-moratorium",
     "agi",
-    "global-moratorium"
+    "compute-governance",
+    "ai-regulation"
+  ],
+  "comments_on": [
+    "superintelligence",
+    "existential-risk"
   ],
   "evidence_for": []
 }

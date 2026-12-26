@@ -15,8 +15,11 @@
   "platform": "arXiv",
   "published": "2023-04-28",
   "explains": [],
-  "comments_on": [],
+  "comments_on": [
+    "unexpected-capabilities",
+    "evaluation-validity"
+  ],
   "evidence_for": [
-    "unexpected-capabilities"
+    "benchmarks"
   ]
 }

@@ -17,10 +17,17 @@
   ],
   "platform": "Redwood Research",
   "published": "2026-12-02",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "ai-control",
-    "automated-alignment-research"
+    "automated-alignment-research",
+    "scheming",
+    "reward-hacking",
+    "scalable-oversight"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "monitoring"
+  ],
+  "evidence_for": [
+    "chain-of-thought-monitoring"
+  ]
 }

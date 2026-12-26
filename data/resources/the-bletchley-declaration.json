@@ -18,8 +18,11 @@
   "platform": "GOV.UK",
   "published": "2023-11-01",
   "explains": [
-    "international-cooperation"
+    "international-cooperation",
+    "ai-risk"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "international-community"
+  ],
   "evidence_for": []
 }

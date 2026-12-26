@@ -17,9 +17,18 @@
   ],
   "platform": "arXiv",
   "published": "2026-09-03",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "multi-agent-risks",
+    "specification-gaming",
+    "ai-agents",
+    "collective-action-problems",
+    "ai-for-science"
+  ],
+  "comments_on": [
+    "agent-governance"
+  ],
   "evidence_for": [
-    "multi-agent-risks"
+    "reward-hacking",
+    "whistleblowing"
   ]
 }

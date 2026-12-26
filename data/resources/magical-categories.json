@@ -18,6 +18,9 @@
   "platform": "LessWrong",
   "published": "2008-08-24",
   "explains": [
+    "alignment-difficulty",
+    "generalization",
+    "goal-misgeneralization",
     "specification-gaming"
   ],
   "comments_on": [],

@@ -14,7 +14,16 @@
   "published": "2026-01",
   "explains": [
     "model-specifications",
-    "corrigibility"
+    "honesty",
+    "ethics",
+    "corrigibility",
+    "ai-welfare",
+    "concentration-of-power",
+    "misuse-prevention",
+    "ai-moral-status",
+    "human-oversight",
+    "constitutional-ai",
+    "alignment-targets"
   ],
   "comments_on": [],
   "evidence_for": []

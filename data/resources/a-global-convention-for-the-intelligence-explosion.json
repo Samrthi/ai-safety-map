@@ -12,11 +12,15 @@
   ],
   "platform": "Forethought",
   "published": "2026-01-26",
-  "explains": [],
-  "comments_on": [
-    "endgame-strategies",
+  "explains": [
     "international-cooperation",
-    "intelligence-explosion"
+    "global-moratorium",
+    "intelligence-explosion",
+    "ai-treaties"
+  ],
+  "comments_on": [
+    "ai-takeoff",
+    "endgame-strategies"
   ],
   "evidence_for": []
 }

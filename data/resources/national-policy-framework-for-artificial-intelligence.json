@@ -12,9 +12,13 @@
   ],
   "platform": "The White House",
   "published": "2026-03-20",
-  "explains": [],
+  "explains": [
+    "us-federal-ai-policy",
+    "ai-governance-in-the-united-states"
+  ],
   "comments_on": [
-    "us-federal-ai-policy"
+    "copyright",
+    "us-state-ai-laws"
   ],
   "evidence_for": []
 }

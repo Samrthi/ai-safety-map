@@ -20,6 +20,8 @@
   "explains": [
     "corrigibility"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-targets"
+  ],
   "evidence_for": []
 }

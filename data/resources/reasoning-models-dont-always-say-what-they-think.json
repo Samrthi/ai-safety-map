@@ -26,9 +26,13 @@
   ],
   "platform": "arXiv",
   "published": "2025-05-08",
-  "explains": [],
+  "explains": [
+    "chain-of-thought-monitoring",
+    "reasoning"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "chain-of-thought-monitoring"
+    "reward-hacking",
+    "reinforcement-learning"
   ]
 }

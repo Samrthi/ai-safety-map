@@ -12,9 +12,11 @@
   ],
   "platform": "Anthropic",
   "published": "2023-10-17",
-  "explains": [],
+  "explains": [
+    "constitutional-ai",
+    "model-specifications",
+    "alignment-targets"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "constitutional-ai"
-  ]
+  "evidence_for": []
 }

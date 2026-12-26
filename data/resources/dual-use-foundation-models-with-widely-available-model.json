@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report"
+      "url": "https://www.ntia.gov/programs-and-initiatives/artificial-intelligence/open-model-weights-report",
+      "words": 1183
     }
   ],
   "by": [
@@ -13,9 +14,10 @@
   "published": "2024-07-30",
   "explains": [
     "open-weight-models",
-    "model-release",
     "us-federal-ai-policy"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "model-release"
+  ],
   "evidence_for": []
 }

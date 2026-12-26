@@ -20,7 +20,8 @@
   "platform": "arXiv",
   "published": "2017-06-12",
   "explains": [
-    "transformers"
+    "transformers",
+    "neural-networks"
   ],
   "comments_on": [],
   "evidence_for": []

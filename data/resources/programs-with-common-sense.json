@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "http://jmc.stanford.edu/articles/mcc59.html"
+      "url": "http://jmc.stanford.edu/articles/mcc59.html",
+      "words": 5441
     }
   ],
   "by": [
@@ -12,7 +13,8 @@
   "platform": null,
   "published": "1959",
   "explains": [
-    "history-of-ai"
+    "history-of-ai",
+    "reasoning"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -13,10 +13,14 @@
   ],
   "platform": "MIT Technology Review",
   "published": "2011-10-12",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "intelligence-explosion",
-    "recursive-self-improvement"
+    "narrow-ai"
+  ],
+  "comments_on": [
+    "ai-timelines",
+    "agi",
+    "forecasting"
   ],
   "evidence_for": []
 }

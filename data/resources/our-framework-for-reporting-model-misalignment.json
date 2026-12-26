@@ -13,8 +13,13 @@
   "platform": "OpenAI",
   "published": "2026-12-23",
   "explains": [
+    "incident-reporting",
     "industry-self-regulation"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "transparency"
+  ],
+  "evidence_for": [
+    "misalignment-risk"
+  ]
 }

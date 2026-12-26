@@ -12,7 +12,11 @@
   ],
   "platform": "UK AISI",
   "published": "2026-05-21",
-  "explains": [],
+  "explains": [
+    "human-oversight",
+    "chain-of-thought-monitoring",
+    "monitoring"
+  ],
   "comments_on": [
     "scalable-oversight"
   ],

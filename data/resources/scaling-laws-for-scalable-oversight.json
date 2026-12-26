@@ -15,10 +15,14 @@
   ],
   "platform": "arXiv",
   "published": "2025-04-25",
-  "explains": [],
+  "explains": [
+    "scalable-oversight"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "scalable-oversight",
+    "scaling-laws",
+    "ai-safety-via-debate",
+    "monitoring",
     "risk-analysis"
   ]
 }

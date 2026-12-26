@@ -14,9 +14,10 @@
   "published": "2026-06-11",
   "about": "A career guide to working on AI policy inside the US government, and which institutions to target",
   "explains": [
-    "field-building",
+    "us-federal-ai-policy",
     "ai-governance-in-the-united-states",
-    "us-federal-ai-policy"
+    "policymaking",
+    "field-building"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -12,9 +12,10 @@
   ],
   "platform": "Communications of the ACM",
   "published": "1984",
-  "explains": [],
-  "comments_on": [
-    "supply-chain-security"
+  "explains": [
+    "supply-chain-security",
+    "insider-threat"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

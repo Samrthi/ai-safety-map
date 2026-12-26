@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.17351/ests2019.260"
+      "url": "https://doi.org/10.17351/ests2019.260",
+      "words": 1559
     }
   ],
   "by": [
@@ -12,8 +13,13 @@
   "platform": "Engaging Science, Technology, and Society",
   "published": "2019-03-23",
   "explains": [
+    "accountability",
     "agent-governance"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "liability"
+  ],
+  "evidence_for": [
+    "organizational-risk"
+  ]
 }

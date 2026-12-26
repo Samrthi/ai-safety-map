@@ -14,8 +14,13 @@
   "platform": "arXiv",
   "published": "2023-09-20",
   "explains": [
-    "explosive-growth"
+    "explosive-growth",
+    "ai-driven-economic-growth"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-regulation",
+    "alignment-difficulty",
+    "ai-diffusion"
+  ],
   "evidence_for": []
 }

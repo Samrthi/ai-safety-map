@@ -12,9 +12,11 @@
   ],
   "platform": "OpenAI",
   "published": "2025-10-27",
-  "explains": [],
+  "explains": [
+    "emotional-dependence-on-ai",
+    "evaluations",
+    "safety-engineering"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "emotional-dependence-on-ai"
-  ]
+  "evidence_for": []
 }

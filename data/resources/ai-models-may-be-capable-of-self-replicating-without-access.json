@@ -12,9 +12,13 @@
   ],
   "platform": "Anthropic",
   "published": "2026-10-12",
-  "explains": [],
+  "explains": [
+    "cyber-risk",
+    "loss-of-control",
+    "cyber-defense"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "loss-of-control"
+    "capability-evaluations"
   ]
 }

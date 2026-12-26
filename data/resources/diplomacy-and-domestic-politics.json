@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1017/S0020818300027697"
+      "url": "https://doi.org/10.1017/S0020818300027697",
+      "words": 4335
     }
   ],
   "by": [
@@ -12,6 +13,7 @@
   "platform": "International Organization",
   "published": "1988",
   "explains": [
+    "international-cooperation",
     "geopolitics-of-ai"
   ],
   "comments_on": [],

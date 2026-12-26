@@ -13,8 +13,14 @@
   "platform": "LessWrong",
   "published": "2023-07-03",
   "explains": [
-    "alignment-difficulty"
+    "alignment-difficulty",
+    "scalable-oversight",
+    "reinforcement-learning-from-human-feedback",
+    "deception",
+    "interpretability"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-research"
+  ],
   "evidence_for": []
 }

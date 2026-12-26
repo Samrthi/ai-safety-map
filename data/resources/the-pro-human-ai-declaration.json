@@ -12,8 +12,14 @@
   ],
   "platform": "Future of Life Institute",
   "published": "2026",
-  "explains": [],
+  "explains": [
+    "concentration-of-power",
+    "human-oversight"
+  ],
   "comments_on": [
+    "accountability",
+    "ai-regulation",
+    "liability",
     "ai-moral-status"
   ],
   "evidence_for": []

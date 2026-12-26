@@ -13,8 +13,16 @@
   "platform": null,
   "published": "2020-09",
   "explains": [
+    "governments",
+    "theory-of-change",
+    "existential-risk",
+    "field-building",
+    "systemic-risk",
+    "superintelligence",
     "ai-race-dynamics"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "prioritization"
+  ],
   "evidence_for": []
 }

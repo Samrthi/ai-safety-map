@@ -17,9 +17,11 @@
   ],
   "platform": "LessWrong",
   "published": "2025-10-08",
-  "explains": [],
-  "comments_on": [
-    "endgame-strategies"
+  "explains": [
+    "endgame-strategies",
+    "misalignment-risk",
+    "ai-control"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

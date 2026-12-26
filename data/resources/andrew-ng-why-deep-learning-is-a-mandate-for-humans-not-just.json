@@ -13,7 +13,9 @@
   ],
   "platform": "WIRED",
   "published": "2015-05-05",
-  "explains": [],
+  "explains": [
+    "ai-applications"
+  ],
   "comments_on": [
     "ai-risk-skepticism"
   ],

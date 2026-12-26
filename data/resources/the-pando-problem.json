@@ -18,6 +18,9 @@
   "platform": "LessWrong",
   "published": "2025-03-28",
   "explains": [
+    "personas",
+    "multi-agent-risks",
+    "multi-agent-alignment",
     "ai-moral-status"
   ],
   "comments_on": [],

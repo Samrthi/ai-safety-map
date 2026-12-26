@@ -16,9 +16,20 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2026-07-13",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "propensity-evaluations",
+    "misalignment-risk",
+    "ai-agents",
+    "evaluation-validity",
+    "evaluation-gaming"
+  ],
+  "comments_on": [
+    "scalable-oversight",
+    "monitoring"
+  ],
   "evidence_for": [
-    "propensity-evaluations"
+    "deception",
+    "misuse-risk",
+    "ai-persuasion"
   ]
 }

@@ -19,6 +19,9 @@
   "platform": "LessWrong",
   "published": "2023-02-05",
   "explains": [
+    "interpretability",
+    "model-internals",
+    "adversarial-attacks",
     "large-language-models"
   ],
   "comments_on": [],

@@ -14,8 +14,12 @@
   "platform": "LessWrong",
   "published": "2024-11-19",
   "explains": [
-    "chain-of-thought-monitoring"
+    "chain-of-thought-monitoring",
+    "scheming"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "deception",
+    "honesty"
+  ],
   "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://docs.un.org/en/A/RES/79/239"
+      "url": "https://docs.un.org/en/A/RES/79/239",
+      "words": 1483
     }
   ],
   "by": [
@@ -14,6 +15,9 @@
   "explains": [
     "military-ai"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "autonomous-weapons",
+    "international-cooperation"
+  ],
   "evidence_for": []
 }

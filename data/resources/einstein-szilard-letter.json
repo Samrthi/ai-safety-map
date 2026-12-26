@@ -13,7 +13,9 @@
   ],
   "platform": "Atomic Archive",
   "published": "1939",
-  "explains": [],
+  "explains": [
+    "nuclear-risk"
+  ],
   "comments_on": [
     "ai-race-dynamics"
   ],

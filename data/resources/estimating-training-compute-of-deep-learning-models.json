@@ -18,6 +18,7 @@
   "platform": "Epoch AI",
   "published": "2022-01-20",
   "explains": [
+    "compute-hardware",
     "scaling-laws"
   ],
   "comments_on": [],

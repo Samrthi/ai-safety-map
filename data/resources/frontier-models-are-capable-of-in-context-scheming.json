@@ -17,9 +17,17 @@
   ],
   "platform": "arXiv",
   "published": "2024-12-06",
-  "explains": [],
+  "explains": [
+    "scheming",
+    "capability-evaluations",
+    "evaluation-gaming",
+    "goals",
+    "situational-awareness",
+    "power-seeking"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "scheming"
+    "deception",
+    "loss-of-control"
   ]
 }

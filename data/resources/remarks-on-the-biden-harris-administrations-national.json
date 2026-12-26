@@ -12,7 +12,9 @@
   ],
   "platform": "The White House",
   "published": "2022-10-13",
-  "explains": [],
+  "explains": [
+    "us-china-relations"
+  ],
   "comments_on": [
     "export-controls"
   ],

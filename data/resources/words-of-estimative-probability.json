@@ -13,8 +13,11 @@
   "platform": "Studies in Intelligence",
   "published": "1964",
   "explains": [
+    "uncertainty",
     "forecasting"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "risk-communication"
+  ],
   "evidence_for": []
 }

@@ -12,9 +12,10 @@
   ],
   "platform": "Forethought",
   "published": "2026-01-07",
-  "explains": [],
-  "comments_on": [
-    "positive-futures"
+  "explains": [
+    "positive-futures",
+    "ai-futures"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

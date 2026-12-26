@@ -12,7 +12,19 @@
   ],
   "platform": "Anthropic",
   "published": "2023-03-08",
-  "explains": [],
+  "explains": [
+    "alignment-research",
+    "alignment-difficulty",
+    "ai-progress",
+    "ai-timelines",
+    "scalable-oversight",
+    "misalignment-risk",
+    "ai-risk",
+    "generalization",
+    "frontier-labs",
+    "evaluations",
+    "mechanistic-interpretability"
+  ],
   "comments_on": [
     "corporate-governance"
   ],

@@ -14,9 +14,13 @@
   ],
   "platform": "arXiv",
   "published": "2017-04-05",
-  "explains": [],
+  "explains": [
+    "interpretability",
+    "learning-paradigms"
+  ],
   "comments_on": [],
   "evidence_for": [
+    "representation-engineering",
     "mechanistic-interpretability"
   ]
 }

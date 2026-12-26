@@ -18,8 +18,12 @@
   "platform": "LessWrong",
   "published": "2007-10-16",
   "explains": [
-    "cognitive-biases"
+    "epistemics",
+    "cognitive-biases",
+    "risk-communication"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "misconceptions"
+  ],
   "evidence_for": []
 }

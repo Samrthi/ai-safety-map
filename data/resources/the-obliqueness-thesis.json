@@ -13,8 +13,13 @@
   "platform": "LessWrong",
   "published": "2024-09-19",
   "explains": [
-    "goals"
+    "goals",
+    "agent-foundations"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "intelligence",
+    "alignment-difficulty",
+    "human-values"
+  ],
   "evidence_for": []
 }

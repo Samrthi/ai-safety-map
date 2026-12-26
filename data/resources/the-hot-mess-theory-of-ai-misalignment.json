@@ -13,8 +13,14 @@
   "platform": "Jascha Sohl-Dickstein",
   "published": "2023-03-09",
   "explains": [
+    "intelligence",
+    "goals",
     "alignment-difficulty"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "misalignment-risk",
+    "superintelligence",
+    "existential-risk"
+  ],
   "evidence_for": []
 }

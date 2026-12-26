@@ -12,7 +12,10 @@
   ],
   "platform": "Asterisk",
   "published": "2025-08-06",
-  "explains": [],
+  "explains": [
+    "ai-safety-community",
+    "epistemics"
+  ],
   "comments_on": [
     "ai-risk-skepticism"
   ],

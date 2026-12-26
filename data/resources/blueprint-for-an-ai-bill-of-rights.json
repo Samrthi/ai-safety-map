@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/"
+      "url": "https://bidenwhitehouse.archives.gov/ostp/ai-bill-of-rights/",
+      "words": 2058
     }
   ],
   "by": [
@@ -12,7 +13,10 @@
   "platform": "The White House",
   "published": "2022-10-04",
   "explains": [
-    "us-federal-ai-policy"
+    "us-federal-ai-policy",
+    "ai-regulation",
+    "transparency",
+    "algorithmic-bias"
   ],
   "comments_on": [],
   "evidence_for": []

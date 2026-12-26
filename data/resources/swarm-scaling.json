@@ -17,7 +17,12 @@
   ],
   "platform": "LessWrong",
   "published": "2026-09-21",
-  "explains": [],
+  "explains": [
+    "ai-agents",
+    "scaling-laws",
+    "recursive-self-improvement",
+    "reasoning"
+  ],
   "comments_on": [
     "intelligence-explosion"
   ],

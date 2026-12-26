@@ -14,7 +14,9 @@
   "platform": "arXiv",
   "published": "2007-12-20",
   "explains": [
-    "intelligence"
+    "intelligence",
+    "capability-evaluations",
+    "reinforcement-learning"
   ],
   "comments_on": [],
   "evidence_for": []

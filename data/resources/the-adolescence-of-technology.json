@@ -17,8 +17,29 @@
   ],
   "platform": "Dario Amodei",
   "published": "2026-01-26",
-  "explains": [],
+  "explains": [
+    "ai-risk",
+    "misuse-risk",
+    "misalignment-risk",
+    "technological-unemployment",
+    "transparency",
+    "biological-risk",
+    "military-ai",
+    "economic-disruption",
+    "alignment-research",
+    "ai-risk-mitigation",
+    "constitutional-ai",
+    "model-specifications",
+    "mechanistic-interpretability",
+    "personas",
+    "alignment-difficulty",
+    "concentration-of-power"
+  ],
   "comments_on": [
+    "ai-regulation",
+    "export-controls",
+    "international-cooperation",
+    "geopolitics-of-ai",
     "endgame-strategies"
   ],
   "evidence_for": []

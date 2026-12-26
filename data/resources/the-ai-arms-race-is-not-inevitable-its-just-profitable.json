@@ -12,9 +12,19 @@
   ],
   "platform": "AI Frontiers",
   "published": "2026-10-01",
-  "explains": [],
+  "explains": [
+    "ai-race-dynamics",
+    "export-controls",
+    "compute-governance",
+    "verification",
+    "ai-governance-in-china",
+    "us-china-relations",
+    "semiconductor-supply-chain"
+  ],
   "comments_on": [
-    "global-moratorium"
+    "ai-treaties",
+    "global-moratorium",
+    "ai-politics"
   ],
   "evidence_for": []
 }

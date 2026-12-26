@@ -13,8 +13,9 @@
   "published": "2016",
   "explains": [],
   "comments_on": [
-    "ethics",
-    "algorithmic-bias"
+    "algorithmic-bias",
+    "fairness",
+    "ethics"
   ],
   "evidence_for": []
 }

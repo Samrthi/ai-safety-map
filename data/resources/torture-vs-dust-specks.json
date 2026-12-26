@@ -12,7 +12,9 @@
   ],
   "platform": "LessWrong",
   "published": "2007-10-30",
-  "explains": [],
+  "explains": [
+    "population-ethics"
+  ],
   "comments_on": [
     "moral-theories"
   ],

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice"
+      "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice",
+      "words": 4644
     }
   ],
   "by": [
@@ -12,7 +13,9 @@
   "platform": "GOV.UK",
   "published": "2025-01-31",
   "explains": [
-    "ai-security"
+    "ai-security",
+    "adversarial-attacks",
+    "regulatory-instruments"
   ],
   "comments_on": [],
   "evidence_for": []

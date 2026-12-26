@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://slatestarcodex.com/2014/08/14/beware-isolated-demands-for-rigor/"
+      "url": "https://slatestarcodex.com/2014/08/14/beware-isolated-demands-for-rigor/",
+      "words": 2600
     }
   ],
   "by": [
@@ -12,6 +13,7 @@
   "platform": "Slate Star Codex",
   "published": "2014-08-14",
   "explains": [
+    "epistemics",
     "cognitive-biases"
   ],
   "comments_on": [],

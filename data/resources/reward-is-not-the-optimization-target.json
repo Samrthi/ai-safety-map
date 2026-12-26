@@ -12,8 +12,11 @@
   ],
   "platform": "LessWrong",
   "published": "2022-07-25",
-  "explains": [],
+  "explains": [
+    "reinforcement-learning"
+  ],
   "comments_on": [
+    "goals",
     "reward-hacking"
   ],
   "evidence_for": []

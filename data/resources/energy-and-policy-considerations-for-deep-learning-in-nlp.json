@@ -14,9 +14,10 @@
   ],
   "platform": "arXiv",
   "published": "2019-06-05",
-  "explains": [],
+  "explains": [
+    "environmental-impact",
+    "compute-hardware"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "environmental-impact"
-  ]
+  "evidence_for": []
 }

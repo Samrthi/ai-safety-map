@@ -13,8 +13,13 @@
   "platform": "Élysée",
   "published": "2026-11-09",
   "explains": [
-    "international-cooperation"
+    "international-cooperation",
+    "frontier-safety-frameworks",
+    "evaluations",
+    "evaluation-methods"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "accountability"
+  ],
   "evidence_for": []
 }

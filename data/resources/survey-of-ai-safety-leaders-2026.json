@@ -12,9 +12,13 @@
   ],
   "platform": "Quorum AI",
   "published": "2026-02",
-  "explains": [],
+  "explains": [
+    "ai-timelines",
+    "existential-risk",
+    "agi"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "ai-timelines"
+    "prioritization"
   ]
 }

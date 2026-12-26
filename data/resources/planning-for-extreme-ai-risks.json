@@ -17,8 +17,15 @@
   ],
   "platform": "Redwood Research",
   "published": "2025-01-29",
-  "explains": [],
+  "explains": [
+    "frontier-labs",
+    "model-weight-security",
+    "ai-r-d-automation",
+    "ai-security",
+    "existential-risk"
+  ],
   "comments_on": [
+    "pacing",
     "endgame-strategies"
   ],
   "evidence_for": []

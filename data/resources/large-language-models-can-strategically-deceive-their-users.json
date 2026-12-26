@@ -14,9 +14,10 @@
   ],
   "platform": "arXiv",
   "published": "2023-11-09",
-  "explains": [],
+  "explains": [
+    "deception",
+    "misalignment-risk"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "deception"
-  ]
+  "evidence_for": []
 }

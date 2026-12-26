@@ -16,8 +16,15 @@
   "published": "2023-10-13",
   "explains": [
     "international-institutions-for-ai",
-    "global-moratorium"
+    "global-moratorium",
+    "ai-security",
+    "benefit-sharing",
+    "safe-by-design-ai",
+    "export-controls"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "compute-governance",
+    "international-cooperation"
+  ],
   "evidence_for": []
 }

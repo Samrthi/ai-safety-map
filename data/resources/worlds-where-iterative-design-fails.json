@@ -18,8 +18,11 @@
   "platform": "Alignment Forum",
   "published": "2022-08-30",
   "explains": [
-    "alignment-difficulty"
+    "alignment-difficulty",
+    "specification-gaming"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "reinforcement-learning-from-human-feedback"
+  ],
   "evidence_for": []
 }

@@ -15,8 +15,12 @@
   "platform": "arXiv",
   "published": "2019-02-26",
   "explains": [
-    "safe-by-design-ai"
+    "safe-by-design-ai",
+    "reinforcement-learning",
+    "specification-gaming"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "corrigibility"
+  ],
   "evidence_for": []
 }

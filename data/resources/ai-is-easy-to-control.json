@@ -13,9 +13,12 @@
   ],
   "platform": "AI Optimism",
   "published": "2023-11-29",
-  "explains": [],
+  "explains": [
+    "alignment-difficulty",
+    "human-values"
+  ],
   "comments_on": [
-    "alignment-difficulty"
+    "ai-control"
   ],
   "evidence_for": []
 }

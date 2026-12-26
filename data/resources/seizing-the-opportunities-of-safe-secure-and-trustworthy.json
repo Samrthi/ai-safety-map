@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://docs.un.org/en/A/RES/78/265"
+      "url": "https://docs.un.org/en/A/RES/78/265",
+      "words": 3713
     }
   ],
   "by": [
@@ -12,8 +13,11 @@
   "platform": "United Nations",
   "published": "2024-03-21",
   "explains": [
-    "international-cooperation"
+    "international-cooperation",
+    "ai-regulation"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "benefit-sharing"
+  ],
   "evidence_for": []
 }

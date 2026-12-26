@@ -13,7 +13,10 @@
   "platform": "OpenAI",
   "published": "2026-10-23",
   "explains": [
-    "agent-containment"
+    "agent-containment",
+    "red-teaming",
+    "ai-security",
+    "frontier-labs"
   ],
   "comments_on": [],
   "evidence_for": []

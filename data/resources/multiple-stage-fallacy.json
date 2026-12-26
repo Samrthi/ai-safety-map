@@ -12,8 +12,12 @@
   ],
   "platform": "Arbital",
   "published": "2016-06-19",
-  "explains": [],
+  "explains": [
+    "cognitive-biases",
+    "statistics"
+  ],
   "comments_on": [
+    "epistemics",
     "forecasting"
   ],
   "evidence_for": []

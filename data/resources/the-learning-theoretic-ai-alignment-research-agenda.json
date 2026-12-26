@@ -13,8 +13,16 @@
   "platform": "AI Alignment Forum",
   "published": "2018-07-04",
   "explains": [
-    "agent-foundations"
+    "alignment-research",
+    "agent-foundations",
+    "reinforcement-learning",
+    "intelligence",
+    "mesa-optimization",
+    "human-values"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "recursive-self-improvement",
+    "safe-by-design-ai"
+  ],
   "evidence_for": []
 }

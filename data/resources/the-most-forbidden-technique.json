@@ -19,6 +19,8 @@
   "published": "2025-03-12",
   "explains": [],
   "comments_on": [
+    "chain-of-thought-monitoring",
+    "reward-hacking",
     "interpretability"
   ],
   "evidence_for": []

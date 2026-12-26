@@ -13,8 +13,15 @@
   "platform": "Alignment Forum",
   "published": "2021-03-22",
   "explains": [
+    "alignment-research",
+    "scalable-oversight",
+    "misalignment-risk",
+    "reinforcement-learning-from-human-feedback",
+    "reward-hacking",
     "eliciting-latent-knowledge"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
   "evidence_for": []
 }

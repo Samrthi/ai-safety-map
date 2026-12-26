@@ -14,7 +14,9 @@
   "published": "2016-09-07",
   "explains": [],
   "comments_on": [
-    "ai-agents"
+    "ai-agents",
+    "reinforcement-learning",
+    "human-oversight"
   ],
   "evidence_for": []
 }

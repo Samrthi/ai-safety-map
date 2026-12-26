@@ -17,9 +17,12 @@
   ],
   "platform": "Dario Amodei",
   "published": "2025-04-24",
-  "explains": [],
-  "comments_on": [
-    "interpretability"
+  "explains": [
+    "interpretability",
+    "mechanistic-interpretability",
+    "model-internals",
+    "sparse-autoencoders"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

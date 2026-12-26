@@ -12,8 +12,12 @@
   ],
   "platform": "LessWrong",
   "published": "2022-04-02",
-  "explains": [],
+  "explains": [
+    "alignment-difficulty"
+  ],
   "comments_on": [
+    "existential-risk",
+    "epistemics",
     "ai-safety-community"
   ],
   "evidence_for": []

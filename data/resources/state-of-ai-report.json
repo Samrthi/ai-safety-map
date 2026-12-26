@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.stateof.ai/"
+      "url": "https://www.stateof.ai/",
+      "words": 2744
     }
   ],
   "by": [
@@ -12,8 +13,16 @@
   "platform": null,
   "published": null,
   "explains": [
-    "ai-progress"
+    "ai-progress",
+    "us-federal-ai-policy",
+    "pacing",
+    "geopolitics-of-ai",
+    "forecasting"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "ai-for-science",
+    "rogue-agent-incidents",
+    "ai-investment"
+  ]
 }

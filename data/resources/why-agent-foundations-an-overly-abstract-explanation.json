@@ -13,7 +13,9 @@
   "platform": "LessWrong",
   "published": "2022-03-25",
   "explains": [
-    "agent-foundations"
+    "agent-foundations",
+    "specification-gaming",
+    "goal-misgeneralization"
   ],
   "comments_on": [],
   "evidence_for": []

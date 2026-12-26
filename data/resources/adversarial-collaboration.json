@@ -12,8 +12,11 @@
   "platform": "Edge",
   "published": "2022-02",
   "explains": [
-    "epistemics"
+    "epistemics",
+    "cognitive-biases"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "research-culture"
+  ],
   "evidence_for": []
 }

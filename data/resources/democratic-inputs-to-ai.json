@@ -13,7 +13,8 @@
   "platform": "OpenAI",
   "published": "2023-05-25",
   "explains": [
-    "alignment-targets"
+    "alignment-targets",
+    "model-specifications"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -23,11 +23,17 @@
   ],
   "platform": "arXiv",
   "published": "2025-07-04",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "scheming",
-    "propensity-evaluations",
-    "evaluation-validity"
+    "deception",
+    "evaluation-gaming",
+    "situational-awareness",
+    "power-seeking"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "research-culture",
+    "propensity-evaluations"
   ],
   "evidence_for": []
 }

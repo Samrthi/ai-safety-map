@@ -13,8 +13,13 @@
   "platform": "LessWrong",
   "published": "2021-03-31",
   "explains": [
+    "multi-agent-risks",
+    "existential-risk",
     "systemic-risk",
-    "gradual-disempowerment"
+    "gradual-disempowerment",
+    "ai-takeoff",
+    "takeoff-polarity",
+    "military-ai"
   ],
   "comments_on": [],
   "evidence_for": []

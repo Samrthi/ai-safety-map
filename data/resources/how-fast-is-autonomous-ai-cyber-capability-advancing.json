@@ -12,9 +12,12 @@
   ],
   "platform": "UK AI Security Institute",
   "published": "2026-05-13",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
+    "task-time-horizons",
+    "capability-evaluations"
+  ],
+  "comments_on": [
     "cyber-risk"
-  ]
+  ],
+  "evidence_for": []
 }

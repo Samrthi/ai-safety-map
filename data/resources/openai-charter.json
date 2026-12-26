@@ -13,7 +13,10 @@
   "platform": "OpenAI",
   "published": "2018",
   "explains": [
-    "corporate-governance"
+    "agi",
+    "corporate-governance",
+    "industry-self-regulation",
+    "frontier-labs"
   ],
   "comments_on": [],
   "evidence_for": []

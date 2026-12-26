@@ -14,10 +14,17 @@
   "platform": "Lawfare",
   "published": "2019-02-11",
   "explains": [
-    "ai-risk",
+    "misuse-risk",
     "systemic-risk",
-    "misuse-risk"
+    "ai-risk",
+    "organizational-risk",
+    "collective-action-problems",
+    "military-ai",
+    "ai-race-dynamics"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "policymaking",
+    "international-cooperation"
+  ],
   "evidence_for": []
 }

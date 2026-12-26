@@ -14,8 +14,16 @@
   "published": "2019-11-05",
   "explains": [
     "intelligence",
+    "benchmarks",
+    "generalization",
+    "agi",
+    "evaluation-methods",
+    "narrow-ai",
     "machine-understanding"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "capability-evaluations",
+    "evaluation-gaming"
+  ],
   "evidence_for": []
 }

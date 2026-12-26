@@ -18,7 +18,11 @@
   ],
   "platform": null,
   "published": "1945",
-  "explains": [],
+  "explains": [
+    "nuclear-risk",
+    "ai-race-dynamics",
+    "international-cooperation"
+  ],
   "comments_on": [
     "ai-treaties"
   ],

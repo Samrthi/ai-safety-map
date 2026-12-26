@@ -12,9 +12,10 @@
   ],
   "platform": "LessWrong",
   "published": "2020-08-08",
-  "explains": [
-    "alignment-difficulty"
+  "explains": [],
+  "comments_on": [
+    "alignment-difficulty",
+    "human-oversight"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

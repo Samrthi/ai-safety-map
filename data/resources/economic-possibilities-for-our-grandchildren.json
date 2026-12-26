@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf"
+      "url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
+      "words": 3978
     }
   ],
   "by": [
@@ -11,7 +12,9 @@
   ],
   "platform": null,
   "published": "1930",
-  "explains": [],
+  "explains": [
+    "positive-futures"
+  ],
   "comments_on": [
     "technological-unemployment"
   ],

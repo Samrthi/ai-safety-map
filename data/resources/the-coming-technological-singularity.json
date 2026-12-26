@@ -12,8 +12,13 @@
   ],
   "platform": null,
   "published": "1993",
-  "explains": [],
+  "explains": [
+    "intelligence-explosion",
+    "superintelligence",
+    "ai-takeoff"
+  ],
   "comments_on": [
+    "loss-of-control",
     "history-of-ai-safety"
   ],
   "evidence_for": []

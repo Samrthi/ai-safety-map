@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://web.archive.org/web/20260926012707/https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-99c40684.pdf"
+      "url": "https://web.archive.org/web/20260926012707/https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-99c40684.pdf",
+      "words": 3297
     }
   ],
   "by": [
@@ -12,7 +13,11 @@
   "platform": "xAI",
   "published": "2026-06-30",
   "explains": [
-    "frontier-safety-frameworks"
+    "frontier-safety-frameworks",
+    "misuse-risk",
+    "incident-reporting",
+    "loss-of-control",
+    "risk-analysis"
   ],
   "comments_on": [],
   "evidence_for": []

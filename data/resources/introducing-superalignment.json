@@ -13,7 +13,9 @@
   "platform": "OpenAI",
   "published": "2023-07-05",
   "explains": [
-    "automated-alignment-research"
+    "automated-alignment-research",
+    "alignment-research",
+    "scalable-oversight"
   ],
   "comments_on": [],
   "evidence_for": []

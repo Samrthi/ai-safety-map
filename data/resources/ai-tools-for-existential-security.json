@@ -19,8 +19,12 @@
   "platform": "Forethought",
   "published": "2025-03-14",
   "explains": [
+    "ai-applications",
+    "ai-risk-mitigation",
     "society"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "automated-alignment-research"
+  ],
   "evidence_for": []
 }

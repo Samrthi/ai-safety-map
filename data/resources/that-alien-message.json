@@ -18,8 +18,12 @@
   "platform": "LessWrong",
   "published": "2008-05-22",
   "explains": [
+    "superintelligence",
+    "intelligence",
     "risk-communication"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "loss-of-control"
+  ],
   "evidence_for": []
 }

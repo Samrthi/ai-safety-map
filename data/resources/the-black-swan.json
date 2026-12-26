@@ -11,9 +11,10 @@
   ],
   "platform": null,
   "published": "2007",
-  "explains": [],
-  "comments_on": [
-    "uncertainty"
+  "explains": [
+    "uncertainty",
+    "cognitive-biases"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

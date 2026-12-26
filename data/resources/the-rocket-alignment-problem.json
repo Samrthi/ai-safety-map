@@ -12,11 +12,13 @@
   ],
   "platform": "MIRI",
   "published": "2018-10-03",
-  "explains": [],
-  "comments_on": [
-    "risk-communication",
+  "explains": [
+    "alignment-difficulty",
     "agent-foundations",
-    "alignment-difficulty"
+    "alignment-research"
+  ],
+  "comments_on": [
+    "risk-communication"
   ],
   "evidence_for": []
 }

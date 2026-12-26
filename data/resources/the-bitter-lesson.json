@@ -12,9 +12,10 @@
   ],
   "platform": null,
   "published": "2019-03-13",
-  "explains": [],
-  "comments_on": [
-    "scaling-hypothesis"
+  "explains": [
+    "scaling-hypothesis",
+    "history-of-ai"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

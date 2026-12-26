@@ -15,8 +15,13 @@
   ],
   "platform": "arXiv",
   "published": "2025-07-12",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "ai-applications",
+    "economic-disruption"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
   "evidence_for": [
     "ai-diffusion"
   ]

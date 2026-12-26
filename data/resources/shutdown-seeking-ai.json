@@ -13,8 +13,13 @@
   "platform": "LessWrong",
   "published": "2023-05-31",
   "explains": [
-    "corrigibility"
+    "corrigibility",
+    "specification-gaming",
+    "monitoring"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-research",
+    "reinforcement-learning"
+  ],
   "evidence_for": []
 }

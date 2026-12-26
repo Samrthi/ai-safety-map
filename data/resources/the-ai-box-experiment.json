@@ -12,7 +12,10 @@
   ],
   "platform": null,
   "published": "2002",
-  "explains": [],
+  "explains": [
+    "agent-containment",
+    "ai-persuasion"
+  ],
   "comments_on": [
     "ai-control"
   ],

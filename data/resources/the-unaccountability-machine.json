@@ -11,9 +11,10 @@
   ],
   "platform": null,
   "published": "2024",
-  "explains": [],
-  "comments_on": [
-    "accountability"
+  "explains": [
+    "accountability",
+    "organizational-risk"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

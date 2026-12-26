@@ -12,7 +12,13 @@
   ],
   "platform": "Anthropic",
   "published": "2026-12-10",
-  "explains": [],
+  "explains": [
+    "ai-r-d-automation",
+    "misalignment-risk",
+    "model-weight-security",
+    "pacing",
+    "risk-assessment"
+  ],
   "comments_on": [],
   "evidence_for": [
     "frontier-safety-frameworks"

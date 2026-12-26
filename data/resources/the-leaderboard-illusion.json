@@ -24,9 +24,12 @@
   ],
   "platform": "arXiv",
   "published": "2025-04-29",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
+    "evaluation-gaming",
     "benchmarks"
-  ]
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": []
 }

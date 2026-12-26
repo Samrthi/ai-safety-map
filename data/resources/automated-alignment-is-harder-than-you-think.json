@@ -20,9 +20,15 @@
   ],
   "platform": "LessWrong",
   "published": "2026-05-14",
-  "explains": [],
+  "explains": [
+    "automated-alignment-research",
+    "alignment-research",
+    "alignment-difficulty",
+    "safety-cases"
+  ],
   "comments_on": [
-    "automated-alignment-research"
+    "generalization",
+    "scalable-oversight"
   ],
   "evidence_for": []
 }

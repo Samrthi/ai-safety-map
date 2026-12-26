@@ -12,8 +12,11 @@
   ],
   "platform": "Overcoming Bias",
   "published": "2009-09-29",
-  "explains": [],
+  "explains": [
+    "cognitive-biases"
+  ],
   "comments_on": [
+    "epistemics",
     "positive-futures"
   ],
   "evidence_for": []

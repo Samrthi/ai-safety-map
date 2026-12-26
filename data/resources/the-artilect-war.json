@@ -12,8 +12,11 @@
   ],
   "platform": "AGI-08 conference",
   "published": "2008",
-  "explains": [],
+  "explains": [
+    "superintelligence"
+  ],
   "comments_on": [
+    "existential-risk",
     "ai-futures"
   ],
   "evidence_for": []

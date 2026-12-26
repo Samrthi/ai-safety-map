@@ -17,9 +17,19 @@
   ],
   "platform": null,
   "published": "2026-02-09",
-  "explains": [],
+  "explains": [
+    "technological-unemployment",
+    "recursive-self-improvement",
+    "ai-progress",
+    "economic-disruption",
+    "intelligence-explosion",
+    "ai-timelines"
+  ],
   "comments_on": [
     "history-of-ai-safety"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "ai-r-d-automation",
+    "task-time-horizons"
+  ]
 }

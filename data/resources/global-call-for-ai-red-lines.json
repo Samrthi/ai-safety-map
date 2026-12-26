@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://red-lines.ai/"
+      "url": "https://red-lines.ai/",
+      "words": 4910
     }
   ],
   "by": [
@@ -13,9 +14,13 @@
   ],
   "platform": null,
   "published": "2025-09",
-  "explains": [],
+  "explains": [
+    "ai-treaties",
+    "agenda-setting",
+    "verification"
+  ],
   "comments_on": [
-    "ai-treaties"
+    "international-cooperation"
   ],
   "evidence_for": []
 }

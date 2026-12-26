@@ -12,9 +12,13 @@
   ],
   "platform": "AVERI",
   "published": "2026-12-21",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "ai-auditing"
-  ]
+  "explains": [
+    "ai-auditing",
+    "evaluations",
+    "evaluation-methods"
+  ],
+  "comments_on": [
+    "transparency"
+  ],
+  "evidence_for": []
 }

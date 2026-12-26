@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+      "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+      "words": 3952
     }
   ],
   "by": [
@@ -11,11 +12,19 @@
   ],
   "platform": "European Commission",
   "published": "2026-12-17",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "ai-r-d-automation",
-    "ai-governance-in-the-european-union",
-    "recursive-self-improvement"
+    "recursive-self-improvement",
+    "intelligence-explosion",
+    "ai-timelines",
+    "misalignment-risk"
+  ],
+  "comments_on": [
+    "loss-of-control",
+    "alignment-difficulty",
+    "human-oversight",
+    "pacing",
+    "ai-governance-in-the-european-union"
   ],
   "evidence_for": []
 }

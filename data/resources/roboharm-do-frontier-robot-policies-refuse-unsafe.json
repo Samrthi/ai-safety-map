@@ -16,9 +16,15 @@
   ],
   "platform": "Robocurve",
   "published": "2026-09-18",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "safety-benchmarks",
+    "evaluations"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
   "evidence_for": [
+    "misuse-prevention",
     "propensity-evaluations"
   ]
 }

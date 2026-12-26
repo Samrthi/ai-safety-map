@@ -20,6 +20,12 @@
   "explains": [
     "recursive-self-improvement"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "ai-regulation",
+    "human-oversight",
+    "risk-communication"
+  ],
+  "evidence_for": [
+    "ai-r-d-automation"
+  ]
 }
