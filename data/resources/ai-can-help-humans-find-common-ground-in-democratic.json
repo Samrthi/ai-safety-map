@@ -22,9 +22,11 @@
   ],
   "platform": "Science",
   "published": "2024-10-18",
+  "about": "Finds that groups prefer statements written by an AI mediator to those of human mediators, and are less divided afterwards",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "alignment-targets"
+    "alignment-targets",
+    "ai-applications"
   ]
 }

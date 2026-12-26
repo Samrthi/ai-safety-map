@@ -11,6 +11,7 @@
   ],
   "platform": "Science",
   "published": "1960-05-06",
+  "about": "Warns that machines that learn may develop unforeseen strategies faster than their programmers can follow",
   "explains": [],
   "comments_on": [
     "history-of-ai-safety"

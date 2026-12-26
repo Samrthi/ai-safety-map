@@ -19,10 +19,13 @@
   ],
   "platform": "Distill",
   "published": "2021-03-04",
+  "about": "Shows that the image model CLIP has neurons that respond to a concept in photos, drawings and words alike, and that this makes it easy to fool",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
     "model-internals",
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "adversarial-attacks",
+    "algorithmic-bias"
   ]
 }
