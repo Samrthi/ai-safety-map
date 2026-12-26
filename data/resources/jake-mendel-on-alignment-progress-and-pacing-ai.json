@@ -12,6 +12,9 @@
   "platform": "X",
   "published": "2026-09-18",
   "explains": [],
-  "comments_on": [],
+  "comments_on": [
+    "pacing",
+    "alignment-difficulty"
+  ],
   "evidence_for": []
 }

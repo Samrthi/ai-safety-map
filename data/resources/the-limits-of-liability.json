@@ -11,7 +11,9 @@
   ],
   "platform": "LawAI",
   "published": "2024-08",
-  "explains": [],
+  "explains": [
+    "liability"
+  ],
   "comments_on": [],
   "evidence_for": []
 }

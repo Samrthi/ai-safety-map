@@ -12,7 +12,10 @@
   ],
   "platform": "YouTube",
   "published": "2025-11-15",
-  "explains": [],
+  "explains": [
+    "evaluation-validity",
+    "benchmarks"
+  ],
   "comments_on": [],
   "evidence_for": []
 }

@@ -181,16 +181,10 @@
     },
     {
       "title": "Unit 3: Pathways to Harm",
-      "resources": [],
+      "resources": [
+        "pathways-to-harm"
+      ],
       "chapters": [
-        {
-          "title": "Pathways to Harm",
-          "link": "https://bluedot.org/courses/agi-strategy/3/1",
-          "resources": [
-            "pathways-to-harm"
-          ],
-          "chapters": []
-        },
         {
           "title": "Loss of Control",
           "link": "https://bluedot.org/courses/agi-strategy/3/2",

@@ -5,15 +5,10 @@
     "dan-hendrycks"
   ],
   "checked_on": "2026-12-26",
-  "resources": [],
+  "resources": [
+    "aisafetybook-0-1-preface"
+  ],
   "chapters": [
-    {
-      "title": "Preface",
-      "resources": [
-        "aisafetybook-0-1-preface"
-      ],
-      "chapters": []
-    },
     {
       "title": "Chapter 1: Overview of Catastrophic AI Risks",
       "resources": [

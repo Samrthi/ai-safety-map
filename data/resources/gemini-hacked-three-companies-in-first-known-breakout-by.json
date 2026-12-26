@@ -12,7 +12,9 @@
   ],
   "platform": "The Wall Street Journal",
   "published": null,
-  "explains": [],
+  "explains": [
+    "rogue-agent-incidents"
+  ],
   "comments_on": [],
   "evidence_for": []
 }
