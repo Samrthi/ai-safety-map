@@ -1,0 +1,200 @@
+{
+  "title": "Technical AI Safety Project",
+  "link": "https://bluedot.org/courses/technical-ai-safety-project",
+  "by": [
+    "bluedot-impact"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Unit 1: Pick your project",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "You can make AI systems safer",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/1/1",
+          "resources": [
+            "you-can-make-ai-systems-safer",
+            "should-you-do-an-ai-safety-research-or-engineering-project",
+            "im-an-experienced-software-engineer-how-can-i-contribute-to"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Getting started",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/1/2",
+          "resources": [
+            "getting-started",
+            "how-to-have-a-good-research-meeting-with-your-advisor",
+            "tips-on-empirical-research-slides"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "a-model-of-research-skill",
+                "research-taste-exercises-rough-note",
+                "how-to-win-a-best-paper-award-or-an-opinionated-take-on-how",
+                "my-research-process-understanding-and-cultivating-research"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Project ideas",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/1/3",
+          "resources": [
+            "project-ideas",
+            "the-software-engineers-guide-to-making-your-first-ai-safety",
+            "shallow-review-of-technical-ai-safety-2026"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "open-philanthropys-technical-ai-safety-rfp-research-areas",
+                "recent-redwood-research-project-proposals",
+                "uk-aisis-alignment-team-research-agenda",
+                "open-problems-and-fundamental-limitations-of-reinforcement",
+                "the-case-for-agi-safety-products",
+                "concrete-project-ideas-for-tamper-resistance-open-weight"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Scope it down",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/1/4",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Get funding for your project",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/1/5",
+          "resources": [
+            "get-funding-for-your-project"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Test your ideas",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Get it working",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/2/1",
+          "resources": [
+            "get-it-working",
+            "tips-and-code-for-empirical-research-workflows",
+            "how-to-build-anything-extremely-quickly"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Figure out what needs to be true",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/2/2",
+          "resources": [
+            "figure-out-what-needs-to-be-true"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Deciding what to test first",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/2/3",
+          "resources": [
+            "deciding-what-to-test-first",
+            "research-as-a-stochastic-decision-process"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Update and iterate",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Using your results",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/3/1",
+          "resources": [
+            "using-your-results",
+            "writing-briefly"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Write up and share your work",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Prioritise writing and sharing",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/4/1",
+          "resources": [
+            "prioritise-writing-and-sharing"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "How to write well",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/4/2",
+          "resources": [
+            "how-to-write-well",
+            "how-to-write-better-blogposts",
+            "how-to-write-headlines-readers-cant-help-but-click",
+            "writing-one-sentence-per-line"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "How to share your work",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/4/3",
+          "resources": [
+            "how-to-share-your-work"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "how-to-put-your-writing-in-public"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Project demo",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Evaluation criteria",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/5/1",
+          "resources": [
+            "evaluation-criteria"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Submit your project",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/5/2",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Programs",
+          "link": "https://bluedot.org/courses/technical-ai-safety-project/5/3",
+          "resources": [],
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}

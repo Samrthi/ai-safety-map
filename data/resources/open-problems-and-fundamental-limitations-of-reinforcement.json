@@ -44,8 +44,12 @@
   "platform": "arXiv",
   "published": "2023-07-27",
   "explains": [
-    "reinforcement-learning-from-human-feedback"
+    "reinforcement-learning-from-human-feedback",
+    "ai-auditing",
+    "reward-hacking"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "transparency"
+  ],
   "evidence_for": []
 }

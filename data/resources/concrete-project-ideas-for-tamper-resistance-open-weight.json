@@ -1,0 +1,27 @@
+{
+  "title": "Concrete project ideas for tamper-resistance & open-weight model safety",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://docs.google.com/document/d/10XkZpUabt4fEK8BUtd8Jz26-M8ARQ6c5iJCbefaUtQI/view",
+      "words": 5370
+    }
+  ],
+  "by": [
+    "stephen-casper"
+  ],
+  "platform": null,
+  "published": null,
+  "explains": [
+    "open-weight-models",
+    "pre-training",
+    "robustness"
+  ],
+  "comments_on": [
+    "post-training",
+    "red-teaming"
+  ],
+  "evidence_for": [
+    "adversarial-attacks"
+  ]
+}
