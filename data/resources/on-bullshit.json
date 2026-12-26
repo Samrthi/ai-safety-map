@@ -3,7 +3,7 @@
   "links": [
     {
       "type": "book",
-      "url": "https://press.princeton.edu/books/ebook/9781400826537/on-bullshit"
+      "url": "https://press.princeton.edu/books/hardcover/9780691276786/on-bullshit"
     }
   ],
   "by": [
@@ -11,6 +11,7 @@
   ],
   "platform": null,
   "published": "2005",
+  "about": "Explains how bullshit differs from lying: a liar knows that the truth matters, a bullshitter doesn't care whether anything they say is true",
   "explains": [
     "hallucination"
   ],

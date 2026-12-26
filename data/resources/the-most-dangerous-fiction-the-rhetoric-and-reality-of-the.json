@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644"
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644",
+      "words": 9948
     }
   ],
   "by": [
@@ -11,9 +12,18 @@
   ],
   "platform": "SSRN",
   "published": "2025",
-  "explains": [],
+  "about": "Argues that there is little evidence of China racing to AGI, and that the story of a US-China race, told mostly in the US, could become self-fulfilling",
+  "explains": [
+    "ai-race-dynamics",
+    "agi",
+    "geopolitics-of-ai",
+    "military-ai",
+    "concentration-of-power"
+  ],
   "comments_on": [
-    "ai-race-dynamics"
+    "us-china-relations",
+    "national-agi-project",
+    "international-cooperation"
   ],
   "evidence_for": []
 }
