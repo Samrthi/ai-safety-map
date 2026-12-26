@@ -13,9 +13,11 @@
   ],
   "platform": "Strategic Management Journal",
   "published": "2021-05-08",
+  "about": "Builds a measure of how exposed each occupation, industry and US county is to AI, by linking AI applications to human abilities",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "technological-unemployment"
+    "technological-unemployment",
+    "economic-disruption"
   ]
 }

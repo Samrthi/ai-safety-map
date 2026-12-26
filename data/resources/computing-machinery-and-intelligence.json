@@ -11,9 +11,13 @@
   ],
   "platform": "Mind",
   "published": "1950-10-01",
+  "about": "Replaces the question whether machines can think with the imitation game, answers nine objections and suggests building a machine that learns like a child",
   "explains": [
+    "intelligence",
     "history-of-ai",
-    "intelligence"
+    "machine-understanding",
+    "ai-consciousness",
+    "machine-learning"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -20,9 +20,11 @@
   ],
   "platform": "NEJM AI",
   "published": "2025-03-27",
+  "about": "Finds in a trial with 210 adults that a therapy chatbot reduced symptoms of depression, anxiety and eating disorders compared with a waiting list",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "emotional-dependence-on-ai"
+    "emotional-dependence-on-ai",
+    "ai-applications"
   ]
 }

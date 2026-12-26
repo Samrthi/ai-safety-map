@@ -14,12 +14,15 @@
   ],
   "platform": "Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency",
   "published": "2021-03",
+  "about": "Argues that ever larger language models cost too much energy and money, repeat biases and only seem to understand, and calls for curated, documented datasets",
   "explains": [],
   "comments_on": [
-    "ethics",
-    "machine-understanding",
+    "large-language-models",
+    "algorithmic-bias",
     "environmental-impact",
-    "algorithmic-bias"
+    "machine-understanding",
+    "data-governance",
+    "ethics"
   ],
   "evidence_for": []
 }

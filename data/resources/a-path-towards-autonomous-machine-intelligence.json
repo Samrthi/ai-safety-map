@@ -11,9 +11,13 @@
   ],
   "platform": "OpenReview",
   "published": "2022",
-  "explains": [],
-  "comments_on": [
-    "machine-understanding"
+  "about": "Proposes an architecture for autonomous agents that learn a model of the world by self-supervision and use it to predict, reason and plan",
+  "explains": [
+    "machine-understanding",
+    "ai-agents",
+    "learning-paradigms",
+    "reasoning"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

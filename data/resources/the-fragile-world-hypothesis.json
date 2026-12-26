@@ -11,9 +11,11 @@
   ],
   "platform": "Futures",
   "published": "2020-09",
-  "explains": [
-    "existential-risk"
+  "about": "Argues that growing complexity makes civilization fragile, so that a collapse of its systems may be an existential risk",
+  "explains": [],
+  "comments_on": [
+    "existential-risk",
+    "systemic-risk"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

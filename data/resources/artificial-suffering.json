@@ -11,11 +11,12 @@
   ],
   "platform": "Journal of Artificial Intelligence and Consciousness",
   "published": "2021-02-19",
+  "about": "Argues for a global ban until 2050 on research that risks creating artificial consciousness, to prevent an explosion of suffering in machines",
   "explains": [],
   "comments_on": [
     "ai-welfare",
-    "ai-consciousness",
-    "suffering-risk"
+    "suffering-risk",
+    "ai-consciousness"
   ],
   "evidence_for": []
 }

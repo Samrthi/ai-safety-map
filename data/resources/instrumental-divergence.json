@@ -11,9 +11,11 @@
   ],
   "platform": "Philosophical Studies",
   "published": "2024-04-06",
+  "about": "Argues with decision theory that instrumental convergence is only partly true, so it gives weak support to the claim that superintelligence leads to catastrophe",
   "explains": [],
   "comments_on": [
-    "power-seeking"
+    "power-seeking",
+    "decision-theory"
   ],
   "evidence_for": []
 }

@@ -11,9 +11,11 @@
   ],
   "platform": "Science and Engineering Ethics",
   "published": "2019-06-20",
+  "about": "Argues that robots deserve moral status once they behave roughly like beings that have it, and that we may then have duties when creating them",
   "explains": [],
   "comments_on": [
-    "ai-moral-status"
+    "ai-moral-status",
+    "ai-welfare"
   ],
   "evidence_for": []
 }

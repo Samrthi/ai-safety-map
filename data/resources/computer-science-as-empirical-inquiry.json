@@ -12,8 +12,10 @@
   ],
   "platform": "Communications of the ACM",
   "published": "1976-03",
+  "about": "Argues that computer science is an empirical science, and that intelligence comes from systems of physical symbols that solve problems by heuristic search",
   "explains": [
-    "history-of-ai"
+    "history-of-ai",
+    "intelligence"
   ],
   "comments_on": [],
   "evidence_for": []

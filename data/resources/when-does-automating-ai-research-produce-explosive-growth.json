@@ -14,8 +14,13 @@
   ],
   "platform": "NBER",
   "published": "2026-04-30",
+  "about": "Shows with a growth model that automating AI research can make growth explosive, once feedback loops in technology and the economy outweigh diminishing returns",
   "explains": [
-    "explosive-growth"
+    "explosive-growth",
+    "ai-r-d-automation",
+    "intelligence-explosion",
+    "ai-driven-economic-growth",
+    "recursive-self-improvement"
   ],
   "comments_on": [],
   "evidence_for": []

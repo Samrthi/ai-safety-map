@@ -13,9 +13,11 @@
   ],
   "platform": "Northwestern Journal of Technology and Intellectual Property",
   "published": "2025-11-30",
+  "about": "Argues for a new right, the learnright, that lets creators license AI training on their work and share in the revenue",
   "explains": [],
   "comments_on": [
-    "copyright"
+    "copyright",
+    "data-governance"
   ],
   "evidence_for": []
 }
