@@ -11,7 +11,7 @@ One JSON file per record. The file name without `.json` is the record's ID.
 | `data/entries` | One thing in the field | `schemas/entry.schema.json` |
 | `data/questions` | Something you should be able to respond to | `schemas/question.schema.json` |
 | `data/resources` | Something to read, watch or listen to | `schemas/resource.schema.json` |
-| `data/lists` | A reading list or a curriculum | `schemas/list.schema.json` |
+| `data/lists` | A collection: a course, a textbook or a reading list | `schemas/list.schema.json` |
 | `data/people-and-orgs` | A person or an organisation: name and type | `schemas/person-or-org.schema.json` |
 
 ## Private part

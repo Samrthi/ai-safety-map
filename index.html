@@ -46,7 +46,7 @@ article:empty::before { content: "Nothing found" }
 </style>
 
 <header>
-  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#curriculums">Curriculums</a></nav>
+  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a></nav>
   <span><button id="less">Less</button><button id="more">More</button></span>
   <input id="search" type="search" placeholder="Search" autocorrect="off" spellcheck="false">
 </header>
@@ -57,24 +57,24 @@ article:empty::before { content: "Nothing found" }
 const { entries, resources, lists, 'people-and-orgs': people } = {{ site.data | jsonify | replace: "<", "\u003c" }}
 const ids = Object.keys(entries).sort((a, b) => entries[a].name.localeCompare(entries[b].name))
 const under = id => ids.filter(child => entries[child].falls_under.includes(id))
-const curriculums = Object.keys(lists).sort((a, b) => lists[a].title.localeCompare(lists[b].title))
+const collections = Object.keys(lists).sort((a, b) => lists[a].title.localeCompare(lists[b].title))
 
 const main = id => resources[id].links[0]
 
-// All texts of a curriculum or chapter, each only once.
+// All texts of a collection or chapter, each only once.
 const textsOf = ({ resources, chapters }) => [...new Set([...resources, ...chapters.flatMap(textsOf)])]
-// The more curriculums have a text, the more it is core reading. So these come first, then A to Z.
-const chosen = Object.groupBy(curriculums.flatMap(id => textsOf(lists[id])), id => id)
+// The more collections have a text, the more it is core reading. So these come first, then A to Z.
+const chosen = Object.groupBy(collections.flatMap(id => textsOf(lists[id])), id => id)
 const times = id => chosen[id]?.length ?? 0
 const texts = Object.keys(resources).sort((a, b) => times(b) - times(a) || resources[a].title.localeCompare(resources[b].title))
-// The pages of a curriculum itself: their address begins with that of the curriculum. All other texts in it are external.
+// The pages of a collection itself: their address begins with that of the collection. All other texts in it are external.
 const own = (id, course) => main(id).url.startsWith(lists[course].link.replace(/\/?$/, '/'))
 const home = {}
 const settle = (part, course, path) => {
   for (const id of part.resources) if (own(id, course)) home[id] = { path, by: lists[course].by }
   for (const chapter of part.chapters) settle(chapter, course, path + ' › ' + chapter.title)
 }
-for (const id of curriculums) settle(lists[id], id, lists[id].title)
+for (const id of collections) settle(lists[id], id, lists[id].title)
 
 // Every element is made here. append() takes strings as plain text, never as HTML.
 const make = (tag, inside, props) => {
@@ -94,7 +94,7 @@ const row = (head, inside, props = { open: true }) => inside.length
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
 
-// The facts about a text. A page of a curriculum says where it stands, and names its authors only if they are not those of the curriculum.
+// The facts about a text. A page of a collection says where it stands, and names its authors only if they are not those of the collection.
 const months = ' Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
 const date = written => {
   const [year, month, day] = (written ?? '').split('-')
@@ -115,11 +115,14 @@ const facts = (id, course) => {
   }
 }
 
-// A text looks the same everywhere. A tap next to its title shows what it does for which entries.
+// A text looks the same everywhere. A tap next to its title shows what it is about and what it does for which entries.
 const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
 const text = (id, shown = facts(id), mark = '') => row(
   [make('a', resources[id].title + mark, { href: main(id).url }), make('p', joined(Object.values(shown).flat(), ' · '))],
-  Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')])),
+  [
+    ...(resources[id].about ? [make('p', resources[id].about)] : []),
+    ...Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')]))
+  ],
   { className: 'by-hand' })
 
 // The table of texts. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last.
@@ -127,7 +130,7 @@ const columns = {
   Text: id => resources[id].title,
   Date: id => resources[id].published,
   Length: id => main(id).words ?? (main(id).minutes && main(id).minutes * 200), // a minute of audio is about 200 words
-  'Curri\u00adculums': times
+  'Collec\u00adtions': times
 }
 const { compare } = new Intl.Collator('en', { numeric: true })
 let sorted = times, up = false
@@ -153,11 +156,13 @@ const line = ({ text, explanation, mentions = [], resources = [] }) => row(
   [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
   explanation ? [make('p', explanation)] : [])
 // Closed at first, and Less and More leave it alone, so that an entry does not get longer.
-// A text names the entries it is most about first. So the earlier it names this one, the earlier it comes here.
+const closed = (title, rows) => rows.length ? [make('details', [make('summary', title), ...rows], { className: 'by-hand' })] : []
+// A text names the entries it is most about first. So the texts that name this one first stand here, and the others are behind "More".
 const toRead = id => {
   const place = it => Object.keys(does).flatMap(way => resources[it][way]).indexOf(id)
-  const rows = texts.filter(it => place(it) >= 0).sort((a, b) => place(a) - place(b)).map(id => text(id))
-  return rows.length ? [make('details', [make('summary', `To read (${rows.length})`), ...rows], { className: 'by-hand' })] : []
+  const all = texts.filter(it => place(it) >= 0).sort((a, b) => place(a) - place(b)), rows = all.map(id => text(id))
+  const most = all.filter(it => !place(it)).length || all.length
+  return closed(`To read (${all.length})`, [...rows.slice(0, most), ...closed(`More (${all.length - most})`, rows.slice(most))])
 }
 const entry = id => [
   ...(entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent))),
@@ -168,7 +173,7 @@ const entry = id => [
   ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(line)))
 ]
 
-const course = id => make('a', lists[id].title, { href: '#curriculums/' + id })
+const course = id => make('a', lists[id].title, { href: '#collections/' + id })
 const about = id => {
   const all = textsOf(lists[id]), pages = all.filter(text => own(text, id)).length, external = all.length - pages
   return make('p', joined([names(lists[id].by).join(', '), pages && pages + ' pages', external && external + ' external texts ↗', 'list updated ' + date(lists[id].checked_on)], ' · '))
@@ -181,8 +186,8 @@ const inside = (part, course) => [
     ? [make('a', chapter.title, { href: chapter.link }), ...chapter.resources.filter(id => main(id).url == chapter.link).map(id => make('p', howLong(main(id))))]
     : chapter.title == 'Optional' ? `Optional (${chapter.resources.length})` : chapter.title, inside(chapter, course)))
 ]
-const curriculum = id => [
-  make('p', [make('a', 'Curriculums', { href: '#curriculums' }), ' › ']),
+const collection = id => [
+  make('p', [make('a', 'Collections', { href: '#collections' }), ' › ']),
   make('h1', make('a', lists[id].title, { href: lists[id].link })),
   about(id),
   make('nav', inside(lists[id], id))
@@ -201,23 +206,23 @@ const results = words => {
   return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
     list(link(id), hits.map(hit => hit.item ? line(hit.item) : otherNames(id))))
 }
-// A text is found by its title, authors, types, platform, year and entries, a page of a curriculum also by its chapter.
+// A text is found by its title, authors, types, platform, year, entries and what it is about, a page of a collection also by its chapter.
 const has = words => id => {
   const it = resources[id], topics = Object.keys(does).flatMap(way => it[way]).map(id => entries[id].name)
-  const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.type), it.platform, home[id]?.path, it.published?.slice(0, 4), ...topics].join(' '))
+  const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.type), it.platform, home[id]?.path, it.published?.slice(0, 4), it.about, ...topics].join(' '))
   return words.every(word => text.includes(' ' + word))
 }
 const find = {
   '': results,
   resources: words => table(texts.filter(has(words))),
-  curriculums: words => curriculums.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id))))
+  collections: words => collections.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id))))
 }
 
-// Less and More change how many levels are open. Remembered once for the tree, once for all entries and once for all curriculums.
+// Less and More change how many levels are open. Remembered once for the tree, once for all entries and once for all collections.
 let tab
 const fold = step => {
   const view = page.firstChild, kind = view == tree ? 'tree' : tab || 'entry'
-  const key = kind + '-levels', max = { tree: 5, curriculums: 4 }[kind] ?? 2
+  const key = kind + '-levels', max = { tree: 5, collections: 4 }[kind] ?? 2
   const levels = localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
   // What was opened by hand stays open on the way back, unless Less or More was used since.
   if (!step && view.dataset.levels == levels) return
@@ -232,10 +237,10 @@ const article = rows => make('article', rows)
 const pages = {
   '': () => tree,
   resources: () => article(find.resources([])),
-  curriculums: () => article(curriculums.map(id => make('div', [course(id), about(id)])))
+  collections: () => article(collections.map(id => make('div', [course(id), about(id)])))
 }
 for (const id of ids) pages[id] = () => article(entry(id))
-for (const id of curriculums) pages['curriculums/' + id] = () => article(curriculum(id))
+for (const id of collections) pages['collections/' + id] = () => article(collection(id))
 const kept = {}
 
 // The address says what to show, and after a question mark the words to search for in that tab. An address that is gone is searched for, too.
