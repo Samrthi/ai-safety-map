@@ -39,6 +39,11 @@ th, td { padding: 0; text-align: left; vertical-align: top; border-bottom: 1px s
 th { position: sticky; top: 0; background: Canvas; font-weight: normal }
 td { font-size: .9rem; line-height: 1.4 }
 td:first-child { width: 100%; overflow-wrap: anywhere }
+@media (min-width: 60rem) {
+  body:has(table) :is(header, article) { max-width: 75rem }
+  td:nth-child(2) { min-width: 16rem }
+  th, td:nth-child(n+3) { white-space: nowrap }
+}
 td + td { padding: .4rem 0 0 .5rem; font-size: .85rem; color: light-dark(#595959, #adadad) }
 th button { border: 0; padding: .3rem 0; font-size: .85rem; text-align: left }
 th + th button { padding-left: .5rem }
@@ -76,9 +81,10 @@ const settle = (part, course, path) => {
 }
 for (const id of collections) settle(lists[id], id, lists[id].title)
 
-// Every element is made here. append() takes strings as plain text, never as HTML.
+// Every element is made here. append() takes strings as plain text, never as HTML. Links that leave the map open in a new tab.
 const make = (tag, inside, props) => {
   const node = Object.assign(document.createElement(tag), props)
+  if (props?.href?.startsWith('http')) node.target = '_blank'
   node.append(...[].concat(inside))
   return node
 }
@@ -103,11 +109,12 @@ const date = written => {
 const names = by => by.map(id => people[id].name)
 const { format } = new Intl.NumberFormat('en', { maximumSignificantDigits: 2 })
 const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + '\u00a0min' : ''
+const authors = id => names(resources[id].by.slice(0, 3)).join(', ') + (resources[id].by.length > 3 ? ' and others' : '')
 const facts = (id, course) => {
   const { by, published, links: [link, ...others] } = resources[id]
   return {
     place: course && own(id, course) ? '' : home[id]?.path,
-    by: String(by) == String(home[id]?.by) ? '' : names(by.slice(0, 3)).join(', ') + (by.length > 3 ? ' and others' : ''),
+    by: String(by) == String(home[id]?.by) ? '' : authors(id),
     date: date(published),
     type: home[id] ? '' : link.type,
     length: howLong(link),
@@ -126,8 +133,12 @@ const text = (id, shown = facts(id), mark = '') => row(
   { className: 'by-hand' })
 
 // The table of texts. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last.
+// Where there is little room, authors and type stand below the title.
+const wide = matchMedia('(min-width: 60rem)')
 const columns = {
   Text: id => resources[id].title,
+  Authors: id => authors(id) || null,
+  Type: id => facts(id).type || null,
   Date: id => resources[id].published,
   Length: id => main(id).words ?? (main(id).minutes && main(id).minutes * 200), // a minute of audio is about 200 words
   'Collec\u00adtions': times
@@ -135,18 +146,24 @@ const columns = {
 const { compare } = new Intl.Collator('en', { numeric: true })
 let sorted = times, up = false
 const table = ids => {
-  const head = Object.entries(columns).map(([name, value]) => make('th', make('button', (value == sorted ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
-    up = value == sorted ? !up : name == 'Text' || name == 'Length'
+  const head = Object.entries(columns).filter(([name]) => wide.matches || name != 'Authors' && name != 'Type').map(([name, value]) => make('th', make('button', (value == sorted ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
+    up = value == sorted ? !up : name != 'Date' && value != times
     sorted = value
-    delete kept.resources
-    show()
+    renew()
   } })))
   const rows = ids.sort((a, b) => (sorted(a) == null) - (sorted(b) == null) || (up ? 1 : -1) * compare(sorted(a), sorted(b))).map(id => {
-    const { date, length, ...rest } = facts(id)
-    return make('tr', [text(id, rest), date, length, times(id)].map(cell => make('td', cell)))
+    const { place, by, type, others, date, length } = facts(id)
+    const first = wide.matches ? [text(id, { place, others }), authors(id), type] : [text(id, { place, by, type, others })]
+    return make('tr', [...first, date, length, times(id)].map(cell => make('td', cell)))
   })
   return rows.length ? [make('table', [make('tr', head), ...rows])] : []
 }
+const renew = () => {
+  delete kept.resources
+  last = {}
+  show()
+}
+wide.onchange = renew
 
 // The way from the tree down to an entry. An entry shows all its direct parents, and above each of them only one way up.
 const path = id => id ? [...path(entries[id].falls_under[0]), link(id), ' › '] : [make('a', 'Map', { href: '#' }), ' › ']
@@ -154,7 +171,8 @@ const otherNames = id => make('p', entries[id].also_known_as.length ? 'Also call
 const lines = id => entries[id].to_know.flatMap(list => list.items)
 const line = ({ text, explanation, mentions = [], resources = [] }) => row(
   [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
-  explanation ? [make('p', explanation)] : [])
+  explanation ? [make('p', explanation)] : [],
+  {})
 // Closed at first, and Less and More leave it alone, so that an entry does not get longer.
 const closed = (title, rows) => rows.length ? [make('details', [make('summary', title), ...rows], { className: 'by-hand' })] : []
 // A text names the entries it is most about first. So the texts that name this one first stand here, and the others are behind "More".
@@ -174,9 +192,9 @@ const entry = id => [
 ]
 
 const course = id => make('a', lists[id].title, { href: '#collections/' + id })
-const about = id => {
+const about = (id, updated) => {
   const all = textsOf(lists[id]), pages = all.filter(text => own(text, id)).length, external = all.length - pages
-  return make('p', joined([names(lists[id].by).join(', '), pages && pages + ' pages', external && external + ' external texts ↗', 'list updated ' + date(lists[id].checked_on)], ' · '))
+  return make('p', joined([names(lists[id].by).join(', '), pages && pages + ' pages', external && external + ' external texts\u00a0↗', updated], ' · '))
 }
 // A chapter opens its page in the course, if it has one. If that page is also one of its texts, the chapter tells its length and it is not listed again.
 // "Optional" alone says little, so it tells how many texts are in it.
@@ -189,7 +207,7 @@ const inside = (part, course) => [
 const collection = id => [
   make('p', [make('a', 'Collections', { href: '#collections' }), ' › ']),
   make('h1', make('a', lists[id].title, { href: lists[id].link })),
-  about(id),
+  about(id, 'list updated ' + date(lists[id].checked_on)),
   make('nav', inside(lists[id], id))
 ]
 
@@ -218,16 +236,18 @@ const find = {
   collections: words => collections.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id))))
 }
 
-// Less and More change how many levels are open. Remembered once for the tree, once for all entries and once for all collections.
+// Less and More change how many levels are open. Remembered once for the tree and once for all collections.
 let tab
 const fold = step => {
-  const view = page.firstChild, kind = view == tree ? 'tree' : tab || 'entry'
-  const key = kind + '-levels', max = { tree: 5, collections: 4 }[kind] ?? 2
+  const view = page.firstChild, kind = view == tree ? 'tree' : tab, all = view.querySelectorAll('details:not(.by-hand)')
+  // The explanations in entries and search results are always closed at first. Less and More close or open all of them.
+  if (!kind) return step && all.forEach(details => details.open = step > 0)
+  const key = kind + '-levels', max = view == tree ? 5 : 4
   const levels = localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
   // What was opened by hand stays open on the way back, unless Less or More was used since.
   if (!step && view.dataset.levels == levels) return
   view.dataset.levels = levels
-  for (const details of view.querySelectorAll('details:not(.by-hand)')) details.open = !details.matches('details '.repeat(levels))
+  all.forEach(details => details.open = !details.matches('details '.repeat(levels)))
 }
 less.onclick = () => fold(-1)
 more.onclick = () => fold(1)
@@ -242,6 +262,7 @@ const pages = {
 for (const id of ids) pages[id] = () => article(entry(id))
 for (const id of collections) pages['collections/' + id] = () => article(collection(id))
 const kept = {}
+let last = {}
 
 // The address says what to show, and after a question mark the words to search for in that tab. An address that is gone is searched for, too.
 const show = () => {
@@ -250,11 +271,12 @@ const show = () => {
   tab = find[start] ? start : ''
   for (const a of document.querySelectorAll('header a')) a.ariaCurrent = a.hash.slice(1) == tab ? 'page' : null
   search.value = typed
-  const view = words.length > 1 ? article(find[tab](words.split(' '))) : kept[place] ??= (pages[place] ?? pages[tab])()
+  // Of all searches only the last one is kept.
+  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: article(find[tab](words.split(' '))) }
+  const view = words.length > 1 ? last.view : kept[place] ??= (pages[place] ?? pages[tab])()
   if (!view.isConnected) page.replaceChildren(view)
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
-  // Lines found on the map always come with their explanation.
-  if (tab || words.length < 2) fold(0)
+  fold(0)
   scrollTo(0, 0)
 }
 search.oninput = () => location[location.hash.includes('?') ? 'replace' : 'assign'](`#${tab}?` + encodeURIComponent(search.value))
