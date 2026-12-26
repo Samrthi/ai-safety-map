@@ -4,7 +4,7 @@
   "by": [
     "bluedot-impact"
   ],
-  "checked_on": "2026-12-25",
+  "checked_on": "2026-12-26",
   "resources": [],
   "chapters": [
     {
@@ -15,6 +15,7 @@
           "title": "What’s at stake?",
           "link": "https://bluedot.org/courses/agi-strategy/1/1",
           "resources": [
+            "whats-at-stake",
             "personal-statement-on-ai-risk"
           ],
           "chapters": [
@@ -34,7 +35,9 @@
         {
           "title": "What future do you want?",
           "link": "https://bluedot.org/courses/agi-strategy/1/2",
-          "resources": [],
+          "resources": [
+            "what-future-do-you-want-agi-strategy"
+          ],
           "chapters": [
             {
               "title": "Optional",
@@ -73,6 +76,7 @@
           "title": "Responding to the Hugging Face incident",
           "link": "https://bluedot.org/courses/agi-strategy/1/4",
           "resources": [
+            "responding-to-the-hugging-face-incident",
             "the-rise-and-fall-of-agent-civilizations"
           ],
           "chapters": [
@@ -100,6 +104,7 @@
           "title": "What drives AI progress?",
           "link": "https://bluedot.org/courses/agi-strategy/2/1",
           "resources": [
+            "what-drives-ai-progress",
             "the-case-for-agi-by-2030",
             "what-will-ai-look-like-in-2030"
           ],
@@ -122,6 +127,7 @@
           "title": "What can increasingly capable AI systems do?",
           "link": "https://bluedot.org/courses/agi-strategy/2/2",
           "resources": [
+            "what-can-increasingly-capable-ai-systems-do",
             "trends-in-ai",
             "epoch-capabilities-index",
             "benchmarks",
@@ -145,6 +151,7 @@
           "title": "How could progress accelerate from here?",
           "link": "https://bluedot.org/courses/agi-strategy/2/3",
           "resources": [
+            "how-could-progress-accelerate-from-here",
             "ai-2027",
             "independent-assessment-of-ai-r-d-acceleration-at-anthropic",
             "q3-5-timelines-update-looks-like-the-intelligence-explosion",
@@ -176,6 +183,14 @@
       "title": "Unit 3: Pathways to Harm",
       "resources": [],
       "chapters": [
+        {
+          "title": "Pathways to Harm",
+          "link": "https://bluedot.org/courses/agi-strategy/3/1",
+          "resources": [
+            "pathways-to-harm"
+          ],
+          "chapters": []
+        },
         {
           "title": "Loss of Control",
           "link": "https://bluedot.org/courses/agi-strategy/3/2",
@@ -249,6 +264,12 @@
               "chapters": []
             }
           ]
+        },
+        {
+          "title": "Bring the arguments together",
+          "link": "https://bluedot.org/courses/agi-strategy/3/5",
+          "resources": [],
+          "chapters": []
         }
       ]
     },
@@ -260,6 +281,7 @@
           "title": "Orienting to the strategy",
           "link": "https://bluedot.org/courses/agi-strategy/4/1",
           "resources": [
+            "orienting-to-the-strategy",
             "ai-2040-summary-of-plan-a"
           ],
           "chapters": []
@@ -268,6 +290,7 @@
           "title": "The technical challenge",
           "link": "https://bluedot.org/courses/agi-strategy/4/2",
           "resources": [
+            "the-technical-challenge",
             "an-approach-to-technical-agi-safety-and-security",
             "alignment-remains-a-hard-unsolved-problem",
             "teaching-claude-why-2026"
@@ -307,6 +330,7 @@
           "title": "Following the transition",
           "link": "https://bluedot.org/courses/agi-strategy/4/3",
           "resources": [
+            "following-the-transition",
             "ai-2040-plan-a"
           ],
           "chapters": [
@@ -333,6 +357,7 @@
           "title": "Pacing and alternative strategies",
           "link": "https://bluedot.org/courses/agi-strategy/4/4",
           "resources": [
+            "pacing-and-alternative-strategies",
             "ai-2040-capability-scaling-strategy",
             "ai-2040-comparing-possible-plans",
             "pacing-the-frontier"
@@ -378,6 +403,12 @@
               "chapters": []
             }
           ]
+        },
+        {
+          "title": "Your assessment of the situation",
+          "link": "https://bluedot.org/courses/agi-strategy/4/6",
+          "resources": [],
+          "chapters": []
         }
       ]
     },
@@ -389,6 +420,7 @@
           "title": "Choose your focus",
           "link": "https://bluedot.org/courses/agi-strategy/5/1",
           "resources": [
+            "choose-your-focus-agi-strategy",
             "become-a-person-who-actually-does-things",
             "project-tailwind-initiatives"
           ],
@@ -405,6 +437,24 @@
           ]
         },
         {
+          "title": "Go deep in one area",
+          "link": "https://bluedot.org/courses/agi-strategy/5/2",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Make a plan",
+          "link": "https://bluedot.org/courses/agi-strategy/5/3",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Create your 1-pager (optional)",
+          "link": "https://bluedot.org/courses/agi-strategy/5/4",
+          "resources": [],
+          "chapters": []
+        },
+        {
           "title": "Optional advice",
           "link": "https://bluedot.org/courses/agi-strategy/5/5",
           "resources": [
@@ -412,6 +462,18 @@
             "ai-policy-and-strategy-research",
             "ai-safety-technical-research"
           ],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Deeper-dive courses",
+          "link": "https://bluedot.org/courses/agi-strategy/5/6",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Programs",
+          "link": "https://bluedot.org/courses/agi-strategy/5/7",
+          "resources": [],
           "chapters": []
         }
       ]
