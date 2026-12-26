@@ -13,10 +13,9 @@
   "platform": "LessWrong",
   "published": "2022-08-25",
   "explains": [
+    "forecasting",
     "ai-futures"
   ],
-  "comments_on": [
-    "forecasting"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

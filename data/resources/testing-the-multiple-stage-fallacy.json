@@ -18,13 +18,12 @@
   "platform": "Astral Codex Ten",
   "published": "2026-12-07",
   "explains": [
+    "forecasting",
     "risk-analysis"
   ],
   "comments_on": [
     "ai-risk-skepticism",
     "human-extinction"
   ],
-  "evidence_for": [
-    "forecasting"
-  ]
+  "evidence_for": []
 }

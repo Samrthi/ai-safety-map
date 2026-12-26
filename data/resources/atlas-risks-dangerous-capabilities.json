@@ -16,11 +16,11 @@
   "platform": "AI Safety Atlas",
   "published": "2025",
   "explains": [
+    "capabilities",
     "situational-awareness",
     "deception",
     "power-seeking",
-    "ai-agents",
-    "capabilities"
+    "ai-agents"
   ],
   "comments_on": [],
   "evidence_for": []

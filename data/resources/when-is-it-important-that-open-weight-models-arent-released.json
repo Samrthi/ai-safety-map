@@ -12,14 +12,13 @@
   ],
   "platform": "LessWrong",
   "published": "2025-06-09",
-  "explains": [
-    "biological-risk"
-  ],
+  "explains": [],
   "comments_on": [
     "open-weight-models",
     "loss-of-control",
     "frontier-safety-frameworks",
-    "advocacy"
+    "advocacy",
+    "biological-risk"
   ],
   "evidence_for": []
 }

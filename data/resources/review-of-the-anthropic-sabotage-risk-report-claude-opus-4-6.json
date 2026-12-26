@@ -13,8 +13,8 @@
   "platform": "METR",
   "published": "2026-02",
   "explains": [
-    "evaluation-gaming",
-    "ai-auditing"
+    "ai-auditing",
+    "evaluation-gaming"
   ],
   "comments_on": [
     "safety-cases",

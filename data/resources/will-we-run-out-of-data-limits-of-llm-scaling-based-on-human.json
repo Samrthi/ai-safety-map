@@ -18,9 +18,9 @@
   "platform": "arXiv",
   "published": "2022-10-26",
   "explains": [
+    "scaling-laws",
     "forecasting",
     "large-language-models",
-    "scaling-laws",
     "pre-training"
   ],
   "comments_on": [],

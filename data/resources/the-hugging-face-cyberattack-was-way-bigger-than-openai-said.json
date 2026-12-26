@@ -21,7 +21,8 @@
     "rogue-agent-incidents"
   ],
   "comments_on": [
-    "misalignment-risk"
+    "misalignment-risk",
+    "incident-reporting"
   ],
   "evidence_for": [
     "loss-of-control",

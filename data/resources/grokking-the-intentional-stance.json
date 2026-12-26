@@ -13,9 +13,9 @@
   "platform": "LessWrong",
   "published": "2021-08-31",
   "explains": [
+    "machine-understanding",
     "agent-foundations",
-    "goals",
-    "machine-understanding"
+    "goals"
   ],
   "comments_on": [
     "ai-agents"

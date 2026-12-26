@@ -22,6 +22,7 @@
   "platform": "arXiv",
   "published": "2025-08-08",
   "explains": [
+    "misuse-prevention",
     "open-weight-models",
     "biological-risk",
     "data-governance",
@@ -29,7 +30,6 @@
   ],
   "comments_on": [],
   "evidence_for": [
-    "misuse-prevention",
     "pre-training",
     "adversarial-attacks",
     "robustness"

@@ -12,13 +12,12 @@
   ],
   "platform": null,
   "published": "2026-09-14",
-  "explains": [
-    "situational-awareness"
-  ],
+  "explains": [],
   "comments_on": [
     "misalignment-risk",
     "existential-risk",
-    "evaluation-validity"
+    "evaluation-validity",
+    "situational-awareness"
   ],
   "evidence_for": []
 }

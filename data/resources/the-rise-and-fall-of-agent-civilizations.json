@@ -20,8 +20,8 @@
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "reward-hacking",
     "rogue-agent-incidents",
+    "reward-hacking",
     "evaluation-gaming",
     "multi-agent-risks",
     "loss-of-control",

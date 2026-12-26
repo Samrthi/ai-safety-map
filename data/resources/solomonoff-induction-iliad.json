@@ -14,8 +14,8 @@
   "platform": "Iliad Intensive",
   "published": null,
   "explains": [
-    "mathematics-for-machine-learning",
     "agent-foundations",
+    "mathematics-for-machine-learning",
     "generalization"
   ],
   "comments_on": [],

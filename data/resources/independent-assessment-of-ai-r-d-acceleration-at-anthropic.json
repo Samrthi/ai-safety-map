@@ -13,6 +13,7 @@
   "platform": "METR",
   "published": "2026-11-05",
   "explains": [
+    "ai-r-d-automation",
     "ai-auditing",
     "recursive-self-improvement"
   ],
@@ -20,7 +21,6 @@
     "evaluation-validity"
   ],
   "evidence_for": [
-    "ai-r-d-automation",
     "ai-progress",
     "benchmarks"
   ]

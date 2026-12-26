@@ -13,6 +13,7 @@
   "platform": "LessWrong",
   "published": "2023-02-09",
   "explains": [
+    "interpretability",
     "explainable-ai",
     "adversarial-attacks",
     "robustness",
@@ -20,7 +21,6 @@
     "scheming"
   ],
   "comments_on": [
-    "interpretability",
     "mechanistic-interpretability",
     "research-culture"
   ],

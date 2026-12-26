@@ -13,8 +13,8 @@
   "platform": "International AI Safety Report",
   "published": "2026-02",
   "explains": [
-    "capabilities",
     "ai-risk",
+    "capabilities",
     "ai-risk-mitigation",
     "open-weight-models",
     "ai-agents",

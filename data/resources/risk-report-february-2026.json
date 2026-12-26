@@ -13,11 +13,11 @@
   "platform": "Anthropic",
   "published": "2026-02",
   "explains": [
+    "risk-assessment",
     "ai-r-d-automation",
     "biological-risk",
     "frontier-safety-frameworks",
     "misalignment-risk",
-    "risk-assessment",
     "model-weight-security",
     "misuse-prevention",
     "deception",

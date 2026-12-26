@@ -13,8 +13,8 @@
   "platform": "METR",
   "published": "2024-11-12",
   "explains": [
-    "rogue-agent-incidents",
     "loss-of-control",
+    "rogue-agent-incidents",
     "capability-evaluations"
   ],
   "comments_on": [],

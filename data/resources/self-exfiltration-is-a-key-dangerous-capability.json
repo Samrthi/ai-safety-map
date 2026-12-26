@@ -13,8 +13,8 @@
   "platform": "Musings on the Alignment Problem",
   "published": "2023-09-13",
   "explains": [
-    "capability-evaluations",
     "loss-of-control",
+    "capability-evaluations",
     "model-weight-security"
   ],
   "comments_on": [

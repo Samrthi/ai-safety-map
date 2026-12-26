@@ -34,12 +34,12 @@
   "platform": "arXiv",
   "published": "2023-09-29",
   "explains": [
+    "open-weight-models",
     "misuse-risk",
     "release-strategy",
     "foundation-model"
   ],
   "comments_on": [
-    "open-weight-models",
     "model-release",
     "ai-regulation",
     "ai-auditing",

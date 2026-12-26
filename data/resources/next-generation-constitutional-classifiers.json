@@ -13,8 +13,8 @@
   "platform": "Anthropic",
   "published": "2026-01-09",
   "explains": [
-    "jailbreaks",
-    "misuse-prevention"
+    "misuse-prevention",
+    "jailbreaks"
   ],
   "comments_on": [],
   "evidence_for": []

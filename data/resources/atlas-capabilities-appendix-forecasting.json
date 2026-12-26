@@ -16,11 +16,11 @@
   "platform": "AI Safety Atlas",
   "published": "2025",
   "explains": [
+    "forecasting",
     "compute-hardware",
     "semiconductor-supply-chain",
     "ai-investment",
-    "data-centers",
-    "forecasting"
+    "data-centers"
   ],
   "comments_on": [],
   "evidence_for": [

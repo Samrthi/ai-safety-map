@@ -18,12 +18,12 @@
   "platform": "arXiv",
   "published": "2026-01-15",
   "explains": [
+    "pre-training",
     "alignment-research",
     "propensity-evaluations"
   ],
   "comments_on": [],
   "evidence_for": [
-    "pre-training",
     "post-training",
     "emergent-misalignment"
   ]

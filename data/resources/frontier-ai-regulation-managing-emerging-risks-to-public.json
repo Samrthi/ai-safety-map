@@ -36,6 +36,7 @@
   "platform": "arXiv",
   "published": "2023-07-06",
   "explains": [
+    "ai-regulation",
     "regulatory-instruments",
     "unexpected-capabilities",
     "risk-assessment",
@@ -44,7 +45,6 @@
     "capability-evaluations"
   ],
   "comments_on": [
-    "ai-regulation",
     "industry-self-regulation"
   ],
   "evidence_for": []

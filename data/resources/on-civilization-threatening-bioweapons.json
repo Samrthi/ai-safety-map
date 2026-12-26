@@ -13,10 +13,9 @@
   "platform": null,
   "published": null,
   "explains": [
+    "biological-risk",
     "pandemic-preparedness"
   ],
-  "comments_on": [
-    "biological-risk"
-  ],
+  "comments_on": [],
   "evidence_for": []
 }

@@ -15,9 +15,9 @@
   "platform": "Iliad Intensive",
   "published": null,
   "explains": [
+    "generalization",
     "neural-networks",
-    "mathematics-for-machine-learning",
-    "generalization"
+    "mathematics-for-machine-learning"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -12,11 +12,11 @@
   ],
   "platform": null,
   "published": "2026-02-12",
-  "explains": [],
+  "explains": [
+    "society"
+  ],
   "comments_on": [
     "ai-risk-mitigation"
   ],
-  "evidence_for": [
-    "nuclear-risk"
-  ]
+  "evidence_for": []
 }

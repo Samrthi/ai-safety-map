@@ -12,12 +12,11 @@
   ],
   "platform": "YouTube",
   "published": "2019-05-16",
-  "explains": [
-    "risk-analysis"
-  ],
+  "explains": [],
   "comments_on": [
     "ai-risk-skepticism",
-    "uncertainty"
+    "uncertainty",
+    "risk-analysis"
   ],
   "evidence_for": []
 }

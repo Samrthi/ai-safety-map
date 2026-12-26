@@ -13,8 +13,8 @@
   "platform": "Anthropic",
   "published": "2025-10-29",
   "explains": [
-    "model-internals",
     "situational-awareness",
+    "model-internals",
     "mechanistic-interpretability"
   ],
   "comments_on": [],

@@ -15,9 +15,9 @@
   "platform": "OpenAI Alignment Blog",
   "published": "2025-12-18",
   "explains": [
-    "evaluations",
-    "evaluation-gaming",
     "evaluation-methods",
+    "evaluation-gaming",
+    "evaluations",
     "propensity-evaluations"
   ],
   "comments_on": [

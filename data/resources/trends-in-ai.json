@@ -18,6 +18,7 @@
   "comments_on": [],
   "evidence_for": [
     "compute-hardware",
-    "scaling-laws"
+    "scaling-laws",
+    "data-centers"
   ]
 }

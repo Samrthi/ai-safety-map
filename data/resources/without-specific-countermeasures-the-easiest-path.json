@@ -18,8 +18,8 @@
   "platform": "LessWrong",
   "published": "2022-07-18",
   "explains": [
-    "reinforcement-learning-from-human-feedback",
     "scheming",
+    "reinforcement-learning-from-human-feedback",
     "power-seeking",
     "misalignment-risk",
     "deception",

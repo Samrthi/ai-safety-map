@@ -13,11 +13,12 @@
   ],
   "platform": "If Anyone Builds It, Everyone Dies",
   "published": "2025-09-16",
-  "explains": [],
+  "explains": [
+    "ai-safety-via-debate"
+  ],
   "comments_on": [
     "multi-agent-risks",
-    "scalable-oversight",
-    "ai-safety-via-debate"
+    "scalable-oversight"
   ],
   "evidence_for": []
 }

@@ -13,11 +13,10 @@
   "platform": "Anthropic",
   "published": "2026-04-14",
   "explains": [
+    "automated-alignment-research",
     "weak-to-strong-generalization",
     "scalable-oversight"
   ],
   "comments_on": [],
-  "evidence_for": [
-    "automated-alignment-research"
-  ]
+  "evidence_for": []
 }

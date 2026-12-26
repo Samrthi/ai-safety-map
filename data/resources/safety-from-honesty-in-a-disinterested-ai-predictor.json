@@ -28,8 +28,8 @@
   "platform": "arXiv",
   "published": "2026-06-28",
   "explains": [
-    "honesty",
     "safe-by-design-ai",
+    "honesty",
     "misalignment-risk",
     "eliciting-latent-knowledge",
     "goals",

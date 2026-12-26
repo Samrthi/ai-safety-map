@@ -13,11 +13,11 @@
   "platform": "LessWrong",
   "published": "2026-04-07",
   "explains": [
+    "benchmarks",
     "evaluations",
     "evaluation-methods"
   ],
   "comments_on": [
-    "benchmarks",
     "capability-evaluations"
   ],
   "evidence_for": [

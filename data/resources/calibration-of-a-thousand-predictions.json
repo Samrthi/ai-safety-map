@@ -13,12 +13,11 @@
   "platform": "LessWrong",
   "published": "2022-10-12",
   "explains": [
+    "forecasting",
     "epistemics"
   ],
   "comments_on": [
     "cognitive-biases"
   ],
-  "evidence_for": [
-    "forecasting"
-  ]
+  "evidence_for": []
 }

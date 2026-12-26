@@ -13,11 +13,11 @@
   "platform": "Anthropic",
   "published": "2025-02-03",
   "explains": [
+    "misuse-prevention",
     "jailbreaks"
   ],
   "comments_on": [],
   "evidence_for": [
-    "misuse-prevention",
     "red-teaming"
   ]
 }

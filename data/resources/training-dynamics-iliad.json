@@ -13,8 +13,8 @@
   "platform": "Iliad Intensive",
   "published": null,
   "explains": [
-    "neural-networks",
     "training",
+    "neural-networks",
     "generalization"
   ],
   "comments_on": [],

@@ -14,6 +14,7 @@
   "platform": "Anthropic",
   "published": "2026-09-17",
   "explains": [
+    "ai-r-d-automation",
     "ai-agents"
   ],
   "comments_on": [
@@ -21,7 +22,6 @@
     "compute-governance"
   ],
   "evidence_for": [
-    "ai-r-d-automation",
     "monitoring"
   ]
 }

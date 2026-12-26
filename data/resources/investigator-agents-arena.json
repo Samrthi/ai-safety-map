@@ -13,9 +13,9 @@
   "platform": "ARENA",
   "published": null,
   "explains": [
+    "propensity-evaluations",
     "red-teaming",
     "evaluation-methods",
-    "propensity-evaluations",
     "evaluation-validity"
   ],
   "comments_on": [],

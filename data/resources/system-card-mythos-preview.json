@@ -13,9 +13,8 @@
   "platform": "Anthropic",
   "published": "2026-04-07",
   "explains": [
-    "ai-welfare",
-    "misalignment-risk",
     "evaluations",
+    "misalignment-risk",
     "ai-r-d-automation",
     "model-internals",
     "honesty",
@@ -25,7 +24,8 @@
     "capability-evaluations",
     "prompt-injection",
     "internal-deployment",
-    "risk-assessment"
+    "risk-assessment",
+    "ai-welfare"
   ],
   "comments_on": [],
   "evidence_for": [

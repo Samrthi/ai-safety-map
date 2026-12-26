@@ -16,8 +16,8 @@
   "platform": "AI Safety Atlas",
   "published": "2025",
   "explains": [
-    "goal-misgeneralization",
     "generalization",
+    "goal-misgeneralization",
     "training",
     "neural-networks"
   ],

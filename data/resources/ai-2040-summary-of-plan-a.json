@@ -18,11 +18,13 @@
   "platform": null,
   "published": "2026",
   "explains": [
-    "verification",
+    "pacing",
     "global-moratorium",
+    "verification",
     "compute-governance",
     "ai-treaties",
-    "transparency"
+    "transparency",
+    "export-controls"
   ],
   "comments_on": [],
   "evidence_for": []

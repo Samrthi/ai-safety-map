@@ -17,8 +17,8 @@
   "platform": "arXiv",
   "published": "2023-02-02",
   "explains": [
-    "large-language-models",
     "alignment-research",
+    "large-language-models",
     "reinforcement-learning-from-human-feedback",
     "eliciting-latent-knowledge",
     "pre-training",

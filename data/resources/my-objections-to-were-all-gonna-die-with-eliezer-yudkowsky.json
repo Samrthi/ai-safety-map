@@ -12,16 +12,15 @@
   ],
   "platform": "LessWrong",
   "published": "2023-03-21",
-  "explains": [
-    "alignment-research"
-  ],
+  "explains": [],
   "comments_on": [
-    "ai-risk-skepticism",
     "alignment-difficulty",
+    "ai-risk-skepticism",
     "ai-takeoff",
     "generalization",
     "agi",
-    "recursive-self-improvement"
+    "recursive-self-improvement",
+    "alignment-research"
   ],
   "evidence_for": []
 }

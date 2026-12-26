@@ -16,9 +16,9 @@
   "platform": "AI Safety Atlas",
   "published": "2025",
   "explains": [
+    "propensity-evaluations",
     "deception",
     "scheming",
-    "propensity-evaluations",
     "honesty"
   ],
   "comments_on": [],

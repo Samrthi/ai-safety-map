@@ -18,12 +18,12 @@
   "platform": null,
   "published": "2024-02-05",
   "explains": [
+    "capability-evaluations",
     "misuse-risk",
     "unexpected-capabilities"
   ],
   "comments_on": [
-    "ai-persuasion",
-    "capability-evaluations"
+    "ai-persuasion"
   ],
   "evidence_for": []
 }
