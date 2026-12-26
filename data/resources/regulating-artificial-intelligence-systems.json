@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://jolt.law.harvard.edu/articles/pdf/v29/29HarvJLTech353.pdf"
+      "url": "https://jolt.law.harvard.edu/articles/pdf/v29/29HarvJLTech353.pdf",
+      "words": 21422
     }
   ],
   "by": [
@@ -12,8 +13,15 @@
   "platform": "Harvard Journal of Law & Technology",
   "published": "2016",
   "explains": [
+    "liability",
     "ai-regulation",
-    "loss-of-control"
+    "loss-of-control",
+    "unexpected-capabilities",
+    "policymaking",
+    "accountability",
+    "ai-risk",
+    "regulatory-instruments",
+    "intelligence"
   ],
   "comments_on": [],
   "evidence_for": []

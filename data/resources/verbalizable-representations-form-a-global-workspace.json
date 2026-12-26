@@ -27,11 +27,19 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-16",
-  "explains": [],
+  "explains": [
+    "model-internals",
+    "ai-consciousness",
+    "interpretability",
+    "mechanistic-interpretability",
+    "personas"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "mechanistic-interpretability",
-    "interpretability",
-    "model-internals"
+    "post-training",
+    "reasoning",
+    "situational-awareness",
+    "honesty",
+    "model-organisms"
   ]
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/1802.07228"
+      "url": "https://arxiv.org/abs/1802.07228",
+      "words": 34831
     }
   ],
   "by": [
@@ -39,8 +40,13 @@
   "explains": [
     "misuse-risk",
     "cyber-risk",
-    "misuse-prevention",
-    "disinformation"
+    "autonomous-weapons",
+    "red-teaming",
+    "disinformation",
+    "adversarial-attacks",
+    "ai-security",
+    "cyber-defense",
+    "misuse-prevention"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://control-inversion.ai/"
+      "url": "https://control-inversion.ai/",
+      "words": 20222
     }
   ],
   "by": [
@@ -11,9 +12,19 @@
   ],
   "platform": null,
   "published": "2025-11-06",
-  "explains": [],
+  "explains": [
+    "loss-of-control",
+    "superintelligence",
+    "ai-control",
+    "recursive-self-improvement",
+    "alignment-research",
+    "reinforcement-learning-from-human-feedback",
+    "power-seeking"
+  ],
   "comments_on": [
-    "loss-of-control"
+    "alignment-difficulty",
+    "ai-race-dynamics",
+    "scalable-oversight"
   ],
   "evidence_for": []
 }

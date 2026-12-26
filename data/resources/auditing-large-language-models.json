@@ -16,7 +16,11 @@
   "platform": "arXiv",
   "published": "2023-02-16",
   "explains": [
-    "ai-auditing"
+    "ai-auditing",
+    "large-language-models",
+    "foundation-model",
+    "corporate-governance",
+    "evaluations"
   ],
   "comments_on": [],
   "evidence_for": []

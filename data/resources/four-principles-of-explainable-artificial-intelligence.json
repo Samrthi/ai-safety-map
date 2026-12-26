@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence"
+      "url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
+      "words": 17058
     }
   ],
   "by": [
@@ -18,7 +19,8 @@
   "platform": "NIST",
   "published": "2021-09-29",
   "explains": [
-    "explainable-ai"
+    "explainable-ai",
+    "interpretability"
   ],
   "comments_on": [],
   "evidence_for": []

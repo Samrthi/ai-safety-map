@@ -35,7 +35,17 @@
   "platform": "arXiv",
   "published": "2021-12-08",
   "explains": [
-    "ai-risk"
+    "ai-risk",
+    "risk-analysis",
+    "ethics",
+    "algorithmic-bias",
+    "economic-disruption",
+    "fairness",
+    "risk-assessment",
+    "hallucination",
+    "disinformation",
+    "value-lock-in",
+    "environmental-impact"
   ],
   "comments_on": [],
   "evidence_for": []

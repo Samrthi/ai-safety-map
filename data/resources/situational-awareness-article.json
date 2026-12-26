@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://situational-awareness.ai/"
+      "url": "https://situational-awareness.ai/",
+      "words": 50693
     }
   ],
   "by": [
@@ -11,10 +12,37 @@
   ],
   "platform": "Leopold Aschenbrenner",
   "published": "2024-06",
-  "explains": [],
-  "comments_on": [
+  "explains": [
+    "intelligence-explosion",
     "agi",
-    "ai-timelines"
+    "ai-timelines",
+    "national-agi-project",
+    "ai-progress",
+    "superintelligence",
+    "ai-agents",
+    "algorithmic-progress",
+    "compute-hardware",
+    "data-centers",
+    "ai-investment",
+    "military-ai",
+    "alignment-difficulty",
+    "us-china-relations",
+    "interpretability",
+    "misalignment-risk",
+    "alignment-research",
+    "model-weight-security",
+    "ai-r-d-automation",
+    "ai-race-dynamics",
+    "geopolitics-of-ai",
+    "forecasting",
+    "ai-takeoff",
+    "recursive-self-improvement"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "ai-security",
+    "frontier-labs"
+  ],
+  "evidence_for": [
+    "weak-to-strong-generalization"
+  ]
 }

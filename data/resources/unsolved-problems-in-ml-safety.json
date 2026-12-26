@@ -18,8 +18,14 @@
   "explains": [
     "ai-safety-field",
     "robustness",
-    "monitoring",
     "alignment-research",
+    "monitoring",
+    "adversarial-attacks",
+    "human-values",
+    "unexpected-capabilities",
+    "honesty",
+    "specification-gaming",
+    "risk-analysis",
     "society"
   ],
   "comments_on": [],

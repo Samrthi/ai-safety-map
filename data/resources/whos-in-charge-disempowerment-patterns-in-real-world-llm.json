@@ -15,9 +15,13 @@
   ],
   "platform": "arXiv",
   "published": "2026-01-27",
-  "explains": [],
+  "explains": [
+    "gradual-disempowerment",
+    "reinforcement-learning-from-human-feedback",
+    "emotional-dependence-on-ai"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "gradual-disempowerment"
+    "sycophancy"
   ]
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2507.06263"
+      "url": "https://arxiv.org/abs/2507.06263",
+      "words": 9106
     }
   ],
   "by": [
@@ -12,9 +13,13 @@
   ],
   "platform": "arXiv",
   "published": "2025-07-07",
-  "explains": [],
+  "explains": [
+    "ai-moral-status",
+    "ai-welfare",
+    "ai-consciousness"
+  ],
   "comments_on": [
-    "ai-welfare"
+    "emotional-dependence-on-ai"
   ],
   "evidence_for": []
 }

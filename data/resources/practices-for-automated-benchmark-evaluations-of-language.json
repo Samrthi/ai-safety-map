@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://doi.org/10.6028/NIST.AI.800-2.ipd"
+      "url": "https://doi.org/10.6028/NIST.AI.800-2.ipd",
+      "words": 12418
     }
   ],
   "by": [
@@ -12,8 +13,11 @@
   "platform": "NIST",
   "published": "2026-01",
   "explains": [
+    "benchmarks",
+    "evaluations",
+    "capability-evaluations",
     "evaluation-methods",
-    "benchmarks"
+    "evaluation-validity"
   ],
   "comments_on": [],
   "evidence_for": []

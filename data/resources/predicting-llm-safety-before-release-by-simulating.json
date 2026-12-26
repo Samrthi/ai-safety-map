@@ -22,9 +22,17 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-08",
-  "explains": [],
+  "explains": [
+    "evaluations",
+    "risk-assessment",
+    "ai-auditing",
+    "forecasting"
+  ],
   "comments_on": [],
   "evidence_for": [
+    "evaluation-gaming",
+    "evaluation-validity",
+    "situational-awareness",
     "evaluation-methods"
   ]
 }

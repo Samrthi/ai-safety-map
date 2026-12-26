@@ -25,11 +25,16 @@
   ],
   "platform": "arXiv",
   "published": "2025-10-10",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
     "jailbreaks",
-    "adversarial-attacks",
-    "prompt-injection"
+    "prompt-injection",
+    "adversarial-attacks"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "robustness"
+  ],
+  "evidence_for": [
+    "red-teaming"
   ]
 }

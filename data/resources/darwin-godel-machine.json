@@ -16,9 +16,14 @@
   ],
   "platform": "arXiv",
   "published": "2025-05-29",
-  "explains": [],
+  "explains": [
+    "recursive-self-improvement",
+    "ai-r-d-automation",
+    "scaffolding",
+    "ai-agents"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "recursive-self-improvement"
+    "hallucination"
   ]
 }

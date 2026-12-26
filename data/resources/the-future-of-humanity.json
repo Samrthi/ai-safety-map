@@ -13,8 +13,14 @@
   "platform": null,
   "published": "2009",
   "explains": [
-    "existential-risk"
+    "existential-risk",
+    "intelligence-explosion",
+    "human-extinction",
+    "ai-futures",
+    "ai-takeoff"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "forecasting"
+  ],
   "evidence_for": []
 }

@@ -16,7 +16,10 @@
   "published": "2026-04-22",
   "explains": [],
   "comments_on": [
-    "risk-communication"
+    "risk-communication",
+    "reasoning",
+    "ai-agents",
+    "hallucination"
   ],
   "evidence_for": []
 }

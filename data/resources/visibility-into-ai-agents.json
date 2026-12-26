@@ -25,8 +25,14 @@
   "published": "2024-01-23",
   "explains": [
     "agent-governance",
+    "ai-agents",
     "agent-infrastructure",
-    "monitoring"
+    "accountability",
+    "monitoring",
+    "technical-ai-governance",
+    "compute-governance",
+    "ai-regulation",
+    "misuse-risk"
   ],
   "comments_on": [],
   "evidence_for": []

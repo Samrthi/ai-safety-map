@@ -23,8 +23,23 @@
   "platform": "Lex Fridman Podcast",
   "published": "2024-06-03",
   "explains": [
+    "superintelligence",
+    "existential-risk",
+    "alignment-difficulty",
+    "loss-of-control",
+    "agi",
+    "deception",
+    "suffering-risk",
+    "recursive-self-improvement",
+    "ai-consciousness",
+    "unexpected-capabilities",
+    "ai-timelines",
     "gradual-disempowerment"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "safe-by-design-ai",
+    "open-weight-models",
+    "pacing"
+  ],
   "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2008.04071"
+      "url": "https://arxiv.org/abs/2008.04071",
+      "words": 31042
     }
   ],
   "by": [
@@ -11,9 +12,13 @@
   ],
   "platform": "arXiv",
   "published": "2020-07-19",
-  "explains": [],
+  "explains": [
+    "alignment-difficulty",
+    "ai-control"
+  ],
   "comments_on": [
-    "alignment-difficulty"
+    "loss-of-control",
+    "existential-risk"
   ],
   "evidence_for": []
 }

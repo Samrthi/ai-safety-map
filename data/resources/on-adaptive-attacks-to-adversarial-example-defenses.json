@@ -15,9 +15,13 @@
   ],
   "platform": "arXiv",
   "published": "2020-02-19",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "adversarial-attacks"
-  ]
+  "explains": [
+    "adversarial-attacks",
+    "evaluation-methods"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "robustness"
+  ],
+  "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai"
+      "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
+      "words": 23002
     }
   ],
   "by": [
@@ -12,7 +13,14 @@
   "platform": "European Commission",
   "published": "2019-04-08",
   "explains": [
-    "ethics"
+    "ethics",
+    "ai-governance-in-the-european-union",
+    "transparency",
+    "accountability",
+    "human-values",
+    "fairness",
+    "ai-auditing",
+    "robustness"
   ],
   "comments_on": [],
   "evidence_for": []

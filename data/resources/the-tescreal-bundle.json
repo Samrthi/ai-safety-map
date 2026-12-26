@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://firstmonday.org/ojs/index.php/fm/article/view/13636"
+      "url": "https://firstmonday.org/ojs/index.php/fm/article/view/13636",
+      "words": 21027
     }
   ],
   "by": [
@@ -12,10 +13,19 @@
   ],
   "platform": "First Monday",
   "published": "2024-04-14",
-  "explains": [],
+  "explains": [
+    "agi",
+    "large-language-models",
+    "safety-engineering",
+    "history-of-ai"
+  ],
   "comments_on": [
-    "ai-risk-skepticism",
-    "ai-safety-community"
+    "ai-race-dynamics",
+    "ai-safety-community",
+    "existential-risk",
+    "intelligence",
+    "narrow-ai",
+    "ai-risk-skepticism"
   ],
   "evidence_for": []
 }

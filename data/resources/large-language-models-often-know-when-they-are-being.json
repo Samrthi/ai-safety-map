@@ -16,9 +16,13 @@
   ],
   "platform": "arXiv",
   "published": "2025-05-28",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "evaluation-gaming"
-  ]
+  "explains": [
+    "situational-awareness",
+    "evaluation-gaming",
+    "evaluations"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": []
 }

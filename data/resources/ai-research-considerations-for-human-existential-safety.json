@@ -14,7 +14,19 @@
   "platform": "arXiv",
   "published": "2020-05-30",
   "explains": [
-    "multi-agent-alignment"
+    "existential-risk",
+    "multi-agent-alignment",
+    "alignment-research",
+    "multi-agent-risks",
+    "loss-of-control",
+    "interpretability",
+    "corrigibility",
+    "human-extinction",
+    "scalable-oversight",
+    "agent-foundations",
+    "human-oversight",
+    "risk-communication",
+    "misalignment-risk"
   ],
   "comments_on": [],
   "evidence_for": []

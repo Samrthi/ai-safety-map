@@ -15,7 +15,11 @@
   "published": "2019-09-19",
   "explains": [],
   "comments_on": [
-    "algorithmic-bias"
+    "algorithmic-bias",
+    "data-governance",
+    "fairness"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "mass-surveillance"
+  ]
 }

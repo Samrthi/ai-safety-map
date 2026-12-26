@@ -17,8 +17,15 @@
   ],
   "platform": "WIRED",
   "published": "2000-04-01",
-  "explains": [],
+  "explains": [
+    "existential-risk",
+    "loss-of-control"
+  ],
   "comments_on": [
+    "ai-risk",
+    "misuse-risk",
+    "biological-risk",
+    "human-extinction",
     "history-of-ai-safety"
   ],
   "evidence_for": []

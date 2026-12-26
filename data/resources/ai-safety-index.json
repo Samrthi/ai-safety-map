@@ -12,9 +12,16 @@
   ],
   "platform": "Future of Life Institute",
   "published": "2025-07-17",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "corporate-governance"
-  ]
+  "explains": [
+    "frontier-labs",
+    "corporate-governance",
+    "whistleblowing",
+    "frontier-safety-frameworks",
+    "transparency"
+  ],
+  "comments_on": [
+    "risk-assessment",
+    "existential-risk"
+  ],
+  "evidence_for": []
 }

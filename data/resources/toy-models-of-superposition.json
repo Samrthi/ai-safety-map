@@ -29,6 +29,7 @@
   "published": "2022-09-14",
   "explains": [
     "mechanistic-interpretability",
+    "interpretability",
     "model-internals"
   ],
   "comments_on": [],

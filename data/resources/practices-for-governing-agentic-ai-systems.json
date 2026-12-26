@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems/"
+      "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems/",
+      "words": 12631
     }
   ],
   "by": [
@@ -12,7 +13,15 @@
   "platform": "OpenAI",
   "published": "2023-12-14",
   "explains": [
-    "agent-governance"
+    "agent-governance",
+    "ai-agents",
+    "accountability",
+    "human-oversight",
+    "technological-unemployment",
+    "transparency",
+    "multi-agent-risks",
+    "monitoring",
+    "evaluations"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -12,9 +12,10 @@
   ],
   "platform": "SIGGRAPH",
   "published": "1994",
-  "explains": [],
+  "explains": [
+    "specification-gaming",
+    "neural-networks"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "specification-gaming"
-  ]
+  "evidence_for": []
 }

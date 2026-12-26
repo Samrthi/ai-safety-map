@@ -15,9 +15,17 @@
   ],
   "platform": "Fordham Law Review",
   "published": "2025",
-  "explains": [],
+  "explains": [
+    "agent-governance",
+    "ai-agents",
+    "liability",
+    "alignment-difficulty",
+    "misuse-risk",
+    "alignment-research"
+  ],
   "comments_on": [
-    "alignment-targets"
+    "alignment-targets",
+    "ai-regulation"
   ],
   "evidence_for": []
 }

@@ -13,8 +13,12 @@
   ],
   "platform": "Mute",
   "published": "1995",
-  "explains": [],
+  "explains": [
+    "ai-politics"
+  ],
   "comments_on": [
+    "ai-futures",
+    "economic-inequality",
     "ethics"
   ],
   "evidence_for": []

@@ -12,9 +12,22 @@
   ],
   "platform": "AI as Normal Technology",
   "published": "2026-07-13",
-  "explains": [],
+  "explains": [
+    "economic-disruption",
+    "ai-diffusion",
+    "ai-agents"
+  ],
   "comments_on": [
+    "technological-unemployment",
+    "evaluations",
+    "recursive-self-improvement",
+    "benchmarks",
+    "intelligence",
+    "agi",
+    "superintelligence",
     "enfeeblement"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "capability-evaluations"
+  ]
 }

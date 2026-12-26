@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://saif.google/"
+      "url": "https://saif.google/",
+      "words": 8633
     }
   ],
   "by": [
@@ -12,7 +13,13 @@
   "platform": "Google",
   "published": "2023",
   "explains": [
-    "ai-security"
+    "ai-security",
+    "prompt-injection",
+    "ai-agents",
+    "adversarial-attacks",
+    "frontier-safety-frameworks",
+    "agent-infrastructure",
+    "ai-applications"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -13,9 +13,14 @@
   ],
   "platform": "Forethought",
   "published": "2025-08-03",
-  "explains": [],
+  "explains": [
+    "positive-futures",
+    "population-ethics",
+    "moral-theories",
+    "moral-uncertainty"
+  ],
   "comments_on": [
-    "positive-futures"
+    "ai-moral-status"
   ],
   "evidence_for": []
 }

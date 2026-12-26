@@ -45,7 +45,10 @@
   "platform": "arXiv",
   "published": "2025-10-21",
   "explains": [
-    "agi"
+    "agi",
+    "capability-evaluations",
+    "intelligence",
+    "reasoning"
   ],
   "comments_on": [],
   "evidence_for": []

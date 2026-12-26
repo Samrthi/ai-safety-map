@@ -15,10 +15,14 @@
   ],
   "platform": "arXiv",
   "published": "2023-05-07",
-  "explains": [],
+  "explains": [
+    "honesty",
+    "explainable-ai",
+    "reasoning"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "honesty",
+    "algorithmic-bias",
     "chain-of-thought-monitoring"
   ]
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://intelligence.org/files/TechnicalAgenda.pdf"
+      "url": "https://intelligence.org/files/TechnicalAgenda.pdf",
+      "words": 11061
     }
   ],
   "by": [
@@ -13,7 +14,14 @@
   "platform": "MIRI",
   "published": "2017",
   "explains": [
-    "agent-foundations"
+    "agent-foundations",
+    "alignment-research",
+    "decision-theory",
+    "alignment-difficulty",
+    "alignment-targets",
+    "corrigibility",
+    "superintelligence",
+    "prioritization"
   ],
   "comments_on": [],
   "evidence_for": []

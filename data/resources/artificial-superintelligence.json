@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.rand.org/pubs/perspectives/PEA5105-1.html"
+      "url": "https://www.rand.org/pubs/perspectives/PEA5105-1.html",
+      "words": 13799
     }
   ],
   "by": [
@@ -22,9 +23,16 @@
   ],
   "platform": "RAND",
   "published": "2026-09-15",
-  "explains": [],
-  "comments_on": [
-    "endgame-strategies"
+  "explains": [
+    "endgame-strategies",
+    "superintelligence",
+    "geopolitics-of-ai",
+    "deterrence",
+    "uncertainty",
+    "international-cooperation",
+    "global-moratorium",
+    "existential-risk"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

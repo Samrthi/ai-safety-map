@@ -19,9 +19,14 @@
   ],
   "platform": "arXiv",
   "published": "2023-09-01",
-  "explains": [],
+  "explains": [
+    "situational-awareness",
+    "pre-training",
+    "scheming",
+    "generalization"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "situational-awareness"
+    "reward-hacking"
   ]
 }

@@ -17,9 +17,17 @@
   ],
   "platform": "LessWrong",
   "published": "2026-12-10",
-  "explains": [],
-  "comments_on": [
-    "global-moratorium"
+  "explains": [
+    "global-moratorium",
+    "compute-governance",
+    "verification",
+    "ai-timelines",
+    "ai-politics",
+    "alignment-difficulty",
+    "ai-race-dynamics",
+    "us-china-relations",
+    "ai-treaties"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

@@ -17,9 +17,13 @@
   ],
   "platform": "arXiv",
   "published": "2024-06-02",
-  "explains": [],
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "mechanistic-interpretability"
+    "reasoning",
+    "model-internals"
   ]
 }

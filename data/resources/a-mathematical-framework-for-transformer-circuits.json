@@ -37,7 +37,10 @@
   "platform": "Transformer Circuits",
   "published": "2021-12-22",
   "explains": [
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "transformers",
+    "model-internals",
+    "interpretability"
   ],
   "comments_on": [],
   "evidence_for": []

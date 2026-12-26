@@ -21,9 +21,14 @@
   ],
   "platform": "arXiv",
   "published": "2025-10-29",
-  "explains": [],
+  "explains": [
+    "economic-disruption",
+    "ai-applications",
+    "policymaking"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "technological-unemployment"
+    "technological-unemployment",
+    "ai-diffusion"
   ]
 }

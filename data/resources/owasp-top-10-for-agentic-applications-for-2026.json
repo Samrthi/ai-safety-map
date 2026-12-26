@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/",
+      "words": 13820
     }
   ],
   "by": [
@@ -12,6 +13,12 @@
   "platform": "OWASP",
   "published": "2025-12-10",
   "explains": [
+    "ai-security",
+    "ai-agents",
+    "prompt-injection",
+    "supply-chain-security",
+    "multi-agent-risks",
+    "rogue-agent-incidents",
     "agent-governance"
   ],
   "comments_on": [],

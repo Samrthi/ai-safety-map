@@ -27,10 +27,20 @@
   ],
   "platform": "arXiv",
   "published": "2024-10-28",
-  "explains": [],
+  "explains": [
+    "evaluations",
+    "evaluation-gaming",
+    "capability-evaluations",
+    "capability-elicitation",
+    "scheming",
+    "monitoring",
+    "misalignment-risk",
+    "ai-control"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "propensity-evaluations",
-    "evaluation-gaming"
+    "ai-persuasion",
+    "human-oversight",
+    "propensity-evaluations"
   ]
 }

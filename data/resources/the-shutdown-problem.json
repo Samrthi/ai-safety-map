@@ -13,7 +13,12 @@
   "platform": "Alignment Forum",
   "published": "2024-02-23",
   "explains": [
-    "corrigibility"
+    "corrigibility",
+    "decision-theory",
+    "goal-misgeneralization",
+    "scheming",
+    "reinforcement-learning",
+    "alignment-difficulty"
   ],
   "comments_on": [],
   "evidence_for": []

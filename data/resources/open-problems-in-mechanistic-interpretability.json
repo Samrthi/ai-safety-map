@@ -41,7 +41,11 @@
   "platform": "arXiv",
   "published": "2025-01-27",
   "explains": [
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "model-internals",
+    "interpretability",
+    "sparse-autoencoders",
+    "ai-for-science"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.rand.org/pubs/research_reports/RRA4704-1.html"
+      "url": "https://www.rand.org/pubs/research_reports/RRA4704-1.html",
+      "words": 10377
     }
   ],
   "by": [
@@ -16,7 +17,10 @@
   "platform": "RAND",
   "published": "2026-08-25",
   "explains": [
-    "model-weight-security"
+    "model-weight-security",
+    "ai-security",
+    "insider-threat",
+    "ai-auditing"
   ],
   "comments_on": [],
   "evidence_for": []

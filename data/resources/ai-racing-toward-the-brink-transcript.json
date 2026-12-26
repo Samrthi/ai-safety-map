@@ -13,8 +13,18 @@
   "platform": "MIRI",
   "published": "2018-02-28",
   "explains": [
-    "alignment-difficulty"
+    "alignment-difficulty",
+    "misalignment-risk",
+    "goals",
+    "collective-action-problems",
+    "ai-takeoff",
+    "intelligence",
+    "recursive-self-improvement"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "existential-risk"
+  ],
+  "evidence_for": [
+    "agent-containment"
+  ]
 }

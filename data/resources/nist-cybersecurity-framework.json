@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.nist.gov/cyberframework"
+      "url": "https://www.nist.gov/cyberframework",
+      "words": 9400
     }
   ],
   "by": [
@@ -12,8 +13,8 @@
   "platform": "NIST",
   "published": "2013-11-12",
   "explains": [
-    "ai-security",
-    "cyber-defense"
+    "cyber-defense",
+    "ai-security"
   ],
   "comments_on": [],
   "evidence_for": []

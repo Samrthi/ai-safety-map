@@ -12,11 +12,13 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2025-10-29",
-  "explains": [],
+  "explains": [
+    "model-internals",
+    "interpretability",
+    "representation-engineering"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "situational-awareness",
-    "model-internals",
-    "interpretability"
+    "situational-awareness"
   ]
 }

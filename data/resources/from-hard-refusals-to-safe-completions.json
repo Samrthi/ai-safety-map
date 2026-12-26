@@ -18,11 +18,14 @@
   ],
   "platform": "arXiv",
   "published": "2025-08-12",
-  "explains": [],
+  "explains": [
+    "misuse-prevention",
+    "post-training",
+    "evaluation-methods"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "model-specifications",
-    "misuse-prevention",
-    "post-training"
+    "biological-risk",
+    "model-specifications"
   ]
 }

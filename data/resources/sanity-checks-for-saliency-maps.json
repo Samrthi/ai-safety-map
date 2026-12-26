@@ -17,9 +17,11 @@
   ],
   "platform": "arXiv",
   "published": "2018-10-08",
-  "explains": [],
+  "explains": [
+    "explainable-ai"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "explainable-ai"
+    "interpretability"
   ]
 }

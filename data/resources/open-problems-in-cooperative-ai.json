@@ -20,8 +20,11 @@
   "platform": "arXiv",
   "published": "2020-12-15",
   "explains": [
-    "multi-agent-alignment"
+    "multi-agent-alignment",
+    "collective-action-problems"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "multi-agent-risks"
+  ],
   "evidence_for": []
 }

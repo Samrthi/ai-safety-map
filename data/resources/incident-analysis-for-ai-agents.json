@@ -15,8 +15,12 @@
   "platform": "arXiv",
   "published": "2025-08-19",
   "explains": [
-    "incident-reporting"
+    "incident-reporting",
+    "ai-agents",
+    "organizational-risk"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "prompt-injection"
+  ]
 }

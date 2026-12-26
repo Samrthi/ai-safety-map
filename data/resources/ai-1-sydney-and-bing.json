@@ -13,8 +13,16 @@
   "platform": "Don't Worry About the Vase",
   "published": "2023-02-21",
   "explains": [
+    "personas",
+    "existential-risk",
+    "reinforcement-learning-from-human-feedback",
+    "post-training",
+    "ai-takeoff",
     "ai-applications"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-race-dynamics",
+    "technological-unemployment"
+  ],
   "evidence_for": []
 }

@@ -24,9 +24,22 @@
   ],
   "platform": "arXiv",
   "published": "2025-02-21",
-  "explains": [],
-  "comments_on": [
-    "safe-by-design-ai"
+  "explains": [
+    "safe-by-design-ai",
+    "loss-of-control",
+    "ai-agents",
+    "misalignment-risk",
+    "reward-hacking",
+    "reinforcement-learning",
+    "imitation-learning",
+    "superintelligence",
+    "goals",
+    "specification-gaming",
+    "deception",
+    "multi-agent-risks",
+    "uncertainty",
+    "interpretability"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

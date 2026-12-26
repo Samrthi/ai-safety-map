@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "article",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/"
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+      "words": 16737
     }
   ],
   "by": [
@@ -12,6 +13,7 @@
   "platform": "The Nobel Prize",
   "published": "2009",
   "explains": [
+    "collective-action-problems",
     "policymaking"
   ],
   "comments_on": [],

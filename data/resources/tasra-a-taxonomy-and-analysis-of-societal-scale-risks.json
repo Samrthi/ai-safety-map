@@ -14,8 +14,19 @@
   "platform": "arXiv",
   "published": "2023-06-12",
   "explains": [
-    "ai-risk"
+    "ai-risk",
+    "systemic-risk",
+    "multi-agent-risks",
+    "organizational-risk",
+    "gradual-disempowerment",
+    "misuse-risk",
+    "military-ai",
+    "collective-action-problems",
+    "safe-by-design-ai"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-regulation",
+    "explainable-ai"
+  ],
   "evidence_for": []
 }

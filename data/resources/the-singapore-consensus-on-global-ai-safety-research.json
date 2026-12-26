@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://arxiv.org/abs/2506.20702"
+      "url": "https://arxiv.org/abs/2506.20702",
+      "words": 16289
     }
   ],
   "by": [
@@ -98,6 +99,16 @@
   "platform": "arXiv",
   "published": "2025-06-25",
   "explains": [
+    "ai-safety-field",
+    "ai-control",
+    "risk-assessment",
+    "alignment-research",
+    "interpretability",
+    "loss-of-control",
+    "robustness",
+    "safe-by-design-ai",
+    "monitoring",
+    "evaluations",
     "international-cooperation"
   ],
   "comments_on": [],

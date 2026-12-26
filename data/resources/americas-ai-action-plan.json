@@ -12,9 +12,25 @@
   ],
   "platform": "The White House",
   "published": "2025-07",
-  "explains": [],
+  "explains": [
+    "us-federal-ai-policy",
+    "ai-governance-in-the-united-states",
+    "geopolitics-of-ai",
+    "export-controls",
+    "ai-for-science",
+    "semiconductor-supply-chain",
+    "data-centers",
+    "military-ai",
+    "governments",
+    "evaluations",
+    "technological-unemployment",
+    "compute-governance",
+    "ai-diffusion"
+  ],
   "comments_on": [
-    "us-federal-ai-policy"
+    "open-weight-models",
+    "ai-regulation",
+    "ai-race-dynamics"
   ],
   "evidence_for": []
 }

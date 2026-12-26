@@ -20,9 +20,13 @@
   ],
   "platform": "arXiv",
   "published": "2024-07-05",
-  "explains": [],
+  "explains": [
+    "situational-awareness",
+    "benchmarks",
+    "capability-evaluations"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "situational-awareness"
+    "post-training"
   ]
 }

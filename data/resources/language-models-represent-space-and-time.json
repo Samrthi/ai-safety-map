@@ -13,9 +13,13 @@
   ],
   "platform": "arXiv",
   "published": "2023-10-03",
-  "explains": [],
+  "explains": [
+    "machine-understanding",
+    "model-internals"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "machine-understanding"
+    "interpretability",
+    "mechanistic-interpretability"
   ]
 }

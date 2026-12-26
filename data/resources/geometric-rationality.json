@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://www.lesswrong.com/s/4hmf7rdfuXDJkxhfg"
+      "url": "https://www.lesswrong.com/s/4hmf7rdfuXDJkxhfg",
+      "words": 12743
     }
   ],
   "by": [
@@ -11,9 +12,13 @@
   ],
   "platform": "LessWrong",
   "published": "2022-11-21",
-  "explains": [],
-  "comments_on": [
-    "decision-theory"
+  "explains": [
+    "decision-theory",
+    "reinforcement-learning",
+    "moral-theories",
+    "agent-foundations",
+    "epistemics"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

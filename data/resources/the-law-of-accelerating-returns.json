@@ -12,8 +12,16 @@
   ],
   "platform": "KurzweilAI.net",
   "published": "2001",
-  "explains": [],
+  "explains": [
+    "intelligence-explosion",
+    "ai-futures",
+    "compute-hardware",
+    "superintelligence",
+    "ai-driven-economic-growth"
+  ],
   "comments_on": [
+    "ai-consciousness",
+    "forecasting",
     "ai-takeoff"
   ],
   "evidence_for": []

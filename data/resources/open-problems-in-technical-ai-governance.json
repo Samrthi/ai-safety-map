@@ -45,8 +45,18 @@
   "platform": "arXiv",
   "published": "2024-07-20",
   "explains": [
-    "technical-ai-governance"
+    "technical-ai-governance",
+    "evaluations",
+    "compute-governance",
+    "data-governance",
+    "ai-auditing",
+    "ai-security",
+    "on-chip-controls",
+    "environmental-impact",
+    "evaluation-validity"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "export-controls"
+  ],
   "evidence_for": []
 }

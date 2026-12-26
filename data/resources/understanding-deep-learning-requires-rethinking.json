@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/1611.03530"
+      "url": "https://arxiv.org/abs/1611.03530",
+      "words": 7940
     }
   ],
   "by": [
@@ -15,9 +16,9 @@
   ],
   "platform": "arXiv",
   "published": "2016-11-10",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
     "generalization"
-  ]
+  ],
+  "comments_on": [],
+  "evidence_for": []
 }

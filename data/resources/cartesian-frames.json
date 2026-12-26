@@ -15,7 +15,8 @@
   "platform": "arXiv",
   "published": "2021-09-22",
   "explains": [
-    "agent-foundations"
+    "agent-foundations",
+    "decision-theory"
   ],
   "comments_on": [],
   "evidence_for": []

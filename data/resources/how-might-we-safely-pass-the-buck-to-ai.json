@@ -18,7 +18,10 @@
   "platform": "LessWrong",
   "published": "2025-02-19",
   "explains": [
-    "automated-alignment-research"
+    "automated-alignment-research",
+    "ai-r-d-automation",
+    "ai-control",
+    "capability-evaluations"
   ],
   "comments_on": [],
   "evidence_for": []

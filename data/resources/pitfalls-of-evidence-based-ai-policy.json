@@ -14,9 +14,14 @@
   ],
   "platform": "arXiv",
   "published": "2025-02-13",
-  "explains": [],
+  "explains": [
+    "policymaking",
+    "regulatory-instruments"
+  ],
   "comments_on": [
-    "policymaking"
+    "ai-regulation",
+    "ai-risk-skepticism",
+    "compute-governance"
   ],
   "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final"
+      "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+      "words": 48770
     }
   ],
   "by": [
@@ -19,8 +20,10 @@
   "explains": [
     "adversarial-attacks",
     "ai-security",
+    "jailbreaks",
     "prompt-injection",
-    "jailbreaks"
+    "robustness",
+    "supply-chain-security"
   ],
   "comments_on": [],
   "evidence_for": []

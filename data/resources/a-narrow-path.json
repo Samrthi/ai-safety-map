@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.narrowpath.co/"
+      "url": "https://www.narrowpath.co/",
+      "words": 23893
     }
   ],
   "by": [
@@ -14,9 +15,24 @@
   ],
   "platform": null,
   "published": "2024",
-  "explains": [],
+  "explains": [
+    "superintelligence",
+    "ai-regulation",
+    "agent-containment",
+    "compute-governance",
+    "international-institutions-for-ai",
+    "intelligence",
+    "ai-treaties",
+    "recursive-self-improvement",
+    "positive-futures",
+    "safety-cases",
+    "safe-by-design-ai",
+    "global-moratorium",
+    "safety-engineering",
+    "international-cooperation"
+  ],
   "comments_on": [
-    "global-moratorium"
+    "existential-risk"
   ],
   "evidence_for": []
 }

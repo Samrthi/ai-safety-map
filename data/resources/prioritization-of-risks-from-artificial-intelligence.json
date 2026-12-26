@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2606.04490"
+      "url": "https://arxiv.org/abs/2606.04490",
+      "words": 31106
     }
   ],
   "by": [
@@ -198,7 +199,13 @@
   ],
   "platform": "arXiv",
   "published": "2026-06-03",
-  "explains": [],
+  "explains": [
+    "risk-assessment",
+    "ai-risk",
+    "accountability",
+    "governments",
+    "ai-race-dynamics"
+  ],
   "comments_on": [],
   "evidence_for": [
     "risk-analysis"

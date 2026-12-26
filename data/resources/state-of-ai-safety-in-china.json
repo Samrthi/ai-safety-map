@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://concordia-ai.com/research/state-of-ai-safety-in-china/"
+      "url": "https://concordia-ai.com/research/state-of-ai-safety-in-china/",
+      "words": 11118
     }
   ],
   "by": [
@@ -12,8 +13,17 @@
   "platform": "Concordia AI",
   "published": "2025-07-10",
   "explains": [
-    "ai-governance-in-china"
+    "ai-governance-in-china",
+    "international-cooperation",
+    "alignment-research",
+    "industry-self-regulation",
+    "biological-risk",
+    "ai-regulation",
+    "robustness"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "public-awareness",
+    "frontier-labs"
+  ]
 }

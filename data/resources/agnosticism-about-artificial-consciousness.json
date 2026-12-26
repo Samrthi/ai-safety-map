@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2412.13145"
+      "url": "https://arxiv.org/abs/2412.13145",
+      "words": 12446
     }
   ],
   "by": [
@@ -13,7 +14,9 @@
   "published": "2024-12-17",
   "explains": [],
   "comments_on": [
-    "ai-consciousness"
+    "ai-consciousness",
+    "ai-moral-status",
+    "ai-welfare"
   ],
   "evidence_for": []
 }

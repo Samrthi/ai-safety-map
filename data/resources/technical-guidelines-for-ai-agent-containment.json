@@ -13,8 +13,13 @@
   "platform": "Government of Canada",
   "published": "2026-11-30",
   "explains": [
-    "agent-containment"
+    "agent-containment",
+    "cyber-risk",
+    "safety-engineering",
+    "risk-analysis"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
 }

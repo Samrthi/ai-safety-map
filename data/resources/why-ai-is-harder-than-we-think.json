@@ -12,8 +12,15 @@
   ],
   "platform": "arXiv",
   "published": "2021-04-26",
-  "explains": [],
+  "explains": [
+    "intelligence",
+    "history-of-ai"
+  ],
   "comments_on": [
+    "narrow-ai",
+    "ai-timelines",
+    "agi",
+    "machine-understanding",
     "ai-risk-skepticism"
   ],
   "evidence_for": []

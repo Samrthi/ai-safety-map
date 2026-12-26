@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://rucore.libraries.rutgers.edu/rutgers-lib/40469/"
+      "url": "https://rucore.libraries.rutgers.edu/rutgers-lib/40469/",
+      "words": 81148
     }
   ],
   "by": [
@@ -12,8 +13,17 @@
   "platform": "Rutgers University",
   "published": "2013",
   "explains": [
+    "population-ethics",
+    "existential-risk",
+    "positive-futures",
+    "decision-theory",
+    "cognitive-biases",
+    "moral-theories",
     "prioritization"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "human-extinction",
+    "moral-uncertainty"
+  ],
   "evidence_for": []
 }

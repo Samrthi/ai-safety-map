@@ -17,9 +17,12 @@
   ],
   "platform": "Don't Worry About the Vase",
   "published": "2026-10-22",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "cyber-risk"
+  ],
+  "comments_on": [
+    "export-controls",
+    "ai-agents"
   ],
   "evidence_for": []
 }

@@ -23,7 +23,9 @@
   "platform": "Distill",
   "published": "2020-03-10",
   "explains": [
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "interpretability",
+    "model-internals"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -17,10 +17,20 @@
   ],
   "platform": "Astral Codex Ten",
   "published": "2026-06-11",
-  "explains": [],
-  "comments_on": [
+  "explains": [
+    "ai-timelines",
+    "ai-futures",
     "ai-takeoff",
-    "ai-diffusion"
+    "ai-diffusion",
+    "superintelligence",
+    "forecasting",
+    "recursive-self-improvement",
+    "automated-alignment-research"
+  ],
+  "comments_on": [
+    "existential-risk",
+    "global-moratorium",
+    "misalignment-risk"
   ],
   "evidence_for": []
 }

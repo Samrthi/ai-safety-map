@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html"
+      "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+      "words": 51548
     }
   ],
   "by": [
@@ -15,7 +16,10 @@
   "platform": "RAND",
   "published": "2026-12-10",
   "explains": [
-    "insider-threat"
+    "insider-threat",
+    "frontier-labs",
+    "model-weight-security",
+    "ai-security"
   ],
   "comments_on": [],
   "evidence_for": []

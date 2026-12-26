@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf"
+      "url": "https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf",
+      "words": 18318
     }
   ],
   "by": [
@@ -12,7 +13,18 @@
   "platform": "IMDA Singapore",
   "published": "2026-05-20",
   "explains": [
-    "agent-governance"
+    "agent-governance",
+    "ai-agents",
+    "multi-agent-risks",
+    "corporate-governance",
+    "accountability",
+    "evaluation-methods",
+    "monitoring",
+    "human-oversight",
+    "agent-infrastructure",
+    "transparency",
+    "scaffolding",
+    "organizational-risk"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -19,8 +19,12 @@
   "platform": "LessWrong",
   "published": "2026-12-16",
   "explains": [
-    "scalable-oversight"
+    "scalable-oversight",
+    "ai-safety-via-debate",
+    "alignment-difficulty"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "superintelligence"
+  ],
   "evidence_for": []
 }

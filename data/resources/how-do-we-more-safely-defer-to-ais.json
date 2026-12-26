@@ -19,7 +19,12 @@
   "platform": "LessWrong",
   "published": "2026-02-12",
   "explains": [
-    "corrigibility"
+    "automated-alignment-research",
+    "alignment-research",
+    "alignment-targets",
+    "evaluation-validity",
+    "corrigibility",
+    "alignment-difficulty"
   ],
   "comments_on": [],
   "evidence_for": []

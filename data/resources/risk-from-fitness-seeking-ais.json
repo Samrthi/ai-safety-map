@@ -18,8 +18,17 @@
   "platform": "LessWrong",
   "published": "2026-05-01",
   "explains": [
-    "reward-hacking"
+    "misalignment-risk",
+    "reward-hacking",
+    "goals",
+    "specification-gaming",
+    "scheming",
+    "loss-of-control",
+    "rogue-agent-incidents",
+    "power-seeking"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-control"
+  ],
   "evidence_for": []
 }

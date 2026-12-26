@@ -13,9 +13,10 @@
   ],
   "platform": "PLOS Computational Biology",
   "published": "2017",
-  "explains": [],
-  "comments_on": [
-    "interpretability"
+  "explains": [
+    "interpretability",
+    "mechanistic-interpretability"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

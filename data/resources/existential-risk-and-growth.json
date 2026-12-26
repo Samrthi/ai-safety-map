@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf"
+      "url": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf",
+      "words": 12442
     }
   ],
   "by": [
@@ -13,9 +14,12 @@
   "platform": "Philip Trammell",
   "published": "2026-01-05",
   "explains": [
-    "explosive-growth",
-    "existential-risk"
+    "existential-risk",
+    "risk-analysis",
+    "explosive-growth"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "pacing"
+  ],
   "evidence_for": []
 }

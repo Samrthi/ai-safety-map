@@ -19,7 +19,12 @@
   "platform": "arXiv",
   "published": "2026-07-13",
   "explains": [
-    "ai-control"
+    "ai-control",
+    "insider-threat",
+    "internal-deployment",
+    "monitoring",
+    "chain-of-thought-monitoring",
+    "ai-agents"
   ],
   "comments_on": [],
   "evidence_for": []

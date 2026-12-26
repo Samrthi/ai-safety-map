@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/singapores-approach-to-ai-governance"
+      "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/singapores-approach-to-ai-governance",
+      "words": 16265
     }
   ],
   "by": [
@@ -12,6 +13,14 @@
   "platform": "PDPC Singapore",
   "published": "2020",
   "explains": [
+    "corporate-governance",
+    "industry-self-regulation",
+    "human-oversight",
+    "data-governance",
+    "transparency",
+    "explainable-ai",
+    "ai-auditing",
+    "algorithmic-bias",
     "governments"
   ],
   "comments_on": [],

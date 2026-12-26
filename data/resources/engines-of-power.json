@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2106.04338"
+      "url": "https://arxiv.org/abs/2106.04338",
+      "words": 15710
     }
   ],
   "by": [
@@ -15,6 +16,9 @@
   "explains": [
     "military-ai"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-diffusion",
+    "geopolitics-of-ai"
+  ],
   "evidence_for": []
 }

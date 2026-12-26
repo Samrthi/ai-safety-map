@@ -18,7 +18,11 @@
   "platform": "arXiv",
   "published": "2023-02-23",
   "explains": [
-    "prompt-injection"
+    "prompt-injection",
+    "ai-applications",
+    "cyber-risk",
+    "ai-agents",
+    "adversarial-attacks"
   ],
   "comments_on": [],
   "evidence_for": []

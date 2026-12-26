@@ -13,9 +13,11 @@
   ],
   "platform": "arXiv",
   "published": "2025-03-31",
-  "explains": [],
+  "explains": [
+    "intelligence",
+    "large-language-models",
+    "personas"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "intelligence"
-  ]
+  "evidence_for": []
 }

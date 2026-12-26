@@ -22,7 +22,9 @@
   "platform": "arXiv",
   "published": "2025-03-24",
   "explains": [
-    "prompt-injection"
+    "prompt-injection",
+    "scaffolding",
+    "ai-agents"
   ],
   "comments_on": [],
   "evidence_for": []

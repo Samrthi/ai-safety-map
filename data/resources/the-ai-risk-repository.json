@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2408.12622"
+      "url": "https://arxiv.org/abs/2408.12622",
+      "words": 32713
     }
   ],
   "by": [
@@ -21,7 +22,11 @@
   "platform": "arXiv",
   "published": "2024-08-14",
   "explains": [
-    "ai-risk"
+    "ai-risk",
+    "risk-analysis",
+    "misuse-risk",
+    "misalignment-risk",
+    "multi-agent-risks"
   ],
   "comments_on": [],
   "evidence_for": []

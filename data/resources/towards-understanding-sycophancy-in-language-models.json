@@ -31,8 +31,12 @@
   "platform": "arXiv",
   "published": "2023-10-20",
   "explains": [],
-  "comments_on": [],
+  "comments_on": [
+    "sycophancy",
+    "reinforcement-learning-from-human-feedback"
+  ],
   "evidence_for": [
-    "sycophancy"
+    "specification-gaming",
+    "propensity-evaluations"
   ]
 }

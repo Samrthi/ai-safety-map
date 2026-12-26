@@ -17,8 +17,12 @@
   "platform": null,
   "published": "1946",
   "explains": [
+    "nuclear-risk",
+    "international-cooperation",
     "ai-treaties"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "verification"
+  ],
   "evidence_for": []
 }

@@ -13,8 +13,17 @@
   "platform": "GOV.UK",
   "published": "2023-10",
   "explains": [
+    "ai-futures",
+    "capabilities",
+    "ai-risk",
+    "existential-risk",
+    "unexpected-capabilities",
+    "ai-agents",
+    "ai-diffusion",
     "ai-timelines"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "agi"
+  ],
   "evidence_for": []
 }

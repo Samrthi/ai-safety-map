@@ -35,8 +35,16 @@
   "platform": "arXiv",
   "published": "2025-06-17",
   "explains": [
-    "us-state-ai-laws"
+    "us-state-ai-laws",
+    "transparency",
+    "ai-regulation",
+    "incident-reporting",
+    "whistleblowing",
+    "policymaking"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-auditing",
+    "compute-governance"
+  ],
   "evidence_for": []
 }

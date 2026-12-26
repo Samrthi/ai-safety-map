@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://genai.owasp.org/llm-top-10/"
+      "url": "https://genai.owasp.org/llm-top-10/",
+      "words": 15335
     }
   ],
   "by": [
@@ -14,7 +15,8 @@
   "explains": [
     "ai-security",
     "prompt-injection",
-    "supply-chain-security"
+    "supply-chain-security",
+    "ai-agents"
   ],
   "comments_on": [],
   "evidence_for": []

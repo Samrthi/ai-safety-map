@@ -12,9 +12,18 @@
   ],
   "platform": "OpenAI",
   "published": "2025-08-27",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "evaluations"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
   "evidence_for": [
+    "jailbreaks",
+    "prompt-injection",
+    "hallucination",
+    "deception",
+    "scheming",
     "propensity-evaluations"
   ]
 }

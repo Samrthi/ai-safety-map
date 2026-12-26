@@ -12,9 +12,16 @@
   ],
   "platform": "Noahpinion",
   "published": "2026-09-27",
-  "explains": [],
-  "comments_on": [
-    "intelligence-explosion"
+  "explains": [
+    "intelligence-explosion",
+    "recursive-self-improvement",
+    "ai-progress"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "ai-takeoff"
+  ],
+  "evidence_for": [
+    "ai-r-d-automation",
+    "task-time-horizons"
+  ]
 }

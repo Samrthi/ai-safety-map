@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.un.org/digital-emerging-technologies/global-digital-compact"
+      "url": "https://www.un.org/digital-emerging-technologies/global-digital-compact",
+      "words": 7184
     }
   ],
   "by": [
@@ -12,7 +13,11 @@
   "platform": "United Nations",
   "published": "2024-09",
   "explains": [
-    "international-cooperation"
+    "international-cooperation",
+    "data-governance",
+    "international-institutions-for-ai",
+    "disinformation",
+    "info-defense"
   ],
   "comments_on": [],
   "evidence_for": []

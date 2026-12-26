@@ -36,8 +36,13 @@
   "platform": "arXiv",
   "published": "2023-08-17",
   "explains": [
-    "ai-consciousness"
+    "ai-consciousness",
+    "transformers",
+    "reinforcement-learning"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-moral-status",
+    "large-language-models"
+  ],
   "evidence_for": []
 }

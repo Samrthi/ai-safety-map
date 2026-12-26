@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "words": 8614
     }
   ],
   "by": [
@@ -13,8 +14,10 @@
   "platform": "PMLR",
   "published": "2018-01-21",
   "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "algorithmic-bias"
-  ]
+  "comments_on": [
+    "algorithmic-bias",
+    "fairness",
+    "ai-auditing"
+  ],
+  "evidence_for": []
 }

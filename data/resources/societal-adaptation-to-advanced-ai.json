@@ -22,7 +22,13 @@
   "platform": "arXiv",
   "published": "2024-05-16",
   "explains": [
-    "society"
+    "society",
+    "cyber-risk",
+    "disinformation",
+    "loss-of-control",
+    "info-defense",
+    "ai-diffusion",
+    "ai-risk-mitigation"
   ],
   "comments_on": [],
   "evidence_for": []

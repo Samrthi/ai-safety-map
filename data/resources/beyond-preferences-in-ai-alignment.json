@@ -15,10 +15,17 @@
   ],
   "platform": "arXiv",
   "published": "2024-08-30",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "alignment-targets",
-    "human-values"
+    "alignment-research",
+    "human-values",
+    "reinforcement-learning",
+    "large-language-models"
+  ],
+  "comments_on": [
+    "decision-theory",
+    "reinforcement-learning-from-human-feedback",
+    "agent-foundations"
   ],
   "evidence_for": []
 }

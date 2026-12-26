@@ -33,9 +33,12 @@
   ],
   "platform": "arXiv",
   "published": "2022-03-29",
-  "explains": [],
+  "explains": [
+    "scaling-laws",
+    "pre-training"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "scaling-laws"
+    "large-language-models"
   ]
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://nickbostrom.com/papers/vulnerable.pdf"
+      "url": "https://nickbostrom.com/papers/vulnerable.pdf",
+      "words": 22984
     }
   ],
   "by": [
@@ -13,9 +14,14 @@
   "published": "2019-11",
   "explains": [
     "existential-risk",
-    "misuse-risk",
-    "mass-surveillance"
+    "mass-surveillance",
+    "nuclear-risk",
+    "biological-risk",
+    "collective-action-problems",
+    "misuse-risk"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "international-cooperation"
+  ],
   "evidence_for": []
 }

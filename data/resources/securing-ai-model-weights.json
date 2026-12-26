@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html"
+      "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+      "words": 55331
     }
   ],
   "by": [
@@ -17,7 +18,10 @@
   "platform": "RAND",
   "published": "2024-05-30",
   "explains": [
-    "model-weight-security"
+    "model-weight-security",
+    "ai-security",
+    "supply-chain-security",
+    "insider-threat"
   ],
   "comments_on": [],
   "evidence_for": []

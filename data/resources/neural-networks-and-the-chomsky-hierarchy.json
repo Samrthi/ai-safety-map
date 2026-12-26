@@ -23,8 +23,14 @@
   "platform": "arXiv",
   "published": "2022-07-05",
   "explains": [],
-  "comments_on": [],
+  "comments_on": [
+    "generalization",
+    "scaling-laws"
+  ],
   "evidence_for": [
+    "transformers",
+    "neural-networks",
+    "interpretability",
     "reasoning"
   ]
 }

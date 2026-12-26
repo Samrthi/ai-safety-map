@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://model-spec.openai.com/"
+      "url": "https://model-spec.openai.com/",
+      "words": 15579
     }
   ],
   "by": [
@@ -12,7 +13,12 @@
   "platform": "OpenAI",
   "published": "2024-05",
   "explains": [
-    "model-specifications"
+    "model-specifications",
+    "honesty",
+    "prompt-injection",
+    "ai-agents",
+    "misuse-prevention",
+    "corrigibility"
   ],
   "comments_on": [],
   "evidence_for": []

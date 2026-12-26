@@ -26,9 +26,12 @@
   ],
   "platform": "arXiv",
   "published": "2025-02-03",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "agent-governance"
-  ]
+  "explains": [
+    "ai-agents"
+  ],
+  "comments_on": [
+    "agent-governance",
+    "transparency"
+  ],
+  "evidence_for": []
 }

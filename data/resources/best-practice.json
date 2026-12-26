@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a61e3fdec2b87a8f5658105_Network%20Best%20Practice.pdf"
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a61e3fdec2b87a8f5658105_Network%20Best%20Practice.pdf",
+      "words": 7273
     }
   ],
   "by": [
@@ -12,6 +13,12 @@
   "platform": null,
   "published": "2026-07",
   "explains": [
+    "evaluation-methods",
+    "evaluations",
+    "capability-elicitation",
+    "benchmarks",
+    "capability-evaluations",
+    "evaluation-validity",
     "governments"
   ],
   "comments_on": [],

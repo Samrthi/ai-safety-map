@@ -20,9 +20,13 @@
   ],
   "platform": "arXiv",
   "published": "2022-12-07",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "eliciting-latent-knowledge"
-  ]
+  "explains": [
+    "eliciting-latent-knowledge",
+    "model-internals",
+    "interpretability"
+  ],
+  "comments_on": [
+    "honesty"
+  ],
+  "evidence_for": []
 }

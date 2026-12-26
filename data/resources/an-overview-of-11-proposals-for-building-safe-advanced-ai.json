@@ -13,8 +13,17 @@
   "platform": "arXiv",
   "published": "2020-12-04",
   "explains": [
-    "alignment-research"
+    "alignment-research",
+    "scalable-oversight",
+    "ai-safety-via-debate",
+    "interpretability",
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning",
+    "imitation-learning",
+    "mesa-optimization"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "deception"
+  ],
   "evidence_for": []
 }

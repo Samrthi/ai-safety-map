@@ -13,8 +13,11 @@
   "platform": "LessWrong",
   "published": "2021-11-08",
   "explains": [
-    "goal-misgeneralization",
-    "alignment-research"
+    "alignment-research",
+    "training",
+    "safety-cases",
+    "interpretability",
+    "goal-misgeneralization"
   ],
   "comments_on": [],
   "evidence_for": []

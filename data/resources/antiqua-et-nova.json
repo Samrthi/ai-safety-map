@@ -12,8 +12,20 @@
   ],
   "platform": "The Holy See",
   "published": "2025-01-28",
-  "explains": [],
+  "explains": [
+    "intelligence",
+    "ai-applications",
+    "environmental-impact"
+  ],
   "comments_on": [
+    "ethics",
+    "technological-unemployment",
+    "military-ai",
+    "mass-surveillance",
+    "economic-disruption",
+    "emotional-dependence-on-ai",
+    "autonomous-weapons",
+    "disinformation",
     "international-cooperation"
   ],
   "evidence_for": []

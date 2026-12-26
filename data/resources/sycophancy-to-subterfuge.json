@@ -25,10 +25,16 @@
   ],
   "platform": "arXiv",
   "published": "2024-06-14",
-  "explains": [],
+  "explains": [
+    "reward-hacking",
+    "specification-gaming",
+    "reinforcement-learning",
+    "misalignment-risk",
+    "goal-misgeneralization"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "reward-hacking",
-    "specification-gaming"
+    "emergent-misalignment",
+    "sycophancy"
   ]
 }

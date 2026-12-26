@@ -12,9 +12,12 @@
   ],
   "platform": "arXiv",
   "published": "2026-12-10",
-  "explains": [],
+  "explains": [
+    "multi-agent-risks",
+    "multi-agent-alignment"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "multi-agent-risks"
+    "monitoring"
   ]
 }

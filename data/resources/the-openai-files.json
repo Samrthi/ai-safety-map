@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.openaifiles.org/"
+      "url": "https://www.openaifiles.org/",
+      "words": 28094
     }
   ],
   "by": [
@@ -14,7 +15,12 @@
   "published": "2025-06-18",
   "explains": [],
   "comments_on": [
-    "corporate-governance"
+    "corporate-governance",
+    "frontier-labs",
+    "industry-self-regulation"
   ],
-  "evidence_for": []
+  "evidence_for": [
+    "whistleblowing",
+    "frontier-safety-frameworks"
+  ]
 }

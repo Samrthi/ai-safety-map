@@ -14,9 +14,15 @@
   ],
   "platform": "arXiv",
   "published": "2023-04-23",
-  "explains": [],
+  "explains": [
+    "economic-disruption",
+    "ai-applications",
+    "economic-inequality",
+    "large-language-models"
+  ],
   "comments_on": [],
   "evidence_for": [
+    "enfeeblement",
     "technological-unemployment"
   ]
 }

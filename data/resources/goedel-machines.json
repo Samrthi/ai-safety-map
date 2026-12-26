@@ -13,7 +13,8 @@
   "platform": "arXiv",
   "published": "2003-09-25",
   "explains": [
-    "recursive-self-improvement"
+    "recursive-self-improvement",
+    "reinforcement-learning"
   ],
   "comments_on": [],
   "evidence_for": []

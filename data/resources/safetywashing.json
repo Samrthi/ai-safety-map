@@ -23,10 +23,18 @@
   ],
   "platform": "arXiv",
   "published": "2024-07-31",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
     "safety-benchmarks",
+    "evaluation-validity",
+    "ai-safety-field",
+    "benchmarks",
+    "robustness",
     "industry-self-regulation"
+  ],
+  "comments_on": [
+    "alignment-research"
+  ],
+  "evidence_for": [
+    "scalable-oversight"
   ]
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en"
+      "url": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en",
+      "words": 39387
     }
   ],
   "by": [
@@ -11,9 +12,11 @@
   ],
   "platform": "European Commission",
   "published": "2024-09-09",
-  "explains": [],
-  "comments_on": [
-    "ai-governance-in-the-european-union"
+  "explains": [
+    "ai-governance-in-the-european-union",
+    "semiconductor-supply-chain",
+    "ai-applications"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

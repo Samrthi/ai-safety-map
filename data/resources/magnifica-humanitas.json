@@ -17,8 +17,16 @@
   ],
   "platform": "The Holy See",
   "published": "2026-05-15",
-  "explains": [],
+  "explains": [
+    "ethics",
+    "autonomous-weapons",
+    "economic-disruption"
+  ],
   "comments_on": [
+    "military-ai",
+    "technological-unemployment",
+    "accountability",
+    "info-defense",
     "history-of-ai-safety"
   ],
   "evidence_for": []

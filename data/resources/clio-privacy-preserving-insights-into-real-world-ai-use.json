@@ -32,9 +32,14 @@
   ],
   "platform": "arXiv",
   "published": "2024-12-18",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
     "monitoring"
+  ],
+  "comments_on": [
+    "transparency"
+  ],
+  "evidence_for": [
+    "ai-diffusion",
+    "misuse-prevention"
   ]
 }

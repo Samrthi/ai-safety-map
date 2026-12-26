@@ -15,8 +15,28 @@
   "platform": "arXiv",
   "published": "2026-02-24",
   "explains": [
-    "ai-driven-economic-growth"
+    "economic-disruption",
+    "ai-agents",
+    "human-oversight",
+    "systemic-risk",
+    "ai-investment",
+    "policymaking",
+    "ai-driven-economic-growth",
+    "agent-infrastructure",
+    "economic-inequality",
+    "liability",
+    "agi",
+    "specification-gaming",
+    "ai-race-dynamics",
+    "organizational-risk",
+    "enfeeblement",
+    "gradual-disempowerment"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "open-weight-models"
+  ],
+  "evidence_for": [
+    "technological-unemployment",
+    "deception"
+  ]
 }

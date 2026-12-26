@@ -12,9 +12,15 @@
   ],
   "platform": "arXiv",
   "published": "2026-02-16",
-  "explains": [],
+  "explains": [
+    "nuclear-risk",
+    "military-ai",
+    "evaluation-methods"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "nuclear-risk"
+    "reasoning",
+    "deception",
+    "multi-agent-risks"
   ]
 }

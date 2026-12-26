@@ -12,9 +12,14 @@
   ],
   "platform": "Human Rights Watch",
   "published": "2012-11-19",
-  "explains": [],
+  "explains": [
+    "autonomous-weapons",
+    "military-ai"
+  ],
   "comments_on": [
-    "autonomous-weapons"
+    "accountability",
+    "ai-treaties",
+    "human-oversight"
   ],
   "evidence_for": []
 }

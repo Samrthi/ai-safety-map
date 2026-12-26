@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai"
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "words": 19174
     }
   ],
   "by": [
@@ -12,10 +13,18 @@
   "platform": "European Commission",
   "published": "2025-07-10",
   "explains": [
-    "ai-governance-in-the-european-union",
     "eu-ai-act",
+    "transparency",
+    "copyright",
     "frontier-safety-frameworks",
-    "copyright"
+    "ai-governance-in-the-european-union",
+    "incident-reporting",
+    "ai-security",
+    "corporate-governance",
+    "systemic-risk",
+    "risk-assessment",
+    "evaluations",
+    "model-weight-security"
   ],
   "comments_on": [],
   "evidence_for": []

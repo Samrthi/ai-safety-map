@@ -15,7 +15,10 @@
   "platform": "arXiv",
   "published": "2023-05-25",
   "explains": [
-    "personas"
+    "personas",
+    "large-language-models",
+    "deception",
+    "hallucination"
   ],
   "comments_on": [],
   "evidence_for": []

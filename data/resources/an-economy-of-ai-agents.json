@@ -14,8 +14,17 @@
   "platform": "arXiv",
   "published": "2025-09-01",
   "explains": [
+    "ai-agents",
+    "agent-governance",
+    "agent-infrastructure",
+    "liability",
+    "systemic-risk",
     "multi-agent-alignment"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "transparency"
+  ],
+  "evidence_for": [
+    "multi-agent-risks"
+  ]
 }

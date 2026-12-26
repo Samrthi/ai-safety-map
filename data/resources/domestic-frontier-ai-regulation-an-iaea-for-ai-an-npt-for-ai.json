@@ -13,10 +13,19 @@
   "platform": "arXiv",
   "published": "2025-07-08",
   "explains": [
+    "compute-governance",
     "international-institutions-for-ai",
+    "international-cooperation",
     "ai-treaties",
-    "ai-regulation"
+    "export-controls",
+    "on-chip-controls",
+    "verification",
+    "ai-regulation",
+    "geopolitics-of-ai",
+    "evaluations"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "national-agi-project"
+  ],
   "evidence_for": []
 }

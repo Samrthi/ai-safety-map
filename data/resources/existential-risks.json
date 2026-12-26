@@ -14,8 +14,12 @@
   "published": "2001",
   "explains": [
     "existential-risk",
-    "human-extinction"
+    "human-extinction",
+    "nuclear-risk",
+    "risk-analysis"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "international-cooperation"
+  ],
   "evidence_for": []
 }

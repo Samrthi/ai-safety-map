@@ -19,9 +19,10 @@
   "published": "2016-06-21",
   "explains": [
     "alignment-research",
-    "reward-hacking",
     "specification-gaming",
+    "reward-hacking",
     "scalable-oversight",
+    "robustness",
     "reinforcement-learning",
     "generalization"
   ],

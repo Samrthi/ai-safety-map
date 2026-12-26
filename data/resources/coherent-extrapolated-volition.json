@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://intelligence.org/files/CEV.pdf"
+      "url": "https://intelligence.org/files/CEV.pdf",
+      "words": 17186
     }
   ],
   "by": [
@@ -12,7 +13,10 @@
   "platform": "MIRI",
   "published": "2004",
   "explains": [
-    "alignment-targets"
+    "alignment-targets",
+    "alignment-research",
+    "alignment-difficulty",
+    "human-values"
   ],
   "comments_on": [],
   "evidence_for": []

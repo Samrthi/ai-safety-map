@@ -16,7 +16,10 @@
   "platform": "arXiv",
   "published": "2023-12-12",
   "explains": [
-    "ai-control"
+    "ai-control",
+    "monitoring",
+    "evaluation-methods",
+    "human-oversight"
   ],
   "comments_on": [],
   "evidence_for": []

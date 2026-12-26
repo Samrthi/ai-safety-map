@@ -61,9 +61,20 @@
   ],
   "platform": "arXiv",
   "published": "2022-11-16",
-  "explains": [],
+  "explains": [
+    "benchmarks",
+    "evaluations",
+    "large-language-models",
+    "capability-evaluations",
+    "robustness",
+    "fairness",
+    "evaluation-validity"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "benchmarks"
+    "capability-elicitation",
+    "disinformation",
+    "copyright",
+    "reasoning"
   ]
 }

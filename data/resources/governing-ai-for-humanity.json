@@ -13,8 +13,14 @@
   "platform": "United Nations",
   "published": "2024-09",
   "explains": [
-    "international-institutions-for-ai"
+    "international-institutions-for-ai",
+    "international-cooperation",
+    "international-community",
+    "data-governance",
+    "benefit-sharing"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "accountability"
+  ],
   "evidence_for": []
 }

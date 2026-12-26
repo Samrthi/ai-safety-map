@@ -19,7 +19,10 @@
   "platform": "arXiv",
   "published": "2025-03-12",
   "explains": [
-    "safety-cases"
+    "safety-cases",
+    "ethics",
+    "foundation-model",
+    "safety-engineering"
   ],
   "comments_on": [],
   "evidence_for": []

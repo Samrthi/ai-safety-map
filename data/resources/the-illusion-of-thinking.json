@@ -18,8 +18,11 @@
   "platform": "arXiv",
   "published": "2025-06-07",
   "explains": [],
-  "comments_on": [],
-  "evidence_for": [
-    "reasoning"
-  ]
+  "comments_on": [
+    "reasoning",
+    "generalization",
+    "evaluation-validity",
+    "benchmarks"
+  ],
+  "evidence_for": []
 }

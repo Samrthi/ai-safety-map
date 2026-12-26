@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2608.14426"
+      "url": "https://arxiv.org/abs/2608.14426",
+      "words": 13240
     }
   ],
   "by": [
@@ -11,10 +12,14 @@
   ],
   "platform": "arXiv",
   "published": "2026-08-14",
-  "explains": [],
-  "comments_on": [
+  "explains": [
+    "recursive-self-improvement",
     "intelligence-explosion",
-    "recursive-self-improvement"
+    "ai-r-d-automation",
+    "explosive-growth",
+    "intelligence",
+    "ai-takeoff"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

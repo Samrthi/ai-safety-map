@@ -13,8 +13,12 @@
   "platform": "Robotics and Autonomous Systems",
   "published": "1990",
   "explains": [
+    "machine-understanding",
+    "intelligence",
     "history-of-ai"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "agi"
+  ],
   "evidence_for": []
 }

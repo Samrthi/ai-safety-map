@@ -16,9 +16,10 @@
   ],
   "platform": "arXiv",
   "published": "2016-07-21",
-  "explains": [],
+  "explains": [
+    "algorithmic-bias",
+    "fairness"
+  ],
   "comments_on": [],
-  "evidence_for": [
-    "algorithmic-bias"
-  ]
+  "evidence_for": []
 }

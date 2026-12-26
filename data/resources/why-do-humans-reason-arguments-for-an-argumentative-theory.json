@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1017/S0140525X10000968"
+      "url": "https://doi.org/10.1017/S0140525X10000968",
+      "words": 9503
     }
   ],
   "by": [
@@ -13,7 +14,8 @@
   "platform": "Behavioral and Brain Sciences",
   "published": "2011-03-29",
   "explains": [
-    "epistemics"
+    "epistemics",
+    "cognitive-biases"
   ],
   "comments_on": [],
   "evidence_for": []

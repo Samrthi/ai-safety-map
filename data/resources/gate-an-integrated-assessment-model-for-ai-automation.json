@@ -21,9 +21,15 @@
   "platform": "arXiv",
   "published": "2025-03-06",
   "explains": [
-    "recursive-self-improvement",
-    "ai-timelines"
+    "economic-disruption",
+    "ai-driven-economic-growth",
+    "compute-hardware",
+    "ai-investment",
+    "ai-timelines",
+    "recursive-self-improvement"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "algorithmic-progress"
+  ]
 }

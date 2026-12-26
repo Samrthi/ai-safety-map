@@ -16,9 +16,13 @@
   ],
   "platform": "arXiv",
   "published": "2026-09-22",
-  "explains": [],
+  "explains": [
+    "recursive-self-improvement",
+    "ai-r-d-automation",
+    "scaffolding"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "recursive-self-improvement"
+    "reward-hacking"
   ]
 }

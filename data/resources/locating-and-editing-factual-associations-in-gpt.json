@@ -15,7 +15,12 @@
   ],
   "platform": "arXiv",
   "published": "2022-02-10",
-  "explains": [],
+  "explains": [
+    "mechanistic-interpretability",
+    "model-internals",
+    "interpretability",
+    "transformers"
+  ],
   "comments_on": [],
   "evidence_for": [
     "machine-understanding"

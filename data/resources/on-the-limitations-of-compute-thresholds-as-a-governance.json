@@ -12,9 +12,18 @@
   ],
   "platform": "arXiv",
   "published": "2024-07-08",
-  "explains": [],
+  "explains": [
+    "compute-governance",
+    "unexpected-capabilities",
+    "algorithmic-progress"
+  ],
   "comments_on": [
-    "compute-governance"
+    "scaling-laws",
+    "scaling-hypothesis",
+    "forecasting",
+    "eu-ai-act",
+    "us-federal-ai-policy",
+    "risk-assessment"
   ],
   "evidence_for": []
 }

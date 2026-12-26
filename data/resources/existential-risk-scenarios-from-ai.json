@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://airisk.mit.edu/existential-risks"
+      "url": "https://airisk.mit.edu/existential-risks",
+      "words": 27086
     }
   ],
   "by": [
@@ -31,7 +32,12 @@
   "platform": "MIT AI Risk Repository",
   "published": "2026",
   "explains": [
-    "existential-risk"
+    "existential-risk",
+    "power-seeking",
+    "gradual-disempowerment",
+    "loss-of-control",
+    "concentration-of-power",
+    "military-ai"
   ],
   "comments_on": [],
   "evidence_for": []

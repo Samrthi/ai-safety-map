@@ -12,12 +12,22 @@
   ],
   "platform": "MIRI",
   "published": "2008",
-  "explains": [],
+  "explains": [
+    "misalignment-risk",
+    "existential-risk",
+    "ai-risk",
+    "alignment-difficulty",
+    "ai-takeoff",
+    "alignment-research",
+    "intelligence-explosion",
+    "cognitive-biases",
+    "superintelligence",
+    "recursive-self-improvement",
+    "history-of-ai"
+  ],
   "comments_on": [
     "human-extinction",
-    "misconceptions",
-    "existential-risk",
-    "intelligence-explosion"
+    "misconceptions"
   ],
   "evidence_for": []
 }

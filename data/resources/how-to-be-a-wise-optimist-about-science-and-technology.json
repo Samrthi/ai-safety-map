@@ -12,9 +12,18 @@
   ],
   "platform": "Michael Nielsen",
   "published": "2024-12-01",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "misuse-risk",
+    "existential-risk",
+    "positive-futures",
+    "collective-action-problems",
+    "pandemic-preparedness",
+    "alignment-research"
+  ],
+  "comments_on": [
+    "mass-surveillance",
+    "scaling-hypothesis",
+    "corporate-governance",
     "prioritization"
   ],
   "evidence_for": []

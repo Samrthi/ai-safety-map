@@ -13,10 +13,10 @@
   ],
   "platform": "arXiv",
   "published": "2016-08-16",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
     "adversarial-attacks",
     "robustness"
-  ]
+  ],
+  "comments_on": [],
+  "evidence_for": []
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/"
+      "url": "https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/",
+      "words": 41042
     }
   ],
   "by": [
@@ -14,7 +15,11 @@
   "platform": "ARC",
   "published": "2021-12-14",
   "explains": [
-    "eliciting-latent-knowledge"
+    "eliciting-latent-knowledge",
+    "honesty",
+    "alignment-research",
+    "mesa-optimization",
+    "scalable-oversight"
   ],
   "comments_on": [],
   "evidence_for": []

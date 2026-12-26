@@ -15,6 +15,13 @@
   "explains": [
     "ai-r-d-automation"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "capability-evaluations",
+    "task-time-horizons",
+    "reward-hacking",
+    "capability-elicitation"
+  ]
 }

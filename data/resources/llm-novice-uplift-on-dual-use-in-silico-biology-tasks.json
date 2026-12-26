@@ -30,9 +30,12 @@
   ],
   "platform": "arXiv",
   "published": "2026-02-26",
-  "explains": [],
+  "explains": [
+    "biological-risk",
+    "misuse-risk"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "biological-risk"
+    "evaluation-methods"
   ]
 }

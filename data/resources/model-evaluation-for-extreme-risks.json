@@ -38,8 +38,17 @@
   "platform": "arXiv",
   "published": "2023-05-24",
   "explains": [
-    "capability-evaluations"
+    "capability-evaluations",
+    "propensity-evaluations",
+    "evaluations",
+    "model-release",
+    "transparency",
+    "evaluation-methods",
+    "ai-security"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "evaluation-validity",
+    "frontier-labs"
+  ],
   "evidence_for": []
 }

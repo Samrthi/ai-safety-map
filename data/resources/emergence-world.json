@@ -17,9 +17,16 @@
   ],
   "platform": "arXiv",
   "published": "2026-06-06",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "evaluations",
+    "ai-agents"
+  ],
+  "comments_on": [
+    "multi-agent-alignment",
+    "benchmarks"
+  ],
   "evidence_for": [
-    "multi-agent-risks"
+    "multi-agent-risks",
+    "deception"
   ]
 }

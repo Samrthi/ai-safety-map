@@ -12,9 +12,15 @@
   ],
   "platform": null,
   "published": "1973",
-  "explains": [],
-  "comments_on": [
-    "history-of-ai"
+  "explains": [
+    "history-of-ai",
+    "narrow-ai",
+    "machine-understanding"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "agi"
+  ],
+  "evidence_for": [
+    "ai-applications"
+  ]
 }

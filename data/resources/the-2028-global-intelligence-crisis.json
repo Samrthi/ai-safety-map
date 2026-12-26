@@ -18,9 +18,15 @@
   ],
   "platform": null,
   "published": "2026-02-22",
-  "explains": [],
-  "comments_on": [
-    "economic-disruption"
+  "explains": [
+    "economic-disruption",
+    "technological-unemployment",
+    "systemic-risk",
+    "ai-futures",
+    "economic-inequality",
+    "ai-agents",
+    "policymaking"
   ],
+  "comments_on": [],
   "evidence_for": []
 }
