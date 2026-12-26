@@ -126,7 +126,7 @@ const text = (id, shown = facts(id), mark = '') => row(
 const columns = {
   Text: id => resources[id].title,
   Date: id => resources[id].published,
-  Length: id => main(id).words ?? main(id).minutes,
+  Length: id => main(id).words ?? (main(id).minutes && main(id).minutes * 200), // a minute of audio is about 200 words
   'Curri\u00adculums': times
 }
 const { compare } = new Intl.Collator('en', { numeric: true })
