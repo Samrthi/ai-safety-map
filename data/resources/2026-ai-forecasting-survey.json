@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://forecast2026.ai"
+      "url": "https://forecast2026.ai",
+      "words": 600
     }
   ],
   "by": [
@@ -11,10 +12,12 @@
   ],
   "platform": null,
   "published": "2026",
+  "about": "Reports crowd forecasts from 642 people for end-2026 AI benchmarks, revenues and public opinion, plus median views on human-level AI timing and risk",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
+    "forecasting",
     "ai-timelines",
-    "forecasting"
+    "benchmarks"
   ]
 }

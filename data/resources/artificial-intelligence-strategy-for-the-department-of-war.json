@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://media.defense.gov/2026/Jan/12/2003855671/-1/-1/0/ARTIFICIAL-INTELLIGENCE-STRATEGY-FOR-THE-DEPARTMENT-OF-WAR.PDF"
+      "url": "https://media.defense.gov/2026/Jan/12/2003855671/-1/-1/0/ARTIFICIAL-INTELLIGENCE-STRATEGY-FOR-THE-DEPARTMENT-OF-WAR.PDF",
+      "words": 2800
     }
   ],
   "by": [
@@ -11,9 +12,13 @@
   ],
   "platform": "US Department of War",
   "published": "2026-01-09",
+  "about": "Directs the US Department of War to become AI-first, prioritising speed over caution, with pace-setting projects, rapid model updates and 'any lawful use' contract terms",
   "explains": [
-    "military-ai"
+    "military-ai",
+    "us-federal-ai-policy"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-race-dynamics"
+  ],
   "evidence_for": []
 }

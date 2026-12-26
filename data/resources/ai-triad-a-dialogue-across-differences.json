@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "video",
-      "url": "https://cyber.harvard.edu/events/ai-triad-dialogue-across-differences"
+      "url": "https://cyber.harvard.edu/events/ai-triad-dialogue-across-differences",
+      "minutes": 61
     }
   ],
   "by": [
@@ -12,9 +13,15 @@
   ],
   "platform": "Berkman Klein Center",
   "published": "2025-11-05",
-  "explains": [
-    "ai-politics"
+  "about": "Accelerationists, safetyists and critics debate existential risk, concentration of power, regulation and whether the AI industry is on the right track",
+  "explains": [],
+  "comments_on": [
+    "ai-politics",
+    "concentration-of-power",
+    "ai-race-dynamics",
+    "transparency",
+    "open-weight-models",
+    "explosive-growth"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

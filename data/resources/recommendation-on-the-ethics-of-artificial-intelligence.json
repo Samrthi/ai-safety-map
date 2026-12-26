@@ -11,9 +11,16 @@
   ],
   "platform": "UNESCO",
   "published": "2022-03-09",
+  "about": "Sets the first global standard on AI ethics, adopted by 193 states in 2021: four values, ten human-rights-based principles and policy areas for action",
   "explains": [
     "ethics",
-    "international-cooperation"
+    "ai-regulation",
+    "international-cooperation",
+    "human-values",
+    "accountability",
+    "transparency",
+    "human-oversight",
+    "fairness"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -11,8 +11,11 @@
   ],
   "platform": null,
   "published": "2024",
+  "about": "Presents a precautionary framework for deciding how to treat beings whose sentience is uncertain, including animals, brain-injured patients, organoids and AI",
   "explains": [
-    "ai-moral-status"
+    "ai-moral-status",
+    "ai-consciousness",
+    "moral-uncertainty"
   ],
   "comments_on": [],
   "evidence_for": []

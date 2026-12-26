@@ -11,8 +11,10 @@
   ],
   "platform": "Edward Elgar",
   "published": "2002",
+  "about": "Explains how each technological revolution brings a paradigm shift and a financial bubble and crisis, illustrated with five past revolutions up to the information age",
   "explains": [
-    "ai-investment"
+    "ai-investment",
+    "ai-diffusion"
   ],
   "comments_on": [],
   "evidence_for": []

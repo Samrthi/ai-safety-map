@@ -13,9 +13,17 @@
   ],
   "platform": "YouTube",
   "published": "2023-11-03",
-  "explains": [
-    "benefit-sharing"
+  "about": "Musk's view that superintelligence needs a government referee, and that AI will make jobs optional and bring abundance",
+  "explains": [],
+  "comments_on": [
+    "ai-regulation",
+    "technological-unemployment",
+    "positive-futures",
+    "benefit-sharing",
+    "open-weight-models",
+    "international-cooperation",
+    "deepfakes",
+    "disinformation"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

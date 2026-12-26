@@ -11,8 +11,10 @@
   ],
   "platform": null,
   "published": "1987",
+  "about": "Argues that we understand and predict people and other systems by treating them as rational agents with beliefs and desires",
   "explains": [
-    "machine-understanding"
+    "machine-understanding",
+    "goals"
   ],
   "comments_on": [],
   "evidence_for": []

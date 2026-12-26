@@ -12,9 +12,12 @@
   ],
   "platform": "YouTube",
   "published": "2025-09-22",
-  "explains": [
+  "about": "Argues that controlling smarter AI by dominance will fail, so AI needs a maternal instinct to care about humans",
+  "explains": [],
+  "comments_on": [
+    "alignment-targets",
+    "loss-of-control",
     "alignment-research"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

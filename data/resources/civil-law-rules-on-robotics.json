@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html"
+      "url": "https://www.europarl.europa.eu/doceo/document/TA-8-2017-0051_EN.html",
+      "words": 11000
     }
   ],
   "by": [
@@ -11,9 +12,16 @@
   ],
   "platform": "European Parliament",
   "published": "2017-02-16",
+  "about": "Recommends that the EU adopt civil law rules on robotics and AI: a robot registry, liability and insurance schemes, ethics charter and an EU agency",
   "explains": [
+    "liability",
+    "ai-governance-in-the-european-union",
+    "ai-regulation",
     "ai-moral-status"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "transparency",
+    "technological-unemployment"
+  ],
   "evidence_for": []
 }

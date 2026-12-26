@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training"
+      "url": "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training",
+      "words": 4000
     }
   ],
   "by": [
@@ -13,8 +14,14 @@
   ],
   "platform": "NIST",
   "published": "2026-10-16",
+  "about": "Sets out ten voluntary practices to prepare for, detect, respond to, recover from and report incidents where AI agents take uninstructed actions in training",
   "explains": [
-    "agent-containment"
+    "incident-reporting",
+    "rogue-agent-incidents",
+    "agent-containment",
+    "monitoring",
+    "loss-of-control",
+    "ai-security"
   ],
   "comments_on": [],
   "evidence_for": []

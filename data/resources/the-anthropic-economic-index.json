@@ -11,9 +11,13 @@
   ],
   "platform": "Anthropic",
   "published": null,
+  "about": "Tracks Claude usage by state and country; the December 2026 report finds faster productivity in exposed industries but no clear effect on jobs or pay",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "economic-disruption"
+    "economic-disruption",
+    "ai-diffusion",
+    "technological-unemployment",
+    "ai-driven-economic-growth"
   ]
 }

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "video",
-      "url": "https://www.fastcompany.com/1568187/wozniak-could-computer-make-cup-coffee"
+      "url": "https://www.fastcompany.com/1568187/wozniak-could-computer-make-cup-coffee",
+      "minutes": 2
     }
   ],
   "by": [
@@ -11,9 +12,11 @@
   ],
   "platform": "Fast Company",
   "published": null,
-  "explains": [
-    "agi"
+  "about": "Argues that a computer lacks the human experience to make coffee in a strange kitchen",
+  "explains": [],
+  "comments_on": [
+    "agi",
+    "machine-understanding"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

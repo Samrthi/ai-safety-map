@@ -12,9 +12,14 @@
   ],
   "platform": "TED",
   "published": "2016-09-29",
+  "about": "Argues that superintelligent machines with slightly different goals could destroy us, and that we lack both a plan and the right emotional response",
   "explains": [],
   "comments_on": [
-    "human-extinction"
+    "superintelligence",
+    "human-extinction",
+    "intelligence-explosion",
+    "alignment-difficulty",
+    "ai-race-dynamics"
   ],
   "evidence_for": []
 }

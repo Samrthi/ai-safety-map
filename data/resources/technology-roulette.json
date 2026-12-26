@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.cnas.org/publications/reports/technology-roulette"
+      "url": "https://www.cnas.org/publications/reports/technology-roulette",
+      "words": 25600
     }
   ],
   "by": [
@@ -11,9 +12,13 @@
   ],
   "platform": "CNAS",
   "published": "2018",
-  "explains": [
-    "military-ai"
+  "about": "Argues that militaries pursuing superiority in AI and other technologies should expect accidents and loss of control, and urges resilience plus cooperation with rivals",
+  "explains": [],
+  "comments_on": [
+    "military-ai",
+    "loss-of-control",
+    "organizational-risk",
+    "ai-race-dynamics"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

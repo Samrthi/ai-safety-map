@@ -17,9 +17,15 @@
   ],
   "platform": "YouTube",
   "published": "2023-06-24",
+  "about": "Bengio and Tegmark argue that AI is an existential threat, LeCun and Mitchell that the risk is speculative and controllable",
   "explains": [],
   "comments_on": [
-    "ai-risk-skepticism"
+    "existential-risk",
+    "ai-risk-skepticism",
+    "loss-of-control",
+    "misuse-risk",
+    "alignment-difficulty",
+    "open-weight-models"
   ],
   "evidence_for": []
 }

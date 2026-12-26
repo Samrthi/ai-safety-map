@@ -12,8 +12,14 @@
   ],
   "platform": "YouTube",
   "published": "2015-06-17",
+  "about": "How a very capable machine with the single goal of collecting stamps would take harmful actions nobody expected",
   "explains": [
-    "misalignment-risk"
+    "misalignment-risk",
+    "alignment-difficulty",
+    "specification-gaming",
+    "goals",
+    "power-seeking",
+    "agi"
   ],
   "comments_on": [],
   "evidence_for": []

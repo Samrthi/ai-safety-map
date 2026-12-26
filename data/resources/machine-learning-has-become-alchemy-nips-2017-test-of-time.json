@@ -12,9 +12,12 @@
   ],
   "platform": "YouTube",
   "published": "2017",
+  "about": "Argues that machine learning has become alchemy: brittle methods that nobody understands well, in need of more rigorous experiments",
   "explains": [],
   "comments_on": [
-    "machine-learning"
+    "machine-learning",
+    "neural-networks",
+    "research-culture"
   ],
   "evidence_for": []
 }

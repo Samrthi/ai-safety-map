@@ -12,9 +12,11 @@
   ],
   "platform": "YouTube",
   "published": "2016-11-24",
+  "about": "Claims that we should stop training radiologists because deep learning will outperform them within five to ten years",
   "explains": [],
   "comments_on": [
-    "technological-unemployment"
+    "technological-unemployment",
+    "ai-applications"
   ],
   "evidence_for": []
 }

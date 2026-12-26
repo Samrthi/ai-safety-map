@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://sgp.fas.org/othergov/doe/lanl/docs1/00329010.pdf"
+      "url": "https://sgp.fas.org/othergov/doe/lanl/docs1/00329010.pdf",
+      "words": 6000
     }
   ],
   "by": [
@@ -13,9 +14,13 @@
   ],
   "platform": "Los Alamos",
   "published": "1946",
-  "explains": [],
+  "about": "Finds that a nuclear bomb could not ignite a self-propagating chain reaction in the atmosphere, using calculations that deliberately exaggerate the dangers",
+  "explains": [
+    "risk-analysis"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "risk-analysis"
+    "nuclear-risk",
+    "human-extinction"
   ]
 }

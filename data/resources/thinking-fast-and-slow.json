@@ -11,8 +11,11 @@
   ],
   "platform": null,
   "published": "2011",
+  "about": "How a fast, intuitive and a slow, deliberate system of thought drive our judgments, and where biases and overconfidence come from",
   "explains": [
-    "reasoning"
+    "cognitive-biases",
+    "reasoning",
+    "epistemics"
   ],
   "comments_on": [],
   "evidence_for": []

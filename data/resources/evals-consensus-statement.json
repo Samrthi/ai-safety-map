@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://evals-consensus.ai/endorse/"
+      "url": "https://evals-consensus.ai/endorse/",
+      "words": 900
     }
   ],
   "by": [
@@ -11,8 +12,11 @@
   ],
   "platform": null,
   "published": "2026",
+  "about": "Recommends 27 expert-agreed practices for designing, running, documenting and reporting AI evaluations, drawn from a Delphi process with cross-sector stakeholders",
   "explains": [
-    "evaluations"
+    "evaluations",
+    "evaluation-validity",
+    "evaluation-methods"
   ],
   "comments_on": [],
   "evidence_for": []

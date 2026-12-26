@@ -13,9 +13,15 @@
   ],
   "platform": "AI Now Institute",
   "published": "2025-06",
+  "about": "Argues that AI is about concentration of power in Big Tech, that its benefits are overstated, and that the public should contest it",
   "explains": [],
   "comments_on": [
-    "ai-risk-skepticism"
+    "concentration-of-power",
+    "ai-risk-skepticism",
+    "ai-race-dynamics",
+    "ai-regulation",
+    "ai-investment",
+    "agi"
   ],
   "evidence_for": []
 }

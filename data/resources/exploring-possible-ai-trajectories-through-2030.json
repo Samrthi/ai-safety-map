@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.oecd.org/en/publications/exploring-possible-ai-trajectories-through-2030_cb41117a-en.html"
+      "url": "https://www.oecd.org/en/publications/exploring-possible-ai-trajectories-through-2030_cb41117a-en.html",
+      "words": 26300
     }
   ],
   "by": [
@@ -11,9 +12,15 @@
   ],
   "platform": "OECD",
   "published": "2026-02",
+  "about": "Presents four plausible scenarios for AI progress by 2030, from stalling to accelerating past human capabilities, and stresses experts' high uncertainty",
   "explains": [
-    "ai-timelines"
+    "ai-futures",
+    "ai-timelines",
+    "forecasting",
+    "agi"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "task-time-horizons"
+  ]
 }

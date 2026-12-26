@@ -12,11 +12,15 @@
   ],
   "platform": null,
   "published": "2025",
+  "about": "Argues that superhuman AI built with current methods would kill everyone, because its goals cannot be set reliably, and should be illegal worldwide",
   "explains": [],
   "comments_on": [
     "human-extinction",
+    "alignment-difficulty",
+    "superintelligence",
     "goals",
-    "alignment-difficulty"
+    "power-seeking",
+    "global-moratorium"
   ],
   "evidence_for": []
 }

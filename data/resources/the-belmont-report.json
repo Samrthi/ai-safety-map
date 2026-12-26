@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+      "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+      "words": 5700
     }
   ],
   "by": [
@@ -11,6 +12,7 @@
   ],
   "platform": "US Department of Health and Human Services",
   "published": "1979",
+  "about": "Sets out three ethical principles for human-subjects research, respect for persons, beneficence and justice, and applies them to consent, risk-benefit assessment and subject selection",
   "explains": [
     "ethics"
   ],

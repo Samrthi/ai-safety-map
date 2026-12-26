@@ -11,9 +11,10 @@
   ],
   "platform": "National Academies Press",
   "published": "1966",
-  "explains": [],
-  "comments_on": [
+  "about": "Reports a 1960s US advisory committee's assessment of machine translation and computational linguistics, advising on research funding for government agencies",
+  "explains": [
     "history-of-ai"
   ],
+  "comments_on": [],
   "evidence_for": []
 }
