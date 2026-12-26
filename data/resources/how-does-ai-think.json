@@ -1,0 +1,21 @@
+{
+  "title": "How does AI think?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://bluedot.org/courses/technical-ai-safety/4/1",
+      "words": 168
+    }
+  ],
+  "by": [
+    "bluedot-impact"
+  ],
+  "platform": "BlueDot Impact",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

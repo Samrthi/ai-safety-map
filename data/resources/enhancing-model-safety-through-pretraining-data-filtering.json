@@ -1,0 +1,30 @@
+{
+  "title": "Enhancing model safety through pretraining data filtering",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2025/pretraining-data-filtering/",
+      "words": 2553
+    }
+  ],
+  "by": [
+    "yanda-chen",
+    "mycal-tucker",
+    "nina-panickssery",
+    "tony-wang",
+    "francesco-mosconi",
+    "anjali-gopal",
+    "carson-denison",
+    "linda-petrini"
+  ],
+  "platform": "Alignment Science Blog",
+  "published": "2025-08-19",
+  "explains": [
+    "pre-training",
+    "biological-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "misuse-prevention"
+  ]
+}

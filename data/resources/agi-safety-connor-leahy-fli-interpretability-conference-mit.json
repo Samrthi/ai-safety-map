@@ -1,0 +1,23 @@
+{
+  "title": "AGI Safety | Connor Leahy | FLI Interpretability Conference, MIT | March 2023",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=wKI9hmaIbpg",
+      "minutes": 21
+    }
+  ],
+  "by": [
+    "connor-leahy"
+  ],
+  "platform": "YouTube",
+  "published": "2023-08-25",
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability"
+  ],
+  "comments_on": [
+    "monitoring"
+  ],
+  "evidence_for": []
+}

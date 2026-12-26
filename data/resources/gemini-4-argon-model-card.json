@@ -1,0 +1,24 @@
+{
+  "title": "Gemini 4 Argon Model Card",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+      "words": 1847
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2026-10-13",
+  "explains": [
+    "large-language-models",
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations",
+    "red-teaming"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+      "words": 69488
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-11-09",
+  "explains": [
+    "evaluations",
+    "misuse-prevention",
+    "capability-evaluations",
+    "prompt-injection",
+    "ai-welfare",
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [
+    "misalignment-risk"
+  ],
+  "evidence_for": [
+    "reward-hacking",
+    "agent-containment",
+    "ai-r-d-automation",
+    "situational-awareness",
+    "honesty",
+    "biological-risk",
+    "cyber-risk",
+    "jailbreaks",
+    "evaluation-gaming",
+    "chain-of-thought-monitoring",
+    "interpretability"
+  ]
+}

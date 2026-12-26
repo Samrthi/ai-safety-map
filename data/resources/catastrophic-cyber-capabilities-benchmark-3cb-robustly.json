@@ -1,0 +1,28 @@
+{
+  "title": "Catastrophic Cyber Capabilities Benchmark (3CB): Robustly Evaluating LLM Agent Cyber Offense Capabilities",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/28k5CuSxe9G49Ah5G/catastrophic-cyber-capabilities-benchmark-3cb-robustly",
+      "words": 1906
+    }
+  ],
+  "by": [
+    "jonathan-ng",
+    "andrey-anurin",
+    "connor-axiotes",
+    "esben-kran"
+  ],
+  "platform": "LessWrong",
+  "published": "2024-11-05",
+  "explains": [
+    "benchmarks",
+    "capability-evaluations"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

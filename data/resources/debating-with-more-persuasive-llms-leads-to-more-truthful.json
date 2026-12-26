@@ -21,7 +21,10 @@
   ],
   "platform": "arXiv",
   "published": "2024-02-09",
-  "explains": [],
+  "explains": [
+    "scalable-oversight",
+    "alignment-research"
+  ],
   "comments_on": [],
   "evidence_for": [
     "ai-safety-via-debate"

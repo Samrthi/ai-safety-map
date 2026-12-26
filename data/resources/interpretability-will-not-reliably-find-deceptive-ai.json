@@ -1,0 +1,30 @@
+{
+  "title": "Interpretability Will Not Reliably Find Deceptive AI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/PwnadG4BFjaER3MGf/interpretability-will-not-reliably-find-deceptive-ai",
+      "words": 2386
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/interpretability-will-not-reliably-find-deceptive-ai/id1630783021?i=1000706267931",
+      "minutes": 13
+    }
+  ],
+  "by": [
+    "neel-nanda"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-05-04",
+  "explains": [
+    "monitoring",
+    "evaluations"
+  ],
+  "comments_on": [
+    "interpretability",
+    "mechanistic-interpretability",
+    "deception"
+  ],
+  "evidence_for": []
+}

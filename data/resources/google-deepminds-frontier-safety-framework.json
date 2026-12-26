@@ -1,0 +1,23 @@
+{
+  "title": "Google DeepMind's Frontier Safety Framework",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+      "words": 8045
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2026-04-17",
+  "explains": [
+    "frontier-safety-frameworks",
+    "misuse-risk",
+    "misalignment-risk",
+    "frontier-labs"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

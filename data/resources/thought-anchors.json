@@ -15,9 +15,13 @@
   ],
   "platform": "arXiv",
   "published": "2025-06-23",
-  "explains": [],
+  "explains": [
+    "reasoning",
+    "interpretability"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "chain-of-thought-monitoring"
+    "chain-of-thought-monitoring",
+    "mechanistic-interpretability"
   ]
 }

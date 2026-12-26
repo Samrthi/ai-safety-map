@@ -1,0 +1,28 @@
+{
+  "title": "Neel Nanda on the race to read AI minds (part 1)",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/neel-nanda-mechanistic-interpretability/"
+    }
+  ],
+  "by": [
+    "robert-wiblin",
+    "neel-nanda"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2025-09-08",
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "model-internals"
+  ],
+  "comments_on": [
+    "sparse-autoencoders",
+    "chain-of-thought-monitoring"
+  ],
+  "evidence_for": [
+    "evaluation-gaming",
+    "situational-awareness"
+  ]
+}

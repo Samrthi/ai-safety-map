@@ -1,0 +1,23 @@
+{
+  "title": "System Card: Claude Sonnet 4.5",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf",
+      "words": 37389
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-09-05",
+  "explains": [
+    "propensity-evaluations",
+    "evaluation-gaming",
+    "capability-evaluations",
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

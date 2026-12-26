@@ -1,0 +1,32 @@
+{
+  "title": "Recommendations for technical AI safety research directions",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2025/recommended-directions",
+      "words": 5117
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Alignment Science Blog",
+  "published": "2025-01-10",
+  "explains": [
+    "alignment-research",
+    "scalable-oversight",
+    "model-internals",
+    "personas",
+    "honesty",
+    "multi-agent-risks",
+    "monitoring",
+    "ai-control",
+    "adversarial-attacks",
+    "weak-to-strong-generalization"
+  ],
+  "comments_on": [
+    "capability-evaluations",
+    "propensity-evaluations"
+  ],
+  "evidence_for": []
+}

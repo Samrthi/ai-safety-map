@@ -1,0 +1,28 @@
+{
+  "title": "Against Almost Every Theory of Impact of Interpretability",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/LNA8mubrByG7SFacm/against-almost-every-theory-of-impact-of-interpretability-1",
+      "words": 12553
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/against-almost-every-theory-of-impact/id1630783021?i=1000625084480",
+      "minutes": 79
+    }
+  ],
+  "by": [
+    "charbel-raphael-segerie"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2023-08-17",
+  "explains": [],
+  "comments_on": [
+    "interpretability",
+    "deception",
+    "mechanistic-interpretability",
+    "chain-of-thought-monitoring"
+  ],
+  "evidence_for": []
+}

@@ -46,9 +46,17 @@
   ],
   "platform": "arXiv",
   "published": "2025-03-14",
-  "explains": [],
+  "explains": [
+    "model-organisms",
+    "alignment-research",
+    "sparse-autoencoders",
+    "ai-auditing",
+    "red-teaming",
+    "personas"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "model-organisms"
+    "interpretability",
+    "generalization"
   ]
 }

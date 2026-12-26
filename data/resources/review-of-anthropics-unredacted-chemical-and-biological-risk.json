@@ -1,0 +1,26 @@
+{
+  "title": "Review of Anthropic’s Unredacted Chemical and Biological Risk Report: Claude Opus 4.6",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://securebio.org/blog/review-of-anthropics-unredacted-chemical/",
+      "words": 631
+    }
+  ],
+  "by": [
+    "andrew-bo-liu"
+  ],
+  "platform": "SecureBio",
+  "published": "2026-07-28",
+  "explains": [
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [
+    "jailbreaks"
+  ],
+  "evidence_for": [
+    "biological-risk",
+    "misuse-prevention",
+    "ai-auditing"
+  ]
+}

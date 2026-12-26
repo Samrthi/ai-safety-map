@@ -1,0 +1,31 @@
+{
+  "title": "The Levers of Political Persuasion with Conversational AI",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2507.13919",
+      "words": 8915
+    }
+  ],
+  "by": [
+    "kobi-hackenburg",
+    "ben-m-tappin",
+    "luke-hewitt",
+    "ed-saunders",
+    "sid-black",
+    "hause-lin",
+    "catherine-fist",
+    "helen-margetts",
+    "david-g-rand",
+    "christopher-summerfield"
+  ],
+  "platform": "arXiv",
+  "published": "2025-07-18",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-persuasion",
+    "post-training",
+    "scaling-laws"
+  ]
+}

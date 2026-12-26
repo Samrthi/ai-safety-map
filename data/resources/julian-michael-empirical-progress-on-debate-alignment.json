@@ -1,0 +1,28 @@
+{
+  "title": "Julian Michael – Empirical Progress on Debate [Alignment Workshop]",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=QzumRZ9NjRw",
+      "minutes": 13
+    },
+    {
+      "type": "article",
+      "url": "https://www.far.ai/event-recordings/julian-michael-empirical-progress-on-debate",
+      "words": 2400
+    }
+  ],
+  "by": [
+    "julian-michael"
+  ],
+  "platform": "YouTube",
+  "published": "2024-12-13",
+  "explains": [
+    "ai-safety-via-debate",
+    "scalable-oversight"
+  ],
+  "comments_on": [
+    "alignment-targets"
+  ],
+  "evidence_for": []
+}

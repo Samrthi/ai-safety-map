@@ -1,0 +1,32 @@
+{
+  "title": "On scalable oversight with weak LLMs judging strong LLMs",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2407.04622",
+      "words": 7080
+    }
+  ],
+  "by": [
+    "zachary-kenton",
+    "noah-y-siegel",
+    "janos-kramar",
+    "jonah-brown-cohen",
+    "samuel-albanie",
+    "jannis-bulian",
+    "rishabh-agarwal",
+    "david-lindner",
+    "yunhao-tang",
+    "noah-goodman",
+    "rohin-shah"
+  ],
+  "platform": "arXiv",
+  "published": "2024-07-05",
+  "explains": [
+    "scalable-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-safety-via-debate"
+  ]
+}

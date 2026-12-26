@@ -38,9 +38,18 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2025-03-27",
-  "explains": [],
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "model-internals",
+    "jailbreaks",
+    "hallucination",
+    "goals",
+    "model-organisms"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "mechanistic-interpretability"
+    "reasoning",
+    "personas"
   ]
 }

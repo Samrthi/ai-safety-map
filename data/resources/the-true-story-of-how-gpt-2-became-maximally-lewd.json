@@ -1,0 +1,27 @@
+{
+  "title": "The True Story of How GPT-2 Became Maximally Lewd",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=qV_rOlHjvvs",
+      "minutes": 14
+    },
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/xD3wymX24BpqezBpw/the-true-story-of-how-gpt-2-became-maximally-lewd",
+      "words": 1932
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2024-01-18",
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "specification-gaming",
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

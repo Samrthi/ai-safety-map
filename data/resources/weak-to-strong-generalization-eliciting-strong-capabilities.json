@@ -1,0 +1,37 @@
+{
+  "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2312.09390",
+      "words": 8764
+    }
+  ],
+  "by": [
+    "collin-burns",
+    "pavel-izmailov",
+    "jan-hendrik-kirchner",
+    "bowen-baker",
+    "leo-gao",
+    "leopold-aschenbrenner",
+    "yining-chen",
+    "adrien-ecoffet",
+    "manas-joglekar",
+    "jan-leike",
+    "ilya-sutskever",
+    "jeffrey-wu"
+  ],
+  "platform": "arXiv",
+  "published": "2023-12-14",
+  "explains": [
+    "weak-to-strong-generalization",
+    "generalization",
+    "alignment-difficulty",
+    "capability-elicitation",
+    "scalable-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "reinforcement-learning-from-human-feedback"
+  ]
+}

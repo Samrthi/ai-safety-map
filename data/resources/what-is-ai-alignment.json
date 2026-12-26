@@ -1,0 +1,28 @@
+{
+  "title": "What is AI alignment?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.bluedot.org/p/what-is-ai-alignment",
+      "words": 2578
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/what-is-ai-alignment/id1687830086?i=1000745259988",
+      "minutes": 19
+    }
+  ],
+  "by": [
+    "adam-jones"
+  ],
+  "platform": "BlueDot Impact",
+  "published": "2024-03-01",
+  "explains": [
+    "alignment-research",
+    "specification-gaming",
+    "goal-misgeneralization",
+    "alignment-difficulty"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Chain-of-Thought Snippets from Deceptive AIs",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.antischeming.ai/snippets",
+      "words": 763
+    }
+  ],
+  "by": [
+    "bronson-schoen",
+    "evgenia-nitishinskaya",
+    "mikita-balesni",
+    "axel-hjmark",
+    "felix-hofstatter",
+    "jeremy-scheurer",
+    "alexander-meinke",
+    "jason-wolfe",
+    "teun-van-der-weij",
+    "alex-lloyd",
+    "nicholas-goldowsky-dill",
+    "angela-fan",
+    "andrei-matveiakin",
+    "rusheb-shah",
+    "marcus-williams",
+    "amelia-glaese",
+    "boaz-barak",
+    "wojciech-zaremba",
+    "marius-hobbhahn"
+  ],
+  "platform": "Anti-Scheming",
+  "published": "2025-09-17",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "deception",
+    "scheming",
+    "situational-awareness",
+    "evaluation-gaming"
+  ]
+}

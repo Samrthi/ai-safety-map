@@ -1,0 +1,35 @@
+{
+  "title": "Toward Comprehensive Benchmarking of the Biological Knowledge of Frontier Large Language Models",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/pubs/research_reports/RRA3797-1.html",
+      "words": 845
+    }
+  ],
+  "by": [
+    "sunishchal-dev",
+    "charles-teague",
+    "grant-ellison",
+    "kyle-brady",
+    "jeffrey-lee",
+    "sarah-l-gebauer",
+    "henry-alexander-bradley",
+    "dawid-maciorowski",
+    "bria-persaud",
+    "jordan-despanie",
+    "barbara-del-castello",
+    "alyssa-worland"
+  ],
+  "platform": "RAND",
+  "published": "2025-11-25",
+  "explains": [
+    "biological-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "benchmarks",
+    "capability-evaluations",
+    "open-weight-models"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2507.11473",
+      "words": 3457
+    }
+  ],
+  "by": [
+    "tomasz-korbak",
+    "mikita-balesni",
+    "elizabeth-barnes",
+    "yoshua-bengio",
+    "joe-benton",
+    "joseph-bloom",
+    "mark-chen",
+    "alan-cooney",
+    "allan-dafoe",
+    "anca-dragan",
+    "scott-emmons",
+    "owain-evans",
+    "david-farhi",
+    "ryan-greenblatt",
+    "dan-hendrycks",
+    "marius-hobbhahn",
+    "evan-hubinger",
+    "geoffrey-irving",
+    "erik-jenner",
+    "daniel-kokotajlo",
+    "victoria-krakovna",
+    "shane-legg",
+    "david-lindner",
+    "david-luan",
+    "aleksander-madry",
+    "julian-michael",
+    "neel-nanda",
+    "dave-orr",
+    "jakub-pachocki",
+    "ethan-perez",
+    "mary-phuong",
+    "fabien-roger",
+    "joshua-saxe",
+    "buck-shlegeris",
+    "martin-soto",
+    "eric-steinberger",
+    "jasmine-wang",
+    "wojciech-zaremba",
+    "bowen-baker",
+    "rohin-shah",
+    "vladimir-mikulik"
+  ],
+  "platform": "arXiv",
+  "published": "2025-07-15",
+  "explains": [
+    "chain-of-thought-monitoring"
+  ],
+  "comments_on": [
+    "monitoring"
+  ],
+  "evidence_for": []
+}

@@ -37,9 +37,13 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2024-05-21",
-  "explains": [],
+  "explains": [
+    "sparse-autoencoders",
+    "interpretability",
+    "mechanistic-interpretability"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "sparse-autoencoders"
+    "model-internals"
   ]
 }

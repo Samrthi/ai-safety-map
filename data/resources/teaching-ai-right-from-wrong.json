@@ -1,0 +1,21 @@
+{
+  "title": "Teaching AI right from wrong",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://bluedot.org/courses/technical-ai-safety/2/3",
+      "words": 642
+    }
+  ],
+  "by": [
+    "bluedot-impact"
+  ],
+  "platform": "BlueDot Impact",
+  "published": null,
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

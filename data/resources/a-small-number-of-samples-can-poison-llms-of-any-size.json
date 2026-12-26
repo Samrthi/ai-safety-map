@@ -1,0 +1,20 @@
+{
+  "title": "A small number of samples can poison LLMs of any size",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/small-samples-poison",
+      "words": 1573
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-10-09",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "adversarial-attacks"
+  ]
+}

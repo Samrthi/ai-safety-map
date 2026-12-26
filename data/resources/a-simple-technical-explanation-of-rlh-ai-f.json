@@ -1,0 +1,24 @@
+{
+  "title": "A simple technical explanation of RLH(AI)F",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://kairos.fm/simple-technical-rlhaif/",
+      "words": 2568
+    }
+  ],
+  "by": [
+    "li-lian-ang"
+  ],
+  "platform": "Kairos.fm",
+  "published": "2024-09-21",
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "constitutional-ai",
+    "post-training",
+    "reinforcement-learning",
+    "large-language-models"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

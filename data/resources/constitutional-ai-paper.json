@@ -68,7 +68,11 @@
   "platform": "arXiv",
   "published": "2022-12-15",
   "explains": [
-    "constitutional-ai"
+    "constitutional-ai",
+    "reinforcement-learning-from-human-feedback",
+    "model-specifications",
+    "post-training",
+    "scalable-oversight"
   ],
   "comments_on": [],
   "evidence_for": []

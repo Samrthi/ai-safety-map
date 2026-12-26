@@ -1,0 +1,23 @@
+{
+  "title": "Recent Frontier Models Are Reward Hacking",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+      "words": 3419
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": "2025-06-05",
+  "explains": [],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": [
+    "reward-hacking",
+    "chain-of-thought-monitoring"
+  ]
+}

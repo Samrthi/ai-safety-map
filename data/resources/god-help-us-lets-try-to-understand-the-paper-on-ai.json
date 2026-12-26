@@ -1,0 +1,23 @@
+{
+  "title": "God Help Us, Let's Try To Understand The Paper On AI Monosemanticity",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.astralcodexten.com/p/god-help-us-lets-try-to-understand",
+      "words": 2940
+    }
+  ],
+  "by": [
+    "scott-alexander"
+  ],
+  "platform": "Astral Codex Ten",
+  "published": "2023-11-27",
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "sparse-autoencoders",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

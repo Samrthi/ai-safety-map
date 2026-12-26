@@ -1,0 +1,28 @@
+{
+  "title": "Introduction to Mechanistic Interpretability",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.bluedot.org/p/introduction-to-mechanistic-interpretability",
+      "words": 1705
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/introduction-to-mechanistic-interpretability/id1687830086?i=1000682690604",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "sarah-hastings-woodhouse"
+  ],
+  "platform": "BlueDot Impact",
+  "published": "2024-08-19",
+  "explains": [
+    "mechanistic-interpretability",
+    "sparse-autoencoders",
+    "interpretability",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

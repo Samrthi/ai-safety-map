@@ -1,0 +1,26 @@
+{
+  "title": "AI models can be dangerous before public deployment",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/",
+      "words": 1317
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": "2025-01-17",
+  "explains": [
+    "misuse-risk"
+  ],
+  "comments_on": [
+    "internal-deployment",
+    "frontier-labs",
+    "model-weight-security",
+    "transparency",
+    "frontier-safety-frameworks"
+  ],
+  "evidence_for": []
+}

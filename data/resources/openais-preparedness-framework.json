@@ -1,0 +1,27 @@
+{
+  "title": "OpenAI's Preparedness Framework",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "words": 10383
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2025-04-15",
+  "explains": [
+    "frontier-safety-frameworks",
+    "frontier-labs",
+    "misuse-prevention",
+    "ai-security",
+    "corporate-governance",
+    "capability-evaluations",
+    "industry-self-regulation",
+    "transparency"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

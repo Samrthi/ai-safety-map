@@ -1,0 +1,27 @@
+{
+  "title": "Specification Gaming: How AI Can Turn Your Wishes Against You",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=jQOBaGka7O0",
+      "minutes": 8
+    },
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/LCD4sWsRH5BxkGpbY/specification-gaming-how-ai-can-turn-your-wishes-against-you",
+      "words": 1426
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2023-12-01",
+  "explains": [
+    "specification-gaming"
+  ],
+  "comments_on": [
+    "reinforcement-learning-from-human-feedback"
+  ],
+  "evidence_for": []
+}

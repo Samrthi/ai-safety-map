@@ -1,0 +1,28 @@
+{
+  "title": "What Do Neural Networks Really Learn? Exploring the Brain of an AI Model",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=jGCvY4gNnA8",
+      "minutes": 18
+    },
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/tSNygWGHdpiBvzp4D/rational-animations-intro-to-mechanistic-interpretability",
+      "words": 3238
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2024-06-14",
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "neural-networks",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

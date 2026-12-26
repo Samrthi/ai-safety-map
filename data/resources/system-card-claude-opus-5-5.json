@@ -1,0 +1,43 @@
+{
+  "title": "System Card: Claude Opus 5.5",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
+      "words": 62558
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-09-22",
+  "explains": [
+    "misalignment-risk",
+    "evaluations",
+    "ai-welfare",
+    "prompt-injection",
+    "ai-r-d-automation",
+    "model-internals",
+    "honesty",
+    "misuse-prevention",
+    "frontier-safety-frameworks",
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk",
+    "jailbreaks",
+    "reward-hacking",
+    "situational-awareness",
+    "biological-risk",
+    "scheming",
+    "capability-evaluations",
+    "propensity-evaluations",
+    "agent-containment",
+    "internal-deployment",
+    "evaluation-gaming",
+    "chain-of-thought-monitoring",
+    "hallucination"
+  ]
+}

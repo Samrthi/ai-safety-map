@@ -1,0 +1,26 @@
+{
+  "title": "Introduction to AI Control",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.bluedot.org/p/ai-control",
+      "words": 1567
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/introduction-to-ai-control/id1687830086?i=1000727371008",
+      "minutes": 10
+    }
+  ],
+  "by": [
+    "sarah-hastings-woodhouse"
+  ],
+  "platform": "BlueDot Impact",
+  "published": "2025-04-26",
+  "explains": [
+    "ai-control",
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

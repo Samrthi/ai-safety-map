@@ -1,0 +1,417 @@
+{
+  "title": "Technical AI Safety",
+  "link": "https://bluedot.org/courses/technical-ai-safety",
+  "by": [
+    "bluedot-impact"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Unit 1: The technical challenge with AI",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Making AI go well",
+          "link": "https://bluedot.org/courses/technical-ai-safety/1/1",
+          "resources": [
+            "making-ai-go-well"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "What might success look like?",
+          "link": "https://bluedot.org/courses/technical-ai-safety/1/2",
+          "resources": [
+            "what-might-success-look-like"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Building AI safely is hard",
+          "link": "https://bluedot.org/courses/technical-ai-safety/1/3",
+          "resources": [
+            "building-ai-safely-is-hard",
+            "what-is-ai-alignment",
+            "specification-gaming-how-ai-can-turn-your-wishes-against-you",
+            "why-ai-alignment-could-be-hard-with-modern-deep-learning",
+            "recent-frontier-models-are-reward-hacking",
+            "elon-musks-mechahitler-incident-was-insane",
+            "multi-agent-risks-from-advanced-ai"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "richard-ngo-reframing-agi-threat-models-alignment-workshop",
+                "what-failure-looks-like",
+                "ai-could-defeat-all-of-us-combined",
+                "why-would-ai-aim-to-defeat-humanity"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "What future do you want?",
+          "link": "https://bluedot.org/courses/technical-ai-safety/1/4",
+          "resources": [
+            "what-future-do-you-want"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Training safer models",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Can we train AI to be safe?",
+          "link": "https://bluedot.org/courses/technical-ai-safety/2/1",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Feeding AI ‘good’ data",
+          "link": "https://bluedot.org/courses/technical-ai-safety/2/2",
+          "resources": [
+            "feeding-ai-good-data",
+            "what-is-input-data-filtration-in-ai-safety",
+            "deep-ignorance",
+            "enhancing-model-safety-through-pretraining-data-filtering",
+            "a-small-number-of-samples-can-poison-llms-of-any-size"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Teaching AI right from wrong",
+          "link": "https://bluedot.org/courses/technical-ai-safety/2/3",
+          "resources": [
+            "teaching-ai-right-from-wrong",
+            "the-true-story-of-how-gpt-2-became-maximally-lewd",
+            "a-simple-technical-explanation-of-rlh-ai-f",
+            "problems-with-reinforcement-learning-from-human-feedback"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "illustrating-reinforcement-learning-from-human-feedback-rlhf",
+                "constitutional-ai-paper"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "More safety techniques",
+          "link": "https://bluedot.org/courses/technical-ai-safety/2/4",
+          "resources": [
+            "more-safety-techniques",
+            "an-approach-to-technical-agi-safety-and-security",
+            "can-we-scale-human-feedback-for-complex-ai-tasks-an-intro-to",
+            "recommendations-for-technical-ai-safety-research-directions"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "what-is-deliberative-alignment",
+                "detecting-and-reducing-scheming-in-ai-models",
+                "what-is-ai-debate-and-can-it-make-systems-safer",
+                "julian-michael-empirical-progress-on-debate-alignment",
+                "debating-with-more-persuasive-llms-leads-to-more-truthful",
+                "on-scalable-oversight-with-weak-llms-judging-strong-llms",
+                "what-is-weak-to-strong-generalisation",
+                "weak-to-strong-generalization-eliciting-strong-capabilities"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: Detecting danger",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Evaluations: AI can, but will it?",
+          "link": "https://bluedot.org/courses/technical-ai-safety/3/1",
+          "resources": [
+            "evaluations-ai-can-but-will-it",
+            "we-need-a-science-of-evals",
+            "ai-models-can-be-dangerous-before-public-deployment",
+            "when-ai-chooses-harm-over-failure",
+            "self-preservation-or-instruction-ambiguity-examining-the"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "chain-of-thought-snippets-from-deceptive-ais",
+                "alignment-faking-in-large-language-models",
+                "system-card-claude-sonnet-4-5",
+                "agentic-misalignment",
+                "catastrophic-cyber-capabilities-benchmark-3cb-robustly",
+                "honestcybereval-an-ai-cyber-risk-benchmark-for-automated",
+                "do-the-biorisk-evaluations-of-ai-labs-actually-measure-the",
+                "toward-comprehensive-benchmarking-of-the-biological",
+                "the-levers-of-political-persuasion-with-conversational-ai"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "How do AI companies test for safety?",
+          "link": "https://bluedot.org/courses/technical-ai-safety/3/2",
+          "resources": [
+            "ai-lab-watch",
+            "responsible-scaling-policies-rsps"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Option 1: Anthropic",
+          "link": "https://bluedot.org/courses/technical-ai-safety/3/3",
+          "resources": [
+            "option-1-anthropic",
+            "anthropics-responsible-scaling-policy",
+            "system-card-claude-opus-5-5",
+            "system-card-claude-fable-5-2-claude-mythos-5-2"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "threat-intelligence-report-august-2025",
+                "the-long-term-benefit-trust",
+                "review-of-anthropics-unredacted-chemical-and-biological-risk"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Option 2: OpenAI",
+          "link": "https://bluedot.org/courses/technical-ai-safety/3/4",
+          "resources": [
+            "option-2-openai",
+            "openais-preparedness-framework",
+            "gpt-6-astra-system-card"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Option 3: Google DeepMind",
+          "link": "https://bluedot.org/courses/technical-ai-safety/3/5",
+          "resources": [
+            "option-3-google-deepmind",
+            "google-deepminds-frontier-safety-framework",
+            "gemini-4-argon-model-card"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Option 4: Meta",
+          "link": "https://bluedot.org/courses/technical-ai-safety/3/6",
+          "resources": [
+            "option-4-meta",
+            "meta-superintelligence-scaling-framework",
+            "muse-spark-safety-preparedness-report"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Understanding AI",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "How does AI think?",
+          "link": "https://bluedot.org/courses/technical-ai-safety/4/1",
+          "resources": [
+            "how-does-ai-think",
+            "what-do-neural-networks-really-learn-exploring-the-brain-of",
+            "introduction-to-mechanistic-interpretability",
+            "neel-nanda-on-the-race-to-read-ai-minds-part-1",
+            "the-misguided-quest-for-mechanistic-ai-interpretability"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "mossaic-ai-safety-after-mechanism",
+                "god-help-us-lets-try-to-understand-the-paper-on-ai",
+                "against-almost-every-theory-of-impact-of-interpretability",
+                "interpretability-will-not-reliably-find-deceptive-ai",
+                "agi-safety-connor-leahy-fli-interpretability-conference-mit"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Interpretability in practice",
+          "link": "https://bluedot.org/courses/technical-ai-safety/4/2",
+          "resources": [
+            "interpretability-in-practice",
+            "what-are-probing-classifiers-and-can-they-help-us-understand",
+            "chain-of-thought-monitorability-a-new-and-fragile",
+            "model-organisms-of-misalignment-the-case-for-a-new-pillar-of",
+            "real-time-detection-of-hallucinated-entities-in-long-form",
+            "auditing-language-models-for-hidden-objectives"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "scaling-monosemanticity",
+                "on-the-biology-of-a-large-language-model",
+                "thought-anchors"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Minimising harm",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Assuming harm",
+          "link": "https://bluedot.org/courses/technical-ai-safety/5/1",
+          "resources": [
+            "using-dangerous-ai-but-safely",
+            "introduction-to-ai-control",
+            "what-is-input-output-filtering-in-ai-safety",
+            "constitutional-classifiers-defending-against-universal"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "buck-shlegeris-on-controlling-ai-that-wants-to-take-over-so"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Building defences",
+          "link": "https://bluedot.org/courses/technical-ai-safety/5/2",
+          "resources": [
+            "building-defences",
+            "ai-enabled-coups",
+            "gradual-disempowerment-summary",
+            "how-ai-could-enable-catastrophic-pandemics",
+            "how-ai-could-enable-critical-infrastructure-collapse"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Break the kill chain",
+          "link": "https://bluedot.org/courses/technical-ai-safety/5/3",
+          "resources": [
+            "break-the-kill-chain"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Start contributing",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Your next steps",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/1",
+          "resources": [
+            "your-next-steps"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Choose your focus",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/2",
+          "resources": [
+            "choose-your-focus",
+            "become-a-person-who-actually-does-things",
+            "should-you-do-an-ai-safety-research-or-engineering-project",
+            "the-software-engineers-guide-to-making-your-first-ai-safety",
+            "talent-needs-of-technical-ai-safety-teams"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "open-philanthropys-technical-ai-safety-rfp-research-areas",
+                "uk-aisis-alignment-team-research-agenda",
+                "recommendations-for-technical-ai-safety-research-directions",
+                "recent-redwood-research-project-proposals",
+                "im-an-experienced-software-engineer-how-can-i-contribute-to"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Create your 1-pager",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "alignment-careers-guide",
+                "some-advice-on-independent-research",
+                "ai-safety-technical-research",
+                "levelling-up-in-ai-safety-research-engineering",
+                "being-the-pareto-best-in-the-world",
+                "how-to-succeed-as-an-early-stage-researcher-the-lean-startup",
+                "how-to-get-into-independent-research-on-alignment-agency",
+                "how-to-become-a-mechanistic-interpretability-researcher"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Next steps: Apply to roles",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/4",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Technical fellowships",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/5",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Policy fellowships",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/6",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Other fellowships",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/7",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Programs",
+          "link": "https://bluedot.org/courses/technical-ai-safety/6/8",
+          "resources": [],
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}

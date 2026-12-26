@@ -1,0 +1,23 @@
+{
+  "title": "Constitutional Classifiers: Defending against universal jailbreaks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/news/constitutional-classifiers",
+      "words": 2372
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-02-03",
+  "explains": [
+    "jailbreaks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "misuse-prevention",
+    "red-teaming"
+  ]
+}

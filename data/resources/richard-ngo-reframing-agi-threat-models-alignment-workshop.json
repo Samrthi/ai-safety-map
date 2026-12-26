@@ -1,0 +1,27 @@
+{
+  "title": "Richard Ngo – Reframing AGI Threat Models [Alignment Workshop]",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=4v3uqWeVmco",
+      "minutes": 6
+    },
+    {
+      "type": "article",
+      "url": "https://www.far.ai/event-recordings/richard-ngo-reframing-agi-threat-models",
+      "words": 1100
+    }
+  ],
+  "by": [
+    "richard-ngo"
+  ],
+  "platform": "YouTube",
+  "published": "2024-12-17",
+  "explains": [],
+  "comments_on": [
+    "misuse-risk",
+    "misalignment-risk",
+    "concentration-of-power"
+  ],
+  "evidence_for": []
+}

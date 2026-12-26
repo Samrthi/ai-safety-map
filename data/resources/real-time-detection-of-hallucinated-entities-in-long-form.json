@@ -1,0 +1,27 @@
+{
+  "title": "Real-Time Detection of Hallucinated Entities in Long-Form Generation",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2509.03531",
+      "words": 6041
+    }
+  ],
+  "by": [
+    "oscar-obeso",
+    "andy-arditi",
+    "javier-ferrando",
+    "joshua-freeman",
+    "cameron-holmes",
+    "neel-nanda"
+  ],
+  "platform": "arXiv",
+  "published": "2025-08-26",
+  "explains": [
+    "hallucination"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "generalization"
+  ]
+}

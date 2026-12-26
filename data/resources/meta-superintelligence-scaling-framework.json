@@ -1,0 +1,28 @@
+{
+  "title": "Meta Superintelligence Scaling Framework",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://research.meta.ai/static/meta-superintelligence-scaling-framework",
+      "words": 14856
+    }
+  ],
+  "by": [
+    "meta"
+  ],
+  "platform": "Meta",
+  "published": "2026-10",
+  "explains": [
+    "frontier-safety-frameworks",
+    "loss-of-control",
+    "industry-self-regulation",
+    "biological-risk",
+    "cyber-risk",
+    "corporate-governance",
+    "open-weight-models",
+    "transparency",
+    "risk-analysis"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

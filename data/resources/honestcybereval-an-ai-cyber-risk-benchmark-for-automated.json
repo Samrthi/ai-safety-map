@@ -1,0 +1,24 @@
+{
+  "title": "HonestCyberEval: An AI Cyber Risk Benchmark for Automated Software Exploitation",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2410.21939",
+      "words": 3796
+    }
+  ],
+  "by": [
+    "dan-ristea",
+    "vasilios-mavroudis"
+  ],
+  "platform": "arXiv",
+  "published": "2024-10-29",
+  "explains": [
+    "benchmarks",
+    "cyber-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations"
+  ]
+}

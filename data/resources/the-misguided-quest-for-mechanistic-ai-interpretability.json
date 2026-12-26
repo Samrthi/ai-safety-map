@@ -1,0 +1,32 @@
+{
+  "title": "The Misguided Quest for Mechanistic AI Interpretability",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://aifrontiersmedia.substack.com/p/the-misguided-quest-for-mechanistic",
+      "words": 2363
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-misguided-quest-for-mechanistic-ai/id1806906344?i=1000713302905",
+      "minutes": 16
+    }
+  ],
+  "by": [
+    "dan-hendrycks",
+    "laura-hiscott"
+  ],
+  "platform": "AI Frontiers",
+  "published": "2025-05-15",
+  "explains": [
+    "representation-engineering",
+    "model-internals"
+  ],
+  "comments_on": [
+    "mechanistic-interpretability",
+    "interpretability"
+  ],
+  "evidence_for": [
+    "sparse-autoencoders"
+  ]
+}

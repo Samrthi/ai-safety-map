@@ -1,0 +1,23 @@
+{
+  "title": "Threat Intelligence Report: August 2025",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+      "words": 6697
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-08",
+  "explains": [
+    "misuse-prevention"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk",
+    "misuse-risk"
+  ]
+}

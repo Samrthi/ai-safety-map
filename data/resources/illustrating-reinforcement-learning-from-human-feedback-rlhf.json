@@ -1,0 +1,29 @@
+{
+  "title": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://huggingface.co/blog/rlhf",
+      "words": 3475
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/illustrating-reinforcement-learning-from-human-feedback/id1687830086?i=1000682690459",
+      "minutes": 22
+    }
+  ],
+  "by": [
+    "nathan-lambert",
+    "louis-castricato",
+    "leandro-von-werra",
+    "alex-havrilla"
+  ],
+  "platform": "Hugging Face",
+  "published": "2022-12-09",
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

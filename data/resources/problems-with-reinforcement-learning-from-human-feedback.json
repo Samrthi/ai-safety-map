@@ -1,0 +1,28 @@
+{
+  "title": "Problems with Reinforcement Learning from Human Feedback (RLHF) for AI safety",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.bluedot.org/p/rlhf-limitations-for-ai-safety/",
+      "words": 1687
+    }
+  ],
+  "by": [
+    "sarah-hastings-woodhouse"
+  ],
+  "platform": "BlueDot Impact",
+  "published": "2024-08-19",
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "situational-awareness",
+    "sycophancy",
+    "reward-hacking",
+    "scheming"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": [
+    "deception"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "We Need A ‘Science of Evals’",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.apolloresearch.ai/blog/we-need-a-science-of-evals",
+      "words": 2978
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/we-need-a-science-of-evals/id1687830086?i=1000682690710",
+      "minutes": 20
+    }
+  ],
+  "by": [
+    "marius-hobbhahn"
+  ],
+  "platform": "Apollo Research",
+  "published": "2024-01-22",
+  "explains": [
+    "evaluations",
+    "capability-elicitation",
+    "capability-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "evaluation-validity"
+  ]
+}

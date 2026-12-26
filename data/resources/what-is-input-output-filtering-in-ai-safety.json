@@ -1,0 +1,22 @@
+{
+  "title": "What is input/output filtering in AI safety?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.bluedot.org/p/input-output-filtering",
+      "words": 845
+    }
+  ],
+  "by": [
+    "sarah-hastings-woodhouse"
+  ],
+  "platform": "BlueDot Impact",
+  "published": "2025-06-12",
+  "explains": [
+    "misuse-prevention"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "jailbreaks"
+  ]
+}

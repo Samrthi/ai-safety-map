@@ -12,9 +12,14 @@
   ],
   "platform": "Anthropic",
   "published": "2025-06-20",
-  "explains": [],
+  "explains": [
+    "misalignment-risk",
+    "ai-agents"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "scheming"
+    "scheming",
+    "propensity-evaluations",
+    "red-teaming"
   ]
 }
