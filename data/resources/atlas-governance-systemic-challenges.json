@@ -1,0 +1,30 @@
+{
+  "title": "Systemic Challenges",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-governance/systemic-challenges",
+      "words": 3454
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-race-dynamics",
+    "systemic-risk",
+    "accountability",
+    "concentration-of-power",
+    "uncertainty",
+    "collective-action-problems"
+  ],
+  "comments_on": [
+    "open-weight-models"
+  ],
+  "evidence_for": []
+}

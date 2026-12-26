@@ -1,0 +1,32 @@
+{
+  "title": "Socio-Technical Strategies",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/socio-technical-strategies",
+      "words": 4676
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-risk-mitigation",
+    "organizational-risk",
+    "international-cooperation",
+    "cyber-defense",
+    "governments",
+    "risk-assessment",
+    "risk-analysis"
+  ],
+  "comments_on": [
+    "ai-regulation",
+    "ai-politics"
+  ],
+  "evidence_for": []
+}

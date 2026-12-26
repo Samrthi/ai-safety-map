@@ -7,7 +7,7 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "checked_on": "2026-12-18",
+  "checked_on": "2026-12-26",
   "resources": [],
   "chapters": [
     {
@@ -25,6 +25,115 @@
         "atlas-capabilities-appendix-takeoff",
         "atlas-capabilities-appendix-expert-surveys",
         "atlas-capabilities-appendix-discussion-on-llms"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 2: Risks",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-risks",
+      "resources": [
+        "atlas-risks-introduction",
+        "atlas-risks-risk-decomposition",
+        "atlas-risks-dangerous-capabilities",
+        "atlas-risks-misuse-risks",
+        "atlas-risks-misalignment-risks",
+        "atlas-risks-systemic-risks",
+        "atlas-risks-risk-amplifiers",
+        "atlas-risks-conclusion",
+        "atlas-risks-appendix-quantifying-existential-risks",
+        "atlas-risks-appendix-forecasting-scenarios"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 3: Strategies",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-strategies",
+      "resources": [
+        "atlas-strategies-introduction",
+        "atlas-strategies-definitions",
+        "atlas-strategies-misuse-prevention-strategies",
+        "atlas-strategies-agi-safety-strategies",
+        "atlas-strategies-asi-safety-strategies",
+        "atlas-strategies-socio-technical-strategies",
+        "atlas-strategies-combining-strategies",
+        "atlas-strategies-challenges",
+        "atlas-strategies-conclusion",
+        "atlas-strategies-appendix-long-term-questions"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 4: Governance",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-governance",
+      "resources": [
+        "atlas-governance-introduction",
+        "atlas-governance-governance-problems",
+        "atlas-governance-compute-governance",
+        "atlas-governance-systemic-challenges",
+        "atlas-governance-governance-architectures",
+        "atlas-governance-implementation",
+        "atlas-governance-conclusion",
+        "atlas-governance-appendix-data-governance",
+        "atlas-governance-appendix-national-governance"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 5: Evaluations",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-evaluations",
+      "resources": [
+        "atlas-evaluations-introduction",
+        "atlas-evaluations-benchmarks",
+        "atlas-evaluations-evaluated-properties",
+        "atlas-evaluations-evaluation-techniques",
+        "atlas-evaluations-evaluation-frameworks",
+        "atlas-evaluations-dangerous-capability-evaluations",
+        "atlas-evaluations-dangerous-propensity-evaluations",
+        "atlas-evaluations-control-evaluations",
+        "atlas-evaluations-evaluation-design",
+        "atlas-evaluations-limitations",
+        "atlas-evaluations-conclusion"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 6: Specification Gaming",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming",
+      "resources": [
+        "atlas-specification-gaming-introduction",
+        "atlas-specification-gaming-reinforcement-learning",
+        "atlas-specification-gaming-optimization",
+        "atlas-specification-gaming-specification-gaming",
+        "atlas-specification-gaming-learning-from-imitation",
+        "atlas-specification-gaming-learning-from-feedback"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 7: Goal Misgeneralization",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization",
+      "resources": [
+        "atlas-goal-misgeneralization-introduction",
+        "atlas-goal-misgeneralization-multi-objective-generalization",
+        "atlas-goal-misgeneralization-learning-dynamics",
+        "atlas-goal-misgeneralization-goal-directedness",
+        "atlas-goal-misgeneralization-scheming",
+        "atlas-goal-misgeneralization-detection",
+        "atlas-goal-misgeneralization-mitigations"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "Chapter 8: Scalable Oversight",
+      "link": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight",
+      "resources": [
+        "atlas-scalable-oversight-introduction",
+        "atlas-scalable-oversight-oversight",
+        "atlas-scalable-oversight-task-decomposition",
+        "atlas-scalable-oversight-process-oversight",
+        "atlas-scalable-oversight-iterated-amplification",
+        "atlas-scalable-oversight-debate",
+        "atlas-scalable-oversight-weak-to-strong-w2s"
       ],
       "chapters": []
     }

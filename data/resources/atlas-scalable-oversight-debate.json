@@ -1,0 +1,24 @@
+{
+  "title": "Debate",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/debate",
+      "words": 8675
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-safety-via-debate",
+    "eliciting-latent-knowledge"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

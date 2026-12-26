@@ -1,0 +1,27 @@
+{
+  "title": "AGI Safety Strategies",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/agi-safety-strategies",
+      "words": 6187
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "alignment-research",
+    "ai-control",
+    "chain-of-thought-monitoring",
+    "ai-risk-mitigation",
+    "agi"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

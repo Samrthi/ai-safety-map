@@ -1,0 +1,25 @@
+{
+  "title": "Introduction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/introduction",
+      "words": 592
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "scalable-oversight",
+    "ai-safety-via-debate",
+    "weak-to-strong-generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Implementation",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-governance/implementation",
+      "words": 2133
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-regulation",
+    "ai-auditing",
+    "regulatory-instruments",
+    "compute-governance",
+    "transparency",
+    "incident-reporting"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

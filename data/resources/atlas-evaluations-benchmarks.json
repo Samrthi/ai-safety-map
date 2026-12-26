@@ -1,0 +1,27 @@
+{
+  "title": "Benchmarks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/benchmarks",
+      "words": 3272
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "benchmarks",
+    "capability-evaluations",
+    "safety-benchmarks"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": []
+}

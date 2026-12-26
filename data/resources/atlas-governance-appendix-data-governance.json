@@ -1,0 +1,24 @@
+{
+  "title": "Appendix: Data Governance",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-governance/appendix-data-governance",
+      "words": 668
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "data-governance",
+    "governance-targets"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

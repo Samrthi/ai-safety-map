@@ -1,0 +1,27 @@
+{
+  "title": "Appendix: Forecasting Scenarios",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-risks/appendix-forecasting-scenarios",
+      "words": 2206
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-futures",
+    "ai-race-dynamics",
+    "forecasting",
+    "gradual-disempowerment",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

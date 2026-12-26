@@ -1,0 +1,28 @@
+{
+  "title": "Detection",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/detection",
+      "words": 2746
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "goal-misgeneralization",
+    "sparse-autoencoders",
+    "chain-of-thought-monitoring",
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "deception"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Systemic Risks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-risks/systemic-risks",
+      "words": 4406
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "systemic-risk",
+    "gradual-disempowerment",
+    "mass-surveillance",
+    "economic-disruption",
+    "enfeeblement",
+    "value-lock-in",
+    "concentration-of-power",
+    "technological-unemployment",
+    "emotional-dependence-on-ai"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

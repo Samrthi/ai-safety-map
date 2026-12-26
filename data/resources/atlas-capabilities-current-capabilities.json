@@ -20,10 +20,12 @@
     "large-language-models",
     "scaffolding",
     "reasoning",
-    "ai-for-science",
-    "ai-applications",
-    "foundation-model"
+    "foundation-model",
+    "capabilities"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "ai-applications",
+    "ai-for-science"
+  ]
 }

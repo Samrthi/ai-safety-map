@@ -1,0 +1,29 @@
+{
+  "title": "Appendix: National Governance",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-governance/appendix-national-governance",
+      "words": 2186
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-regulation",
+    "governments",
+    "eu-ai-act",
+    "us-federal-ai-policy",
+    "ai-governance-in-the-european-union",
+    "ai-governance-in-the-united-states",
+    "ai-governance-in-china"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Reinforcement Learning",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/reinforcement-learning",
+      "words": 1508
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

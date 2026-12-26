@@ -1,0 +1,25 @@
+{
+  "title": "Goal-Directedness",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/goal-directedness",
+      "words": 3543
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "goals",
+    "mesa-optimization",
+    "personas"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Introduction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/introduction",
+      "words": 580
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-risk-mitigation"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

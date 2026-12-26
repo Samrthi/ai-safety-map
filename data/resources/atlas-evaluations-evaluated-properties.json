@@ -1,0 +1,26 @@
+{
+  "title": "Evaluated Properties",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/evaluated-properties",
+      "words": 2248
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "evaluations",
+    "capability-evaluations",
+    "propensity-evaluations",
+    "ai-control"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

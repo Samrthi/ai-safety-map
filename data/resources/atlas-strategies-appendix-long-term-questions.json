@@ -1,0 +1,26 @@
+{
+  "title": "Appendix: Long-term questions",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/appendix-long-term-questions",
+      "words": 2068
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "positive-futures",
+    "alignment-targets",
+    "multi-agent-alignment",
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

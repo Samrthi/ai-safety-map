@@ -17,13 +17,15 @@
   "published": "2025",
   "explains": [
     "large-language-models",
-    "machine-understanding",
     "hallucination",
-    "reasoning",
     "learning-paradigms",
     "scaffolding",
     "robustness"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "reasoning",
+    "machine-understanding",
+    "scaling-hypothesis"
+  ],
   "evidence_for": []
 }

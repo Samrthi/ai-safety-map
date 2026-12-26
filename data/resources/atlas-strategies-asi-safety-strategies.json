@@ -1,0 +1,32 @@
+{
+  "title": "ASI Safety Strategies",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/asi-safety-strategies",
+      "words": 5583
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "superintelligence",
+    "endgame-strategies",
+    "deterrence",
+    "safe-by-design-ai",
+    "automated-alignment-research",
+    "alignment-difficulty",
+    "global-moratorium"
+  ],
+  "comments_on": [
+    "international-cooperation",
+    "human-oversight"
+  ],
+  "evidence_for": []
+}

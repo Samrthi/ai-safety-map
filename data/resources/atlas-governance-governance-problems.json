@@ -1,0 +1,25 @@
+{
+  "title": "Governance Problems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-governance/governance-problems",
+      "words": 1356
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "governance-targets",
+    "ai-regulation",
+    "unexpected-capabilities"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

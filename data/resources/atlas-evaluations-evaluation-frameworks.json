@@ -1,0 +1,26 @@
+{
+  "title": "Evaluation Frameworks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/evaluation-frameworks",
+      "words": 2023
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "frontier-safety-frameworks",
+    "evaluations",
+    "model-organisms",
+    "corporate-governance"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

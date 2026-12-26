@@ -1,0 +1,27 @@
+{
+  "title": "Learning from feedback",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/learning-from-feedback",
+      "words": 4434
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "constitutional-ai",
+    "reinforcement-learning",
+    "post-training",
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

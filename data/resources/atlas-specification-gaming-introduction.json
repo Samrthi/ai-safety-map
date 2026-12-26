@@ -1,0 +1,24 @@
+{
+  "title": "Introduction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/introduction",
+      "words": 324
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "specification-gaming",
+    "imitation-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

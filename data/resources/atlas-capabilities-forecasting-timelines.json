@@ -19,9 +19,14 @@
     "ai-timelines",
     "forecasting",
     "data-centers",
-    "algorithmic-progress",
-    "pre-training"
+    "ai-progress",
+    "scaling-laws",
+    "ai-futures"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "pre-training",
+    "algorithmic-progress",
+    "compute-hardware"
+  ]
 }

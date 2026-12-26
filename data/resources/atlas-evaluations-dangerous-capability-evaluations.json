@@ -1,0 +1,27 @@
+{
+  "title": "Dangerous Capability Evaluations",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/dangerous-capability-evaluations",
+      "words": 6588
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "capability-evaluations",
+    "situational-awareness",
+    "cyber-risk",
+    "task-time-horizons",
+    "deception"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

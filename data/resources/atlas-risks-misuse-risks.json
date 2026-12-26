@@ -1,0 +1,29 @@
+{
+  "title": "Misuse Risks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-risks/misuse-risks",
+      "words": 6145
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "misuse-risk",
+    "adversarial-attacks",
+    "autonomous-weapons",
+    "biological-risk",
+    "military-ai"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

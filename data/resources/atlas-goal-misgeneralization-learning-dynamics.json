@@ -1,0 +1,26 @@
+{
+  "title": "Learning Dynamics",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/learning-dynamics",
+      "words": 2407
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "goal-misgeneralization",
+    "generalization",
+    "training",
+    "neural-networks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

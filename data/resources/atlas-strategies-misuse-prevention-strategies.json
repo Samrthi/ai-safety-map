@@ -1,0 +1,30 @@
+{
+  "title": "Misuse Prevention Strategies",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/misuse-prevention-strategies",
+      "words": 4879
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "misuse-prevention",
+    "release-strategy",
+    "model-weight-security",
+    "concentration-of-power",
+    "ai-security"
+  ],
+  "comments_on": [
+    "open-weight-models",
+    "compute-governance"
+  ],
+  "evidence_for": []
+}

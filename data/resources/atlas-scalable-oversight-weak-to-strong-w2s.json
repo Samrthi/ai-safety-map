@@ -1,0 +1,24 @@
+{
+  "title": "Weak-to-Strong (W2S)",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/weak-to-strong-w2s",
+      "words": 2033
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "weak-to-strong-generalization",
+    "scalable-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

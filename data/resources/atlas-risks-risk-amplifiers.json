@@ -1,0 +1,29 @@
+{
+  "title": "Risk Amplifiers",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-risks/risk-amplifiers",
+      "words": 3305
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "systemic-risk",
+    "ai-race-dynamics",
+    "collective-action-problems",
+    "organizational-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "unexpected-capabilities",
+    "forecasting"
+  ]
+}

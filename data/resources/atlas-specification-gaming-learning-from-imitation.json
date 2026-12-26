@@ -1,0 +1,24 @@
+{
+  "title": "Learning from imitation",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/learning-from-imitation",
+      "words": 2491
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "imitation-learning",
+    "human-values"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

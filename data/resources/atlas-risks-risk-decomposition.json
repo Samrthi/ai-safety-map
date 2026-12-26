@@ -1,0 +1,28 @@
+{
+  "title": "Risk Decomposition",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-risks/risk-decomposition",
+      "words": 1730
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-risk",
+    "existential-risk",
+    "suffering-risk",
+    "misuse-risk",
+    "misalignment-risk",
+    "systemic-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

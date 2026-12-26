@@ -1,0 +1,26 @@
+{
+  "title": "Control Evaluations",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/control-evaluations",
+      "words": 2286
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "ai-control",
+    "evaluations",
+    "red-teaming",
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

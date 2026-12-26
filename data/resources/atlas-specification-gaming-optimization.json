@@ -1,0 +1,24 @@
+{
+  "title": "Optimization",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/optimization",
+      "words": 787
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "reward-hacking",
+    "specification-gaming"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

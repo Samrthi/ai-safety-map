@@ -1,0 +1,28 @@
+{
+  "title": "Misalignment Risks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-risks/misalignment-risks",
+      "words": 3995
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "misalignment-risk",
+    "specification-gaming",
+    "recursive-self-improvement",
+    "scheming",
+    "superintelligence",
+    "alignment-difficulty"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

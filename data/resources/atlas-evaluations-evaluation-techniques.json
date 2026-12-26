@@ -1,0 +1,30 @@
+{
+  "title": "Evaluation Techniques",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/evaluation-techniques",
+      "words": 3928
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "evaluation-methods",
+    "evaluations",
+    "capability-elicitation",
+    "interpretability",
+    "sparse-autoencoders",
+    "scaffolding"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "model-organisms"
+  ]
+}

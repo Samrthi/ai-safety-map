@@ -1,0 +1,31 @@
+{
+  "title": "Governance Architectures",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-governance/governance-architectures",
+      "words": 5847
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "corporate-governance",
+    "ai-risk-mitigation",
+    "international-cooperation",
+    "governments",
+    "international-institutions-for-ai",
+    "frontier-safety-frameworks",
+    "ai-regulation"
+  ],
+  "comments_on": [
+    "industry-self-regulation"
+  ],
+  "evidence_for": []
+}

@@ -15,9 +15,12 @@
   ],
   "platform": "AI Safety Atlas",
   "published": "2025",
-  "explains": [
-    "ai-timelines"
+  "explains": [],
+  "comments_on": [
+    "existential-risk",
+    "loss-of-control"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "ai-timelines"
+  ]
 }

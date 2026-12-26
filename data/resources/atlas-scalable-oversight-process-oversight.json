@@ -1,0 +1,25 @@
+{
+  "title": "Process Oversight",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/process-oversight",
+      "words": 2256
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "charbel-raphael-segerie",
+    "charles-martinet",
+    "jeanne-salle"
+  ],
+  "platform": "AI Safety Atlas",
+  "published": "2025",
+  "explains": [
+    "chain-of-thought-monitoring",
+    "scalable-oversight",
+    "imitation-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}
