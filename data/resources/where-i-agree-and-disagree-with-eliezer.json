@@ -1,0 +1,27 @@
+{
+  "title": "Where I agree and disagree with Eliezer",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer",
+      "words": 6075
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/where-i-agree-and-disagree-with-eliezer-by-paul-christiano/id1630783021?i=1000567397327",
+      "minutes": 43
+    }
+  ],
+  "by": [
+    "paul-christiano"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2022-06-19",
+  "explains": [],
+  "comments_on": [
+    "alignment-difficulty",
+    "alignment-research",
+    "ai-takeoff"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Should We Fear Supersmart Robots?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://aima.eecs.berkeley.edu/~russell/papers/sciam16-supersmart.pdf",
+      "words": 1067
+    }
+  ],
+  "by": [
+    "stuart-russell"
+  ],
+  "platform": "Scientific American",
+  "published": "2016-06",
+  "explains": [
+    "superintelligence",
+    "misalignment-risk",
+    "corrigibility"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

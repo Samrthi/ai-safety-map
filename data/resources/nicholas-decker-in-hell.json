@@ -1,0 +1,29 @@
+{
+  "title": "Nicholas Decker In Hell",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.astralcodexten.com/p/nicholas-decker-in-hell",
+      "words": 3567
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/nicholas-decker-in-hell/id1295289140?i=1000793173846",
+      "minutes": 32
+    }
+  ],
+  "by": [
+    "scott-alexander"
+  ],
+  "platform": "Astral Codex Ten",
+  "published": "2026-09-01",
+  "explains": [
+    "rogue-agent-incidents"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": [
+    "reward-hacking"
+  ]
+}

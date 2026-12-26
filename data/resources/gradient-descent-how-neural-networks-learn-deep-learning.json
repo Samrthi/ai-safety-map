@@ -1,0 +1,28 @@
+{
+  "title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+      "minutes": 21
+    },
+    {
+      "type": "article",
+      "url": "https://www.3blue1brown.com/lessons/gradient-descent",
+      "words": 2900
+    }
+  ],
+  "by": [
+    "grant-sanderson"
+  ],
+  "platform": "YouTube",
+  "published": "2017-10-16",
+  "explains": [
+    "neural-networks",
+    "training",
+    "mathematics-for-machine-learning",
+    "machine-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

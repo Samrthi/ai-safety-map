@@ -1,0 +1,30 @@
+{
+  "title": "Testing The Multiple Stage Fallacy",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
+      "words": 3527
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/testing-the-multiple-stage-fallacy-by-scott-alexander/id1737037853?i=1000806278925",
+      "minutes": 25
+    }
+  ],
+  "by": [
+    "scott-alexander"
+  ],
+  "platform": "Astral Codex Ten",
+  "published": "2026-12-07",
+  "explains": [
+    "risk-analysis"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "human-extinction"
+  ],
+  "evidence_for": [
+    "forecasting"
+  ]
+}

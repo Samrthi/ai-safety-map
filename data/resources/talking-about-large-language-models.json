@@ -1,0 +1,26 @@
+{
+  "title": "Talking About Large Language Models",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2212.03551",
+      "words": 9294
+    }
+  ],
+  "by": [
+    "murray-shanahan"
+  ],
+  "platform": "arXiv",
+  "published": "2022-12-07",
+  "explains": [
+    "large-language-models",
+    "reinforcement-learning-from-human-feedback",
+    "generalization",
+    "reasoning",
+    "scaffolding"
+  ],
+  "comments_on": [
+    "model-psychology"
+  ],
+  "evidence_for": []
+}

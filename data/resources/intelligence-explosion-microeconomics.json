@@ -1,0 +1,24 @@
+{
+  "title": "Intelligence Explosion Microeconomics",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://intelligence.org/files/IEM.pdf",
+      "words": 43220
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "MIRI",
+  "published": "2013-09-13",
+  "explains": [
+    "intelligence-explosion",
+    "ai-takeoff",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [
+    "forecasting"
+  ],
+  "evidence_for": []
+}

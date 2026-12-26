@@ -1,0 +1,27 @@
+{
+  "title": "Counting arguments provide no evidence for AI doom",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/YsFZF3K9tuzbfrLxo/counting-arguments-provide-no-evidence-for-ai-doom",
+      "words": 4872
+    }
+  ],
+  "by": [
+    "nora-belrose",
+    "quintin-pope"
+  ],
+  "platform": "LessWrong",
+  "published": "2024-02-27",
+  "explains": [
+    "goals"
+  ],
+  "comments_on": [
+    "scheming",
+    "ai-risk-skepticism",
+    "mesa-optimization"
+  ],
+  "evidence_for": [
+    "generalization"
+  ]
+}

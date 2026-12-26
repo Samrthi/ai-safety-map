@@ -1,0 +1,25 @@
+{
+  "title": "Toward understanding and preventing misalignment generalization",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/emergent-misalignment/",
+      "words": 3106
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2025-06-18",
+  "explains": [
+    "personas",
+    "emergent-misalignment",
+    "sparse-autoencoders",
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "interpretability"
+  ]
+}

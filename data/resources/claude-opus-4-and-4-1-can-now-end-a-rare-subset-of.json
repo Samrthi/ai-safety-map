@@ -1,0 +1,20 @@
+{
+  "title": "Claude Opus 4 and 4.1 can now end a rare subset of conversations",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/end-subset-conversations",
+      "words": 620
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-08-15",
+  "explains": [
+    "ai-welfare"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

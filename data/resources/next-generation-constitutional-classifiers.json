@@ -1,0 +1,21 @@
+{
+  "title": "Next-generation Constitutional Classifiers",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/next-generation-constitutional-classifiers",
+      "words": 1351
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-01-09",
+  "explains": [
+    "jailbreaks",
+    "misuse-prevention"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

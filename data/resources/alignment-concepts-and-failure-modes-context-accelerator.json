@@ -1,0 +1,24 @@
+{
+  "title": "Alignment concepts and failure modes",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-3-alignment-concepts-and-failure-modes",
+      "words": 1740
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "sycophancy",
+    "alignment-difficulty",
+    "corrigibility",
+    "mesa-optimization",
+    "human-values"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

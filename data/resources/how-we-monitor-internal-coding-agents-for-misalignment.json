@@ -1,0 +1,26 @@
+{
+  "title": "How we monitor internal coding agents for misalignment",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/",
+      "words": 3436
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-03-19",
+  "explains": [
+    "monitoring",
+    "chain-of-thought-monitoring",
+    "ai-agents"
+  ],
+  "comments_on": [
+    "internal-deployment"
+  ],
+  "evidence_for": [
+    "misalignment-risk"
+  ]
+}

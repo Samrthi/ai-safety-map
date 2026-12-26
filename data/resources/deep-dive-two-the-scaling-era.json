@@ -1,0 +1,29 @@
+{
+  "title": "Deep Dive Two: The Scaling Era",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai100.stanford.edu/reports/2026-report/deep-dives/deep-dive-two-scaling-era",
+      "words": 3144
+    }
+  ],
+  "by": [
+    "one-hundred-year-study-on-artificial-intelligence-ai100"
+  ],
+  "platform": "One Hundred Year Study on Artificial Intelligence (AI100)",
+  "published": "2026",
+  "explains": [
+    "scaling-laws",
+    "ai-progress",
+    "copyright",
+    "compute-hardware",
+    "data-centers",
+    "data-governance",
+    "algorithmic-progress"
+  ],
+  "comments_on": [
+    "scaling-hypothesis",
+    "ai-investment"
+  ],
+  "evidence_for": []
+}

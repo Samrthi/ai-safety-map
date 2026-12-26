@@ -1,0 +1,32 @@
+{
+  "title": "Language Models Learn to Mislead Humans via RLHF",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2409.12822",
+      "words": 8737
+    }
+  ],
+  "by": [
+    "jiaxin-wen",
+    "ruiqi-zhong",
+    "akbir-khan",
+    "ethan-perez",
+    "jacob-steinhardt",
+    "minlie-huang",
+    "samuel-r-bowman",
+    "he-he",
+    "shi-feng"
+  ],
+  "platform": "arXiv",
+  "published": "2024-09-19",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "reinforcement-learning-from-human-feedback",
+    "ai-persuasion",
+    "evaluation-validity"
+  ]
+}

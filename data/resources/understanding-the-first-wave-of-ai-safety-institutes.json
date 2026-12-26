@@ -1,0 +1,30 @@
+{
+  "title": "Understanding the First Wave of AI Safety Institutes: Characteristics, Functions, and Challenges",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2410.09219",
+      "words": 13441
+    }
+  ],
+  "by": [
+    "renan-araujo",
+    "kristina-fort",
+    "oliver-guest"
+  ],
+  "platform": "arXiv",
+  "published": "2024-10-11",
+  "explains": [
+    "governments",
+    "evaluations",
+    "international-institutions-for-ai",
+    "ai-governance-in-the-european-union",
+    "international-cooperation",
+    "eu-ai-act",
+    "ai-governance-in-the-united-states"
+  ],
+  "comments_on": [
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

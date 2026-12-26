@@ -1,0 +1,26 @@
+{
+  "title": "Where autonomy works: evaluating robot capabilities in 2026",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/publications/where-autonomy-works-evaluating-robot-capabilities-in-2026",
+      "words": 7550
+    }
+  ],
+  "by": [
+    "yann-riviere",
+    "jean-stanislas-denain"
+  ],
+  "platform": "Epoch AI",
+  "published": "2026-02-10",
+  "explains": [
+    "capability-evaluations",
+    "ai-applications",
+    "generalization",
+    "foundation-model"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "pre-training"
+  ]
+}

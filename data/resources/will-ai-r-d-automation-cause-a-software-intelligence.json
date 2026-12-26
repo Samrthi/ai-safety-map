@@ -1,0 +1,31 @@
+{
+  "title": "Will AI R&D Automation Cause a Software Intelligence Explosion?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion",
+      "words": 19617
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/article-will-ai-r-d-automation-cause-a-software/id1796860911?i=1000724248513",
+      "minutes": 111
+    }
+  ],
+  "by": [
+    "daniel-eth",
+    "tom-davidson"
+  ],
+  "platform": "Forethought",
+  "published": "2025-03-26",
+  "explains": [
+    "ai-r-d-automation",
+    "intelligence-explosion",
+    "recursive-self-improvement",
+    "ai-takeoff"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "algorithmic-progress"
+  ]
+}

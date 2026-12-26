@@ -1,0 +1,22 @@
+{
+  "title": "About METR",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://metr.org/about",
+      "words": 1145
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": null,
+  "explains": [
+    "evaluations",
+    "loss-of-control",
+    "capability-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

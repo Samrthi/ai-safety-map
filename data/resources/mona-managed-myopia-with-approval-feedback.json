@@ -1,0 +1,24 @@
+{
+  "title": "MONA: Managed Myopia with Approval Feedback",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/zWySWKuXnhMDhgwc3/mona-managed-myopia-with-approval-feedback-2",
+      "words": 2641
+    }
+  ],
+  "by": [
+    "sebastian-farquhar",
+    "david-lindner",
+    "rohin-shah"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2025-01-23",
+  "explains": [
+    "reward-hacking",
+    "corrigibility",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

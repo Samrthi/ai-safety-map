@@ -1,0 +1,31 @@
+{
+  "title": "The AI regulator’s toolbox: A list of concrete AI governance practices",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/EyEeznwJuQEgYERAk/the-ai-regulator-s-toolbox-a-list-of-concrete-ai-governance",
+      "words": 11576
+    }
+  ],
+  "by": [
+    "adam-jones"
+  ],
+  "platform": "LessWrong",
+  "published": "2024-08-10",
+  "explains": [
+    "compute-governance",
+    "ai-regulation",
+    "on-chip-controls",
+    "regulatory-instruments",
+    "ai-auditing",
+    "whistleblowing",
+    "ai-security",
+    "evaluations",
+    "incident-reporting",
+    "red-teaming",
+    "misuse-prevention",
+    "policymaking"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

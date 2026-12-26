@@ -1,0 +1,30 @@
+{
+  "title": "Some thoughts on the Sutton interview",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.dwarkesh.com/p/thoughts-on-sutton",
+      "words": 1704
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/some-thoughts-on-the-sutton-interview/id1516093381?i=1000730107728",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "dwarkesh-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2025-10-04",
+  "explains": [
+    "learning-paradigms"
+  ],
+  "comments_on": [
+    "imitation-learning",
+    "reinforcement-learning",
+    "large-language-models",
+    "pre-training"
+  ],
+  "evidence_for": []
+}

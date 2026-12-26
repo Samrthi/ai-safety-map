@@ -1,0 +1,24 @@
+{
+  "title": "The tension between openness and prudence in AI research",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/1910.01170",
+      "words": 2572
+    }
+  ],
+  "by": [
+    "jess-whittlestone",
+    "aviv-ovadya"
+  ],
+  "platform": "arXiv",
+  "published": "2019-10-02",
+  "explains": [
+    "release-strategy",
+    "research-culture"
+  ],
+  "comments_on": [
+    "misuse-risk"
+  ],
+  "evidence_for": []
+}

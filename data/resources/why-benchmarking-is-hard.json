@@ -1,0 +1,23 @@
+{
+  "title": "Why benchmarking is hard",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/gradient-updates/why-benchmarking-is-hard",
+      "words": 2641
+    }
+  ],
+  "by": [
+    "florian-brand",
+    "jean-stanislas-denain"
+  ],
+  "platform": "Epoch AI",
+  "published": "2025-12-23",
+  "explains": [
+    "benchmarks",
+    "evaluation-methods",
+    "scaffolding"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,39 @@
+{
+  "title": "The Problem",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/kgb58RL88YChkkBNf/the-problem",
+      "words": 7965
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-problem-by-rob-bensinger-tanagrabeast-yams-so8res/id1630783021?i=1000720941050",
+      "minutes": 50
+    }
+  ],
+  "by": [
+    "rob-bensinger",
+    "mitchell-howe",
+    "yams",
+    "nate-soares",
+    "eliezer-yudkowsky",
+    "gretta-duleba"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-08-05",
+  "explains": [
+    "misalignment-risk",
+    "existential-risk",
+    "ai-risk",
+    "superintelligence",
+    "goals",
+    "power-seeking",
+    "human-extinction"
+  ],
+  "comments_on": [
+    "alignment-difficulty",
+    "global-moratorium"
+  ],
+  "evidence_for": []
+}

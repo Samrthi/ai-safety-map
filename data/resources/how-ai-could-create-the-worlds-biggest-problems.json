@@ -1,0 +1,40 @@
+{
+  "title": "How AI could create the world’s biggest problems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://80000hours.org/problem-profiles/artificial-intelligence/",
+      "words": 12521
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/problem-profile-how-ai-could-create-the-worlds/id1860831515?i=1000771866049",
+      "minutes": 90
+    }
+  ],
+  "by": [
+    "zershaaneh-qureshi"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-02-24",
+  "explains": [
+    "existential-risk",
+    "ai-risk",
+    "ai-futures",
+    "agi",
+    "economic-disruption",
+    "ai-takeoff",
+    "recursive-self-improvement",
+    "ai-r-d-automation",
+    "intelligence-explosion",
+    "ai-timelines",
+    "ai-driven-economic-growth"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "prioritization"
+  ],
+  "evidence_for": [
+    "capabilities"
+  ]
+}

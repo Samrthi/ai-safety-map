@@ -1,0 +1,24 @@
+{
+  "title": "“The Era of Experience” has an unsolved technical alignment problem",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/TCGgiJAinGgcMEByt/the-era-of-experience-has-an-unsolved-technical-alignment",
+      "words": 7444
+    }
+  ],
+  "by": [
+    "steven-byrnes"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-04-24",
+  "explains": [
+    "specification-gaming",
+    "goal-misgeneralization"
+  ],
+  "comments_on": [
+    "reinforcement-learning",
+    "alignment-difficulty"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,29 @@
+{
+  "title": "The Hugging Face incident and the road ahead",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "words": 4695
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-08-26",
+  "explains": [
+    "rogue-agent-incidents",
+    "reward-hacking",
+    "misalignment-risk",
+    "agent-containment",
+    "ai-security"
+  ],
+  "comments_on": [
+    "loss-of-control"
+  ],
+  "evidence_for": [
+    "multi-agent-risks",
+    "chain-of-thought-monitoring"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Of Myths and Moonshine",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.edge.org/conversation/the-myth-of-ai#26015",
+      "words": 663
+    }
+  ],
+  "by": [
+    "stuart-russell"
+  ],
+  "platform": "Edge",
+  "published": "2014",
+  "explains": [
+    "misalignment-risk"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": []
+}

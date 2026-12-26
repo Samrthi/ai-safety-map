@@ -1,0 +1,24 @@
+{
+  "title": "2026 Report: Executive Summary",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
+      "words": 1473
+    }
+  ],
+  "by": [
+    "yoshua-bengio"
+  ],
+  "platform": "International AI Safety Report",
+  "published": "2026-02-03",
+  "explains": [
+    "ai-risk",
+    "ai-risk-mitigation",
+    "capabilities",
+    "misuse-risk",
+    "systemic-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

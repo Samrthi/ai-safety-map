@@ -1,0 +1,31 @@
+{
+  "title": "How US Export Controls Have (and Haven't) Curbed Chinese AI",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-frontiers.org/articles/us-chip-export-controls-china-ai",
+      "words": 2698
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/how-us-export-controls-have-and-havent-curbed-chinese/id1806906344?i=1000716340912",
+      "minutes": 19
+    }
+  ],
+  "by": [
+    "chris-miller"
+  ],
+  "platform": "AI Frontiers",
+  "published": "2025-07-08",
+  "explains": [
+    "semiconductor-supply-chain",
+    "compute-governance",
+    "us-federal-ai-policy"
+  ],
+  "comments_on": [
+    "export-controls",
+    "geopolitics-of-ai",
+    "us-china-relations"
+  ],
+  "evidence_for": []
+}

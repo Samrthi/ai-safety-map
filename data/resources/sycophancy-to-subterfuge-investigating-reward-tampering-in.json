@@ -1,0 +1,23 @@
+{
+  "title": "Sycophancy to subterfuge: Investigating reward tampering in language models",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/reward-tampering",
+      "words": 1664
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2024-06-17",
+  "explains": [
+    "reward-hacking",
+    "specification-gaming"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "emergent-misalignment"
+  ]
+}

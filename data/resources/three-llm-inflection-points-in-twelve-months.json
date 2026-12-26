@@ -1,0 +1,24 @@
+{
+  "title": "Three LLM inflection points in twelve months",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "words": 1290
+    }
+  ],
+  "by": [
+    "simon-willison"
+  ],
+  "platform": "Simon Willison",
+  "published": "2026-11-24",
+  "explains": [
+    "capabilities",
+    "ai-agents"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "unexpected-capabilities",
+    "ai-applications"
+  ]
+}

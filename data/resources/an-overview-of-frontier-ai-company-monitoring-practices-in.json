@@ -1,0 +1,30 @@
+{
+  "title": "An overview of frontier AI company monitoring practices in mid 2026",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/E4Jpmo3igPnGnXtL4/an-overview-of-frontier-ai-company-monitoring-practices-in",
+      "words": 2166
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/an-overview-of-frontier-ai-company-monitoring/id1630783021?i=1000796032061",
+      "minutes": 16
+    }
+  ],
+  "by": [
+    "francis-rhys-ward"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-10-07",
+  "explains": [
+    "monitoring",
+    "internal-deployment",
+    "frontier-labs",
+    "chain-of-thought-monitoring",
+    "human-oversight",
+    "ai-control"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

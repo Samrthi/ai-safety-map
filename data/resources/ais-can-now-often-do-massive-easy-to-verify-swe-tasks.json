@@ -1,0 +1,32 @@
+{
+  "title": "AIs can now often do massive easy-to-verify SWE tasks",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blog.redwoodresearch.org/p/ais-can-now-often-do-massive-easy",
+      "words": 5070
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/ais-can-now-often-do-massive-easy-to-verify-swe-tasks/id1806316198?i=1000759805337",
+      "minutes": 29
+    }
+  ],
+  "by": [
+    "ryan-greenblatt"
+  ],
+  "platform": "Redwood Research",
+  "published": "2026-04-07",
+  "explains": [
+    "ai-timelines",
+    "ai-r-d-automation",
+    "forecasting",
+    "task-time-horizons"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-agents",
+    "automated-alignment-research",
+    "scaffolding"
+  ]
+}

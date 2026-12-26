@@ -1,0 +1,27 @@
+{
+  "title": "Europe Says Its AI Rules Are Enough. AI Agents Are Testing That Claim",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://techpolicy.press/europe-says-its-ai-rules-are-enough-ai-agents-are-testing-that-claim",
+      "words": 1359
+    }
+  ],
+  "by": [
+    "joana-soares"
+  ],
+  "platform": "Tech Policy Press",
+  "published": "2026-09-21",
+  "explains": [
+    "eu-ai-act",
+    "ai-governance-in-the-european-union",
+    "accountability",
+    "pacing"
+  ],
+  "comments_on": [
+    "ai-regulation"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}

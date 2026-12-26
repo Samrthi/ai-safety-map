@@ -1,0 +1,31 @@
+{
+  "title": "Announcing Timaeus",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/nN7bHuHZYaWv9RDJL/announcing-timaeus",
+      "words": 1336
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/announcing-timaeus-by-jesse-hoogland-et-al/id1630783021?i=1000633032794",
+      "minutes": 11
+    }
+  ],
+  "by": [
+    "jesse-hoogland",
+    "daniel-murfet",
+    "alexander-gietelink-oldenziel",
+    "stan-van-wingerden"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-10-22",
+  "explains": [
+    "alignment-research",
+    "interpretability",
+    "mathematics-for-machine-learning",
+    "field-building"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

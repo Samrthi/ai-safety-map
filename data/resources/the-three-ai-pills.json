@@ -1,0 +1,31 @@
+{
+  "title": "The Three AI Pills",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/fcYrqEw8kbLMa7orw/the-three-ai-pills",
+      "words": 4529
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-three-ai-pills-by-zvi/id1760713971?i=1000780090261",
+      "minutes": 28
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-08-05",
+  "explains": [
+    "agi",
+    "superintelligence",
+    "capabilities"
+  ],
+  "comments_on": [
+    "intelligence",
+    "ai-persuasion",
+    "misconceptions"
+  ],
+  "evidence_for": []
+}

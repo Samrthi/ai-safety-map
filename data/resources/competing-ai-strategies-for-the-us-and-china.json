@@ -1,0 +1,31 @@
+{
+  "title": "Competing AI strategies for the US and China",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.brookings.edu/articles/competing-ai-strategies-for-the-us-and-china/",
+      "words": 3675
+    }
+  ],
+  "by": [
+    "kyle-chan"
+  ],
+  "platform": "Brookings Institution",
+  "published": "2026-04-16",
+  "explains": [
+    "geopolitics-of-ai",
+    "semiconductor-supply-chain",
+    "open-weight-models",
+    "ai-applications",
+    "algorithmic-progress",
+    "ai-diffusion",
+    "compute-hardware",
+    "ai-race-dynamics"
+  ],
+  "comments_on": [
+    "export-controls",
+    "us-federal-ai-policy",
+    "us-china-relations"
+  ],
+  "evidence_for": []
+}

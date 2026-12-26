@@ -1,0 +1,24 @@
+{
+  "title": "The OTHER AI Alignment Problem: Mesa-Optimizers and Inner Alignment",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=bJLcIBixGj8",
+      "minutes": 23
+    }
+  ],
+  "by": [
+    "rob-miles"
+  ],
+  "platform": "YouTube",
+  "published": "2021-02-16",
+  "explains": [
+    "mesa-optimization",
+    "goal-misgeneralization",
+    "scheming",
+    "deception",
+    "alignment-difficulty"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

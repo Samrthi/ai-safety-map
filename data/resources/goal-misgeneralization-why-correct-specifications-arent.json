@@ -1,0 +1,28 @@
+{
+  "title": "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2210.01790",
+      "words": 13049
+    }
+  ],
+  "by": [
+    "rohin-shah",
+    "vikrant-varma",
+    "ramana-kumar",
+    "mary-phuong",
+    "victoria-krakovna",
+    "jonathan-uesato",
+    "zachary-kenton"
+  ],
+  "platform": "arXiv",
+  "published": "2022-10-04",
+  "explains": [
+    "goal-misgeneralization",
+    "generalization",
+    "misalignment-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

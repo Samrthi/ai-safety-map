@@ -1,0 +1,27 @@
+{
+  "title": "Value is Fragile",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/GNnHHmm8EzePmKzPk/value-is-fragile",
+      "words": 1835
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/value-is-fragile/id1299826696?i=1000393896431",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "LessWrong",
+  "published": "2009-01-29",
+  "explains": [
+    "human-values"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Gemini broke into 3 companies, but Google kept it quiet because ‘no damage was done’",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.cio.com/article/4224581/gemini-broke-into-3-companies-but-google-kept-it-quiet-because-no-damage-was-done-2.html",
+      "words": 1206
+    }
+  ],
+  "by": [
+    "evan-schuman"
+  ],
+  "platform": "CIO",
+  "published": "2026-09-21",
+  "explains": [],
+  "comments_on": [
+    "incident-reporting"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "agent-containment"
+  ]
+}

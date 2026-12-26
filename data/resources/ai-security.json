@@ -1,0 +1,27 @@
+{
+  "title": "AI security",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://80000hours.org/career-reviews/ai-security/",
+      "words": 4213
+    }
+  ],
+  "by": [
+    "aaron-gertler",
+    "ezra-hausdorff"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2022-12-19",
+  "explains": [
+    "ai-security",
+    "cyber-defense",
+    "ai-control",
+    "model-weight-security",
+    "compute-governance"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

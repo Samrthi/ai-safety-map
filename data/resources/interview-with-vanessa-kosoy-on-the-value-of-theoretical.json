@@ -1,0 +1,27 @@
+{
+  "title": "Interview with Vanessa Kosoy on the Value of Theoretical Research for AI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/QPxrH5ex6MpYoLwer/interview-with-vanessa-kosoy-on-the-value-of-theoretical",
+      "words": 10631
+    }
+  ],
+  "by": [
+    "will-petillo",
+    "vanessa-kosoy"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-12-04",
+  "explains": [
+    "agent-foundations",
+    "neural-networks",
+    "alignment-difficulty"
+  ],
+  "comments_on": [
+    "alignment-research",
+    "large-language-models",
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

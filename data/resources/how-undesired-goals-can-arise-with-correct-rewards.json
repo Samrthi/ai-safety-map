@@ -1,0 +1,23 @@
+{
+  "title": "How undesired goals can arise with correct rewards",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards/",
+      "words": 674
+    }
+  ],
+  "by": [
+    "rohin-shah",
+    "victoria-krakovna",
+    "vikrant-varma",
+    "zachary-kenton"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2022-10-07",
+  "explains": [
+    "goal-misgeneralization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Learning to reason with LLMs",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/learning-to-reason-with-llms/",
+      "words": 5568
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2024-09-12",
+  "explains": [
+    "reasoning",
+    "reinforcement-learning",
+    "chain-of-thought-monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "benchmarks",
+    "capability-evaluations"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "AI That Doesn't Try Too Hard - Maximizers and Satisficers",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Ao4jwLwT36M",
+      "minutes": 10
+    }
+  ],
+  "by": [
+    "rob-miles"
+  ],
+  "platform": "YouTube",
+  "published": "2019-08-23",
+  "explains": [
+    "decision-theory",
+    "corrigibility",
+    "agent-foundations"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": []
+}

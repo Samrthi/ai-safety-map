@@ -1,0 +1,27 @@
+{
+  "title": "Model access for third-parties — it's a big deal!",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/RuGZ5tMdqpnraJahJ/model-access-for-third-parties-it-s-a-big-deal",
+      "words": 1928
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/model-access-for-third-parties-its-a-big-deal-by-cleo-nardo/id1630783021?i=1000775164735",
+      "minutes": 14
+    }
+  ],
+  "by": [
+    "cleo-nardo"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-07-01",
+  "explains": [
+    "internal-deployment"
+  ],
+  "comments_on": [
+    "release-strategy"
+  ],
+  "evidence_for": []
+}

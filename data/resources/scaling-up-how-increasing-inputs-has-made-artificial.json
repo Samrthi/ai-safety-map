@@ -1,0 +1,22 @@
+{
+  "title": "Scaling up: how increasing inputs has made artificial intelligence more capable",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ourworldindata.org/scaling-up-ai",
+      "words": 2103
+    }
+  ],
+  "by": [
+    "veronika-samborska"
+  ],
+  "platform": "Our World in Data",
+  "published": "2025-01-20",
+  "explains": [
+    "scaling-laws",
+    "scaling-hypothesis",
+    "compute-hardware"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

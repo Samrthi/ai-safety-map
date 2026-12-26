@@ -1,0 +1,28 @@
+{
+  "title": "How Well Does RL Scale?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.tobyord.com/writing/how-well-does-rl-scale",
+      "words": 2032
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/how-well-does-rl-scale-by-toby-ord/id1630783021?i=1000734276009",
+      "minutes": 16
+    }
+  ],
+  "by": [
+    "toby-ord"
+  ],
+  "platform": "Toby Ord",
+  "published": "2025-10-20",
+  "explains": [
+    "reinforcement-learning",
+    "reasoning"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "scaling-laws"
+  ]
+}

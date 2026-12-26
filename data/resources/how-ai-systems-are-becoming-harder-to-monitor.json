@@ -1,0 +1,26 @@
+{
+  "title": "How AI systems are becoming harder to monitor",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "words": 2165
+    }
+  ],
+  "by": [
+    "uk-ai-security-institute"
+  ],
+  "platform": "UK AISI",
+  "published": "2026-12-02",
+  "explains": [
+    "chain-of-thought-monitoring",
+    "monitoring"
+  ],
+  "comments_on": [
+    "evaluations"
+  ],
+  "evidence_for": [
+    "reasoning",
+    "situational-awareness"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "What Is AI Safety? What Do We Want It to Be?",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2505.02313",
+      "words": 12273
+    }
+  ],
+  "by": [
+    "jacqueline-harding",
+    "cameron-domenico-kirk-giannini"
+  ],
+  "platform": "arXiv",
+  "published": "2025-05-05",
+  "explains": [
+    "ai-safety-field",
+    "safety-engineering",
+    "scalable-oversight"
+  ],
+  "comments_on": [
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

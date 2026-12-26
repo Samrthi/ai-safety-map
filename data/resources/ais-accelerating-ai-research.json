@@ -3,14 +3,15 @@
   "links": [
     {
       "type": "post",
-      "url": "https://forum.effectivealtruism.org/posts/hw8ePRLJop7kSEZK3/ais-accelerating-ai-research"
+      "url": "https://forum.effectivealtruism.org/posts/hw8ePRLJop7kSEZK3/ais-accelerating-ai-research",
+      "words": 1185
     }
   ],
   "by": [
     "ajeya-cotra"
   ],
   "platform": "EA Forum",
-  "published": "2023-04",
+  "published": "2023-04-04",
   "explains": [
     "ai-r-d-automation"
   ],

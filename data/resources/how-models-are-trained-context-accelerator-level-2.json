@@ -1,0 +1,29 @@
+{
+  "title": "How models are trained",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-1-how-models-are-trained",
+      "words": 5043
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "post-training",
+    "constitutional-ai",
+    "training",
+    "reward-hacking",
+    "reinforcement-learning",
+    "model-specifications",
+    "personas",
+    "specification-gaming",
+    "pre-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Building effective agents",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "words": 2755
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2024-12-19",
+  "explains": [
+    "ai-agents",
+    "scaffolding",
+    "building-on-models",
+    "ai-applications"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

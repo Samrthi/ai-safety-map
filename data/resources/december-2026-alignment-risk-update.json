@@ -1,0 +1,39 @@
+{
+  "title": "December 2026 Alignment Risk Update",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+      "words": 25437
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-12-10",
+  "explains": [
+    "misalignment-risk",
+    "risk-assessment",
+    "agent-containment",
+    "internal-deployment",
+    "capability-evaluations",
+    "evaluation-validity",
+    "monitoring",
+    "ai-control",
+    "loss-of-control",
+    "frontier-safety-frameworks",
+    "uncertainty"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "evaluation-gaming",
+    "deception",
+    "propensity-evaluations",
+    "reward-hacking",
+    "rogue-agent-incidents",
+    "chain-of-thought-monitoring",
+    "multi-agent-risks",
+    "model-organisms"
+  ]
+}

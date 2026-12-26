@@ -1,0 +1,28 @@
+{
+  "title": "Inner and outer alignment decompose one hard problem into two extremely hard problems",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/gHefoxiznGfsbiAu9/inner-and-outer-alignment-decompose-one-hard-problem-into",
+      "words": 15183
+    }
+  ],
+  "by": [
+    "alexander-matt-turner"
+  ],
+  "platform": "LessWrong",
+  "published": "2022-12-02",
+  "explains": [
+    "reinforcement-learning"
+  ],
+  "comments_on": [
+    "alignment-research",
+    "misalignment-risk",
+    "goals",
+    "human-values",
+    "specification-gaming",
+    "alignment-difficulty",
+    "robustness"
+  ],
+  "evidence_for": []
+}

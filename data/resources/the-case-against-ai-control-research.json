@@ -1,0 +1,29 @@
+{
+  "title": "The Case Against AI Control Research",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/8wBN8cdNAv3c7vt6p/the-case-against-ai-control-research",
+      "words": 1995
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-case-against-ai-control-research-by-johnswentworth/id1630783021?i=1000684906653",
+      "minutes": 13
+    }
+  ],
+  "by": [
+    "john-wentworth"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-01-21",
+  "explains": [],
+  "comments_on": [
+    "ai-control",
+    "scheming",
+    "generalization",
+    "automated-alignment-research",
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

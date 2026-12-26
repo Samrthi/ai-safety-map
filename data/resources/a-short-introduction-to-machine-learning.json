@@ -1,0 +1,27 @@
+{
+  "title": "A short introduction to machine learning",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/qE73pqxAZmeACsAdF/a-short-introduction-to-machine-learning",
+      "words": 2262
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/a-short-introduction-to-machine-learning/id1687830086?i=1000618068051",
+      "minutes": 18
+    }
+  ],
+  "by": [
+    "richard-ngo"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2021-08-30",
+  "explains": [
+    "neural-networks",
+    "machine-learning",
+    "learning-paradigms"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

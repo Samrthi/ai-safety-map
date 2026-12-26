@@ -1,0 +1,21 @@
+{
+  "title": "Pascal's Mugging",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/papers/pascal.pdf",
+      "words": 1263
+    }
+  ],
+  "by": [
+    "nick-bostrom"
+  ],
+  "platform": "Journal of Evolution and Technology",
+  "published": "2009-07",
+  "explains": [
+    "decision-theory",
+    "ai-risk-skepticism"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

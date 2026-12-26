@@ -1,0 +1,30 @@
+{
+  "title": "A deep critique of AI 2027’s bad timeline models",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/PAYfmG2aRbdb74mEp/a-deep-critique-of-ai-2027-s-bad-timeline-models",
+      "words": 12121
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/linkpost-a-deep-critique-of-ai-2027s-bad/id1577033009?i=1000716500198",
+      "minutes": 73
+    }
+  ],
+  "by": [
+    "titotal"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-06-19",
+  "explains": [
+    "task-time-horizons",
+    "ai-takeoff"
+  ],
+  "comments_on": [
+    "forecasting",
+    "ai-timelines",
+    "ai-r-d-automation"
+  ],
+  "evidence_for": []
+}

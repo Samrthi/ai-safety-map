@@ -1,0 +1,31 @@
+{
+  "title": "Our Most Aligned Model Yet",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/Zu5wmhtxJCfrXQY8H/our-most-aligned-model-yet",
+      "words": 797
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/our-most-aligned-model-yet-by-edward-james-young/id1630783021?i=1000801088116",
+      "minutes": 4
+    }
+  ],
+  "by": [
+    "edward-james-young"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-11-10",
+  "explains": [
+    "safety-cases"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "evaluations",
+    "ai-auditing",
+    "evaluation-gaming",
+    "misalignment-risk"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Understanding when and why agents scheme",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/amYmcwCuyuCEZcrRm/understanding-when-and-why-agents-scheme",
+      "words": 1178
+    }
+  ],
+  "by": [
+    "mia-hopman",
+    "jannes-elstner",
+    "maria-avramidou",
+    "amritanshu-prasad",
+    "david-lindner",
+    "lasr-labs"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-03-21",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "scheming",
+    "scaffolding",
+    "ai-agents",
+    "propensity-evaluations"
+  ]
+}

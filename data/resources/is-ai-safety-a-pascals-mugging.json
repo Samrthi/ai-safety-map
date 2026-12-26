@@ -1,0 +1,23 @@
+{
+  "title": "Is AI Safety a Pascal's Mugging?",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=JRuNA2eK7w0",
+      "minutes": 14
+    }
+  ],
+  "by": [
+    "rob-miles"
+  ],
+  "platform": "YouTube",
+  "published": "2019-05-16",
+  "explains": [
+    "risk-analysis"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "uncertainty"
+  ],
+  "evidence_for": []
+}

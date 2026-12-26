@@ -1,0 +1,24 @@
+{
+  "title": "Values in the wild",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/values-wild",
+      "words": 1679
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-04-21",
+  "explains": [
+    "alignment-targets"
+  ],
+  "comments_on": [
+    "sycophancy"
+  ],
+  "evidence_for": [
+    "propensity-evaluations"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "A Pragmatic Vision for Interpretability",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/StENzDcD3kpfGJssR/a-pragmatic-vision-for-interpretability",
+      "words": 11157
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/a-pragmatic-vision-for-interpretability-by-neel-nanda/id1630783021?i=1000740293275",
+      "minutes": 64
+    }
+  ],
+  "by": [
+    "neel-nanda",
+    "joshua-engels",
+    "arthur-conmy",
+    "senthooran-rajamanoharan",
+    "bilal-chughtai",
+    "callum-mcdougall",
+    "janos-kramar",
+    "lewis-smith"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2025-12-01",
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability"
+  ],
+  "comments_on": [
+    "sparse-autoencoders"
+  ],
+  "evidence_for": [
+    "representation-engineering",
+    "evaluation-gaming"
+  ]
+}

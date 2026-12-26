@@ -1,0 +1,31 @@
+{
+  "title": "Clarifying AI X-risk",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/GctJD5oCDRxCspEaZ/clarifying-ai-x-risk",
+      "words": 1356
+    }
+  ],
+  "by": [
+    "zachary-kenton",
+    "rohin-shah",
+    "david-lindner",
+    "vikrant-varma",
+    "victoria-krakovna",
+    "mary-phuong",
+    "ramana-kumar",
+    "elliot-catt"
+  ],
+  "platform": "LessWrong",
+  "published": "2022-11-01",
+  "explains": [
+    "misalignment-risk",
+    "existential-risk",
+    "specification-gaming",
+    "goal-misgeneralization",
+    "power-seeking"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

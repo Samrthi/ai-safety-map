@@ -1,0 +1,49 @@
+{
+  "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2607.27191",
+      "words": 18470
+    }
+  ],
+  "by": [
+    "peter-kirgis",
+    "sayash-kapoor",
+    "andrew-schwartz",
+    "stephan-rabanser",
+    "david-africa",
+    "konstantinos-voudouris",
+    "viet-nguyen",
+    "toby-pilditch",
+    "magda-dubois",
+    "harry-coppock",
+    "cozmin-ududec",
+    "nitya-nadgir",
+    "matilda-orona",
+    "tilman-bayer",
+    "derrick-chan-sew",
+    "yue-ling",
+    "abhishek-shetty",
+    "helen-toner",
+    "gillian-k-hadfield",
+    "seth-lazar",
+    "steve-newman",
+    "shoshannah-tekofsky",
+    "rishi-bommasani",
+    "arvind-narayanan"
+  ],
+  "platform": "arXiv",
+  "published": "2026-07-29",
+  "explains": [
+    "ai-r-d-automation",
+    "evaluation-methods",
+    "scaffolding",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations",
+    "ai-agents"
+  ]
+}

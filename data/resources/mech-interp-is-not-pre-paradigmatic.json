@@ -1,0 +1,27 @@
+{
+  "title": "Mech interp is not pre-paradigmatic",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/beREnXhBnzxbJtr8k/mech-interp-is-not-pre-paradigmatic",
+      "words": 4052
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/mech-interp-is-not-pre-paradigmatic-by-lee-sharkey/id1630783021?i=1000713217280",
+      "minutes": 30
+    }
+  ],
+  "by": [
+    "lee-sharkey"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2025-06-10",
+  "explains": [
+    "mechanistic-interpretability",
+    "sparse-autoencoders",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

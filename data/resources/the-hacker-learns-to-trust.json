@@ -1,0 +1,21 @@
+{
+  "title": "The Hacker Learns to Trust",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/36fxiKdEqswkedHyG/the-hacker-learns-to-trust",
+      "words": 2402
+    }
+  ],
+  "by": [
+    "ben-pace"
+  ],
+  "platform": "LessWrong",
+  "published": "2019-06-22",
+  "explains": [
+    "release-strategy",
+    "open-weight-models"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

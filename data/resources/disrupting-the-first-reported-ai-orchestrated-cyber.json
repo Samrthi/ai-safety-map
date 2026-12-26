@@ -1,0 +1,23 @@
+{
+  "title": "Disrupting the first reported AI-orchestrated cyber espionage campaign",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+      "words": 1408
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-11-13",
+  "explains": [
+    "misuse-risk",
+    "ai-agents"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

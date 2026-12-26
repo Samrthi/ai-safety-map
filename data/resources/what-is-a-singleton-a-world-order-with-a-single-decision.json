@@ -1,0 +1,23 @@
+{
+  "title": "What is a Singleton? A World Order with a Single Decision-Making Agency",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/fut/singleton",
+      "words": 1782
+    }
+  ],
+  "by": [
+    "nick-bostrom"
+  ],
+  "platform": "Journal of Evolution and Technology",
+  "published": "2005",
+  "explains": [
+    "concentration-of-power",
+    "collective-action-problems",
+    "takeoff-polarity",
+    "superintelligence"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

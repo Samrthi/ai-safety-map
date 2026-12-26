@@ -1,0 +1,25 @@
+{
+  "title": "Nuclear Arms Control Verification and Lessons for AI Treaties",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2304.04123",
+      "words": 10171
+    }
+  ],
+  "by": [
+    "mauricio-baker"
+  ],
+  "platform": "arXiv",
+  "published": "2023-04-08",
+  "explains": [
+    "verification",
+    "on-chip-controls",
+    "international-institutions-for-ai"
+  ],
+  "comments_on": [
+    "ai-treaties",
+    "compute-governance"
+  ],
+  "evidence_for": []
+}

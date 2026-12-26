@@ -1,0 +1,34 @@
+{
+  "title": "Risks from power-seeking AI systems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://80000hours.org/problem-profiles/loss-of-control/",
+      "words": 16480
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/risks-from-power-seeking-ai-systems-article-narration/id1245002988?i=1000761822322",
+      "minutes": 90
+    }
+  ],
+  "by": [
+    "80-000-hours",
+    "cody-fenwick",
+    "zershaaneh-qureshi"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2025-07-17",
+  "explains": [
+    "power-seeking",
+    "loss-of-control",
+    "misalignment-risk",
+    "alignment-research",
+    "alignment-difficulty"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

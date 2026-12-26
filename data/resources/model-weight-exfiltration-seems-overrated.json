@@ -1,0 +1,24 @@
+{
+  "title": "Model Weight Exfiltration Seems Overrated",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/AuYh8WueNGwkQg4ei/model-weight-exfiltration-seems-overrated",
+      "words": 1148
+    }
+  ],
+  "by": [
+    "matthew-gray"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-09-15",
+  "explains": [
+    "model-weight-security"
+  ],
+  "comments_on": [
+    "misalignment-risk",
+    "loss-of-control",
+    "ai-security"
+  ],
+  "evidence_for": []
+}

@@ -23,8 +23,11 @@
     "loss-of-control",
     "monitoring",
     "misalignment-risk",
+    "insider-threat",
+    "scheming"
+  ],
+  "comments_on": [
     "alignment-research"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

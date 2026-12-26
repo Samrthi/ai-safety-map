@@ -1,0 +1,30 @@
+{
+  "title": "What the hell happened with AGI timelines in 2025?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://80000hours.substack.com/p/what-the-hell-happened-with-agi-timelines",
+      "words": 6503
+    }
+  ],
+  "by": [
+    "robert-wiblin"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-03-13",
+  "explains": [
+    "ai-timelines",
+    "agi",
+    "ai-progress",
+    "reinforcement-learning",
+    "reasoning",
+    "generalization",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [
+    "ai-r-d-automation"
+  ],
+  "evidence_for": [
+    "forecasting"
+  ]
+}

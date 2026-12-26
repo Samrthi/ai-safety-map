@@ -1,0 +1,30 @@
+{
+  "title": "The Extinction Tournament",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.astralcodexten.com/p/the-extinction-tournament",
+      "words": 3531
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-extinction-tournament/id1295289140?i=1000622283851",
+      "minutes": 28
+    }
+  ],
+  "by": [
+    "scott-alexander"
+  ],
+  "platform": "Astral Codex Ten",
+  "published": "2023-07-20",
+  "explains": [
+    "forecasting",
+    "existential-risk",
+    "ai-timelines",
+    "human-extinction"
+  ],
+  "comments_on": [
+    "epistemics"
+  ],
+  "evidence_for": []
+}

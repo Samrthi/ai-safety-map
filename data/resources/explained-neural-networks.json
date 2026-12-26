@@ -1,0 +1,21 @@
+{
+  "title": "Explained: Neural networks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414",
+      "words": 1595
+    }
+  ],
+  "by": [
+    "larry-hardesty"
+  ],
+  "platform": "MIT News",
+  "published": "2017-04-14",
+  "explains": [
+    "neural-networks",
+    "history-of-ai"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

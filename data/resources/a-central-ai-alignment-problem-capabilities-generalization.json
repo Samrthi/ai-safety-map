@@ -1,0 +1,24 @@
+{
+  "title": "A central AI alignment problem: capabilities generalization, and the sharp left turn",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/GNhMPAWcfBCASy8e6/a-central-ai-alignment-problem-capabilities-generalization",
+      "words": 2983
+    }
+  ],
+  "by": [
+    "nate-soares"
+  ],
+  "platform": "LessWrong",
+  "published": "2022-06-15",
+  "explains": [
+    "alignment-difficulty",
+    "goal-misgeneralization",
+    "generalization",
+    "ai-takeoff",
+    "corrigibility"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

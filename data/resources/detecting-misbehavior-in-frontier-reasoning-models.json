@@ -1,0 +1,27 @@
+{
+  "title": "Detecting misbehavior in frontier reasoning models",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/chain-of-thought-monitoring/",
+      "words": 4684
+    }
+  ],
+  "by": [
+    "bowen-baker",
+    "joost-huizinga",
+    "aleksander-madry",
+    "wojciech-zaremba",
+    "jakub-pachocki",
+    "david-farhi"
+  ],
+  "platform": "OpenAI",
+  "published": "2025-03-10",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "chain-of-thought-monitoring"
+  ]
+}

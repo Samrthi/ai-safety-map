@@ -1,0 +1,30 @@
+{
+  "title": "Demis Hassabis on the New Coming Age",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/3RfJLcmkztSTq9afc/demis-hassabis-on-the-new-coming-age",
+      "words": 3186
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/demis-hassabis-on-the-new-coming-age-by-zvi/id1760713971?i=1000777434297",
+      "minutes": 21
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-07-19",
+  "explains": [
+    "ai-regulation",
+    "autonomous-weapons"
+  ],
+  "comments_on": [
+    "military-ai",
+    "corporate-governance",
+    "industry-self-regulation"
+  ],
+  "evidence_for": []
+}

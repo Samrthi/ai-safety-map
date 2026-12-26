@@ -1,0 +1,26 @@
+{
+  "title": "Natural Abstractions: Key Claims, Theorems, and Critiques",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/gvzW46Z3BsaZsLc25/natural-abstractions-key-claims-theorems-and-critiques-1",
+      "words": 14036
+    }
+  ],
+  "by": [
+    "lawrence-chan",
+    "leon-lang",
+    "erik-jenner"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-03-16",
+  "explains": [
+    "alignment-research",
+    "interpretability",
+    "model-internals"
+  ],
+  "comments_on": [
+    "research-culture"
+  ],
+  "evidence_for": []
+}

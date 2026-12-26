@@ -1,0 +1,24 @@
+{
+  "title": "LoRA Fine-tuning Efficiently Undoes Safety Training in Llama 2-Chat 70B",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2310.20624",
+      "words": 6426
+    }
+  ],
+  "by": [
+    "simon-lermen",
+    "charlie-rogers-smith",
+    "jeffrey-ladish"
+  ],
+  "platform": "arXiv",
+  "published": "2023-10-31",
+  "explains": [
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "open-weight-models"
+  ]
+}

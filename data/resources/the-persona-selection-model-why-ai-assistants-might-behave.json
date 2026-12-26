@@ -1,0 +1,22 @@
+{
+  "title": "The Persona Selection Model: Why AI Assistants might Behave like Humans",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2026/psm/",
+      "words": 13635
+    }
+  ],
+  "by": [
+    "samuel-marks",
+    "jack-lindsey",
+    "chris-olah"
+  ],
+  "platform": "Alignment Science Blog",
+  "published": "2026-02-23",
+  "explains": [
+    "personas"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

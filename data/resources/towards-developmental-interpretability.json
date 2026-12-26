@@ -1,0 +1,26 @@
+{
+  "title": "Towards Developmental Interpretability",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/TjaeCWvLZtEDAS5Ex/towards-developmental-interpretability",
+      "words": 2730
+    }
+  ],
+  "by": [
+    "jesse-hoogland",
+    "alexander-gietelink-oldenziel",
+    "daniel-murfet",
+    "stan-van-wingerden"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-07-12",
+  "explains": [
+    "interpretability",
+    "mechanistic-interpretability"
+  ],
+  "comments_on": [
+    "alignment-research"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Self-exfiltration is a key dangerous capability",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://aligned.substack.com/p/self-exfiltration",
+      "words": 1471
+    }
+  ],
+  "by": [
+    "jan-leike"
+  ],
+  "platform": "Musings on the Alignment Problem",
+  "published": "2023-09-13",
+  "explains": [
+    "capability-evaluations",
+    "loss-of-control",
+    "model-weight-security"
+  ],
+  "comments_on": [
+    "evaluations",
+    "misalignment-risk"
+  ],
+  "evidence_for": []
+}

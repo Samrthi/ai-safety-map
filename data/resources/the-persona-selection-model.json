@@ -1,0 +1,23 @@
+{
+  "title": "The persona selection model",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/persona-selection-model",
+      "words": 1170
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-02-23",
+  "explains": [
+    "model-psychology",
+    "personas",
+    "pre-training",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Burdensome Details",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/Yq6aA4M3JKWaQepPJ/burdensome-details",
+      "words": 1270
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/burdensome-details/id1299826696?i=1000393896696",
+      "minutes": 9
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "LessWrong",
+  "published": "2007-09-20",
+  "explains": [
+    "cognitive-biases"
+  ],
+  "comments_on": [
+    "epistemics"
+  ],
+  "evidence_for": []
+}

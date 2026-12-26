@@ -1,0 +1,33 @@
+{
+  "title": "Roots of Disagreement on AI Risk",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://forecastingresearch.org/research/roots-of-disagreement-on-ai-risk",
+      "words": 35598
+    }
+  ],
+  "by": [
+    "josh-rosenberg",
+    "ezra-karger",
+    "avital-morris",
+    "molly-hickman",
+    "rose-hadshar",
+    "zachary-jacobs",
+    "philip-e-tetlock"
+  ],
+  "platform": "Forecasting Research Institute",
+  "published": "2024-03-11",
+  "explains": [
+    "forecasting",
+    "existential-risk",
+    "ai-risk-skepticism",
+    "ai-timelines",
+    "ai-futures",
+    "explosive-growth"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "human-extinction"
+  ]
+}

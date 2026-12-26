@@ -1,0 +1,25 @@
+{
+  "title": "What Would It Take to Shut Down Global AI Development?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ifanyonebuildsit.com/13/what-would-it-take-to-shut-down-global-ai-development",
+      "words": 390
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky",
+    "nate-soares"
+  ],
+  "platform": "If Anyone Builds It, Everyone Dies",
+  "published": "2025-09-16",
+  "explains": [
+    "global-moratorium",
+    "semiconductor-supply-chain",
+    "compute-governance"
+  ],
+  "comments_on": [
+    "algorithmic-progress"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Classifying Recent AI Agent Incidents",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/4ksBB2CXSLk7CJnnj/classifying-recent-ai-agent-incidents",
+      "words": 2077
+    }
+  ],
+  "by": [
+    "alexandre-variengien"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-10-01",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "agent-containment",
+    "multi-agent-risks",
+    "organizational-risk"
+  ]
+}

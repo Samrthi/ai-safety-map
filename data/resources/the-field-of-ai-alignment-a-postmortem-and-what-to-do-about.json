@@ -1,0 +1,28 @@
+{
+  "title": "The Field of AI Alignment: A Postmortem, and What To Do About It",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/nwpyhyagpPYDn4dAW/the-field-of-ai-alignment-a-postmortem-and-what-to-do-about",
+      "words": 2309
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-field-of-ai-alignment-a-postmortem-and-what-to/id1630783021?i=1000681790038",
+      "minutes": 14
+    }
+  ],
+  "by": [
+    "john-wentworth"
+  ],
+  "platform": "LessWrong",
+  "published": "2024-12-26",
+  "explains": [
+    "research-culture"
+  ],
+  "comments_on": [
+    "alignment-research",
+    "field-building"
+  ],
+  "evidence_for": []
+}

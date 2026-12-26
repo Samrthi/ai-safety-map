@@ -1,0 +1,30 @@
+{
+  "title": "#236 – Max Harms on why teaching AI right from wrong could get everyone killed",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/max-harms-miri-superintelligence-corrigibility/",
+      "minutes": 160
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=45hVEb7GLLQ",
+      "minutes": 160
+    }
+  ],
+  "by": [
+    "robert-wiblin",
+    "max-harms"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-02-24",
+  "explains": [
+    "corrigibility",
+    "misalignment-risk",
+    "alignment-difficulty",
+    "existential-risk",
+    "goal-misgeneralization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

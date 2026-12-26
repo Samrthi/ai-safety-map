@@ -1,0 +1,30 @@
+{
+  "title": "Astronomical Waste: The Opportunity Cost of Delayed Technological Development",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/papers/astronomical-waste/",
+      "words": 2803
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/astronomical-waste-the-opportunity-cost-of/id1641730884?i=1000577346672",
+      "minutes": 20
+    }
+  ],
+  "by": [
+    "nick-bostrom"
+  ],
+  "platform": "Journal of Evolution and Technology",
+  "published": "2003",
+  "explains": [
+    "existential-risk",
+    "positive-futures",
+    "population-ethics"
+  ],
+  "comments_on": [
+    "moral-theories",
+    "human-extinction"
+  ],
+  "evidence_for": []
+}

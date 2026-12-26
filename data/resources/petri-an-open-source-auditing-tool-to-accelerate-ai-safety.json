@@ -1,0 +1,23 @@
+{
+  "title": "Petri: An open-source auditing tool to accelerate AI safety research",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/petri-open-source-auditing",
+      "words": 1268
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-10-06",
+  "explains": [
+    "evaluations",
+    "evaluation-methods",
+    "propensity-evaluations",
+    "automated-alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,26 @@
+{
+  "title": "AI capabilities can be significantly improved without expensive retraining",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/publications/ai-capabilities-can-be-significantly-improved-without-expensive-retraining",
+      "words": 769
+    }
+  ],
+  "by": [
+    "tom-davidson",
+    "jean-stanislas-denain",
+    "pablo-villalobos",
+    "guillem-bas"
+  ],
+  "platform": "Epoch AI",
+  "published": "2023-12-12",
+  "explains": [
+    "post-training",
+    "capability-elicitation",
+    "algorithmic-progress",
+    "scaffolding"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

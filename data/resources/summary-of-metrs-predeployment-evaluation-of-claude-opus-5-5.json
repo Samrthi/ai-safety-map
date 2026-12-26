@@ -1,0 +1,23 @@
+{
+  "title": "Summary of METR's predeployment evaluation of Claude Opus 5.5",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://metr.org/blog/2026-09-22-claude-opus-5-5/",
+      "words": 1128
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": "2026-09-22",
+  "explains": [
+    "ai-r-d-automation",
+    "evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "IIIb. Lock Down the Labs: Security for AGI",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://situational-awareness.ai/lock-down-the-labs/",
+      "words": 5063
+    }
+  ],
+  "by": [
+    "leopold-aschenbrenner"
+  ],
+  "platform": "Leopold Aschenbrenner",
+  "published": "2024-05-29",
+  "explains": [
+    "model-weight-security",
+    "algorithmic-progress"
+  ],
+  "comments_on": [
+    "ai-security",
+    "insider-threat",
+    "geopolitics-of-ai"
+  ],
+  "evidence_for": []
+}

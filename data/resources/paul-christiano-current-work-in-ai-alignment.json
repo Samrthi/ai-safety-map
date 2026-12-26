@@ -1,0 +1,23 @@
+{
+  "title": "Paul Christiano: Current Work in AI Alignment",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.effectivealtruism.org/articles/paul-christiano-current-work-in-ai-alignment",
+      "words": 6692
+    }
+  ],
+  "by": [
+    "paul-christiano"
+  ],
+  "platform": "EA Forum",
+  "published": "2020-04-03",
+  "explains": [
+    "alignment-research",
+    "imitation-learning",
+    "scalable-oversight",
+    "alignment-difficulty"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Automated Alignment Researchers",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/automated-alignment-researchers",
+      "words": 2053
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-04-14",
+  "explains": [
+    "weak-to-strong-generalization",
+    "scalable-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "automated-alignment-research"
+  ]
+}

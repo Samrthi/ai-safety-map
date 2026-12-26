@@ -1,0 +1,28 @@
+{
+  "title": "Safety cases for frontier AI",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2410.21572",
+      "words": 13096
+    }
+  ],
+  "by": [
+    "marie-davidsen-buhl",
+    "gaurav-sett",
+    "leonie-koessler",
+    "jonas-schuett",
+    "markus-anderljung"
+  ],
+  "platform": "arXiv",
+  "published": "2024-10-28",
+  "explains": [
+    "safety-cases",
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [
+    "industry-self-regulation",
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "What AI evaluations for preventing catastrophic risks can and cannot do",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2412.08653",
+      "words": 4185
+    }
+  ],
+  "by": [
+    "peter-barnett",
+    "lisa-thiergart"
+  ],
+  "platform": "arXiv",
+  "published": "2024-11-26",
+  "explains": [
+    "evaluations",
+    "capability-evaluations"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "capability-elicitation",
+    "forecasting",
+    "propensity-evaluations"
+  ],
+  "evidence_for": []
+}

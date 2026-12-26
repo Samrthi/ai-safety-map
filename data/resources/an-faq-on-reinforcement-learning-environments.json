@@ -1,0 +1,23 @@
+{
+  "title": "An FAQ on reinforcement learning environments",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/gradient-updates/state-of-rl-envs",
+      "words": 3452
+    }
+  ],
+  "by": [
+    "jean-stanislas-denain",
+    "chris-barber"
+  ],
+  "platform": "Epoch AI",
+  "published": "2026-01-12",
+  "explains": [
+    "reinforcement-learning",
+    "reward-hacking",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

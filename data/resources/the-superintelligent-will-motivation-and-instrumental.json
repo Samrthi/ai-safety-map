@@ -1,0 +1,25 @@
+{
+  "title": "The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://nickbostrom.com/superintelligentwill.pdf",
+      "words": 7508
+    }
+  ],
+  "by": [
+    "nick-bostrom"
+  ],
+  "platform": "Journal of Evolution and Technology",
+  "published": "2012-03-17",
+  "explains": [
+    "superintelligence",
+    "goals",
+    "intelligence",
+    "power-seeking"
+  ],
+  "comments_on": [
+    "misalignment-risk"
+  ],
+  "evidence_for": []
+}

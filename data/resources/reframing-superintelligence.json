@@ -3,14 +3,15 @@
   "links": [
     {
       "type": "report",
-      "url": "https://owainevans.github.io/pdfs/Reframing_Superintelligence_FHI-TR-2019.pdf"
+      "url": "https://owainevans.github.io/pdfs/Reframing_Superintelligence_FHI-TR-2019.pdf",
+      "words": 1506
     }
   ],
   "by": [
     "k-eric-drexler"
   ],
   "platform": "Future of Humanity Institute",
-  "published": "2019",
+  "published": "2019-01-08",
   "explains": [],
   "comments_on": [
     "safe-by-design-ai"

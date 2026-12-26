@@ -1,0 +1,22 @@
+{
+  "title": "Security incident disclosure — July 2026",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "words": 850
+    }
+  ],
+  "by": [
+    "hugging-face"
+  ],
+  "platform": "Hugging Face",
+  "published": "2026-07-16",
+  "explains": [
+    "cyber-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-defense"
+  ]
+}

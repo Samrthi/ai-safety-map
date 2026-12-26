@@ -1,0 +1,27 @@
+{
+  "title": "How to Align AI: Put It in a Sandwich",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=5mco9zAamRk",
+      "minutes": 15
+    },
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/rzCF2T7iLPEgNa59Y/rational-animations-video-about-scalable-oversight-and",
+      "words": 2624
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2025-07-06",
+  "explains": [
+    "scalable-oversight",
+    "evaluation-methods",
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

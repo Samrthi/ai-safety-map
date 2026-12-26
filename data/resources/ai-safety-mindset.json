@@ -1,0 +1,23 @@
+{
+  "title": "AI safety mindset",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.lesswrong.com/p/AI_safety_mindset",
+      "words": 6759
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "LessWrong",
+  "published": "2015-12-23",
+  "explains": [
+    "research-culture",
+    "safety-engineering"
+  ],
+  "comments_on": [
+    "safe-by-design-ai"
+  ],
+  "evidence_for": []
+}

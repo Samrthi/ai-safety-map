@@ -1,0 +1,31 @@
+{
+  "title": "On DeepSeek and Export Controls",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
+      "words": 3466
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/on-deepseek-and-export-controls-by-dario-amodei/id1737037853?i=1000686802724",
+      "minutes": 21
+    }
+  ],
+  "by": [
+    "dario-amodei"
+  ],
+  "platform": "Dario Amodei",
+  "published": "2025-01",
+  "explains": [
+    "scaling-laws",
+    "algorithmic-progress"
+  ],
+  "comments_on": [
+    "export-controls",
+    "compute-governance",
+    "us-china-relations",
+    "geopolitics-of-ai"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,26 @@
+{
+  "title": "We're actually running out of benchmarks to upper bound AI capabilities",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/gfkJp8Mr9sBm83Rcz/we-re-actually-running-out-of-benchmarks-to-upper-bound-ai",
+      "words": 1219
+    }
+  ],
+  "by": [
+    "lawrence-chan"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-04-07",
+  "explains": [
+    "evaluations",
+    "evaluation-methods"
+  ],
+  "comments_on": [
+    "benchmarks",
+    "capability-evaluations"
+  ],
+  "evidence_for": [
+    "task-time-horizons"
+  ]
+}

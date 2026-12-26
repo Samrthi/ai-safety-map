@@ -1,0 +1,35 @@
+{
+  "title": "Specification gaming: the flip side of AI ingenuity",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "words": 1775
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/specification-gaming-the-flip-side-of-ai-ingenuity/id1687830086?i=1000615732616",
+      "minutes": 13
+    }
+  ],
+  "by": [
+    "victoria-krakovna",
+    "jonathan-uesato",
+    "vladimir-mikulik",
+    "matthew-rahtz",
+    "tom-everitt",
+    "ramana-kumar",
+    "zachary-kenton",
+    "jan-leike",
+    "shane-legg"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2020-04-21",
+  "explains": [
+    "specification-gaming",
+    "reward-hacking",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

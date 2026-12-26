@@ -1,0 +1,23 @@
+{
+  "title": "AI Safety and Neighboring Communities: A Quick-Start Guide, as of Summer 2022",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/EFpQcBmfm2bFfM4zM/ai-safety-and-neighboring-communities-a-quick-start-guide-as",
+      "words": 1767
+    }
+  ],
+  "by": [
+    "samuel-r-bowman"
+  ],
+  "platform": "LessWrong",
+  "published": "2022-09-01",
+  "explains": [
+    "ai-safety-community",
+    "ai-safety-field",
+    "misalignment-risk",
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

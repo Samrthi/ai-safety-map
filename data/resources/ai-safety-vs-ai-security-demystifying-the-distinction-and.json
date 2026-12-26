@@ -1,0 +1,25 @@
+{
+  "title": "AI Safety vs. AI Security: Demystifying the Distinction and Boundaries",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2506.18932",
+      "words": 6329
+    }
+  ],
+  "by": [
+    "zhiqiang-lin",
+    "huan-sun",
+    "ness-shroff"
+  ],
+  "platform": "arXiv",
+  "published": "2025-06-21",
+  "explains": [
+    "ai-security",
+    "ai-safety-field",
+    "adversarial-attacks",
+    "misuse-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

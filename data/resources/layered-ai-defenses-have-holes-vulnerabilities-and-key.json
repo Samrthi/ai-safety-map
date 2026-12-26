@@ -1,0 +1,25 @@
+{
+  "title": "Layered AI Defenses Have Holes: Vulnerabilities and Key Recommendations",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://far.ai/news/defense-in-depth",
+      "words": 1335
+    }
+  ],
+  "by": [
+    "far-ai"
+  ],
+  "platform": "FAR.AI",
+  "published": "2025-07-01",
+  "explains": [
+    "misuse-prevention"
+  ],
+  "comments_on": [
+    "red-teaming"
+  ],
+  "evidence_for": [
+    "adversarial-attacks",
+    "jailbreaks"
+  ]
+}

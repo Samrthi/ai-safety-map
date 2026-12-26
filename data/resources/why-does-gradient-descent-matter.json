@@ -1,0 +1,23 @@
+{
+  "title": "Why does gradient descent matter?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ifanyonebuildsit.com/2/why-does-gradient-descent-matter",
+      "words": 439
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky",
+    "nate-soares"
+  ],
+  "platform": "If Anyone Builds It, Everyone Dies",
+  "published": "2025-09-16",
+  "explains": [
+    "interpretability",
+    "training",
+    "neural-networks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

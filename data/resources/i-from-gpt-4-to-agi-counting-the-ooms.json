@@ -1,0 +1,33 @@
+{
+  "title": "I. From GPT-4 to AGI: Counting the OOMs",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://situational-awareness.ai/from-gpt-4-to-agi/",
+      "words": 9765
+    }
+  ],
+  "by": [
+    "leopold-aschenbrenner"
+  ],
+  "platform": "Leopold Aschenbrenner",
+  "published": "2024-05-29",
+  "explains": [
+    "agi",
+    "ai-progress",
+    "large-language-models",
+    "pre-training",
+    "ai-agents",
+    "scaling-laws",
+    "algorithmic-progress",
+    "reasoning",
+    "compute-hardware"
+  ],
+  "comments_on": [
+    "ai-timelines",
+    "scaling-hypothesis"
+  ],
+  "evidence_for": [
+    "benchmarks"
+  ]
+}

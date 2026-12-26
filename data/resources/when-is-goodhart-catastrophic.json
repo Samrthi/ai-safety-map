@@ -1,0 +1,23 @@
+{
+  "title": "When is Goodhart catastrophic?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/fuSaKr6t6Zuh6GKaQ/when-is-goodhart-catastrophic",
+      "words": 2739
+    }
+  ],
+  "by": [
+    "drake-thomas",
+    "thomas-kwa"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-05-09",
+  "explains": [
+    "specification-gaming"
+  ],
+  "comments_on": [
+    "automated-alignment-research"
+  ],
+  "evidence_for": []
+}

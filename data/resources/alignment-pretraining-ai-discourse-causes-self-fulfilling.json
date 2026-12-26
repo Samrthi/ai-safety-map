@@ -1,0 +1,30 @@
+{
+  "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2601.10160",
+      "words": 31488
+    }
+  ],
+  "by": [
+    "cameron-tice",
+    "puria-radmard",
+    "samuel-ratnam",
+    "andy-kim",
+    "david-africa",
+    "kyle-obrien"
+  ],
+  "platform": "arXiv",
+  "published": "2026-01-15",
+  "explains": [
+    "alignment-research",
+    "propensity-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "pre-training",
+    "post-training",
+    "emergent-misalignment"
+  ]
+}

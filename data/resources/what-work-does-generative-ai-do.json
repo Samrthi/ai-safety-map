@@ -1,0 +1,24 @@
+{
+  "title": "What Work Does Generative AI Do?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.stlouisfed.org/on-the-economy/2026/sep/what-work-does-generative-ai-do",
+      "words": 1731
+    }
+  ],
+  "by": [
+    "alexander-bick",
+    "adam-blandin",
+    "david-deming",
+    "tyler-schumacher"
+  ],
+  "platform": "Federal Reserve Bank of St. Louis",
+  "published": "2026-09-01",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-diffusion",
+    "ai-applications"
+  ]
+}

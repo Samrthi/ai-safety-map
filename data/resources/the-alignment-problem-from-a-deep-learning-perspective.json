@@ -1,0 +1,36 @@
+{
+  "title": "The Alignment Problem from a Deep Learning Perspective",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2209.00626",
+      "words": 15239
+    }
+  ],
+  "by": [
+    "richard-ngo",
+    "lawrence-chan",
+    "soren-mindermann"
+  ],
+  "platform": "arXiv",
+  "published": "2022-08-30",
+  "explains": [
+    "power-seeking",
+    "misalignment-risk",
+    "scheming",
+    "reward-hacking",
+    "situational-awareness",
+    "specification-gaming",
+    "goal-misgeneralization",
+    "mesa-optimization",
+    "deception",
+    "alignment-difficulty",
+    "alignment-research",
+    "reinforcement-learning",
+    "existential-risk"
+  ],
+  "comments_on": [
+    "reinforcement-learning-from-human-feedback"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "A Playbook for AI Risk Reduction (focused on misaligned AI)",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/Fbk9H6ipfybHyqjrp/a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai",
+      "words": 4240
+    }
+  ],
+  "by": [
+    "holden-karnofsky"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-06-06",
+  "explains": [
+    "alignment-research",
+    "ai-risk-mitigation",
+    "alignment-difficulty",
+    "frontier-safety-frameworks",
+    "ai-regulation"
+  ],
+  "comments_on": [
+    "ai-security",
+    "frontier-labs"
+  ],
+  "evidence_for": []
+}

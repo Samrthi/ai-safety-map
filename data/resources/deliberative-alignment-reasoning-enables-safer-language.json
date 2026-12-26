@@ -1,0 +1,34 @@
+{
+  "title": "Deliberative alignment: reasoning enables safer language models",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/deliberative-alignment/",
+      "words": 1609
+    }
+  ],
+  "by": [
+    "melody-guan",
+    "manas-joglekar",
+    "eric-wallace",
+    "saachi-jain",
+    "boaz-barak",
+    "alec-helyar",
+    "rachel-dias",
+    "andrea-vallone",
+    "hongyu-ren",
+    "jason-wei",
+    "hyung-won-chung",
+    "sam-toyer",
+    "johannes-heidecke",
+    "alex-beutel",
+    "mia-glaese"
+  ],
+  "platform": "OpenAI",
+  "published": "2024-12-20",
+  "explains": [
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

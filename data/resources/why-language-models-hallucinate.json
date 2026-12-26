@@ -1,0 +1,31 @@
+{
+  "title": "Why language models hallucinate",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/why-language-models-hallucinate/",
+      "words": 1312
+    }
+  ],
+  "by": [
+    "adam-tauman-kalai",
+    "santosh-vempala",
+    "ofir-nachum",
+    "eddie-zhang",
+    "david-robinson",
+    "saachi-jain",
+    "eric-mitchell",
+    "alex-beutel",
+    "johannes-heidecke"
+  ],
+  "platform": "OpenAI",
+  "published": "2025-09-05",
+  "explains": [
+    "hallucination",
+    "pre-training"
+  ],
+  "comments_on": [
+    "benchmarks"
+  ],
+  "evidence_for": []
+}

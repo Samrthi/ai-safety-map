@@ -1,0 +1,36 @@
+{
+  "title": "Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/GfZfDHZHCuYwrHGCd/without-fundamental-advances-misalignment-and-catastrophe",
+      "words": 20914
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/human-voice-without-fundamental-advances-misalignment/id1630783021?i=1000644026696",
+      "minutes": 101
+    }
+  ],
+  "by": [
+    "jeremy-gillen",
+    "peter-barnett"
+  ],
+  "platform": "LessWrong",
+  "published": "2024-01-26",
+  "explains": [
+    "misalignment-risk",
+    "goals",
+    "goal-misgeneralization",
+    "loss-of-control",
+    "existential-risk",
+    "ai-control",
+    "power-seeking"
+  ],
+  "comments_on": [
+    "alignment-difficulty",
+    "automated-alignment-research",
+    "monitoring"
+  ],
+  "evidence_for": []
+}

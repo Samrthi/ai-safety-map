@@ -1,0 +1,32 @@
+{
+  "title": "Why we should expect ruthless sociopath ASI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/ZJZZEuPFKeEdkrRyf/why-we-should-expect-ruthless-sociopath-asi",
+      "words": 2432
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/why-we-should-expect-ruthless-sociopath-asi-by-steven/id1630783021?i=1000750724718",
+      "minutes": 16
+    }
+  ],
+  "by": [
+    "steven-byrnes"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-02-18",
+  "explains": [
+    "misalignment-risk",
+    "reinforcement-learning",
+    "imitation-learning",
+    "large-language-models",
+    "specification-gaming"
+  ],
+  "comments_on": [
+    "alignment-difficulty",
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

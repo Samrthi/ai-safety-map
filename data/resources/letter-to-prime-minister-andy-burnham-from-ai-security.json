@@ -1,0 +1,27 @@
+{
+  "title": "Letter to Prime Minister Andy Burnham from AI Security Institute",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+      "words": 2581
+    }
+  ],
+  "by": [
+    "henry-de-zoete",
+    "nate-burnikell"
+  ],
+  "platform": "GOV.UK",
+  "published": "2026-11-29",
+  "explains": [
+    "ai-r-d-automation",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [
+    "industry-self-regulation"
+  ],
+  "evidence_for": [
+    "ai-progress",
+    "task-time-horizons"
+  ]
+}

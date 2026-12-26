@@ -1,0 +1,34 @@
+{
+  "title": "Toward a Federal Framework: Lessons from State and International Frontier AI Regulation",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.csis.org/analysis/toward-federal-framework-lessons-state-and-international-frontier-ai-regulation",
+      "words": 9007
+    }
+  ],
+  "by": [
+    "laura-caroli",
+    "aalok-mehta"
+  ],
+  "platform": "CSIS",
+  "published": "2026-08-03",
+  "explains": [
+    "us-state-ai-laws",
+    "ai-regulation",
+    "ai-governance-in-the-united-states",
+    "compute-governance",
+    "transparency",
+    "ai-auditing",
+    "incident-reporting",
+    "eu-ai-act",
+    "us-federal-ai-policy",
+    "frontier-safety-frameworks",
+    "ai-governance-in-the-european-union",
+    "whistleblowing"
+  ],
+  "comments_on": [
+    "industry-self-regulation"
+  ],
+  "evidence_for": []
+}

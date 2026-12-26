@@ -1,0 +1,28 @@
+{
+  "title": "Why I’m optimistic about our alignment approach",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://aligned.substack.com/p/alignment-optimism",
+      "words": 6580
+    }
+  ],
+  "by": [
+    "jan-leike"
+  ],
+  "platform": "Musings on the Alignment Problem",
+  "published": "2022-12-05",
+  "explains": [
+    "automated-alignment-research",
+    "alignment-research",
+    "eliciting-latent-knowledge"
+  ],
+  "comments_on": [
+    "scalable-oversight",
+    "ai-r-d-automation",
+    "generalization"
+  ],
+  "evidence_for": [
+    "reinforcement-learning-from-human-feedback"
+  ]
+}

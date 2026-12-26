@@ -1,0 +1,28 @@
+{
+  "title": "Towards safety cases for frontier AI training",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/",
+      "words": 1564
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-09-28",
+  "explains": [
+    "safety-cases",
+    "frontier-labs",
+    "agent-containment",
+    "industry-self-regulation",
+    "corporate-governance",
+    "monitoring",
+    "misalignment-risk",
+    "reward-hacking",
+    "propensity-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

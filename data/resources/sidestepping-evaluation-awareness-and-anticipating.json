@@ -1,0 +1,28 @@
+{
+  "title": "Sidestepping Evaluation Awareness and Anticipating Misalignment with Production Evaluations",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.openai.com/prod-evals",
+      "words": 3182
+    }
+  ],
+  "by": [
+    "marcus-williams",
+    "cameron-raymond",
+    "micah-carroll"
+  ],
+  "platform": "OpenAI Alignment Blog",
+  "published": "2025-12-18",
+  "explains": [
+    "evaluations",
+    "evaluation-gaming",
+    "evaluation-methods",
+    "propensity-evaluations"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "chain-of-thought-monitoring"
+  ],
+  "evidence_for": []
+}

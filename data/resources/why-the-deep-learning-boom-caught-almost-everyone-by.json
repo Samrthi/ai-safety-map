@@ -1,0 +1,27 @@
+{
+  "title": "Why the deep learning boom caught almost everyone by surprise",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.understandingai.org/p/why-the-deep-learning-boom-caught",
+      "words": 3611
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/why-the-deep-learning-boom-caught-almost-everyone-by/id1737037853?i=1000675901608",
+      "minutes": 24
+    }
+  ],
+  "by": [
+    "timothy-b-lee"
+  ],
+  "platform": "Understanding AI",
+  "published": "2024-11-05",
+  "explains": [
+    "history-of-ai",
+    "neural-networks",
+    "compute-hardware"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

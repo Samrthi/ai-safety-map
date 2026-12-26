@@ -1,0 +1,23 @@
+{
+  "title": "Goodhart's Curse",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.lesswrong.com/w/goodhart-s-curse",
+      "words": 2772
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "LessWrong",
+  "published": "2016-10-23",
+  "explains": [
+    "specification-gaming",
+    "alignment-difficulty"
+  ],
+  "comments_on": [
+    "moral-uncertainty"
+  ],
+  "evidence_for": []
+}

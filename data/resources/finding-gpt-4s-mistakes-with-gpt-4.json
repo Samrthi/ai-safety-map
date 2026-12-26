@@ -1,0 +1,22 @@
+{
+  "title": "Finding GPT-4’s mistakes with GPT-4",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4/",
+      "words": 859
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2024-06-27",
+  "explains": [
+    "reinforcement-learning-from-human-feedback"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "scalable-oversight"
+  ]
+}

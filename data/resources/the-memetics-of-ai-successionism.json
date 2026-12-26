@@ -1,0 +1,30 @@
+{
+  "title": "The Memetics of AI Successionism",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism",
+      "words": 3038
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-memetics-of-ai-successionism-by-jan-kulveit/id1630783021?i=1000734440934",
+      "minutes": 21
+    }
+  ],
+  "by": [
+    "jan-kulveit"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-10-28",
+  "explains": [
+    "positive-futures",
+    "personas",
+    "ai-moral-status",
+    "cognitive-biases"
+  ],
+  "comments_on": [
+    "info-defense"
+  ],
+  "evidence_for": []
+}

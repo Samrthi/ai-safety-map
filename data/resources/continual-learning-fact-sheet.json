@@ -1,0 +1,29 @@
+{
+  "title": "Continual learning fact sheet",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://futuresearch.ai/fact-sheets/continual-learning/",
+      "words": 4920
+    }
+  ],
+  "by": [
+    "futuresearch"
+  ],
+  "platform": "FutureSearch",
+  "published": "2026-11-25",
+  "explains": [
+    "learning-paradigms",
+    "post-training",
+    "data-governance"
+  ],
+  "comments_on": [
+    "frontier-safety-frameworks"
+  ],
+  "evidence_for": [
+    "benchmarks",
+    "ai-investment",
+    "ai-diffusion",
+    "open-weight-models"
+  ]
+}

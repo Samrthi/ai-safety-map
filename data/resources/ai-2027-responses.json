@@ -1,0 +1,32 @@
+{
+  "title": "AI 2027: Responses",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/gyT8sYdXch5RWdpjx/ai-2027-responses",
+      "words": 8444
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/ai-2027-responses/id1758579881?i=1000702715814",
+      "minutes": 56
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-04-08",
+  "explains": [
+    "ai-futures",
+    "geopolitics-of-ai"
+  ],
+  "comments_on": [
+    "forecasting",
+    "open-weight-models",
+    "risk-communication",
+    "ai-risk-skepticism",
+    "ai-timelines"
+  ],
+  "evidence_for": []
+}

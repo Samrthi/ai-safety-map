@@ -1,0 +1,24 @@
+{
+  "title": "Investigating three real-world incidents in our cybersecurity evaluations",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
+      "words": 3200
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-07-30",
+  "explains": [
+    "agent-containment",
+    "capability-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "cyber-risk"
+  ]
+}

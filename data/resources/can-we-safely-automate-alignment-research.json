@@ -1,0 +1,29 @@
+{
+  "title": "Can we safely automate alignment research?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/nJcuj4rtuefeTRFHp/can-we-safely-automate-alignment-research",
+      "words": 20702
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/can-we-safely-automate-alignment-research/id1648436675?i=1000705517945",
+      "minutes": 90
+    }
+  ],
+  "by": [
+    "joe-carlsmith"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-04-30",
+  "explains": [
+    "automated-alignment-research",
+    "scheming",
+    "scalable-oversight",
+    "alignment-research",
+    "capability-elicitation"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

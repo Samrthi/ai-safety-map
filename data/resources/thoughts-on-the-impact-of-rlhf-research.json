@@ -1,0 +1,23 @@
+{
+  "title": "Thoughts on the impact of RLHF research",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/vwu4kegAEZTBtpT6p/thoughts-on-the-impact-of-rlhf-research",
+      "words": 2840
+    }
+  ],
+  "by": [
+    "paul-christiano"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-01-25",
+  "explains": [
+    "reinforcement-learning-from-human-feedback"
+  ],
+  "comments_on": [
+    "alignment-research",
+    "scalable-oversight"
+  ],
+  "evidence_for": []
+}

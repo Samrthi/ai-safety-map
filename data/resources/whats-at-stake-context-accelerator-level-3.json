@@ -1,0 +1,29 @@
+{
+  "title": "What's at stake",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3#3-2-whats-at-stake",
+      "words": 2915
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "gradual-disempowerment",
+    "suffering-risk",
+    "alignment-targets",
+    "value-lock-in",
+    "model-specifications",
+    "ai-moral-status",
+    "corrigibility"
+  ],
+  "comments_on": [
+    "ai-welfare",
+    "ai-control"
+  ],
+  "evidence_for": []
+}

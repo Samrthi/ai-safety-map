@@ -1,0 +1,39 @@
+{
+  "title": "The 4 Most Plausible AI Takeover Scenarios | Ryan Greenblatt, Chief Scientist at Redwood Research",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/ryan-greenblatt-ai-automation-sabotage-takeover/",
+      "minutes": 174
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=-CJxwXAFvsw",
+      "minutes": 174
+    }
+  ],
+  "by": [
+    "robert-wiblin",
+    "ryan-greenblatt"
+  ],
+  "platform": "YouTube",
+  "published": "2025-07-08",
+  "explains": [
+    "ai-r-d-automation",
+    "ai-timelines",
+    "loss-of-control",
+    "ai-takeoff",
+    "intelligence-explosion",
+    "reinforcement-learning",
+    "recursive-self-improvement",
+    "existential-risk",
+    "algorithmic-progress",
+    "automated-alignment-research"
+  ],
+  "comments_on": [
+    "ai-control"
+  ],
+  "evidence_for": [
+    "task-time-horizons"
+  ]
+}

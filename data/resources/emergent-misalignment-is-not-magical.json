@@ -1,0 +1,27 @@
+{
+  "title": "Emergent Misalignment Is Not Magical",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2608.29118",
+      "words": 5635
+    }
+  ],
+  "by": [
+    "mingxuan-li",
+    "qirun-dai",
+    "heran-wang",
+    "chenhao-tan"
+  ],
+  "platform": "arXiv",
+  "published": "2026-08-29",
+  "explains": [
+    "emergent-misalignment"
+  ],
+  "comments_on": [
+    "personas"
+  ],
+  "evidence_for": [
+    "generalization"
+  ]
+}

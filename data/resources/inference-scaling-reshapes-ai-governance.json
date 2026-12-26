@@ -1,0 +1,24 @@
+{
+  "title": "Inference Scaling Reshapes AI Governance",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.forethought.org/research/inference-scaling-reshapes-ai-governance",
+      "words": 6425
+    }
+  ],
+  "by": [
+    "toby-ord"
+  ],
+  "platform": "Forethought",
+  "published": "2025-02-13",
+  "explains": [
+    "compute-governance",
+    "pre-training",
+    "scaling-laws",
+    "recursive-self-improvement",
+    "reasoning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

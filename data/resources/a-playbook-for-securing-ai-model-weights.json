@@ -1,0 +1,32 @@
+{
+  "title": "A Playbook for Securing AI Model Weights",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.rand.org/pubs/research_briefs/RBA2849-1.html",
+      "words": 2908
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/a-playbook-for-securing-ai-model-weights/id1687830086?i=1000727381706",
+      "minutes": 20
+    }
+  ],
+  "by": [
+    "sella-nevo",
+    "dan-lahav",
+    "ajay-karpur",
+    "yogev-bar-on",
+    "henry-alexander-bradley",
+    "jeff-alstott"
+  ],
+  "platform": "RAND",
+  "published": "2024-11-21",
+  "explains": [
+    "model-weight-security",
+    "ai-security",
+    "insider-threat"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

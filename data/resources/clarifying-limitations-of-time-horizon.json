@@ -1,0 +1,23 @@
+{
+  "title": "Clarifying limitations of time horizon",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://metr.org/notes/2026-01-22-time-horizon-limitations/",
+      "words": 1777
+    }
+  ],
+  "by": [
+    "thomas-kwa"
+  ],
+  "platform": "METR",
+  "published": "2026-01-22",
+  "explains": [
+    "task-time-horizons"
+  ],
+  "comments_on": [
+    "benchmarks",
+    "evaluation-validity"
+  ],
+  "evidence_for": []
+}

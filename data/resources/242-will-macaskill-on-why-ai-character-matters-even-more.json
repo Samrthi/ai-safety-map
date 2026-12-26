@@ -1,0 +1,35 @@
+{
+  "title": "#242 – Will MacAskill on why AI character matters even more than you think",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/will-macaskill-ai-character-viatopia/",
+      "minutes": 195
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=g0MikM4Bsbc",
+      "minutes": 195
+    }
+  ],
+  "by": [
+    "robert-wiblin",
+    "william-macaskill"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-04-22",
+  "explains": [
+    "positive-futures",
+    "population-ethics",
+    "power-seeking",
+    "collective-action-problems",
+    "corrigibility"
+  ],
+  "comments_on": [
+    "concentration-of-power",
+    "ai-safety-community",
+    "pacing",
+    "sycophancy"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "chinchilla's wild implications",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/6Fpvch8RR29qLEWNH/chinchilla-s-wild-implications",
+      "words": 3667
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/chinchillas-wild-implications/id1687830086?i=1000682690681",
+      "minutes": 25
+    }
+  ],
+  "by": [
+    "nostalgebraist"
+  ],
+  "platform": "LessWrong",
+  "published": "2022-07-31",
+  "explains": [
+    "scaling-laws"
+  ],
+  "comments_on": [
+    "pre-training"
+  ],
+  "evidence_for": []
+}

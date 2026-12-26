@@ -1,0 +1,28 @@
+{
+  "title": "AI progress so far",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2#2-2-what-drives-ai-progress",
+      "words": 3254
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "ai-progress",
+    "task-time-horizons",
+    "scaling-laws",
+    "algorithmic-progress",
+    "capabilities",
+    "compute-hardware",
+    "ai-investment"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-r-d-automation"
+  ]
+}

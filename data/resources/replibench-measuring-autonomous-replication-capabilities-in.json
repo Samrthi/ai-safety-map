@@ -1,0 +1,23 @@
+{
+  "title": "RepliBench: measuring autonomous replication capabilities in AI systems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.aisi.gov.uk/blog/replibench-measuring-autonomous-replication-capabilities-in-ai-systems",
+      "words": 1507
+    }
+  ],
+  "by": [
+    "uk-ai-security-institute"
+  ],
+  "platform": "UK AISI",
+  "published": "2025-04-22",
+  "explains": [
+    "benchmarks",
+    "capability-evaluations"
+  ],
+  "comments_on": [
+    "loss-of-control"
+  ],
+  "evidence_for": []
+}

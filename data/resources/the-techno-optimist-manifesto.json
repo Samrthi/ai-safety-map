@@ -1,0 +1,28 @@
+{
+  "title": "The Techno-Optimist Manifesto",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://a16z.com/the-techno-optimist-manifesto/",
+      "words": 5329
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/the-techno-optimist-manifesto/id1680633614?i=1000631513635",
+      "minutes": 32
+    }
+  ],
+  "by": [
+    "marc-andreessen",
+    "andreessen-horowitz"
+  ],
+  "platform": "a16z",
+  "published": "2023-10-16",
+  "explains": [],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "intelligence",
+    "positive-futures"
+  ],
+  "evidence_for": []
+}

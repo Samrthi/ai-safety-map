@@ -1,0 +1,26 @@
+{
+  "title": "Deployment, security and oversight",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-3-deployment-security-and-oversight",
+      "words": 1218
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "internal-deployment",
+    "safety-cases",
+    "model-weight-security",
+    "governments",
+    "ai-security"
+  ],
+  "comments_on": [
+    "ai-race-dynamics"
+  ],
+  "evidence_for": []
+}

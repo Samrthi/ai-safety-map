@@ -1,0 +1,28 @@
+{
+  "title": "A genealogy of AI safety: how directions are born, and how they die (2005-2026)",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/k4i6AibKLT54h5Syr/a-genealogy-of-ai-safety-how-directions-are-born-and-how",
+      "words": 11071
+    }
+  ],
+  "by": [
+    "elena-ericheva"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-07-10",
+  "explains": [
+    "history-of-ai-safety",
+    "ai-safety-field",
+    "governments",
+    "evaluations",
+    "alignment-research",
+    "ai-safety-community",
+    "field-building"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "interpretability"
+  ]
+}

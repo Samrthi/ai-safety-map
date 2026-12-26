@@ -1,0 +1,33 @@
+{
+  "title": "Reinforcement Learning Towards Broadly and Persistently Beneficial Models",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2606.24014",
+      "words": 10278
+    }
+  ],
+  "by": [
+    "akshay-v-jagadeesh",
+    "rahul-k-arora",
+    "khaled-saab",
+    "ali-malik",
+    "mikhail-trofimov",
+    "foivos-tsimpourlas",
+    "johannes-heidecke",
+    "karan-singhal"
+  ],
+  "platform": "arXiv",
+  "published": "2026-06-22",
+  "explains": [
+    "emergent-misalignment",
+    "personas"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "reinforcement-learning",
+    "generalization",
+    "alignment-research",
+    "robustness"
+  ]
+}

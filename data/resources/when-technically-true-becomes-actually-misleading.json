@@ -1,0 +1,30 @@
+{
+  "title": "When \"technically true\" becomes \"actually misleading\"",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.theargumentmag.com/p/when-technically-true-becomes-actually",
+      "words": 2728
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/when-technically-true-becomes-actually-misleading-by/id1737037853?i=1000749589638",
+      "minutes": 19
+    }
+  ],
+  "by": [
+    "kelsey-piper"
+  ],
+  "platform": "The Argument",
+  "published": "2026-02-13",
+  "explains": [
+    "large-language-models",
+    "post-training",
+    "pre-training"
+  ],
+  "comments_on": [
+    "misconceptions",
+    "intelligence"
+  ],
+  "evidence_for": []
+}

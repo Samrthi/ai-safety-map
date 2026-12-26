@@ -1,0 +1,24 @@
+{
+  "title": "Part 1: 4. Where can misaligned goals come from?",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=KKMETIVEzXA",
+      "minutes": 9
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "YouTube",
+  "published": "2025-02-24",
+  "explains": [
+    "specification-gaming",
+    "goal-misgeneralization",
+    "misalignment-risk",
+    "generalization",
+    "scheming"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

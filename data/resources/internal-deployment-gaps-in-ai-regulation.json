@@ -1,0 +1,30 @@
+{
+  "title": "Internal Deployment Gaps in AI Regulation",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2601.08005",
+      "words": 6881
+    }
+  ],
+  "by": [
+    "joe-kwon",
+    "stephen-casper"
+  ],
+  "platform": "arXiv",
+  "published": "2026-01-12",
+  "explains": [
+    "internal-deployment",
+    "ai-regulation",
+    "eu-ai-act",
+    "us-federal-ai-policy",
+    "us-state-ai-laws",
+    "ai-governance-in-the-european-union",
+    "ai-governance-in-the-united-states"
+  ],
+  "comments_on": [
+    "transparency",
+    "accountability"
+  ],
+  "evidence_for": []
+}

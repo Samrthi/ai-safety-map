@@ -1,0 +1,27 @@
+{
+  "title": "Clear, Compelling Arguments: Rethinking the Foundations of Frontier AI Safety Cases",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2603.08760",
+      "words": 6989
+    }
+  ],
+  "by": [
+    "shaun-feakins",
+    "ibrahim-habli",
+    "phillip-morgan"
+  ],
+  "platform": "arXiv",
+  "published": "2026-03-08",
+  "explains": [
+    "safety-engineering",
+    "risk-assessment",
+    "scheming",
+    "risk-analysis"
+  ],
+  "comments_on": [
+    "safety-cases"
+  ],
+  "evidence_for": []
+}

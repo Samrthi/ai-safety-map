@@ -1,0 +1,30 @@
+{
+  "title": "AI Ruined My Year",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=2ziuPUeewK0",
+      "minutes": 46
+    }
+  ],
+  "by": [
+    "rob-miles"
+  ],
+  "platform": "YouTube",
+  "published": "2024-05-31",
+  "explains": [
+    "history-of-ai-safety",
+    "agenda-setting",
+    "machine-understanding"
+  ],
+  "comments_on": [
+    "global-moratorium",
+    "existential-risk",
+    "governments",
+    "eu-ai-act",
+    "us-federal-ai-policy"
+  ],
+  "evidence_for": [
+    "unexpected-capabilities"
+  ]
+}

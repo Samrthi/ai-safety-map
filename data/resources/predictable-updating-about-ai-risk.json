@@ -1,0 +1,29 @@
+{
+  "title": "Predictable updating about AI risk",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/bHozHrQD4qxvKdfqq/predictable-updating-about-ai-risk",
+      "words": 11272
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/predictable-updating-about-ai-risk/id1648436675?i=1000612231393",
+      "minutes": 63
+    }
+  ],
+  "by": [
+    "joe-carlsmith"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-05-08",
+  "explains": [
+    "epistemics",
+    "ai-risk"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

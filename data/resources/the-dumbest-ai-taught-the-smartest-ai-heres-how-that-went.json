@@ -1,0 +1,22 @@
+{
+  "title": "The dumbest AI taught the smartest AI. Here’s how that went…",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=INP8ru2Tj5M",
+      "minutes": 18
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2026-03-07",
+  "explains": [
+    "scalable-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "weak-to-strong-generalization"
+  ]
+}

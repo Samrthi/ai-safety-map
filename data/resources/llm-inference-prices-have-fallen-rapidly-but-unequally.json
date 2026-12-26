@@ -1,0 +1,23 @@
+{
+  "title": "LLM inference prices have fallen rapidly but unequally across tasks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/data-insights/llm-inference-price-trends",
+      "words": 282
+    }
+  ],
+  "by": [
+    "ben-cottier",
+    "ben-snodin",
+    "david-owen",
+    "tom-adamczewski"
+  ],
+  "platform": "Epoch AI",
+  "published": "2025-03-12",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-progress"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "China is open-sourcing its best AI models. Is that safe?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://aisafetychina.substack.com/p/china-is-open-sourcing-its-best-ai",
+      "words": 2586
+    }
+  ],
+  "by": [
+    "gabriel-wagner"
+  ],
+  "platform": "AI Safety in China",
+  "published": "2026-09-30",
+  "explains": [
+    "open-weight-models",
+    "misuse-risk",
+    "cyber-risk",
+    "release-strategy",
+    "ai-governance-in-china"
+  ],
+  "comments_on": [
+    "cyber-defense"
+  ],
+  "evidence_for": []
+}

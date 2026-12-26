@@ -1,0 +1,28 @@
+{
+  "title": "Managing frontier AI risk: From training to deployment",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/managing-frontier-ai-risk/",
+      "words": 2570
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-11-18",
+  "explains": [
+    "frontier-labs",
+    "frontier-safety-frameworks",
+    "agent-containment",
+    "internal-deployment",
+    "monitoring",
+    "pacing",
+    "misuse-prevention",
+    "release-strategy",
+    "safety-engineering"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

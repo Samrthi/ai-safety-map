@@ -1,0 +1,26 @@
+{
+  "title": "Are Current AI Safety Techniques Enough? | Adam Gleave (FAR.AI) & Oliver Habryka (Lightcone)",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=znH5lGr3Qxc",
+      "minutes": 60
+    }
+  ],
+  "by": [
+    "adam-gleave",
+    "oliver-habryka"
+  ],
+  "platform": "YouTube",
+  "published": "2026-09-30",
+  "explains": [
+    "ai-control"
+  ],
+  "comments_on": [
+    "alignment-research"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "reward-hacking"
+  ]
+}

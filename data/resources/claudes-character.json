@@ -1,0 +1,24 @@
+{
+  "title": "Claude's character",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/claude-character",
+      "words": 1676
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2024-06-08",
+  "explains": [
+    "personas",
+    "post-training",
+    "constitutional-ai"
+  ],
+  "comments_on": [
+    "alignment-targets"
+  ],
+  "evidence_for": []
+}

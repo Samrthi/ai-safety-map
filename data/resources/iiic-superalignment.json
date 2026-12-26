@@ -1,0 +1,29 @@
+{
+  "title": "IIIc. Superalignment",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://situational-awareness.ai/superalignment/",
+      "words": 7032
+    }
+  ],
+  "by": [
+    "leopold-aschenbrenner"
+  ],
+  "platform": "Leopold Aschenbrenner",
+  "published": "2024-05-29",
+  "explains": [
+    "alignment-difficulty",
+    "alignment-research",
+    "reinforcement-learning-from-human-feedback",
+    "interpretability",
+    "scalable-oversight"
+  ],
+  "comments_on": [
+    "intelligence-explosion",
+    "automated-alignment-research"
+  ],
+  "evidence_for": [
+    "weak-to-strong-generalization"
+  ]
+}

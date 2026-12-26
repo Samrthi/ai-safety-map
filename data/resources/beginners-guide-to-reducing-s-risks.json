@@ -1,0 +1,23 @@
+{
+  "title": "Beginner’s guide to reducing s-risks",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://longtermrisk.org/research/beginners-guide-to-reducing-s-risks/",
+      "words": 10424
+    }
+  ],
+  "by": [
+    "anthony-digiovanni"
+  ],
+  "platform": "Center on Long-Term Risk",
+  "published": "2023-09-05",
+  "explains": [
+    "suffering-risk",
+    "moral-theories",
+    "multi-agent-alignment",
+    "value-lock-in"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

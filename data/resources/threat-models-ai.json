@@ -1,0 +1,21 @@
+{
+  "title": "Threat Models (AI)",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.alignmentforum.org/w/threat-models-ai",
+      "words": 59
+    }
+  ],
+  "by": [
+    "quinn-dougherty",
+    "jacob-pfau"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2021-04-20",
+  "explains": [
+    "risk-analysis"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

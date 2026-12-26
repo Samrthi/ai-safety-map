@@ -1,0 +1,34 @@
+{
+  "title": "Why AI Will Save the World",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://a16z.com/ai-will-save-the-world/",
+      "words": 7040
+    }
+  ],
+  "by": [
+    "marc-andreessen"
+  ],
+  "platform": "a16z",
+  "published": "2023-06-06",
+  "explains": [
+    "ai-applications"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "ai-risk",
+    "ai-politics",
+    "technological-unemployment",
+    "economic-inequality",
+    "economic-disruption",
+    "human-extinction",
+    "ai-regulation",
+    "misuse-risk",
+    "existential-risk",
+    "ai-safety-community",
+    "ai-race-dynamics",
+    "alignment-targets"
+  ],
+  "evidence_for": []
+}

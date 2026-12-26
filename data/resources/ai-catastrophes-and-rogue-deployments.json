@@ -1,0 +1,29 @@
+{
+  "title": "AI catastrophes and rogue deployments",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://redwoodresearch.substack.com/p/ai-catastrophes-and-rogue-deployments",
+      "words": 2338
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/ai-catastrophes-and-rogue-deployments-by-buck/id1630783021?i=1000660812276",
+      "minutes": 15
+    }
+  ],
+  "by": [
+    "buck-shlegeris"
+  ],
+  "platform": "Redwood Research",
+  "published": "2024-06-03",
+  "explains": [
+    "rogue-agent-incidents",
+    "loss-of-control",
+    "safety-cases"
+  ],
+  "comments_on": [
+    "ai-control"
+  ],
+  "evidence_for": []
+}

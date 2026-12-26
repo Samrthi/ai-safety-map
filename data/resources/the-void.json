@@ -1,0 +1,29 @@
+{
+  "title": "the void",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.tumblr.com/nostalgebraist/785766737747574784/the-void",
+      "words": 17311
+    }
+  ],
+  "by": [
+    "nostalgebraist"
+  ],
+  "platform": "nostalgebraist",
+  "published": "2025-06-08",
+  "explains": [
+    "personas",
+    "large-language-models",
+    "pre-training",
+    "post-training",
+    "situational-awareness"
+  ],
+  "comments_on": [
+    "evaluation-validity",
+    "alignment-research"
+  ],
+  "evidence_for": [
+    "scheming"
+  ]
+}

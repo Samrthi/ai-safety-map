@@ -1,0 +1,27 @@
+{
+  "title": "How alignment fails",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-4-how-alignment-fails",
+      "words": 755
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "specification-gaming",
+    "misalignment-risk",
+    "goal-misgeneralization"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": [
+    "reward-hacking",
+    "chain-of-thought-monitoring"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "9. From Turing’s Speculations to an Academic Discipline: A History of AI Existential Safety",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://books.openbookpublishers.com/10.11647/obp.0336/ch9.xhtml",
+      "words": 11444
+    }
+  ],
+  "by": [
+    "john-burden",
+    "sam-clarke",
+    "jess-whittlestone"
+  ],
+  "platform": "Open Book Publishers",
+  "published": "2023",
+  "explains": [
+    "history-of-ai-safety",
+    "existential-risk",
+    "alignment-research",
+    "safety-benchmarks",
+    "intelligence-explosion",
+    "ai-takeoff",
+    "scalable-oversight",
+    "specification-gaming",
+    "power-seeking",
+    "alignment-difficulty",
+    "loss-of-control",
+    "forecasting"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

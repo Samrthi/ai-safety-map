@@ -1,0 +1,25 @@
+{
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/",
+      "words": 1380
+    }
+  ],
+  "by": [
+    "huo-jingnan"
+  ],
+  "platform": "NPR",
+  "published": "2026-12-19",
+  "explains": [],
+  "comments_on": [
+    "ai-r-d-automation",
+    "organizational-risk"
+  ],
+  "evidence_for": [
+    "corporate-governance",
+    "ai-race-dynamics",
+    "model-weight-security"
+  ]
+}

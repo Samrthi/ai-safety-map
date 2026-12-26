@@ -1,0 +1,24 @@
+{
+  "title": "CAISI Evaluation of DeepSeek V4 Pro",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro",
+      "words": 1672
+    }
+  ],
+  "by": [
+    "nist"
+  ],
+  "platform": "NIST",
+  "published": "2026-05-01",
+  "explains": [
+    "capability-evaluations",
+    "benchmarks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "geopolitics-of-ai",
+    "evaluation-validity"
+  ]
+}

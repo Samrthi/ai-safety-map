@@ -1,0 +1,29 @@
+{
+  "title": "Fully autonomous robots are much closer than you think – Sergey Levine",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.dwarkesh.com/p/sergey-levine",
+      "words": 15210
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/fully-autonomous-robots-are-much-closer-than-you-think/id1516093381?i=1000726524050",
+      "minutes": 88
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "sergey-levine"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2025-09-12",
+  "explains": [
+    "ai-timelines",
+    "reinforcement-learning",
+    "unexpected-capabilities",
+    "foundation-model"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

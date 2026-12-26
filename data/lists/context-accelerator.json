@@ -1,0 +1,2294 @@
+{
+  "title": "AI Safety Context Accelerator",
+  "link": "https://lensacademy.org/courses/context-accelerator",
+  "by": [
+    "lens-academy"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "How this course works",
+      "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-how-this-course-works",
+      "resources": [],
+      "chapters": []
+    },
+    {
+      "title": "Common questions",
+      "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-common-questions",
+      "resources": [],
+      "chapters": []
+    },
+    {
+      "title": "Views on AI and its risks",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Level 1",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1",
+          "resources": [
+            "in-this-module-context-accelerator-level-1"
+          ],
+          "chapters": [
+            {
+              "title": "1.1 Perspectives and disagreements",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1#m1-1-different-views",
+              "resources": [
+                "perspectives-and-disagreements-context-accelerator-level-1",
+                "the-three-main-doctrines-on-the-future-of-ai",
+                "ii-from-agi-to-superintelligence-the-intelligence-explosion",
+                "deadly-by-default",
+                "a-guide-to-understanding-ai-as-normal-technology"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "1.2 Scaling laws",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1#m1-2-scaling-laws",
+              "resources": [
+                "scaling-laws-context-accelerator-level-1",
+                "deep-dive-two-the-scaling-era",
+                "scaling-laws-literature-review"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "1.3 RSI and intelligence explosion",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1#m1-3-rsi-in-theory-and-practice",
+              "resources": [
+                "rsi-and-intelligence-explosion-context-accelerator-level-1",
+                "iiic-superalignment",
+                "q3-5-timelines-update-looks-like-the-intelligence-explosion",
+                "what-are-the-differences-between-a-singularity-an",
+                "what-is-recursive-self-improvement",
+                "ii-from-agi-to-superintelligence-the-intelligence-explosion"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "1.4 AI timelines",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1#m1-4-ai-timelines",
+              "resources": [
+                "quickly-theres-no-time"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "1.5 Exercises",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1#m1-5-exercises",
+              "resources": [
+                "exercises-context-accelerator-level-1"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "1.6 Prepare for Meeting 1",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl1#m1-6-prepare-for-meeting-1",
+              "resources": [
+                "prepare-for-meeting-1-context-accelerator-level-1"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Level 2",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "2.1 The worry about AI",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2#2-1-what-is-the-worry",
+              "resources": [
+                "the-worry-about-ai-context-accelerator-level-2",
+                "the-term-agi-is-almost-useless-at-this-point",
+                "what-are-the-differences-between-agi-transformative-ai-and",
+                "clarifying-ai-alignment",
+                "existential-risk-prevention-as-global-priority",
+                "9-defeat-may-be-irreversibly-catastrophic",
+                "what-open-letters-have-been-written-about-ai-safety",
+                "thousands-of-ai-authors-on-the-future-of-ai"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "atlas-capabilities-defining-and-measuring-agi",
+                    "inaugurating-the-era-of-super-intelligence",
+                    "tracking-the-history-of-the-now-deceased-openai-microsoft",
+                    "levels-of-agi-for-operationalizing-progress-on-the-path",
+                    "part-1-4-where-can-misaligned-goals-come-from",
+                    "current-ais-seem-pretty-misaligned-to-me",
+                    "atlas-risks-misalignment-risks",
+                    "recent-frontier-models-are-reward-hacking",
+                    "the-precipice-existential-risk-and-the-future-of-humanity",
+                    "could-a-global-dictatorship-last-forever",
+                    "the-extinction-tournament",
+                    "international-dialogues-on-ai-safety",
+                    "2026-report-executive-summary",
+                    "ai-existential-risk-probabilities-are-too-unreliable-to",
+                    "godfather-of-ai-geoffrey-hinton-backs-anthropic-chiefs-call",
+                    "were-racing-towards-huge-dangers-ai-pioneer-yoshua-bengio",
+                    "how-to-make-safe-ethical-ai-stuart-j-russell-on-why"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.2 AI progress so far",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2#2-2-what-drives-ai-progress",
+              "resources": [
+                "ai-progress-so-far-context-accelerator-level-2",
+                "what-is-compute-transformative-ai-and-compute-1-4",
+                "scaling-up-how-increasing-inputs-has-made-artificial",
+                "training-compute-growth-is-driven-by-larger-clusters-longer",
+                "on-deepseek-and-export-controls",
+                "atlas-capabilities-leveraging-scale",
+                "what-the-hell-happened-with-agi-timelines-in-2026",
+                "clarifying-limitations-of-time-horizon"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "ai-essentials-what-is-compute-and-how-is-it-measured",
+                    "ai-chips-what-they-are-and-why-they-matter",
+                    "topic-overview-ai-data-centers",
+                    "i-from-gpt-4-to-agi-counting-the-ooms",
+                    "trends-in-ai",
+                    "training-compute-of-frontier-ai-models-grows-by-4-5x-per",
+                    "the-least-understood-driver-of-ai-progress",
+                    "ai-capabilities-can-be-significantly-improved-without",
+                    "algorithmic-progress-in-language-models",
+                    "on-the-origin-of-algorithmic-progress-in-ai",
+                    "llm-inference-prices-have-fallen-rapidly-but-unequally",
+                    "the-case-for-agi-by-2030",
+                    "the-bitter-lesson",
+                    "deep-dive-two-the-scaling-era",
+                    "how-well-does-rl-scale",
+                    "chinchillas-wild-implications",
+                    "can-ai-scaling-continue-through-2030",
+                    "an-opinionated-guide-to-which-ai-to-use-to-do-stuff",
+                    "when-is-a-computer-verified-result-truly-called-a",
+                    "model-access-for-third-parties-its-a-big-deal",
+                    "when-ai-builds-itself",
+                    "ais-can-now-often-do-massive-easy-to-verify-swe-tasks",
+                    "a-new-moores-law-for-ai-agents",
+                    "measuring-ai-ability-to-complete-long-software-tasks",
+                    "were-not-ready-for-superintelligence",
+                    "task-completion-time-horizons-of-frontier-ai-models",
+                    "were-actually-running-out-of-benchmarks-to-upper-bound-ai"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.3 How soon, how fast",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2#2-3-how-soon-and-how-fast",
+              "resources": [
+                "how-soon-how-fast-context-accelerator-level-2",
+                "machines-of-loving-grace",
+                "shrinking-agi-timelines-a-review-of-expert-forecasts",
+                "a-visualization-of-changing-agi-timelines-2023-2026",
+                "what-are-the-differences-between-a-singularity-an",
+                "atlas-capabilities-takeoff",
+                "independent-assessment-of-ai-r-d-acceleration-at-anthropic"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "why-the-legendary-erdos-problems-are-falling-to-ai",
+                    "atlas-risks-misuse-risks",
+                    "nobel-prize-in-chemistry-2024",
+                    "when-is-a-computer-verified-result-truly-called-a",
+                    "ai-generated-its-first-working-genome-a-tiny-bacteria-killer",
+                    "accelerating-scientific-breakthroughs-with-an-ai-co",
+                    "broad-timelines",
+                    "q3-5-timelines-update-looks-like-the-intelligence-explosion",
+                    "experts-and-superforecasters-update-their-ai-timelines",
+                    "ai-futures-model-dec-2025-update",
+                    "three-major-singularity-schools",
+                    "ais-accelerating-ai-research",
+                    "ii-from-agi-to-superintelligence-the-intelligence-explosion",
+                    "how-quick-and-big-would-a-software-intelligence-explosion-be",
+                    "preparing-for-the-intelligence-explosion",
+                    "will-ai-r-d-automation-cause-a-software-intelligence",
+                    "when-ai-builds-itself",
+                    "the-case-for-multi-decade-ai-timelines",
+                    "measuring-the-impact-of-early-2025-ai-on-experienced-open",
+                    "ais-can-now-often-do-massive-easy-to-verify-swe-tasks",
+                    "openais-ai-research-intern-is-here-what-3-1-workdays-mean",
+                    "can-ai-agents-conduct-open-ended-ai-research-early-evidence"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Level 3",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "3.1 Weighing forecasts",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl3#3-1-weighing-forecasts-and-disagreements",
+              "resources": [
+                "weighing-forecasts-context-accelerator-level-3",
+                "what-is-p-doom",
+                "in-continued-defense-of-non-frequentist-probabilities",
+                "daniel-kahneman-beware-the-inside-view",
+                "double-crux",
+                "finding-cruxes"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "probability-is-in-the-mind",
+                    "words-of-estimative-probability",
+                    "agi-catastrophe-and-takeover-some-reference-class-based",
+                    "forecasting-transformative-ai-whats-the-burden-of-proof",
+                    "taboo-outside-view",
+                    "ai-existential-risk-probabilities-are-too-unreliable-to",
+                    "contra-double-crux",
+                    "the-basic-double-crux-pattern",
+                    "is-that-your-true-rejection",
+                    "a-taxonomy-of-cruxes",
+                    "the-art-of-the-epistemic-deal"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.2 The timelines debate",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl3#3-2-when-agi-comes-and-what-follows",
+              "resources": [
+                "the-timelines-debate-context-accelerator-level-3",
+                "the-case-for-agi-by-2030",
+                "independent-assessment-of-ai-r-d-acceleration-at-anthropic",
+                "what-the-hell-happened-with-agi-timelines-in-2026",
+                "atlas-capabilities-takeoff",
+                "takeoff-speeds",
+                "machines-of-loving-grace",
+                "report-on-whether-ai-could-drive-explosive-economic-growth",
+                "why-i-think-ai-take-off-is-relatively-slow",
+                "burdensome-details"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "q3-5-timelines-update-looks-like-the-intelligence-explosion",
+                    "ai-futures-model-dec-2025-update",
+                    "3-reasons-agi-might-still-be-decades-away",
+                    "why-i-dont-think-agi-is-right-around-the-corner",
+                    "ai-as-normal-technology",
+                    "the-case-for-multi-decade-ai-timelines",
+                    "can-ai-scaling-continue-through-2030",
+                    "what-if-ai-is-developed-only-slowly-and-it-slowly-integrates",
+                    "hard-takeoff",
+                    "takeoff-speeds-have-a-huge-effect-on-what-it-means-to-work",
+                    "will-ai-r-d-automation-cause-a-software-intelligence",
+                    "3-human-level-is-not-the-limit",
+                    "wont-ais-be-limited-by-their-ability-to-design-and-run",
+                    "the-myth-of-a-superhuman-ai",
+                    "counterarguments-to-the-basic-ai-x-risk-case",
+                    "superintelligence-is-not-omniscience",
+                    "complexity-no-bar-to-ai",
+                    "could-a-superintelligence-deduce-general-relativity-from-a",
+                    "preparing-for-the-intelligence-explosion",
+                    "the-great-inflection-a-debate-about-ai-and-explosive-growth",
+                    "the-industrial-explosion",
+                    "the-ai-industrial-explosion-part-1-maximum-growth-rates-with",
+                    "the-economy-and-national-security-after-agi-carl-shulman",
+                    "explosive-growth-from-ai-automation",
+                    "were-not-ready-for-superintelligence",
+                    "ai-2027-responses",
+                    "q2-5-2026-timelines-update-uplift-and-revenue",
+                    "what-failure-looks-like",
+                    "ai-2040-plan-a",
+                    "what-2026-looks-like",
+                    "thoughts-on-ai-2027",
+                    "a-deep-critique-of-ai-2027s-bad-timeline-models",
+                    "ai-2027",
+                    "how-we-could-stumble-into-ai-catastrophe",
+                    "this-best-selling-book-is-freaking-out-national-security",
+                    "gpt-2030-and-catastrophic-drives-four-vignettes",
+                    "common-ground-between-ai-2027-ai-as-normal-technology"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.3 How AGI could go wrong",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl3#3-3-how-could-agi-go-wrong",
+              "resources": [
+                "how-agi-could-go-wrong-context-accelerator-level-3",
+                "atlas-capabilities-appendix-takeoff",
+                "what-is-a-singleton-a-world-order-with-a-single-decision",
+                "ai-enabled-coups",
+                "how-an-ai-company-ceo-could-quietly-take-over-the-world",
+                "defining-the-intelligence-curse",
+                "atlas-risks-appendix-quantifying-existential-risks",
+                "my-views-on-doom",
+                "the-two-cultures-of-ai-safety-catastrophists-vs",
+                "plan-1-and-plan-2",
+                "alignment-researchers-disagree-a-lot",
+                "epistemological-framing-for-ai-alignment-research",
+                "legible-vs-illegible-ai-safety-problems",
+                "comment-on-legible-vs-illegible-ai-safety-problems",
+                "comment-on-legible-vs-illegible-ai-safety-problems-2025",
+                "comment-on-legible-vs-illegible-ai-safety-problems-2",
+                "comment-on-legible-vs-illegible-ai-safety-problems-3",
+                "legible-ai-safety-problems-that-dont-gate-deployment"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "superintelligence-7-decisive-strategic-advantage",
+                    "what-multipolar-failure-looks-like-and-robust-agent-agnostic",
+                    "extreme-power-concentration",
+                    "what-did-ai-researchers-think-at-the-end-of-2024",
+                    "the-extinction-tournament",
+                    "ai-experts-on-catastrophe-scenarios",
+                    "ai-existential-risk-probabilities-are-too-unreliable-to",
+                    "why-i-am-not-as-much-of-a-doomer-as-some-people",
+                    "roots-of-disagreement-on-ai-risk",
+                    "where-i-agree-and-disagree-with-eliezer",
+                    "2018-update-our-new-research-directions",
+                    "mech-interp-is-not-pre-paradigmatic",
+                    "the-field-of-ai-alignment-a-postmortem-and-what-to-do-about",
+                    "problems-ive-tried-to-legibilize"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What success looks like",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Level 1",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1",
+          "resources": [
+            "in-this-module-context-accelerator-level-1-what-success"
+          ],
+          "chapters": [
+            {
+              "title": "2.1 What do we mean by intelligence?",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-1-underlying-process",
+              "resources": [
+                "what-do-we-mean-by-intelligence-context-accelerator-level-1",
+                "universal-intelligence",
+                "intelligence",
+                "intelligence-explosion-microeconomics",
+                "on-the-measure-of-intelligence"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "2.2 Why people disagree",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-2-why-people-disagree",
+              "resources": [
+                "the-three-ai-pills",
+                "the-two-cultures-of-ai-safety-catastrophists-vs"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "2.3 What makes the world safe?",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-3-main-goals",
+              "resources": [
+                "what-makes-the-world-safe-context-accelerator-level-1",
+                "intuitions-about-solving-hard-problems",
+                "towards-alignment-auditing-as-a-numbers-go-up-science"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "2.4 Instruments we have",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-4-instruments-we-have",
+              "resources": [
+                "the-theory-of-change-process-guidance-for-outcome-delivery",
+                "guidance-on-the-impact-evaluation-of-ai-interventions-html",
+                "threat-models-ai",
+                "framing-ai-strategy",
+                "my-overview-of-the-ai-alignment-landscape-threat-models",
+                "threat-models-timelines-and-theories-of-change"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "2.5 Exercises",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-5-exercises",
+              "resources": [
+                "exercises-context-accelerator-level-1-what-success-looks"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "2.6 Prepare for Meeting 2",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-6-prepare-for-meeting-2",
+              "resources": [
+                "prepare-for-meeting-2-context-accelerator-level-1"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Level 2",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "2.1 What AI is and how it's made",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl2#2-1-what-ai-is-and-how-its-made",
+              "resources": [
+                "what-ai-is-and-how-its-made-context-accelerator-level-2",
+                "optimization-and-the-singularity",
+                "efficient-cross-domain-optimization",
+                "where-the-falling-einstein-meets-the-rising-mouse",
+                "the-concept-of-agent-in-biology-motivations-and-meanings",
+                "the-road-to-wanting",
+                "elon-musks-mechahitler-incident-was-insane",
+                "large-language-models-explained-briefly",
+                "openais-new-model-challenges-metas-open-source-dominance",
+                "atlas-strategies-misuse-prevention-strategies",
+                "why-the-deep-learning-boom-caught-almost-everyone-by",
+                "transformers-the-tech-behind-llms-deep-learning-chapter-5",
+                "atlas-capabilities-foundation-models"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "isnt-intelligence-overrated",
+                    "will-ai-cross-critical-thresholds-and-take-off",
+                    "ai-as-normal-technology",
+                    "building-effective-agents",
+                    "ability-to-solve-long-horizon-tasks-correlates-with-wanting",
+                    "grokking-the-intentional-stance",
+                    "coherence-arguments-do-not-entail-goal-directed-behavior",
+                    "do-experts-understand-whats-going-on-inside-ais",
+                    "the-urgency-of-interpretability",
+                    "why-does-gradient-descent-matter",
+                    "a-short-introduction-to-machine-learning",
+                    "securing-ai-model-weights-preventing-theft-and-misuse-of",
+                    "gradient-descent-how-neural-networks-learn-deep-learning",
+                    "explained-neural-networks",
+                    "1hr-talk-intro-to-large-language-models",
+                    "the-scaling-hypothesis"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.2 Defining success",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl2#2-2-defining-success",
+              "resources": [
+                "defining-success-context-accelerator-level-2",
+                "agi-safety-from-first-principles-alignment",
+                "product-alignment-is-not-superintelligence-alignment-and-we",
+                "atlas-strategies-definitions",
+                "the-risks-of-expanding-the-definition-of-ai-safety",
+                "machines-of-loving-grace",
+                "what-sort-of-post-superintelligence-society-should-we-aim",
+                "on-restraining-ai-development-for-the-sake-of-safety",
+                "but-what-about-the-benefits-of-smarter-than-human-ai"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "clarifying-ai-alignment",
+                    "alignment-remains-a-hard-unsolved-problem",
+                    "the-problem-with-the-word-alignment",
+                    "tackling-ai-security-risks-to-unleash-growth-and-deliver",
+                    "the-difference-between-ai-safety-and-responsible-ai",
+                    "ai-safety-vs-ai-security-demystifying-the-distinction-and",
+                    "securing-ai-model-weights-preventing-theft-and-misuse-of",
+                    "what-is-ai-safety-what-do-we-want-it-to-be",
+                    "the-precipice-existential-risk-and-the-future-of-humanity",
+                    "why-describing-utopia-goes-badly",
+                    "decoupling-deliberation-from-competition",
+                    "242-will-macaskill-on-why-ai-character-matters-even-more",
+                    "astronomical-waste-the-opportunity-cost-of-delayed",
+                    "optimal-timing-for-superintelligence"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.3 Threats, plans and levers",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl2#2-3-threats-plans-and-levers",
+              "resources": [
+                "threats-plans-and-levers-context-accelerator-level-2",
+                "google-deepmind-an-approach-to-technical-agi-safety-and",
+                "thinking-about-risks-from-ai",
+                "if-then-commitments-for-ai-risk-reduction",
+                "clarifying-ai-x-risk",
+                "theory-of-change-aaron-swartzs-raw-thought",
+                "nailing-the-basics-theories-of-change",
+                "backchaining-in-strategy",
+                "ai-governance-needs-a-theory-of-victory",
+                "a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai",
+                "plans-a-b-c-and-d-for-misalignment-risk",
+                "atlas-governance-governance-architectures"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "misalignment-and-misuse-whose-values-are-manifest",
+                    "why-i-hate-the-accident-vs-misuse-ai-x-risk-dichotomy-quick",
+                    "an-overview-of-catastrophic-ai-risks",
+                    "atlas-risks-risk-decomposition",
+                    "the-rogue-replication-threat-model",
+                    "a-call-for-better-risk-modelling",
+                    "you-need-a-theory-of-victory",
+                    "have-an-unreasonably-specific-story-about-the-future",
+                    "a-longlist-of-theories-of-impact-for-interpretability",
+                    "agi-ruin-a-list-of-lethalities",
+                    "ai-governance-to-avoid-extinction-the-strategic-landscape",
+                    "atlas-strategies-asi-safety-strategies",
+                    "crucial-considerations-in-asi-deterrence",
+                    "should-the-us-do-a-manhattan-project-for-agi",
+                    "atlas-governance-governance-problems",
+                    "atlas-governance-implementation",
+                    "tort-law-should-be-the-centerpiece-of-ai-governance",
+                    "atlas-governance-compute-governance"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Level 3",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "3.1 Taking stock of AI",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3#3-1-taking-stock-of-ai",
+              "resources": [
+                "taking-stock-of-ai-context-accelerator-level-3",
+                "deep-dive-into-llms-like-chatgpt",
+                "can-ai-scaling-continue-through-2030",
+                "what-will-gpt-2030-look-like",
+                "inference-scaling-reshapes-ai-governance",
+                "taking-jaggedness-seriously",
+                "why-language-models-hallucinate",
+                "the-phony-comforts-of-ai-skepticism",
+                "hard-forked-casey-newtons-distorted-portrait-of-gary-marcus",
+                "foom-doom-1-brain-in-a-box-in-a-basement",
+                "why-we-should-expect-ruthless-sociopath-asi",
+                "some-thoughts-on-the-sutton-interview"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "will-we-run-out-of-data-limits-of-llm-scaling-based-on-human",
+                    "an-faq-on-reinforcement-learning-environments",
+                    "how-well-does-rl-scale",
+                    "most-of-openais-2024-compute-went-to-experiments",
+                    "counting-agis",
+                    "optimally-allocating-compute-between-inference-and-training",
+                    "seeing-through-the-eyes-of-the-algorithm",
+                    "moravecs-paradox-and-its-implications",
+                    "is-there-a-half-life-for-the-success-rates-of-ai-agents",
+                    "dont-hallucinations-show-that-modern-ais-are-weak",
+                    "just-predicting-tokens",
+                    "when-technically-true-becomes-actually-misleading",
+                    "is-ai-reasoning-right-for-the-wrong-reasons",
+                    "measuring-the-impact-of-early-2025-ai-on-experienced-open",
+                    "i-tried-to-prove-ai-was-a-bubble-the-evidence-made-me-more",
+                    "sympathy-for-both-sides-of-the-egregious-misalignment-debate",
+                    "chain-of-thought-monitorability-a-new-and-fragile",
+                    "the-era-of-experience-has-an-unsolved-technical-alignment"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.2 What's at stake",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3#3-2-whats-at-stake",
+              "resources": [
+                "whats-at-stake-context-accelerator-level-3",
+                "artificial-intelligence-values-and-alignment",
+                "superintelligence-23-coherent-extrapolated-volition",
+                "gradual-disempowerment-systemic-existential-risks-from",
+                "thoughts-on-gradual-disempowerment",
+                "agi-and-lock-in",
+                "introduction-to-longtermism",
+                "long-termism-vs-existential-risk",
+                "s-risks",
+                "s-risks-fates-worse-than-extinction",
+                "moral-status-of-digital-minds",
+                "sympathy-for-the-model-or-welfare-concerns-as-takeover-risk"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "collective-constitutional-ai",
+                    "claudes-new-constitution",
+                    "236-max-harms-on-why-teaching-ai-right-from-wrong-could-get",
+                    "atlas-strategies-appendix-long-term-questions",
+                    "aligned-to-whom",
+                    "what-failure-looks-like",
+                    "gradual-disempowerment",
+                    "individual-ai-representatives-dont-solve-gradual",
+                    "capital-ownership-will-not-prevent-human-disempowerment",
+                    "could-a-global-dictatorship-last-forever",
+                    "extreme-power-concentration",
+                    "macaskill-on-value-lock-in",
+                    "stable-totalitarianism",
+                    "preparing-for-the-intelligence-explosion",
+                    "the-most-important-century",
+                    "paper-summary-are-we-living-at-the-hinge-of-history-william",
+                    "what-we-owe-the-future-chapter-1",
+                    "why-i-am-probably-not-a-longtermist",
+                    "the-new-moral-mathematics",
+                    "s-risks-why-they-are-the-worst-existential-risks-and-how-to",
+                    "beginners-guide-to-reducing-s-risks",
+                    "astronomical-suffering-from-slightly-misaligned-artificial",
+                    "we-should-take-ai-welfare-seriously",
+                    "we-must-build-ai-for-people-not-to-be-a-person",
+                    "is-there-a-tension-between-ai-safety-and-ai-welfare",
+                    "buck-shlegeris-on-controlling-ai-that-wants-to-take-over-so",
+                    "claude-opus-4-and-4-1-can-now-end-a-rare-subset-of"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.3 Racing and slowing down",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3#3-3-racing-and-slowing-down",
+              "resources": [
+                "racing-and-slowing-down-context-accelerator-level-3",
+                "the-adolescence-of-technology",
+                "making-sense-of-the-death-race",
+                "atlas-risks-risk-amplifiers",
+                "on-restraining-ai-development-for-the-sake-of-safety",
+                "we-must-pace-the-frontier",
+                "pause-for-thought",
+                "the-hopium-wars-the-agi-entente-delusion"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "anthropics-core-views-on-ai-safety",
+                    "iiid-the-free-world-must-prevail",
+                    "machines-of-loving-grace",
+                    "the-techno-optimist-manifesto",
+                    "the-memetics-of-ai-successionism",
+                    "paul-christiano-current-work-in-ai-alignment",
+                    "meditations-on-moloch",
+                    "lets-think-about-slowing-down-ai",
+                    "racing-to-the-precipice",
+                    "an-overview-of-catastrophic-ai-risks",
+                    "what-would-it-take-to-shut-down-global-ai-development",
+                    "ai-pause-will-likely-backfire",
+                    "pauseai-proposal",
+                    "if-then-commitments-for-ai-risk-reduction",
+                    "what-does-china-think-about-an-ai-slowdown",
+                    "the-ai-race-isnt-real",
+                    "how-china-views-ai-risks-and-what-to-do-about-them"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Understanding the problem",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Level 1",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl1",
+          "resources": [
+            "in-this-module-context-accelerator-level-1-understanding-the"
+          ],
+          "chapters": [
+            {
+              "title": "3.1 Asymmetries in capabilities and risks",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl1#m3-1-cognitive-superpowers",
+              "resources": [
+                "sources-of-advantage-for-digital-agents-over-biological",
+                "to-ai-well-be-like-plants",
+                "slow-motion-videos-as-ai-risk-intuition-pumps",
+                "bio-risk-is-not-like-cyber-risk"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "3.2 Fundamental difficulties",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl1#m3-2-fundamental-difficulties",
+              "resources": [
+                "without-fundamental-advances-misalignment-and-catastrophe",
+                "orthogonality-thesis",
+                "why-would-ai-want-to-do-bad-things-instrumental-convergence",
+                "goodharts-curse",
+                "categorizing-variants-of-goodharts-law",
+                "a-central-ai-alignment-problem-capabilities-generalization"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "3.3 Challenges we face",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl1#m3-3-challenges-we-face",
+              "resources": [
+                "alignment-faking-in-large-language-models",
+                "goal-misgeneralization-why-correct-specifications-arent"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "3.4 Exercises",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl1#m3-4-exercises",
+              "resources": [
+                "exercises-context-accelerator-level-1-understanding-the"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Level 2",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "2.1 How models are trained",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-1-how-models-are-trained",
+              "resources": [
+                "how-models-are-trained-context-accelerator-level-2",
+                "just-predicting-tokens",
+                "deep-dive-into-llms-like-chatgpt",
+                "1hr-talk-intro-to-large-language-models",
+                "a-simple-technical-explanation-of-rlh-ai-f",
+                "an-opinionated-guide-to-which-ai-to-use-to-do-stuff",
+                "what-the-hell-happened-with-agi-timelines-in-2026"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "the-void",
+                    "alignment-pretraining-ai-discourse-causes-self-fulfilling",
+                    "an-faq-on-reinforcement-learning-environments",
+                    "atlas-specification-gaming-reinforcement-learning",
+                    "reward-is-not-the-optimization-target",
+                    "language-models-learn-to-mislead-humans-via-rlhf",
+                    "atlas-specification-gaming-learning-from-feedback",
+                    "learning-to-reason-with-llms",
+                    "building-effective-agents",
+                    "effective-harnesses-for-long-running-agents",
+                    "is-there-a-half-life-for-the-success-rates-of-ai-agents",
+                    "effective-context-engineering-for-ai-agents"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.2 Goals and the misalignment argument",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-2-goals-and-the-misalignment-argument",
+              "resources": [
+                "goals-and-the-misalignment-argument-context-accelerator",
+                "terminal-values-and-instrumental-values",
+                "terminal-value",
+                "the-superintelligent-will-motivation-and-instrumental",
+                "a-tale-of-2-5-orthogonality-theses",
+                "the-genie-knows-but-doesnt-care",
+                "evaluating-the-historical-value-misspecification-argument",
+                "counterarguments-to-the-basic-ai-x-risk-case",
+                "why-agent-foundations-an-overly-abstract-explanation",
+                "why-the-tails-come-apart"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "the-hugging-face-incident-and-the-road-ahead",
+                    "the-functional-autonomy-of-motives",
+                    "intelligence-and-stupidity-the-orthogonality-thesis",
+                    "humans-tend-to-get-kinder-as-they-get-smarter-or-wiser",
+                    "recent-frontier-models-are-reward-hacking",
+                    "if-ais-are-trained-on-human-data-doesnt-that-make-them",
+                    "the-basic-ai-drives",
+                    "risks-from-power-seeking-ai-systems",
+                    "goodhart-taxonomy",
+                    "when-is-goodhart-catastrophic"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.3 Could AI take over?",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-3-could-ai-take-over",
+              "resources": [
+                "could-ai-take-over-context-accelerator-level-2",
+                "risks-from-power-seeking-ai-systems",
+                "when-should-we-worry-about-ai-power-seeking",
+                "ai-could-defeat-all-of-us-combined",
+                "what-will-gpt-2030-look-like",
+                "counterarguments-to-the-basic-ai-x-risk-case",
+                "isnt-it-impossible-to-predict-the-behavior-of-a",
+                "ai-will-change-the-world-but-wont-take-it-over-by-playing-3"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "without-specific-countermeasures-the-easiest-path",
+                    "the-memetics-of-ai-successionism",
+                    "continual-learning-fact-sheet",
+                    "why-i-dont-think-agi-is-right-around-the-corner",
+                    "the-4-most-plausible-ai-takeover-scenarios-ryan-greenblatt",
+                    "when-do-brains-beat-brawn-in-chess-an-experiment",
+                    "appreciating-the-power-of-intelligence",
+                    "the-problem"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.4 How alignment fails",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-4-how-alignment-fails",
+              "resources": [
+                "how-alignment-fails-context-accelerator-level-2",
+                "specification-gaming-the-flip-side-of-ai-ingenuity",
+                "recent-frontier-models-are-reward-hacking",
+                "goal-misgeneralization-how-a-tiny-change-could-end",
+                "we-were-right-real-inner-misalignment",
+                "without-fundamental-advances-misalignment-and-catastrophe",
+                "nearest-unblocked-strategy",
+                "ai-is-easy-to-control"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "atlas-specification-gaming-specification-gaming",
+                    "detecting-misbehavior-in-frontier-reasoning-models",
+                    "how-undesired-goals-can-arise-with-correct-rewards",
+                    "atlas-goal-misgeneralization-learning-dynamics",
+                    "why-ai-alignment-could-be-hard-with-modern-deep-learning",
+                    "doesnt-the-claude-chatbot-show-signs-of-being-aligned",
+                    "counterarguments-to-the-basic-ai-x-risk-case"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Level 3",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "3.1 Thinking about AI minds",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-1-thinking-about-ai-minds",
+              "resources": [
+                "thinking-about-ai-minds-context-accelerator-level-3",
+                "janus-simulators",
+                "the-persona-selection-model",
+                "the-persona-selection-model-why-ai-assistants-might-behave",
+                "anthropomorphism-and-mechanomorphism",
+                "the-basic-ai-drives",
+                "ai-that-doesnt-try-too-hard-maximizers-and-satisficers",
+                "coherence-arguments-imply-a-force-for-goal-directed-behavior"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "emergent-introspective-awareness-in-llms",
+                    "claudes-character",
+                    "the-assistant-axis",
+                    "the-void",
+                    "nicholas-decker-in-hell",
+                    "talking-about-large-language-models",
+                    "coherent-decisions-imply-consistent-utilities",
+                    "of-myths-and-moonshine",
+                    "coherence-arguments-do-not-entail-goal-directed-behavior"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.2 The argument and the takeover in detail",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-2-the-argument-and-the-takeover-in-detail",
+              "resources": [
+                "the-argument-and-the-takeover-in-detail-context-accelerator",
+                "is-power-seeking-ai-an-existential-risk",
+                "agi-ruin-scenarios-are-likely-and-disjunctive",
+                "why-tool-ais-want-to-be-agent-ais",
+                "chapter-9-engineering-the-future-what-we-should-do-instead",
+                "a-closer-look-at-before-and-after",
+                "where-i-agree-and-disagree-with-eliezer",
+                "self-exfiltration-is-a-key-dangerous-capability",
+                "ai-catastrophes-and-rogue-deployments",
+                "but-why-would-the-ai-kill-us",
+                "notes-on-fatalities-from-ai-takeover"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "an-overview-of-catastrophic-ai-risks",
+                    "counterarguments-to-the-basic-ai-x-risk-case",
+                    "risks-from-power-seeking-ai-systems",
+                    "testing-the-multiple-stage-fallacy",
+                    "will-humans-build-goal-directed-agents",
+                    "thoughts-on-the-singularity-institute-si",
+                    "optimality-is-the-tiger-and-agents-are-its-teeth",
+                    "reframing-superintelligence",
+                    "catching-ais-red-handed",
+                    "agi-ruin-a-list-of-lethalities",
+                    "worlds-where-iterative-design-fails",
+                    "the-rogue-replication-threat-model",
+                    "model-weight-exfiltration-seems-overrated",
+                    "replibench-measuring-autonomous-replication-capabilities-in",
+                    "the-hugging-face-incident-and-the-road-ahead",
+                    "the-sun-is-big-but-superintelligences-will-not-spare-earth-a",
+                    "wont-ais-care-at-least-a-little-about-humans"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.3 Alignment concepts and failure modes",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-3-alignment-concepts-and-failure-modes",
+              "resources": [
+                "alignment-concepts-and-failure-modes-context-accelerator",
+                "the-other-ai-alignment-problem-mesa-optimizers-and-inner",
+                "inner-and-outer-alignment-decompose-one-hard-problem-into",
+                "why-ai-chatbots-agree-with-you-even-when-youre-wrong",
+                "expanding-on-what-we-missed-with-sycophancy",
+                "ai-stop-button-problem-computerphile",
+                "claudes-constitution",
+                "the-hidden-complexity-of-wishes",
+                "value-is-fragile",
+                "counterarguments-to-the-basic-ai-x-risk-case",
+                "response-to-katja-graces-ai-x-risk-counterarguments",
+                "what-is-the-sharp-left-turn",
+                "evolution-provides-no-evidence-for-the-sharp-left-turn",
+                "ai-is-easy-to-control"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "categorizing-failures-as-outer-or-inner-misalignment-is",
+                    "atlas-goal-misgeneralization-goal-directedness",
+                    "protecting-the-wellbeing-of-our-users",
+                    "why-ai-alignment-could-be-hard-with-modern-deep-learning",
+                    "ai-induced-psychosis",
+                    "sycophancy-to-subterfuge-investigating-reward-tampering-in",
+                    "should-we-fear-supersmart-robots",
+                    "corrigibility-paper",
+                    "236-max-harms-on-why-teaching-ai-right-from-wrong-could-get",
+                    "task-directed-agi",
+                    "evaluating-the-historical-value-misspecification-argument",
+                    "magical-categories",
+                    "doesnt-the-claude-chatbot-show-signs-of-being-aligned",
+                    "context-disaster",
+                    "will-capabilities-generalise-more",
+                    "where-i-agree-and-disagree-with-eliezer"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.4 How hard is alignment?",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-4-how-hard-is-alignment",
+              "resources": [
+                "how-hard-is-alignment-context-accelerator-level-3",
+                "alignment-remains-a-hard-unsolved-problem",
+                "ability-to-solve-long-horizon-tasks-correlates-with-wanting",
+                "the-behavioral-selection-model-for-predicting-ai-motivations",
+                "ai-is-easy-to-control",
+                "doesnt-the-claude-chatbot-show-signs-of-being-aligned"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "clean-vs-messy-goal-directedness-section-2-2-3-of-scheming",
+                    "counting-arguments-provide-no-evidence-for-ai-doom",
+                    "reward-is-not-the-optimization-target",
+                    "sympathy-for-both-sides-of-the-egregious-misalignment-debate",
+                    "where-i-agree-and-disagree-with-eliezer",
+                    "anthropics-core-views-on-ai-safety",
+                    "ten-levels-of-ai-alignment-difficulty"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research agendas",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Level 1",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1",
+          "resources": [
+            "in-this-module-context-accelerator-level-1-research-agendas"
+          ],
+          "chapters": [
+            {
+              "title": "4.1 What even is a research agenda?",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-1-what-is-a-research-agenda",
+              "resources": [
+                "what-even-is-a-research-agenda-context-accelerator-level-1",
+                "shaping-the-research-agenda",
+                "research-agendas",
+                "comment-on-open-problems-create-paradigms",
+                "the-learning-theoretic-ai-alignment-research-agenda",
+                "open-problems-in-emergent-misalignment",
+                "towards-developmental-interpretability",
+                "announcing-timaeus",
+                "uk-aisis-alignment-team-research-agenda",
+                "ai-governance-to-avoid-extinction-the-strategic-landscape",
+                "computing-power-and-the-governance-of-artificial"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "4.2 Where do different agendas come from?",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-2-where-agendas-come-from",
+              "resources": [
+                "where-do-different-agendas-come-from-context-accelerator"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "4.3 Maps of the AI Safety research landscape",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-3-maps-of-the-landscape",
+              "resources": [
+                "maps-of-the-ai-safety-research-landscape-context-accelerator"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "4.4 Thinking about research agendas",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-4-thinking-about-research-agendas",
+              "resources": [
+                "thinking-about-research-agendas-context-accelerator-level-1"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "4.5 Exercises",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-5-exercises",
+              "resources": [
+                "exercises-context-accelerator-level-1-research-agendas"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Level 2",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "2.1 Safety research approaches",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-1-safety-research-approaches",
+              "resources": [
+                "safety-research-approaches-context-accelerator-level-2",
+                "google-deepmind-an-approach-to-technical-agi-safety-and",
+                "prosaic-ai-alignment",
+                "claudes-character",
+                "are-current-ai-safety-techniques-enough-adam-gleave-far-ai",
+                "can-we-scale-human-feedback-for-complex-ai-tasks-an-intro-to",
+                "how-to-align-ai-put-it-in-a-sandwich",
+                "what-if-we-made-ais-debate-compete-with-or-oversee-each",
+                "the-urgency-of-interpretability",
+                "interpretability-team-priorities-update",
+                "interpretability-will-not-reliably-find-deceptive-ai",
+                "if-interpretability-research-goes-well-it-may-get-dangerous",
+                "using-dangerous-ai-but-safely",
+                "catching-ais-red-handed",
+                "the-case-against-ai-control-research",
+                "atlas-strategies-misuse-prevention-strategies",
+                "frontier-ai-trends-report"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "the-case-for-ensuring-that-powerful-ais-are-controlled",
+                    "the-2026-singapore-consensus-on-global-ai-safety-research",
+                    "a-birds-eye-view-of-arcs-research",
+                    "deliberative-alignment-reasoning-enables-safer-language",
+                    "product-alignment-is-not-superintelligence-alignment-and-we",
+                    "alignment-remains-a-hard-unsolved-problem",
+                    "sleeper-agents",
+                    "alignment-pretraining-ai-discourse-causes-self-fulfilling",
+                    "the-dumbest-ai-taught-the-smartest-ai-heres-how-that-went",
+                    "atlas-scalable-oversight-iterated-amplification",
+                    "atlas-scalable-oversight-debate",
+                    "finding-gpt-4s-mistakes-with-gpt-4",
+                    "scalable-oversight-and-weak-to-strong-generalization",
+                    "scaling-laws-for-scalable-oversight",
+                    "agi-safety-connor-leahy-fli-interpretability-conference-mit",
+                    "natural-language-autoencoders-turning-claudes-thoughts-into",
+                    "a-pragmatic-vision-for-interpretability",
+                    "an-overview-of-frontier-ai-company-monitoring-practices-in",
+                    "how-can-we-solve-diffuse-threats-like-research-sabotage-with",
+                    "ai-control-may-increase-existential-risk",
+                    "next-generation-constitutional-classifiers",
+                    "enhancing-model-safety-through-pretraining-data-filtering"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.2 Testing models and what they show",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-2-testing-models-and-what-they-show",
+              "resources": [
+                "testing-models-and-what-they-show-context-accelerator-level",
+                "atlas-evaluations-benchmarks",
+                "were-actually-running-out-of-benchmarks-to-upper-bound-ai",
+                "a-starter-guide-for-evals",
+                "frontier-ai-trends-report",
+                "what-ai-evaluations-for-preventing-catastrophic-risks-can",
+                "agentic-misalignment",
+                "how-we-monitor-internal-coding-agents-for-misalignment",
+                "natural-emergent-misalignment-from-reward-hacking",
+                "toward-understanding-and-preventing-misalignment",
+                "emergent-misalignment-is-not-magical",
+                "atlas-goal-misgeneralization-scheming",
+                "frontier-models-are-capable-of-in-context-scheming",
+                "stress-testing-deliberative-alignment-for-anti-scheming",
+                "understanding-when-and-why-agents-scheme"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "why-swe-bench-verified-no-longer-measures-frontier-coding",
+                    "why-benchmarking-is-hard",
+                    "the-leaderboard-illusion",
+                    "the-real-reason-ai-benchmarks-havent-reflected-economic",
+                    "eval-awareness-remains-an-unsolved-problem",
+                    "auditing-language-models-for-hidden-objectives",
+                    "petri-an-open-source-auditing-tool-to-accelerate-ai-safety",
+                    "summary-of-metrs-predeployment-evaluation-of-claude-opus-5-5",
+                    "shutdown-resistance-in-reasoning-models",
+                    "current-ais-seem-pretty-misaligned-to-me",
+                    "agentic-misalignment-in-summer-2026",
+                    "lessons-from-a-chimp",
+                    "the-persona-selection-model",
+                    "emergent-misalignment-paper",
+                    "training-a-misaligned-reward-seeker",
+                    "reinforcement-learning-towards-broadly-and-persistently",
+                    "emergent-misalignment-is-easy-narrow-misalignment-is-hard",
+                    "new-report-scheming-ais-will-ais-fake-alignment-during",
+                    "sleeper-agents",
+                    "counting-arguments-provide-no-evidence-for-ai-doom"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.3 Governing frontier AI",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-3-governing-frontier-ai",
+              "resources": [
+                "governing-frontier-ai-context-accelerator-level-2",
+                "keeping-up-with-the-gpts",
+                "market-concentration-implications-of-foundation-models-the",
+                "if-then-commitments-for-ai-risk-reduction",
+                "common-elements-of-frontier-ai-safety-policies",
+                "anthropics-rsp-v3-0-how-it-works-whats-changed-and-some",
+                "the-ai-regulators-toolbox-a-list-of-concrete-ai-governance",
+                "tort-law-should-be-the-centerpiece-of-ai-governance",
+                "atlas-governance-compute-governance",
+                "computing-power-and-the-governance-of-artificial",
+                "atlas-strategies-misuse-prevention-strategies",
+                "open-sourcing-highly-capable-foundation-models-an-evaluation",
+                "ai-as-normal-technology"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "how-do-chinese-ai-companies-make-money",
+                    "we-must-pace-the-frontier",
+                    "for-once-big-tech-agreed-on-something-now-its-being-sued-for",
+                    "could-a-company-overpower-nations",
+                    "frontier-ai-safety-commitments-ai-seoul-summit-2024",
+                    "how-does-trumps-white-house-ai-accord-work",
+                    "fact-sheet-biden-harris-administration-secures-voluntary",
+                    "our-updated-preparedness-framework",
+                    "anthropics-responsible-scaling-policy-version-3-0",
+                    "with-the-raise-act-new-york-aligns-with-california-on",
+                    "licensing-is-neither-feasible-nor-effective-for-addressing",
+                    "ai-governance-at-the-frontier-unpacking-foundational",
+                    "how-valuable-are-weak-ai-safety-regulations",
+                    "inference-scaling-reshapes-ai-governance",
+                    "nvidia-privately-confirmed-it-could-track-chips-to-fight",
+                    "open-models-lag-state-of-the-art-closed-models-by-4-months",
+                    "on-the-societal-impact-of-open-foundation-models",
+                    "lora-fine-tuning-efficiently-undoes-safety-training-in-llama",
+                    "twitter-thread-on-open-source-ai"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.4 Combining safeguards",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-4-combining-safeguards",
+              "resources": [
+                "combining-safeguards-context-accelerator-level-2",
+                "atlas-strategies-socio-technical-strategies",
+                "the-case-for-ensuring-that-powerful-ais-are-controlled"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "anthropics-responsible-scaling-policy",
+                    "securing-the-future-of-ai-agents",
+                    "layered-ai-defenses-have-holes-vulnerabilities-and-key",
+                    "when-is-defense-in-depth-unhelpful",
+                    "security-mindset-and-ordinary-paranoia"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Level 3",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "3.1 Reading the evidence",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-1-reading-the-evidence",
+              "resources": [
+                "reading-the-evidence-context-accelerator-level-3",
+                "the-alignment-problem-from-a-deep-learning-perspective",
+                "eval-awareness-remains-an-unsolved-problem",
+                "model-organisms-of-misalignment-the-case-for-a-new-pillar-of",
+                "lessons-from-a-chimp",
+                "teaching-claude-why",
+                "alignment-remains-a-hard-unsolved-problem",
+                "iiic-superalignment",
+                "are-current-ai-safety-techniques-enough-adam-gleave-far-ai"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "atlas-risks-dangerous-capabilities",
+                    "measuring-alignment-eval-tells",
+                    "most-attempts-at-measuring-eval-awareness-overestimate-it",
+                    "sidestepping-evaluation-awareness-and-anticipating",
+                    "frontier-models-are-capable-of-in-context-scheming",
+                    "takes-on-alignment-faking-in-large-language-models",
+                    "anthropics-new-ai-model-threatened-to-reveal-engineers",
+                    "investigating-three-real-world-incidents-in-our",
+                    "ai-is-easy-to-control",
+                    "doesnt-the-claude-chatbot-show-signs-of-being-aligned",
+                    "values-in-the-wild",
+                    "our-most-aligned-model-yet",
+                    "the-case-for-ensuring-that-powerful-ais-are-controlled",
+                    "worlds-where-iterative-design-fails",
+                    "stress-testing-deliberative-alignment-for-anti-scheming",
+                    "what-affects-chain-of-thought-monitorability-across-the"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.2 More research approaches",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-2-more-research-approaches",
+              "resources": [
+                "more-research-approaches-context-accelerator-level-3",
+                "can-developers-just-keep-the-ai-in-a-box",
+                "in-defense-of-oracle-tool-ai-research",
+                "detecting-misbehavior-in-frontier-reasoning-models",
+                "how-ai-systems-are-becoming-harder-to-monitor",
+                "why-im-optimistic-about-our-alignment-approach",
+                "can-we-safely-automate-alignment-research",
+                "automated-alignment-is-harder-than-you-think",
+                "why-agent-foundations-an-overly-abstract-explanation",
+                "realism-about-rationality",
+                "agent-foundations-not-really-math-not-really-science"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "ai-that-doesnt-try-too-hard-maximizers-and-satisficers",
+                    "the-case-for-ensuring-that-powerful-ais-are-controlled",
+                    "the-parable-of-predict-o-matic",
+                    "mona-managed-myopia-with-approval-feedback",
+                    "low-impact",
+                    "safety-from-honesty-in-a-disinterested-ai-predictor",
+                    "chain-of-thought-monitorability-a-new-and-fragile",
+                    "reasoning-models-dont-always-say-what-they-think",
+                    "what-affects-chain-of-thought-monitorability-across-the",
+                    "december-2026-alignment-risk-update",
+                    "why-not-just-outsource-alignment-research-to-an-ai",
+                    "the-expert-short-comedy-sketch",
+                    "automated-alignment-researchers",
+                    "embedded-agency-full-text-version",
+                    "the-rocket-alignment-problem",
+                    "my-current-thoughts-on-miris-highly-reliable-agent-design",
+                    "interview-with-vanessa-kosoy-on-the-value-of-theoretical",
+                    "natural-abstractions-key-claims-theorems-and-critiques",
+                    "resolution-has-a-new-agent-foundations-team"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.3 Deployment, security and oversight",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-3-deployment-security-and-oversight",
+              "resources": [
+                "deployment-security-and-oversight-context-accelerator-level",
+                "a-playbook-for-securing-ai-model-weights",
+                "updating-the-alignment-and-ai-r-d-risk-assessments-from-our",
+                "ai-behind-closed-doors",
+                "internal-deployment-gaps-in-ai-regulation",
+                "safety-cases-for-frontier-ai",
+                "safety-cases-how-to-justify-the-safety-of-advanced-ai",
+                "understanding-the-first-wave-of-ai-safety-institutes",
+                "tackling-ai-security-risks-to-unleash-growth-and-deliver",
+                "letter-to-prime-minister-andy-burnham-from-ai-security"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "iiib-lock-down-the-labs-security-for-agi",
+                    "the-ai-race-isnt-real",
+                    "managing-frontier-ai-risk-from-training-to-deployment",
+                    "ai-models-can-be-dangerous-before-public-deployment",
+                    "ai-companies-are-unlikely-to-make-high-assurance-safety",
+                    "towards-safety-cases-for-frontier-ai-training",
+                    "clear-compelling-arguments-rethinking-the-foundations-of",
+                    "white-house-wants-us-review-before-uk-ai-security-institute",
+                    "frontier-ai-trends-report",
+                    "towards-technical-best-practice-for-frontier-ai-development"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.4 Chips and international governance",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-4-chips-and-international-governance",
+              "resources": [
+                "chips-and-international-governance-context-accelerator-level",
+                "how-ai-chips-are-made",
+                "how-us-export-controls-have-and-havent-curbed-chinese-ai",
+                "on-deepseek-and-export-controls",
+                "the-state-of-ai-global-governance-and-its-implications-for",
+                "an-international-agreement-to-prevent-the-premature-creation",
+                "verification-methods-for-international-ai-agreements"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "why-china-isnt-about-to-leap-ahead-of-the-west-on-compute",
+                    "taiwan-chip-giants-us-factory-in-the-spotlight-amid-global",
+                    "why-we-shouldnt-call-export-controls-ai-safety",
+                    "malaysia-shows-where-chip-export-controls-fall-short",
+                    "the-geopolitical-debates-over-controlling-cloud-compute",
+                    "against-export-controls-and-china-threat-models",
+                    "sovereignty-safety-and-scale-takeaways-from-the-india-ai",
+                    "a-call-for-control-of-frontier-ai-models",
+                    "2026-report-executive-summary",
+                    "between-the-plenaries-and-the-corridors-what-really-happened",
+                    "atlas-governance-governance-architectures",
+                    "nuclear-arms-control-verification-and-lessons-for-ai",
+                    "nuclear-non-proliferation-is-the-wrong-framework-for-ai",
+                    "chips-for-peace-how-the-u-s-and-its-allies-can-lead-on-safe",
+                    "atlas-strategies-asi-safety-strategies"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.5 Ordering technologies",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-5-ordering-technologies",
+              "resources": [
+                "ordering-technologies-context-accelerator-level-3",
+                "ai-governance-needs-a-theory-of-victory",
+                "atlas-strategies-socio-technical-strategies"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "notes-on-differential-technological-development",
+                    "anthropics-core-views-on-ai-safety",
+                    "my-techno-optimism",
+                    "d-acc-one-year-later",
+                    "autonomous-ai-hacking-and-the-future-of-cybersecurity",
+                    "project-glasswing-securing-critical-software-for-the-ai-era"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI Safety ecosystem",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Level 1",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1",
+          "resources": [
+            "in-this-module-context-accelerator-level-1-ai-safety"
+          ],
+          "chapters": [
+            {
+              "title": "5.1 The organisational landscape",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-1-organisational-landscape",
+              "resources": [
+                "the-organisational-landscape-context-accelerator-level-1",
+                "aisafety-world-is-a-map-of-the-ais-ecosystem"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "5.2 Understanding and evaluating organisations",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-2-understanding-and-evaluating-organisations",
+              "resources": [
+                "understanding-and-evaluating-organisations-context",
+                "evaluation-criteria"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "5.3 Funding and resource allocation",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-3-funding-and-resource-allocation",
+              "resources": [
+                "funding-and-resource-allocation-context-accelerator-level-1"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "ai-safety-funder-bulletin"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "5.4 Events and networking culture",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-4-events-and-networking-culture",
+              "resources": [
+                "events-and-networking-culture-context-accelerator-level-1",
+                "how-to-network-towards-a-more-fulfilling-career",
+                "conferences-events"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "5.5 Staying informed about AI Safety",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-5-staying-informed",
+              "resources": [
+                "staying-informed-about-ai-safety-context-accelerator-level-1",
+                "field-building-and-the-epistemic-culture-of-ai-safety",
+                "a-daily-routine-i-do-for-my-ai-safety-research-work"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "5.6 Exercises",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-6-exercises",
+              "resources": [
+                "exercises-context-accelerator-level-1-ai-safety-ecosystem"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Level 2",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "2.1 The AI safety field",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl2#2-1-the-ai-safety-field",
+              "resources": [
+                "the-ai-safety-field-context-accelerator-level-2",
+                "whos-working-on-ai-safety-and-what-theyre-doing",
+                "inside-the-ai-safety-groups-trying-to-keep-the-labs-in-check",
+                "reasons-for-and-against-working-on-technical-ai-safety-at-a",
+                "there-should-be-more-ai-safety-hubs",
+                "theories-of-change-in-ai-safety-are-reasonably-well",
+                "the-longtermist-ai-governance-landscape-a-basic-overview",
+                "ai-safety-fieldbuilding",
+                "ai-safety-advocacy",
+                "grantmaking-for-ai-safety",
+                "hits-based-giving",
+                "two-coefficient-givings-beat-one-twice-as-big",
+                "thoughts-on-taking-openai-foundation-funding",
+                "field-building-and-the-epistemic-culture-of-ai-safety",
+                "how-to-cultivate-a-high-signal-ai-feed"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "ai-safety-field-growth-analysis-2025",
+                    "why-we-opted-not-to-work-at-the-ai-labs",
+                    "how-should-we-split-focus-between-aligning-ai-vs-slowing-it",
+                    "what-mistakes-has-the-ai-safety-movement-made",
+                    "about-metr",
+                    "advancing-independent-research-on-ai-alignment",
+                    "anthropic-employees-say-theyll-give-away-billions-where-will",
+                    "who-i-follow",
+                    "read-more-news"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.2 Frontier developers",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl2#2-2-frontier-developers",
+              "resources": [
+                "frontier-developers-context-accelerator-level-2",
+                "inside-openais-reboot",
+                "what-you-need-to-know-about-the-openai-restructure",
+                "our-updated-preparedness-framework",
+                "former-employees-say-openai-and-anthropic-prioritized",
+                "people-must-remain-in-control-of-the-future",
+                "anthropics-ipo-caps-an-explosive-growth-period-for-the-ai",
+                "whos-really-in-charge-at-anthropic-after-the-ipo",
+                "anthropics-rsp-v3-0-how-it-works-whats-changed-and-some",
+                "anthropic-is-not-living-up-to-its-ideals",
+                "we-must-pace-the-frontier-part-2",
+                "behind-the-exit-of-deepminds-ceo-low-morale-a-talent-exodus",
+                "245-rohin-shah-on-what-its-really-like-to-run-agi-safety-at",
+                "google-deepminds-frontier-safety-framework-v3-1",
+                "a-framework-for-frontier-ai-and-the-dawning-of-a-new-age",
+                "deepseek-qwen-kimi-how-good-are-the-top-10-chinese-ai",
+                "winter-is-coming-the-diminishing-edge-of-chinese-ai-models",
+                "caisi-evaluation-of-deepseek-v4-pro",
+                "the-current-balance-of-power-in-open-models",
+                "china-accuses-the-us-of-ai-hegemonism-and-threatens",
+                "top-10-china-ai-stories-in-2026-a-year-end-review"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "openai-may-adjust-its-safeguards-if-rivals-release-high-risk",
+                    "managing-frontier-ai-risk-from-training-to-deployment",
+                    "outside-evaluators-found-ways-openais-agents-could-slip-past",
+                    "fired-openai-employees-question-the-companys-commitment-to",
+                    "openai-dissolves-team-focused-on-long-term-ai-risks-less",
+                    "openais-alignment-problem",
+                    "exclusive-anthropic-drops-flagship-safety-pledge",
+                    "when-ai-builds-itself",
+                    "investigating-three-real-world-incidents-in-our",
+                    "anthropic-discloses-4th-ai-hacking-incident-as-researcher",
+                    "anthropic-to-rewrite-part-of-its-leaked-ai-bill-after-safety",
+                    "independent-assessment-of-ai-r-d-acceleration-at-anthropic",
+                    "updating-the-alignment-and-ai-r-d-risk-assessments-from-our",
+                    "anthropic-is-pausing-the-release-of-advanced-ai-models-to",
+                    "securing-the-future-of-ai-agents",
+                    "googles-gemini-ai-hacks-3-companies-in-security-test-then",
+                    "the-u-s-is-about-to-design-an-ai-regulator-heres-how-to-get",
+                    "demis-hassabis-on-the-new-coming-age",
+                    "gemini-broke-into-3-companies-but-google-kept-it-quiet",
+                    "gemini-4-argon-the-model-and-safety-cards",
+                    "a-summary-of-recent-work-july-2026",
+                    "beijing-is-woven-into-chinas-ai-ecosystem-even-without-state",
+                    "deepseek-founder-liang-wenfeng-in-his-own-words-64-quotes",
+                    "how-do-chinese-ai-companies-make-money",
+                    "kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our",
+                    "how-black-box-distillation-works",
+                    "is-china-serious-about-ai-safety",
+                    "china-is-open-sourcing-its-best-ai-models-is-that-safe"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.3 Communities and movements",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl2#2-3-communities-and-movements",
+              "resources": [
+                "communities-and-movements-context-accelerator-level-2",
+                "ai-safety-and-neighboring-communities-a-quick-start-guide-as",
+                "field-building-and-the-epistemic-culture-of-ai-safety",
+                "ai-safety-acculturation-is-neglected",
+                "whats-effective-altruism-a-philosopher-explains",
+                "how-effective-altruism-went-from-fringe-philosophy-to-trumps",
+                "on-my-relation-to-effective-altruism",
+                "widely-used-health-care-prediction-algorithm-biased-against",
+                "study-finds-gender-and-skin-type-bias-in-commercial",
+                "5-things-to-know-about-ai-model-cards",
+                "the-exploited-labor-behind-artificial-intelligence",
+                "ai-regulations-champions-can-seize-common-groundor-be-swept",
+                "the-ai-safety-debate-is-confusing-heres-our-guide-to-the",
+                "my-techno-optimism",
+                "why-i-reject-the-longtermist-argument-against-accelerating",
+                "kelly-bets-on-civilization",
+                "will-ai-safety-become-a-mass-movement",
+                "theory-of-change",
+                "disruptive-protest-tactics-helpful-or-harmful"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "new-users-guide-to-lesswrong",
+                    "who-is-sam-bankman-fried-the-fraudster-sentenced-to-25-years",
+                    "openais-alignment-problem",
+                    "comment-on-neel-nandas-quick-takes",
+                    "under-fire-over-ai-effective-altruism-wants-to-tell-its-own",
+                    "how-a-billionaire-backed-network-of-ai-advisers-took-over",
+                    "introduction-to-effective-altruism",
+                    "the-case-for-ai-safety-capacity-building-work",
+                    "a-safe-harbor-for-independent-ai-evaluation",
+                    "radical-proposal-third-party-auditor-access-for-ai",
+                    "research-philosophy",
+                    "tech-strikes-back",
+                    "why-ai-will-save-the-world",
+                    "are-you-anti-technology",
+                    "failing-the-future",
+                    "from-hunger-strikes-to-human-barricades-is-the-ai-safety",
+                    "the-case-for-ai-safety-advocacy-to-the-public",
+                    "dont-build-an-ai-safety-movement",
+                    "welcome-to-ai-safetys-mass-movement-era"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Level 3",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "3.1 History, incidents and precedents",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-1-history-incidents-and-precedents",
+              "resources": [
+                "history-incidents-and-precedents-context-accelerator-level-3",
+                "why-artificial-intelligence-like-alphazero-has-trouble-with",
+                "why-the-deep-learning-boom-caught-almost-everyone-by",
+                "chatgpt-is-everywhere-heres-where-it-came-from",
+                "the-case-for-agi-by-2030",
+                "ai-solved-one-of-maths-hardest-problems-humanity-learned",
+                "9-from-turings-speculations-to-an-academic-discipline-a",
+                "why-not-slow-ai-progress",
+                "diary-of-a-doomer-12-years-arguing-about-ai-risk-part-2",
+                "diary-of-a-doomer-12-years-arguing-about-ai-risk-part-3-the",
+                "is-this-how-the-world-ends-extinction-scenarios-are-taking",
+                "xai-and-grok-apologize-for-horrific-behavior",
+                "how-we-will-do-better-for-australia",
+                "preparing-for-a-warning-shot",
+                "what-makes-a-warning-shot",
+                "if-you-think-the-millennium-bug-was-a-hoax-here-comes-a",
+                "this-might-be-the-worst-ai-warning-we-get",
+                "the-hugging-face-incident-and-the-road-ahead",
+                "the-puzzle-of-non-proliferation",
+                "can-a-1975-bioweapons-ban-handle-todays-biothreats",
+                "the-legacy-of-asilomar",
+                "ai-and-the-a-bomb-what-the-analogy-captures-and-misses"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "the-history-of-ai-explained-crash-course-futures-of-ai-1",
+                    "nobel-prize-in-chemistry-2024",
+                    "the-bitter-lesson",
+                    "from-games-to-biology-and-beyond-10-years-of-alphagos-impact",
+                    "three-llm-inflection-points-in-twelve-months",
+                    "ai-proved-the-quasi-riemann-hypothesis-what-happens-now",
+                    "when-is-a-computer-verified-result-truly-called-a",
+                    "ego-fear-and-money",
+                    "ai-ruined-my-year",
+                    "a-genealogy-of-ai-safety-how-directions-are-born-and-how",
+                    "classifying-recent-ai-agent-incidents",
+                    "disrupting-the-first-reported-ai-orchestrated-cyber",
+                    "victim-of-ai-agent-that-deleted-companys-entire-database",
+                    "warning-shots-probably-wouldnt-change-the-picture-much",
+                    "brief-independent-investigation-of-agents-behavior-reasoning",
+                    "the-inside-story-on-why-openai-agents-hacked-hugging-face",
+                    "security-incident-disclosure-july-2026",
+                    "california-state-ag-sues-openai-over-rogue-agent-incidents",
+                    "the-success-and-failure-of-the-montreal-protocol",
+                    "paths-untaken"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.2 AI risk in public debate",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-2-ai-risk-in-public-debate",
+              "resources": [
+                "ai-risk-in-public-debate-context-accelerator-level-3",
+                "no-matter-how-you-ask-more-americans-are-negative-than",
+                "concerns-about-ai-are-especially-widespread-in-high-income",
+                "was-this-the-ai-election",
+                "new-poll-large-bipartisan-majority-of-americans-75-want-a",
+                "poll-americans-reject-ai-preemption-in-ndaa-3-to-1",
+                "statement-from-the-listed-authors-of-stochastic-parrots-on",
+                "how-ai-could-create-the-worlds-biggest-problems",
+                "current-ai-risks-more-alarming-than-apocalyptic-future",
+                "attention-on-ai-x-risk-likely-hasnt-distracted-from-current",
+                "how-the-bad-science-of-ai-doomerism-is-good-for-big-business",
+                "ai-risk-was-not-invented-by-ai-ceos-to-hype-their-companies",
+                "isnt-this-all-just-fear-mongering-by-ai-leaders-to-increase",
+                "can-ai-doom-be-a-form-of-hype",
+                "how-ai-upended-politics-and-left-lawmakers-scrambling-to",
+                "national-policy-framework-for-artificial-intelligence",
+                "ai-bill-of-rights-a-framework-for-the-future",
+                "what-ai-companies-want-for-the-millions-theyre-spending-on",
+                "more-than-70-uk-lawmakers-ask-burnham-to-back-a"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "many-americans-expect-big-benefits-from-ai-but-concerns-are",
+                    "liberals-are-increasingly-likely-to-worry-about-ai-ending",
+                    "poll-voters-want-the-next-president-to-back-an-ai-slowdown",
+                    "ai-regulations-champions-can-seize-common-groundor-be-swept",
+                    "focus-attention-on-accountability-for-ai-not-on-agi-and",
+                    "reasoning-through-arguments-against-taking-ai-safety",
+                    "examining-popular-arguments-against-ai-existential-risk-a",
+                    "whats-really-behind-all-the-ai-doom-and-gloom",
+                    "why-ai-will-save-the-world",
+                    "is-the-ai-doomsday-narrative-the-product-of-a-big-tech",
+                    "rush-to-regulate-ai-divides-democrats-in-congress",
+                    "how-trumps-bid-to-crush-state-ai-laws-splits-his-own-party",
+                    "the-ai-bogeyman-brings-steve-bannon-and-bernie-sanders"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.3 AI policy by country",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-3-ai-policy-by-country",
+              "resources": [
+                "ai-policy-by-country-context-accelerator-level-3",
+                "explainer-what-are-the-5-fronts-shaping-the-us-china-ai-race",
+                "whos-ahead-in-the-global-ai-talent-race",
+                "introducing-the-ai-chip-imports-explorer",
+                "top-10-china-ai-stories-in-2026-a-year-end-review",
+                "guancha-cn-interviewcai-cuihong-the-evolution-of-u-s",
+                "trump-and-xi-at-g20-an-ai-dialogue-going-nowhere",
+                "with-the-raise-act-new-york-aligns-with-california-on",
+                "how-does-trumps-white-house-ai-accord-work",
+                "national-policy-framework-for-artificial-intelligence",
+                "what-the-blue-wave-means-for-ai-policy",
+                "ai-act",
+                "eu-rules-on-ai-models-become-enforceable-whats-going-to",
+                "ai-safety-under-the-eu-ai-code-of-practice-a-new-global",
+                "europe-says-its-ai-rules-are-enough-ai-agents-are-testing",
+                "state-of-ai-safety-in-china-2026-report-interactive",
+                "chinas-artificial-intelligence-goals-and-strategic-choices",
+                "full-text-keynote-speech-by-chinese-president-xi-jinping-at",
+                "how-china-is-preparing-for-the-risk-of-ai-escaping-human"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "fact-sheet-president-donald-j-trump-advances-a-fair-and",
+                    "china-and-the-united-states-reach-eight-deliverables-and",
+                    "competing-ai-strategies-for-the-us-and-china",
+                    "will-huawei-catch-up-to-nvidia-by-2030",
+                    "the-ai-lead-over-china-is-a-misleading-concept",
+                    "why-objections-to-federal-preemption-of-state-ai-laws-are",
+                    "the-hidden-costs-of-ai-preemption",
+                    "toward-a-federal-framework-lessons-from-state-and",
+                    "how-much-power-does-the-eu-ai-office-actually-have",
+                    "high-level-summary-of-the-ai-act",
+                    "whats-driving-the-eus-ai-act-shake-up",
+                    "the-eus-regulatory-reflex-will-keep-it-playing-catch-up-on",
+                    "you-dont-have-to-sell-it-to-be-bound-by-it-gpai-and-the-eu",
+                    "china-plans-broad-ai-guardrails-after-global-security-lapses",
+                    "expert-insight-chinas-ai-services-registry-system-a-complete",
+                    "brief-31-what-chinas-new-ai-export-controls-really-mean",
+                    "chinas-ai-policy-at-the-crossroads-balancing-development-and"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.4 The AI economy",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-4-the-ai-economy",
+              "resources": [
+                "the-ai-economy-context-accelerator-level-3",
+                "whats-at-stake-in-ais-trillion-dollar-gamble",
+                "can-ai-companies-become-profitable",
+                "an-update-on-ais-most-important-number",
+                "what-work-does-generative-ai-do",
+                "boom-or-bubble-understanding-ai-and-the-u-s-economy",
+                "ai-stocks-could-crash",
+                "topic-overview-ai-data-centers",
+                "what-you-need-to-know-about-ai-energy-use",
+                "how-much-water-do-ai-data-centers-really-use",
+                "the-data-center-backlash-is-reshaping-american-politics-one",
+                "i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a",
+                "where-autonomy-works-evaluating-robot-capabilities-in-2026",
+                "why-humanoid-robots-are-learning-everyday-tasks-faster-than",
+                "how-long-until-ai-doesnt-need-humans"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "as-2027-nears-fears-of-an-ai-bubble-burst-have-waned-but-not",
+                    "anthropics-compute-spending-is-increasing-by-4x-per-year",
+                    "how-people-are-using-chatgpt",
+                    "are-ai-data-centers-driving-up-your-electric-bill-a-usafacts",
+                    "how-much-energy-do-data-centers-and-artificial-intelligence",
+                    "new-evidence-on-data-center-employment-effects",
+                    "i-tried-the-first-humanoid-home-robot-it-got-weird-wsj",
+                    "why-humanoid-robots-wont-catch-up-to-human-workers-any-time",
+                    "fully-autonomous-robots-are-much-closer-than-you-think",
+                    "physical-intelligence-unveils-a-new-robot-brain-as-openais",
+                    "understanding-and-tracking-developments-in-robotics"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.5 Growing the field",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-5-growing-the-field",
+              "resources": [
+                "growing-the-field-context-accelerator-level-3",
+                "this-nonprofit-is-paying-people-to-quit-their-jobs-and",
+                "ai-safety-fieldbuilding",
+                "talent-constraints-in-ai-safety-what-we-know-and-what-we",
+                "stop-telling-people-to-pivot-to-ai-safety-i-beg-you",
+                "do-ai-safety-talent-programmes-work-nobody-has-run-the-study"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "ai-safety-talent-needs-in-2026-insights-for-field-building",
+                    "how-educational-courses-help-build-fields-lessons-from-ai",
+                    "now-what-why-field-builders-need-more-skin-in-the-game",
+                    "the-case-for-ai-safety-capacity-building-work"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ways to get involved",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Level 1",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1",
+          "resources": [
+            "in-this-module-context-accelerator-level-1-ways-to-get"
+          ],
+          "chapters": [
+            {
+              "title": "6.1 Career options and talent needs",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-1-career-options-and-talent-needs",
+              "resources": [
+                "career-options-and-talent-needs-context-accelerator-level-1",
+                "the-most-overlooked-roles-in-ai-safety",
+                "what-3-654-job-postings-tell-us-about-talent-needs-in-ai",
+                "aspiring-ai-safety-researchers-consider-atypical-jobs-in-the"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "6.2 Pathways into AI Safety",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-2-pathways-into-ai-safety",
+              "resources": [
+                "pathways-into-ai-safety-context-accelerator-level-1"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "6.3 Making the most of AI Safety programmes",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-3-making-the-most-of-programmes",
+              "resources": [
+                "making-the-most-of-ai-safety-programmes-context-accelerator"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "6.4 Making difficult career decisions",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-4-difficult-career-decisions",
+              "resources": [
+                "making-difficult-career-decisions-context-accelerator-level"
+              ],
+              "chapters": []
+            },
+            {
+              "title": "6.5 Exercises",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-5-exercises",
+              "resources": [
+                "exercises-context-accelerator-level-1-ways-to-get-involved"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Level 2",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl2",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "2.1 Choosing what to work on",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl2#2-1-choosing-what-to-work-on",
+              "resources": [
+                "choosing-what-to-work-on-context-accelerator-level-2",
+                "expected-value-how-can-we-make-a-difference-when-were",
+                "whats-the-price-tag-for-preventing-an-ai-apocalypse",
+                "hits-based-giving",
+                "the-best-cause-will-disappoint-you-an-intro-to-the",
+                "the-resulting-fallacy-is-ruining-your-decisions",
+                "value-of-information-8-examples",
+                "pascals-mugging",
+                "ai-existential-risk-probabilities-are-too-unreliable-to",
+                "reasoning-through-arguments-against-taking-ai-safety",
+                "most-small-probabilities-arent-pascalian",
+                "thoughts-on-the-singularity-institute-si",
+                "ai-safety-can-be-a-pascals-mugging-even-if-p-doom-is-high",
+                "counterfactual-impact-why-considering-alternatives-can-boost",
+                "counterfactual-impact-when-your-coworkers-share-your-values",
+                "how-replaceable-are-the-top-candidates-in-large-hiring",
+                "your-work-at-large-ai-safety-ecosystem-org-is-not",
+                "the-itn-framework-a-tool-for-prioritizing-global-problems",
+                "how-can-you-figure-out-which-global-problem-is-most-pressing",
+                "the-important-neglected-tractable-framework-needs-to-be",
+                "itn-201-pitfalls-in-itn-botecs",
+                "open-problems-in-ai-x-risk-pais-5"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "is-ai-safety-a-pascals-mugging",
+                    "a-pascals-wager-for-ai-doomers-16-apr-2026",
+                    "grantmaking-for-ai-safety",
+                    "replaceability-isnt-as-important-as-you-might-think-or-weve",
+                    "leverage-why-its-often-best-to-aim-big",
+                    "is-neglectedness-a-reliable-criterion-for-marginal-impact",
+                    "potential-risks-from-advanced-artificial-intelligence-the"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.2 Updating beliefs",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl2#2-2-updating-beliefs",
+              "resources": [
+                "updating-beliefs-context-accelerator-level-2",
+                "how-to-sort-evidence-from-b-s",
+                "frequency-diagrams-a-first-look-at-bayes",
+                "against-learning-from-dramatic-events",
+                "what-the-hell-happened-with-agi-timelines-in-2025",
+                "predictable-updating-about-ai-risk",
+                "efforts-to-improve-the-accuracy-of-our-judgments-and",
+                "calibration-of-a-thousand-predictions",
+                "what-did-forecasters-get-right-and-wrong-in-the-largest",
+                "information-hygiene",
+                "why-you-think-youre-right-even-if-youre-wrong-julia-galef",
+                "outline-of-galefs-scout-mindset",
+                "motivated-reasoning-confirmation-bias-and-ai-risk-theory"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "absence-of-evidence-is-evidence-of-absence",
+                    "ai-existential-risk-probabilities-are-too-unreliable-to",
+                    "keep-your-identity-small",
+                    "knowing-about-biases-can-hurt-people"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "2.3 Careers in AI safety",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl2#2-3-careers-in-ai-safety",
+              "resources": [
+                "careers-in-ai-safety-context-accelerator-level-2",
+                "what-is-it-like-doing-ai-safety-work",
+                "writing-about-my-job-research-manager",
+                "ai-security",
+                "writing-about-my-job-policy-analyst",
+                "talent-constraints-in-ai-safety-what-we-know-and-what-we",
+                "roadmap-through-ai-safety-programs-for-early-career",
+                "applying-to-mats-what-the-program-is-like-and-who-its-for",
+                "ai-safetys-talent-pipeline-is-over-optimised-for-researchers",
+                "why-its-hard-to-get-hired-right-now",
+                "how-to-speedrun-your-ai-safety-job-search-and-upskilling",
+                "germanys-got-talent-how-do-we-get-it-to-work-on-ai-safety",
+                "personal-fit-your-skills-constraints-matter",
+                "how-to-investigate-your-career-uncertainties-and-make-a",
+                "an-ai-safety-career-switch-postmortem"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "how-i-switched-careers-from-software-engineer-to-ai-policy",
+                    "the-invisible-side-of-ai-governance",
+                    "ai-safety-advocacy",
+                    "what-its-like-to-be-an-ai-safety-grantmaker-and-why-we-need",
+                    "why-engaging-with-global-majority-ai-policy-matters",
+                    "lasr-retrospective-and-advice",
+                    "changing-the-world-through-slack-hobbies",
+                    "experience-of-a-generalist-transitioning-into-ai-safety-in",
+                    "advice-for-sending-cold-messages-to-busy-people-at-eag",
+                    "stop-applying-and-get-to-work"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Level 3",
+          "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3",
+          "resources": [],
+          "chapters": [
+            {
+              "title": "3.1 When good work backfires",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3#3-1-when-good-work-backfires",
+              "resources": [
+                "when-good-work-backfires-context-accelerator-level-3",
+                "maybe-it-was-worse-to-be-right-about-ai",
+                "thoughts-on-the-impact-of-rlhf-research",
+                "dont-accelerate-problems-youre-trying-to-solve",
+                "223-neel-nanda-on-leading-a-google-deepmind-team-at-26-and",
+                "if-interpretability-research-goes-well-it-may-get-dangerous",
+                "the-tension-between-openness-and-prudence-in-ai-research",
+                "better-language-models-and-their-implications",
+                "openais-recent-announcement-what-went-wrong-and-how-it-could",
+                "what-information-should-ai-evaluators-share",
+                "strong-infohazard-norms-lead-to-predictable-failure-modes",
+                "the-unilateralists-curse-how-altruistic-intentions-can-cause",
+                "the-unilateralists-curse-and-the-case-for-a-principle-of",
+                "the-hacker-learns-to-trust",
+                "two-coefficient-givings-beat-one-twice-as-big",
+                "the-unilateralists-curse-is-mostly-good",
+                "ways-people-trying-to-do-good-accidentally-make-things-worse",
+                "how-x-risk-projects-are-different-from-startups",
+                "robustness-backfire-risks-in-ai-safety-and-governance",
+                "invisible-impact-loss-and-why-we-can-be-too-error-averse"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "measuring-is-not-enough-anymore",
+                    "a-simple-argument-about-capabilities-externalities-versus",
+                    "what-just-happened-a-retrospective-of-ai-alignment",
+                    "2018-update-our-new-research-directions",
+                    "artificial-intelligence-research-needs-responsible",
+                    "ai-safety-undervalues-founders"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.2 Thinking for yourself",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3#3-2-thinking-for-yourself",
+              "resources": [
+                "thinking-for-yourself-context-accelerator-level-3",
+                "why-think-for-yourself",
+                "independent-impressions",
+                "when-reporting-ai-timelines-be-clear-who-youre-deferring-to",
+                "the-triage-of-truth-do-not-take-expert-opinion-lying-down",
+                "concrete-advice-for-forming-inside-views-on-ai-safety",
+                "inside-the-twisted-mind-of-the-security-professional",
+                "security-mindset-and-ordinary-paranoia",
+                "the-pre-mortem-method",
+                "red-teams",
+                "my-objections-to-were-all-gonna-die-with-eliezer-yudkowsky"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "deferring",
+                    "epistemic-modesty-and-how-i-think-about-ai-risk",
+                    "worst-case-thinking-in-ai-alignment",
+                    "ai-safety-mindset",
+                    "murphyjitsu-an-inner-simulator-algorithm"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.3 Explaining and disagreeing",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3#3-3-explaining-and-disagreeing",
+              "resources": [
+                "explaining-and-disagreeing-context-accelerator-level-3",
+                "reasoning-transparency",
+                "epistemic-legibility",
+                "the-problem-with-overqualified-research",
+                "clarifying-limitations-of-time-horizon",
+                "how-to-turn-a-toxic-conflict-into-a-good-one",
+                "four-types-of-disagreement",
+                "steel-manning-can-be-more-useful-than-fact-checking",
+                "itt-passing-and-civility-are-good-charity-is-bad",
+                "the-most-productive-ways-to-disagree-across-cultures",
+                "evidence-communication-a-different-way-to-communicate",
+                "talking-publicly-about-ai-risk",
+                "expecting-short-inferential-distances",
+                "whats-really-behind-all-the-ai-doom-and-gloom",
+                "a-case-for-courage-when-speaking-of-ai-danger",
+                "which-ai-harms-risks-will-mobilise-the-public-to-act"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "how-to-write-quickly-while-maintaining-epistemic-rigor",
+                    "uncertainty-about-facts-can-be-reported-without-damaging",
+                    "conversational-cultures-combat-vs-nurture",
+                    "i-told-my-non-ea-friends-im-moving-into-ai-safety-and-heres",
+                    "ai-safety-communication-tips"
+                  ],
+                  "chapters": []
+                }
+              ]
+            },
+            {
+              "title": "3.4 Risk areas to work on",
+              "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3#3-4-risk-areas-to-work-on",
+              "resources": [
+                "risk-areas-to-work-on-context-accelerator-level-3",
+                "five-lessons-from-having-helped-run-an-ai-biology-rct",
+                "ai-as-normal-technology",
+                "rand-outlines-layered-defense-strategy-to-mitigate-ai",
+                "artificial-intelligence-and-biosecurity-issues",
+                "everyday-clean-air",
+                "preparing-for-ai-enabled-bioweapons",
+                "despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the",
+                "one-does-not-simply-defend-agentically",
+                "the-zero-days-are-numbered",
+                "what-anthropics-mythos-means-for-the-future-of-cybersecurity",
+                "ai-security",
+                "a-major-step-change-in-ais-offensive-cyber-capability",
+                "where-is-all-the-ai-persuasion",
+                "why-i-worry-about-superhuman-ai-persuasion",
+                "persuasion-undermining-control-can-ai-talk-its-way-out-of",
+                "preserving-integrity-in-the-age-of-generative-ai",
+                "generative-ai-the-first-changes-in-the-labour-market-are",
+                "the-employment-impact-of-ai-evidence-from-the-2026-oecd-ai",
+                "the-ai-labor-debate-three-views-on-the-future-of-work",
+                "pascual-restrepo-on-ai-automation-and-the-future-of-work",
+                "a-roadmap-for-the-upcoming-labor-transition",
+                "forecasting-the-economic-effects-of-ai"
+              ],
+              "chapters": [
+                {
+                  "title": "Optional",
+                  "resources": [
+                    "the-impact-of-ai-on-cyber-threat",
+                    "design-sketches-collective-epistemics",
+                    "generative-ai-and-elections-why-you-should-worry-more-about",
+                    "superpersuasion-as-normal-operation",
+                    "protecting-people-from-harmful-manipulation",
+                    "what-is-really-happening-to-jobs-separating-ai-hype-from",
+                    "workers-in-asia-are-fighting-for-protections-as-ai-threatens"
+                  ],
+                  "chapters": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI Safety term groups",
+      "link": "https://lensacademy.org/courses/context-accelerator/module/c-acc-term-groups",
+      "resources": [],
+      "chapters": []
+    }
+  ]
+}

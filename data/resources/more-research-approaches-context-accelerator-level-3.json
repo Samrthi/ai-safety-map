@@ -1,0 +1,22 @@
+{
+  "title": "More research approaches",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-2-more-research-approaches",
+      "words": 1418
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "chain-of-thought-monitoring",
+    "agent-foundations",
+    "automated-alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Large Language Models explained briefly",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+      "minutes": 8
+    },
+    {
+      "type": "article",
+      "url": "https://www.3blue1brown.com/lessons/mini-llm",
+      "words": 1400
+    }
+  ],
+  "by": [
+    "grant-sanderson"
+  ],
+  "platform": "YouTube",
+  "published": "2024-11-20",
+  "explains": [
+    "large-language-models",
+    "transformers",
+    "pre-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

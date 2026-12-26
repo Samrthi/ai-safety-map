@@ -1,0 +1,24 @@
+{
+  "title": "What even is a research agenda?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-1-what-is-a-research-agenda",
+      "words": 3875
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "alignment-research",
+    "research-culture",
+    "compute-governance",
+    "emergent-misalignment",
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

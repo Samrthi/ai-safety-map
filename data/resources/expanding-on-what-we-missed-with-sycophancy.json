@@ -1,0 +1,23 @@
+{
+  "title": "Expanding on what we missed with sycophancy",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/expanding-on-sycophancy/",
+      "words": 2218
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2025-05-02",
+  "explains": [
+    "sycophancy",
+    "evaluations",
+    "reinforcement-learning-from-human-feedback",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Inside OpenAI’s Reboot",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://time.com/article/2026/08/26/openai-sam-altman-interview/",
+      "words": 4285
+    }
+  ],
+  "by": [
+    "alex-heath"
+  ],
+  "platform": "TIME",
+  "published": "2026-08-26",
+  "explains": [
+    "rogue-agent-incidents",
+    "frontier-labs",
+    "agi",
+    "ai-investment"
+  ],
+  "comments_on": [
+    "ai-race-dynamics"
+  ],
+  "evidence_for": [
+    "agent-containment"
+  ]
+}

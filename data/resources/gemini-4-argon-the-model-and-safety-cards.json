@@ -1,0 +1,38 @@
+{
+  "title": "Gemini 4 Argon: The Model and Safety Cards",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/EeT8MEqgpuPtpdmJE/gemini-4-argon-the-model-and-safety-cards",
+      "words": 9152
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/gemini-4-argon-the-model-and-safety-cards-by-zvi/id1760713971?i=1000798180780",
+      "minutes": 66
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-10-26",
+  "explains": [
+    "chain-of-thought-monitoring",
+    "frontier-safety-frameworks",
+    "evaluations",
+    "evaluation-gaming",
+    "loss-of-control",
+    "capability-evaluations"
+  ],
+  "comments_on": [
+    "ai-r-d-automation",
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "biological-risk",
+    "cyber-risk",
+    "misuse-prevention",
+    "situational-awareness"
+  ]
+}

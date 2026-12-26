@@ -1,0 +1,24 @@
+{
+  "title": "Safety research approaches",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-1-safety-research-approaches",
+      "words": 2077
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "interpretability",
+    "scalable-oversight",
+    "ai-control",
+    "misuse-prevention",
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

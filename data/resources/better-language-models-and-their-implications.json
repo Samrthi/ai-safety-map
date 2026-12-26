@@ -1,0 +1,33 @@
+{
+  "title": "Better language models and their implications",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/better-language-models/",
+      "words": 2381
+    }
+  ],
+  "by": [
+    "alec-radford",
+    "jeffrey-wu",
+    "dario-amodei",
+    "daniella-amodei",
+    "jack-clark",
+    "miles-brundage",
+    "ilya-sutskever",
+    "amanda-askell",
+    "david-lansky",
+    "danny-hernandez",
+    "david-luan"
+  ],
+  "platform": "OpenAI",
+  "published": "2019-02-14",
+  "explains": [
+    "large-language-models",
+    "release-strategy"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "benchmarks"
+  ]
+}

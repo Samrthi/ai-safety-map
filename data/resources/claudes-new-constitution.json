@@ -1,0 +1,25 @@
+{
+  "title": "Claude's new constitution",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/news/claude-new-constitution",
+      "words": 1916
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/claudes-new-constitution-by-zac-hatfield-dodds/id1630783021?i=1000746208649",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-01-22",
+  "explains": [
+    "model-specifications"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

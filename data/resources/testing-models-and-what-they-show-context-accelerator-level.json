@@ -1,0 +1,27 @@
+{
+  "title": "Testing models and what they show",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-2-testing-models-and-what-they-show",
+      "words": 1847
+    }
+  ],
+  "by": [
+    "lens-academy"
+  ],
+  "platform": "Lens Academy",
+  "published": null,
+  "explains": [
+    "scheming",
+    "evaluations",
+    "misalignment-risk",
+    "benchmarks",
+    "emergent-misalignment",
+    "reward-hacking"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": []
+}

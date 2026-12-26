@@ -1,0 +1,25 @@
+{
+  "title": "Complexity no Bar to AI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://gwern.net/complexity",
+      "words": 9521
+    }
+  ],
+  "by": [
+    "gwern-branwen"
+  ],
+  "platform": "Gwern.net",
+  "published": "2014-06-01",
+  "explains": [
+    "intelligence"
+  ],
+  "comments_on": [
+    "intelligence-explosion",
+    "ai-risk-skepticism",
+    "ai-takeoff",
+    "recursive-self-improvement"
+  ],
+  "evidence_for": []
+}

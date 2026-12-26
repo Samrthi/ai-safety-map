@@ -1,0 +1,34 @@
+{
+  "title": "What the hell happened with AGI timelines in 2026?",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
+      "minutes": 50
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=31Uhv12ZLHU",
+      "minutes": 49
+    }
+  ],
+  "by": [
+    "robert-wiblin"
+  ],
+  "platform": "YouTube",
+  "published": "2026-08-04",
+  "explains": [
+    "ai-timelines",
+    "task-time-horizons",
+    "ai-investment",
+    "reinforcement-learning"
+  ],
+  "comments_on": [
+    "recursive-self-improvement"
+  ],
+  "evidence_for": [
+    "ai-r-d-automation",
+    "ai-agents",
+    "ai-progress"
+  ]
+}

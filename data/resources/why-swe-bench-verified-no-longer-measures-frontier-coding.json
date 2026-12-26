@@ -1,0 +1,23 @@
+{
+  "title": "Why SWE-bench Verified no longer measures frontier coding capabilities",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "words": 3101
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-02-23",
+  "explains": [
+    "capability-evaluations"
+  ],
+  "comments_on": [
+    "benchmarks",
+    "evaluation-validity"
+  ],
+  "evidence_for": []
+}

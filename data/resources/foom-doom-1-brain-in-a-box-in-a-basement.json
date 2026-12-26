@@ -1,0 +1,33 @@
+{
+  "title": "Foom & Doom 1: “Brain in a box in a basement”",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/yew6zFWAKG4AGs3Wk/foom-and-doom-1-brain-in-a-box-in-a-basement",
+      "words": 10212
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/foom-doom-1-brain-in-a-box-in-a-basement-by-steven-byrnes/id1630783021?i=1000714401134",
+      "minutes": 59
+    }
+  ],
+  "by": [
+    "steven-byrnes"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-06-23",
+  "explains": [
+    "ai-takeoff",
+    "agi",
+    "imitation-learning",
+    "concentration-of-power",
+    "ai-timelines"
+  ],
+  "comments_on": [
+    "large-language-models",
+    "scaling-hypothesis",
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

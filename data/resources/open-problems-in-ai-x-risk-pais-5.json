@@ -1,0 +1,30 @@
+{
+  "title": "Open Problems in AI X-Risk [PAIS #5]",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/5HtDzRAk7ePWsiL2L/open-problems-in-ai-x-risk-pais-5",
+      "words": 10955
+    }
+  ],
+  "by": [
+    "dan-hendrycks",
+    "thomas-woodside"
+  ],
+  "platform": "LessWrong",
+  "published": "2022-06-10",
+  "explains": [
+    "alignment-research",
+    "honesty",
+    "power-seeking",
+    "interpretability",
+    "robustness",
+    "multi-agent-alignment",
+    "monitoring",
+    "ethics",
+    "adversarial-attacks",
+    "cyber-defense"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

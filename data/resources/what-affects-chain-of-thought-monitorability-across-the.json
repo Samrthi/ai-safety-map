@@ -1,0 +1,38 @@
+{
+  "title": "What affects chain-of-thought monitorability across the model lifecycle?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/",
+      "words": 4515
+    }
+  ],
+  "by": [
+    "jeffrey-g-wang",
+    "aiden-low",
+    "zora-che",
+    "holden-mui",
+    "harshit-sikchi",
+    "yong-zheng-xin",
+    "tomasz-korbak",
+    "bill-stavroulakis",
+    "alex-barron",
+    "shibani-santurkar",
+    "kristian-georgiev",
+    "micah-carroll",
+    "ben-sokolowsky",
+    "katherine-lee",
+    "jakub-pachocki"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-11-10",
+  "explains": [],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "chain-of-thought-monitoring",
+    "reinforcement-learning",
+    "pre-training"
+  ]
+}

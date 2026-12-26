@@ -1,0 +1,22 @@
+{
+  "title": "The Rogue Replication Threat Model",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/",
+      "words": 4973
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": "2024-11-12",
+  "explains": [
+    "rogue-agent-incidents",
+    "loss-of-control",
+    "capability-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

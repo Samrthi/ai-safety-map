@@ -1,0 +1,21 @@
+{
+  "title": "Study finds gender and skin-type bias in commercial artificial-intelligence systems",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212",
+      "words": 999
+    }
+  ],
+  "by": [
+    "larry-hardesty"
+  ],
+  "platform": "MIT News",
+  "published": "2018-02-11",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "algorithmic-bias",
+    "fairness"
+  ]
+}

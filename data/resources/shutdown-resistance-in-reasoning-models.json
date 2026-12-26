@@ -1,0 +1,31 @@
+{
+  "title": "Shutdown Resistance in Reasoning Models",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/w8jE7FRQzFGJZdaao/shutdown-resistance-in-reasoning-models",
+      "words": 2740
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/shutdown-resistance-in-reasoning-models-by-benwr-jeremyschlatter/id1630783021?i=1000716391311",
+      "minutes": 18
+    }
+  ],
+  "by": [
+    "ben-weinstein-raun",
+    "jeremy-schlatter",
+    "jeffrey-ladish"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-07-06",
+  "explains": [
+    "power-seeking"
+  ],
+  "comments_on": [
+    "loss-of-control"
+  ],
+  "evidence_for": [
+    "corrigibility"
+  ]
+}

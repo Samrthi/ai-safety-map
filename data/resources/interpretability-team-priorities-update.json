@@ -1,0 +1,25 @@
+{
+  "title": "Interpretability team priorities update",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://transformer-circuits.pub/2026/priorities-update/",
+      "words": 1647
+    }
+  ],
+  "by": [
+    "jack-lindsey"
+  ],
+  "platform": "Transformer Circuits",
+  "published": "2026-12-03",
+  "explains": [
+    "interpretability",
+    "mechanistic-interpretability",
+    "generalization",
+    "model-internals",
+    "monitoring",
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

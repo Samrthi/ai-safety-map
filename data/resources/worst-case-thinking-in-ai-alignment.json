@@ -1,0 +1,27 @@
+{
+  "title": "Worst-case thinking in AI alignment",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/yTvBSFrXhZfL8vr5a/worst-case-thinking-in-ai-alignment",
+      "words": 1922
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/worst-case-thinking-in-ai-alignment/id1687830086?i=1000682690490",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "buck-shlegeris"
+  ],
+  "platform": "LessWrong",
+  "published": "2021-12-23",
+  "explains": [
+    "alignment-research",
+    "misalignment-risk",
+    "alignment-difficulty"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

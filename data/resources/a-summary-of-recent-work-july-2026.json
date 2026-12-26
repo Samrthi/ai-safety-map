@@ -1,0 +1,27 @@
+{
+  "title": "A Summary of Recent Work (July 2026)",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://gdmalignment.substack.com/p/agi-safety-and-alignment-at-google",
+      "words": 2668
+    }
+  ],
+  "by": [
+    "rohin-shah",
+    "sebastian-farquhar"
+  ],
+  "platform": "GDM Alignment Blog",
+  "published": "2026-07-31",
+  "explains": [
+    "alignment-research",
+    "frontier-safety-frameworks",
+    "interpretability",
+    "scalable-oversight",
+    "monitoring"
+  ],
+  "comments_on": [
+    "chain-of-thought-monitoring"
+  ],
+  "evidence_for": []
+}

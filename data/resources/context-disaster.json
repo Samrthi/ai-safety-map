@@ -1,0 +1,26 @@
+{
+  "title": "Context disaster",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.lesswrong.com/p/context_disaster",
+      "words": 6725
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "LessWrong",
+  "published": "2015-06-08",
+  "explains": [
+    "scheming",
+    "goal-misgeneralization",
+    "deception"
+  ],
+  "comments_on": [
+    "alignment-difficulty",
+    "evaluation-validity",
+    "evaluation-gaming"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Grokking the Intentional Stance",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/jHSi6BwDKTLt5dmsG/grokking-the-intentional-stance",
+      "words": 6004
+    }
+  ],
+  "by": [
+    "jack-koch"
+  ],
+  "platform": "LessWrong",
+  "published": "2021-08-31",
+  "explains": [
+    "agent-foundations",
+    "goals",
+    "machine-understanding"
+  ],
+  "comments_on": [
+    "ai-agents"
+  ],
+  "evidence_for": []
+}

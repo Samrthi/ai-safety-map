@@ -1,0 +1,30 @@
+{
+  "title": "Thoughts on AI 2027",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://intelligence.org/2025/04/09/thoughts-on-ai-2027/",
+      "words": 6195
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/thoughts-on-ai-2027-by-max-harms/id1630783021?i=1000703063178",
+      "minutes": 40
+    }
+  ],
+  "by": [
+    "max-harms"
+  ],
+  "platform": "MIRI",
+  "published": "2025-04-09",
+  "explains": [],
+  "comments_on": [
+    "ai-timelines",
+    "ai-futures",
+    "ai-race-dynamics",
+    "loss-of-control",
+    "forecasting",
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,22 @@
+{
+  "title": "The zero-days are numbered",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://blog.mozilla.org/en/firefox/ai-security-zero-day-vulnerabilities/",
+      "words": 775
+    }
+  ],
+  "by": [
+    "bobby-holley"
+  ],
+  "platform": "Mozilla",
+  "published": "2026-04-21",
+  "explains": [],
+  "comments_on": [
+    "cyber-risk"
+  ],
+  "evidence_for": [
+    "cyber-defense"
+  ]
+}

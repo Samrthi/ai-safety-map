@@ -1,0 +1,27 @@
+{
+  "title": "Google DeepMind: An Approach to Technical AGI Safety and Security",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/3ki4mt4BA6eTx56Tc/google-deepmind-an-approach-to-technical-agi-safety-and",
+      "words": 5624
+    }
+  ],
+  "by": [
+    "rohin-shah"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-04-05",
+  "explains": [
+    "misuse-risk",
+    "misalignment-risk",
+    "alignment-research",
+    "misuse-prevention",
+    "scalable-oversight",
+    "agi",
+    "safety-cases",
+    "ai-control"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

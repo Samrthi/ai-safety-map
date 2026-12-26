@@ -1,0 +1,23 @@
+{
+  "title": "Outside evaluators found ways OpenAI’s agents could slip past its monitor",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://thenextweb.com/news/openai-monitoring-system-metr-redwood-red-team",
+      "words": 709
+    }
+  ],
+  "by": [
+    "ana-maria-constantin"
+  ],
+  "platform": "TNW",
+  "published": "2026-10-25",
+  "explains": [
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "red-teaming",
+    "ai-auditing"
+  ]
+}

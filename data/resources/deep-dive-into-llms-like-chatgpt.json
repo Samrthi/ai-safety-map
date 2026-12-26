@@ -1,0 +1,28 @@
+{
+  "title": "Deep Dive into LLMs like ChatGPT",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+      "minutes": 211
+    }
+  ],
+  "by": [
+    "andrej-karpathy"
+  ],
+  "platform": "YouTube",
+  "published": "2025-02-05",
+  "explains": [
+    "large-language-models",
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning",
+    "pre-training",
+    "post-training",
+    "reasoning",
+    "hallucination",
+    "model-psychology",
+    "neural-networks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

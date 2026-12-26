@@ -1,0 +1,29 @@
+{
+  "title": "Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA2800/RRA2849-1/RAND_RRA2849-1.pdf",
+      "words": 51735
+    }
+  ],
+  "by": [
+    "sella-nevo",
+    "dan-lahav",
+    "ajay-karpur",
+    "yogev-bar-on",
+    "henry-alexander-bradley",
+    "jeff-alstott"
+  ],
+  "platform": "RAND",
+  "published": "2024",
+  "explains": [
+    "model-weight-security",
+    "ai-security",
+    "supply-chain-security",
+    "insider-threat",
+    "frontier-labs"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

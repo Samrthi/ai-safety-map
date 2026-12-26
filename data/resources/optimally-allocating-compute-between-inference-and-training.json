@@ -1,0 +1,23 @@
+{
+  "title": "Optimally allocating compute between inference and training",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/publications/optimally-allocating-compute-between-inference-and-training",
+      "words": 2213
+    }
+  ],
+  "by": [
+    "ege-erdil"
+  ],
+  "platform": "Epoch AI",
+  "published": "2024-03-29",
+  "explains": [
+    "training",
+    "scaling-laws"
+  ],
+  "comments_on": [
+    "ai-investment"
+  ],
+  "evidence_for": []
+}

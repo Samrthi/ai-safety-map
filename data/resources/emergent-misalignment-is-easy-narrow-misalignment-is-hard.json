@@ -1,0 +1,28 @@
+{
+  "title": "Emergent Misalignment is Easy, Narrow Misalignment is Hard",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2602.07852",
+      "words": 11055
+    }
+  ],
+  "by": [
+    "anna-soligo",
+    "edward-turner",
+    "senthooran-rajamanoharan",
+    "neel-nanda"
+  ],
+  "platform": "arXiv",
+  "published": "2026-02-08",
+  "explains": [
+    "generalization",
+    "emergent-misalignment"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "representation-engineering",
+    "post-training",
+    "pre-training"
+  ]
+}

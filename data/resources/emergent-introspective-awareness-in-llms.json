@@ -1,0 +1,26 @@
+{
+  "title": "Emergent introspective awareness in LLMs",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/research/introspection",
+      "words": 3620
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-10-29",
+  "explains": [
+    "model-internals",
+    "situational-awareness",
+    "mechanistic-interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "interpretability",
+    "representation-engineering",
+    "post-training"
+  ]
+}

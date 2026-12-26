@@ -1,0 +1,40 @@
+{
+  "title": "#245 – Rohin Shah on what it’s really like to run AGI safety at Google DeepMind (and where I disagree with ‘doomers’)",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/rohin-shah-google-deepmind-agi-safety/",
+      "minutes": 168
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Tv3mGA3wqh8",
+      "minutes": 168
+    }
+  ],
+  "by": [
+    "robert-wiblin",
+    "rohin-shah"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-06-02",
+  "explains": [
+    "chain-of-thought-monitoring",
+    "reward-hacking",
+    "ai-auditing",
+    "frontier-safety-frameworks",
+    "ai-control",
+    "benchmarks",
+    "ai-takeoff",
+    "theory-of-change"
+  ],
+  "comments_on": [
+    "misalignment-risk",
+    "industry-self-regulation",
+    "intelligence-explosion",
+    "ai-r-d-automation",
+    "ai-timelines",
+    "evaluations"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Is there a tension between AI safety and AI welfare?",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://doi.org/10.1007/s11098-025-02302-2",
+      "words": 20022
+    }
+  ],
+  "by": [
+    "robert-long",
+    "jeff-sebo",
+    "toni-sims"
+  ],
+  "platform": null,
+  "published": "2025-05-23",
+  "explains": [
+    "ai-welfare",
+    "agent-containment",
+    "ai-moral-status",
+    "monitoring",
+    "ethics",
+    "alignment-research",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

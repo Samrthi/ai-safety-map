@@ -1,0 +1,21 @@
+{
+  "title": "Effective harnesses for long-running agents",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "words": 2053
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2025-11-26",
+  "explains": [
+    "ai-agents",
+    "scaffolding"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,24 @@
+{
+  "title": "AGI safety from first principles: Alignment",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/PvA2gFMAaHCHfMXrw/agi-safety-from-first-principles-alignment",
+      "words": 3830
+    }
+  ],
+  "by": [
+    "richard-ngo"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2020-10-01",
+  "explains": [
+    "misalignment-risk",
+    "alignment-research",
+    "reinforcement-learning",
+    "alignment-difficulty",
+    "alignment-targets"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

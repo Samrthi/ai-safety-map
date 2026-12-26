@@ -1,0 +1,32 @@
+{
+  "title": "My Overview of the AI Alignment Landscape: Threat Models",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/3DFBbPFZyscrAiTKS/my-overview-of-the-ai-alignment-landscape-threat-models",
+      "words": 8324
+    }
+  ],
+  "by": [
+    "neel-nanda"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2021-12-25",
+  "explains": [
+    "misalignment-risk",
+    "alignment-research",
+    "reinforcement-learning-from-human-feedback",
+    "specification-gaming",
+    "mesa-optimization",
+    "power-seeking",
+    "multi-agent-alignment",
+    "existential-risk",
+    "generalization",
+    "honesty",
+    "goal-misgeneralization",
+    "collective-action-problems",
+    "multi-agent-risks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,30 @@
+{
+  "title": "The Scaling Hypothesis",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://gwern.net/scaling-hypothesis",
+      "words": 20421
+    }
+  ],
+  "by": [
+    "gwern-branwen"
+  ],
+  "platform": "Gwern.net",
+  "published": "2020-05-28",
+  "explains": [
+    "scaling-hypothesis",
+    "large-language-models",
+    "pre-training",
+    "history-of-ai",
+    "generalization",
+    "neural-networks"
+  ],
+  "comments_on": [
+    "forecasting"
+  ],
+  "evidence_for": [
+    "scaling-laws",
+    "unexpected-capabilities"
+  ]
+}

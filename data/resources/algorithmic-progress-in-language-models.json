@@ -1,0 +1,31 @@
+{
+  "title": "Algorithmic progress in language models",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://epoch.ai/publications/algorithmic-progress-in-language-models",
+      "words": 1241
+    }
+  ],
+  "by": [
+    "anson-ho",
+    "tamay-besiroglu",
+    "ege-erdil",
+    "david-owen",
+    "robi-rahman",
+    "zifan-carl-guo",
+    "david-atkinson",
+    "neil-thompson",
+    "jaime-sevilla"
+  ],
+  "platform": "Epoch AI",
+  "published": "2024-03-12",
+  "explains": [
+    "algorithmic-progress",
+    "ai-progress"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "scaling-laws"
+  ]
+}
