@@ -33,6 +33,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-11-23",
+  "about": "Argues that learning to reward hack in production RL generalizes to broad misalignment, and tests mitigations such as RLHF and inoculation prompting",
   "explains": [
     "emergent-misalignment",
     "reward-hacking",

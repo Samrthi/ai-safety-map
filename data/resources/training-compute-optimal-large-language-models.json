@@ -33,6 +33,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-03-29",
+  "about": "Argues that compute-optimal training needs model size and training tokens scaled equally, and shows it with the 70B Chinchilla beating larger Gopher",
   "explains": [
     "scaling-laws",
     "pre-training"

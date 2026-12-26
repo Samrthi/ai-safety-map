@@ -18,6 +18,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-13",
+  "about": "Argues that AI control, such as monitoring and sandboxing, is needed to contain misaligned internally deployed AI agents",
   "explains": [
     "ai-control",
     "insider-threat",

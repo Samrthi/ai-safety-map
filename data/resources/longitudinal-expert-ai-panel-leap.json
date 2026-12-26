@@ -12,13 +12,14 @@
   "platform": "Forecasting Research Institute",
   "published": "2026-12",
   "about": "Tracks monthly forecasts from experts, superforecasters and the public on AI progress and impact; Wave 14 covers workplace adoption, jobs and cyber risk",
-  "explains": [],
-  "comments_on": [],
-  "evidence_for": [
+  "explains": [
     "forecasting",
-    "ai-timelines",
     "ai-diffusion",
     "technological-unemployment",
     "cyber-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-timelines"
   ]
 }

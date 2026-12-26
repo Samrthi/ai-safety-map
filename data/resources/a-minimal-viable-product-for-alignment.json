@@ -12,6 +12,7 @@
   ],
   "platform": "Musings on the Alignment Problem",
   "published": "2022-03-29",
+  "about": "Argues that aligned AI could automate alignment research and bootstrap a full alignment solution, starting from a less ambitious minimal viable product",
   "explains": [
     "automated-alignment-research",
     "alignment-research"

@@ -24,6 +24,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-02-21",
+  "about": "Argues that agentic AI risks loss of control and proposes a non-agentic Scientist AI that explains rather than acts",
   "explains": [
     "safe-by-design-ai",
     "loss-of-control",

@@ -11,8 +11,10 @@
   ],
   "platform": "Internet Archive",
   "published": "1956",
+  "about": "How control and communication work in machines and living beings, with feedback, stability and variety",
   "explains": [
     "human-oversight",
+    "interpretability",
     "history-of-ai"
   ],
   "comments_on": [],

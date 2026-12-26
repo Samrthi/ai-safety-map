@@ -15,11 +15,21 @@
   "about": "Presents four plausible scenarios for AI progress by 2030, from stalling to accelerating past human capabilities, and stresses experts' high uncertainty",
   "explains": [
     "ai-futures",
+    "ai-progress",
     "ai-timelines",
+    "capabilities",
+    "reinforcement-learning",
+    "reasoning",
+    "scaling-laws",
+    "algorithmic-progress",
+    "compute-hardware",
     "forecasting",
-    "agi"
+    "ai-r-d-automation",
+    "benchmarks"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "scaling-hypothesis"
+  ],
   "evidence_for": [
     "task-time-horizons"
   ]

@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-02-19",
+  "about": "Argues that AI developers can safely hand alignment research to AI agents once those agents prove more capable and trustworthy than human researchers",
   "explains": [
     "automated-alignment-research",
     "ai-r-d-automation",

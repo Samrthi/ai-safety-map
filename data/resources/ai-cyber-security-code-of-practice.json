@@ -12,6 +12,7 @@
   ],
   "platform": "GOV.UK",
   "published": "2025-01-31",
+  "about": "Sets out a voluntary UK code with baseline cyber security requirements for AI systems across their whole lifecycle",
   "explains": [
     "ai-security",
     "adversarial-attacks",

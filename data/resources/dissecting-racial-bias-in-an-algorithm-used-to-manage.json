@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1126/science.aax2342"
+      "url": "https://doi.org/10.1126/science.aax2342",
+      "words": 7594
     }
   ],
   "by": [
@@ -14,9 +15,11 @@
   ],
   "platform": "Science",
   "published": "2019-10-25",
+  "about": "Finds that a widely used health algorithm underestimates how ill Black patients are, because it predicts costs instead of illness",
   "explains": [],
   "comments_on": [],
   "evidence_for": [
-    "algorithmic-bias"
+    "algorithmic-bias",
+    "fairness"
   ]
 }

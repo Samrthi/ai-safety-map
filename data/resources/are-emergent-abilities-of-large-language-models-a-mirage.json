@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-04-28",
+  "about": "Argues that claimed emergent abilities of LLMs are a mirage caused by metric choice and small test sets",
   "explains": [],
   "comments_on": [
     "unexpected-capabilities",

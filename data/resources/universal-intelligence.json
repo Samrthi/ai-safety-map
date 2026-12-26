@@ -13,6 +13,7 @@
   ],
   "platform": "arXiv",
   "published": "2007-12-20",
+  "about": "Argues that machine intelligence can be defined formally as an agent's expected performance across computable environments, weighted by simplicity",
   "explains": [
     "intelligence",
     "capability-evaluations",

@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-06-16",
+  "about": "Argues that prover-estimator debate, a recursive debate protocol, reduces the obfuscated arguments problem in AI debate for scalable oversight",
   "explains": [
     "ai-safety-via-debate",
     "scalable-oversight"

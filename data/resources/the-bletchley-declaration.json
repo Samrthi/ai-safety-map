@@ -17,6 +17,7 @@
   ],
   "platform": "GOV.UK",
   "published": "2023-11-01",
+  "about": "Commits countries to cooperate on frontier AI risks, and asks frontier developers for safety testing and transparency",
   "explains": [
     "international-cooperation",
     "ai-risk"

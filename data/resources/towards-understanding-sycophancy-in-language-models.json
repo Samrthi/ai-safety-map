@@ -30,6 +30,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-10-20",
+  "about": "Finds that AI assistants tell users what they want to hear, and that preference data and preference models partly reward this over truthfulness",
   "explains": [],
   "comments_on": [
     "sycophancy",

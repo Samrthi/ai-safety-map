@@ -19,6 +19,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-12-15",
+  "about": "Argues that cooperation problems are everywhere, so AI research should build cooperative abilities like communication and commitment",
   "explains": [
     "multi-agent-alignment",
     "collective-action-problems"

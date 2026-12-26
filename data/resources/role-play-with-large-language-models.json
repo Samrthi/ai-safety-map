@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-05-25",
+  "about": "Argues that LLM dialogue agents should be described as role-playing characters, not as having beliefs, selfhood or intentions",
   "explains": [
     "personas",
     "large-language-models",

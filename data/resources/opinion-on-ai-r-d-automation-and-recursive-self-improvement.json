@@ -12,6 +12,7 @@
   ],
   "platform": "European Commission",
   "published": "2026-12-17",
+  "about": "Argues that automating AI research and recursive self-improvement raise loss-of-control risk, and urges limits and oversight while alignment is unsolved",
   "explains": [
     "ai-r-d-automation",
     "recursive-self-improvement",

@@ -17,9 +17,15 @@
   "platform": "Stanford CRFM",
   "published": "2023-10",
   "about": "Finds that foundation model developers became less transparent in 2025, scoring 13 companies on 100 indicators with a mean of 41, down 17 points",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "transparency",
+    "foundation-model",
+    "release-strategy"
+  ],
+  "comments_on": [
+    "ai-regulation"
+  ],
   "evidence_for": [
-    "transparency"
+    "open-weight-models"
   ]
 }

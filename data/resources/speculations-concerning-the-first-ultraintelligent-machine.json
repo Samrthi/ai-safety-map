@@ -11,7 +11,10 @@
   ],
   "platform": "Advances in Computers",
   "published": "1966",
+  "about": "Argues that a machine more intelligent than any human would design even better ones and set off an intelligence explosion",
   "explains": [
+    "intelligence-explosion",
+    "superintelligence",
     "recursive-self-improvement",
     "history-of-ai-safety"
   ],

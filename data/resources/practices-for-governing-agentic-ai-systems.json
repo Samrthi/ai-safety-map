@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2023-12-14",
+  "about": "Proposes early safety and accountability practices for agentic AI for developers, deployers and users, and flags indirect societal effects",
   "explains": [
     "agent-governance",
     "ai-agents",

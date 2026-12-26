@@ -14,6 +14,7 @@
   ],
   "platform": "ARC",
   "published": "2021-12-14",
+  "about": "Argues that eliciting what a model knows, even when humans cannot see it, is central to alignment, and tests training for honest answers",
   "explains": [
     "eliciting-latent-knowledge",
     "honesty",

@@ -12,10 +12,35 @@
   ],
   "platform": "Future of Humanity Institute",
   "published": "2019-01-08",
-  "explains": [],
-  "comments_on": [
+  "about": "Argues that superintelligence can come as many narrow AI services instead of one self-improving agent, which would be safer",
+  "explains": [
     "safe-by-design-ai",
-    "superintelligence"
+    "ai-r-d-automation",
+    "agi",
+    "superintelligence",
+    "recursive-self-improvement",
+    "intelligence-explosion",
+    "ai-for-science",
+    "reinforcement-learning",
+    "intelligence",
+    "neural-networks",
+    "human-values",
+    "human-oversight",
+    "training",
+    "goals",
+    "interpretability",
+    "military-ai"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "power-seeking",
+    "agent-foundations",
+    "ai-persuasion",
+    "multi-agent-alignment",
+    "ai-agents",
+    "alignment-difficulty",
+    "scalable-oversight"
+  ],
+  "evidence_for": [
+    "compute-hardware"
+  ]
 }

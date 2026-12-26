@@ -23,6 +23,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-07-31",
+  "about": "Argues that many AI safety benchmarks track general capabilities and training compute, enabling safetywashing, and urges reporting capability correlations",
   "explains": [
     "safety-benchmarks",
     "evaluation-validity",

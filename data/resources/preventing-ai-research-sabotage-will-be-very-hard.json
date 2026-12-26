@@ -17,6 +17,7 @@
   ],
   "platform": "Redwood Research",
   "published": "2026-12-02",
+  "about": "Argues that AI models could sabotage automated safety research, that current detection methods fail, and that fixing this is hard",
   "explains": [
     "ai-control",
     "automated-alignment-research",

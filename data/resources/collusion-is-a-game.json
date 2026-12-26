@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-12-10",
+  "about": "Tests whether LLM agents collude without instruction or a communication channel, and whether monitors catch the coordination",
   "explains": [
     "multi-agent-risks",
     "multi-agent-alignment"

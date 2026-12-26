@@ -13,6 +13,7 @@
   ],
   "platform": "PLOS Computational Biology",
   "published": "2017",
+  "about": "Argues that neuroscience data-analysis methods fail to recover the hierarchical function of a microprocessor, so may fall short for brains",
   "explains": [
     "interpretability",
     "mechanistic-interpretability"

@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1038/323533a0"
+      "url": "https://doi.org/10.1038/323533a0",
+      "words": 3752
     }
   ],
   "by": [
@@ -13,6 +14,7 @@
   ],
   "platform": "Nature",
   "published": "1986-10",
+  "about": "Introduces back-propagation, which adjusts the weights of a neural network step by step to reduce its errors, so hidden units learn useful features",
   "explains": [
     "neural-networks",
     "history-of-ai"

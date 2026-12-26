@@ -30,6 +30,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-02-26",
+  "about": "Finds that LLM access substantially uplifts novices on dual-use in silico biology tasks, with safeguards rarely impeding use",
   "explains": [
     "biological-risk",
     "misuse-risk"

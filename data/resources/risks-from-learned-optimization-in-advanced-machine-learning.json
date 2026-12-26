@@ -16,6 +16,7 @@
   ],
   "platform": "arXiv",
   "published": "2019-06-05",
+  "about": "Argues that mesa-optimization is a risk when learned models run their own optimization, and deceptive alignment could hide misaligned goals",
   "explains": [
     "mesa-optimization",
     "scheming",

@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "2019-03-13",
+  "about": "Argues that general methods that use computation, like search and learning, beat approaches built on human knowledge in AI",
   "explains": [
     "scaling-hypothesis",
     "history-of-ai"

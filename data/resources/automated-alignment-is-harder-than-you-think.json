@@ -20,6 +20,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-05-14",
+  "about": "Argues that automating alignment research can give misleading safety results, because errors in hard-to-supervise tasks go undetected",
   "explains": [
     "automated-alignment-research",
     "alignment-research",

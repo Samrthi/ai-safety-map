@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-05-31",
+  "about": "Argues that AIs whose only final goal is shutdown could be safer, and compares this approach with corrigibility",
   "explains": [
     "corrigibility",
     "specification-gaming",

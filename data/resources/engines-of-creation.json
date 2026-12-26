@@ -11,9 +11,23 @@
   ],
   "platform": null,
   "published": "1986",
+  "about": "Argues that nanotechnology and thinking machines could bring great benefits or threaten life, and that societies need plans to handle them",
   "explains": [
-    "existential-risk"
+    "existential-risk",
+    "intelligence",
+    "ai-race-dynamics",
+    "safety-engineering",
+    "ai-r-d-automation",
+    "intelligence-explosion",
+    "ai-takeoff",
+    "history-of-ai"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "concentration-of-power",
+    "international-cooperation",
+    "loss-of-control",
+    "global-moratorium",
+    "geopolitics-of-ai"
+  ],
   "evidence_for": []
 }

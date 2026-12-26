@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-04-07",
+  "about": "Introduces LLM-based agents with memory, reflection and planning, and tests how believable they are in a simulated town",
   "explains": [
     "ai-agents",
     "scaffolding",

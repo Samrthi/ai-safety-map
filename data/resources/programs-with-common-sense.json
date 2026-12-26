@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "1959",
+  "about": "Argues that programs can gain common sense by deducing consequences from formal statements, through an advice taker that learns from being told things",
   "explains": [
     "history-of-ai",
     "reasoning"

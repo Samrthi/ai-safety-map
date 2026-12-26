@@ -37,6 +37,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-05-24",
+  "about": "Argues that evaluating dangerous capabilities and alignment is key governance infrastructure for managing extreme risks from general-purpose AI",
   "explains": [
     "capability-evaluations",
     "propensity-evaluations",

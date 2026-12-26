@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2024-05",
+  "about": "What OpenAI's Model Spec requires of GPT behavior, including honesty, harm avoidance and human oversight",
   "explains": [
     "model-specifications",
     "honesty",

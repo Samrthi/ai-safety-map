@@ -11,10 +11,14 @@
   ],
   "platform": null,
   "published": "2019",
-  "explains": [],
+  "about": "Argues that AI stays under human control only if machines are built to be unsure about what people want",
+  "explains": [
+    "corrigibility",
+    "alignment-research",
+    "superintelligence"
+  ],
   "comments_on": [
     "power-seeking",
-    "corrigibility",
     "risk-communication"
   ],
   "evidence_for": []

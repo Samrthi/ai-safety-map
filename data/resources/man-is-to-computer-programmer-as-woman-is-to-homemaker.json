@@ -16,6 +16,7 @@
   ],
   "platform": "arXiv",
   "published": "2016-07-21",
+  "about": "Shows that word embeddings encode gender stereotypes and proposes geometric methods to remove this bias while keeping useful structure",
   "explains": [
     "algorithmic-bias",
     "fairness"

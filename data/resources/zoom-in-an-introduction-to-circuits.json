@@ -22,6 +22,7 @@
   ],
   "platform": "Distill",
   "published": "2020-03-10",
+  "about": "Argues that neural network features and the circuits linking them can be studied closely to read algorithms from the weights",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

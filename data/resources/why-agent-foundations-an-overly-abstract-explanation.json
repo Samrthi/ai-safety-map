@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-03-25",
+  "about": "Argues that alignment progress needs foundational answers about agency, such as robust True Names for optimization and goals",
   "explains": [
     "agent-foundations",
     "specification-gaming",

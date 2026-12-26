@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2021-09-23",
+  "about": "Introduces finite factored sets, a way to infer from data what came before what, and applies it to embedded agency",
   "explains": [
     "agent-foundations"
   ],

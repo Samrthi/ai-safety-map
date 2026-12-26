@@ -17,11 +17,12 @@
   ],
   "platform": "Don't Worry About the Vase",
   "published": "2026-10-22",
+  "about": "Covers the week's AI news, including interpretability research, chip export controls, model releases and governance disputes",
   "explains": [
-    "cyber-risk"
+    "cyber-risk",
+    "export-controls"
   ],
   "comments_on": [
-    "export-controls",
     "ai-agents"
   ],
   "evidence_for": []

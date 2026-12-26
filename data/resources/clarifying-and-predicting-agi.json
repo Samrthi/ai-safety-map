@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-05-04",
+  "about": "Argues that AGI should be measured by how long its tasks take a human, and predicts what neural nets will soon be able to do",
   "explains": [
     "agi",
     "task-time-horizons",

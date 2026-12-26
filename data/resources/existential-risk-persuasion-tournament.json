@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "report",
-      "url": "https://forecastingresearch.org/research/existential-risk-persuasion-tournament"
+      "url": "https://forecastingresearch.org/research/existential-risk-persuasion-tournament",
+      "words": 203640
     }
   ],
   "by": [
@@ -11,11 +12,26 @@
   ],
   "platform": "Forecasting Research Institute",
   "published": "2023-07-10",
-  "explains": [],
+  "about": "Finds that superforecasters see far lower risks of catastrophe than experts, above all for AI, and that few changed their minds",
+  "explains": [
+    "forecasting",
+    "nuclear-risk",
+    "existential-risk",
+    "ai-timelines",
+    "human-extinction",
+    "biological-risk",
+    "ai-risk-skepticism",
+    "benchmarks",
+    "ai-driven-economic-growth",
+    "pandemic-preparedness",
+    "ai-takeoff",
+    "agi",
+    "scaling-laws",
+    "algorithmic-progress",
+    "compute-hardware"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "human-extinction",
-    "existential-risk",
-    "forecasting"
+    "ai-risk"
   ]
 }

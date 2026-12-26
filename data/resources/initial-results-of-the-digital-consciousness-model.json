@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-01-22",
+  "about": "Introduces a probabilistic model that pools expert judgments on consciousness indicators to assess whether AI systems like 2024 LLMs are conscious",
   "explains": [
     "ai-consciousness"
   ],

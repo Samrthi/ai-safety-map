@@ -12,6 +12,7 @@
   ],
   "platform": "MIRI",
   "published": "2018-10-03",
+  "about": "Argues through a fictional rocketry dialogue that alignment is unsolved, so foundational formal research must come first",
   "explains": [
     "alignment-difficulty",
     "agent-foundations",

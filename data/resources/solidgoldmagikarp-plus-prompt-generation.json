@@ -18,6 +18,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-02-05",
+  "about": "Presents prompt generation as an interpretability method and documents anomalous tokens that make GPT models behave oddly",
   "explains": [
     "interpretability",
     "model-internals",

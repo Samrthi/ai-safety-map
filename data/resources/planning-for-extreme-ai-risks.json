@@ -17,6 +17,7 @@
   ],
   "platform": "Redwood Research",
   "published": "2025-01-29",
+  "about": "Argues that AI developers should prioritize safety preparation and security to reduce extreme takeover risks around automated AI research",
   "explains": [
     "frontier-labs",
     "model-weight-security",

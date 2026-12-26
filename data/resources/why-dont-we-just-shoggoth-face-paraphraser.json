@@ -13,6 +13,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-11-19",
+  "about": "Proposes and debates a training setup that paraphrases and blinds chain-of-thought so deception stays visible in readable reasoning",
   "explains": [
     "chain-of-thought-monitoring",
     "scheming"

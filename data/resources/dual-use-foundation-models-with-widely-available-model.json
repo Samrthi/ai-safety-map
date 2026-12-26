@@ -12,6 +12,7 @@
   ],
   "platform": "NTIA",
   "published": "2024-07-30",
+  "about": "Argues that open-weight foundation models bring large benefits and risks, and recommends US monitoring and readiness to restrict weight release",
   "explains": [
     "open-weight-models",
     "us-federal-ai-policy"

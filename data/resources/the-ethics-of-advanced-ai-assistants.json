@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://arxiv.org/abs/2404.16244"
+      "url": "https://arxiv.org/abs/2404.16244",
+      "words": 170087
     }
   ],
   "by": [
@@ -67,9 +68,39 @@
   ],
   "platform": "arXiv",
   "published": "2024-04-24",
+  "about": "Which ethical and social questions advanced AI assistants raise, from alignment and safety to misuse and influence on users",
   "explains": [
-    "ethics"
+    "ethics",
+    "ai-agents",
+    "environmental-impact",
+    "ai-persuasion",
+    "evaluations",
+    "alignment-targets",
+    "alignment-research",
+    "large-language-models",
+    "post-training",
+    "foundation-model",
+    "ai-applications",
+    "disinformation",
+    "collective-action-problems",
+    "multi-agent-risks",
+    "economic-disruption",
+    "emotional-dependence-on-ai",
+    "multi-agent-alignment",
+    "misuse-risk",
+    "misalignment-risk",
+    "technological-unemployment",
+    "economic-inequality",
+    "specification-gaming",
+    "goal-misgeneralization",
+    "organizational-risk",
+    "safety-engineering",
+    "interpretability",
+    "scalable-oversight",
+    "info-defense"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "evaluation-validity"
+  ],
   "evidence_for": []
 }

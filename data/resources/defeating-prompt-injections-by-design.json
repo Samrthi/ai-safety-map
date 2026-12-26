@@ -21,6 +21,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-03-24",
+  "about": "Argues that prompt injection is best stopped through system design, presenting CaMeL, which separates control and data flows",
   "explains": [
     "prompt-injection",
     "scaffolding",

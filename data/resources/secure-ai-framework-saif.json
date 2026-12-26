@@ -12,6 +12,7 @@
   ],
   "platform": "Google",
   "published": "2023",
+  "about": "Google's framework maps AI security risks and controls across model development, deployment and agents",
   "explains": [
     "ai-security",
     "prompt-injection",

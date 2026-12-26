@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1257/jep.20261505"
+      "url": "https://doi.org/10.1257/jep.20261505",
+      "words": 9715
     }
   ],
   "by": [
@@ -11,9 +12,15 @@
   ],
   "platform": "Journal of Economic Perspectives",
   "published": "2026-08-01",
-  "explains": [],
+  "about": "Argues that AI could drive explosive growth, but that weak links in the economy will delay the gains",
+  "explains": [
+    "ai-driven-economic-growth",
+    "explosive-growth",
+    "economic-disruption"
+  ],
   "comments_on": [
-    "ai-driven-economic-growth"
+    "existential-risk",
+    "ai-risk-mitigation"
   ],
   "evidence_for": []
 }

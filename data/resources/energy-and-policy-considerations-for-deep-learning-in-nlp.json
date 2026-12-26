@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2019-06-05",
+  "about": "Argues that training large NLP models has heavy financial and environmental costs, and urges efficiency and fair access to compute",
   "explains": [
     "environmental-impact",
     "compute-hardware"

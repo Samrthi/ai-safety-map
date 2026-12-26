@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.2478/jagi-2019-0002"
+      "url": "https://doi.org/10.2478/jagi-2019-0002",
+      "words": 19343
     }
   ],
   "by": [
@@ -11,8 +12,11 @@
   ],
   "platform": "Journal of Artificial General Intelligence",
   "published": "2019-01-01",
+  "about": "Argues that AI needs a clear working definition, and proposes intelligence as adapting with too little knowledge and too few resources",
   "explains": [
-    "intelligence"
+    "intelligence",
+    "history-of-ai",
+    "agi"
   ],
   "comments_on": [],
   "evidence_for": []

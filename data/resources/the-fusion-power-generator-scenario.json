@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2020-08-08",
+  "about": "Argues that AI safety cannot rely on humans asking the right questions, so tool AI is not inherently safe",
   "explains": [],
   "comments_on": [
     "alignment-difficulty",

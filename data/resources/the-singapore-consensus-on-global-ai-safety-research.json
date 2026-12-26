@@ -98,6 +98,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-06-25",
+  "about": "Argues that technical AI safety research priorities cover risk assessment, trustworthy system development and post-deployment control",
   "explains": [
     "ai-safety-field",
     "ai-control",

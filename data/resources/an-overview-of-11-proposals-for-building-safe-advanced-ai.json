@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-12-04",
+  "about": "Compares 11 proposals for building safe advanced AI under current machine learning, scoring each on alignment and competitiveness",
   "explains": [
     "alignment-research",
     "scalable-oversight",

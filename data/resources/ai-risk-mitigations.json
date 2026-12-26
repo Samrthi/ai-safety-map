@@ -65,6 +65,7 @@
   ],
   "platform": "MIT AI Risk Repository",
   "published": "2026",
+  "about": "Presents a repository of 2,206 AI risk mitigations from 47 frameworks, organized by five taxonomies",
   "explains": [
     "ai-risk-mitigation"
   ],

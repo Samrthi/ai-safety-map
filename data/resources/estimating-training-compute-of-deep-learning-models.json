@@ -17,6 +17,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2022-01-20",
+  "about": "How to estimate AI training compute in FLOP, either by counting architecture operations or from GPU time and utilization",
   "explains": [
     "compute-hardware",
     "scaling-laws"

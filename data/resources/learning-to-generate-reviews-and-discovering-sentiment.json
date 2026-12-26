@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2017-04-05",
+  "about": "Finds that a byte-level language model trained on Amazon reviews learns a single sentiment unit that controls generated text",
   "explains": [
     "interpretability",
     "learning-paradigms"

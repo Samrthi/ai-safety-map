@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-12-06",
+  "about": "Tests whether frontier models can covertly scheme against their developers or users when given goals in context, and whether they then lie",
   "explains": [
     "scheming",
     "capability-evaluations",

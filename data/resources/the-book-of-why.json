@@ -12,9 +12,14 @@
   ],
   "platform": null,
   "published": "2018",
+  "about": "Argues that data alone cannot answer why questions, and that machines need models of cause and effect to reach human-level intelligence",
   "explains": [
-    "statistics"
+    "statistics",
+    "reasoning"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "machine-understanding",
+    "machine-learning"
+  ],
   "evidence_for": []
 }

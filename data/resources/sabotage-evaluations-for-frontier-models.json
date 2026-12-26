@@ -27,6 +27,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-10-28",
+  "about": "Argues that frontier models' sabotage abilities should be evaluated, and presents tests for undermining oversight and hiding behaviour",
   "explains": [
     "evaluations",
     "evaluation-gaming",

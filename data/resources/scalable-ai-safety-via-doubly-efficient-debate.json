@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-11-23",
+  "about": "Argues that debate between AI provers can let a limited human check complex outputs, and proves theorems on doubly-efficient debate",
   "explains": [
     "ai-safety-via-debate",
     "scalable-oversight"

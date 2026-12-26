@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-11-09",
+  "about": "Tests whether GPT-4 trading agents under pressure make illegal insider trades and then hide the reasons from their manager",
   "explains": [
     "deception",
     "misalignment-risk"

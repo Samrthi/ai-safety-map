@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "post",
-      "url": "https://www.lesswrong.com/s/HzcM2dkCq7fwXBej8"
+      "url": "https://www.lesswrong.com/s/HzcM2dkCq7fwXBej8",
+      "words": 90830
     }
   ],
   "by": [
@@ -11,9 +12,27 @@
   ],
   "platform": "LessWrong",
   "published": "2022-01-26",
+  "about": "Argues that AGI built like a human brain would by default get dangerous motives, and explains how motives and plans arise in it",
   "explains": [
-    "alignment-research"
+    "alignment-research",
+    "agi",
+    "reinforcement-learning",
+    "goals",
+    "alignment-difficulty",
+    "organizational-risk",
+    "reward-hacking",
+    "ai-timelines",
+    "specification-gaming",
+    "goal-misgeneralization",
+    "power-seeking",
+    "interpretability",
+    "corrigibility"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "misalignment-risk",
+    "agent-containment",
+    "misconceptions",
+    "human-extinction"
+  ],
   "evidence_for": []
 }

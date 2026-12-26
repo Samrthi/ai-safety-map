@@ -27,6 +27,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-16",
+  "about": "Argues that language models hold a small set of verbalizable representations forming a global workspace, readable with the Jacobian lens",
   "explains": [
     "model-internals",
     "ai-consciousness",

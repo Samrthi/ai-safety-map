@@ -16,6 +16,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-09-22",
+  "about": "Tests whether an AI research agent can improve its own research efficiency through recursive self-improvement, and whether gains transfer",
   "explains": [
     "recursive-self-improvement",
     "ai-r-d-automation",

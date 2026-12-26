@@ -36,6 +36,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2021-12-22",
+  "about": "Argues that transformers can be reverse-engineered mathematically, showing with attention-only toy models that induction heads drive in-context learning",
   "explains": [
     "mechanistic-interpretability",
     "transformers",

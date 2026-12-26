@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-07-08",
+  "about": "Argues that compute thresholds in AI governance are shortsighted, since FLOP is a poor proxy for risk and scaling is hard to predict",
   "explains": [
     "compute-governance",
     "unexpected-capabilities",

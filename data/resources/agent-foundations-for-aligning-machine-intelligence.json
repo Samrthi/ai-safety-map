@@ -13,6 +13,7 @@
   ],
   "platform": "MIRI",
   "published": "2017",
+  "about": "Argues that basic research on agents, decision theory, corrigibility and values is needed now to align AI smarter than humans",
   "explains": [
     "agent-foundations",
     "alignment-research",

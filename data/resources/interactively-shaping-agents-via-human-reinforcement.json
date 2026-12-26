@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1145/1597735.1597738"
+      "url": "https://doi.org/10.1145/1597735.1597738",
+      "words": 6885
     }
   ],
   "by": [
@@ -12,8 +13,10 @@
   ],
   "platform": "K-CAP conference",
   "published": "2009-09",
+  "about": "Introduces TAMER, where a person teaches an agent by approving or disapproving what it does, so it learns in fewer tries",
   "explains": [
-    "reinforcement-learning-from-human-feedback"
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning"
   ],
   "comments_on": [],
   "evidence_for": []

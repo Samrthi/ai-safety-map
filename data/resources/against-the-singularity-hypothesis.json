@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1007/s11098-024-02143-5"
+      "url": "https://doi.org/10.1007/s11098-024-02143-5",
+      "words": 11859
     }
   ],
   "by": [
@@ -11,11 +12,18 @@
   ],
   "platform": "Philosophical Studies",
   "published": "2024-05-10",
-  "explains": [],
-  "comments_on": [
+  "about": "Argues that the case for an intelligence explosion rests on growth assumptions with little support, and that its philosophical defenses fail",
+  "explains": [
     "intelligence-explosion",
-    "ai-risk-skepticism",
-    "recursive-self-improvement"
+    "superintelligence"
+  ],
+  "comments_on": [
+    "recursive-self-improvement",
+    "ai-takeoff",
+    "intelligence",
+    "compute-hardware",
+    "existential-risk",
+    "ai-risk-skepticism"
   ],
   "evidence_for": []
 }

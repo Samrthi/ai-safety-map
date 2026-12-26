@@ -12,8 +12,10 @@
   ],
   "platform": "Automatica",
   "published": "1983-11",
+  "about": "Argues that the more a process is automated, the more crucial and the harder becomes the human's remaining task of watching and stepping in",
   "explains": [
-    "human-oversight"
+    "human-oversight",
+    "enfeeblement"
   ],
   "comments_on": [],
   "evidence_for": []

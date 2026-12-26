@@ -12,6 +12,7 @@
   ],
   "platform": "Carnegie",
   "published": "2024-12-10",
+  "about": "Proposes tripwire capabilities for if-then AI commitments, with criteria for choosing them and limit evals to test them",
   "explains": [
     "frontier-safety-frameworks",
     "biological-risk",

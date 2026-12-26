@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2018-10-08",
+  "about": "Argues that saliency map methods can look convincing while ignoring the model or data, and proposes randomization checks to test them",
   "explains": [
     "explainable-ai"
   ],

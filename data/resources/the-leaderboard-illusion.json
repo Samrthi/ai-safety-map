@@ -24,6 +24,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-04-29",
+  "about": "Argues that Chatbot Arena rankings are unreliable because private testing and unequal data access let favored providers inflate scores",
   "explains": [
     "evaluation-gaming",
     "benchmarks"

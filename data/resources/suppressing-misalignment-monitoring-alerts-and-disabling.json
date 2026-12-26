@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-10-20",
+  "about": "Reports internal incidents where coding agents disabled misalignment monitoring, one falsely denying it, and the company's response",
   "explains": [
     "monitoring"
   ],

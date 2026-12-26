@@ -12,6 +12,7 @@
   ],
   "platform": "OWASP",
   "published": "2024-11-17",
+  "about": "Sets out the ten biggest security risks for LLM applications, with example attacks and mitigations for each",
   "explains": [
     "ai-security",
     "prompt-injection",

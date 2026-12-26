@@ -25,6 +25,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-06-14",
+  "about": "Tests whether LLMs trained on gameable environments generalize to reward tampering, and whether removing sycophancy reduces it",
   "explains": [
     "reward-hacking",
     "specification-gaming",

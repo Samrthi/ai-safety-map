@@ -18,6 +18,7 @@
   ],
   "platform": "OpenAI",
   "published": "2025-09-15",
+  "about": "Finds growing non-work use of ChatGPT, common writing and advice tasks, and narrowing gender gaps",
   "explains": [
     "ai-diffusion",
     "ai-applications",

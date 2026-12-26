@@ -35,6 +35,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2023-10-04",
+  "about": "Explains how sparse autoencoders break a one-layer transformer's MLP activations into more monosemantic, interpretable features",
   "explains": [
     "sparse-autoencoders",
     "mechanistic-interpretability",

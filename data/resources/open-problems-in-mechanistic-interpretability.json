@@ -40,6 +40,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-01-27",
+  "about": "Reviews open problems in mechanistic interpretability, which aims to understand the internal mechanisms of neural networks, and argues for research priorities",
   "explains": [
     "mechanistic-interpretability",
     "model-internals",

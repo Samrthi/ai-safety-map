@@ -17,6 +17,7 @@
   ],
   "platform": "Don't Worry About the Vase",
   "published": "2025-03-12",
+  "about": "Argues that training AI against interpretability or chain-of-thought monitors teaches models to hide their intent, so CoT should stay unrestricted",
   "explains": [],
   "comments_on": [
     "chain-of-thought-monitoring",

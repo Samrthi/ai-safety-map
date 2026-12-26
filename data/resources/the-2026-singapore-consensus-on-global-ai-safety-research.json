@@ -131,6 +131,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-09",
+  "about": "Sets out an international scientific consensus on AI safety research priorities, plus a companion on managing risks from autonomous AI agents",
   "explains": [
     "ai-safety-field",
     "ai-agents",

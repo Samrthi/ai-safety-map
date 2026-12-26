@@ -12,6 +12,7 @@
   ],
   "platform": "Communications of the ACM",
   "published": "1984",
+  "about": "Argues that code cannot be trusted unless one wrote it oneself, since a compiler can plant a backdoor that source review never reveals",
   "explains": [
     "supply-chain-security",
     "insider-threat"

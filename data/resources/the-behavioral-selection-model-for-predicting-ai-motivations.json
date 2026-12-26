@@ -18,6 +18,7 @@
   ],
   "platform": "LessWrong",
   "published": "2025-12-04",
+  "about": "Explains a behavioral selection model that predicts which AI motivations get selected, such as reward-seekers, schemers and kludges of drives",
   "explains": [
     "goals",
     "scheming",

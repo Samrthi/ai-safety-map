@@ -20,6 +20,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-12-07",
+  "about": "Argues that a model's internal activations encode what it knows, and that Contrast-Consistent Search can recover this without labels",
   "explains": [
     "eliciting-latent-knowledge",
     "model-internals",

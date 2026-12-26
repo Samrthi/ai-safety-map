@@ -12,6 +12,7 @@
   ],
   "platform": "NIST",
   "published": "2026-01",
+  "about": "How to define, run and report automated benchmark tests of language models and AI agents, with voluntary best practices",
   "explains": [
     "benchmarks",
     "evaluations",

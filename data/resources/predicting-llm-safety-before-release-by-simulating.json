@@ -22,6 +22,7 @@
   ],
   "platform": "arXiv",
   "published": "2026-07-08",
+  "about": "Argues that replaying real production conversations with a candidate model predicts misbehavior after release better than standard tests",
   "explains": [
     "evaluations",
     "risk-assessment",

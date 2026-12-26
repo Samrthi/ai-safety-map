@@ -12,6 +12,7 @@
   ],
   "platform": "NIST",
   "published": "2013-11-12",
+  "about": "Explains how NIST CSF 2.0 gives organizations a taxonomy of cybersecurity outcomes to govern, assess and prioritize risk management",
   "explains": [
     "cyber-defense",
     "ai-security"

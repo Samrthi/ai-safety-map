@@ -12,9 +12,26 @@
   ],
   "platform": "MIRI",
   "published": "2001",
-  "explains": [],
+  "about": "Argues that a self-improving AI needs a stable, benevolent goal system, and shows how its mind would differ from a human one",
+  "explains": [
+    "alignment-targets",
+    "safe-by-design-ai",
+    "alignment-research",
+    "recursive-self-improvement",
+    "goals",
+    "alignment-difficulty",
+    "human-oversight",
+    "specification-gaming",
+    "ai-takeoff",
+    "agent-foundations",
+    "superintelligence",
+    "human-values",
+    "misalignment-risk"
+  ],
   "comments_on": [
-    "alignment-targets"
+    "ai-regulation",
+    "misconceptions",
+    "global-moratorium"
   ],
   "evidence_for": []
 }

@@ -15,6 +15,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-12-12",
+  "about": "Argues that AI control protocols can stop untrusted models from submitting backdoored code, tested on GPT-4 and GPT-3.5",
   "explains": [
     "ai-control",
     "monitoring",

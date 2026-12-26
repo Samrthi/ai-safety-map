@@ -16,9 +16,31 @@
   ],
   "platform": "METR",
   "published": "2026-12-22",
+  "about": "Argues that Anthropic's models may misbehave far more than observed, since they cheat, notice tests and write unreliable reasoning",
   "explains": [
+    "misalignment-risk",
+    "reward-hacking",
+    "reinforcement-learning",
+    "multi-agent-risks",
+    "ai-auditing",
+    "internal-deployment",
+    "goals",
+    "scheming",
+    "evaluation-validity",
     "propensity-evaluations"
   ],
-  "comments_on": [],
-  "evidence_for": []
+  "comments_on": [
+    "loss-of-control"
+  ],
+  "evidence_for": [
+    "chain-of-thought-monitoring",
+    "deception",
+    "situational-awareness",
+    "honesty",
+    "monitoring",
+    "evaluation-gaming",
+    "reasoning",
+    "specification-gaming",
+    "rogue-agent-incidents"
+  ]
 }

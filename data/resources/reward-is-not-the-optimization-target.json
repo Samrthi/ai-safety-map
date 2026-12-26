@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2022-07-25",
+  "about": "Argues that reward is not what RL agents optimize, but a reinforcement schedule that shapes their cognition",
   "explains": [
     "reinforcement-learning"
   ],

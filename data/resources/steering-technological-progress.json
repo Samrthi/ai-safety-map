@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://www.nber.org/papers/w34994"
+      "url": "https://www.nber.org/papers/w34994",
+      "words": 15157
     }
   ],
   "by": [
@@ -12,9 +13,14 @@
   ],
   "platform": "NBER",
   "published": "2026-03-30",
+  "about": "Argues that society can steer technology toward inventions that raise the demand for workers, and asks when redistribution is better",
   "explains": [
+    "economic-disruption",
+    "economic-inequality",
     "benefit-sharing"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "technological-unemployment"
+  ],
   "evidence_for": []
 }

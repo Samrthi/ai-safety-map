@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-07-19",
+  "about": "Argues that advanced AI cannot be fully controlled, drawing on impossibility results from several fields and AI safety research on control and alignment",
   "explains": [
     "alignment-difficulty",
     "ai-control"

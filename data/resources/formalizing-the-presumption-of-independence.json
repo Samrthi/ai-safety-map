@@ -14,6 +14,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-11-12",
+  "about": "Argues that a formal heuristic estimator could capture the presumption of independence, allowing defeasible probability estimates for unprovable claims",
   "explains": [
     "alignment-research",
     "eliciting-latent-knowledge"

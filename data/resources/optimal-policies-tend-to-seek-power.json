@@ -16,6 +16,7 @@
   ],
   "platform": "arXiv",
   "published": "2019-12-03",
+  "about": "Argues that optimal reinforcement learning policies tend to seek power, especially when they can be shut down, using a formal symmetry-based theory",
   "explains": [
     "power-seeking",
     "reinforcement-learning"

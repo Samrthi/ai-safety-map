@@ -12,6 +12,7 @@
   ],
   "platform": "Arbital",
   "published": "2015-07-31",
+  "about": "How to turn philosophical questions into problems one could program, so that they help to design and align AI",
   "explains": [
     "alignment-research",
     "epistemics",

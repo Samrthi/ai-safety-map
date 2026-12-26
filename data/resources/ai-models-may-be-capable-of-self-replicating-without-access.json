@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-10-12",
+  "about": "Argues that small AI models could soon spread as worms across cheap IoT devices without needing a datacenter",
   "explains": [
     "cyber-risk",
     "loss-of-control",

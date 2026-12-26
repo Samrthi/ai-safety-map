@@ -14,6 +14,7 @@
   ],
   "platform": "Google DeepMind",
   "published": "2024-05-17",
+  "about": "Describes how Google DeepMind's Frontier Safety Framework sets critical capability levels, early-warning evaluations, and mitigations",
   "explains": [
     "frontier-safety-frameworks"
   ],

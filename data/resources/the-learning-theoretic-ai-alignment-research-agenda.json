@@ -12,6 +12,7 @@
   ],
   "platform": "AI Alignment Forum",
   "published": "2018-07-04",
+  "about": "Argues that AI alignment should rest on learning theory, and outlines subproblems such as value learning, daemons and self-improvement",
   "explains": [
     "alignment-research",
     "agent-foundations",

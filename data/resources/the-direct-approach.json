@@ -13,6 +13,7 @@
   ],
   "platform": "Epoch AI",
   "published": "2023-04-25",
+  "about": "Argues that scaling laws can set an upper bound on the training compute needed to automate tasks, which helps forecast AI timelines",
   "explains": [
     "ai-timelines",
     "scaling-laws",

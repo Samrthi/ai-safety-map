@@ -18,6 +18,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-02-12",
+  "about": "Argues that deferring to AIs on safety work is a key strategy, needing capability, alignment, and testing to go well",
   "explains": [
     "automated-alignment-research",
     "alignment-research",

@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-10-23",
+  "about": "How OpenAI hardens its training environments, and what red-teaming found about sandbox escapes and covert channels",
   "explains": [
     "agent-containment",
     "red-teaming",

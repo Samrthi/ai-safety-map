@@ -15,6 +15,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-10-26",
+  "about": "Introduces a broken power law to model neural network scaling and examines when sudden emergent jumps can be predicted",
   "explains": [
     "scaling-laws"
   ],

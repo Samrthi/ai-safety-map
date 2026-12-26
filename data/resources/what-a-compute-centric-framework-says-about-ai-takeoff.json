@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-01-23",
+  "about": "Argues that a compute-centric model gives fast AI takeoff odds and shows how automating AI R&D speeds the move from 20% to 100% automation",
   "explains": [
     "ai-takeoff",
     "ai-timelines",

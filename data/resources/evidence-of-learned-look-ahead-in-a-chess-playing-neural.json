@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-06-02",
+  "about": "Argues that a chess network learns to look ahead internally, shown by probing its activations and ablating attention heads",
   "explains": [
     "mechanistic-interpretability",
     "interpretability"

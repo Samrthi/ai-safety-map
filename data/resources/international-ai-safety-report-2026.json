@@ -12,10 +12,32 @@
   ],
   "platform": null,
   "published": "2026-02-03",
+  "about": "What is known about the capabilities of general-purpose AI, its risks, and ways to manage them",
   "explains": [
     "ai-risk",
+    "ai-risk-mitigation",
+    "systemic-risk",
+    "capabilities",
+    "society",
+    "open-weight-models",
+    "reasoning",
+    "ai-agents",
+    "cyber-risk",
+    "loss-of-control",
+    "frontier-safety-frameworks",
+    "policymaking",
+    "cyber-defense",
+    "misuse-risk",
+    "misalignment-risk",
+    "technological-unemployment",
+    "biological-risk",
+    "enfeeblement",
+    "ai-timelines",
     "international-cooperation"
   ],
   "comments_on": [],
-  "evidence_for": []
+  "evidence_for": [
+    "ai-persuasion",
+    "forecasting"
+  ]
 }

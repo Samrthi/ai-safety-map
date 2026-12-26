@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2023-03-15",
+  "about": "Argues that safety evaluations should aim to understand models, not only test behavior, since deceptive models could evade behavioral tests",
   "explains": [
     "evaluations",
     "scheming"

@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2019-09-16",
+  "about": "Argues that the strategy-stealing assumption is a plausible default for influence between humans and unaligned AI, and lists ways it could fail",
   "explains": [
     "alignment-research"
   ],

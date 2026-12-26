@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1038/sdata.2016.18"
+      "url": "https://doi.org/10.1038/sdata.2016.18",
+      "words": 5881
     }
   ],
   "by": [
@@ -63,6 +64,7 @@
   ],
   "platform": "Scientific Data",
   "published": "2016-03-15",
+  "about": "Argues that scientific data should be findable, accessible, interoperable and reusable, for people and for machines",
   "explains": [
     "data-governance"
   ],

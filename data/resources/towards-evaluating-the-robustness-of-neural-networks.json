@@ -13,6 +13,7 @@
   ],
   "platform": "arXiv",
   "published": "2016-08-16",
+  "about": "Argues that defensive distillation does not make neural networks truly robust, and introduces stronger attacks that find adversarial examples against it",
   "explains": [
     "adversarial-attacks",
     "robustness"

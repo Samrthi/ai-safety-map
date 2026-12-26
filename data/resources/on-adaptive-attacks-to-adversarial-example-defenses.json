@@ -15,6 +15,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-02-19",
+  "about": "Argues that typical adaptive evaluations of thirteen adversarial-example defenses are incomplete, and lays out a method for stronger attacks",
   "explains": [
     "adversarial-attacks",
     "evaluation-methods"

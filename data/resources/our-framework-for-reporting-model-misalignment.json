@@ -12,6 +12,7 @@
   ],
   "platform": "OpenAI",
   "published": "2026-12-23",
+  "about": "Argues that AI developers should publicly disclose misalignment cases, and presents OpenAI's framework with six initial reports",
   "explains": [
     "incident-reporting",
     "industry-self-regulation"

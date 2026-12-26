@@ -22,6 +22,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-07-05",
+  "about": "Tests which neural networks generalize to longer sequences: models with extra memory succeed where RNNs, LSTMs and Transformers fail",
   "explains": [],
   "comments_on": [
     "generalization",

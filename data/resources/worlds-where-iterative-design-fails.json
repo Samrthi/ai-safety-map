@@ -17,6 +17,7 @@
   ],
   "platform": "Alignment Forum",
   "published": "2022-08-30",
+  "about": "Argues that alignment is hard because iterative design can hide problems, miss the right questions, and optimize proxies",
   "explains": [
     "alignment-difficulty",
     "specification-gaming"

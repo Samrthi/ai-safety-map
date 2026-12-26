@@ -13,6 +13,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-05-30",
+  "about": "Examines how technical AI research could be steered toward human existential safety, defining prepotence and reviewing research directions",
   "explains": [
     "existential-risk",
     "multi-agent-alignment",

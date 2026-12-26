@@ -32,6 +32,7 @@
   ],
   "platform": "arXiv",
   "published": "2024-12-18",
+  "about": "How Clio uses AI assistants to surface aggregated, privacy-preserving patterns of real-world Claude use for safety monitoring",
   "explains": [
     "monitoring"
   ],

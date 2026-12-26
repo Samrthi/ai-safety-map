@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.2307/2184371"
+      "url": "https://doi.org/10.2307/2184371",
+      "words": 16316
     }
   ],
   "by": [
@@ -11,8 +12,12 @@
   ],
   "platform": "The Philosophical Review",
   "published": "1981-01",
-  "explains": [],
+  "about": "Argues that intelligence depends on how a system works inside, not only on its behavior, so passing the Turing test is not enough",
+  "explains": [
+    "intelligence"
+  ],
   "comments_on": [
+    "evaluation-validity",
     "machine-understanding"
   ],
   "evidence_for": []

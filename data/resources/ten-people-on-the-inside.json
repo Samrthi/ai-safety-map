@@ -17,6 +17,7 @@
   ],
   "platform": "Redwood Research",
   "published": "2025-01-28",
+  "about": "Argues that a small safety team inside a rushed AI lab should pursue cheap misalignment measures that need little overhead, and seek outside help",
   "explains": [
     "frontier-labs",
     "ai-control"

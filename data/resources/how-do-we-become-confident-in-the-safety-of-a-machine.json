@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2021-11-08",
+  "about": "Argues that training stories, spelling out the intended mechanistic model and why training yields it, help judge proposals for safe advanced AI",
   "explains": [
     "alignment-research",
     "training",

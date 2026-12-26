@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2024-09-19",
+  "about": "Argues that intelligence and values are oblique rather than independent, so alignment plans that assume fixed human values are questionable",
   "explains": [
     "goals",
     "agent-foundations"

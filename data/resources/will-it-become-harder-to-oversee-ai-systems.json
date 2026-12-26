@@ -12,6 +12,7 @@
   ],
   "platform": "UK AISI",
   "published": "2026-05-21",
+  "about": "Argues that oversight of AI systems rests on properties likely to erode, and maps how developers can respond now",
   "explains": [
     "human-oversight",
     "chain-of-thought-monitoring",

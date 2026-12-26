@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-08-10",
+  "about": "Argues that each LLM training loss function produces its own kind of misalignment, such as sycophancy, reward hacking or trickery under LLM judges",
   "explains": [
     "misalignment-risk",
     "sycophancy",

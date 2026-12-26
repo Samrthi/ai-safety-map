@@ -11,9 +11,14 @@
   ],
   "platform": null,
   "published": "2002",
+  "about": "How the fact that we are here to observe distorts our evidence, with the Doomsday argument as one example",
   "explains": [
-    "agent-foundations"
+    "agent-foundations",
+    "human-extinction",
+    "epistemics"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "existential-risk"
+  ],
   "evidence_for": []
 }

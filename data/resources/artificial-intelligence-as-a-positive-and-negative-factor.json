@@ -12,6 +12,7 @@
   ],
   "platform": "MIRI",
   "published": "2008",
+  "about": "Argues that AI is a major global catastrophic risk, since its goals and rapid self-improvement are hard to predict and control",
   "explains": [
     "misalignment-risk",
     "existential-risk",

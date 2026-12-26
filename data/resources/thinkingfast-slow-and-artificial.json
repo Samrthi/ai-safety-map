@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.2139/ssrn.6097646"
+      "url": "https://doi.org/10.2139/ssrn.6097646",
+      "words": 13911
     }
   ],
   "by": [
@@ -12,6 +13,7 @@
   ],
   "platform": "SSRN",
   "published": "2026",
+  "about": "Finds that people often take over AI answers without checking, even wrong ones, and sees AI as a third system of thinking",
   "explains": [
     "enfeeblement"
   ],

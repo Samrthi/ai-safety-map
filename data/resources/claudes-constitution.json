@@ -12,6 +12,7 @@
   ],
   "platform": "Anthropic",
   "published": "2026-01",
+  "about": "Explains the values, priorities and safety commitments Anthropic sets for Claude, and how they shape its behavior",
   "explains": [
     "model-specifications",
     "honesty",

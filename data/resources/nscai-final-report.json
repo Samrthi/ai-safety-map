@@ -12,9 +12,36 @@
   ],
   "platform": null,
   "published": "2021-03",
-  "explains": [],
+  "about": "Argues that the US must defend itself against threats from AI, use AI for national security and win the technology race with China",
+  "explains": [
+    "us-federal-ai-policy",
+    "export-controls",
+    "semiconductor-supply-chain",
+    "international-cooperation",
+    "geopolitics-of-ai",
+    "accountability",
+    "military-ai",
+    "us-china-relations",
+    "ai-auditing",
+    "cyber-risk",
+    "evaluations",
+    "disinformation",
+    "misuse-risk",
+    "transparency",
+    "data-governance",
+    "international-institutions-for-ai",
+    "compute-hardware",
+    "cyber-defense",
+    "info-defense",
+    "red-teaming",
+    "ai-race-dynamics",
+    "robustness",
+    "ai-investment",
+    "ai-applications"
+  ],
   "comments_on": [
-    "us-federal-ai-policy"
+    "autonomous-weapons",
+    "compute-governance"
   ],
   "evidence_for": []
 }

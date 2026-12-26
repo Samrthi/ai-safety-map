@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2023-03-20",
+  "about": "Argues that governments could verify large-scale AI training rules by monitoring specialized chips and their supply chains",
   "explains": [
     "verification",
     "compute-governance",

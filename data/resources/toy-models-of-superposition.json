@@ -27,6 +27,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2022-09-14",
+  "about": "Argues that neural networks can store more features than neurons through superposition, and that interpretability and safety depend on solving it",
   "explains": [
     "mechanistic-interpretability",
     "interpretability",

@@ -12,6 +12,7 @@
   ],
   "platform": "Alignment Forum",
   "published": "2024-02-23",
+  "about": "Argues that shutdownable AI agents can be trained with incomplete preferences, avoiding reward misspecification and deceptive alignment",
   "explains": [
     "corrigibility",
     "decision-theory",

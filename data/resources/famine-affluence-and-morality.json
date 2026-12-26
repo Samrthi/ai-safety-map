@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://www.jstor.org/stable/2265052"
+      "url": "https://www.jstor.org/stable/2265052",
+      "words": 7639
     }
   ],
   "by": [
@@ -11,8 +12,11 @@
   ],
   "platform": null,
   "published": "1972",
+  "about": "Argues that people in rich countries have a duty to give money against famine, however far away the suffering is",
   "explains": [],
   "comments_on": [
+    "ethics",
+    "moral-theories",
     "prioritization"
   ],
   "evidence_for": []

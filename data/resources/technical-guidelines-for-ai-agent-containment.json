@@ -12,6 +12,7 @@
   ],
   "platform": "Government of Canada",
   "published": "2026-11-30",
+  "about": "How to contain cyber-capable AI agents through security policies, enforcement mechanisms and human procedures during development, testing and deployment",
   "explains": [
     "agent-containment",
     "cyber-risk",

@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2020-11-17",
+  "about": "Argues that AI failures need a shared incident database like aviation's, and describes the AI Incident Database's design",
   "explains": [
     "incident-reporting"
   ],

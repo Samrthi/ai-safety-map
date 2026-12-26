@@ -17,6 +17,7 @@
   ],
   "platform": "NIST",
   "published": "2025-03-24",
+  "about": "Sets out a taxonomy and terms for attacks on AI systems and their mitigations, along with open challenges",
   "explains": [
     "adversarial-attacks",
     "ai-security",

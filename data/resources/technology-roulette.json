@@ -13,12 +13,20 @@
   "platform": "CNAS",
   "published": "2018",
   "about": "Argues that militaries pursuing superiority in AI and other technologies should expect accidents and loss of control, and urges resilience plus cooperation with rivals",
-  "explains": [],
-  "comments_on": [
+  "explains": [
     "military-ai",
-    "loss-of-control",
     "organizational-risk",
-    "ai-race-dynamics"
+    "cyber-risk"
   ],
-  "evidence_for": []
+  "comments_on": [
+    "loss-of-control",
+    "nuclear-risk",
+    "ai-race-dynamics",
+    "ai-treaties",
+    "human-oversight",
+    "autonomous-weapons"
+  ],
+  "evidence_for": [
+    "biological-risk"
+  ]
 }

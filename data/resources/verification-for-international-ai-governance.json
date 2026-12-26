@@ -38,6 +38,7 @@
   ],
   "platform": "Oxford Martin AI Governance Initiative",
   "published": "2025",
+  "about": "Argues that international AI agreements can be verified using hardware-centric and privacy-preserving methods, and maps which types can be verified",
   "explains": [
     "verification",
     "compute-governance",

@@ -12,6 +12,7 @@
   ],
   "platform": null,
   "published": "2026-07",
+  "about": "Sets out best practice for automated evaluation of LLMs, from defining objectives and choosing benchmarks to debugging evaluations",
   "explains": [
     "evaluation-methods",
     "evaluations",

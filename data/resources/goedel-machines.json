@@ -12,6 +12,7 @@
   ],
   "platform": "arXiv",
   "published": "2003-09-25",
+  "about": "Argues that a self-referential problem solver can provably rewrite its own code, yielding provably optimal self-improvements",
   "explains": [
     "recursive-self-improvement",
     "reinforcement-learning"

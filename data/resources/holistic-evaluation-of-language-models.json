@@ -61,6 +61,7 @@
   ],
   "platform": "arXiv",
   "published": "2022-11-16",
+  "about": "Argues for multi-metric evaluation of language models and reports results from benchmarking 30 models across scenarios and metrics",
   "explains": [
     "benchmarks",
     "evaluations",

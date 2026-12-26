@@ -17,6 +17,7 @@
   ],
   "platform": "LessWrong",
   "published": "2026-09-21",
+  "about": "Estimates how scaling AI agent swarm size compares with longer reasoning, and what this implies for intelligence explosions",
   "explains": [
     "ai-agents",
     "scaling-laws",

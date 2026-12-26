@@ -12,6 +12,7 @@
   ],
   "platform": "METR",
   "published": "2026-03-26",
+  "about": "Reports how a METR red-teaming exercise found exploitable gaps in Anthropic's internal agent monitoring systems",
   "explains": [
     "monitoring"
   ],

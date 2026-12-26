@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://hdl.handle.net/11299/185298"
+      "url": "https://hdl.handle.net/11299/185298",
+      "words": 26941
     }
   ],
   "by": [
@@ -11,9 +12,10 @@
   ],
   "platform": "Minnesota Studies in the Philosophy of Science",
   "published": "1978",
-  "explains": [
+  "about": "Argues that a system can work just like a mind and still have no experiences, which speaks against functionalism",
+  "explains": [],
+  "comments_on": [
     "ai-consciousness"
   ],
-  "comments_on": [],
   "evidence_for": []
 }

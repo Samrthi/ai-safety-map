@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://doi.org/10.1145/362375.362389"
+      "url": "https://doi.org/10.1145/362375.362389",
+      "words": 2089
     }
   ],
   "by": [
@@ -11,6 +12,7 @@
   ],
   "platform": "Communications of the ACM",
   "published": "1973-10",
+  "about": "How to keep a program from leaking data, with the hidden channels it could use and rules to block them",
   "explains": [
     "agent-containment"
   ],

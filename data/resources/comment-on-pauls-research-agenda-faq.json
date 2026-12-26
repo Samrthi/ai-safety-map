@@ -12,6 +12,7 @@
   ],
   "platform": "LessWrong",
   "published": "2018-07-01",
+  "about": "Clarifies common confusions about Paul Christiano's alignment agenda, including amplification, distillation, corrigibility and HCH",
   "explains": [
     "scalable-oversight",
     "alignment-research",

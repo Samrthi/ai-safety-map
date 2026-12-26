@@ -12,6 +12,7 @@
   ],
   "platform": "MIT Technology Review",
   "published": "2023-07-14",
+  "about": "Argues that the Turing test is outdated and proposes judging AI by whether it can autonomously achieve real-world goals, such as making $1 million",
   "explains": [
     "capability-evaluations",
     "ai-agents",

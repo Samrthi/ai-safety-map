@@ -13,6 +13,7 @@
   ],
   "platform": "GOV.UK",
   "published": "2024-05-21",
+  "about": "Voluntary commitments by frontier AI developers to assess and manage severe risks, set thresholds, and publish safety frameworks",
   "explains": [
     "frontier-safety-frameworks",
     "industry-self-regulation",

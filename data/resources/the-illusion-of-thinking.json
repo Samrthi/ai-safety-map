@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-06-07",
+  "about": "Argues that reasoning models collapse on controllable puzzles beyond a certain complexity, which math benchmarks miss",
   "explains": [],
   "comments_on": [
     "reasoning",

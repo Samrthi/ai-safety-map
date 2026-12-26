@@ -13,6 +13,7 @@
   ],
   "platform": "SemiAnalysis",
   "published": "2023-05-04",
+  "about": "Argues that open-source models are overtaking closed labs, so Google has no moat and should cooperate with the open community",
   "explains": [
     "open-weight-models",
     "post-training"

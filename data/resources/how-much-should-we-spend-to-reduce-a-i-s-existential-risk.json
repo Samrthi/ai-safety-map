@@ -3,7 +3,8 @@
   "links": [
     {
       "type": "paper",
-      "url": "https://www.nber.org/papers/w33602"
+      "url": "https://www.nber.org/papers/w33602",
+      "words": 7074
     }
   ],
   "by": [
@@ -11,10 +12,13 @@
   ],
   "platform": "NBER",
   "published": "2025-03-20",
+  "about": "Argues that spending at least 1% of GDP per year to reduce existential risk from AI is justified",
   "explains": [
-    "risk-analysis",
-    "existential-risk"
+    "existential-risk",
+    "risk-analysis"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "ai-risk-mitigation"
+  ],
   "evidence_for": []
 }

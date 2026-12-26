@@ -17,6 +17,7 @@
   ],
   "platform": "arXiv",
   "published": "2025-11-17",
+  "about": "Argues that training weight-sparse transformers yields clear, human-understandable circuits, tested on simple Python prediction tasks",
   "explains": [
     "mechanistic-interpretability",
     "model-internals"

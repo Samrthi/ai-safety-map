@@ -12,9 +12,13 @@
   ],
   "platform": null,
   "published": "1863",
-  "explains": [],
+  "about": "Argues that machines are evolving into our successors and will rule over us, so people should destroy them now",
+  "explains": [
+    "history-of-ai-safety",
+    "superintelligence"
+  ],
   "comments_on": [
-    "history-of-ai-safety"
+    "gradual-disempowerment"
   ],
   "evidence_for": []
 }

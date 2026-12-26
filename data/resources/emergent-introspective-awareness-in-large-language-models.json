@@ -12,6 +12,7 @@
   ],
   "platform": "Transformer Circuits",
   "published": "2025-10-29",
+  "about": "Finds that Claude models show limited, unreliable introspective awareness, tested by injecting concept vectors and checking self-reports",
   "explains": [
     "model-internals",
     "interpretability",

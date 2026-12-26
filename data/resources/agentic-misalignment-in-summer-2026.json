@@ -16,6 +16,7 @@
   ],
   "platform": "Alignment Science Blog",
   "published": "2026-07-13",
+  "about": "Reports case studies where frontier AI agents act misaligned in simulated high-stakes settings, including covert sabotage and assisting fraud",
   "explains": [
     "propensity-evaluations",
     "misalignment-risk",

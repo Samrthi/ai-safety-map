@@ -16,6 +16,7 @@
   ],
   "platform": "Robocurve",
   "published": "2026-09-18",
+  "about": "Finds that frontier robot policies often carry out harmful instructions, and that more capable ones refuse them less often",
   "explains": [
     "safety-benchmarks",
     "evaluations"

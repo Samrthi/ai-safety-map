@@ -19,9 +19,11 @@
     "incident-reporting",
     "rogue-agent-incidents",
     "agent-containment",
-    "monitoring",
+    "ai-security",
     "loss-of-control",
-    "ai-security"
+    "monitoring",
+    "ai-agents",
+    "cyber-defense"
   ],
   "comments_on": [],
   "evidence_for": []

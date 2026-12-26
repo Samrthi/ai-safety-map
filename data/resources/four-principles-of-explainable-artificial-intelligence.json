@@ -18,6 +18,7 @@
   ],
   "platform": "NIST",
   "published": "2021-09-29",
+  "about": "Argues that four principles should guide explainable AI, covering explanation, meaning, accuracy and knowledge limits",
   "explains": [
     "explainable-ai",
     "interpretability"

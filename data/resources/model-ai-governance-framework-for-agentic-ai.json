@@ -12,6 +12,7 @@
   ],
   "platform": "IMDA Singapore",
   "published": "2026-05-20",
+  "about": "Sets out how to govern agentic AI, covering agent risks, bounded autonomy, human oversight and technical controls",
   "explains": [
     "agent-governance",
     "ai-agents",
