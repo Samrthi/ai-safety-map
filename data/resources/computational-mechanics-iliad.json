@@ -1,0 +1,23 @@
+{
+  "title": "Computational Mechanics",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/interpretability/computational-mechanics/",
+      "words": 6735
+    }
+  ],
+  "by": [
+    "xavier-poncini",
+    "adam-shai",
+    "paul-riechers"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "mechanistic-interpretability",
+    "model-internals"
+  ]
+}

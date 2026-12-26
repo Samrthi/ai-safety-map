@@ -1,0 +1,22 @@
+{
+  "title": "Condensation",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/interpretability/condensation/",
+      "words": 9100
+    }
+  ],
+  "by": [
+    "satya-benson"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "mathematics-for-machine-learning",
+    "interpretability",
+    "agent-foundations"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

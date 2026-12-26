@@ -1,0 +1,23 @@
+{
+  "title": "Mechanistic Interpretability",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/interpretability/mechanistic-interpretability/",
+      "words": 890
+    }
+  ],
+  "by": [
+    "julian-schulz"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "mechanistic-interpretability",
+    "interpretability",
+    "sparse-autoencoders",
+    "model-internals"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

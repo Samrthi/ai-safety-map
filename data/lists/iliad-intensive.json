@@ -1,0 +1,76 @@
+{
+  "title": "Iliad Intensive Curriculum",
+  "link": "https://www.iliad-intensive.org",
+  "by": [
+    "iliad"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Foundations",
+      "resources": [
+        "prerequisites-iliad"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "A — Alignment",
+      "resources": [
+        "ai-alignment-introduction-iliad",
+        "alignment-in-practice-iliad",
+        "alignment-in-practice-2-iliad",
+        "reward-learning-theory-iliad"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "B — Learning",
+      "resources": [
+        "mysteries-of-deep-learning-iliad",
+        "singular-learning-theory-iliad",
+        "training-dynamics-iliad",
+        "data-attribution-iliad",
+        "physics-of-deep-learning-iliad"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "C — Abstractions, Representations, and Interpretability",
+      "resources": [
+        "intro-to-ml-engineering-iliad",
+        "mechanistic-interpretability-iliad",
+        "computational-mechanics-iliad",
+        "condensation-iliad"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "D — Agency",
+      "resources": [
+        "preferences-to-rewards-iliad",
+        "reinforcement-learning-iliad",
+        "policy-gradients-and-misgeneralization-iliad",
+        "solomonoff-induction-iliad",
+        "aixi-iliad",
+        "agent-foundations-iliad",
+        "optimization-and-thermodynamics-iliad",
+        "decision-theory-iliad",
+        "open-source-game-theory-iliad",
+        "instrumental-convergence-iliad",
+        "world-models-iliad"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "E — Safety Guarantees and their Limits",
+      "resources": [
+        "scalable-oversight-and-debate-iliad",
+        "steganography-backdoors-iliad",
+        "worst-case-interpretability-iliad",
+        "zero-knowledge-proofs-for-compute-verification-iliad"
+      ],
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Alignment in Practice 2",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/alignment/alignment-in-practice-ii/",
+      "words": 8581
+    }
+  ],
+  "by": [
+    "garrett-baker"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "post-training",
+    "ai-control",
+    "training",
+    "evaluations",
+    "reinforcement-learning-from-human-feedback",
+    "constitutional-ai",
+    "alignment-research",
+    "transformers",
+    "chain-of-thought-monitoring",
+    "large-language-models"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

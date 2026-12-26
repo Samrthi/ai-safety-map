@@ -1,0 +1,21 @@
+{
+  "title": "World Models",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/agency/world-models/",
+      "words": 512
+    }
+  ],
+  "by": [
+    "fernando-e-rosas"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "reinforcement-learning",
+    "machine-understanding"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

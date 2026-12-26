@@ -1,0 +1,22 @@
+{
+  "title": "Zero-Knowledge Proofs for Compute Verification",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/safety/verification/",
+      "words": 544
+    }
+  ],
+  "by": [
+    "david-zeidler",
+    "pierre-peigne"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "verification",
+    "compute-governance"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Intro to ML Engineering",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/interpretability/intro-to-ml-engineering/",
+      "words": 649
+    }
+  ],
+  "by": [
+    "julian-schulz",
+    "adam-newgas"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "machine-learning",
+    "ai-agents"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

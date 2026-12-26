@@ -1,0 +1,27 @@
+{
+  "title": "Physics of Deep Learning",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/learning/qft/",
+      "words": 41849
+    }
+  ],
+  "by": [
+    "aleksander-czejdo",
+    "tudor-dimofte",
+    "brianna-grado-white",
+    "charles-renshaw-whitman"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "neural-networks",
+    "scaling-laws",
+    "generalization",
+    "mathematics-for-machine-learning",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

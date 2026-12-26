@@ -1,0 +1,23 @@
+{
+  "title": "Open-Source Game Theory",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/agency/open-source-game-theory/",
+      "words": 966
+    }
+  ],
+  "by": [
+    "daniel-c",
+    "satya-benson"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "decision-theory",
+    "multi-agent-alignment",
+    "multi-agent-risks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

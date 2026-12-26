@@ -1,0 +1,23 @@
+{
+  "title": "Reward Learning Theory",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/alignment/reward-learning-theory/",
+      "words": 3693
+    }
+  ],
+  "by": [
+    "leon-lang",
+    "joar-skalse"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "reinforcement-learning-from-human-feedback",
+    "specification-gaming",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

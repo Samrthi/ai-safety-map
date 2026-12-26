@@ -1,0 +1,34 @@
+{
+  "title": "Alignment in Practice",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/alignment/alignment-in-practice/",
+      "words": 10260
+    }
+  ],
+  "by": [
+    "margot-stakenborg",
+    "garrett-baker",
+    "evzen-wybitul"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "alignment-research",
+    "red-teaming",
+    "ai-control",
+    "jailbreaks",
+    "chain-of-thought-monitoring",
+    "pre-training",
+    "post-training",
+    "evaluations",
+    "reinforcement-learning-from-human-feedback",
+    "misuse-prevention",
+    "safety-cases",
+    "propensity-evaluations",
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

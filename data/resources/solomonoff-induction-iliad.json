@@ -1,0 +1,23 @@
+{
+  "title": "Solomonoff Induction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/agency/solomonoff-induction/",
+      "words": 4484
+    }
+  ],
+  "by": [
+    "david-quarel",
+    "leon-lang"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "mathematics-for-machine-learning",
+    "agent-foundations",
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

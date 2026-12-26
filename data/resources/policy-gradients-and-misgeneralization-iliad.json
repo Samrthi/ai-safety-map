@@ -1,0 +1,21 @@
+{
+  "title": "Policy Gradients and Misgeneralization",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/agency/policy-gradients-misgeneralization/",
+      "words": 690
+    }
+  ],
+  "by": [
+    "david-quarel"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "reinforcement-learning",
+    "goal-misgeneralization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

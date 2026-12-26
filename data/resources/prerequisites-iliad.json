@@ -1,0 +1,22 @@
+{
+  "title": "Prerequisites",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/foundations/prerequisites/",
+      "words": 2407
+    }
+  ],
+  "by": [
+    "iliad"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "neural-networks",
+    "mathematics-for-machine-learning",
+    "reinforcement-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

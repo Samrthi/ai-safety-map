@@ -1,0 +1,23 @@
+{
+  "title": "Steganography & Backdoors",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/safety/steganography/",
+      "words": 3650
+    }
+  ],
+  "by": [
+    "stephan-waldchen",
+    "louis-jaburi",
+    "julian-schulz"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "chain-of-thought-monitoring",
+    "adversarial-attacks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

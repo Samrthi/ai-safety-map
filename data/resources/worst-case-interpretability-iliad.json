@@ -1,0 +1,22 @@
+{
+  "title": "Worst-Case Interpretability",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/safety/worst-case-interp/",
+      "words": 366
+    }
+  ],
+  "by": [
+    "louis-jaburi"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "interpretability"
+  ],
+  "comments_on": [
+    "mechanistic-interpretability"
+  ],
+  "evidence_for": []
+}

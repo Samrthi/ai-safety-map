@@ -1,0 +1,21 @@
+{
+  "title": "Mysteries of Deep Learning",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/learning/mysteries-of-deep-learning/",
+      "words": 1305
+    }
+  ],
+  "by": [
+    "zach-furman"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "neural-networks",
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

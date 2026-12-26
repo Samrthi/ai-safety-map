@@ -1,0 +1,24 @@
+{
+  "title": "Singular Learning Theory",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/learning/singular-learning-theory/",
+      "words": 18502
+    }
+  ],
+  "by": [
+    "kai-ogden",
+    "matthew-farrugia-roberts",
+    "zach-furman"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "neural-networks",
+    "mathematics-for-machine-learning",
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

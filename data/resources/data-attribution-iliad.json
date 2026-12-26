@@ -1,0 +1,21 @@
+{
+  "title": "Data Attribution",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/learning/data-attribution/",
+      "words": 12300
+    }
+  ],
+  "by": [
+    "louis-jaburi"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "interpretability",
+    "training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

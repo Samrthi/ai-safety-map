@@ -1,0 +1,22 @@
+{
+  "title": "Agent Foundations",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/agency/agent-foundations/",
+      "words": 8718
+    }
+  ],
+  "by": [
+    "daniel-c",
+    "satya-benson"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "agent-foundations",
+    "decision-theory"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Training Dynamics",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/learning/training-dynamics/",
+      "words": 5859
+    }
+  ],
+  "by": [
+    "guillaume-corlouer"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "neural-networks",
+    "training",
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

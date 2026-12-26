@@ -1,0 +1,27 @@
+{
+  "title": "AI Alignment Introduction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://iliad-intensive.org/alignment/ai-alignment-intro/",
+      "words": 6258
+    }
+  ],
+  "by": [
+    "leon-lang",
+    "margot-stakenborg"
+  ],
+  "platform": "Iliad Intensive",
+  "published": null,
+  "explains": [
+    "alignment-research",
+    "alignment-targets",
+    "post-training",
+    "alignment-difficulty",
+    "evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}
