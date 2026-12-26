@@ -14,9 +14,24 @@
   ],
   "platform": "arXiv",
   "published": "2025-03-07",
-  "explains": [],
+  "explains": [
+    "deterrence",
+    "compute-governance",
+    "export-controls",
+    "on-chip-controls",
+    "model-weight-security",
+    "agent-governance",
+    "intelligence-explosion",
+    "cyber-risk",
+    "military-ai",
+    "loss-of-control",
+    "biological-risk",
+    "misuse-prevention",
+    "ai-security",
+    "geopolitics-of-ai"
+  ],
   "comments_on": [
-    "deterrence"
+    "open-weight-models"
   ],
   "evidence_for": []
 }

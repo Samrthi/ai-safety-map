@@ -1,0 +1,29 @@
+{
+  "title": "Risk Reporting for Developers’ Internal AI Model Use",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.iaps.ai/research/risk-reporting-for-developers-internal-ai-model-use",
+      "words": 7974
+    }
+  ],
+  "by": [
+    "sambhav-maheshwari",
+    "joseph-c-obrien",
+    "theo-bearman",
+    "oliver-guest"
+  ],
+  "platform": "IAPS",
+  "published": "2026-04-29",
+  "explains": [
+    "internal-deployment",
+    "insider-threat",
+    "ai-regulation",
+    "misalignment-risk",
+    "ai-control",
+    "ai-r-d-automation",
+    "safety-cases"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

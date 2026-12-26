@@ -1,0 +1,53 @@
+{
+  "title": "Measuring AI Ability to Complete Long Software Tasks",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2503.14499",
+      "words": 17724
+    }
+  ],
+  "by": [
+    "thomas-kwa",
+    "ben-west",
+    "joel-becker",
+    "amy-deng",
+    "katharyn-garcia",
+    "max-hasin",
+    "sami-jawhar",
+    "megan-kinniment",
+    "nate-rush",
+    "sydney-von-arx",
+    "ryan-bloom",
+    "thomas-broadley",
+    "haoxing-du",
+    "brian-goodrich",
+    "nikola-jurkovic",
+    "luke-harold-miles",
+    "seraphina-nix",
+    "tao-lin",
+    "chris-painter",
+    "neev-parikh",
+    "david-rein",
+    "lucas-jun-koba-sato",
+    "hjalmar-wijk",
+    "daniel-m-ziegler",
+    "elizabeth-barnes",
+    "lawrence-chan"
+  ],
+  "platform": "arXiv",
+  "published": "2025-03-18",
+  "explains": [
+    "task-time-horizons",
+    "capability-evaluations",
+    "forecasting",
+    "ai-timelines"
+  ],
+  "comments_on": [
+    "benchmarks",
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "ai-agents"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "International AI Safety Report 2026: Extended Summary for Policymakers",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://internationalaisafetyreport.org/sites/default/files/2026-02/ai-safety-report-2026-extended-summary-for-policymakers.pdf",
+      "words": 8736
+    }
+  ],
+  "by": [
+    "yoshua-bengio"
+  ],
+  "platform": "International AI Safety Report",
+  "published": "2026-02",
+  "explains": [
+    "capabilities",
+    "ai-risk",
+    "ai-risk-mitigation",
+    "open-weight-models",
+    "ai-agents",
+    "biological-risk",
+    "loss-of-control",
+    "policymaking",
+    "ai-progress",
+    "misuse-risk",
+    "technological-unemployment",
+    "post-training",
+    "foundation-model",
+    "deepfakes",
+    "frontier-safety-frameworks",
+    "society"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk",
+    "ai-persuasion",
+    "task-time-horizons"
+  ]
+}

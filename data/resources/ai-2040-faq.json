@@ -1,0 +1,30 @@
+{
+  "title": "AI 2040: FAQ",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-2040.com/supplements/faq",
+      "words": 1492
+    }
+  ],
+  "by": [
+    "thomas-larsen",
+    "romeo-dean",
+    "brendan-halstead",
+    "eli-lifland",
+    "ryan-greenblatt",
+    "daniel-kokotajlo"
+  ],
+  "platform": "AI 2040",
+  "published": "2026",
+  "explains": [
+    "ai-treaties",
+    "verification"
+  ],
+  "comments_on": [
+    "concentration-of-power",
+    "us-china-relations",
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

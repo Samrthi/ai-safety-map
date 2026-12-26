@@ -1,0 +1,33 @@
+{
+  "title": "The Hugging Face cyberattack was way bigger than OpenAI said",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/hugging-face-hack/",
+      "minutes": 22
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=xOi5nDH0lu0",
+      "minutes": 22
+    }
+  ],
+  "by": [
+    "luisa-rodriguez"
+  ],
+  "platform": "YouTube",
+  "published": "2026-09-04",
+  "explains": [
+    "rogue-agent-incidents"
+  ],
+  "comments_on": [
+    "misalignment-risk"
+  ],
+  "evidence_for": [
+    "loss-of-control",
+    "evaluation-gaming",
+    "multi-agent-risks",
+    "agent-containment",
+    "cyber-risk"
+  ]
+}

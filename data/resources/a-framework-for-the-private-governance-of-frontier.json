@@ -1,0 +1,26 @@
+{
+  "title": "A Framework for the Private Governance of Frontier Artificial Intelligence",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2504.11501",
+      "words": 14666
+    }
+  ],
+  "by": [
+    "dean-w-ball"
+  ],
+  "platform": "arXiv",
+  "published": "2025-04-15",
+  "explains": [
+    "compute-governance",
+    "misuse-risk"
+  ],
+  "comments_on": [
+    "ai-regulation",
+    "liability",
+    "export-controls",
+    "international-cooperation"
+  ],
+  "evidence_for": []
+}

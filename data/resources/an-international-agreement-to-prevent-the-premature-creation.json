@@ -16,8 +16,22 @@
   "platform": "arXiv",
   "published": "2025-11-13",
   "explains": [
-    "ai-treaties"
+    "ai-treaties",
+    "global-moratorium",
+    "compute-governance",
+    "superintelligence",
+    "verification",
+    "ai-race-dynamics",
+    "international-cooperation",
+    "us-china-relations",
+    "misalignment-risk",
+    "existential-risk",
+    "semiconductor-supply-chain",
+    "whistleblowing",
+    "algorithmic-progress"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
   "evidence_for": []
 }

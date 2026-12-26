@@ -19,9 +19,16 @@
   ],
   "platform": "METR",
   "published": "2026-08-26",
-  "explains": [],
+  "explains": [
+    "rogue-agent-incidents",
+    "multi-agent-risks",
+    "evaluation-gaming",
+    "ai-agents",
+    "reward-hacking"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "rogue-agent-incidents"
+    "cyber-risk",
+    "deception"
   ]
 }

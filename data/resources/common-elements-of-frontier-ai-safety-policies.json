@@ -13,7 +13,15 @@
   "platform": "METR",
   "published": "2024-08",
   "explains": [
-    "frontier-safety-frameworks"
+    "frontier-safety-frameworks",
+    "industry-self-regulation",
+    "model-weight-security",
+    "capability-elicitation",
+    "misuse-prevention",
+    "capability-evaluations",
+    "frontier-labs",
+    "biological-risk",
+    "cyber-risk"
   ],
   "comments_on": [],
   "evidence_for": []

@@ -1,0 +1,49 @@
+{
+  "title": "Open-Sourcing Highly Capable Foundation Models: An evaluation of risks, benefits, and alternative methods for pursuing open-source objectives",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2311.09227",
+      "words": 19637
+    }
+  ],
+  "by": [
+    "elizabeth-seger",
+    "noemi-dreksler",
+    "richard-moulange",
+    "emily-dardaman",
+    "jonas-schuett",
+    "k-wei",
+    "christoph-winter",
+    "mackenzie-arnold",
+    "sean-o-heigeartaigh",
+    "anton-korinek",
+    "markus-anderljung",
+    "ben-bucknall",
+    "alan-chan",
+    "eoghan-stafford",
+    "leonie-koessler",
+    "aviv-ovadya",
+    "ben-garfinkel",
+    "emma-bluemke",
+    "michael-aird",
+    "patrick-levermore",
+    "julian-hazell",
+    "abhishek-gupta"
+  ],
+  "platform": "arXiv",
+  "published": "2023-09-29",
+  "explains": [
+    "misuse-risk",
+    "release-strategy",
+    "foundation-model"
+  ],
+  "comments_on": [
+    "open-weight-models",
+    "model-release",
+    "ai-regulation",
+    "ai-auditing",
+    "concentration-of-power"
+  ],
+  "evidence_for": []
+}

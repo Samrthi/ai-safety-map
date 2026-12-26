@@ -1,0 +1,29 @@
+{
+  "title": "An Alien Mind",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/an-alien-mind/",
+      "words": 3065
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/an-alien-mind-by-jakub-pachocki-chief-scientist-at-openai/id1737037853?i=1000788185417",
+      "minutes": 22
+    }
+  ],
+  "by": [
+    "jakub-pachocki"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-09-06",
+  "explains": [
+    "chain-of-thought-monitoring",
+    "alignment-difficulty"
+  ],
+  "comments_on": [
+    "recursive-self-improvement",
+    "pacing"
+  ],
+  "evidence_for": []
+}

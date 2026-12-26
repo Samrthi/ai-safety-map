@@ -1,0 +1,30 @@
+{
+  "title": "AI Governance at the Frontier: Unpacking Foundational Assumptions",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://cset.georgetown.edu/publication/ai-governance-at-the-frontier/",
+      "words": 9309
+    }
+  ],
+  "by": [
+    "mina-narayanan",
+    "jessica-ji",
+    "vikram-venkatram",
+    "ngor-luong"
+  ],
+  "platform": "CSET",
+  "published": "2025-11-12",
+  "explains": [
+    "ai-regulation",
+    "governments",
+    "ai-governance-in-the-united-states",
+    "us-federal-ai-policy",
+    "us-state-ai-laws",
+    "compute-governance"
+  ],
+  "comments_on": [
+    "policymaking"
+  ],
+  "evidence_for": []
+}

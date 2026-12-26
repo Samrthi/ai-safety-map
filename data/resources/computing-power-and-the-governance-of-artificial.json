@@ -31,7 +31,11 @@
   "platform": "arXiv",
   "published": "2024-02-13",
   "explains": [
-    "compute-governance"
+    "compute-governance",
+    "export-controls",
+    "on-chip-controls",
+    "semiconductor-supply-chain",
+    "compute-hardware"
   ],
   "comments_on": [],
   "evidence_for": []

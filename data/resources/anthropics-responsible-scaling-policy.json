@@ -13,7 +13,11 @@
   "platform": "Anthropic",
   "published": "2023-09",
   "explains": [
-    "frontier-safety-frameworks"
+    "frontier-safety-frameworks",
+    "frontier-labs",
+    "misuse-prevention",
+    "ai-security",
+    "jailbreaks"
   ],
   "comments_on": [],
   "evidence_for": []

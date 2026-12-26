@@ -1,0 +1,29 @@
+{
+  "title": "When is a capability truly worrying?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.aipolicyperspectives.com/p/when-is-a-capability-truly-worrying",
+      "words": 1613
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/when-is-a-capability-truly-worrying-by-seb-krier/id1737037853?i=1000649916931",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "sebastien-krier"
+  ],
+  "platform": null,
+  "published": "2024-02-05",
+  "explains": [
+    "misuse-risk",
+    "unexpected-capabilities"
+  ],
+  "comments_on": [
+    "ai-persuasion",
+    "capability-evaluations"
+  ],
+  "evidence_for": []
+}

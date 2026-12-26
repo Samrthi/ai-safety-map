@@ -1,0 +1,26 @@
+{
+  "title": "Which Future?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://michaelnotebook.com/whichfuture/",
+      "words": 7665
+    }
+  ],
+  "by": [
+    "michael-nielsen"
+  ],
+  "platform": "Michael Nielsen",
+  "published": "2026-01-28",
+  "explains": [
+    "misuse-risk"
+  ],
+  "comments_on": [
+    "existential-risk",
+    "alignment-research",
+    "mass-surveillance"
+  ],
+  "evidence_for": [
+    "biological-risk"
+  ]
+}

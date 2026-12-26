@@ -1,0 +1,24 @@
+{
+  "title": "The Hugging Face Incident and the System Card",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://bluedot.org/courses/ai-governance/1/3",
+      "words": 277
+    }
+  ],
+  "by": [
+    "bluedot-impact"
+  ],
+  "platform": "BlueDot Impact",
+  "published": null,
+  "explains": [
+    "rogue-agent-incidents",
+    "transparency"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "agent-containment",
+    "multi-agent-risks"
+  ]
+}

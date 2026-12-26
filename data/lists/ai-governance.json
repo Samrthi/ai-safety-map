@@ -1,0 +1,321 @@
+{
+  "title": "Frontier AI Governance",
+  "link": "https://bluedot.org/courses/ai-governance",
+  "by": [
+    "bluedot-impact"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "Unit 1: State of Play at the Frontier",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "State of Play at the Frontier",
+          "link": "https://bluedot.org/courses/ai-governance/1/1",
+          "resources": [
+            "state-of-play-at-the-frontier",
+            "takeoff-speeds-rule-everything-around-me",
+            "ai-governance-overview-and-theoretical-lenses"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "Independent Evaluations",
+          "link": "https://bluedot.org/courses/ai-governance/1/2",
+          "resources": [
+            "independent-evaluations",
+            "ai-safety-evaluations-an-explainer",
+            "when-is-a-capability-truly-worrying",
+            "task-completion-time-horizons-of-frontier-ai-models",
+            "benchmarks",
+            "epoch-capabilities-index",
+            "taking-jaggedness-seriously"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "measuring-ai-ability-to-complete-long-software-tasks",
+                "measuring-ai-ability-to-complete-long-software-tasks-2025",
+                "ai-capabilities-progress-has-sped-up"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "The Hugging Face Incident and the System Card",
+          "link": "https://bluedot.org/courses/ai-governance/1/3",
+          "resources": [
+            "the-hugging-face-incident-and-the-system-card",
+            "brief-independent-investigation-of-agents-behavior-reasoning",
+            "gpt-6-astra-system-card"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "system-card-mythos-preview",
+                "beyond-corporate-promises-how-government-can-follow-through",
+                "the-hugging-face-cyberattack-was-way-bigger-than-openai-said"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Exercise: The Briefing",
+          "link": "https://bluedot.org/courses/ai-governance/1/4",
+          "resources": [
+            "exercise-the-briefing"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: Power, Windows, and Dependencies",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Power, Windows, and Dependencies",
+          "link": "https://bluedot.org/courses/ai-governance/2/1",
+          "resources": [
+            "when-reporting-an-ai-security-incident-is-not-mandatory",
+            "international-ai-safety-report-2026-extended-summary-for",
+            "common-elements-of-frontier-ai-safety-policies",
+            "the-next-three-phases-of-ai-politics",
+            "how-china-views-ai-risks-and-what-to-do-about-them",
+            "securing-a-seat-at-the-table-pathways-for-advancing-the-uks"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "were-in-triage-mode-for-ai-policy",
+                "risk-reporting-for-developers-internal-ai-model-use",
+                "building-ai-surge-capacity-mobilizing-technical-talent-into",
+                "the-most-dangerous-fiction-the-rhetoric-and-reality-of-the"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Exercise: Map it out",
+          "link": "https://bluedot.org/courses/ai-governance/2/2",
+          "resources": [
+            "exercise-map-it-out"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: The Proposal Landscape",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Visions of Victory",
+          "link": "https://bluedot.org/courses/ai-governance/3/1",
+          "resources": [
+            "radical-optionality",
+            "strategic-visions-in-ai-governance-mapping-pathways-to",
+            "ai-governance-at-the-frontier-unpacking-foundational"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "strategic-visions-in-ai-governance",
+                "ai-as-normal-technology",
+                "ai-governance-needs-a-theory-of-victory"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Face off: Plan S vs Plan A",
+          "link": "https://bluedot.org/courses/ai-governance/3/2",
+          "resources": [
+            "ai-2040-plan-a",
+            "ai-2040-faq",
+            "ai-2040-verification-plan",
+            "an-international-agreement-to-prevent-the-premature-creation"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "computing-power-and-the-governance-of-artificial",
+                "a-framework-for-the-private-governance-of-frontier",
+                "dont-let-ai-developers-hire-their-own-referees",
+                "frontier-ai-auditing"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Argue it out (with yourself)",
+          "link": "https://bluedot.org/courses/ai-governance/3/3",
+          "resources": [],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Race Conditions, Power Concentration and Governance in the Limit",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Grappling with the Intelligence Explosion",
+          "link": "https://bluedot.org/courses/ai-governance/4/1",
+          "resources": [
+            "preparing-for-the-intelligence-explosion",
+            "when-ai-builds-ai",
+            "research-acceleration-the-view-inside-openai",
+            "superintelligence-strategy",
+            "asi-existential-risk-reconsidering-alignment-as-a-goal",
+            "distributed-vs-centralized-agents"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "ai-enabled-coups",
+                "extreme-power-concentration",
+                "multi-agent-risks-from-advanced-ai",
+                "which-future",
+                "what-failure-looks-like"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Exercise: Governance Under Acceleration",
+          "link": "https://bluedot.org/courses/ai-governance/4/2",
+          "resources": [
+            "exercise-governance-under-acceleration",
+            "the-state-of-ai-safety-in-four-fake-graphs"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "Unit 5: Contested Questions in AI Governance",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Contested Questions in AI Governance",
+          "link": "https://bluedot.org/courses/ai-governance/5/1",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "How should we handle open weights as models get more capable?",
+          "link": "https://bluedot.org/courses/ai-governance/5/2",
+          "resources": [
+            "how-should-we-handle-open-weights-as-models-get-more-capable",
+            "on-the-societal-impact-of-open-foundation-models",
+            "beyond-deepseek-chinas-diverse-open-weight-ai-ecosystem-and",
+            "open-models-in-perpetual-catch-up",
+            "distributed-and-decentralised-training-technical-governance",
+            "when-is-it-important-that-open-weight-models-arent-released",
+            "international-ai-safety-report-2026-extended-summary-for"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "open-sourcing-highly-capable-foundation-models-an-evaluation"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "When, if ever, should frontier development be slowed - and by whom?",
+          "link": "https://bluedot.org/courses/ai-governance/5/3",
+          "resources": [
+            "when-if-ever-should-frontier-development-be-slowed-and-by",
+            "pacing-the-frontier",
+            "when-ai-builds-itself",
+            "an-alien-mind",
+            "research-acceleration-the-view-inside-openai",
+            "on-restraining-ai-development-for-the-sake-of-safety",
+            "anthropics-responsible-scaling-policy",
+            "an-international-agreement-to-prevent-the-premature-creation",
+            "optimal-timing-for-superintelligence",
+            "ai-pause-will-likely-backfire"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "if-then-commitments-for-ai-risk-reduction",
+                "machines-of-loving-grace",
+                "anthropics-rsp-v3-0-how-it-works-whats-changed-and-some",
+                "ai-2040-plan-a"
+              ],
+              "chapters": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 6: Finding Your Leverage Point",
+      "resources": [],
+      "chapters": [
+        {
+          "title": "Finding Your Leverage Point",
+          "link": "https://bluedot.org/courses/ai-governance/6/1",
+          "resources": [
+            "finding-your-leverage-point"
+          ],
+          "chapters": []
+        },
+        {
+          "title": "More Career Resources",
+          "link": "https://bluedot.org/courses/ai-governance/6/2",
+          "resources": [
+            "ai-policy-emerging-technology-policy-careers",
+            "policy-an-early-career-guide-revised",
+            "the-us-ai-policy-landscape-where-to-work-to-have-the-biggest",
+            "policy-entrepreneurship-playbook"
+          ],
+          "chapters": [
+            {
+              "title": "Optional",
+              "resources": [
+                "how-i-work",
+                "do-not-surrender-to-the-tech-tree",
+                "recommendations-for-people-getting-into-technical-ai",
+                "ai-policy-in-the-us-government"
+              ],
+              "chapters": []
+            }
+          ]
+        },
+        {
+          "title": "Next Steps: Fellowships",
+          "link": "https://bluedot.org/courses/ai-governance/6/3",
+          "resources": [],
+          "chapters": []
+        },
+        {
+          "title": "Next steps: Programs",
+          "link": "https://bluedot.org/courses/ai-governance/6/4",
+          "resources": [],
+          "chapters": []
+        }
+      ]
+    }
+  ]
+}

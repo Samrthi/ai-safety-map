@@ -1,0 +1,26 @@
+{
+  "title": "Research acceleration: The view inside OpenAI",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
+      "words": 2184
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-09-06",
+  "explains": [
+    "ai-r-d-automation",
+    "pacing"
+  ],
+  "comments_on": [
+    "recursive-self-improvement",
+    "transparency"
+  ],
+  "evidence_for": [
+    "ai-agents"
+  ]
+}

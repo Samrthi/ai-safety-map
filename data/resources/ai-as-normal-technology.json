@@ -13,9 +13,27 @@
   ],
   "platform": "Knight First Amendment Institute",
   "published": "2025-04-15",
-  "explains": [],
+  "explains": [
+    "ai-diffusion",
+    "ai-futures",
+    "economic-disruption",
+    "ai-progress",
+    "misuse-risk",
+    "systemic-risk",
+    "ai-control",
+    "ai-risk-skepticism",
+    "uncertainty"
+  ],
   "comments_on": [
-    "ai-diffusion"
+    "superintelligence",
+    "ai-takeoff",
+    "benchmarks",
+    "intelligence",
+    "ai-race-dynamics",
+    "evaluation-validity",
+    "misalignment-risk",
+    "ai-regulation",
+    "risk-analysis"
   ],
   "evidence_for": []
 }

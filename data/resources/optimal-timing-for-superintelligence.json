@@ -12,9 +12,17 @@
   ],
   "platform": "Nick Bostrom",
   "published": "2026",
-  "explains": [],
+  "explains": [
+    "pacing",
+    "superintelligence",
+    "population-ethics",
+    "evaluations",
+    "positive-futures"
+  ],
   "comments_on": [
-    "global-moratorium"
+    "global-moratorium",
+    "ai-treaties",
+    "existential-risk"
   ],
   "evidence_for": []
 }

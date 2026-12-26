@@ -12,9 +12,23 @@
   ],
   "platform": "OpenAI",
   "published": "2026-09-03",
-  "explains": [],
-  "comments_on": [],
+  "explains": [
+    "chain-of-thought-monitoring",
+    "misuse-prevention",
+    "monitoring",
+    "internal-deployment",
+    "evaluation-gaming",
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [
+    "deception"
+  ],
   "evidence_for": [
-    "automated-alignment-research"
+    "automated-alignment-research",
+    "cyber-risk",
+    "jailbreaks",
+    "prompt-injection",
+    "biological-risk",
+    "situational-awareness"
   ]
 }

@@ -18,9 +18,22 @@
   ],
   "platform": "Forethought",
   "published": "2025-03-11",
-  "explains": [],
-  "comments_on": [
-    "intelligence-explosion"
+  "explains": [
+    "intelligence-explosion",
+    "ai-takeoff",
+    "ai-risk-mitigation",
+    "ai-r-d-automation",
+    "concentration-of-power",
+    "ai-timelines",
+    "recursive-self-improvement",
+    "ai-moral-status",
+    "ai-progress",
+    "pacing",
+    "superintelligence",
+    "loss-of-control",
+    "ai-driven-economic-growth",
+    "misalignment-risk"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

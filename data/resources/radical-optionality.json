@@ -13,9 +13,20 @@
   ],
   "platform": null,
   "published": "2026-04-23",
-  "explains": [],
+  "explains": [
+    "ai-regulation",
+    "transparency",
+    "us-federal-ai-policy"
+  ],
   "comments_on": [
-    "endgame-strategies"
+    "endgame-strategies",
+    "governments",
+    "whistleblowing",
+    "us-state-ai-laws",
+    "concentration-of-power",
+    "policymaking",
+    "ai-governance-in-the-united-states",
+    "industry-self-regulation"
   ],
   "evidence_for": []
 }

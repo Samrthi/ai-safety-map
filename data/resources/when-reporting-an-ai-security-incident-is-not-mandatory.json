@@ -1,0 +1,27 @@
+{
+  "title": "When Reporting an AI Security Incident Is Not Mandatory",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.lawfaremedia.org/article/when-reporting-an-ai-security-incident-is-not-mandatory",
+      "words": 3545
+    }
+  ],
+  "by": [
+    "mackenzie-arnold",
+    "stephan-llerena"
+  ],
+  "platform": "Lawfare",
+  "published": "2026-07-24",
+  "explains": [
+    "incident-reporting",
+    "us-state-ai-laws"
+  ],
+  "comments_on": [
+    "transparency",
+    "internal-deployment"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}

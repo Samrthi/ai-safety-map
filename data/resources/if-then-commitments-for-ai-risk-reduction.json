@@ -1,0 +1,27 @@
+{
+  "title": "If-Then Commitments for AI Risk Reduction",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction",
+      "words": 11114
+    }
+  ],
+  "by": [
+    "holden-karnofsky"
+  ],
+  "platform": "Carnegie",
+  "published": "2024-09-13",
+  "explains": [
+    "frontier-safety-frameworks",
+    "biological-risk",
+    "capability-evaluations",
+    "misuse-risk",
+    "model-weight-security",
+    "misuse-prevention"
+  ],
+  "comments_on": [
+    "industry-self-regulation"
+  ],
+  "evidence_for": []
+}

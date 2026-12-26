@@ -1,0 +1,26 @@
+{
+  "title": "When AI Builds AI",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://cset.georgetown.edu/wp-content/uploads/CSET-When-AI-Builds-AI.pdf",
+      "words": 8944
+    }
+  ],
+  "by": [
+    "center-for-security-and-emerging-technology"
+  ],
+  "platform": "CSET",
+  "published": "2026-01",
+  "explains": [
+    "ai-r-d-automation",
+    "intelligence-explosion",
+    "recursive-self-improvement",
+    "benchmarks",
+    "ai-takeoff"
+  ],
+  "comments_on": [
+    "transparency"
+  ],
+  "evidence_for": []
+}

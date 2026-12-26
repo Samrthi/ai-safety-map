@@ -1,0 +1,28 @@
+{
+  "title": "Don’t Let AI Developers Hire Their Own Referees",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://ai-frontiers.org/articles/dont-let-ai-developers-hire-their-own-referees",
+      "words": 3141
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/dont-let-ai-developers-hire-their-own-referees-by-ai/id1806906344?i=1000778915818",
+      "minutes": 23
+    }
+  ],
+  "by": [
+    "gabriel-weil"
+  ],
+  "platform": "AI Frontiers",
+  "published": "2026-07-29",
+  "explains": [
+    "ai-regulation"
+  ],
+  "comments_on": [
+    "ai-auditing",
+    "liability"
+  ],
+  "evidence_for": []
+}

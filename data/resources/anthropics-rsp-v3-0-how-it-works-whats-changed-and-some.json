@@ -1,0 +1,29 @@
+{
+  "title": "Anthropic’s RSP v3.0: How it Works, What’s Changed, and Some Reflections",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
+      "words": 3475
+    }
+  ],
+  "by": [
+    "sophie-williams",
+    "jonas-freund"
+  ],
+  "platform": "GovAI",
+  "published": "2026-03-05",
+  "explains": [
+    "frontier-safety-frameworks",
+    "collective-action-problems",
+    "ai-race-dynamics",
+    "corporate-governance"
+  ],
+  "comments_on": [
+    "industry-self-regulation",
+    "transparency",
+    "pacing",
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

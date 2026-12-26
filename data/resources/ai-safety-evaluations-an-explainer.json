@@ -1,0 +1,25 @@
+{
+  "title": "AI Safety Evaluations: An Explainer",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://cset.georgetown.edu/article/ai-safety-evaluations-an-explainer/",
+      "words": 2040
+    }
+  ],
+  "by": [
+    "jessica-ji",
+    "vikram-venkatram",
+    "steph-batalis"
+  ],
+  "platform": "CSET",
+  "published": "2025-05-28",
+  "explains": [
+    "evaluations",
+    "evaluation-methods"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": []
+}

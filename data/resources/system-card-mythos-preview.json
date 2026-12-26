@@ -1,0 +1,38 @@
+{
+  "title": "System Card: Mythos Preview",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/claude-mythos-preview-system-card",
+      "words": 68691
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-04-07",
+  "explains": [
+    "ai-welfare",
+    "misalignment-risk",
+    "evaluations",
+    "ai-r-d-automation",
+    "model-internals",
+    "honesty",
+    "hallucination",
+    "release-strategy",
+    "frontier-safety-frameworks",
+    "capability-evaluations",
+    "prompt-injection",
+    "internal-deployment"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "reward-hacking",
+    "rogue-agent-incidents",
+    "situational-awareness",
+    "biological-risk",
+    "cyber-risk",
+    "deception"
+  ]
+}

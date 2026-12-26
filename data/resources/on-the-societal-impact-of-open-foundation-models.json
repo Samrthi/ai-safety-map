@@ -1,0 +1,47 @@
+{
+  "title": "On the Societal Impact of Open Foundation Models",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2403.07918",
+      "words": 13645
+    }
+  ],
+  "by": [
+    "sayash-kapoor",
+    "rishi-bommasani",
+    "kevin-klyman",
+    "shayne-longpre",
+    "ashwin-ramaswami",
+    "peter-cihon",
+    "aspen-hopkins",
+    "kevin-bankston",
+    "stella-biderman",
+    "miranda-bogen",
+    "rumman-chowdhury",
+    "alex-engler",
+    "peter-henderson",
+    "yacine-jernite",
+    "seth-lazar",
+    "stefano-maffulli",
+    "alondra-nelson",
+    "joelle-pineau",
+    "aviya-skowron",
+    "dawn-song",
+    "victor-storchan",
+    "daniel-zhang",
+    "daniel-e-ho",
+    "percy-liang",
+    "arvind-narayanan"
+  ],
+  "platform": "arXiv",
+  "published": "2024-02-27",
+  "explains": [
+    "open-weight-models",
+    "release-strategy",
+    "misuse-risk",
+    "risk-analysis"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

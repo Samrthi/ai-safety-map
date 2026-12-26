@@ -1,0 +1,34 @@
+{
+  "title": "When AI builds itself",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://www.anthropic.com/institute/recursive-self-improvement",
+      "words": 5088
+    },
+    {
+      "type": "podcast",
+      "url": "https://podcasts.apple.com/us/podcast/when-ai-builds-itself-by-anthropic/id1737037853?i=1000771313579",
+      "minutes": 36
+    }
+  ],
+  "by": [
+    "marina-favaro",
+    "jack-clark"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-06-04",
+  "explains": [
+    "recursive-self-improvement",
+    "ai-futures"
+  ],
+  "comments_on": [
+    "global-moratorium",
+    "pacing"
+  ],
+  "evidence_for": [
+    "ai-r-d-automation",
+    "ai-progress",
+    "automated-alignment-research"
+  ]
+}

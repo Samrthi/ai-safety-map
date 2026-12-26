@@ -1,0 +1,25 @@
+{
+  "title": "Distributed and Decentralised Training: Technical Governance Challenges in a Shifting AI Landscape",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2507.07765",
+      "words": 3375
+    }
+  ],
+  "by": [
+    "jakub-krys",
+    "yashvardhan-sharma",
+    "janet-egan"
+  ],
+  "platform": "arXiv",
+  "published": "2025-07-10",
+  "explains": [
+    "algorithmic-progress",
+    "training"
+  ],
+  "comments_on": [
+    "compute-governance"
+  ],
+  "evidence_for": []
+}
