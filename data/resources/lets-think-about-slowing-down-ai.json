@@ -17,9 +17,12 @@
   ],
   "platform": "LessWrong",
   "published": "2022-12-22",
-  "explains": [],
-  "comments_on": [
-    "pacing"
+  "explains": [
+    "pacing",
+    "ai-race-dynamics",
+    "collective-action-problems",
+    "global-moratorium"
   ],
+  "comments_on": [],
   "evidence_for": []
 }

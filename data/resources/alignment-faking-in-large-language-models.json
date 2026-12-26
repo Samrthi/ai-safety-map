@@ -31,9 +31,16 @@
   ],
   "platform": "arXiv",
   "published": "2024-12-18",
-  "explains": [],
+  "explains": [
+    "scheming",
+    "situational-awareness",
+    "reinforcement-learning-from-human-feedback"
+  ],
   "comments_on": [],
   "evidence_for": [
-    "scheming"
+    "deception",
+    "reinforcement-learning",
+    "propensity-evaluations",
+    "honesty"
   ]
 }

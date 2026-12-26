@@ -1,0 +1,98 @@
+{
+  "title": "AGI.FYI",
+  "link": "https://agi.fyi",
+  "by": [
+    "lightcone-infrastructure"
+  ],
+  "checked_on": "2026-12-26",
+  "resources": [],
+  "chapters": [
+    {
+      "title": "The Best Explainer of the Hugging Face Attack",
+      "link": "https://agi.fyi/huggingface-explainers",
+      "resources": [
+        "the-best-explainer-of-the-hugging-face-attack",
+        "this-might-be-the-worst-ai-warning-we-get",
+        "the-hugging-face-incident",
+        "why-the-hugging-face-attack-was-worse-than-we-thought"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "The Best Piece on How AI Could Actually Kill Everyone",
+      "link": "https://agi.fyi/risk",
+      "resources": [
+        "the-best-piece-on-how-ai-could-actually-kill-everyone",
+        "a-realistic-path-from-rogue-ai-agents-to-human-extinction",
+        "some-ways-ai-could-kill-us-all",
+        "ai-2027",
+        "were-not-ready-for-superintelligence",
+        "an-overview-of-catastrophic-ai-risks"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "The Best Plans for What Governments Should Actually Do About AI",
+      "link": "https://agi.fyi/policy",
+      "resources": [
+        "the-best-plans-for-what-governments-should-actually-do-about",
+        "frontier-ai-regulation-managing-emerging-risks-to-public"
+      ],
+      "chapters": [
+        {
+          "title": "Optional",
+          "resources": [
+            "lets-think-about-slowing-down-ai",
+            "is-power-seeking-ai-an-existential-risk"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "The Best Ways to Understand AI Alignment Research (and Whether It's on Track)",
+      "link": "https://agi.fyi/alignment",
+      "resources": [
+        "the-best-ways-to-understand-ai-alignment-research-and",
+        "alignment-faking-in-large-language-models"
+      ],
+      "chapters": [
+        {
+          "title": "Optional",
+          "resources": [
+            "without-specific-countermeasures-the-easiest-path",
+            "is-power-seeking-ai-an-existential-risk"
+          ],
+          "chapters": []
+        }
+      ]
+    },
+    {
+      "title": "The Best Things to Read About Where AI Is Headed",
+      "link": "https://agi.fyi/ai-trajectory",
+      "resources": [
+        "the-best-things-to-read-about-where-ai-is-headed",
+        "ai-2027",
+        "task-completion-time-horizons-of-frontier-ai-models"
+      ],
+      "chapters": []
+    },
+    {
+      "title": "The Best Videos On Risks From AI",
+      "link": "https://agi.fyi/best-videos",
+      "resources": [
+        "the-best-videos-on-risks-from-ai",
+        "ai-is-a-massive-problem-heres-why",
+        "this-best-selling-book-is-freaking-out-national-security",
+        "weve-lost-control-of-ai",
+        "taking-ai-doom-seriously-for-62-minutes",
+        "how-machines-learn",
+        "why-would-ai-want-to-do-bad-things-instrumental-convergence",
+        "do-they-know-that-we-know-that-they-know",
+        "the-hidden-complexity-of-wishes",
+        "the-power-of-intelligence"
+      ],
+      "chapters": []
+    }
+  ]
+}

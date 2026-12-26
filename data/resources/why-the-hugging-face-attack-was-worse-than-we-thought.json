@@ -1,0 +1,22 @@
+{
+  "title": "Why the Hugging Face Attack Was Worse Than We Thought",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=JtmUbZRCpEI",
+      "minutes": 75
+    }
+  ],
+  "by": [
+    "kevin-roose",
+    "casey-newton",
+    "ajeya-cotra"
+  ],
+  "platform": "YouTube",
+  "published": "2026-09-04",
+  "explains": [
+    "rogue-agent-incidents"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

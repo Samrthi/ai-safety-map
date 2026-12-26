@@ -10,6 +10,11 @@
       "type": "podcast",
       "url": "https://podcasts.apple.com/us/podcast/the-hidden-complexity-of-wishes/id1299826696?i=1000393896487",
       "minutes": 13
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=gpBqw2sTD08",
+      "minutes": 11
     }
   ],
   "by": [
@@ -18,7 +23,9 @@
   "platform": "LessWrong",
   "published": "2007-11-24",
   "explains": [
-    "specification-gaming"
+    "specification-gaming",
+    "alignment-difficulty",
+    "human-values"
   ],
   "comments_on": [],
   "evidence_for": []

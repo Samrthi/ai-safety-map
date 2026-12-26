@@ -1,0 +1,28 @@
+{
+  "title": "The Power of Intelligence",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://intelligence.org/2007/07/10/the-power-of-intelligence/",
+      "words": 1266
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=q9Figerh89g",
+      "minutes": 7
+    }
+  ],
+  "by": [
+    "eliezer-yudkowsky"
+  ],
+  "platform": "MIRI",
+  "published": "2007-07-10",
+  "explains": [
+    "intelligence"
+  ],
+  "comments_on": [
+    "ai-risk-skepticism",
+    "misconceptions"
+  ],
+  "evidence_for": []
+}

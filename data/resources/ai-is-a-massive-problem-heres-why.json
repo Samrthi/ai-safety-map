@@ -1,0 +1,28 @@
+{
+  "title": "AI is a massive problem, here's why.",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=A3HjNYDIhGU",
+      "minutes": 42
+    }
+  ],
+  "by": [
+    "petr-lebedev"
+  ],
+  "platform": "YouTube",
+  "published": "2026-02-19",
+  "explains": [
+    "history-of-ai",
+    "misalignment-risk",
+    "ai-risk",
+    "neural-networks",
+    "large-language-models",
+    "machine-learning",
+    "capabilities"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "emergent-misalignment"
+  ]
+}

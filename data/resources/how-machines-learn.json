@@ -1,0 +1,20 @@
+{
+  "title": "How Machines Learn",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
+      "minutes": 9
+    }
+  ],
+  "by": [
+    "cgp-grey"
+  ],
+  "platform": "YouTube",
+  "published": "2017-12-18",
+  "explains": [
+    "machine-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

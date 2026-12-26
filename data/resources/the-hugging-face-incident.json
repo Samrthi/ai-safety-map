@@ -1,0 +1,28 @@
+{
+  "title": "The Hugging Face Incident",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://huggingface.wtf/",
+      "words": 7681
+    }
+  ],
+  "by": [
+    "lightcone-infrastructure"
+  ],
+  "platform": "HuggingFace.wtf",
+  "published": null,
+  "explains": [
+    "rogue-agent-incidents",
+    "multi-agent-risks",
+    "reward-hacking",
+    "agent-containment"
+  ],
+  "comments_on": [
+    "loss-of-control"
+  ],
+  "evidence_for": [
+    "cyber-risk",
+    "deception"
+  ]
+}

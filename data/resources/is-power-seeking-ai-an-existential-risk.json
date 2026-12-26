@@ -18,8 +18,18 @@
   "platform": "arXiv",
   "published": "2022-06-16",
   "explains": [
-    "power-seeking"
+    "power-seeking",
+    "misalignment-risk",
+    "existential-risk",
+    "ai-timelines",
+    "specification-gaming",
+    "loss-of-control",
+    "ai-takeoff",
+    "alignment-research",
+    "ai-control"
   ],
-  "comments_on": [],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
   "evidence_for": []
 }

@@ -1,0 +1,51 @@
+{
+  "title": "Frontier AI Regulation: Managing Emerging Risks to Public Safety",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2307.03718",
+      "words": 17544
+    }
+  ],
+  "by": [
+    "markus-anderljung",
+    "joslyn-barnhart",
+    "anton-korinek",
+    "jade-leung",
+    "cullen-okeefe",
+    "jess-whittlestone",
+    "shahar-avin",
+    "miles-brundage",
+    "justin-bullock",
+    "duncan-cass-beggs",
+    "ben-chang",
+    "tantum-collins",
+    "tim-fist",
+    "gillian-k-hadfield",
+    "alan-hayes",
+    "lewis-ho",
+    "sara-hooker",
+    "eric-horvitz",
+    "noam-kolt",
+    "jonas-schuett",
+    "yonadav-shavit",
+    "divya-siddarth",
+    "robert-f-trager",
+    "kevin-wolf"
+  ],
+  "platform": "arXiv",
+  "published": "2023-07-06",
+  "explains": [
+    "regulatory-instruments",
+    "unexpected-capabilities",
+    "risk-assessment",
+    "model-release",
+    "scaling-laws",
+    "capability-evaluations"
+  ],
+  "comments_on": [
+    "ai-regulation",
+    "industry-self-regulation"
+  ],
+  "evidence_for": []
+}

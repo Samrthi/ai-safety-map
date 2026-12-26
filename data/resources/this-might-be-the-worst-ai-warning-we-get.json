@@ -1,0 +1,28 @@
+{
+  "title": "This might be the worst AI warning we get.",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=xFYUo0ZmK-A",
+      "minutes": 33
+    }
+  ],
+  "by": [
+    "aric-floyd"
+  ],
+  "platform": "YouTube",
+  "published": "2026-10-20",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [
+    "incident-reporting",
+    "ai-regulation"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "multi-agent-risks",
+    "loss-of-control",
+    "cyber-risk"
+  ]
+}

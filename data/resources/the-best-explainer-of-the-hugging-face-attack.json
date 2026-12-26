@@ -1,0 +1,20 @@
+{
+  "title": "The Best Explainer of the Hugging Face Attack",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://agi.fyi/huggingface-explainers",
+      "words": 2087
+    }
+  ],
+  "by": [
+    "georgia-ray"
+  ],
+  "platform": "agi.fyi",
+  "published": null,
+  "explains": [
+    "rogue-agent-incidents"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}
