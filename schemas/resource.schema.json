@@ -39,12 +39,13 @@
               "paper",
               "report",
               "policy document",
+              "open letter",
               "website",
-              "dashboard",
               "video",
               "podcast",
               "book",
-              "course material"
+              "learning material",
+              "other"
             ]
           },
           "url": {
