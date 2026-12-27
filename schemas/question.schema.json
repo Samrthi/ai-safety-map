@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "question.schema.json",
   "title": "Question",
-  "description": "Something you should be able to respond to: a question, or a claim as you would hear it.",
+  "description": "Something the user should be able to respond to: a question, or a claim as they would hear it.",
   "type": "object",
   "additionalProperties": false,
   "required": [

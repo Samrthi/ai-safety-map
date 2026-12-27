@@ -2,7 +2,7 @@
   "title": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
   "links": [
     {
-      "type": "article",
+      "type": "post",
       "url": "https://huggingface.co/blog/rlhf",
       "words": 3475
     },

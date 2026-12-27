@@ -38,7 +38,9 @@
               "post",
               "paper",
               "report",
+              "policy document",
               "website",
+              "dashboard",
               "video",
               "podcast",
               "book",
@@ -50,12 +52,12 @@
             "format": "uri"
           },
           "words": {
-            "description": "Its length in words, for something you read.",
+            "description": "Its length in words, for something the user reads.",
             "type": "integer",
             "minimum": 1
           },
           "minutes": {
-            "description": "Its running time, for something you watch or listen to.",
+            "description": "Its running time, for something the user watches or listens to.",
             "type": "number",
             "exclusiveMinimum": 0
           }

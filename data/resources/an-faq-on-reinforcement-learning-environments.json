@@ -2,7 +2,7 @@
   "title": "An FAQ on reinforcement learning environments",
   "links": [
     {
-      "type": "article",
+      "type": "post",
       "url": "https://epoch.ai/gradient-updates/state-of-rl-envs",
       "words": 3452
     }

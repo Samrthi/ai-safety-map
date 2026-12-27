@@ -10,7 +10,7 @@
   ],
   "properties": {
     "read_on": {
-      "description": "The day you read, watched or listened to it, as YYYY-MM-DD.",
+      "description": "The day the user read, watched or listened to it, as YYYY-MM-DD.",
       "type": "string",
       "format": "date"
     }

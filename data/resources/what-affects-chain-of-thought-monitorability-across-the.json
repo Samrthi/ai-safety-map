@@ -2,7 +2,7 @@
   "title": "What affects chain-of-thought monitorability across the model lifecycle?",
   "links": [
     {
-      "type": "article",
+      "type": "post",
       "url": "https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/",
       "words": 4515
     }

@@ -10,7 +10,7 @@
   ],
   "properties": {
     "ticked": {
-      "description": "The day you ticked it, meaning you can respond to it well, as YYYY-MM-DD.",
+      "description": "The day the user ticked it, meaning they can respond to it well, as YYYY-MM-DD.",
       "type": "string",
       "format": "date"
     }
