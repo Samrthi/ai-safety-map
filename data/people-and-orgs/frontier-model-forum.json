@@ -5,9 +5,15 @@
   ],
   "link": "https://www.frontiermodelforum.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "frontier-labs",
+    "evaluations",
+    "misuse-risk"
+  ],
   "about": "Industry body founded by Anthropic, Google, Microsoft and OpenAI to make frontier AI safer",
   "sources": [
-    "https://www.frontiermodelforum.org/"
+    "https://www.frontiermodelforum.org/",
+    "https://www.frontiermodelforum.org/workstreams/frontier-frameworks-workstream/",
+    "https://www.frontiermodelforum.org/about-us/"
   ]
 }

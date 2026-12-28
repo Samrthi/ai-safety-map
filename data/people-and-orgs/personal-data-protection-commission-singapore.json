@@ -5,7 +5,9 @@
   ],
   "link": "https://www.pdpc.gov.sg/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "data-governance"
+  ],
   "about": "Singapore's authority for the protection of personal data",
   "sources": [
     "https://www.pdpc.gov.sg/"

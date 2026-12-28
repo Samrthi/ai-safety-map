@@ -5,7 +5,11 @@
   ],
   "link": "https://crfm.stanford.edu/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "foundation-model",
+    "policymaking",
+    "transparency"
+  ],
   "about": "Stanford research center on foundation models",
   "sources": [
     "https://crfm.stanford.edu/"

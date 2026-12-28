@@ -5,7 +5,9 @@
   ],
   "link": "https://www.lightconeinfrastructure.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-safety-community"
+  ],
   "about": "Builds services, places and community for people who help humanity through this century, for example LessWrong",
   "sources": [
     "https://www.lightconeinfrastructure.com/"

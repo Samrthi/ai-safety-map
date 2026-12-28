@@ -5,9 +5,16 @@
   ],
   "link": "https://safe.ai/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "alignment-research",
+    "field-building",
+    "advocacy",
+    "benchmarks"
+  ],
   "about": "Works to reduce large-scale risks from AI through research, field-building and safety standards",
   "sources": [
-    "https://safe.ai/"
+    "https://safe.ai/",
+    "https://safe.ai/work/research",
+    "https://safe.ai/about"
   ]
 }

@@ -5,9 +5,15 @@
   ],
   "link": "https://manifund.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "alignment-research",
+    "governments",
+    "field-building",
+    "advocacy"
+  ],
   "about": "Platform where people fund charitable projects quickly and in the open",
   "sources": [
-    "https://manifund.org/"
+    "https://manifund.org/",
+    "https://manifund.org/causes/tais"
   ]
 }

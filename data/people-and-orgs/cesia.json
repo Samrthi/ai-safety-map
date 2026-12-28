@@ -5,9 +5,18 @@
   ],
   "link": "https://cesia.org/en/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "advocacy",
+    "evaluations",
+    "ai-governance-in-the-european-union",
+    "ai-treaties",
+    "field-building"
+  ],
   "about": "French think tank that works to prevent major risks from AI, with research, education and policy advice",
   "sources": [
-    "https://cesia.org/en/"
+    "https://cesia.org/en/",
+    "https://cesia.org/en/about/",
+    "https://cesia.org/en/our-work/",
+    "https://cesia.org/en/publications/cesia-condemns-commissions-decision-to-weaken-the-ai-act-a-precedent-the-industry-will-use-to-undermine-eu-law/"
   ]
 }

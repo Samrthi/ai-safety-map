@@ -5,9 +5,14 @@
   ],
   "link": "https://www.shlab.org.cn/en",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-for-science",
+    "open-weight-models",
+    "benchmarks"
+  ],
   "about": "AI research laboratory in Shanghai",
   "sources": [
-    "https://www.shlab.org.cn/en"
+    "https://www.shlab.org.cn/en",
+    "https://www.shlab.org.cn/aboutus"
   ]
 }

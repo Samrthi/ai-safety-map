@@ -5,9 +5,16 @@
   ],
   "link": "https://concordia-ai.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "frontier-safety-frameworks",
+    "evaluations",
+    "ai-governance-in-china",
+    "international-cooperation",
+    "field-building"
+  ],
   "about": "Social enterprise in Beijing and Singapore that works on global AI safety and governance",
   "sources": [
-    "https://concordia-ai.com/"
+    "https://concordia-ai.com/",
+    "https://concordia-ai.com/about-us/"
   ]
 }

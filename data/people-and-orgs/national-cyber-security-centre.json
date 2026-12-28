@@ -5,9 +5,15 @@
   ],
   "link": "https://www.ncsc.gov.uk/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-security",
+    "cyber-risk",
+    "adversarial-attacks",
+    "cyber-defense"
+  ],
   "about": "UK government centre for cybersecurity, part of the intelligence agency GCHQ",
   "sources": [
-    "https://www.ncsc.gov.uk/"
+    "https://www.ncsc.gov.uk/",
+    "https://www.ncsc.gov.uk/frontier-ai"
   ]
 }

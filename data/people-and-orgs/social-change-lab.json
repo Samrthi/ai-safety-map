@@ -5,9 +5,12 @@
   ],
   "link": "https://www.socialchangelab.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "advocacy"
+  ],
   "about": "Nonprofit that studies how social movements change public opinion and policy",
   "sources": [
-    "https://www.socialchangelab.org/"
+    "https://www.socialchangelab.org/",
+    "https://www.socialchangelab.org/research.html"
   ]
 }

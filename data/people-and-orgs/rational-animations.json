@@ -5,9 +5,12 @@
   ],
   "link": "https://www.rationalanimations.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "public-awareness"
+  ],
   "about": "Animation studio that makes videos on complex topics",
   "sources": [
-    "https://www.rationalanimations.com/"
+    "https://www.rationalanimations.com/",
+    "https://www.rationalanimations.com/about-us"
   ]
 }

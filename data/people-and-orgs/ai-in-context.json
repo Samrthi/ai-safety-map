@@ -5,7 +5,9 @@
   ],
   "link": "https://www.youtube.com/@AI_In_Context",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "public-awareness"
+  ],
   "about": "Video channel that explains the risks of advanced AI",
   "sources": [
     "https://www.youtube.com/@AI_In_Context"

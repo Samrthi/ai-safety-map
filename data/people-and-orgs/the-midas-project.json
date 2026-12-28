@@ -5,9 +5,14 @@
   ],
   "link": "https://www.themidasproject.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "frontier-labs",
+    "advocacy",
+    "accountability"
+  ],
   "about": "Nonprofit watchdog that wants AI to benefit everybody, not just the companies that develop it",
   "sources": [
-    "https://www.themidasproject.com/"
+    "https://www.themidasproject.com/",
+    "https://www.themidasproject.com/about"
   ]
 }

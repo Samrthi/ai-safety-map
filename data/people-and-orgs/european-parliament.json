@@ -5,9 +5,12 @@
   ],
   "link": "https://www.europarl.europa.eu/portal/en",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-governance-in-the-european-union"
+  ],
   "about": "Elected parliament of the European Union, which passes EU laws together with the Council",
   "sources": [
-    "https://www.europarl.europa.eu/portal/en"
+    "https://www.europarl.europa.eu/portal/en",
+    "https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence"
   ]
 }

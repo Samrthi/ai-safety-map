@@ -5,9 +5,14 @@
   ],
   "link": "https://coefficientgiving.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "alignment-research",
+    "governments",
+    "field-building"
+  ],
   "about": "Philanthropic funder and adviser, until 2025 called Open Philanthropy",
   "sources": [
-    "https://coefficientgiving.org/about-us/"
+    "https://coefficientgiving.org/about-us/",
+    "https://coefficientgiving.org/funds/navigating-transformative-ai/"
   ]
 }

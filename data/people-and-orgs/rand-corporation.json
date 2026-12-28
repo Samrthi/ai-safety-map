@@ -5,9 +5,16 @@
   ],
   "link": "https://www.rand.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-security",
+    "biological-risk",
+    "pandemic-preparedness",
+    "compute-governance",
+    "policymaking"
+  ],
   "about": "US nonprofit that does research and analysis for better policy, from health to national security",
   "sources": [
-    "https://www.rand.org/"
+    "https://www.rand.org/",
+    "https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html"
   ]
 }

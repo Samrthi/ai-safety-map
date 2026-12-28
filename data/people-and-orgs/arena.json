@@ -5,9 +5,13 @@
   ],
   "link": "https://www.arena.education/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "field-building",
+    "alignment-research"
+  ],
   "about": "Programme that trains people for work in technical AI safety",
   "sources": [
-    "https://www.arena.education/"
+    "https://www.arena.education/",
+    "https://www.arena.education/our-mission"
   ]
 }

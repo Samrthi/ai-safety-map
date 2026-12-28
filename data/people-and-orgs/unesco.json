@@ -5,9 +5,12 @@
   ],
   "link": "https://www.unesco.org/en",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ethics"
+  ],
   "about": "UN agency for education, science and culture",
   "sources": [
-    "https://www.unesco.org/en"
+    "https://www.unesco.org/en",
+    "https://www.unesco.org/en/strategic-objectives"
   ]
 }

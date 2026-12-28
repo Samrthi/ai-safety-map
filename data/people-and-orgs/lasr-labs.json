@@ -5,7 +5,12 @@
   ],
   "link": "https://www.arcadiaimpact.org/lasr",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "alignment-research",
+    "field-building",
+    "evaluations",
+    "scheming"
+  ],
   "about": "London research programme on technical AI safety, part of Arcadia Impact",
   "sources": [
     "https://www.arcadiaimpact.org/lasr"

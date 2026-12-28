@@ -5,9 +5,12 @@
   ],
   "link": "https://www.nsa.gov/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-security"
+  ],
   "about": "US intelligence agency for signals intelligence and cybersecurity",
   "sources": [
-    "https://www.nsa.gov/"
+    "https://www.nsa.gov/",
+    "https://www.nsa.gov/AISC/"
   ]
 }

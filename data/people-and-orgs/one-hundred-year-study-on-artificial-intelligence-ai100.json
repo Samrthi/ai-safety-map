@@ -5,9 +5,14 @@
   ],
   "link": "https://ai100.stanford.edu/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-progress",
+    "ai-futures",
+    "ethics"
+  ],
   "about": "Stanford project that publishes a study on the state of AI every five years",
   "sources": [
-    "https://ai100.stanford.edu/"
+    "https://ai100.stanford.edu/",
+    "https://ai100.stanford.edu/about/reflections-and-framing"
   ]
 }

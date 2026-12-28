@@ -5,9 +5,15 @@
   ],
   "link": "https://futuresearch.ai/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-agents",
+    "benchmarks",
+    "ai-timelines"
+  ],
   "about": "Company that makes forecasts with AI and publishes its track record",
   "sources": [
-    "https://futuresearch.ai/"
+    "https://futuresearch.ai/",
+    "https://futuresearch.ai/research/",
+    "https://futuresearch.ai/writings/"
   ]
 }

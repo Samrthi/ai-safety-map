@@ -5,9 +5,12 @@
   ],
   "link": "https://www.war.gov/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "military-ai"
+  ],
   "about": "US department for the armed forces, called Department of War since 2025",
   "sources": [
-    "https://www.war.gov/"
+    "https://www.war.gov/",
+    "https://www.si.mil/"
   ]
 }

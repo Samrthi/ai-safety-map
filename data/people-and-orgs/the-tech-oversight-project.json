@@ -5,9 +5,14 @@
   ],
   "link": "https://techoversight.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-politics",
+    "ai-regulation"
+  ],
   "about": "Campaign group against the power of the big technology companies",
   "sources": [
-    "https://techoversight.org/"
+    "https://techoversight.org/",
+    "https://techoversight.org/ai-super-pac-research-book/",
+    "https://techoversight.org/about-us/"
   ]
 }

@@ -5,9 +5,15 @@
   ],
   "link": "https://dair-institute.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "data-governance",
+    "mass-surveillance",
+    "economic-disruption",
+    "misconceptions"
+  ],
   "about": "Institute of academics, activists and engineers who do AI research rooted in communities",
   "sources": [
-    "https://dair-institute.org/"
+    "https://dair-institute.org/",
+    "https://dair-institute.org/projects/"
   ]
 }

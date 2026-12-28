@@ -5,7 +5,10 @@
   ],
   "link": "https://www.globalprioritiesinstitute.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "prioritization",
+    "existential-risk"
+  ],
   "about": "Oxford research institute, open from 2018 to 2025, on how to do the most good",
   "sources": [
     "https://www.globalprioritiesinstitute.org/"

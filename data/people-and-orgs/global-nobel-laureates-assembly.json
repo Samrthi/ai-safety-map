@@ -5,7 +5,9 @@
   ],
   "link": "https://globalnobelassembly.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "military-ai"
+  ],
   "about": "Assembly of Nobel laureates that met in July 2026 on disarming AI and building peace",
   "sources": [
     "https://globalnobelassembly.org/"

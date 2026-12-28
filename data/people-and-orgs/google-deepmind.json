@@ -5,9 +5,18 @@
   ],
   "link": "https://deepmind.google/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "large-language-models",
+    "alignment-research",
+    "frontier-labs",
+    "ai-for-science",
+    "agi"
+  ],
   "about": "Google's AI research lab, which develops the Gemini models",
   "sources": [
-    "https://deepmind.google/"
+    "https://deepmind.google/",
+    "https://gdmalignment.substack.com/about",
+    "https://deepmind.google/responsibility-and-safety/",
+    "https://deepmind.google/about/"
   ]
 }

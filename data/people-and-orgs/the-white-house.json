@@ -5,9 +5,12 @@
   ],
   "link": "https://www.whitehouse.gov/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "us-federal-ai-policy"
+  ],
   "about": "Office of the US President",
   "sources": [
-    "https://www.whitehouse.gov/"
+    "https://www.whitehouse.gov/",
+    "https://www.ai.gov/"
   ]
 }

@@ -5,9 +5,18 @@
   ],
   "link": "https://www.far.ai/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "alignment-research",
+    "red-teaming",
+    "deception",
+    "ai-persuasion",
+    "field-building"
+  ],
   "about": "Nonprofit that does technical research on AI safety, for example on robustness, deception and red-teaming",
   "sources": [
-    "https://www.far.ai/"
+    "https://www.far.ai/",
+    "https://www.far.ai/research",
+    "https://www.far.ai/research/large-language-models-can-effectively-convince-people-to-believe-conspiracies",
+    "https://www.far.ai/about"
   ]
 }

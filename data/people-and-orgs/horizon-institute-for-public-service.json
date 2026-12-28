@@ -5,9 +5,14 @@
   ],
   "link": "https://horizonpublicservice.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "field-building",
+    "policymaking"
+  ],
   "about": "Nonprofit that brings technology experts into US government jobs",
   "sources": [
-    "https://horizonpublicservice.org/"
+    "https://horizonpublicservice.org/",
+    "https://horizonpublicservice.org/programs/",
+    "https://horizonpublicservice.org/programs/host-a-fellow/"
   ]
 }

@@ -5,9 +5,13 @@
   ],
   "link": "https://www.engine.is/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "policymaking",
+    "copyright"
+  ],
   "about": "Nonprofit that gives startups a voice in US technology policy",
   "sources": [
-    "https://www.engine.is/"
+    "https://www.engine.is/",
+    "https://www.engine.is/research-and-reports"
   ]
 }

@@ -5,9 +5,14 @@
   ],
   "link": "https://cset.georgetown.edu/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "governments",
+    "military-ai",
+    "cyber-risk"
+  ],
   "about": "Research center at Georgetown University that studies what new technologies mean for security",
   "sources": [
-    "https://cset.georgetown.edu/"
+    "https://cset.georgetown.edu/",
+    "https://cset.georgetown.edu/research-areas"
   ]
 }

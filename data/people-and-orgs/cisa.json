@@ -5,7 +5,10 @@
   ],
   "link": "https://www.cisa.gov/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-security",
+    "cyber-defense"
+  ],
   "about": "US agency for cybersecurity and the protection of critical infrastructure",
   "sources": [
     "https://www.cisa.gov/"

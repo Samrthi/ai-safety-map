@@ -5,7 +5,11 @@
   ],
   "link": "https://arbresearch.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "honesty",
+    "evaluation-validity",
+    "generalization"
+  ],
   "about": "Consultancy that does research on forecasting, machine learning, theory and policy",
   "sources": [
     "https://arbresearch.com/"

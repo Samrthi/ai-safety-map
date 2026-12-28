@@ -5,9 +5,17 @@
   ],
   "link": "https://metr.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "evaluations",
+    "loss-of-control",
+    "monitoring",
+    "frontier-safety-frameworks"
+  ],
   "about": "Nonprofit that studies the most advanced AI agents and whether their developers could lose control of them",
   "sources": [
-    "https://metr.org/"
+    "https://metr.org/",
+    "https://metr.org/about",
+    "https://metr.org/research/",
+    "https://metr.org/fsp"
   ]
 }

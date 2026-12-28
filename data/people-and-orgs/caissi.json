@@ -5,7 +5,12 @@
   ],
   "link": "https://www.nist.gov/caissi",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "evaluations",
+    "technical-ai-governance",
+    "misuse-risk",
+    "ai-security"
+  ],
   "about": "US government center at NIST that develops evaluations and standards for advanced AI",
   "sources": [
     "https://www.nist.gov/caissi"

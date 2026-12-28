@@ -5,7 +5,13 @@
   ],
   "link": "https://www.anthropic.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "large-language-models",
+    "alignment-research",
+    "frontier-labs",
+    "model-specifications",
+    "ai-for-science"
+  ],
   "about": "AI company that develops the Claude models and does research on AI safety",
   "sources": [
     "https://www.anthropic.com/"

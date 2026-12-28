@@ -5,7 +5,9 @@
   ],
   "link": "https://www.nist.gov/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "technical-ai-governance"
+  ],
   "about": "US agency for measurement science, standards and technology",
   "sources": [
     "https://www.nist.gov/"

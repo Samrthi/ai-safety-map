@@ -5,9 +5,17 @@
   ],
   "link": "https://www.aisi.gov.uk/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "evaluations",
+    "alignment-research",
+    "ai-control",
+    "misuse-risk",
+    "safety-cases"
+  ],
   "about": "UK government institute that researches advanced AI so that it can be governed well",
   "sources": [
-    "https://www.aisi.gov.uk/"
+    "https://www.aisi.gov.uk/",
+    "https://www.aisi.gov.uk/about",
+    "https://www.aisi.gov.uk/research"
   ]
 }

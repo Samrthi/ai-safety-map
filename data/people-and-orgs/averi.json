@@ -5,9 +5,13 @@
   ],
   "link": "https://www.averi.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-auditing",
+    "frontier-safety-frameworks"
+  ],
   "about": "Institute that works to make audits of frontier AI effective and universal",
   "sources": [
-    "https://www.averi.org/"
+    "https://www.averi.org/",
+    "https://www.averi.org/about"
   ]
 }

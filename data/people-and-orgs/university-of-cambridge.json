@@ -5,9 +5,12 @@
   ],
   "link": "https://www.cam.ac.uk/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-applications"
+  ],
   "about": "Research university in Cambridge, England",
   "sources": [
-    "https://www.cam.ac.uk/"
+    "https://www.cam.ac.uk/",
+    "https://www.cam.ac.uk/research"
   ]
 }

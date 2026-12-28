@@ -5,9 +5,13 @@
   ],
   "link": "https://www.imda.gov.sg/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "agent-governance",
+    "evaluations"
+  ],
   "about": "Singapore's agency for developing and regulating the digital economy",
   "sources": [
-    "https://www.imda.gov.sg/"
+    "https://www.imda.gov.sg/",
+    "https://www.imda.gov.sg/about-imda/emerging-technologies-and-research/artificial-intelligence"
   ]
 }

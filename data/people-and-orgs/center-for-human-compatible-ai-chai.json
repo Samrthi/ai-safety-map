@@ -5,9 +5,13 @@
   ],
   "link": "https://humancompatible.ai/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "alignment-research",
+    "policymaking"
+  ],
   "about": "Technical research lab on the theory, practice and policy of beneficial AI",
   "sources": [
-    "https://humancompatible.ai/"
+    "https://humancompatible.ai/",
+    "https://humancompatible.ai/research/"
   ]
 }

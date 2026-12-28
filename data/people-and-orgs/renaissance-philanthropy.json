@@ -5,9 +5,13 @@
   ],
   "link": "https://www.renaissancephilanthropy.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-for-science",
+    "evaluations"
+  ],
   "about": "Nonprofit that sets up philanthropic funds for science and technology, each for a limited time",
   "sources": [
-    "https://www.renaissancephilanthropy.org/"
+    "https://www.renaissancephilanthropy.org/",
+    "https://www.renaissancephilanthropy.org/programs"
   ]
 }

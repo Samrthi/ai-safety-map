@@ -5,9 +5,12 @@
   ],
   "link": "https://a16z.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-investment"
+  ],
   "about": "Venture capital firm in Silicon Valley that invests in technology companies",
   "sources": [
-    "https://a16z.com/"
+    "https://a16z.com/",
+    "https://a16z.com/about/"
   ]
 }

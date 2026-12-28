@@ -5,7 +5,11 @@
   ],
   "link": "https://cyber.harvard.edu/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ethics",
+    "accountability",
+    "agent-governance"
+  ],
   "about": "Harvard research center that studies the internet: its development, its norms and its need for laws",
   "sources": [
     "https://cyber.harvard.edu/"

@@ -5,9 +5,12 @@
   ],
   "link": "https://www.un.org/en/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "international-cooperation"
+  ],
   "about": "International organisation of nearly all countries, for peace, human rights and development",
   "sources": [
-    "https://www.un.org/en/"
+    "https://www.un.org/en/",
+    "https://www.un.org/en/global-issues/artificial-intelligence"
   ]
 }

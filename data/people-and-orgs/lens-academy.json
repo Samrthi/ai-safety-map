@@ -5,9 +5,15 @@
   ],
   "link": "https://lensacademy.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "field-building",
+    "alignment-research",
+    "ai-control",
+    "ai-futures"
+  ],
   "about": "Runs online programmes that help professionals move into AI safety",
   "sources": [
-    "https://lensacademy.org/"
+    "https://lensacademy.org/",
+    "https://lensacademy.org/courses/ai-futures"
   ]
 }

@@ -5,9 +5,12 @@
   ],
   "link": "https://commission.europa.eu/index_en",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-governance-in-the-european-union"
+  ],
   "about": "Executive body of the European Union: it proposes laws and carries them out",
   "sources": [
-    "https://commission.europa.eu/index_en"
+    "https://commission.europa.eu/index_en",
+    "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
   ]
 }

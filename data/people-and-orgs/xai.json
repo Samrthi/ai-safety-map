@@ -3,11 +3,16 @@
   "types": [
     "frontier-lab"
   ],
-  "link": "https://x.ai/",
+  "link": "https://spacexsi.com/",
   "picture": null,
-  "works_on": [],
-  "about": "AI company that develops the Grok models",
+  "works_on": [
+    "large-language-models",
+    "frontier-labs",
+    "evaluations"
+  ],
+  "about": "AI company that develops the Grok models, part of SpaceX since February 2026 and now called SpaceX Super Intelligence",
   "sources": [
-    "https://x.ai/"
+    "https://spacexsi.com/",
+    "https://spacexsi.com/safety"
   ]
 }

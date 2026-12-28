@@ -5,7 +5,10 @@
   ],
   "link": "https://oxfordchinapolicylab.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "us-china-relations",
+    "geopolitics-of-ai"
+  ],
   "about": "Group of researchers in Oxford and London who study the risks from US-China relations",
   "sources": [
     "https://oxfordchinapolicylab.org/"

@@ -5,9 +5,13 @@
   ],
   "link": "https://www.oecd.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "policymaking",
+    "economic-disruption"
+  ],
   "about": "Organisation of mostly wealthy countries that works on economic and social policy",
   "sources": [
-    "https://www.oecd.org/"
+    "https://www.oecd.org/",
+    "https://www.oecd.org/en/topics/policy-issues/artificial-intelligence.html"
   ]
 }

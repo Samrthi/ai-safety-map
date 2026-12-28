@@ -5,7 +5,10 @@
   ],
   "link": "https://www.deepseek.com/en/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "open-weight-models",
+    "large-language-models"
+  ],
   "about": "Chinese AI company that develops open large language models",
   "sources": [
     "https://www.deepseek.com/en/"

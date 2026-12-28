@@ -5,9 +5,14 @@
   ],
   "link": "https://controlai.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "advocacy",
+    "global-moratorium",
+    "ai-regulation"
+  ],
   "about": "Campaign group that warns of human extinction through AI and calls for a ban on runaway machine intelligence",
   "sources": [
-    "https://controlai.org/"
+    "https://controlai.org/",
+    "https://controlai.org/about"
   ]
 }

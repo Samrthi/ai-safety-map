@@ -5,9 +5,15 @@
   ],
   "link": "https://theaidigest.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "public-awareness",
+    "ai-agents",
+    "forecasting",
+    "capability-evaluations"
+  ],
   "about": "Makes interactive explainers and demos of what AI can do and what effects it has",
   "sources": [
-    "https://theaidigest.org/"
+    "https://theaidigest.org/",
+    "https://theaidigest.org/about"
   ]
 }

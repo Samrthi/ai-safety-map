@@ -5,7 +5,12 @@
   ],
   "link": "https://bluedot.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "field-building",
+    "alignment-research",
+    "governments",
+    "ai-security"
+  ],
   "about": "Offers free courses, grants and programmes to people who want to help make AI go well",
   "sources": [
     "https://bluedot.org/"

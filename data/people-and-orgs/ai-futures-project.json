@@ -5,9 +5,13 @@
   ],
   "link": "https://www.aifutures.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-futures",
+    "policymaking"
+  ],
   "about": "Small research group that forecasts the future of AI",
   "sources": [
-    "https://www.aifutures.org/"
+    "https://www.aifutures.org/",
+    "https://www.aifutures.org/about"
   ]
 }

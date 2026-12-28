@@ -3,11 +3,14 @@
   "types": [
     "research-organisation"
   ],
-  "link": "https://futuresociety.org/",
+  "link": "https://thefuturesociety.org/",
   "picture": null,
-  "works_on": [],
-  "about": "Nonprofit that works on the governance of AI",
+  "works_on": [
+    "governments",
+    "international-community"
+  ],
+  "about": "Nonprofit that helps US, European and global decision-makers with the risks of powerful AI",
   "sources": [
-    "https://futuresociety.org/"
+    "https://thefuturesociety.org/"
   ]
 }

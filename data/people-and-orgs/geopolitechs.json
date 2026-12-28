@@ -5,9 +5,13 @@
   ],
   "link": "https://www.geopolitechs.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-governance-in-china",
+    "geopolitics-of-ai"
+  ],
   "about": "Newsletter on geopolitics and technology policy",
   "sources": [
-    "https://www.geopolitechs.org/"
+    "https://www.geopolitechs.org/",
+    "https://www.geopolitechs.org/about"
   ]
 }

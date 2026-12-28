@@ -5,7 +5,10 @@
   ],
   "link": "https://huggingface.co/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "machine-learning",
+    "open-weight-models"
+  ],
   "about": "Platform where developers share AI models, datasets and apps",
   "sources": [
     "https://huggingface.co/"

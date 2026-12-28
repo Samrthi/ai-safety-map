@@ -5,9 +5,12 @@
   ],
   "link": "https://owasp.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-security"
+  ],
   "about": "Nonprofit that publishes free tools and standards for secure software, such as its Top 10 lists",
   "sources": [
-    "https://owasp.org/"
+    "https://owasp.org/",
+    "https://genai.owasp.org/"
   ]
 }

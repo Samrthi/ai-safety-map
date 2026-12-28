@@ -5,7 +5,10 @@
   ],
   "link": "https://pauseai.info/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "global-moratorium",
+    "advocacy"
+  ],
   "about": "Campaign for an international pause in building advanced AI until it is safe",
   "sources": [
     "https://pauseai.info/"

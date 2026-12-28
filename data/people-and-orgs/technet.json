@@ -5,9 +5,14 @@
   ],
   "link": "https://www.technet.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-governance-in-the-united-states",
+    "data-governance"
+  ],
   "about": "US network of technology CEOs that campaigns for policies in favour of innovation",
   "sources": [
-    "https://www.technet.org/"
+    "https://www.technet.org/",
+    "https://www.technet.org/rc/research-polling/",
+    "https://www.technet.org/rc/about/"
   ]
 }

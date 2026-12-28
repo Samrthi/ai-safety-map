@@ -5,9 +5,17 @@
   ],
   "link": "https://forecastingresearch.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-futures",
+    "economic-disruption",
+    "risk-analysis",
+    "benchmarks"
+  ],
   "about": "Research institute that works on better forecasting for decisions with high stakes",
   "sources": [
-    "https://forecastingresearch.org/"
+    "https://forecastingresearch.org/",
+    "https://forecastingresearch.org/research/economic-effects-of-ai",
+    "https://forecastingresearch.org/research",
+    "https://forecastingresearch.org/research/forecastbench"
   ]
 }

@@ -5,9 +5,13 @@
   ],
   "link": "https://www.quorumai.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "ai-safety-community",
+    "ai-timelines"
+  ],
   "about": "Nonprofit that brings researchers, policymakers and practitioners together on the safety of AI",
   "sources": [
-    "https://www.quorumai.org/"
+    "https://www.quorumai.org/",
+    "https://www.quorumai.org/research"
   ]
 }

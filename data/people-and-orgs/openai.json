@@ -5,9 +5,19 @@
   ],
   "link": "https://openai.com/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "large-language-models",
+    "alignment-research",
+    "frontier-labs",
+    "ai-for-science",
+    "agi"
+  ],
   "about": "AI company that develops ChatGPT and the GPT models",
   "sources": [
-    "https://openai.com/"
+    "https://openai.com/",
+    "https://openai.com/research/",
+    "https://alignment.openai.com/",
+    "https://openai.com/about/",
+    "https://openai.com/research/index/"
   ]
 }

@@ -5,7 +5,9 @@
   ],
   "link": "https://civai.org/",
   "picture": null,
-  "works_on": [],
+  "works_on": [
+    "public-awareness"
+  ],
   "about": "Nonprofit that uses live software demos to show the public what AI can do and where it is dangerous",
   "sources": [
     "https://civai.org/about"
