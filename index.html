@@ -50,6 +50,10 @@ td + td { padding: .4rem 0 .4rem .5rem; font-size: .85rem; color: light-dark(#59
 th button { border: 0; padding: .3rem 0; font-size: .85rem; text-align: left }
 th + th button { padding-left: .5rem }
 article:empty::before { content: "Nothing found" }
+.filter input { width: 100%; box-sizing: border-box }
+.filter nav { max-height: 16rem; overflow: auto; margin: .4rem 0 0 }
+.out { padding: .3rem .4rem }
+span:has(> .out) { white-space: nowrap }
 </style>
 
 <header>
@@ -133,6 +137,9 @@ const facts = (id, course) => {
 
 // A text looks the same everywhere. A tap next to its title shows what it is about and what it does for which entries.
 const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
+const topics = id => Object.keys(does).flatMap(way => resources[id][way])
+const textsOn = {}
+for (const id of texts) for (const topic of topics(id)) (textsOn[topic] ??= []).push(id)
 const text = (id, shown = facts(id), mark = '') => row(
   [make('a', resources[id].title + mark, { href: main(id).url }), make('p', joined(Object.values(shown).flat(), ' · '))],
   [
@@ -144,18 +151,19 @@ const text = (id, shown = facts(id), mark = '') => row(
 
 // A table. A row has for each column what it sorts by and, if that is something else, what it shows. At first the last column counts, the most first.
 // A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order.
+// If the rows are "ready", they keep the order they have until somebody taps on a column.
 const { compare } = new Intl.Collator('en', { numeric: true })
 const orders = {}
-const table = (address, rows) => {
+const table = (address, rows, ready) => {
   if (!rows.length) return []
   const columns = Object.keys(rows[0]), most = columns.at(-1)
-  const { by, up } = columns.includes(orders[address]?.by) ? orders[address] : { by: most }
+  const { by, up } = columns.includes(orders[address]?.by) ? orders[address] : { by: ready ? '' : most }
   const head = columns.map(name => make('th', make('button', (name == by ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
     orders[address] = { by: name, up: name == by ? !up : name != 'Date' && name != most }
     renew([address])
   } })))
   const value = row => row[by][0]
-  rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
+  if (by) rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
   return [make('table', [make('tr', head), ...rows.map(row => make('tr', Object.values(row).map(cell => make('td', cell.at(-1)))))])]
 }
 const renew = addresses => {
@@ -187,21 +195,12 @@ const line = ({ text, explanation, mentions = [], resources = [] }) => row(
   [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
   explanation ? [make('p', explanation)] : [],
   {})
-// Closed at first, and Less and More leave it alone, so that an entry does not get longer.
-const closed = (title, rows) => rows.length ? [make('details', [make('summary', title), ...rows], { className: 'by-hand' })] : []
-// A text names the entries it is most about first. So the texts that name this one first stand here, and the others are behind "More".
-const toRead = id => {
-  const place = it => Object.keys(does).flatMap(way => resources[it][way]).indexOf(id)
-  const all = texts.filter(it => place(it) >= 0).sort((a, b) => place(a) - place(b)), rows = all.map(id => text(id))
-  const most = all.filter(it => !place(it)).length || all.length
-  return closed(`To read (${all.length})`, [...rows.slice(0, most), ...closed(`More (${all.length - most})`, rows.slice(most))])
-}
 const entry = id => [
   ...(entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent))),
   make('h1', entries[id].name),
   otherNames(id),
   ...under(id).map(child => make('div', link(child))),
-  ...toRead(id),
+  ...(textsOn[id] ? [make('div', make('a', `Resources (${textsOn[id].length}) →`, { href: '#resources/' + id }))] : []),
   ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(line)))
 ]
 
@@ -250,13 +249,43 @@ const results = words => {
 }
 // A text is found by its title, authors, types, platform, year, entries and what it is about, a page of a collection also by its chapter.
 const has = words => id => {
-  const it = resources[id], topics = Object.keys(does).flatMap(way => it[way]).map(id => entries[id].name)
-  const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.type), it.platform, home[id]?.path, it.published?.slice(0, 4), it.about, ...topics].join(' '))
+  const it = resources[id]
+  const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.type), it.platform, home[id]?.path, it.published?.slice(0, 4), it.about, ...topics(id).map(id => entries[id].name)].join(' '))
   return words.every(word => text.includes(' ' + word))
+}
+// The topics to filter by stand in the address: resources/ONE,ANOTHER. A tap on the × takes one out, a tap on one in the list adds it.
+const chosenIn = place => place.startsWith('resources/') ? place.slice(10).split(',').filter(id => textsOn[id]) : []
+const to = chosen => '#resources' + (chosen.length ? '/' + chosen : '')
+// Fuzzy: what is typed can leave out letters, but not mix them up. The fewer it leaves out, the higher the topic stands.
+const closest = typed => {
+  const letters = plain(typed).trim(), pattern = RegExp([...letters].join('.*?'))
+  const size = id => Math.min(...[entries[id].name, ...entries[id].also_known_as].map(name => plain(name).match(pattern)?.[0].length ?? Infinity))
+  return Object.keys(textsOn).sort((a, b) => ids.indexOf(a) - ids.indexOf(b)).filter(id => size(id) <= 2 * letters.length + 2).sort((a, b) => size(a) - size(b))
+}
+let choosing = false
+const filter = (chosen, number) => {
+  const options = make('nav', [])
+  const fill = typed => options.replaceChildren(...closest(typed).filter(id => !chosen.includes(id)).map(id => make('div', make('a', `${entries[id].name} (${textsOn[id].length})`, { href: to([...chosen, id]) }))))
+  fill('')
+  return [
+    make('p', [`${number} texts`, chosen.length ? ' about ' : '', ...joined(chosen.map(id => make('span', [link(id), make('a', '×', { href: to(chosen.filter(it => it != id)), title: 'Remove', className: 'out' })])), ' or ')]),
+    make('details', [
+      make('summary', 'Filter by topic'),
+      make('input', [], { type: 'search', placeholder: 'Find a topic', autocorrect: false, spellcheck: false, oninput() { fill(this.value) }, onkeydown({ key }) { if (key == 'Enter') options.querySelector('a')?.click() } }),
+      options
+    ], { className: 'by-hand filter', open: choosing, ontoggle() { choosing = this.open } })
+  ]
+}
+// With a filter, the texts that are most about these topics come first, because a text names the entries it is most about first.
+const library = (words, place) => {
+  const chosen = chosenIn(place), first = id => Math.min(...chosen.map(it => topics(id).indexOf(it)).filter(at => at >= 0))
+  const found = texts.filter(id => !chosen.length || chosen.some(it => textsOn[it].includes(id))).filter(has(words))
+  if (chosen.length) found.sort((a, b) => first(a) - first(b))
+  return [...filter(chosen, found.length), ...table(place, found.map(textRow()), chosen.length)]
 }
 const find = {
   '': results,
-  resources: words => table('resources', texts.filter(has(words)).map(textRow())),
+  resources: library,
   collections: words => collections.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(id => text(id)))),
   people: words => table('people', everybody.filter(id => words.every(word => plain(people[id].name + ' ' + kinds(id)).includes(' ' + word))).map(personRow))
 }
@@ -281,7 +310,7 @@ more.onclick = () => fold(1)
 const article = rows => make('article', rows)
 const pages = {
   '': () => tree,
-  resources: () => article(find.resources([])),
+  resources: place => article(library([], place)),
   collections: () => article(collections.map(id => make('div', [course(id), about(id)]))),
   people: () => article(find.people([]))
 }
@@ -293,20 +322,20 @@ let last = {}
 
 // The address says what to show, and after a question mark the words to search for in that tab. An address that is gone is searched for, too.
 const show = () => {
-  const [place, typed = pages[place] ? '' : place] = location.hash.slice(1).split('?').map(decodeURIComponent)
+  const [place, typed = pages[place] || place.startsWith('resources/') ? '' : place] = location.hash.slice(1).split('?').map(decodeURIComponent)
   const words = plain(typed).trim(), start = place.split('/')[0]
   tab = find[start] ? start : ''
   for (const a of document.querySelectorAll('header a')) a.ariaCurrent = a.hash.slice(1) == tab ? 'page' : null
   search.value = typed
   // Of all searches only the last one is kept.
-  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: article(find[tab](words.split(' '))) }
-  const view = words.length > 1 ? last.view : kept[place] ??= (pages[place] ?? pages[tab])()
+  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: article(find[tab](words.split(' '), place)) }
+  const view = words.length > 1 ? last.view : kept[place] ??= (pages[place] ?? pages[tab])(place)
   if (!view.isConnected) page.replaceChildren(view)
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
   fold(0)
   scrollTo(0, 0)
 }
-search.oninput = () => location[location.hash.includes('?') ? 'replace' : 'assign'](`#${tab}?` + encodeURIComponent(search.value))
+search.oninput = () => location[location.hash.includes('?') ? 'replace' : 'assign'](`${tab == 'resources' ? to(chosenIn(location.hash.slice(1).split('?')[0])) : '#' + tab}?` + encodeURIComponent(search.value))
 onpopstate = show
 show()
 </script>
