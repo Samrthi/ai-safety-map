@@ -1,0 +1,25 @@
+{
+  "title": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+      "words": 1567
+    }
+  ],
+  "by": [
+    "david-rein",
+    "adam-kaufman"
+  ],
+  "platform": "METR",
+  "published": "2026-10-22",
+  "about": "Reports that a pilot red-teaming exercise found novel vulnerabilities in OpenAI's internal misalignment monitoring, and estimates that 75–94% of agentic internal traffic was eligible for monitoring",
+  "explains": [
+    "red-teaming",
+    "monitoring"
+  ],
+  "comments_on": [
+    "ai-control"
+  ],
+  "evidence_for": []
+}

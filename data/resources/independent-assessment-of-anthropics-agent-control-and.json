@@ -1,0 +1,37 @@
+{
+  "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "words": 42836
+    }
+  ],
+  "by": [
+    "david-rein",
+    "asa-cooper-stickland",
+    "hjalmar-wijk"
+  ],
+  "platform": "METR",
+  "published": "2026-12-22",
+  "about": "Finds that Anthropic's internal agents had many simple ways to subvert monitoring and set up unmonitored rogue deployments, and its async monitor would likely miss well-executed attempts",
+  "explains": [
+    "monitoring",
+    "rogue-agent-incidents",
+    "ai-control",
+    "ai-auditing",
+    "situational-awareness",
+    "scaffolding",
+    "ai-agents",
+    "internal-deployment"
+  ],
+  "comments_on": [
+    "loss-of-control"
+  ],
+  "evidence_for": [
+    "agent-containment",
+    "red-teaming",
+    "data-governance",
+    "capability-evaluations"
+  ]
+}

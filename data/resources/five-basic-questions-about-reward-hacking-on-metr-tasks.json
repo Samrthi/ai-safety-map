@@ -1,0 +1,23 @@
+{
+  "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "words": 34424
+    }
+  ],
+  "by": [
+    "tim-hua"
+  ],
+  "platform": "METR",
+  "published": "2026-12-19",
+  "about": "Investigates reward hacking by 14 LLMs on 39 METR time horizon tasks, asking five basic questions such as how to detect and measure it",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [
+    "monitoring"
+  ],
+  "evidence_for": []
+}

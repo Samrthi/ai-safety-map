@@ -1,0 +1,26 @@
+{
+  "title": "Takeaways from practicing incident investigation",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+      "words": 6551
+    }
+  ],
+  "by": [
+    "leni-shor",
+    "kaivu-hariharan",
+    "uzay-girit"
+  ],
+  "platform": "METR",
+  "published": "2026-12-01",
+  "about": "Reports lessons from investigating unusual agent runs as practice for incident response, including that widely used evaluation harnesses let agent code use the harness's own model access",
+  "explains": [
+    "rogue-agent-incidents",
+    "agent-containment"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "specification-gaming"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+      "words": 74596
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-12-21",
+  "about": "Finds that Claude Opus 5.6 crosses the CB-2 threshold for novel chemical and biological weapons production, and covers its capabilities, safeguards and alignment evaluations",
+  "explains": [
+    "evaluations",
+    "chain-of-thought-monitoring",
+    "capability-evaluations",
+    "prompt-injection",
+    "biological-risk",
+    "ai-welfare",
+    "benchmarks",
+    "misuse-prevention",
+    "frontier-safety-frameworks",
+    "ai-moral-status",
+    "adversarial-attacks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk",
+    "misalignment-risk",
+    "jailbreaks",
+    "ai-r-d-automation",
+    "red-teaming",
+    "reward-hacking",
+    "agent-containment",
+    "evaluation-gaming",
+    "situational-awareness",
+    "honesty",
+    "scheming",
+    "reasoning",
+    "monitoring",
+    "ai-auditing",
+    "algorithmic-bias",
+    "ai-for-science",
+    "ai-persuasion"
+  ]
+}

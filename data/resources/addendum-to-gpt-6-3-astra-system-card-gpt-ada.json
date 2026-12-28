@@ -1,0 +1,35 @@
+{
+  "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://deploymentsafety.openai.com/gpt-ada",
+      "words": 27045
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-12-21",
+  "about": "Finds that GPT-Ada, offered only to vetted enterprises in a limited preview, meets the Critical cybersecurity and High biology and AI self-improvement thresholds under the Preparedness Framework",
+  "explains": [
+    "frontier-safety-frameworks",
+    "biological-risk",
+    "cyber-risk",
+    "evaluations",
+    "jailbreaks",
+    "prompt-injection",
+    "evaluation-gaming",
+    "chain-of-thought-monitoring",
+    "misuse-prevention",
+    "recursive-self-improvement",
+    "model-specifications",
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-r-d-automation",
+    "capability-evaluations"
+  ]
+}

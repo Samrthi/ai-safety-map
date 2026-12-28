@@ -1,0 +1,27 @@
+{
+  "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+      "words": 2581
+    }
+  ],
+  "by": [
+    "megan-kinniment",
+    "manish-shetty",
+    "brian-goodrich"
+  ],
+  "platform": "METR",
+  "published": "2026-12-05",
+  "about": "Argues that differences in models' ability to use multiple output tokens could explain why OpenAI's perplexity shows a trend break while capability indices do not",
+  "explains": [
+    "reasoning",
+    "ai-progress",
+    "pre-training"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations"
+  ]
+}

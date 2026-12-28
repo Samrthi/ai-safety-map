@@ -1,0 +1,39 @@
+{
+  "title": "GPT-6.2 System Card",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+      "words": 33582
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-11-17",
+  "about": "Finds that GPT-6.2 Astra and GPT-6.2 Sol meet the Critical cybersecurity threshold, and that Astra is the first externally released OpenAI model at High for AI self-improvement",
+  "explains": [
+    "frontier-safety-frameworks",
+    "misuse-prevention",
+    "evaluations",
+    "jailbreaks",
+    "prompt-injection",
+    "internal-deployment",
+    "ai-r-d-automation",
+    "biological-risk",
+    "cyber-risk",
+    "propensity-evaluations",
+    "monitoring",
+    "misalignment-risk",
+    "evaluation-gaming",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations",
+    "chain-of-thought-monitoring",
+    "situational-awareness",
+    "hallucination"
+  ]
+}

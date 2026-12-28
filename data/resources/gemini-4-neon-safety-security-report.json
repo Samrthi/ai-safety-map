@@ -1,0 +1,34 @@
+{
+  "title": "Gemini 4 Neon Safety & Security Report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
+      "words": 16075
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2026-11",
+  "about": "Reports that Gemini 4 Neon matches or exceeds Hydrogen and performs comparably to Carbon on severe misuse and prompt injection, while improving alignment and agentic behavior",
+  "explains": [
+    "frontier-safety-frameworks",
+    "evaluations",
+    "misuse-prevention",
+    "prompt-injection",
+    "sycophancy",
+    "ai-agents",
+    "cyber-risk",
+    "cyber-defense",
+    "ai-control",
+    "jailbreaks",
+    "hallucination",
+    "capability-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "loss-of-control"
+  ]
+}

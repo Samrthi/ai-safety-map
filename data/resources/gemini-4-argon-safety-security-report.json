@@ -1,0 +1,47 @@
+{
+  "title": "Gemini 4 Argon Safety & Security Report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+      "words": 61108
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2026-10",
+  "about": "Reports that Google cannot rule out the unmitigated Gemini 4 Argon approaching cyber, biological and stealth capability thresholds, and describes expanded misuse mitigations and agent monitoring",
+  "explains": [
+    "frontier-safety-frameworks",
+    "chain-of-thought-monitoring",
+    "loss-of-control",
+    "misuse-prevention",
+    "monitoring",
+    "scheming",
+    "ai-control",
+    "prompt-injection",
+    "hallucination",
+    "misuse-risk",
+    "sycophancy",
+    "ai-agents",
+    "ai-security"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "evaluations",
+    "situational-awareness",
+    "cyber-risk",
+    "capability-evaluations",
+    "jailbreaks",
+    "red-teaming",
+    "ai-r-d-automation",
+    "biological-risk",
+    "ai-persuasion",
+    "specification-gaming",
+    "cyber-defense"
+  ]
+}

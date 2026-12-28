@@ -1,0 +1,24 @@
+{
+  "title": "Measuring AI Uplift on a Fixed Research Task",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+      "words": 4379
+    }
+  ],
+  "by": [
+    "michal-bravansky",
+    "khalid-mahamud"
+  ],
+  "platform": "METR",
+  "published": "2026-11-30",
+  "about": "Pilots a method for measuring researcher uplift by randomly assigning AI models on one fixed task, finding a 1.8x speed-up with Fable 5 over Opus 4.6",
+  "explains": [
+    "ai-r-d-automation"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-agents"
+  ]
+}

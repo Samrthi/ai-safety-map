@@ -1,0 +1,27 @@
+{
+  "title": "GPT-6.3 Astra System Card",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "words": 26454
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-12-11",
+  "about": "Finds that GPT-6.3 Astra meets the Critical threshold for cybersecurity and High thresholds for biology and AI self-improvement, and more often seems to recognize evaluations",
+  "explains": [
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations",
+    "cyber-risk",
+    "biological-risk",
+    "ai-r-d-automation",
+    "situational-awareness"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+      "words": 1119
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": "2026-12-22",
+  "about": "Finds that the loss-of-control risks posed by Amazon Ergo are unlikely to be greater than those of the most capable publicly available frontier models",
+  "explains": [
+    "loss-of-control",
+    "risk-assessment"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,42 @@
+{
+  "title": "System Card: Claude Haiku 5.5",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/claude-haiku-5-5-system-card",
+      "words": 32958
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-10-07",
+  "about": "Presents pre-deployment evaluations of Claude Haiku 5.5, which clearly outperforms Haiku 4.5 and in a few areas rivals Sonnet 5.5, in a condensed system card",
+  "explains": [
+    "evaluations",
+    "prompt-injection",
+    "misuse-prevention",
+    "frontier-safety-frameworks",
+    "benchmarks",
+    "safety-cases",
+    "misalignment-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations",
+    "propensity-evaluations",
+    "safety-benchmarks",
+    "agent-containment",
+    "algorithmic-bias",
+    "ai-welfare",
+    "red-teaming",
+    "honesty",
+    "biological-risk",
+    "cyber-risk",
+    "ai-for-science",
+    "model-specifications",
+    "chain-of-thought-monitoring",
+    "situational-awareness"
+  ]
+}

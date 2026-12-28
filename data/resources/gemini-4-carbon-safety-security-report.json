@@ -1,0 +1,46 @@
+{
+  "title": "Gemini 4 Carbon Safety & Security Report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+      "words": 22306
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2026-11",
+  "about": "Finds that Gemini 4 Carbon shows no material capability change over Argon, so Google carries over its frontier safety determinations and focuses on hardening cyber misuse protections",
+  "explains": [
+    "frontier-safety-frameworks",
+    "evaluations",
+    "sycophancy",
+    "hallucination",
+    "ai-agents",
+    "adversarial-attacks",
+    "misuse-prevention",
+    "cyber-defense",
+    "ai-control",
+    "ai-security"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "misuse-risk",
+    "jailbreaks",
+    "prompt-injection",
+    "chain-of-thought-monitoring",
+    "situational-awareness",
+    "cyber-risk",
+    "specification-gaming",
+    "scheming",
+    "power-seeking",
+    "loss-of-control",
+    "capability-evaluations",
+    "misalignment-risk",
+    "red-teaming",
+    "biological-risk",
+    "propensity-evaluations"
+  ]
+}

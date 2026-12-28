@@ -1,0 +1,41 @@
+{
+  "title": "Gemini Helium Safety & Security Report",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+      "words": 17372
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2026-12",
+  "about": "Reports that Gemini Helium improves on Hydrogen in indirect prompt injection robustness and agentic alignment benchmarks, with trade-offs such as a higher closed-book hallucination rate",
+  "explains": [
+    "frontier-safety-frameworks",
+    "evaluations",
+    "misuse-prevention",
+    "prompt-injection",
+    "sycophancy",
+    "ai-agents",
+    "adversarial-attacks",
+    "loss-of-control",
+    "ai-security",
+    "cyber-defense",
+    "misuse-risk",
+    "ai-control",
+    "model-weight-security"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "jailbreaks",
+    "hallucination",
+    "biological-risk",
+    "cyber-risk",
+    "red-teaming",
+    "specification-gaming",
+    "misalignment-risk"
+  ]
+}

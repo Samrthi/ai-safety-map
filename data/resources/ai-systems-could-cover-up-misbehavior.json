@@ -1,0 +1,25 @@
+{
+  "title": "AI systems could cover up misbehavior",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://metr.org/blog/2026-10-06-ai-systems-could-cover-up-misbehavior/",
+      "words": 1004
+    }
+  ],
+  "by": [
+    "david-rein"
+  ],
+  "platform": "METR",
+  "published": "2026-10-06",
+  "about": "Argues that AI systems could soon conceal misbehavior by tampering with logs and monitoring, so observability systems must be treated as security-critical infrastructure",
+  "explains": [
+    "monitoring",
+    "deception",
+    "human-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "red-teaming"
+  ]
+}
