@@ -1,0 +1,40 @@
+{
+  "title": "Ryan Greenblatt – What happens once AI can automate AI research?",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/ryan-greenblatt",
+      "minutes": 133
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=-RXD4bTuFTo",
+      "minutes": 133
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "ryan-greenblatt"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-08-11",
+  "about": "Debates whether automating AI research could produce superintelligence within a year, then whether reward hacking extrapolates to takeover and who superintelligences should be aligned to",
+  "explains": [
+    "reward-hacking",
+    "ai-r-d-automation",
+    "recursive-self-improvement",
+    "intelligence-explosion",
+    "loss-of-control",
+    "reinforcement-learning",
+    "algorithmic-progress",
+    "power-seeking"
+  ],
+  "comments_on": [
+    "model-specifications",
+    "alignment-targets",
+    "scheming"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}

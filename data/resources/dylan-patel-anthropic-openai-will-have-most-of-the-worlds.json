@@ -1,0 +1,33 @@
+{
+  "title": "Dylan Patel – Anthropic & OpenAI will have most of the world’s compute by 2028",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/dylan-patel-3",
+      "minutes": 77
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=aV26V1UvkJw",
+      "minutes": 77
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "dylan-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-08-25",
+  "about": "Discusses why two labs may control most usable compute, how compute shifts toward research as self-improvement nears, and whether AI capex could trigger a debt crisis",
+  "explains": [
+    "ai-investment",
+    "concentration-of-power",
+    "compute-hardware",
+    "economic-disruption",
+    "semiconductor-supply-chain",
+    "data-centers",
+    "frontier-labs"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Responding to objections to recursive self-improvement",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/rsiobjections",
+      "minutes": 65
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Em6tbhj9o6A",
+      "minutes": 65
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "max-farrens"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-11-24",
+  "about": "Answers the strongest objections to the case for recursive self-improvement, from verifiable research domains to compute limits, and discusses how takeover and AI motivations might work",
+  "explains": [
+    "ai-r-d-automation",
+    "recursive-self-improvement",
+    "intelligence-explosion",
+    "ai-takeoff",
+    "loss-of-control"
+  ],
+  "comments_on": [
+    "ai-timelines",
+    "multi-agent-risks"
+  ],
+  "evidence_for": [
+    "algorithmic-progress"
+  ]
+}

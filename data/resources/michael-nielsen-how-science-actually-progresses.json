@@ -1,0 +1,28 @@
+{
+  "title": "Michael Nielsen – How science actually progresses",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/michael-nielsen",
+      "minutes": 123
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=myP8UjAM1pk",
+      "minutes": 123
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "michael-nielsen"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-04-07",
+  "about": "Researcher and author Michael Nielsen on how science really makes progress, from slow verification to institutions and credit, and whether AI can speed it up",
+  "explains": [
+    "ai-for-science",
+    "research-culture"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

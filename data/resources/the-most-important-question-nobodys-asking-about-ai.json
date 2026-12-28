@@ -1,0 +1,31 @@
+{
+  "title": "The most important question nobody's asking about AI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.dwarkesh.com/p/dow-anthropic",
+      "words": 4391
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=KBPOTklFTiU",
+      "minutes": 25
+    }
+  ],
+  "by": [
+    "dwarkesh-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-03-11",
+  "about": "Argues AI makes mass surveillance cheap, asks to whom powerful AI workforces should be aligned, and doubts that safety regulation is worth giving governments more power",
+  "explains": [
+    "mass-surveillance",
+    "alignment-targets",
+    "military-ai"
+  ],
+  "comments_on": [
+    "ai-regulation",
+    "concentration-of-power"
+  ],
+  "evidence_for": []
+}

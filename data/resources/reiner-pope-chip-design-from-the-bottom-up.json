@@ -1,0 +1,27 @@
+{
+  "title": "Reiner Pope – Chip design from the bottom up",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/reiner-pope-2",
+      "minutes": 80
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=oIk3R-sMX5o",
+      "minutes": 80
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "reiner-pope"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-05-22",
+  "about": "Chip designer Reiner Pope explains how AI chips are built, from logic gates to systolic arrays, and how GPUs, TPUs and CPUs differ",
+  "explains": [
+    "compute-hardware"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "the elite power struggle over the future of AI",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=5wDwq2STI7s",
+      "minutes": 22
+    }
+  ],
+  "by": [
+    "mateus-de-sousa-shields"
+  ],
+  "platform": "YouTube",
+  "published": "2026-12-17",
+  "about": "Tells how Nvidia's chief won influence over the White House and used it against chip export limits and AI regulation, arguing for building political power",
+  "explains": [
+    "ai-politics",
+    "export-controls",
+    "us-federal-ai-policy"
+  ],
+  "comments_on": [
+    "ai-regulation"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}

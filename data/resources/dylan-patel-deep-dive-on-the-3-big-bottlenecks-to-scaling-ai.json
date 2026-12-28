@@ -1,0 +1,31 @@
+{
+  "title": "Dylan Patel — Deep dive on the 3 big bottlenecks to scaling AI compute",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/dylan-patel",
+      "minutes": 151
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=mDG_Hx3BSUE",
+      "minutes": 151
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "dylan-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-03-13",
+  "about": "Walks through the logic, memory and power bottlenecks limiting AI compute, the economics of labs and foundries, China's chip outlook, and Taiwan risk",
+  "explains": [
+    "semiconductor-supply-chain",
+    "compute-hardware",
+    "data-centers",
+    "ai-investment",
+    "geopolitics-of-ai"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

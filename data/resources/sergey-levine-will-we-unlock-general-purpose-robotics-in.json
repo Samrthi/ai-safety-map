@@ -1,0 +1,33 @@
+{
+  "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "minutes": 71
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
+      "minutes": 71
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "sergey-levine"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-12-22",
+  "about": "Robotics researcher Sergey Levine on whether data, simulation and real-world experience will unlock general-purpose robots, and what physical automation would do to the economy",
+  "explains": [
+    "reinforcement-learning",
+    "ai-applications",
+    "task-time-horizons",
+    "scaling-laws"
+  ],
+  "comments_on": [
+    "economic-disruption",
+    "technological-unemployment"
+  ],
+  "evidence_for": []
+}

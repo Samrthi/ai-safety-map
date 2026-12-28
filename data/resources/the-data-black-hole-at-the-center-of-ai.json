@@ -1,0 +1,28 @@
+{
+  "title": "The data black hole at the center of AI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.dwarkesh.com/p/the-sample-efficiency-black-hole",
+      "words": 1874
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=4pG3SJQPAwk",
+      "minutes": 12
+    }
+  ],
+  "by": [
+    "dwarkesh-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-06-19",
+  "about": "Argues that AI progress comes mainly from more and better training data, while models still learn far less efficiently from data than humans do",
+  "explains": [
+    "pre-training",
+    "intelligence",
+    "training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

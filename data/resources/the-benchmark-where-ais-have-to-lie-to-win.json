@@ -1,0 +1,29 @@
+{
+  "title": "The benchmark where AIs have to lie to win",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.dwarkesh.com/p/clocktower",
+      "words": 4271
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=1NQwfImTseU",
+      "minutes": 18
+    }
+  ],
+  "by": [
+    "dwarkesh-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-11-05",
+  "about": "Shows how frontier models play a social deception game against each other, with examples of convincing bluffing, secret coordination and team reasoning, and how fast they improved",
+  "explains": [
+    "benchmarks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations",
+    "deception"
+  ]
+}

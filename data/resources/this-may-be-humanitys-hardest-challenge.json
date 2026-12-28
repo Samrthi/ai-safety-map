@@ -1,0 +1,24 @@
+{
+  "title": "This May Be Humanity’s Hardest Challenge",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=7wy3xyoXYt8",
+      "minutes": 16
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2026-05-02",
+  "about": "Presents the argument from one book chapter that aligning superintelligence is extremely hard, using analogies to space probes, nuclear reactors and computer security",
+  "explains": [
+    "alignment-difficulty",
+    "existential-risk",
+    "superintelligence",
+    "loss-of-control"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

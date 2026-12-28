@@ -1,0 +1,31 @@
+{
+  "title": "Eric Jang – Building AlphaGo from scratch",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://www.dwarkesh.com/p/eric-jang",
+      "minutes": 157
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=X_ZVSPcZhtw",
+      "minutes": 157
+    }
+  ],
+  "by": [
+    "dwarkesh-patel",
+    "eric-jang"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-05-15",
+  "about": "Researcher Eric Jang rebuilds AlphaGo step by step and compares its self-play and tree search with how language models learn by reinforcement",
+  "explains": [
+    "reinforcement-learning",
+    "scaling-laws"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-r-d-automation",
+    "algorithmic-progress"
+  ]
+}

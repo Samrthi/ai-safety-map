@@ -10,6 +10,11 @@
       "type": "podcast",
       "url": "https://open.spotify.com/episode/5udNjeb56YlfvXjDGnopcz",
       "minutes": 44
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=1NHPDzpfR6Y",
+      "minutes": 44
     }
   ],
   "by": [

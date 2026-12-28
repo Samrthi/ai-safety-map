@@ -10,6 +10,11 @@
       "type": "podcast",
       "url": "https://www.dwarkesh.com/p/openai-huggingface-narration",
       "minutes": 25
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=u15N3l4RT80",
+      "minutes": 25
     }
   ],
   "by": [

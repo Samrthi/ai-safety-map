@@ -1,0 +1,27 @@
+{
+  "title": "Can AI Come Up With Original Ideas?",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Z7dH_Cxx75g",
+      "minutes": 13
+    }
+  ],
+  "by": [
+    "rational-animations"
+  ],
+  "platform": "YouTube",
+  "published": "2026-07-17",
+  "about": "Argues AI can produce original ideas, using interpretability studies, reinforcement learning training and new math results to answer the stochastic-parrot objection",
+  "explains": [
+    "machine-understanding",
+    "history-of-ai",
+    "mechanistic-interpretability",
+    "post-training"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-for-science",
+    "reasoning"
+  ]
+}
