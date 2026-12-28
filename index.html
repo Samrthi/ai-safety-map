@@ -5,9 +5,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>AI safety map</title>
+<script>
+// Dark or light: as the computer has it, until the button in the header says something else.
+const theme = document.documentElement.dataset
+theme.theme = localStorage.theme ?? ''
+</script>
 
 <style>
-:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --blue: light-dark(#0a58ca, #8ab4f8) }
+:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --blue: light-dark(#0a58ca, #8ab4f8); --gray: light-dark(#595959, #adadad); --line: light-dark(#ddd, #444); --open: light-dark(#eaf2fd, #1c2738) }
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }
 body { margin: 1rem; overflow-wrap: break-word }
 header, article { max-width: 38rem; margin: auto }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem }
@@ -16,14 +23,21 @@ header nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-right: auto 
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
 button + button { margin-left: .75rem }
 input { flex: 1 100% }
+/* A sun and a moon in the same place, and only one of them has a color. */
+#light { display: grid; place-items: center; width: 2rem; height: 2rem; padding: 0; border-color: var(--line); border-radius: 50%; line-height: 1; cursor: pointer }
+#light::before, #light::after { grid-area: 1 / 1 }
+#light::before { content: "☀\FE0E"; color: light-dark(var(--gray), transparent) }
+#light::after { content: "☾"; color: light-dark(transparent, var(--gray)) }
+@media (min-width: 40rem) { #light { order: 1 } #search { order: 2 } }
+@media (max-width: 26rem) { header nav { font-size: .9em; column-gap: .75rem } }
 a { color: inherit; text-decoration: none; padding: .6rem 0 }
 a:hover { text-decoration: underline }
 article :is(h1, h2, div, summary, .by-hand) a { color: var(--blue) }
-:is(p, span) > a[href^="#people/"] { padding: .2rem 0; color: inherit; text-decoration: underline #888; text-underline-offset: .2em } /* not blue, so that titles stand out */
+:is(p, span) > a[href^="#people/"], article .text .does a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888; text-underline-offset: .2em } /* not blue, so that titles stand out */
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
 p { margin: 0 }
-p, summary::before, header a:not([aria-current]) { color: light-dark(#595959, #adadad) }
+p, summary::before, header a:not([aria-current]) { color: var(--gray) }
 main > nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
 article > nav, * + table { margin-top: 1rem }
 nav summary ~ * { margin-left: 1.25rem }
@@ -36,7 +50,7 @@ summary { list-style: none; cursor: pointer }
 summary + p { margin-top: -.4rem }
 details > p:last-child { margin-bottom: .4rem }
 table { width: 100%; border-spacing: 0 }
-th, td { padding: 0; text-align: left; vertical-align: top; border-bottom: 1px solid light-dark(#ddd, #444) }
+th, td { padding: 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line) }
 th { position: sticky; top: 0; z-index: 1; background: Canvas; font-weight: normal } /* above every +, or Safari needs seconds to draw a long table */
 td { font-size: .9rem; line-height: 1.4 }
 td:first-child { width: 100%; overflow-wrap: anywhere }
@@ -46,10 +60,29 @@ td:nth-child(2):where(:nth-last-child(2)) { min-width: 7.2rem } /* so that the l
   td:nth-child(2) { min-width: 16rem }
   th, td:nth-child(n+3) { white-space: nowrap }
 }
-td + td { padding: .4rem 0 .4rem .5rem; font-size: .85rem; color: light-dark(#595959, #adadad) }
+td + td { padding: .4rem 0 .4rem .5rem; font-size: .85rem; color: var(--gray) }
 th button { border: 0; padding: .3rem 0; font-size: .85rem; text-align: left }
 th + th button { padding-left: .5rem }
 article:empty::before { content: "Nothing found" }
+/* A collection: chapters are headings, texts are rows between thin lines. What is open has a color. */
+body:has(article > nav) :is(header, article) { max-width: 48rem }
+.chapter { font-weight: 600 }
+.chapter > summary, div.chapter { padding: .4rem 0 }
+.chapter > p, .chapter > summary > p { font-weight: normal; font-size: .85rem }
+article > nav > .chapter { font-size: 1.15rem; margin-top: .75rem }
+article > nav > details.chapter > :not(summary) { font-size: 1rem }
+.chapter[open] + .chapter, .text + .chapter { margin-top: 1rem }
+nav .text { font-weight: normal; padding: .7rem .75rem; border-top: 1px solid var(--line) }
+nav .text > summary { padding: 0 }
+.text p { font-size: .85rem; line-height: 1.5; margin-top: .1rem }
+.text > p { margin: .6rem 0 0 }
+nav .text > summary ~ p { margin-left: 0 }
+.text > .about, .does > span { color: CanvasText }
+.text > .about { font-size: .95rem }
+.text[open], tr:has(.text[open]) { background: var(--open) }
+.does > small { display: block; font-size: inherit }
+@media (max-width: 40rem) { nav .chapter > summary ~ * { margin-left: .75rem } nav .text { padding-inline: .5rem } }
+@media (min-width: 40rem) { nav .does { display: grid; grid-template-columns: 7.5rem 1fr } }
 .filter input { width: 100%; box-sizing: border-box }
 .filter nav { max-height: 16rem; overflow: auto; margin: .4rem 0 0 }
 .out { padding: .3rem .4rem }
@@ -58,6 +91,7 @@ span:has(> .out) { white-space: nowrap }
 
 <header>
   <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a><a href="#people">People</a></nav>
+  <button id="light" aria-label="Dark or light"></button>
   <span><button id="less">Less</button><button id="more">More</button></span>
   <input id="search" type="search" placeholder="Search" autocorrect="off" spellcheck="false">
 </header>
@@ -107,7 +141,7 @@ const joined = (parts, between) => parts.filter(Boolean).flatMap((part, i) => i 
 // A row can be folded if there is something inside it.
 const row = (head, inside, props = { open: true }) => inside.length
   ? make('details', [make('summary', head), ...inside], props)
-  : make('div', head)
+  : make('div', head, { className: props.className ?? '' })
 
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
@@ -120,7 +154,7 @@ const date = written => {
 }
 const names = by => by.map(id => people[id].name)
 const { format } = new Intl.NumberFormat('en', { maximumSignificantDigits: 2 })
-const howLong = ({ words, minutes }) => words ? format(words) + ' words' : minutes ? Math.ceil(minutes) + '\u00a0min' : ''
+const howLong = ({ words, minutes }) => words ? format(words) + '\u00a0words' : minutes ? Math.ceil(minutes) + '\u00a0min' : ''
 // A row names three authors at most. The others are behind the +.
 const authors = (id, { by } = resources[id]) => by.length ? make('span', [...joined(by.slice(0, 3).map(author), ', '), by.length > 3 ? ' and others' : '']) : ''
 const facts = (id, course) => {
@@ -136,18 +170,18 @@ const facts = (id, course) => {
 }
 
 // A text looks the same everywhere. A tap next to its title shows what it is about and what it does for which entries.
-const does = { explains: 'Explains ', comments_on: 'Comments on ', evidence_for: 'Evidence for ' }
+const does = { explains: 'Explains', comments_on: 'Comments on', evidence_for: 'Evidence for' }
 const topics = id => Object.keys(does).flatMap(way => resources[id][way])
 const textsOn = {}
 for (const id of texts) for (const topic of topics(id)) (textsOn[topic] ??= []).push(id)
 const text = (id, shown = facts(id), mark = '') => row(
   [make('a', resources[id].title + mark, { href: main(id).url }), make('p', joined(Object.values(shown).flat(), ' · '))],
   [
-    ...(resources[id].about ? [make('p', resources[id].about)] : []),
-    ...Object.keys(does).filter(way => resources[id][way].length).map(way => make('p', [does[way], ...joined(resources[id][way].map(link), ', ')])),
-    ...(resources[id].by.length > 3 ? [make('p', ['Other authors: ', ...joined(resources[id].by.slice(3).map(author), ', ')])] : [])
+    ...(resources[id].about ? [make('p', resources[id].about, { className: 'about' })] : []),
+    ...[...Object.keys(does).map(way => [does[way], resources[id][way].map(link)]), ['Other authors', resources[id].by.slice(3).map(author)]]
+      .filter(([, links]) => links.length).map(([what, links]) => make('p', [make('small', what + ' '), make('span', joined(links, ', '))], { className: 'does' }))
   ],
-  { className: 'by-hand' })
+  { className: 'by-hand text' })
 
 // A table. A row has for each column what it sorts by and, if that is something else, what it shows. At first the last column counts, the most first.
 // A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order.
@@ -200,11 +234,13 @@ const entry = id => [
   make('h1', entries[id].name),
   otherNames(id),
   ...under(id).map(child => make('div', link(child))),
-  ...(textsOn[id] ? [make('div', make('a', `Resources (${textsOn[id].length}) →`, { href: '#resources/' + id }))] : []),
+  ...(textsOn[id] ? [make('div', inTable(id, textsOn[id].length))] : []),
   ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(line)))
 ]
 
 const course = id => make('a', lists[id].title, { href: '#collections/' + id })
+// The link to the texts of an entry or a collection in the Resources tab.
+const inTable = (filter, number) => make('a', `Resources (${number}) →`, { href: '#resources/' + filter })
 const about = (id, updated) => {
   const all = textsOf(lists[id]), pages = all.filter(text => own(text, id)).length, external = all.length - pages
   return make('p', joined([lists[id].by.length && joined(lists[id].by.map(author), ', '), pages && pages + ' pages', external && external + ' external texts\u00a0↗', updated], ' · '))
@@ -215,12 +251,13 @@ const inside = (part, course) => [
   ...part.resources.filter(id => main(id).url != part.link).map(id => text(id, facts(id, course), own(id, course) ? '' : '\u00a0↗')),
   ...part.chapters.map(chapter => row(chapter.link
     ? [make('a', chapter.title, { href: chapter.link }), ...chapter.resources.filter(id => main(id).url == chapter.link).map(id => make('p', howLong(main(id))))]
-    : chapter.title == 'Optional' ? `Optional (${chapter.resources.length})` : chapter.title, inside(chapter, course)))
+    : chapter.title == 'Optional' ? `Optional (${chapter.resources.length})` : chapter.title, inside(chapter, course), { open: true, className: 'chapter' }))
 ]
 const collection = id => [
   make('p', [make('a', 'Collections', { href: '#collections' }), ' › ']),
   make('h1', make('a', lists[id].title, { href: lists[id].link })),
   about(id, 'list updated ' + date(lists[id].checked_on)),
+  make('div', inTable('in:' + id, textsOf(lists[id]).length)),
   make('nav', inside(lists[id], id))
 ]
 
@@ -253,35 +290,46 @@ const has = words => id => {
   const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.type), it.platform, home[id]?.path, it.published?.slice(0, 4), it.about, ...topics(id).map(id => entries[id].name)].join(' '))
   return words.every(word => text.includes(' ' + word))
 }
-// The topics to filter by stand in the address: resources/ONE,ANOTHER. A tap on the × takes one out, a tap on one in the list adds it.
-const chosenIn = place => place.startsWith('resources/') ? place.slice(10).split(',').filter(id => textsOn[id]) : []
+// The texts can be filtered by topics, and by collections, which have "in:" before their ID. The chosen ones stand in the address: resources/ONE,ANOTHER.
+const filters = {}
+for (const id of collections) filters['in:' + id] = { page: course(id), names: [lists[id].title], texts: textsOf(lists[id]) }
+for (const id of ids) if (textsOn[id]) filters[id] = { page: link(id), names: [entries[id].name, ...entries[id].also_known_as], texts: textsOn[id] }
+const within = id => id.startsWith('in:')
+const chosenIn = place => place.startsWith('resources/') ? place.slice(10).split(',').filter(id => filters[id]) : []
 const to = chosen => '#resources' + (chosen.length ? '/' + chosen : '')
-// Fuzzy: what is typed can leave out letters, but not mix them up. The fewer it leaves out, the higher the topic stands.
+// Fuzzy: what is typed can leave out letters, but not mix them up. The fewer it leaves out, the higher the name stands.
 const closest = typed => {
   const letters = plain(typed).trim(), pattern = RegExp([...letters].join('.*?'))
-  const size = id => Math.min(...[entries[id].name, ...entries[id].also_known_as].map(name => plain(name).match(pattern)?.[0].length ?? Infinity))
-  return Object.keys(textsOn).sort((a, b) => ids.indexOf(a) - ids.indexOf(b)).filter(id => size(id) <= 2 * letters.length + 2).sort((a, b) => size(a) - size(b))
+  const size = id => Math.min(...filters[id].names.map(name => plain(name).match(pattern)?.[0].length ?? Infinity))
+  return Object.keys(filters).filter(id => size(id) <= 1.5 * letters.length + 2).sort((a, b) => size(a) - size(b))
 }
 let choosing = false
 const filter = (chosen, number) => {
   const options = make('nav', [])
-  const fill = typed => options.replaceChildren(...closest(typed).filter(id => !chosen.includes(id)).map(id => make('div', make('a', `${entries[id].name} (${textsOn[id].length})`, { href: to([...chosen, id]) }))))
+  // A tap on a name in the list adds it, a tap on the × behind a chosen one takes it out.
+  const fill = typed => options.replaceChildren(...closest(typed).filter(id => !chosen.includes(id)).map(id =>
+    make('div', make('a', `${filters[id].names[0]}${within(id) ? ', collection' : ''} (${filters[id].texts.length})`, { href: to([...chosen, id]) }))))
+  const some = (word, group) => group.length ? [word, ...joined(group.map(id =>
+    make('span', [filters[id].page.cloneNode(true), make('a', '×', { href: to(chosen.filter(it => it != id)), title: 'Remove', className: 'out' })])), ' or ')] : []
   fill('')
   return [
-    make('p', [`${number} texts`, chosen.length ? ' about ' : '', ...joined(chosen.map(id => make('span', [link(id), make('a', '×', { href: to(chosen.filter(it => it != id)), title: 'Remove', className: 'out' })])), ' or ')]),
+    make('p', [`${number} texts`, ...some(' about ', chosen.filter(id => !within(id))), ...some(' in ', chosen.filter(within))]),
     make('details', [
-      make('summary', 'Filter by topic'),
-      make('input', [], { type: 'search', placeholder: 'Find a topic', autocorrect: false, spellcheck: false, oninput() { fill(this.value) }, onkeydown({ key }) { if (key == 'Enter') options.querySelector('a')?.click() } }),
+      make('summary', 'Filter by topic or collection'),
+      make('input', [], { type: 'search', placeholder: 'Find a topic or collection', autocorrect: false, spellcheck: false, oninput() { fill(this.value) }, onkeydown({ key }) { if (key == 'Enter') options.querySelector('a')?.click() } }),
       options
     ], { className: 'by-hand filter', open: choosing, ontoggle() { choosing = this.open } })
   ]
 }
-// With a filter, the texts that are most about these topics come first, because a text names the entries it is most about first.
+// The texts that are most about the chosen topics come first, because a text names the entries it is most about first. A collection on its own keeps its order.
 const library = (words, place) => {
-  const chosen = chosenIn(place), first = id => Math.min(...chosen.map(it => topics(id).indexOf(it)).filter(at => at >= 0))
-  const found = texts.filter(id => !chosen.length || chosen.some(it => textsOn[it].includes(id))).filter(has(words))
-  if (chosen.length) found.sort((a, b) => first(a) - first(b))
-  return [...filter(chosen, found.length), ...table(place, found.map(textRow()), chosen.length)]
+  const chosen = chosenIn(place), about = chosen.filter(id => !within(id)), from = chosen.filter(within)
+  const fits = (id, group) => !group.length || group.some(it => filters[it].texts.includes(id))
+  const found = texts.filter(id => fits(id, about) && fits(id, from)).filter(has(words))
+  const first = id => Math.min(...about.map(it => topics(id).indexOf(it)).filter(at => at >= 0))
+  if (about.length) found.sort((a, b) => first(a) - first(b))
+  else if (from.length == 1) found.sort((a, b) => filters[from[0]].texts.indexOf(a) - filters[from[0]].texts.indexOf(b))
+  return [...filter(chosen, found.length), ...table(place, found.map(textRow()), about.length || from.length == 1)]
 }
 const find = {
   '': results,
@@ -303,6 +351,7 @@ const fold = step => {
   view.dataset.levels = levels
   all.forEach(details => details.open = !details.matches('details '.repeat(levels)))
 }
+light.onclick = () => localStorage.theme = theme.theme = (theme.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) == 'dark' ? 'light' : 'dark'
 less.onclick = () => fold(-1)
 more.onclick = () => fold(1)
 
@@ -311,7 +360,7 @@ const article = rows => make('article', rows)
 const pages = {
   '': () => tree,
   resources: place => article(library([], place)),
-  collections: () => article(collections.map(id => make('div', [course(id), about(id)]))),
+  collections: () => article(make('nav', collections.map(id => make('div', [course(id), about(id), inTable('in:' + id, textsOf(lists[id]).length)], { className: 'text' })))),
   people: () => article(find.people([]))
 }
 for (const id of ids) pages[id] = () => article(entry(id))
