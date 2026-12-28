@@ -4,7 +4,7 @@
   "by": [
     "bluedot-impact"
   ],
-  "checked_on": "2026-12-26",
+  "checked_on": "2026-12-28",
   "resources": [],
   "chapters": [
     {
@@ -290,7 +290,9 @@
               "resources": [
                 "how-i-work",
                 "do-not-surrender-to-the-tech-tree",
+                "agi-governance-bibliography",
                 "recommendations-for-people-getting-into-technical-ai",
+                "statecraft",
                 "ai-policy-in-the-us-government"
               ],
               "chapters": []

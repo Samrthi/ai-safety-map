@@ -42,7 +42,10 @@
         {
           "id": "basin-of-corrigibility",
           "text": "Basin of corrigibility",
-          "explanation": "Hope that an AI that is roughly correctable will help to make itself more so"
+          "explanation": "Hope that an AI that is roughly correctable will help to make itself more so",
+          "resources": [
+            "corrigibility"
+          ]
         },
         {
           "id": "limited-optimization",

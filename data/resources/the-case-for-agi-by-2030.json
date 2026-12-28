@@ -1,10 +1,10 @@
 {
-  "title": "The case for AGI by 2030",
+  "title": "Will we have AGI by 2030?",
   "links": [
     {
       "type": "learning material",
       "url": "https://80000hours.org/ai/guide/when-will-agi-arrive/",
-      "words": 10262
+      "words": 12906
     },
     {
       "type": "podcast",
@@ -16,7 +16,7 @@
     "benjamin-todd"
   ],
   "platform": "80,000 Hours",
-  "published": "2025-03-21",
+  "published": "2026-10-23",
   "about": "Argues that AGI, a system that beats humans at almost all cognitive tasks, is plausible by 2030",
   "explains": [
     "agi",

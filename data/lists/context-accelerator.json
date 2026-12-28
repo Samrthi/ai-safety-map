@@ -4,7 +4,7 @@
   "by": [
     "lens-academy"
   ],
-  "checked_on": "2026-12-26",
+  "checked_on": "2026-12-28",
   "resources": [],
   "chapters": [
     {
@@ -1021,6 +1021,7 @@
                     "sycophancy-to-subterfuge-investigating-reward-tampering-in",
                     "should-we-fear-supersmart-robots",
                     "corrigibility-paper",
+                    "corrigibility",
                     "236-max-harms-on-why-teaching-ai-right-from-wrong-could-get",
                     "task-directed-agi",
                     "evaluating-the-historical-value-misspecification-argument",

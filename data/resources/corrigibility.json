@@ -1,0 +1,23 @@
+{
+  "title": "Corrigibility",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://ai-alignment.com/corrigibility-3039e668638",
+      "words": 1905
+    }
+  ],
+  "by": [
+    "paul-christiano"
+  ],
+  "platform": "Paul Christiano",
+  "published": "2017-06-10",
+  "about": "Argues that an AI that wants to stay correctable will make itself more so, so alignment is a broad target and not a narrow one",
+  "explains": [
+    "corrigibility"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": []
+}

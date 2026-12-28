@@ -1,0 +1,28 @@
+{
+  "title": "AGI Governance Bibliography",
+  "links": [
+    {
+      "type": "website",
+      "url": "https://bibliography.mintresearch.org/"
+    }
+  ],
+  "by": [
+    "seth-lazar"
+  ],
+  "platform": "MINT Lab",
+  "published": "2026-09-11",
+  "about": "Lists 545 texts on governing AGI, sorted by topic, and sums up each in a few sentences",
+  "explains": [
+    "governments",
+    "agi",
+    "agent-governance",
+    "ai-timelines",
+    "loss-of-control",
+    "military-ai",
+    "geopolitics-of-ai",
+    "technical-ai-governance",
+    "ai-moral-status"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}
