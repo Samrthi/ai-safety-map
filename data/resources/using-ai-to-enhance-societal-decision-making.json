@@ -1,0 +1,29 @@
+{
+  "title": "Using AI to enhance societal decision making",
+  "links": [
+    {
+      "type": "learning material",
+      "url": "https://80000hours.org/problem-profiles/ai-enhanced-decision-making/",
+      "words": 4460
+    },
+    {
+      "type": "podcast",
+      "url": "https://open.spotify.com/episode/4rgYakewoBBdGnpHC7wFHt",
+      "minutes": 31
+    }
+  ],
+  "by": [
+    "zershaaneh-qureshi"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2025-09-17",
+  "about": "Argues that AI tools for thinking and coordination could improve how society makes decisions, and weighs the risks of speeding them up",
+  "explains": [
+    "ai-applications",
+    "society"
+  ],
+  "comments_on": [
+    "misuse-risk"
+  ],
+  "evidence_for": []
+}

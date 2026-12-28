@@ -1,0 +1,16 @@
+{
+  "name": "AI Whistleblower Initiative",
+  "types": [
+    "advocacy-group"
+  ],
+  "link": "https://aiwi.org/",
+  "picture": null,
+  "works_on": [
+    "whistleblowing"
+  ],
+  "about": "Nonprofit that connects insiders of AI companies with lawyers and other support when they want to raise concerns",
+  "sources": [
+    "https://aiwi.org/",
+    "https://aiwi.org/about/"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Conflating value alignment and intent alignment is causing confusion",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/83TbrDxvQwkLuiuxk/conflating-value-alignment-and-intent-alignment-is-causing-1",
+      "words": 1425
+    }
+  ],
+  "by": [
+    "seth-herd"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2024-09-05",
+  "about": "Argues that people talk past each other because alignment means two things, an AI with human values or an AI that follows certain people's instructions",
+  "explains": [
+    "alignment-targets",
+    "alignment-research",
+    "corrigibility"
+  ],
+  "comments_on": [
+    "alignment-difficulty",
+    "goals"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "The Ditchley Foundation",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.ditchley.com/",
+  "picture": null,
+  "works_on": [
+    "data-governance",
+    "geopolitics-of-ai"
+  ],
+  "about": "UK foundation that brings leaders together for confidential talks on democracy, security and technology",
+  "sources": [
+    "https://www.ditchley.com/",
+    "https://www.ditchley.com/our-purpose/our-mission",
+    "https://www.ditchley.com/current-focus"
+  ]
+}

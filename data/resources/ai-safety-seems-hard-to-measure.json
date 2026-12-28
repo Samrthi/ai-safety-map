@@ -1,0 +1,31 @@
+{
+  "title": "AI Safety Seems Hard to Measure",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.cold-takes.com/ai-safety-seems-hard-to-measure/",
+      "words": 5774
+    },
+    {
+      "type": "podcast",
+      "url": "https://www.buzzsprout.com/1851795/episodes/11838542-ai-safety-seems-hard-to-measure",
+      "minutes": 22
+    }
+  ],
+  "by": [
+    "holden-karnofsky"
+  ],
+  "platform": "Cold Takes",
+  "published": "2022-12-08",
+  "about": "Explains through four problems why AI that looks safe in tests may not be safe, such as deception or different behavior once it has power",
+  "explains": [
+    "alignment-difficulty",
+    "evaluation-validity",
+    "deception",
+    "scheming",
+    "misalignment-risk",
+    "evaluation-gaming"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

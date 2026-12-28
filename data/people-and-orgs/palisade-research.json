@@ -1,0 +1,23 @@
+{
+  "name": "Palisade Research",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://palisaderesearch.org/",
+  "picture": null,
+  "works_on": [
+    "loss-of-control",
+    "misuse-risk",
+    "evaluations",
+    "specification-gaming",
+    "advocacy"
+  ],
+  "about": "Nonprofit that studies the strategic abilities and motivations of AI agents, to warn of losing control over them",
+  "sources": [
+    "https://palisaderesearch.org/",
+    "https://palisaderesearch.org/about",
+    "https://palisaderesearch.org/about/",
+    "https://palisaderesearch.org/research/badllama",
+    "https://palisaderesearch.org/research"
+  ]
+}

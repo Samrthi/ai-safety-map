@@ -1,0 +1,33 @@
+{
+  "title": "Why Silicon Valley can’t slow down AI on its own",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/ai-slowdown-why-how/",
+      "minutes": 21
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=XQQjCU7VLFo",
+      "minutes": 21
+    }
+  ],
+  "by": [
+    "luisa-rodriguez"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-10-27",
+  "about": "Argues that AI companies cannot slow down on their own, and compares what governments could do, from safety checkpoints and compute limits to a global pause",
+  "explains": [
+    "pacing",
+    "ai-race-dynamics",
+    "global-moratorium",
+    "compute-governance",
+    "ai-r-d-automation",
+    "us-china-relations"
+  ],
+  "comments_on": [
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

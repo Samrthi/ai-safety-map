@@ -1,0 +1,27 @@
+{
+  "title": "Position: Align AI to Our Aspirations, Not Our Flaws",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2606.13755",
+      "words": 7069
+    }
+  ],
+  "by": [
+    "nikita-kazeev",
+    "bui-nhat-huyen-phan"
+  ],
+  "platform": "arXiv",
+  "published": "2026-06-11",
+  "about": "Argues that AI should not copy average human preferences but keep to a fixed floor of competence, accuracy, honesty and lawfulness, with room for different values above it",
+  "explains": [
+    "alignment-targets",
+    "honesty",
+    "sycophancy"
+  ],
+  "comments_on": [
+    "human-values",
+    "reinforcement-learning-from-human-feedback"
+  ],
+  "evidence_for": []
+}

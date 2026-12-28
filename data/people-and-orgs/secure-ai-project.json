@@ -1,0 +1,17 @@
+{
+  "name": "Secure AI Project",
+  "types": [
+    "advocacy-group"
+  ],
+  "link": "https://secureaiproject.org/",
+  "picture": null,
+  "works_on": [
+    "advocacy",
+    "ai-governance-in-the-united-states"
+  ],
+  "about": "US group that develops and campaigns for policies to reduce the risk of severe harm from advanced AI",
+  "sources": [
+    "https://secureaiproject.org/",
+    "https://secureaiproject.org/about/"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "AI Safety Index, Winter 2026",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf",
+      "words": 93670
+    }
+  ],
+  "by": [
+    "future-of-life-institute"
+  ],
+  "platform": "Future of Life Institute",
+  "published": "2026-12",
+  "about": "Grades eleven frontier AI companies on risk assessment, safety frameworks, current harms, existential safety, governance and information sharing",
+  "explains": [
+    "frontier-labs",
+    "whistleblowing",
+    "corporate-governance",
+    "evaluations",
+    "internal-deployment",
+    "transparency",
+    "incident-reporting",
+    "model-specifications",
+    "military-ai",
+    "ai-regulation",
+    "monitoring",
+    "safety-benchmarks",
+    "industry-self-regulation",
+    "ai-r-d-automation",
+    "ai-governance-in-china",
+    "risk-communication",
+    "ai-control"
+  ],
+  "comments_on": [
+    "frontier-safety-frameworks",
+    "loss-of-control"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "cyber-risk",
+    "alignment-research"
+  ]
+}

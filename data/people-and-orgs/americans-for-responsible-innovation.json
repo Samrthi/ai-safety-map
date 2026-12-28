@@ -1,0 +1,23 @@
+{
+  "name": "Americans for Responsible Innovation",
+  "types": [
+    "advocacy-group"
+  ],
+  "link": "https://ari.us/",
+  "picture": null,
+  "works_on": [
+    "governments",
+    "advocacy",
+    "misuse-risk",
+    "data-centers",
+    "emotional-dependence-on-ai"
+  ],
+  "about": "US nonprofit, founded in 2023, that pushes for AI policy in the public interest",
+  "sources": [
+    "https://ari.us/",
+    "https://ari.us/about/",
+    "https://ari.us/about-us/",
+    "https://ari.us/research/the-data-center-fair-deal/",
+    "https://ari.us/research/"
+  ]
+}

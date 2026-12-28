@@ -1,0 +1,22 @@
+{
+  "title": "\"AI Alignment\" is a Dangerously Overloaded Term",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/sy4whuaczvLsn9PNc/ai-alignment-is-a-dangerously-overloaded-term",
+      "words": 935
+    }
+  ],
+  "by": [
+    "roko"
+  ],
+  "platform": "LessWrong",
+  "published": "2023-12-15",
+  "about": "Argues that “AI alignment” mixes two problems, making an AI do what its makers intend and choosing good goals for it, and names them aimability and goalcraft",
+  "explains": [
+    "alignment-research",
+    "alignment-targets"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

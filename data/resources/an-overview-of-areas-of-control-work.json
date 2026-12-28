@@ -1,0 +1,31 @@
+{
+  "title": "An overview of areas of control work",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://redwoodresearch.substack.com/p/an-overview-of-areas-of-control-work",
+      "words": 8299
+    },
+    {
+      "type": "podcast",
+      "url": "https://open.spotify.com/episode/5RRn1NIws6BuusuBL2Uwot",
+      "minutes": 55
+    }
+  ],
+  "by": [
+    "ryan-greenblatt"
+  ],
+  "platform": "Redwood Research",
+  "published": "2025-04-09",
+  "about": "Surveys the areas of AI control research and engineering that seem useful, from evaluations and monitoring to human auditing and security",
+  "explains": [
+    "ai-control",
+    "ai-security",
+    "evaluation-methods",
+    "human-oversight",
+    "capability-evaluations",
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

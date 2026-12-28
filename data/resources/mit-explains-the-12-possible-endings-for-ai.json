@@ -1,0 +1,27 @@
+{
+  "title": "MIT Explains the 12 Possible Endings for AI",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=FLcrvMfHUJM",
+      "minutes": 36
+    }
+  ],
+  "by": [
+    "drew-spartz"
+  ],
+  "platform": "YouTube",
+  "published": "2026-03-29",
+  "about": "Presents Max Tegmark's twelve scenarios for life after superintelligence, from extinction and surveillance to shared abundance",
+  "explains": [
+    "existential-risk",
+    "ai-futures",
+    "mass-surveillance",
+    "alignment-difficulty",
+    "human-extinction"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "nuclear-risk"
+  ]
+}

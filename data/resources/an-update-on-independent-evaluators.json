@@ -1,0 +1,23 @@
+{
+  "title": "An update on independent evaluators",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "words": 1015
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-10-15",
+  "about": "How Anthropic gives outside evaluators such as METR deep access and the right to publish, and why other labs should do the same",
+  "explains": [
+    "ai-auditing",
+    "evaluations",
+    "transparency"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

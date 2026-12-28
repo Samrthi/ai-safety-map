@@ -1,0 +1,22 @@
+{
+  "name": "Institute for Progress",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://ifp.org/",
+  "picture": null,
+  "works_on": [
+    "governments",
+    "ai-r-d-automation",
+    "verification",
+    "pacing",
+    "ai-for-science"
+  ],
+  "about": "US think tank on innovation policy: science, immigration, biotechnology, infrastructure and emerging technology",
+  "sources": [
+    "https://ifp.org/",
+    "https://ifp.org/about/",
+    "https://ifp.org/preparing-for-ai-research-automation/",
+    "https://ifp.org/picking-the-right-challenges-for-genesis-mission/"
+  ]
+}

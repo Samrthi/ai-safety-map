@@ -1,0 +1,27 @@
+{
+  "title": "Taking a responsible path to AGI",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://deepmind.google/discover/blog/taking-a-responsible-path-to-agi/",
+      "words": 1548
+    }
+  ],
+  "by": [
+    "anca-dragan",
+    "rohin-shah",
+    "four-flynn",
+    "shane-legg"
+  ],
+  "platform": "Google DeepMind",
+  "published": "2025-04-02",
+  "about": "Summarizes Google DeepMind's approach to AGI safety and security, with its measures against misuse and misalignment",
+  "explains": [
+    "misalignment-risk",
+    "agi",
+    "misuse-risk",
+    "scalable-oversight"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

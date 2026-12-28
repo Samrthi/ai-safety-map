@@ -21,7 +21,11 @@
         {
           "id": "frontiermath",
           "text": "FrontierMath",
-          "explanation": "Epoch AI's research-level mathematics problems"
+          "explanation": "Epoch AI's research-level mathematics problems",
+          "resources": [
+            "frontiermath-a-benchmark-for-evaluating-advanced",
+            "frontiermath-tiers-1-4"
+          ]
         },
         {
           "id": "humanity-s-last-exam-hle",

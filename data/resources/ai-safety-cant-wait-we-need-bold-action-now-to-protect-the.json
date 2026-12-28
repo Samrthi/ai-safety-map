@@ -1,0 +1,27 @@
+{
+  "title": "AI safety can’t wait—We need bold action now to protect the public",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "words": 4937
+    }
+  ],
+  "by": [
+    "brad-smith"
+  ],
+  "platform": "Microsoft",
+  "published": "2026-12-08",
+  "about": "Proposes five steps against AI risks, from legal limits on dangerous capabilities and mandatory evaluations to identity checks for cloud customers and international cooperation",
+  "explains": [],
+  "comments_on": [
+    "ai-regulation",
+    "misuse-risk",
+    "international-cooperation",
+    "loss-of-control",
+    "misuse-prevention"
+  ],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

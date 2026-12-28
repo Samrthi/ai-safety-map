@@ -1,0 +1,28 @@
+{
+  "title": "Catastrophic AI misuse",
+  "links": [
+    {
+      "type": "learning material",
+      "url": "https://80000hours.org/problem-profiles/catastrophic-ai-misuse/",
+      "words": 3064
+    },
+    {
+      "type": "podcast",
+      "url": "https://open.spotify.com/episode/41eI8JjpmjtfAOw6btcwa7",
+      "minutes": 18
+    }
+  ],
+  "by": [
+    "80-000-hours"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2025-06-24",
+  "about": "How advanced AI could help create bioweapons, cyberweapons and new weapons of mass destruction, and which measures could reduce that risk",
+  "explains": [
+    "misuse-risk",
+    "ai-for-science",
+    "biological-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

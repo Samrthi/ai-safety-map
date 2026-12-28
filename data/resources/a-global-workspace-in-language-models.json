@@ -1,0 +1,33 @@
+{
+  "title": "A global workspace in language models",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.anthropic.com/research/global-workspace",
+      "words": 5140
+    },
+    {
+      "type": "podcast",
+      "url": "https://www.buzzsprout.com/2037297/episodes/19455871-a-global-workspace-in-language-models-by-wesg",
+      "minutes": 33
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-07-06",
+  "about": "Finds a small set of internal patterns in Claude that works like a global workspace for silent reasoning, and what this means for monitoring and consciousness",
+  "explains": [
+    "interpretability",
+    "mechanistic-interpretability",
+    "model-internals"
+  ],
+  "comments_on": [
+    "ai-consciousness"
+  ],
+  "evidence_for": [
+    "reasoning",
+    "monitoring"
+  ]
+}

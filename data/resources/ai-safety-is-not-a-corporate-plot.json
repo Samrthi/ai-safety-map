@@ -1,0 +1,31 @@
+{
+  "title": "AI Safety Is Not A Corporate Plot",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.astralcodexten.com/p/ai-safety-is-not-a-corporate-plot",
+      "words": 3157
+    },
+    {
+      "type": "podcast",
+      "url": "https://sscpodcast.libsyn.com/ai-safety-is-not-a-corporate-plot",
+      "minutes": 23
+    }
+  ],
+  "by": [
+    "scott-alexander"
+  ],
+  "platform": "Astral Codex Ten",
+  "published": "2026-10-15",
+  "about": "Argues against the claim that AI companies warn of extinction to sell products or win regulation, using expert surveys, history and market reactions",
+  "explains": [
+    "ai-risk-skepticism",
+    "history-of-ai-safety"
+  ],
+  "comments_on": [
+    "misconceptions"
+  ],
+  "evidence_for": [
+    "existential-risk"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Machine Intelligence Research Institute",
+  "types": [
+    "research-organisation",
+    "advocacy-group"
+  ],
+  "link": "https://intelligence.org/",
+  "picture": null,
+  "works_on": [
+    "global-moratorium",
+    "technical-ai-governance",
+    "alignment-research",
+    "advocacy"
+  ],
+  "about": "Nonprofit that helped found the field of AI alignment and now works to prevent the creation of superintelligence",
+  "sources": [
+    "https://intelligence.org/",
+    "https://intelligence.org/about/",
+    "https://intelligence.org/research/"
+  ]
+}

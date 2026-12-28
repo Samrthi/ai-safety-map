@@ -1,0 +1,30 @@
+{
+  "title": "A proposal for better informing the public about loss-of-control risks from frontier AI development",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/",
+      "words": 3613
+    }
+  ],
+  "by": [
+    "metr"
+  ],
+  "platform": "METR",
+  "published": "2026-10-14",
+  "about": "Proposes voluntary outside assessments that tell the public how likely frontier AI companies are to lose control of their internal AI systems",
+  "explains": [
+    "loss-of-control",
+    "ai-r-d-automation"
+  ],
+  "comments_on": [
+    "transparency",
+    "risk-assessment",
+    "ai-auditing"
+  ],
+  "evidence_for": [
+    "monitoring",
+    "misalignment-risk",
+    "rogue-agent-incidents"
+  ]
+}

@@ -78,7 +78,10 @@
         {
           "id": "proof-of-the-riemann-hypothesis-with-claude-2026",
           "text": "Proof of the Riemann hypothesis with Claude (2026)",
-          "explanation": "A mathematician at Anthropic and Claude presented a proof of a problem open since 1859; so far only a computer has checked it"
+          "explanation": "A mathematician at Anthropic and Claude presented a proof of a problem open since 1859; so far only a computer has checked it",
+          "resources": [
+            "lean-verification-of-the-riemann-hypothesis"
+          ]
         }
       ]
     },

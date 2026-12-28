@@ -178,7 +178,10 @@
         {
           "id": "first-use-of-asl-3-anthropic-2025",
           "text": "First use of ASL-3 (Anthropic, 2025)",
-          "explanation": "ASL-3 was switched on for the first time in May 2025"
+          "explanation": "ASL-3 was switched on for the first time in May 2025",
+          "resources": [
+            "activating-ai-safety-level-3-protections"
+          ]
         },
         {
           "id": "first-high-biological-risk-openai-2025",

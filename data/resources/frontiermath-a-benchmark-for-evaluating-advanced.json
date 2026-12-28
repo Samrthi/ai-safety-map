@@ -1,0 +1,49 @@
+{
+  "title": "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2411.04872",
+      "words": 16860
+    }
+  ],
+  "by": [
+    "elliot-glazer",
+    "ege-erdil",
+    "tamay-besiroglu",
+    "diego-chicharro",
+    "evan-chen",
+    "alex-gunning",
+    "caroline-falkman-olsson",
+    "jean-stanislas-denain",
+    "anson-ho",
+    "emily-de-oliveira-santos",
+    "olli-jarviniemi",
+    "matthew-barnett",
+    "robert-sandler",
+    "matej-vrzala",
+    "jaime-sevilla",
+    "qiuyu-ren",
+    "elizabeth-pratt",
+    "lionel-levine",
+    "grant-barkley",
+    "natalie-stewart",
+    "bogdan-grechuk",
+    "tetiana-grechuk",
+    "shreepranav-varma-enugandla",
+    "mark-wildon"
+  ],
+  "platform": "arXiv",
+  "published": "2024-11-07",
+  "about": "Introduces a benchmark of unpublished research-level math problems, checked automatically, of which AI models solved less than 2 percent in 2024",
+  "explains": [
+    "benchmarks",
+    "evaluations",
+    "reasoning",
+    "evaluation-validity"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "capability-evaluations"
+  ]
+}

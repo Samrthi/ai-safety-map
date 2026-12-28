@@ -1,0 +1,28 @@
+{
+  "title": "Does AI Progress Have a Speed Limit?",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://asteriskmag.com/issues/10/does-ai-progress-have-a-speed-limit",
+      "words": 5466
+    }
+  ],
+  "by": [
+    "ajeya-cotra",
+    "arvind-narayanan"
+  ],
+  "platform": "Asterisk",
+  "published": "2025-04-28",
+  "about": "Ajeya Cotra and Arvind Narayanan debate whether real-world testing, costs and slow adoption limit how fast AI develops",
+  "explains": [
+    "ai-takeoff",
+    "generalization"
+  ],
+  "comments_on": [
+    "ai-diffusion",
+    "ai-agents",
+    "open-weight-models",
+    "ai-progress"
+  ],
+  "evidence_for": []
+}

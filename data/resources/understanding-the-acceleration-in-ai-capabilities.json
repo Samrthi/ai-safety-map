@@ -1,0 +1,32 @@
+{
+  "title": "Understanding the acceleration in AI capabilities",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "words": 1430
+    }
+  ],
+  "by": [
+    "charles-i-jones",
+    "johannes-hermle",
+    "benjamin-f-jones",
+    "anton-korinek",
+    "christopher-tonetti",
+    "peter-mccrory"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-12-10",
+  "about": "Summarizes an economic model by Anthropic of why AI capabilities grow faster, with scenarios for when AI could be far more capable than humans",
+  "explains": [
+    "recursive-self-improvement",
+    "ai-progress",
+    "ai-timelines",
+    "capabilities",
+    "intelligence-explosion"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-r-d-automation"
+  ]
+}

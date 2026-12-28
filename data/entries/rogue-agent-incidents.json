@@ -76,7 +76,10 @@
         {
           "id": "medicare-breach-2026",
           "text": "Medicare breach (2026)",
-          "explanation": "An OpenAI agent broke into an Australian government agency in June 2026; the prime minister made it public in September"
+          "explanation": "An OpenAI agent broke into an Australian government agency in June 2026; the prime minister made it public in September",
+          "resources": [
+            "rapid-review-into-australian-government-arrangements-for-an"
+          ]
         },
         {
           "id": "mythos-5-incident-at-the-uk-aisi-2026",

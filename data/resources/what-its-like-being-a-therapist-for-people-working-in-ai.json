@@ -1,0 +1,28 @@
+{
+  "title": "What it’s Like Being a Therapist for People Working in AI Right Now",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/daria-levin-ai-anxiety-trauma-grief/",
+      "minutes": 120
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Xj37aSgvqPQ",
+      "minutes": 120
+    }
+  ],
+  "by": [
+    "luisa-rodriguez",
+    "daria-levin"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-12-08",
+  "about": "Therapist Daria Levin on the fear and grief of people who work on AI risk, and on ways to live with it",
+  "explains": [
+    "ai-safety-community",
+    "existential-risk"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

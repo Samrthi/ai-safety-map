@@ -1,0 +1,29 @@
+{
+  "title": "#254 – Max Nadeau on recruiting founders for a new wave of AI safety nonprofits",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/max-nadeau-project-tailwind-technical-ai-grants/",
+      "minutes": 64
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=_UXQxcDzHBs",
+      "minutes": 64
+    }
+  ],
+  "by": [
+    "zershaaneh-qureshi",
+    "max-nadeau"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-09-17",
+  "about": "Why technical AI safety needs more nonprofit founders, which organizations are missing, and when founding one beats working inside an AI company",
+  "explains": [
+    "field-building"
+  ],
+  "comments_on": [
+    "frontier-labs"
+  ],
+  "evidence_for": []
+}

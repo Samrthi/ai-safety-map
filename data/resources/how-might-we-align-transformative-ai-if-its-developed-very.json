@@ -1,0 +1,31 @@
+{
+  "title": "How might we align transformative AI if it’s developed very soon?",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/rCJQAkPTEypGjSJ8X/how-might-we-align-transformative-ai-if-it-s-developed-very",
+      "words": 13217
+    }
+  ],
+  "by": [
+    "holden-karnofsky"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2022-08-29",
+  "about": "How a leading AI company could try to align transformative AI if it were developed very soon, which properties to train for and how to test them",
+  "explains": [
+    "misalignment-risk",
+    "alignment-research",
+    "interpretability",
+    "scalable-oversight",
+    "robustness",
+    "ai-control",
+    "reinforcement-learning-from-human-feedback",
+    "deception",
+    "ai-security"
+  ],
+  "comments_on": [
+    "alignment-difficulty"
+  ],
+  "evidence_for": []
+}

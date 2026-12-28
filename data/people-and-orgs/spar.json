@@ -1,0 +1,19 @@
+{
+  "name": "SPAR",
+  "types": [
+    "field-building"
+  ],
+  "link": "https://sparai.org/",
+  "picture": null,
+  "works_on": [
+    "field-building",
+    "alignment-research",
+    "ai-control",
+    "technical-ai-governance"
+  ],
+  "about": "Remote three-month fellowship in which people work with mentors on projects in AI safety, policy and field-building",
+  "sources": [
+    "https://sparai.org/",
+    "https://sparai.org/projects/sp27/"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Foundation for American Innovation",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.thefai.org/",
+  "picture": null,
+  "works_on": [
+    "ai-governance-in-the-united-states"
+  ],
+  "about": "US think tank on technology policy, from AI and biotechnology to energy",
+  "sources": [
+    "https://www.thefai.org/",
+    "https://www.thefai.org/about-us"
+  ]
+}

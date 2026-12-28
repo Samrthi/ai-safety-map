@@ -1,0 +1,26 @@
+{
+  "title": "Deconfusing Corrigibility",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.alignmentforum.org/posts/f8R3B2zqqTJZjSAsm/deconfusing-corrigibility",
+      "words": 15101
+    }
+  ],
+  "by": [
+    "anson-berns"
+  ],
+  "platform": "Alignment Forum",
+  "published": "2026-10-17",
+  "about": "Argues that corrigibility means respect for human authority over reserved powers, and proves limits on how likely an agent with this goal is to overstep them",
+  "explains": [
+    "corrigibility",
+    "decision-theory"
+  ],
+  "comments_on": [
+    "alignment-targets",
+    "human-oversight",
+    "moral-uncertainty"
+  ],
+  "evidence_for": []
+}

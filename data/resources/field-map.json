@@ -1,0 +1,23 @@
+{
+  "title": "Field map",
+  "links": [
+    {
+      "type": "website",
+      "url": "https://aisafety.com/map",
+      "words": 11780
+    }
+  ],
+  "by": [
+    "aisafety-com"
+  ],
+  "platform": null,
+  "published": "2026-12-28",
+  "about": "A map of the organizations, programs, funders, communities and media in AI safety, with a short description of each",
+  "explains": [
+    "ai-safety-community",
+    "ai-safety-field",
+    "field-building"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

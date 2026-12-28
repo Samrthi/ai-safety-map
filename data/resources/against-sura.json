@@ -1,0 +1,38 @@
+{
+  "title": "Against SURA",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/xikGZ8fuhdG6DApAo/against-sura",
+      "words": 9950
+    },
+    {
+      "type": "podcast",
+      "url": "https://www.buzzsprout.com/2037297/episodes/20052857-against-sura-by-scott-alexander",
+      "minutes": 53
+    }
+  ],
+  "by": [
+    "scott-alexander"
+  ],
+  "platform": "LessWrong",
+  "published": "2026-10-31",
+  "about": "Argues that AI companies should not simply stop and raise awareness, but keep a plan to spend their lead on safety if a global pause fails",
+  "explains": [
+    "global-moratorium",
+    "ai-race-dynamics",
+    "endgame-strategies"
+  ],
+  "comments_on": [
+    "concentration-of-power",
+    "us-china-relations",
+    "frontier-labs",
+    "advocacy",
+    "alignment-difficulty",
+    "ai-politics",
+    "prioritization"
+  ],
+  "evidence_for": [
+    "forecasting"
+  ]
+}

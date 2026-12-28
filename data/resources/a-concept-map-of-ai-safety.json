@@ -1,0 +1,48 @@
+{
+  "title": "A concept map of AI safety",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://safeaigermany.org/concept-map/",
+      "words": 8356
+    }
+  ],
+  "by": [
+    "david-williams-king"
+  ],
+  "platform": "Safe AI Germany",
+  "published": null,
+  "about": "Sorts the core concepts of AI safety into foundations, threat models, alignment approaches, evaluation and governance, with key texts and open problems for each",
+  "explains": [
+    "ai-risk",
+    "evaluations",
+    "alignment-research",
+    "specification-gaming",
+    "mesa-optimization",
+    "scheming",
+    "loss-of-control",
+    "international-cooperation",
+    "interpretability",
+    "scalable-oversight",
+    "corrigibility",
+    "misuse-risk",
+    "ai-control",
+    "reinforcement-learning-from-human-feedback",
+    "reward-hacking",
+    "compute-governance",
+    "eliciting-latent-knowledge",
+    "situational-awareness",
+    "adversarial-attacks",
+    "goal-misgeneralization",
+    "multi-agent-risks",
+    "gradual-disempowerment",
+    "frontier-safety-frameworks",
+    "recursive-self-improvement",
+    "alignment-targets",
+    "propensity-evaluations",
+    "evaluation-validity",
+    "agent-foundations"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

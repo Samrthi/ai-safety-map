@@ -1,0 +1,23 @@
+{
+  "title": "Neurons vs AI: They’re Nothing Alike",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=I6PC8f8GRtU",
+      "minutes": 14
+    }
+  ],
+  "by": [
+    "charles-simon"
+  ],
+  "platform": "YouTube",
+  "published": "2025-08-19",
+  "about": "Argues that artificial neural networks work very differently from the brain, which uses timed spikes, and suggests ways of learning closer to it",
+  "explains": [
+    "neural-networks"
+  ],
+  "comments_on": [
+    "machine-learning"
+  ],
+  "evidence_for": []
+}

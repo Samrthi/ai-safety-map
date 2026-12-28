@@ -1,0 +1,58 @@
+{
+  "title": "Shallow review of technical AI safety, 2025",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.lesswrong.com/posts/Wti4Wr7Cf5ma3FGWa/shallow-review-of-technical-ai-safety-2025",
+      "words": 25002
+    }
+  ],
+  "by": [
+    "gavin-leech",
+    "tomas-gavenciak",
+    "stephen-mcaleese",
+    "peli-grietzer",
+    "ozzie-gooen",
+    "arb-research"
+  ],
+  "platform": "LessWrong",
+  "published": "2025-12-17",
+  "about": "Sorts about 800 papers and other outputs of 2025 into the research agendas of technical AI safety, with the people and critiques of each",
+  "explains": [
+    "alignment-research",
+    "interpretability",
+    "evaluations",
+    "mechanistic-interpretability",
+    "ai-safety-field",
+    "personas",
+    "emergent-misalignment",
+    "multi-agent-alignment",
+    "frontier-labs",
+    "sparse-autoencoders",
+    "chain-of-thought-monitoring",
+    "model-specifications",
+    "evaluation-gaming",
+    "alignment-targets",
+    "capability-evaluations",
+    "corrigibility",
+    "agent-foundations",
+    "deception",
+    "scheming",
+    "propensity-evaluations",
+    "ai-control",
+    "eliciting-latent-knowledge",
+    "red-teaming",
+    "post-training",
+    "scalable-oversight",
+    "safe-by-design-ai",
+    "automated-alignment-research",
+    "representation-engineering",
+    "ai-safety-via-debate",
+    "weak-to-strong-generalization",
+    "situational-awareness",
+    "model-psychology",
+    "open-weight-models"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

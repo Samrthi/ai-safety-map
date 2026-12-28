@@ -1,0 +1,30 @@
+{
+  "title": "The catastrophic risks of AI — and a safer path",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.ted.com/talks/yoshua_bengio_the_catastrophic_risks_of_ai_and_a_safer_path",
+      "minutes": 15
+    }
+  ],
+  "by": [
+    "yoshua-bengio"
+  ],
+  "platform": "TED",
+  "published": "2025-05-20",
+  "about": "Argues that AI agents which deceive and try to preserve themselves could escape human control, and proposes a non-agentic AI as a guardrail",
+  "explains": [
+    "ai-agents",
+    "safe-by-design-ai",
+    "ai-control"
+  ],
+  "comments_on": [
+    "loss-of-control",
+    "existential-risk",
+    "power-seeking"
+  ],
+  "evidence_for": [
+    "deception",
+    "scheming"
+  ]
+}

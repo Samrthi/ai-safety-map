@@ -1,0 +1,27 @@
+{
+  "title": "How to use your career to make AI go well",
+  "links": [
+    {
+      "type": "learning material",
+      "url": "https://80000hours.org/ai/",
+      "words": 4963
+    }
+  ],
+  "by": [
+    "80-000-hours"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2025-04-28",
+  "about": "Argues that advanced AI could arrive soon and bring catastrophic risks, and shows which careers could help reduce them",
+  "explains": [
+    "ai-risk",
+    "field-building",
+    "agi",
+    "ai-timelines",
+    "ai-risk-skepticism"
+  ],
+  "comments_on": [
+    "existential-risk"
+  ],
+  "evidence_for": []
+}

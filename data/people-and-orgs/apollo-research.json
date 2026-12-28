@@ -1,0 +1,21 @@
+{
+  "name": "Apollo Research",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.apolloresearch.ai/",
+  "picture": null,
+  "works_on": [
+    "scheming",
+    "evaluations",
+    "monitoring",
+    "technical-ai-governance",
+    "loss-of-control"
+  ],
+  "about": "Studies and tests frontier AI for scheming, which means secretly pursuing goals of its own",
+  "sources": [
+    "https://www.apolloresearch.ai/",
+    "https://www.apolloresearch.ai/about",
+    "https://www.apolloresearch.ai/research"
+  ]
+}

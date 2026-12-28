@@ -1,0 +1,33 @@
+{
+  "title": "The avalanche that hit math is coming for AI development",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.dwarkesh.com/p/rsi",
+      "words": 8779
+    },
+    {
+      "type": "podcast",
+      "url": "https://open.spotify.com/episode/5udNjeb56YlfvXjDGnopcz",
+      "minutes": 44
+    }
+  ],
+  "by": [
+    "dwarkesh-patel"
+  ],
+  "platform": "Dwarkesh Podcast",
+  "published": "2026-11-13",
+  "about": "Argues that AI will soon automate AI research, as it has begun to do in math, and that superintelligence could arrive by 2030",
+  "explains": [
+    "ai-r-d-automation",
+    "recursive-self-improvement",
+    "superintelligence",
+    "ai-timelines",
+    "intelligence-explosion",
+    "ai-takeoff",
+    "reinforcement-learning",
+    "pre-training"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

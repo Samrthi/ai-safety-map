@@ -1,0 +1,24 @@
+{
+  "title": "Disentangling AI Alignment: A Structured Taxonomy Beyond Safety and Ethics",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/2506.06286",
+      "words": 6073
+    }
+  ],
+  "by": [
+    "kevin-baum"
+  ],
+  "platform": "arXiv",
+  "published": "2025-05-02",
+  "about": "Sorts kinds of AI alignment by aim (such as safety, ethics or law), by outcome or way of acting, and by whether one person or a group counts",
+  "explains": [
+    "alignment-research",
+    "alignment-targets",
+    "ethics",
+    "ai-safety-field"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

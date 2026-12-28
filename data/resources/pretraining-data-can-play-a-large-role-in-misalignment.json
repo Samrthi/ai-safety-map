@@ -1,0 +1,40 @@
+{
+  "title": "Pretraining data can play a large role in misalignment",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "words": 12447
+    }
+  ],
+  "by": [
+    "jacob-goldman-wetzler",
+    "eric-easley",
+    "grace-l",
+    "neil-rathi",
+    "matthew-jagielski",
+    "yijin-hua",
+    "jonathan-hayase",
+    "aditya-singh",
+    "monty-evans",
+    "wes-gurnee",
+    "harish-kamath",
+    "daryl-s",
+    "thomas-steinke",
+    "adam-jermyn",
+    "zihan-wang",
+    "arthur-conmy",
+    "nina-panickssery"
+  ],
+  "platform": "Alignment Science Blog",
+  "published": "2026-12-09",
+  "about": "Argues with experiments on base models that pretraining data contributes to misalignment, and recommends filtering it",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "pre-training",
+    "misalignment-risk",
+    "situational-awareness",
+    "scheming"
+  ]
+}

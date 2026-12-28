@@ -1,0 +1,15 @@
+{
+  "name": "Alignment Research Center",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.alignment.org/",
+  "picture": null,
+  "works_on": [
+    "alignment-research"
+  ],
+  "about": "Nonprofit that works on the theory of alignment, at the moment on mechanistic explanations of how neural networks behave",
+  "sources": [
+    "https://www.alignment.org/"
+  ]
+}

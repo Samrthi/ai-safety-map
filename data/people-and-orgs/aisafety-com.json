@@ -1,0 +1,17 @@
+{
+  "name": "AISafety.com",
+  "types": [
+    "field-building"
+  ],
+  "link": "https://www.aisafety.com/",
+  "picture": null,
+  "works_on": [
+    "field-building"
+  ],
+  "about": "Small nonprofit that keeps lists of events, courses, communities, funders and organisations in AI safety",
+  "sources": [
+    "https://www.aisafety.com/",
+    "https://www.aisafety.com/about",
+    "https://aisafety.com/about"
+  ]
+}

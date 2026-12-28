@@ -1,0 +1,25 @@
+{
+  "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+  "links": [
+    {
+      "type": "policy document",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "words": 615
+    }
+  ],
+  "by": [
+    "office-of-the-national-cyber-director",
+    "national-security-agency-nsa",
+    "cisa"
+  ],
+  "platform": "CISA",
+  "published": "2026-12-02",
+  "about": "US cyber agencies warn that frontier models can solve hard math problems behind current encryption, and describe a joint response of government and industry",
+  "explains": [
+    "cyber-risk",
+    "cyber-defense",
+    "us-federal-ai-policy"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -220,7 +220,10 @@
         {
           "id": "stop-unilaterally-and-raise-awareness-sura",
           "text": "Stop unilaterally and raise awareness (SURA)",
-          "explanation": "Plan that a company halts by itself and says why; much debated in 2026"
+          "explanation": "Plan that a company halts by itself and says why; much debated in 2026",
+          "resources": [
+            "against-sura"
+          ]
         },
         {
           "id": "dry-tinder",

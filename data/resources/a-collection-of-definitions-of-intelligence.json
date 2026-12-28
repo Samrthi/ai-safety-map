@@ -1,0 +1,22 @@
+{
+  "title": "A Collection of Definitions of Intelligence",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://arxiv.org/abs/0706.3639",
+      "words": 3057
+    }
+  ],
+  "by": [
+    "shane-legg",
+    "marcus-hutter"
+  ],
+  "platform": "arXiv",
+  "published": "2007-06-25",
+  "about": "Collects about 70 definitions of intelligence from dictionaries, psychologists and AI researchers and sums them up as the ability to achieve goals in many environments",
+  "explains": [
+    "intelligence"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

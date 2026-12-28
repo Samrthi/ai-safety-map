@@ -1,0 +1,20 @@
+{
+  "name": "Encode",
+  "types": [
+    "advocacy-group"
+  ],
+  "link": "https://encodeai.org/",
+  "picture": null,
+  "works_on": [
+    "governments",
+    "advocacy",
+    "corporate-governance",
+    "deepfakes",
+    "nuclear-risk"
+  ],
+  "about": "US advocacy group that campaigns for laws on AI safety and builds coalitions for them",
+  "sources": [
+    "https://encodeai.org/",
+    "https://encodeai.org/priorities/"
+  ]
+}

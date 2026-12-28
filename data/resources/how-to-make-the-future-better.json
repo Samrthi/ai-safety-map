@@ -1,0 +1,33 @@
+{
+  "title": "How to Make the Future Better",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.forethought.org/research/how-to-make-the-future-better",
+      "words": 9872
+    },
+    {
+      "type": "podcast",
+      "url": "https://open.spotify.com/episode/2kCnRnMFmT5eHuYMkAoSe6",
+      "minutes": 60
+    }
+  ],
+  "by": [
+    "william-macaskill"
+  ],
+  "platform": "Forethought",
+  "published": "2025-08-03",
+  "about": "Lists concrete ways to improve the long-run future after AGI, such as preventing autocracy, slowing the intelligence explosion and settling the rights of AIs",
+  "explains": [
+    "positive-futures",
+    "concentration-of-power",
+    "intelligence-explosion",
+    "pacing",
+    "alignment-research",
+    "geopolitics-of-ai"
+  ],
+  "comments_on": [
+    "ai-moral-status"
+  ],
+  "evidence_for": []
+}

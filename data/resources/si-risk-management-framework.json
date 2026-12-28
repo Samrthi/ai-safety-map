@@ -1,0 +1,22 @@
+{
+  "title": "SI Risk Management Framework",
+  "links": [
+    {
+      "type": "policy document",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "words": 421
+    }
+  ],
+  "by": [
+    "nist"
+  ],
+  "platform": "NIST",
+  "published": "2026-12-18",
+  "about": "A voluntary draft framework from NIST for managing the risks of superintelligent AI, as an update of its AI Risk Management Framework of 2023",
+  "explains": [
+    "us-federal-ai-policy",
+    "risk-assessment"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

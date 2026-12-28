@@ -1,0 +1,26 @@
+{
+  "title": "An Opinionated Evals Reading List",
+  "links": [
+    {
+      "type": "post",
+      "url": "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
+      "words": 3737
+    }
+  ],
+  "by": [
+    "apollo-research"
+  ],
+  "platform": "Apollo Research",
+  "published": "2024-08-15",
+  "about": "A commented reading list on AI evaluations, covering agents, benchmarks, the science of evals, red teaming and governance",
+  "explains": [
+    "evaluations",
+    "benchmarks",
+    "evaluation-validity",
+    "reinforcement-learning-from-human-feedback",
+    "ai-agents",
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

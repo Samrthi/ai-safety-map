@@ -1,0 +1,27 @@
+{
+  "title": "Is Anthropic on the cusp of RSI? Inside the redacted METR report",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.org/podcast/episodes/metr-anthropic-recursive-self-improvement-rsi/",
+      "minutes": 15
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=P6-_knLbuuk",
+      "minutes": 15
+    }
+  ],
+  "by": [
+    "luisa-rodriguez"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-11-12",
+  "about": "What a METR report on Anthropic says about how much AI already speeds up AI research, how sure this is, and what governments could do",
+  "explains": [
+    "ai-r-d-automation",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

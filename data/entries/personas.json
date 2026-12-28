@@ -159,7 +159,10 @@
         {
           "id": "talker-and-doer",
           "text": "Talker and doer",
-          "explanation": "The part of a model that explains itself doesn't control the acting part"
+          "explanation": "The part of a model that explains itself doesn't control the acting part",
+          "resources": [
+            "the-talker-does-not-control-the-doer-in-current-ais"
+          ]
         },
         {
           "id": "personage",

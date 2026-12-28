@@ -1,0 +1,33 @@
+{
+  "title": "Recursive self-improvement and the pace of AI progress",
+  "links": [
+    {
+      "type": "paper",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04",
+      "words": 16208
+    }
+  ],
+  "by": [
+    "charles-i-jones",
+    "johannes-hermle",
+    "benjamin-f-jones",
+    "anton-korinek",
+    "christopher-tonetti",
+    "peter-mccrory"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-12-10",
+  "about": "Uses an economic model to explain the recent acceleration in AI capabilities, forecast superhuman AI and estimate how much pacing could delay it",
+  "explains": [
+    "recursive-self-improvement",
+    "pacing",
+    "intelligence-explosion",
+    "ai-progress",
+    "ai-r-d-automation",
+    "ai-timelines",
+    "ai-takeoff",
+    "capability-evaluations"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

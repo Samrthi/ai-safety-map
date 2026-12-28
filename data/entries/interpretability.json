@@ -180,7 +180,10 @@
         {
           "id": "global-workspace-in-language-models",
           "text": "Global workspace in language models",
-          "explanation": "Reportable concepts share one inner space"
+          "explanation": "Reportable concepts share one inner space",
+          "resources": [
+            "a-global-workspace-in-language-models"
+          ]
         },
         {
           "id": "falsifiable-interpretability",

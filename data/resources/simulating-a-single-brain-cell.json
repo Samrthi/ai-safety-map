@@ -1,0 +1,23 @@
+{
+  "title": "Simulating a single brain cell",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=GkiITbgu0V0",
+      "minutes": 34
+    }
+  ],
+  "by": [
+    "justin-helps"
+  ],
+  "platform": "YouTube",
+  "published": "2025-09-27",
+  "about": "Explains how a single artificial neuron works and learns by gradient descent, and why one neuron alone cannot solve problems such as XOR",
+  "explains": [
+    "neural-networks",
+    "training",
+    "machine-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

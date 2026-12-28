@@ -1,0 +1,32 @@
+{
+  "title": "4 Ways to Advance Transparency in Frontier AI Development",
+  "links": [
+    {
+      "type": "article",
+      "url": "https://time.com/collections/time100-voices/7086285/ai-transparency-measures/",
+      "words": 1216
+    },
+    {
+      "type": "podcast",
+      "url": "https://askwhocastsai.substack.com/p/4-ways-to-advance-transparency-in",
+      "minutes": 9
+    }
+  ],
+  "by": [
+    "dean-w-ball",
+    "daniel-kokotajlo"
+  ],
+  "platform": "TIME",
+  "published": "2024-10-15",
+  "about": "Argues for four transparency measures in frontier AI: disclosing new capabilities, publishing model specifications and safety cases, and protecting whistleblowers",
+  "explains": [
+    "transparency",
+    "model-specifications",
+    "safety-cases"
+  ],
+  "comments_on": [
+    "us-state-ai-laws",
+    "whistleblowing"
+  ],
+  "evidence_for": []
+}

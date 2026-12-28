@@ -1,0 +1,26 @@
+{
+  "title": "Dear OpenAI, Anthropic and Google Employees",
+  "links": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=NzBelP6Srgo",
+      "minutes": 25
+    }
+  ],
+  "by": [
+    "ai-in-context"
+  ],
+  "platform": "YouTube",
+  "published": "2026-12-08",
+  "about": "Asks employees of AI companies to question their work, using the story of Joseph Rotblat, who left the atomic bomb project for reasons of conscience",
+  "explains": [
+    "nuclear-risk"
+  ],
+  "comments_on": [
+    "ai-race-dynamics",
+    "existential-risk",
+    "loss-of-control",
+    "ai-timelines"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Redwood Research",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.redwoodresearch.org/",
+  "picture": null,
+  "works_on": [
+    "ai-control",
+    "alignment-research",
+    "evaluations",
+    "misalignment-risk"
+  ],
+  "about": "Nonprofit that researches how to manage AI systems that might act against their developers, and introduced the field of AI control",
+  "sources": [
+    "https://www.redwoodresearch.org/",
+    "https://www.redwoodresearch.org/research/ai-control",
+    "https://www.redwoodresearch.org/research"
+  ]
+}

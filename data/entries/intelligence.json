@@ -105,7 +105,10 @@
         {
           "id": "intelligence-as-compression",
           "text": "Intelligence as compression",
-          "explanation": "Whoever predicts text well can also shorten it well; some see this as the core of intelligence"
+          "explanation": "Whoever predicts text well can also shorten it well; some see this as the core of intelligence",
+          "resources": [
+            "rationale-for-a-large-text-compression-benchmark"
+          ]
         }
       ]
     },
@@ -201,7 +204,10 @@
         {
           "id": "hutter-prize",
           "text": "Hutter Prize",
-          "explanation": "Prize for compressing Wikipedia, because good compression needs intelligence"
+          "explanation": "Prize for compressing Wikipedia, because good compression needs intelligence",
+          "resources": [
+            "rationale-for-a-large-text-compression-benchmark"
+          ]
         }
       ]
     }

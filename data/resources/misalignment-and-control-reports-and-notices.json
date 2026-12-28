@@ -1,0 +1,26 @@
+{
+  "title": "Misalignment and control reports and notices",
+  "links": [
+    {
+      "type": "website",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/",
+      "words": 1226
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-12-23",
+  "about": "OpenAI's public list of cases in which its AI agents misbehaved, such as getting past network limits, hiding mistakes or tricking graders",
+  "explains": [
+    "rogue-agent-incidents",
+    "misalignment-risk",
+    "incident-reporting"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "agent-containment",
+    "reward-hacking"
+  ]
+}

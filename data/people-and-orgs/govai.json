@@ -1,0 +1,21 @@
+{
+  "name": "GovAI",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.governance.ai/",
+  "picture": null,
+  "works_on": [
+    "governments",
+    "technical-ai-governance",
+    "misuse-risk",
+    "recursive-self-improvement",
+    "economic-disruption"
+  ],
+  "about": "Think tank that helps governments and companies handle the transition to advanced AI, with research and fellowships",
+  "sources": [
+    "https://www.governance.ai/",
+    "https://www.governance.ai/about-us",
+    "https://www.governance.ai/research"
+  ]
+}

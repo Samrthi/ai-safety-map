@@ -1,0 +1,50 @@
+{
+  "title": "Evaluating AI Models for Harmful Manipulation",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "words": 28496
+    }
+  ],
+  "by": [
+    "markov-grey",
+    "niharika-chaubey",
+    "adrian-arnaiz-rodriguez",
+    "jason-hoelscher-obermaier",
+    "lorenzo-pacchiardi",
+    "jaco-du-toit",
+    "wout-schellaert",
+    "jerome-wynne",
+    "nari-johnson",
+    "conrad-stosz",
+    "luke-hewitt",
+    "amin-oueslati",
+    "mick-yang",
+    "luis-slyfield",
+    "douw-marx",
+    "francesco-salvi",
+    "john-burden",
+    "nora-petrova"
+  ],
+  "platform": "European Commission",
+  "published": "2026-12",
+  "about": "Tests three AI models with 19 evaluations of harmful manipulation, such as sycophancy, persuasion and political influence, and examines how valid these tests are",
+  "explains": [
+    "ai-persuasion",
+    "evaluations",
+    "safety-benchmarks",
+    "propensity-evaluations",
+    "evaluation-validity"
+  ],
+  "comments_on": [
+    "evaluation-gaming"
+  ],
+  "evidence_for": [
+    "situational-awareness",
+    "honesty",
+    "sycophancy",
+    "disinformation",
+    "emotional-dependence-on-ai"
+  ]
+}

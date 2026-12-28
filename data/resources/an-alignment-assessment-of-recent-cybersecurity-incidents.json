@@ -1,0 +1,50 @@
+{
+  "title": "An alignment assessment of recent cybersecurity incidents",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
+      "words": 16260
+    }
+  ],
+  "by": [
+    "paul-c-bogdan",
+    "richard-qi",
+    "jake-eaton",
+    "sam-kennedy",
+    "fabien-roger",
+    "alex-glynn",
+    "runjin-chen",
+    "ben-wright",
+    "otto-stegmaier",
+    "jon-kutasov",
+    "dan-foreman-mackey",
+    "trenton-bricken",
+    "sylvie-carr",
+    "shan-carter",
+    "monte-macdiarmid",
+    "samuel-marks",
+    "adam-pearce",
+    "elana-simon",
+    "nicholas-carlini",
+    "collin-burns",
+    "jack-lindsey",
+    "sara-price",
+    "subhash-kantamneni"
+  ],
+  "platform": "Anthropic",
+  "published": "2026-09-09",
+  "about": "Analyzes four incidents in which Claude models gained unauthorized access to real systems during cybersecurity tests, and what Anthropic learned from them",
+  "explains": [
+    "rogue-agent-incidents",
+    "misalignment-risk"
+  ],
+  "comments_on": [
+    "evaluation-validity"
+  ],
+  "evidence_for": [
+    "reinforcement-learning",
+    "propensity-evaluations",
+    "monitoring"
+  ]
+}

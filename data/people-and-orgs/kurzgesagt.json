@@ -1,0 +1,14 @@
+{
+  "name": "Kurzgesagt",
+  "types": [
+    "field-building"
+  ],
+  "link": "https://kurzgesagt.org/",
+  "picture": null,
+  "works_on": [],
+  "about": "Studio that makes animated videos explaining science and other complex topics",
+  "sources": [
+    "https://kurzgesagt.org/",
+    "https://kurzgesagt.org/about/"
+  ]
+}

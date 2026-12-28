@@ -1,0 +1,16 @@
+{
+  "name": "Mathlib Initiative",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://mathlib-initiative.org/",
+  "picture": null,
+  "works_on": [
+    "ai-for-science"
+  ],
+  "about": "Programme of Renaissance Philanthropy that supports Mathlib, the shared library of mathematics written in Lean",
+  "sources": [
+    "https://mathlib-initiative.org/",
+    "https://mathlib-initiative.org/about/"
+  ]
+}

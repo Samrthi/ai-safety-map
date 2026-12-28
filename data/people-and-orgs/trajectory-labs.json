@@ -1,0 +1,16 @@
+{
+  "name": "Trajectory Labs",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.trajectorylabs.com/",
+  "picture": null,
+  "works_on": [
+    "evaluations",
+    "adversarial-attacks"
+  ],
+  "about": "Company that builds evaluations, tests the safeguards of frontier models and makes datasets for safety",
+  "sources": [
+    "https://www.trajectorylabs.com/"
+  ]
+}

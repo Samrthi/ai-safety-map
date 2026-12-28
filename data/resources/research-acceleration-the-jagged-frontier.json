@@ -1,0 +1,25 @@
+{
+  "title": "Research acceleration: The jagged frontier",
+  "links": [
+    {
+      "type": "report",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "words": 4314
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "platform": "OpenAI",
+  "published": "2026-11-18",
+  "about": "Measures how coding agents speed up OpenAI's own research, and argues that labs should track and publish signs of recursive self-improvement",
+  "explains": [
+    "ai-r-d-automation",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-agents",
+    "ai-progress"
+  ]
+}

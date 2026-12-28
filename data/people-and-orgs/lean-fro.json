@@ -1,0 +1,17 @@
+{
+  "name": "Lean FRO",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://lean-fro.org/",
+  "picture": null,
+  "works_on": [
+    "ai-for-science"
+  ],
+  "about": "Nonprofit that develops Lean, a programming language for proofs that a computer can check",
+  "sources": [
+    "https://lean-fro.org/",
+    "https://lean-lang.org/fro/about/",
+    "https://lean-lang.org/fro/"
+  ]
+}

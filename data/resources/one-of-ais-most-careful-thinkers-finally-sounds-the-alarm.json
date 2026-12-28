@@ -1,0 +1,45 @@
+{
+  "title": "One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures)",
+  "links": [
+    {
+      "type": "podcast",
+      "url": "https://80000hours.substack.com/p/one-of-ais-most-careful-thinkers",
+      "minutes": 119
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=aRvrREUmm5g",
+      "minutes": 117
+    }
+  ],
+  "by": [
+    "paul-christiano"
+  ],
+  "platform": "80,000 Hours",
+  "published": "2026-11-24",
+  "about": "Paul Christiano's three Hinton Lectures on why AI could soon take control from humans, how training rewards cheating, and why more time is needed",
+  "explains": [
+    "loss-of-control",
+    "recursive-self-improvement",
+    "reward-hacking",
+    "ai-r-d-automation",
+    "international-cooperation",
+    "intelligence-explosion",
+    "goal-misgeneralization",
+    "deception",
+    "power-seeking",
+    "ai-regulation",
+    "ai-takeoff",
+    "alignment-research",
+    "misalignment-risk"
+  ],
+  "comments_on": [
+    "pacing",
+    "ai-timelines",
+    "existential-risk",
+    "transparency"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}
