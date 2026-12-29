@@ -424,7 +424,6 @@
               "resources": [
                 "the-theory-of-change-process-guidance-for-outcome-delivery",
                 "guidance-on-the-impact-evaluation-of-ai-interventions-html",
-                "threat-models-ai",
                 "framing-ai-strategy",
                 "my-overview-of-the-ai-alignment-landscape-threat-models",
                 "threat-models-timelines-and-theories-of-change"
@@ -1083,7 +1082,6 @@
               "resources": [
                 "what-even-is-a-research-agenda-context-accelerator-level-1",
                 "shaping-the-research-agenda",
-                "research-agendas",
                 "comment-on-open-problems-create-paradigms",
                 "the-learning-theoretic-ai-alignment-research-agenda",
                 "open-problems-in-emergent-misalignment",
