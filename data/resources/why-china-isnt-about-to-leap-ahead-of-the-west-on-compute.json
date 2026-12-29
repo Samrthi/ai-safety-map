@@ -2,7 +2,7 @@
   "title": "Why China isn’t about to leap ahead of the West on compute",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gradient-updates/why-china-isnt-about-to-leap-ahead-of-the-west-on-compute",
       "words": 3461
     }
@@ -11,7 +11,6 @@
     "veronika-blablova",
     "robi-rahman"
   ],
-  "platform": "Epoch AI",
   "published": "2025-07-26",
   "about": "Argues that China is closing the AI hardware gap but will stay at least a generation behind the West through the decade",
   "explains": [

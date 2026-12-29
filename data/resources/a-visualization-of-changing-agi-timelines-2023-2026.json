@@ -2,7 +2,7 @@
   "title": "A visualization of changing AGI timelines, 2023 - 2026",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Tc5AbEpbFFdNx5nkP/a-visualization-of-changing-agi-timelines-2023-2026",
       "words": 766
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-schwarz"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-15",
   "about": "How AI researchers' AGI timeline forecasts shifted from 2023 to 2026, with caveats on definitions and confidence",
   "explains": [

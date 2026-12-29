@@ -2,12 +2,12 @@
   "title": "How do we (more) safely defer to AIs?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/vjAM7F8vMZS7oRrrh/how-do-we-more-safely-defer-to-ais",
       "words": 21638
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/7ALookoqorHSvI7Uxut1lq",
       "minutes": 127
     }
@@ -16,7 +16,6 @@
     "ryan-greenblatt",
     "julian-stastny"
   ],
-  "platform": "LessWrong",
   "published": "2026-02-12",
   "about": "Argues that deferring to AIs on safety work is a key strategy, needing capability, alignment, and testing to go well",
   "explains": [

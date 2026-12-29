@@ -2,7 +2,7 @@
   "title": "Feeding AI ‘good’ data",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/2/2",
       "words": 278
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Asks whether filtering training data for dangerous knowledge and poisoned content can make an AI model safe",
   "explains": [

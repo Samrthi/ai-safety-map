@@ -2,7 +2,7 @@
   "title": "If Anyone Builds It, Everyone Dies",
   "links": [
     {
-      "type": "book",
+      "platform": "ifanyonebuildsit.com",
       "url": "https://ifanyonebuildsit.com/"
     }
   ],
@@ -10,7 +10,6 @@
     "eliezer-yudkowsky",
     "nate-soares"
   ],
-  "platform": null,
   "published": "2025",
   "about": "Argues that superhuman AI built with current methods would kill everyone, because its goals cannot be set reliably, and should be illegal worldwide",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "The Puzzle of Non-Proliferation",
   "links": [
     {
-      "type": "article",
+      "platform": "Asterisk",
       "url": "https://asteriskmag.com/issues/03/the-puzzle-of-non-proliferation",
       "words": 2966
     }
@@ -10,7 +10,6 @@
   "by": [
     "carl-robichaud"
   ],
-  "platform": "Asterisk",
   "published": "2023-06",
   "about": "What nuclear non-proliferation history teaches about governing AI, including the IAEA analogy and compute as a choke point",
   "explains": [

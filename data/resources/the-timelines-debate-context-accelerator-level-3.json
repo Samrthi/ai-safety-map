@@ -2,7 +2,7 @@
   "title": "The timelines debate",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl3#3-2-when-agi-comes-and-what-follows",
       "words": 3565
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-20",
   "about": "Surveys the debate on how soon AGI could arrive, how fast takeoff would be, and the case for long timelines",
   "explains": [

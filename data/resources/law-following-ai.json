@@ -2,7 +2,7 @@
   "title": "Law-Following AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "Fordham Law Review",
       "url": "https://fordhamlawreview.org/wp-content/uploads/2025/09/Vol-94_Issue-1_2_OKeefe-et-al.-57-129.pdf",
       "words": 36557
     }
@@ -13,7 +13,6 @@
     "janna-tay",
     "christoph-winter"
   ],
-  "platform": "Fordham Law Review",
   "published": "2025",
   "about": "Argues that AI agents should be designed to rigorously follow human laws, making law-following a matter of alignment and governance",
   "explains": [

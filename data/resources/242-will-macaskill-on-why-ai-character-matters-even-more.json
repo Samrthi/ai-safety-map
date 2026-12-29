@@ -2,12 +2,12 @@
   "title": "#242 – Will MacAskill on why AI character matters even more than you think",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/will-macaskill-ai-character-viatopia/",
       "minutes": 195
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=g0MikM4Bsbc",
       "minutes": 195
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "william-macaskill"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-04-22",
   "about": "How AI character and risk attitudes could shape the move to superintelligence, and what a good future could look like",
   "explains": [

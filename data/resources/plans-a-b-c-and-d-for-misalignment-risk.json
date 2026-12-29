@@ -2,12 +2,12 @@
   "title": "Plans A, B, C, and D for misalignment risk",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/E8n93nnEaFeXTbHn5/plans-a-b-c-and-d-for-misalignment-risk",
       "words": 1899
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/0LlDIQ2XTfa1B6x9AKkPp0",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "LessWrong",
   "published": "2025-10-08",
   "about": "Lays out plans for misalignment risk, sorted by available political will, with estimated probabilities and takeover risks for each",
   "explains": [

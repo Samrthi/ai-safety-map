@@ -2,7 +2,7 @@
   "title": "Leveraging Scale",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/leveraging-scale",
       "words": 2239
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Argues that scale of compute, data, and model size is the main driver of AI progress",
   "explains": [

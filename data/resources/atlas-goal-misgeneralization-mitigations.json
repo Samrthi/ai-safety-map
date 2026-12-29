@@ -2,7 +2,7 @@
   "title": "Mitigations",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/mitigations",
       "words": 6549
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Strategies to reduce goal misgeneralization during training, post-training, and deployment, such as runtime monitoring and sandboxing",
   "explains": [

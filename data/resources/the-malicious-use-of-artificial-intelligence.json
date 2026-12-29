@@ -2,7 +2,7 @@
   "title": "The Malicious Use of Artificial Intelligence: Forecasting, Prevention, and Mitigation",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1802.07228",
       "words": 34831
     }
@@ -35,7 +35,6 @@
     "roman-yampolskiy",
     "dario-amodei"
   ],
-  "platform": "arXiv",
   "published": "2018-02-20",
   "about": "How AI could enable malicious attacks across digital, physical and political security, and how to forecast and prevent them",
   "explains": [

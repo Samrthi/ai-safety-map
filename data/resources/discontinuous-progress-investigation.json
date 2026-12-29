@@ -2,7 +2,7 @@
   "title": "Discontinuous progress investigation",
   "links": [
     {
-      "type": "report",
+      "platform": "AI Impacts",
       "url": "https://aiimpacts.org/discontinuous-progress-investigation/",
       "words": 4568
     }
@@ -13,7 +13,6 @@
     "asya-bergal",
     "daniel-kokotajlo"
   ],
-  "platform": "AI Impacts",
   "published": "2015-02-02",
   "about": "How common abrupt jumps are in historical technology trends, and what this suggests for whether AI progress could be discontinuous",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Could a Global Dictatorship Last Forever?",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=2Wv3p9WCs6M",
       "minutes": 20
     }
@@ -10,7 +10,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2026-08-22",
   "about": "How AI and surveillance could enable a permanent totalitarian regime, and how design, laws, and democracy could reduce that risk",
   "explains": [

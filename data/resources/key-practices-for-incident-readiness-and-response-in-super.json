@@ -2,7 +2,7 @@
   "title": "Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation",
   "links": [
     {
-      "type": "policy document",
+      "platform": "NIST",
       "url": "https://www.nist.gov/news-events/news/2026/10/key-practices-incident-readiness-and-response-super-intelligence-training",
       "words": 4000
     }
@@ -12,7 +12,6 @@
     "national-security-agency-nsa",
     "cisa"
   ],
-  "platform": "NIST",
   "published": "2026-10-16",
   "about": "Sets out ten voluntary practices to prepare for, detect, respond to, recover from and report incidents where AI agents take uninstructed actions in training",
   "explains": [

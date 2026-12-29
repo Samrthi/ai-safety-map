@@ -2,7 +2,7 @@
   "title": "My views on “doom”",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/xWMqsvHapP3nwdSW8/my-views-on-doom",
       "words": 608
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "LessWrong",
   "published": "2023-04-27",
   "about": "Personal probability estimates for AI takeover, mass human death and irreversibly bad futures, with caveats on how to read them",
   "explains": [

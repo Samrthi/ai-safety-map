@@ -2,7 +2,7 @@
   "title": "Threat models, timelines, and theories of change",
   "links": [
     {
-      "type": "post",
+      "platform": "Austin AI Alignment",
       "url": "https://austinaialignment.substack.com/p/ai-safety-threat-models-timelines-theories-of-change",
       "words": 3713
     }
@@ -10,7 +10,6 @@
   "by": [
     "feifan"
   ],
-  "platform": "Feifan",
   "published": "2026-10-25",
   "about": "Urges students and early career people to form their own AI safety threat models, timelines and theories of change",
   "explains": [

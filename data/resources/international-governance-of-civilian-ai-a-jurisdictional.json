@@ -2,7 +2,7 @@
   "title": "International Governance of Civilian AI: A Jurisdictional Certification Approach",
   "links": [
     {
-      "type": "paper",
+      "platform": "GovAI",
       "url": "https://www.governance.ai/research-paper/international-governance-of-civilian-ai",
       "words": 19186
     }
@@ -21,7 +21,6 @@
     "simon-staffell",
     "jose-jaime-villalobos"
   ],
-  "platform": "GovAI",
   "published": "2023-08-30",
   "about": "Proposes an International AI Organization that certifies state jurisdictions for civilian frontier AI oversight, enforced by conditional import and export controls",
   "explains": [

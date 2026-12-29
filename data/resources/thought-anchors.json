@@ -2,7 +2,7 @@
   "title": "Thought Anchors: Which LLM Reasoning Steps Matter?",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2506.19143",
       "words": 11583
     }
@@ -13,7 +13,6 @@
     "neel-nanda",
     "arthur-conmy"
   ],
-  "platform": "arXiv",
   "published": "2025-06-23",
   "about": "Introduces methods to find which sentences in a model's chain-of-thought most shape its reasoning and final answer",
   "explains": [

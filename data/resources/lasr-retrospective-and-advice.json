@@ -2,7 +2,7 @@
   "title": "LASR Retrospective and Advice",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/CCxB3e2oL8yeLKESH/lasr-retrospective-and-advice",
       "words": 3331
     }
@@ -10,7 +10,6 @@
   "by": [
     "kaushik-reddy"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-17",
   "about": "Looks back on the 13-week LASR Labs AI safety fellowship in London and gives practical advice for future fellows",
   "explains": [

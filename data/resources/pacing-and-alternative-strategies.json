@@ -2,7 +2,7 @@
   "title": "Pacing and alternative strategies",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/4/4",
       "words": 470
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Argues for deliberately slowing AI capability development so alignment, safety work and institutions can catch up",
   "explains": [

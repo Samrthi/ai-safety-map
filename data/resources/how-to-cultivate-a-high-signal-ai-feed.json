@@ -2,7 +2,7 @@
   "title": "How to cultivate a high-signal AI feed",
   "links": [
     {
-      "type": "post",
+      "platform": "Interconnects",
       "url": "https://www.interconnects.ai/p/making-a-ml-feed",
       "words": 2599
     }
@@ -10,7 +10,6 @@
   "by": [
     "nathan-lambert"
   ],
-  "platform": "Interconnects",
   "published": "2024-02-28",
   "about": "How to filter machine-learning news, papers and tweets using rules of thumb on benchmarks, reproducibility and incentives",
   "explains": [

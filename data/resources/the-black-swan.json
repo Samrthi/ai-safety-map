@@ -2,14 +2,13 @@
   "title": "The Black Swan",
   "links": [
     {
-      "type": "book",
+      "platform": "Penguin Random House",
       "url": "https://www.penguinrandomhouse.com/books/176226/the-black-swan-second-edition-by-nassim-nicholas-taleb/"
     }
   ],
   "by": [
     "nassim-nicholas-taleb"
   ],
-  "platform": "Penguin Random House",
   "published": "2007",
   "about": "Argues that rare, unpredictable events with huge impact shape the world, and that people wrongly think they know more than they do",
   "explains": [

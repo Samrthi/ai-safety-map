@@ -2,7 +2,7 @@
   "title": "ASI Safety Strategies",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/asi-safety-strategies",
       "words": 5583
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Argues that superintelligence would defeat current safety methods, and surveys proposed responses such as automated alignment research and international institutions",
   "explains": [

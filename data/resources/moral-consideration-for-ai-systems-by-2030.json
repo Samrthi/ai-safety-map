@@ -2,7 +2,7 @@
   "title": "Moral consideration for AI systems by 2030",
   "links": [
     {
-      "type": "paper",
+      "platform": "AI and Ethics",
       "url": "https://doi.org/10.1007/s43681-023-00379-1"
     }
   ],
@@ -10,7 +10,6 @@
     "jeff-sebo",
     "robert-long"
   ],
-  "platform": "AI and Ethics",
   "published": "2023-12-11",
   "explains": [],
   "comments_on": [

@@ -2,7 +2,7 @@
   "title": "Inside the Twisted Mind of the Security Professional",
   "links": [
     {
-      "type": "post",
+      "platform": "Schneier on Security",
       "url": "https://www.schneier.com/essays/archives/2008/03/inside_the_twisted_m.html",
       "words": 874
     }
@@ -10,7 +10,6 @@
   "by": [
     "bruce-schneier"
   ],
-  "platform": "Schneier on Security",
   "published": "2008-03-20",
   "about": "Argues that a security mindset, thinking like an attacker about how systems fail, is a distinct skill that can be taught",
   "explains": [

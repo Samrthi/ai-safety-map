@@ -2,12 +2,12 @@
   "title": "Planning for Extreme AI Risks",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/planning-for-extreme-ai-risks",
       "words": 5586
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6JqOaPPOhuRjR8njPilhLB",
       "minutes": 46
     }
@@ -15,7 +15,6 @@
   "by": [
     "joshua-clymer"
   ],
-  "platform": "Redwood Research",
   "published": "2025-01-29",
   "about": "Argues that AI developers should prioritize safety preparation and security to reduce extreme takeover risks around automated AI research",
   "explains": [

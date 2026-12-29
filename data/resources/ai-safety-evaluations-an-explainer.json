@@ -2,7 +2,7 @@
   "title": "AI Safety Evaluations: An Explainer",
   "links": [
     {
-      "type": "post",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/article/ai-safety-evaluations-an-explainer/",
       "words": 2040
     }
@@ -12,7 +12,6 @@
     "vikram-venkatram",
     "steph-batalis"
   ],
-  "platform": "CSET",
   "published": "2025-05-28",
   "about": "Explains the main types of AI safety evaluations, how to read them, and their strengths and limits",
   "explains": [

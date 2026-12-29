@@ -2,7 +2,7 @@
   "title": "Summary of the NATO Artificial Intelligence Strategy",
   "links": [
     {
-      "type": "policy document",
+      "platform": "NATO",
       "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2021/10/22/summary-of-the-nato-artificial-intelligence-strategy",
       "words": 1343
     }
@@ -10,7 +10,6 @@
   "by": [
     "nato"
   ],
-  "platform": "NATO",
   "published": "2021-10-22",
   "about": "NATO's strategy for adopting AI in defence and security, with six principles of responsible military use",
   "explains": [

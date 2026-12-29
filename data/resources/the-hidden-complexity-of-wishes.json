@@ -2,17 +2,17 @@
   "title": "The Hidden Complexity of Wishes",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/4ARaTpNX62uaL86j6/the-hidden-complexity-of-wishes",
       "words": 2289
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/150+The+Hidden+Complexity+of+Wishes.mp3",
       "minutes": 13
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=gpBqw2sTD08",
       "minutes": 11
     }
@@ -20,7 +20,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-11-24",
   "about": "Argues that no simple wish or objective is safe to give a powerful optimizer, because human values are complex and optimizers find unintended paths",
   "explains": [

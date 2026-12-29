@@ -2,7 +2,7 @@
   "title": "The State of AI Global Governance and Its Implications for the U.S.-China Summit",
   "links": [
     {
-      "type": "report",
+      "platform": "CSIS",
       "url": "https://www.csis.org/analysis/state-ai-global-governance-and-its-implications-us-china-summit",
       "words": 7331
     }
@@ -11,7 +11,6 @@
     "christopher-collins",
     "aalok-mehta"
   ],
-  "platform": "CSIS",
   "published": "2026-09-21",
   "about": "Compares competing US and Chinese visions for global AI governance and their domestic rules, with advice for the September 2026 US-China summit",
   "explains": [

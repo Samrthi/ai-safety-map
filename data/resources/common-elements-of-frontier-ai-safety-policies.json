@@ -2,7 +2,7 @@
   "title": "Common Elements of Frontier AI Safety Policies",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/common-elements",
       "words": 21620
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2024-08",
   "about": "Compares twelve frontier AI safety policies and finds the elements they share, such as capability thresholds and halting conditions",
   "explains": [

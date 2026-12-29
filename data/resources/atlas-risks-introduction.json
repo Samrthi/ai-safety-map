@@ -2,7 +2,7 @@
   "title": "Introduction",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-risks/introduction",
       "words": 769
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How dangerous AI capabilities lead to misuse, misalignment and systemic risks, and how these risks overlap",
   "explains": [

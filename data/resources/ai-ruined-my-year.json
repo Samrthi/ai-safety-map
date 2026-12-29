@@ -2,7 +2,7 @@
   "title": "AI Ruined My Year",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=2ziuPUeewK0",
       "minutes": 46
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2024-05-31",
   "about": "A 2023 review of how AI safety went mainstream, from GPT-4's deceptive behaviour to government responses",
   "explains": [

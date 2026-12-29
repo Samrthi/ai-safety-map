@@ -2,16 +2,16 @@
   "title": "Dangers of Superintelligent AI: Roman Yampolskiy (episode 431)",
   "links": [
     {
-      "type": "post",
+      "platform": "Lex Fridman Podcast",
       "url": "https://lexfridman.com/roman-yampolskiy-transcript/"
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=NNr6gPelJ3E",
       "minutes": 136
     },
     {
-      "type": "podcast",
+      "platform": "Lex Fridman Podcast",
       "url": "https://lexfridman.com/roman-yampolskiy/",
       "minutes": 143
     }
@@ -20,7 +20,6 @@
     "lex-fridman",
     "roman-yampolskiy"
   ],
-  "platform": "Lex Fridman Podcast",
   "published": "2024-06-03",
   "about": "Argues that superintelligence cannot be reliably controlled, verified or made safe, so it poses existential and suffering risks",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "The 2028 Global Intelligence Crisis",
   "links": [
     {
-      "type": "post",
+      "platform": "Citrini Research",
       "url": "https://www.citriniresearch.com/p/2028gic",
       "words": 7281
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/the-2028-global-intelligence-crisis",
       "minutes": 57
     }
@@ -16,7 +16,6 @@
     "citrini-research",
     "alap-shah"
   ],
-  "platform": "Citrini Research",
   "published": "2026-02-22",
   "about": "Argues that AI-driven white-collar job loss could set off a self-reinforcing economic and financial crisis, with policy responding too slowly",
   "explains": [

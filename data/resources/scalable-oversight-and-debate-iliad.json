@@ -2,7 +2,7 @@
   "title": "Scalable Oversight and Debate",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/safety/debate/",
       "words": 9506
     }
@@ -10,7 +10,6 @@
   "by": [
     "stephan-waldchen"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-09",
   "about": "How AI debate could serve as scalable oversight, covering its complexity theory, prover-estimator variant and known criticisms",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "International Dialogues on AI Safety",
   "links": [
     {
-      "type": "website",
+      "platform": "IDAIS",
       "url": "https://idais.ai/",
       "words": 2793
     }
@@ -11,7 +11,6 @@
     "fynn-heide",
     "conor-mcgurk"
   ],
-  "platform": "IDAIS",
   "published": "2024-09-24",
   "about": "Describes meetings and consensus statements where international scientists and governance experts call for global cooperation on extreme AI risks",
   "explains": [

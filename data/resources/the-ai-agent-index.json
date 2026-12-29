@@ -2,7 +2,7 @@
   "title": "The AI Agent Index",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2502.01635",
       "words": 4612
     }
@@ -24,7 +24,6 @@
     "dylan-hadfield-menell",
     "noam-kolt"
   ],
-  "platform": "arXiv",
   "published": "2025-02-03",
   "about": "Documents 67 deployed agentic AI systems and finds developers disclose much about capabilities but little about safety and risk management",
   "explains": [

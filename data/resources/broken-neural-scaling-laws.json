@@ -2,7 +2,7 @@
   "title": "Broken Neural Scaling Laws",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2210.14891",
       "words": 10208
     }
@@ -13,7 +13,6 @@
     "irina-rish",
     "david-krueger"
   ],
-  "platform": "arXiv",
   "published": "2022-10-26",
   "about": "Introduces a broken power law to model neural network scaling and examines when sudden emergent jumps can be predicted",
   "explains": [

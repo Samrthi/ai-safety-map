@@ -2,12 +2,12 @@
   "title": "Zoom In: An Introduction to Circuits",
   "links": [
     {
-      "type": "paper",
+      "platform": "Distill",
       "url": "https://distill.pub/2020/circuits/zoom-in/",
       "words": 6542
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381813-zoom-in-an-introduction-to-circuits",
       "minutes": 44
     }
@@ -20,7 +20,6 @@
     "michael-petrov",
     "shan-carter"
   ],
-  "platform": "Distill",
   "published": "2020-03-10",
   "about": "Argues that neural network features and the circuits linking them can be studied closely to read algorithms from the weights",
   "explains": [

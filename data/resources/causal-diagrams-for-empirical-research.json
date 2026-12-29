@@ -2,7 +2,7 @@
   "title": "Causal diagrams for empirical research",
   "links": [
     {
-      "type": "paper",
+      "platform": "Biometrika",
       "url": "https://doi.org/10.1093/biomet/82.4.669",
       "words": 6443
     }
@@ -10,7 +10,6 @@
   "by": [
     "judea-pearl"
   ],
-  "platform": "Biometrika",
   "published": "1995",
   "about": "How causal diagrams and simple rules show whether the effect of an action can be worked out from data",
   "explains": [

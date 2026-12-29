@@ -2,7 +2,7 @@
   "title": "Hard-forked! Casey Newton’s distorted portrait of Gary Marcus and AI skepticism",
   "links": [
     {
-      "type": "post",
+      "platform": "Marcus on AI",
       "url": "https://garymarcus.substack.com/p/hard-forked-casey-newtons-distorted",
       "words": 2395
     }
@@ -10,7 +10,6 @@
   "by": [
     "gary-marcus"
   ],
-  "platform": "Gary Marcus",
   "published": "2024-12-06",
   "about": "Argues that Casey Newton caricatured Gary Marcus and AI skeptics, while restating Marcus's views on LLMs, AGI timing and AI regulation",
   "explains": [],

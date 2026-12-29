@@ -2,7 +2,7 @@
   "title": "AI Triad: A Dialogue Across Differences",
   "links": [
     {
-      "type": "video",
+      "platform": "Berkman Klein Center",
       "url": "https://cyber.harvard.edu/events/ai-triad-dialogue-across-differences",
       "minutes": 61
     }
@@ -11,7 +11,6 @@
     "berkman-klein-center",
     "jonathan-zittrain"
   ],
-  "platform": "Berkman Klein Center",
   "published": "2025-11-05",
   "about": "Accelerationists, safetyists and critics debate existential risk, concentration of power, regulation and whether the AI industry is on the right track",
   "explains": [],

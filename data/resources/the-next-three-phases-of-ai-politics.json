@@ -2,7 +2,7 @@
   "title": "The Next Three Phases of AI Politics",
   "links": [
     {
-      "type": "post",
+      "platform": "writing.antonleicht.me",
       "url": "https://writing.antonleicht.me/p/the-next-three-phases-of-ai-politics",
       "words": 3048
     }
@@ -10,7 +10,6 @@
   "by": [
     "anton-leicht"
   ],
-  "platform": "Anton Leicht",
   "published": "2026-01-08",
   "about": "Argues that the 2026 midterms, a short legislative window and primary season will shape US federal AI policy, including the fight over state laws",
   "explains": [

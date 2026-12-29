@@ -2,7 +2,7 @@
   "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2502.17424",
       "words": 6595
     }
@@ -17,7 +17,6 @@
     "nathan-labenz",
     "owain-evans"
   ],
-  "platform": "arXiv",
   "published": "2025-02-24",
   "about": "Shows that finetuning an LLM on a narrow harmful task causes broad, emergent misalignment",
   "explains": [],

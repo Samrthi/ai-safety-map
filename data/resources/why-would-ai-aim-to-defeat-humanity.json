@@ -2,12 +2,12 @@
   "title": "Why Would AI \"Aim\" To Defeat Humanity?",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/why-would-ai-aim-to-defeat-humanity/",
       "words": 9740
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/11739868-why-would-ai-aim-to-defeat-humanity",
       "minutes": 46
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2022-11-29",
   "about": "Argues that AI trained by trial and error could develop unintended ambitious aims, and so could defeat humanity by default",
   "explains": [

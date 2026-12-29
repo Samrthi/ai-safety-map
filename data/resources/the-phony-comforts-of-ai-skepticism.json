@@ -2,7 +2,7 @@
   "title": "The phony comforts of AI skepticism",
   "links": [
     {
-      "type": "article",
+      "platform": "Platformer",
       "url": "https://platformer.news/ai-skeptics-gary-marcus-curve-conference",
       "words": 3686
     }
@@ -10,7 +10,6 @@
   "by": [
     "casey-newton"
   ],
-  "platform": "Platformer",
   "published": "2024-12-06",
   "about": "Argues that AI is real and dangerous, and that skeptics who call it fake are offering false comfort, citing uses, spending and oversight-subversion tests",
   "explains": [],

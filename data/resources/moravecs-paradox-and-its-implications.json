@@ -2,7 +2,7 @@
   "title": "Moravec’s paradox and its implications",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gradient-updates/moravec-s-paradox",
       "words": 2393
     }
@@ -10,7 +10,6 @@
   "by": [
     "ege-erdil"
   ],
-  "platform": "Epoch AI",
   "published": "2024-12-27",
   "about": "Uses Moravec's paradox and evolutionary optimization pressure to predict which human tasks AI will automate first",
   "explains": [

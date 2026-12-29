@@ -2,7 +2,7 @@
   "title": "If-Then Commitments for AI Risk Reduction",
   "links": [
     {
-      "type": "report",
+      "platform": "Carnegie",
       "url": "https://carnegieendowment.org/research/2024/09/if-then-commitments-for-ai-risk-reduction",
       "words": 11114
     }
@@ -10,7 +10,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Carnegie",
   "published": "2024-09-13",
   "about": "Explains if-then commitments, conditional pledges to add risk mitigations or pause when an AI reaches a dangerous capability",
   "explains": [

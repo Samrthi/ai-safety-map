@@ -2,7 +2,7 @@
   "title": "Debate",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/debate",
       "words": 8675
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Explains and critically reviews AI Safety via Debate, where two AI systems argue opposing answers before a human judge",
   "explains": [

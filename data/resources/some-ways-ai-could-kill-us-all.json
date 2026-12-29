@@ -2,7 +2,7 @@
   "title": "Some ways AI could kill us all",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/LAPa2jxoq3n63GzTr/some-ways-ai-could-kill-us-all",
       "words": 4051
     }
@@ -10,7 +10,6 @@
   "by": [
     "ruben-bloom"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-12",
   "about": "Argues that a superintelligent AI could kill most of humanity through several attack routes, and calls for slow development",
   "explains": [

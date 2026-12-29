@@ -2,12 +2,12 @@
   "title": "AI 2027: Responses",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/gyT8sYdXch5RWdpjx/ai-2027-responses",
       "words": 8444
     },
     {
-      "type": "podcast",
+      "platform": "Don't Worry About the Vase",
       "url": "https://dwatvpodcast.substack.com/p/ai-2027-responses",
       "minutes": 56
     }
@@ -15,7 +15,6 @@
   "by": [
     "zvi-mowshowitz"
   ],
-  "platform": "LessWrong",
   "published": "2025-04-08",
   "about": "Collects reactions to the AI 2027 forecast, including critiques, defenses, bets, and debates over takeoff speed and risk",
   "explains": [

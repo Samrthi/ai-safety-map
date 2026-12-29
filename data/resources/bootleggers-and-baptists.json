@@ -2,7 +2,7 @@
   "title": "Bootleggers and Baptists: The Education of a Regulatory Economist",
   "links": [
     {
-      "type": "article",
+      "platform": "Regulation",
       "url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/1983/5/v7n3-3.pdf",
       "words": 3412
     }
@@ -10,7 +10,6 @@
   "by": [
     "bruce-yandle"
   ],
-  "platform": "Regulation",
   "published": "1983",
   "about": "Argues that regulation is shaped by interest groups, so reform mostly happens when the institutions behind it change for other reasons",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Why I reject the longtermist argument against accelerating AI",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/oFsEsECrHzW6KBXJW/why-i-reject-the-longtermist-argument-against-accelerating",
       "words": 2590
     }
@@ -10,7 +10,6 @@
   "by": [
     "matthew-barnett"
   ],
-  "platform": "EA Forum",
   "published": "2026-01-26",
   "about": "Argues for accelerating AI, rejecting Bostrom's longtermist case against it and holding that safety comes from deployment",
   "explains": [],

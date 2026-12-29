@@ -2,7 +2,7 @@
   "title": "Why AI is Harder Than We Think",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2104.12871",
       "words": 5607
     }
@@ -10,7 +10,6 @@
   "by": [
     "melanie-mitchell"
   ],
-  "platform": "arXiv",
   "published": "2021-04-26",
   "about": "Argues that AI progress has often been overestimated because of four fallacies about intelligence, with common sense still missing",
   "explains": [

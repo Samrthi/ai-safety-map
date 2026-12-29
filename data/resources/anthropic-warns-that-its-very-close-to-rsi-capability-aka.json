@@ -2,7 +2,7 @@
   "title": "Anthropic warns that it's very close to RSI capability, aka self-building AI",
   "links": [
     {
-      "type": "article",
+      "platform": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
       "words": 601
     }
@@ -10,7 +10,6 @@
   "by": [
     "julie-bort"
   ],
-  "platform": "TechCrunch",
   "published": "2026-11-02",
   "about": "Reports that Anthropic's filing for its stock market launch warns that AI may soon speed up its own development",
   "explains": [

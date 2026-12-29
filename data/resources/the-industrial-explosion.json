@@ -2,7 +2,7 @@
   "title": "The Industrial Explosion",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/the-industrial-explosion",
       "words": 5501
     }
@@ -11,7 +11,6 @@
     "tom-davidson",
     "rose-hadshar"
   ],
-  "platform": "Forethought",
   "published": "2025-05-21",
   "about": "Argues that once AI automates cognitive work, robots building robots could cause a rapid industrial explosion in physical capabilities",
   "explains": [

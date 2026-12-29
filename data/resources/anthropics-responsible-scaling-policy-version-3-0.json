@@ -2,7 +2,7 @@
   "title": "Anthropic’s Responsible Scaling Policy: Version 3.0",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
       "words": 2297
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-02-24",
   "about": "Anthropic's third Responsible Scaling Policy, a voluntary framework for managing catastrophic AI risk, with external review",
   "explains": [

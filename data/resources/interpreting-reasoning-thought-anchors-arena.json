@@ -2,7 +2,7 @@
   "title": "Interpreting Reasoning: Thought Anchors",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter4_alignment_science/3_reasoning_models/",
       "words": 1267
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-23",
   "about": "How to split chain-of-thought traces into sentences and find thought anchors using resampling and attention methods",
   "explains": [

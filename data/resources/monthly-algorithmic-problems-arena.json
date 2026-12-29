@@ -2,7 +2,7 @@
   "title": "Monthly Algorithmic Problems",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/monthly_algorithmic/",
       "words": 573
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-16",
   "about": "A set of interpretability challenges where readers reverse-engineer small transformers that learn algorithmic tasks",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Sanity Checks for Saliency Maps",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1810.03292",
       "words": 4375
     }
@@ -15,7 +15,6 @@
     "moritz-hardt",
     "been-kim"
   ],
-  "platform": "arXiv",
   "published": "2018-10-08",
   "about": "Argues that saliency map methods can look convincing while ignoring the model or data, and proposes randomization checks to test them",
   "explains": [

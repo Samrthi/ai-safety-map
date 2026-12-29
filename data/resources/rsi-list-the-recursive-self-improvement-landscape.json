@@ -2,7 +2,7 @@
   "title": "RSI List: the recursive self-improvement landscape",
   "links": [
     {
-      "type": "website",
+      "platform": "rsi-list.com",
       "url": "https://rsi-list.com/"
     }
   ],
@@ -11,8 +11,7 @@
     "jiabin-tang",
     "yu-shi"
   ],
-  "platform": null,
-  "published": "2026-12-26",
+  "published": "2026-09-02",
   "about": "Lists about 40 startups and labs that work on AI that improves AI, with a timeline of milestones and funding rounds",
   "explains": [
     "recursive-self-improvement",

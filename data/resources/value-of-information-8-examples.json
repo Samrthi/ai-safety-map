@@ -2,7 +2,7 @@
   "title": "Value of Information: 8 examples",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/xiojTDJP6FWdb2Fmb/value-of-information-8-examples",
       "words": 2272
     }
@@ -10,7 +10,6 @@
   "by": [
     "gwern-branwen"
   ],
-  "platform": "LessWrong",
   "published": "2012-05-18",
   "about": "Works out the value of information for personal experiments such as melatonin and vitamin D, weighing each against its time and money cost",
   "explains": [

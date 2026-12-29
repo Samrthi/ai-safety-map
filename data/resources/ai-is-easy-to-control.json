@@ -2,7 +2,7 @@
   "title": "AI is easy to control",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Optimism",
       "url": "https://optimists.ai/2023/11/28/ai-is-easy-to-control/",
       "words": 6630
     }
@@ -11,7 +11,6 @@
     "nora-belrose",
     "quintin-pope"
   ],
-  "platform": "AI Optimism",
   "published": "2023-11-29",
   "about": "Argues that AI is more controllable than humans, so alignment and control research should be easy",
   "explains": [

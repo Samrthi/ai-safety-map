@@ -2,7 +2,7 @@
   "title": "Google \"We Have No Moat, And Neither Does OpenAI\"",
   "links": [
     {
-      "type": "post",
+      "platform": "SemiAnalysis",
       "url": "https://semianalysis.com/2023/05/04/google-we-have-no-moat-and-neither/",
       "words": 2836
     }
@@ -11,7 +11,6 @@
     "dylan-patel",
     "afzal-ahmad"
   ],
-  "platform": "SemiAnalysis",
   "published": "2023-05-04",
   "about": "Argues that open-source models are overtaking closed labs, so Google has no moat and should cooperate with the open community",
   "explains": [

@@ -2,14 +2,13 @@
   "title": "Leviathan",
   "links": [
     {
-      "type": "book",
+      "platform": "Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/3207"
     }
   ],
   "by": [
     "thomas-hobbes"
   ],
-  "platform": "Project Gutenberg",
   "published": "1651",
   "about": "Argues that only a strong, absolute ruler can prevent a war of all against all",
   "explains": [],

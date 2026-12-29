@@ -2,7 +2,7 @@
   "title": "Risk Report: February 2026",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://www-cdn.anthropic.com/08eca2757081e850ed2ad490e5253e940240ca4f.pdf",
       "words": 34891
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-02",
   "about": "Anthropic's February 2026 risk report assesses catastrophic risks from its Claude models, including sabotage, automated AI R&D, and chemical and biological misuse",
   "explains": [

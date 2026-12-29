@@ -2,7 +2,7 @@
   "title": "How soon, how fast",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2#2-3-how-soon-and-how-fast",
       "words": 2196
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-20",
   "about": "How soon AGI may arrive, how fast AI could take off, and how much AI already speeds up science",
   "explains": [

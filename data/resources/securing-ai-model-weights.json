@@ -2,7 +2,7 @@
   "title": "Securing AI Model Weights",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html",
       "words": 55331
     }
@@ -15,7 +15,6 @@
     "henry-alexander-bradley",
     "jeff-alstott"
   ],
-  "platform": "RAND",
   "published": "2024-05-30",
   "about": "How to protect frontier AI model weights from theft, using five security levels matched to attacker capability",
   "explains": [

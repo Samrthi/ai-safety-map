@@ -2,7 +2,7 @@
   "title": "Reasons for and against working on technical AI safety at a frontier AI lab",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/cyYgdYJagkG4HGZBk/reasons-for-and-against-working-on-technical-ai-safety-at-a",
       "words": 3582
     }
@@ -10,7 +10,6 @@
   "by": [
     "bilal-chughtai"
   ],
-  "platform": "LessWrong",
   "published": "2025-01-05",
   "about": "Weighs the reasons for and against doing technical AI safety work at a frontier AI lab",
   "explains": [

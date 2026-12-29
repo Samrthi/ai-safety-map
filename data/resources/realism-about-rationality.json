@@ -2,7 +2,7 @@
   "title": "Realism about rationality",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/suxvE2ddnYMPJN9HD/realism-about-rationality",
       "words": 1313
     }
@@ -10,7 +10,6 @@
   "by": [
     "richard-ngo"
   ],
-  "platform": "Alignment Forum",
   "published": "2018-09-16",
   "about": "Argues against the view that intelligence can be captured by a simple, formal, idealized theory, and so doubts agent foundations research",
   "explains": [

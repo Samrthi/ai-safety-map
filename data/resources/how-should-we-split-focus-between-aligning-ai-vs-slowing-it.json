@@ -2,7 +2,7 @@
   "title": "How should we split focus between aligning AI vs. slowing it down?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it",
       "words": 4602
     }
@@ -11,7 +11,6 @@
     "seth-herd",
     "vladimir-slepnev"
   ],
-  "platform": "LessWrong",
   "published": "2026-11-28",
   "about": "Debates whether effort should go to AI alignment research or to slowing AI down through activism and governance",
   "explains": [],

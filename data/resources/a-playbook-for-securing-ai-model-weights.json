@@ -2,12 +2,12 @@
   "title": "A Playbook for Securing AI Model Weights",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/research_briefs/RBA2849-1.html",
       "words": 2908
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/17867436-a-playbook-for-securing-ai-model-weights",
       "minutes": 20
     }
@@ -20,7 +20,6 @@
     "henry-alexander-bradley",
     "jeff-alstott"
   ],
-  "platform": "RAND",
   "published": "2024-11-21",
   "about": "How to protect frontier AI model weights from theft and misuse, using five security levels",
   "explains": [

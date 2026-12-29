@@ -2,7 +2,7 @@
   "title": "Pausing AI Developments Isn't Enough. We Need to Shut it All Down",
   "links": [
     {
-      "type": "article",
+      "platform": "TIME",
       "url": "https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/",
       "words": 1900
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "TIME",
   "published": "2023-03-29",
   "about": "Argues that a six-month pause is too weak and that superhuman AI would likely kill everyone, so an indefinite worldwide shutdown of large training runs is needed",
   "explains": [],

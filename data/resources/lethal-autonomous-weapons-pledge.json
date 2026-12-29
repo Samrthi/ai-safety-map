@@ -2,7 +2,7 @@
   "title": "Lethal Autonomous Weapons Pledge",
   "links": [
     {
-      "type": "open letter",
+      "platform": "Future of Life Institute",
       "url": "https://futureoflife.org/open-letter/lethal-autonomous-weapons-pledge/",
       "words": 1063
     }
@@ -10,7 +10,6 @@
   "by": [
     "future-of-life-institute"
   ],
-  "platform": "Future of Life Institute",
   "published": "2018-06-06",
   "about": "Argues that lethal decisions should never be delegated to machines and calls for a pledge against lethal autonomous weapons",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "AI companies are unlikely to make high-assurance safety cases if timelines are short",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/neTbrpBziAsTH5Bn7/ai-companies-are-unlikely-to-make-high-assurance-safety",
       "words": 6161
     }
@@ -10,7 +10,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "LessWrong",
   "published": "2025-01-23",
   "about": "Argues that AI companies are unlikely to produce high-assurance safety cases for dangerous AI if timelines are short",
   "explains": [

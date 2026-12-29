@@ -2,7 +2,7 @@
   "title": "Nearcast-based \"deployment problem\" analysis",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/vZzg8NS7wBtqcwhoJ/nearcast-based-deployment-problem-analysis",
       "words": 7492
     }
@@ -10,7 +10,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "LessWrong",
   "published": "2022-09-21",
   "about": "How a leading AI lab and an international agency should act before and after transformative AI is safely available, covering security and monitoring",
   "explains": [

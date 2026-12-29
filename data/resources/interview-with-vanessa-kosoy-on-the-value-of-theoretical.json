@@ -2,7 +2,7 @@
   "title": "Interview with Vanessa Kosoy on the Value of Theoretical Research for AI",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/QPxrH5ex6MpYoLwer/interview-with-vanessa-kosoy-on-the-value-of-theoretical",
       "words": 10631
     }
@@ -11,7 +11,6 @@
     "will-petillo",
     "vanessa-kosoy"
   ],
-  "platform": "LessWrong",
   "published": "2023-12-04",
   "about": "Argues that safe AI needs a mathematical theory of agents and learning, since trial and error and empirical work alone fall short",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Training Dynamics",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/learning/training-dynamics/",
       "words": 5859
     }
@@ -10,7 +10,6 @@
   "by": [
     "guillaume-corlouer"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-27",
   "about": "Explains how deep linear networks train, covering gradient flow, SGD noise and implicit bias, and why this matters for AI generalization",
   "explains": [

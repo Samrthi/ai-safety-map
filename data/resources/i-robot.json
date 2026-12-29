@@ -2,14 +2,13 @@
   "title": "I, Robot",
   "links": [
     {
-      "type": "book",
+      "platform": "Penguin Random House",
       "url": "https://www.penguinrandomhouse.com/books/5681/i-robot-by-isaac-asimov/"
     }
   ],
   "by": [
     "isaac-asimov"
   ],
-  "platform": "Penguin Random House",
   "published": "1950",
   "about": "Stories about robots bound by the Three Laws of Robotics: gone mad, reading minds or secretly running the world",
   "explains": [

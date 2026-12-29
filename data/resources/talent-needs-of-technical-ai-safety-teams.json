@@ -2,7 +2,7 @@
   "title": "Talent Needs of Technical AI Safety Teams",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/QzQQvGJYDeaDE4Cfg/talent-needs-of-technical-ai-safety-teams",
       "words": 4614
     }
@@ -13,7 +13,6 @@
     "deus-ex-maki",
     "ryan-kidd"
   ],
-  "platform": "LessWrong",
   "published": "2024-05-24",
   "about": "How to identify and develop Connector, Iterator and Amplifier researchers for technical AI safety teams, based on 31 interviews",
   "explains": [

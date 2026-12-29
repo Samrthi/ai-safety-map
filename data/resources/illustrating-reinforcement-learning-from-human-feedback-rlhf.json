@@ -2,12 +2,12 @@
   "title": "Illustrating Reinforcement Learning from Human Feedback (RLHF)",
   "links": [
     {
-      "type": "post",
+      "platform": "Hugging Face",
       "url": "https://huggingface.co/blog/rlhf",
       "words": 3475
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381601-illustrating-reinforcement-learning-from-human-feedback-rlhf",
       "minutes": 22
     }
@@ -18,7 +18,6 @@
     "leandro-von-werra",
     "alex-havrilla"
   ],
-  "platform": "Hugging Face",
   "published": "2022-12-09",
   "about": "Explains Reinforcement Learning from Human Feedback, or RLHF, for language models, step by step",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Towards Humanist Superintelligence",
   "links": [
     {
-      "type": "post",
+      "platform": "Microsoft AI",
       "url": "https://microsoft.ai/news/towards-humanist-superintelligence/",
       "words": 2924
     }
@@ -10,7 +10,6 @@
   "by": [
     "mustafa-suleyman"
   ],
-  "platform": "Microsoft AI",
   "published": "2025-11-06",
   "about": "Argues that superintelligence should be humanist, focused on specific domains and under human control rather than autonomous, with uses in medicine and energy",
   "explains": [

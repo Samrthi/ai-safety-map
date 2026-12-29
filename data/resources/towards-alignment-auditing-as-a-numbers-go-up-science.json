@@ -2,7 +2,7 @@
   "title": "Towards Alignment Auditing as a Numbers-Go-Up Science",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/bGYQgBPEyHidnZCdE/towards-alignment-auditing-as-a-numbers-go-up-science",
       "words": 3291
     }
@@ -10,7 +10,6 @@
   "by": [
     "samuel-marks"
   ],
-  "platform": "LessWrong",
   "published": "2025-08-04",
   "about": "Argues that alignment auditing should be a numbers-go-up field, measured by auditing agent performance on standard testbeds",
   "explains": [],

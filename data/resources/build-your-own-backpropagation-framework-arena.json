@@ -2,7 +2,7 @@
   "title": "Build Your Own Backpropagation Framework",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter0_fundamentals/04_backprop/",
       "words": 672
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "How to build a minimal backpropagation framework from scratch and train a network on MNIST with NumPy",
   "explains": [

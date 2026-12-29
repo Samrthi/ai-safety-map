@@ -2,7 +2,7 @@
   "title": "My Research Process: Understanding and Cultivating Research Taste",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Ldrss6o3tiKT6NdMm/my-research-process-understanding-and-cultivating-research",
       "words": 2744
     }
@@ -10,7 +10,6 @@
   "by": [
     "neel-nanda"
   ],
-  "platform": "LessWrong",
   "published": "2025-05-01",
   "about": "How researchers build research taste, the judgment for open-ended research decisions, through feedback, mentors and reflection",
   "explains": [

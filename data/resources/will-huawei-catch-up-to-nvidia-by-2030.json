@@ -2,7 +2,7 @@
   "title": "Will Huawei catch up to Nvidia by 2030?",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031",
       "words": 13107
     }
@@ -10,7 +10,6 @@
   "by": [
     "venkat-somala"
   ],
-  "platform": "Epoch AI",
   "published": "2026-09-04",
   "about": "Estimates whether Huawei can catch up to Nvidia in AI compute by 2030, and argues that it will stay well behind",
   "explains": [

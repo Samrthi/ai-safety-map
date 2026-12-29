@@ -2,7 +2,7 @@
   "title": "Tips On Empirical Research Slides",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/i3b9uQfjJjJkwZF4f/tips-on-empirical-research-slides",
       "words": 1829
     }
@@ -13,7 +13,6 @@
     "ethan-perez",
     "owain-evans"
   ],
-  "platform": "LessWrong",
   "published": "2025-01-08",
   "about": "Practical tips for clear research slides in weekly mentor meetings, such as simple charts, error bars and backup slides",
   "explains": [

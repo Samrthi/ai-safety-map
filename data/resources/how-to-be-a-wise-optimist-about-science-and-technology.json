@@ -2,7 +2,7 @@
   "title": "How to be a wise optimist about science and technology?",
   "links": [
     {
-      "type": "post",
+      "platform": "michaelnotebook.com",
       "url": "https://michaelnotebook.com/optimism/index.html",
       "words": 34239
     }
@@ -10,7 +10,6 @@
   "by": [
     "michael-nielsen"
   ],
-  "platform": "Michael Nielsen",
   "published": "2024-12-01",
   "about": "Argues for wise optimism that accepts existential risk from science and technology while increasing the supply of non-market safety",
   "explains": [

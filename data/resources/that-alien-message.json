@@ -2,12 +2,12 @@
   "title": "That Alien Message",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/5wMcKNAwB6X4mp9og/that-alien-message",
       "words": 3009
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/253+That+Alien+Message.mp3",
       "minutes": 22
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-05-22",
   "about": "Argues that a much smarter entity extracts more from data than humans expect, and can outwit and escape weaker minds through persuasion and engineering",
   "explains": [

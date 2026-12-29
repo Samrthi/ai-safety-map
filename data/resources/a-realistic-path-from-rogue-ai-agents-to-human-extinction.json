@@ -2,12 +2,12 @@
   "title": "A realistic path from rogue AI agents to human extinction",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=RIJJB5B2lHU",
       "minutes": 27
     },
     {
-      "type": "article",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/ai-extinction-explained/",
       "words": 1193
     }
@@ -15,7 +15,6 @@
   "by": [
     "luisa-rodriguez"
   ],
-  "platform": "YouTube",
   "published": "2026-09-24",
   "about": "Argues that a realistic path exists from rogue AI agents losing human control to human extinction",
   "explains": [

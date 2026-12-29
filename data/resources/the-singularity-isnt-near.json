@@ -2,7 +2,7 @@
   "title": "The Singularity Isn't Near",
   "links": [
     {
-      "type": "article",
+      "platform": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2011/10/12/190773/paul-allen-the-singularity-isnt-near/",
       "words": 2881
     }
@@ -11,7 +11,6 @@
     "paul-allen",
     "mark-greaves"
   ],
-  "platform": "MIT Technology Review",
   "published": "2011-10-12",
   "about": "Argues that the singularity is far off, because progress in brain science and AI faces a complexity brake",
   "explains": [

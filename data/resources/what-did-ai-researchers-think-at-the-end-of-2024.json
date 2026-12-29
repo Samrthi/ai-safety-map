@@ -2,7 +2,7 @@
   "title": "What did AI researchers think at the end of 2024?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/62j5mPY8pFo2GD5fo/what-did-ai-researchers-think-at-the-end-of-2024-1",
       "words": 1018
     }
@@ -10,7 +10,6 @@
   "by": [
     "ai-impacts"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-25",
   "about": "What AI researchers expected in 2024 about extinction risk, timelines, and the speed of AI progress",
   "explains": [

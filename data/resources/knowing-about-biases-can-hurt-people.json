@@ -2,12 +2,12 @@
   "title": "Knowing About Biases Can Hurt People",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/s/gFvira6tHpLXnqCLH/p/AdYdLP2sRqPMoe8fb",
       "words": 738
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/067+Pt+G+Knowing+About+Biases+Can+Hurt+People.mp3",
       "minutes": 5
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-04-04",
   "about": "Argues that learning about cognitive biases can make reasoners worse, since they use the biases to dismiss arguments they dislike",
   "explains": [

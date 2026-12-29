@@ -2,7 +2,7 @@
   "title": "The AI Industrial Explosion — Part 1: Maximum growth rates with current production methods",
   "links": [
     {
-      "type": "post",
+      "platform": "Defenses in Depth",
       "url": "https://defensesindepth.bio/ai-industrial-takeoff-part-1-maximum-growth-rates-with-current-technology/",
       "words": 10237
     }
@@ -10,7 +10,6 @@
   "by": [
     "damon-binder"
   ],
-  "platform": "Defenses in Depth",
   "published": "2026-05-04",
   "about": "How fast a fully automated AI economy could grow if production stays limited to current physical methods",
   "explains": [

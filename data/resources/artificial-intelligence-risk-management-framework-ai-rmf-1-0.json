@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
   "links": [
     {
-      "type": "policy document",
+      "platform": "NIST",
       "url": "https://doi.org/10.6028/NIST.AI.100-1",
       "words": 15897
     }
@@ -10,7 +10,6 @@
   "by": [
     "elham-tabassi"
   ],
-  "platform": "NIST",
   "published": "2023-01-26",
   "about": "How organizations can govern, map, measure and manage AI risks to build trustworthy AI systems through a voluntary framework",
   "explains": [

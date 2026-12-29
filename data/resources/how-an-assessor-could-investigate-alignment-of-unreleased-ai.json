@@ -2,7 +2,7 @@
   "title": "How an assessor could investigate alignment of unreleased AI models",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-10-14-alignment-assessment-proposal/",
       "words": 2958
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-10-14",
   "about": "Proposes how an assessor could estimate the worst misaligned actions a developer's agents might take in plausible future situations, including by reviewing observed behaviors",
   "explains": [

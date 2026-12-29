@@ -2,7 +2,7 @@
   "title": "The Obliqueness Thesis",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/vdATCfuxdtdqM2wh9/the-obliqueness-thesis",
       "words": 5011
     }
@@ -10,7 +10,6 @@
   "by": [
     "jessica-taylor"
   ],
-  "platform": "LessWrong",
   "published": "2024-09-19",
   "about": "Argues that intelligence and values are oblique rather than independent, so alignment plans that assume fixed human values are questionable",
   "explains": [

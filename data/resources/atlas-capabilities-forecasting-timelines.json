@@ -2,7 +2,7 @@
   "title": "Forecasting Timelines",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/forecasting-timelines",
       "words": 1893
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How forecasts of when AI could automate cognitive work should shape safety planning, using compute, algorithm, chip, and data trends",
   "explains": [

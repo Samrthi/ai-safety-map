@@ -2,7 +2,7 @@
   "title": "Ethical and social risks of harm from Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2112.04359",
       "words": 22520
     }
@@ -32,7 +32,6 @@
     "geoffrey-irving",
     "iason-gabriel"
   ],
-  "platform": "arXiv",
   "published": "2021-12-08",
   "about": "Sorts the ethical and social risks of large language models into six areas, from bias and misinformation to environmental harm",
   "explains": [

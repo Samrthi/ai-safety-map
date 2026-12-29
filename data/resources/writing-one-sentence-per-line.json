@@ -2,7 +2,7 @@
   "title": "Writing one sentence per line",
   "links": [
     {
-      "type": "post",
+      "platform": "sive.rs",
       "url": "https://sive.rs/1s",
       "words": 227
     }
@@ -10,7 +10,6 @@
   "by": [
     "derek-sivers"
   ],
-  "platform": "Derek Sivers",
   "published": "2022-06-20",
   "about": "Advises writers to put each sentence on its own line while drafting, so they can judge and rearrange sentences individually",
   "explains": [],

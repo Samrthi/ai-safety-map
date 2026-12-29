@@ -2,7 +2,7 @@
   "title": "Towards Developmental Interpretability",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/TjaeCWvLZtEDAS5Ex/towards-developmental-interpretability",
       "words": 2730
     }
@@ -13,7 +13,6 @@
     "daniel-murfet",
     "stan-van-wingerden"
   ],
-  "platform": "LessWrong",
   "published": "2023-07-12",
   "about": "Proposes developmental interpretability, which studies how network structure forms through phase transitions during training",
   "explains": [

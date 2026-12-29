@@ -2,7 +2,7 @@
   "title": "Frequency diagrams: A first look at Bayes",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/w/frequency-diagram",
       "words": 724
     }
@@ -11,7 +11,6 @@
     "eliezer-yudkowsky",
     "nate-soares"
   ],
-  "platform": "LessWrong",
   "published": "2016-07-07",
   "about": "How to update the probability of a belief after new evidence, shown with a frequency diagram and a medical test example",
   "explains": [

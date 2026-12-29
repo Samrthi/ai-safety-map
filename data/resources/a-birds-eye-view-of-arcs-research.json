@@ -2,12 +2,12 @@
   "title": "A bird's eye view of ARC's research",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Research Center",
       "url": "https://www.alignment.org/blog/a-birds-eye-view-of-arcs-research/",
       "words": 2084
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/15998532-a-bird-s-eye-view-of-arc-s-research-by-jacob_hilton",
       "minutes": 11
     }
@@ -15,7 +15,6 @@
   "by": [
     "jacob-hilton"
   ],
-  "platform": "Alignment Research Center",
   "published": "2024-10-23",
   "about": "ARC's research vision for scalable intent alignment, built on alignment robustness and eliciting latent knowledge",
   "explains": [

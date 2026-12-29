@@ -2,12 +2,12 @@
   "title": "Terminal Values and Instrumental Values",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/n5ucT5ZbPdhfGNLtP/terminal-values-and-instrumental-values",
       "words": 2955
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/148+Terminal+Values+and+Instrumental+Values.mp3",
       "minutes": 21
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-11-15",
   "about": "Explains terminal and instrumental values using a simple decision model, and argues that people often confuse them in moral arguments",
   "explains": [

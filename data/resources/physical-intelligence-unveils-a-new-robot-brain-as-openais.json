@@ -2,7 +2,7 @@
   "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
   "links": [
     {
-      "type": "article",
+      "platform": "Fortune",
       "url": "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/",
       "words": 1595
     }
@@ -10,7 +10,6 @@
   "by": [
     "wen-shao"
   ],
-  "platform": "Fortune",
   "published": "2026-12-16",
   "about": "Asks whether general-purpose LLMs will make robotics-specific models unnecessary, as Physical Intelligence releases its robot foundation model",
   "explains": [

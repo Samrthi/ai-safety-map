@@ -2,7 +2,7 @@
   "title": "Economic Scenarios for Transformative AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "Anthropic",
       "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/cf58f84d46a4a76bf5a5b039ac695fba6b80041c.pdf",
       "words": 6652
     }
@@ -14,7 +14,6 @@
     "tess-cotter",
     "peter-mccrory"
   ],
-  "platform": "The Anthropic Institute",
   "published": "2026-09",
   "about": "How AI automation of cognitive work could shift GDP, wages, labor share and unemployment through 2030 under three scenarios",
   "explains": [

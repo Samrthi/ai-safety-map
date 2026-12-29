@@ -2,7 +2,7 @@
   "title": "Notes on Differential Technological Development",
   "links": [
     {
-      "type": "post",
+      "platform": "michaelnotebook.com",
       "url": "https://michaelnotebook.com/dtd/",
       "words": 8244
     }
@@ -10,7 +10,6 @@
   "by": [
     "michael-nielsen"
   ],
-  "platform": "Michael Nielsen",
   "published": "2024-01-13",
   "about": "Explores differential technological development, which slows dangerous technologies and speeds up safety-enhancing ones, and links it to AI alignment",
   "explains": [

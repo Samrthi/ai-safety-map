@@ -2,7 +2,7 @@
   "title": "Protecting People from Harmful Manipulation",
   "links": [
     {
-      "type": "post",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/",
       "words": 1035
     }
@@ -10,7 +10,6 @@
   "by": [
     "helen-king"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-03-26",
   "about": "How AI models change people's beliefs and behavior, and a human-participant toolkit to measure this harmful manipulation",
   "explains": [

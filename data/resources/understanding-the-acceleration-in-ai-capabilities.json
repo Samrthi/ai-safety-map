@@ -2,7 +2,7 @@
   "title": "Understanding the acceleration in AI capabilities",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
       "words": 1430
     }
@@ -15,7 +15,6 @@
     "christopher-tonetti",
     "peter-mccrory"
   ],
-  "platform": "Anthropic",
   "published": "2026-12-10",
   "about": "Summarizes an economic model by Anthropic of why AI capabilities grow faster, with scenarios for when AI could be far more capable than humans",
   "explains": [

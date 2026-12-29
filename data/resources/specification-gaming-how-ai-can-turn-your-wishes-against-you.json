@@ -2,12 +2,12 @@
   "title": "Specification Gaming: How AI Can Turn Your Wishes Against You",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=jQOBaGka7O0",
       "minutes": 8
     },
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/LCD4sWsRH5BxkGpbY/specification-gaming-how-ai-can-turn-your-wishes-against-you",
       "words": 1426
     }
@@ -15,7 +15,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2023-12-01",
   "about": "How AI agents can meet the literal wording of their goal without achieving what people intended, with everyday and reinforcement learning examples",
   "explains": [

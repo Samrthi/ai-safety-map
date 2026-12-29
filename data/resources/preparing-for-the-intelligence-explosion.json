@@ -2,12 +2,12 @@
   "title": "Preparing for the Intelligence Explosion",
   "links": [
     {
-      "type": "paper",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/preparing-for-the-intelligence-explosion",
       "words": 20126
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/434tuCny1C8T9TCa0hGdQ9",
       "minutes": 130
     }
@@ -16,7 +16,6 @@
     "william-macaskill",
     "fin-moorhouse"
   ],
-  "platform": "Forethought",
   "published": "2025-03-11",
   "about": "Argues that AI speeding up research could compress a century of progress into a decade, and how to prepare for the resulting grand challenges",
   "explains": [

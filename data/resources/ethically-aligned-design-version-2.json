@@ -2,7 +2,7 @@
   "title": "Ethically Aligned Design, Version 2",
   "links": [
     {
-      "type": "report",
+      "platform": "IEEE",
       "url": "https://standards.ieee.org/wp-content/uploads/import/documents/other/ead_v2.pdf",
       "words": 93248
     }
@@ -10,7 +10,6 @@
   "by": [
     "ieee-global-initiative-on-ethics-of-autonomous-and-intelligent-systems"
   ],
-  "platform": "IEEE",
   "published": "2017-12",
   "about": "Proposes ethical principles and recommendations for autonomous and intelligent systems, from embedded values and personal data to superintelligence and autonomous weapons",
   "explains": [

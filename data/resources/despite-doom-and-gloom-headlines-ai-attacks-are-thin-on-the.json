@@ -2,7 +2,7 @@
   "title": "Despite doom and gloom headlines, AI attacks are thin on the ground",
   "links": [
     {
-      "type": "article",
+      "platform": "CSO",
       "url": "https://csoonline.com/article/4250533/despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the-ground.html",
       "words": 1140
     }
@@ -10,7 +10,6 @@
   "by": [
     "maria-korolov"
   ],
-  "platform": "CSO",
   "published": "2026-11-25",
   "about": "Whether AI-powered cyberattacks are as common as headlines suggest, and how security leaders should respond to the evidence",
   "explains": [

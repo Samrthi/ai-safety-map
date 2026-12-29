@@ -2,7 +2,7 @@
   "title": "OpenAI’s AI Research Intern Is Here: What 3.1 Workdays Mean",
   "links": [
     {
-      "type": "article",
+      "platform": "eWeek",
       "url": "https://www.eweek.com/news/openai-ai-research-intern-agent-workdays/",
       "words": 817
     }
@@ -10,7 +10,6 @@
   "by": [
     "kezia-jungco"
   ],
-  "platform": "eWeek",
   "published": "2026-09-08",
   "about": "What OpenAI's claimed automated research intern milestone shows, and what its 3.1 agent workday metric does not show",
   "explains": [

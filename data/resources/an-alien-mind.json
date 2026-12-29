@@ -2,12 +2,12 @@
   "title": "An Alien Mind",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/an-alien-mind/",
       "words": 3065
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/an-alien-mind-by-jakub-pachocki-chief",
       "minutes": 22
     }
@@ -15,7 +15,6 @@
   "by": [
     "jakub-pachocki"
   ],
-  "platform": "OpenAI",
   "published": "2026-09-06",
   "about": "Argues that AI alignment is hard to generalize and that machine intelligence should be scaled and paced through coordination and safety bars",
   "explains": [

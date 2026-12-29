@@ -2,7 +2,7 @@
   "title": "Holistic Evaluation of Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2211.09110",
       "words": 42672
     }
@@ -59,7 +59,6 @@
     "yuhui-zhang",
     "yuta-koreeda"
   ],
-  "platform": "arXiv",
   "published": "2022-11-16",
   "about": "Argues for multi-metric evaluation of language models and reports results from benchmarking 30 models across scenarios and metrics",
   "explains": [

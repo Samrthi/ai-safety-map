@@ -2,7 +2,7 @@
   "title": "System Card: Mythos Preview",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/claude-mythos-preview-system-card",
       "words": 68691
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-04-07",
   "about": "Evaluations of Claude Mythos Preview, a frontier model withheld from general release, covering cyber tests, alignment, and release decisions",
   "explains": [

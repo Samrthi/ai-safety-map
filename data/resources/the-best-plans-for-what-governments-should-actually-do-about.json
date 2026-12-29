@@ -2,7 +2,7 @@
   "title": "The Best Plans for What Governments Should Actually Do About AI",
   "links": [
     {
-      "type": "post",
+      "platform": "agi.fyi",
       "url": "https://agi.fyi/policy",
       "words": 430
     }
@@ -10,7 +10,6 @@
   "by": [
     "robert-mushkatblat"
   ],
-  "platform": "agi.fyi",
   "published": "2026-09-17",
   "about": "Argues that the most useful government AI plans are built around concrete governance tools, institutions, and authority",
   "explains": [],

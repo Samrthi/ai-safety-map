@@ -2,7 +2,7 @@
   "title": "Jailbreak Rating Framework for Frontier Cyber Threats",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Frontier Model Forum",
       "url": "https://www.frontiermodelforum.org/specifications/jailbreak-rating-framework-for-frontier-cyber-threats/",
       "words": 2945
     }
@@ -10,7 +10,6 @@
   "by": [
     "frontier-model-forum"
   ],
-  "platform": "Frontier Model Forum",
   "published": "2026-11-05",
   "about": "Proposes rating successful jailbreaks of frontier AI models by their capability gain, scope, and ease of deployment and discovery",
   "explains": [

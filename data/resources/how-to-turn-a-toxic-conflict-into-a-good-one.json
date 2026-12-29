@@ -2,7 +2,7 @@
   "title": "How to Turn a Toxic Conflict Into a Good One",
   "links": [
     {
-      "type": "article",
+      "platform": "Greater Good Magazine",
       "url": "https://greatergood.berkeley.edu/article/item/how_to_turn_a_toxic_conflict_into_a_good_one",
       "words": 1867
     }
@@ -10,7 +10,6 @@
   "by": [
     "jason-marsh"
   ],
-  "platform": "Greater Good Magazine",
   "published": "2021-04-30",
   "about": "How to turn a high conflict feud into a good conflict, using techniques like looping for understanding",
   "explains": [],

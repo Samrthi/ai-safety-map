@@ -2,12 +2,12 @@
   "title": "S-risks: why they are the worst existential risks, and how to prevent them | Max Daniel",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=jiZxEJcFExc",
       "minutes": 49
     },
     {
-      "type": "article",
+      "platform": "Center on Long-Term Risk",
       "url": "https://longtermrisk.org/research/s-risks-talk-eag-boston-2017/",
       "words": 3900
     }
@@ -15,7 +15,6 @@
   "by": [
     "max-daniel"
   ],
-  "platform": "YouTube",
   "published": "2017-06-18",
   "about": "Argues that s-risks, vast future suffering, are a severe existential risk not much less likely than AI extinction",
   "explains": [

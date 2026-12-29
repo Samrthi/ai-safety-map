@@ -2,7 +2,7 @@
   "title": "OpenAI and Anthropic are done with AI",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=kNN7FqVsO3k",
       "minutes": 10
     }
@@ -10,7 +10,6 @@
   "by": [
     "mo-bitar"
   ],
-  "platform": "YouTube",
   "published": "2026-11-25",
   "about": "A comedic look at reports that OpenAI and Anthropic find their newest models too dangerous to release, arguing that the danger is AI that never stops trying",
   "explains": [],

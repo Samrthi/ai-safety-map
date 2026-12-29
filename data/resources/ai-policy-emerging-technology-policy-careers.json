@@ -2,7 +2,7 @@
   "title": "AI policy",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Horizon Institute for Public Service",
       "url": "https://emergingtechpolicy.org/areas/ai-policy/",
       "words": 3222
     }
@@ -10,7 +10,6 @@
   "by": [
     "horizon-institute-for-public-service"
   ],
-  "platform": "Horizon Institute for Public Service",
   "published": "2026-02-14",
   "about": "A resource page with readings, courses, think tanks and government documents for learning about and entering AI policy",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Robustness: Backfire Risks in AI Safety and Governance",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/g73ZwuzChySQCxjjv/robustness-backfire-risks-in-ai-safety-and-governance",
       "words": 12863
     }
@@ -10,7 +10,6 @@
   "by": [
     "dawn-drescher"
   ],
-  "platform": "LessWrong",
   "published": "2026-10-15",
   "about": "Catalogs the unintended backfire risks of AI safety and governance measures, such as Goodharting and dual use, and how to monitor and reduce them",
   "explains": [

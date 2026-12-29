@@ -2,12 +2,12 @@
   "title": "Some thoughts on the Sutton interview",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/thoughts-on-sutton",
       "words": 1704
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/1Iuda4JGYdHd4A1VqmWBCJ",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2025-10-04",
   "about": "Argues that imitation learning and RL are continuous, and that continual learning is a real gap in LLMs",
   "explains": [],

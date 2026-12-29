@@ -2,12 +2,12 @@
   "title": "AI 2027",
   "links": [
     {
-      "type": "website",
+      "platform": "ai-2027.com",
       "url": "https://ai-2027.com/",
       "words": 14221
     },
     {
-      "type": "podcast",
+      "platform": "AI Futures Project",
       "url": "https://www.buzzsprout.com/2466760/episodes/16919591-ai-2027",
       "minutes": 118
     }
@@ -19,7 +19,6 @@
     "eli-lifland",
     "romeo-dean"
   ],
-  "platform": null,
   "published": "2025-04-03",
   "about": "A concrete scenario of superhuman AI arriving from 2025 to 2027, with AI research automation, misalignment, and a US-China race",
   "explains": [

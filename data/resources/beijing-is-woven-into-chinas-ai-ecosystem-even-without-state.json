@@ -2,7 +2,7 @@
   "title": "Beijing Is Woven into China’s AI Ecosystem, Even Without State Ownership",
   "links": [
     {
-      "type": "post",
+      "platform": "Stanford FSI",
       "url": "https://fsi.stanford.edu/news/beijing-woven-chinas-ai-ecosystem-even-without-state-ownership",
       "words": 975
     }
@@ -11,7 +11,6 @@
     "curtis-j-milhaupt",
     "li-wen-lin"
   ],
-  "platform": "Stanford FSI",
   "published": "2026-12-09",
   "about": "Argues that US export controls miss Chinese state influence in AI firms and proposes screening firms by their position in China's networked state capital",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "What is the \"sharp left turn\"?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AISafety.info",
       "url": "https://aisafety.info/questions/9XPJ/What-is-the-sharp-left-turn",
       "words": 263
     }
@@ -10,8 +10,7 @@
   "by": [
     "aisafety-info"
   ],
-  "platform": "AISafety.info",
-  "published": "2026-12-25",
+  "published": null,
   "about": "How AI capabilities might generalize faster than alignment, leaving a powerful misaligned model, and what could prevent this",
   "explains": [
     "alignment-difficulty"

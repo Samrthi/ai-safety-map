@@ -2,12 +2,12 @@
   "title": "Is China Serious About AI Safety?",
   "links": [
     {
-      "type": "article",
+      "platform": "AI Frontiers",
       "url": "https://ai-frontiers.org/articles/is-china-serious-about-ai-safety",
       "words": 1719
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/5Gqotz58hiqUGh2dfq7C6s",
       "minutes": 13
     }
@@ -17,7 +17,6 @@
     "scott-r-singer",
     "oliver-guest"
   ],
-  "platform": "AI Frontiers",
   "published": "2025-10-14",
   "about": "Asks whether China is serious about AI safety, looking at developer commitments, lab risk frameworks and international diplomacy",
   "explains": [

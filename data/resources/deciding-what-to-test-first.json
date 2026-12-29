@@ -2,7 +2,7 @@
   "title": "Deciding what to test first",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety-project/2/3",
       "words": 313
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Advises ranking untested assumptions by stakes and uncertainty, running cheap tests first, and writing predictions down before testing",
   "explains": [

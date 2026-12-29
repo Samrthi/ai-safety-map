@@ -2,12 +2,12 @@
   "title": "Mech interp is not pre-paradigmatic",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/beREnXhBnzxbJtr8k/mech-interp-is-not-pre-paradigmatic",
       "words": 4052
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/17350473-mech-interp-is-not-pre-paradigmatic-by-lee-sharkey",
       "minutes": 30
     }
@@ -15,7 +15,6 @@
   "by": [
     "lee-sharkey"
   ],
-  "platform": "Alignment Forum",
   "published": "2025-06-10",
   "about": "Argues that mechanistic interpretability is not pre-paradigmatic, tracing its research waves and parameter decomposition as a possible next paradigm",
   "explains": [

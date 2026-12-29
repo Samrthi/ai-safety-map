@@ -2,14 +2,13 @@
   "title": "AI Futures Model",
   "links": [
     {
-      "type": "website",
+      "platform": "AI Futures Project",
       "url": "https://www.aifuturesmodel.com/"
     }
   ],
   "by": [
     "ai-futures-project"
   ],
-  "platform": "AI Futures Project",
   "published": "2026-08",
   "about": "How a quantitative model forecasts AI timelines and takeoff from time horizons, effective compute, coding automation and research taste",
   "explains": [

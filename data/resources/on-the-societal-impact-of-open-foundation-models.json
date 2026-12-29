@@ -2,7 +2,7 @@
   "title": "On the Societal Impact of Open Foundation Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2403.07918",
       "words": 13645
     }
@@ -34,7 +34,6 @@
     "percy-liang",
     "arvind-narayanan"
   ],
-  "platform": "arXiv",
   "published": "2024-02-27",
   "about": "Argues that the societal impact of open-weight foundation models depends on how they are released and proposes a marginal-risk framework",
   "explains": [

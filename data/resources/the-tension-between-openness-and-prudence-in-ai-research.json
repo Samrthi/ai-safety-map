@@ -2,7 +2,7 @@
   "title": "The tension between openness and prudence in AI research",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1910.01170",
       "words": 2572
     }
@@ -11,7 +11,6 @@
     "jess-whittlestone",
     "aviv-ovadya"
   ],
-  "platform": "arXiv",
   "published": "2019-10-02",
   "about": "Examines how AI researchers should set publication norms for research that could be misused, and the beliefs behind differing views",
   "explains": [

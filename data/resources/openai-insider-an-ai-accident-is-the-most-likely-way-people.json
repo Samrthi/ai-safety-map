@@ -2,7 +2,7 @@
   "title": "OpenAI insider: An AI accident is the most likely way people will die",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=qgL_IbP2qKg",
       "minutes": 22
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "YouTube",
   "published": "2026-11-23",
   "about": "Paul Christiano on how AI could take over within a few years, why training teaches it to cheat, and what governments and labs should do",
   "explains": [

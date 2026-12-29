@@ -2,12 +2,12 @@
   "title": "Claude's new constitution",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/news/claude-new-constitution",
       "words": 1916
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18552281-claude-s-new-constitution-by-zac-hatfield-dodds",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-01-22",
   "about": "Describes Claude's new constitution, which sets out Claude's values and character, the reasons for them, and how training uses it",
   "explains": [

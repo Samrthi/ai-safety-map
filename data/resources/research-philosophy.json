@@ -2,7 +2,7 @@
   "title": "Research Philosophy",
   "links": [
     {
-      "type": "website",
+      "platform": "DAIR",
       "url": "https://www.dair-institute.org/research-philosophy",
       "words": 390
     }
@@ -10,7 +10,6 @@
   "by": [
     "dair-distributed-ai-research-institute"
   ],
-  "platform": "DAIR",
   "published": null,
   "about": "Sets out the DAIR Institute's community-centered, bottom-up approach to AI research, covering co-produced knowledge, compensation, accountability and studying power",
   "explains": [

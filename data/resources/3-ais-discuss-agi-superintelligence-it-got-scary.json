@@ -2,7 +2,7 @@
   "title": "3 AIs discuss AGI & Superintelligence... It got scary",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=4j72NRNsFHs",
       "minutes": 31
     }
@@ -10,7 +10,6 @@
   "by": [
     "ai-jose"
   ],
-  "platform": "YouTube",
   "published": "2026-10-23",
   "about": "ChatGPT, Gemini and Claude debate without a human who will reach superintelligence first and who would control it, then change their minds when challenged",
   "explains": [

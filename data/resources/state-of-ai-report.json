@@ -2,7 +2,7 @@
   "title": "State of AI Report",
   "links": [
     {
-      "type": "report",
+      "platform": "stateof.ai",
       "url": "https://www.stateof.ai/",
       "words": 2744
     }
@@ -10,7 +10,6 @@
   "by": [
     "nathan-benaich"
   ],
-  "platform": null,
   "published": "2026-10-08",
   "about": "Surveys 2026 AI progress, including capabilities, investment, agent safety incidents and the report's own forecasts",
   "explains": [

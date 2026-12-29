@@ -2,7 +2,7 @@
   "title": "Artificial intelligence in the military domain and its implications for international peace and security",
   "links": [
     {
-      "type": "policy document",
+      "platform": "United Nations",
       "url": "https://docs.un.org/en/A/RES/79/239",
       "words": 1483
     }
@@ -10,7 +10,6 @@
   "by": [
     "united-nations-general-assembly"
   ],
-  "platform": "United Nations",
   "published": "2024-12-24",
   "about": "Argues that international law applies to military AI across its whole life cycle, and that states should cooperate on its risks",
   "explains": [

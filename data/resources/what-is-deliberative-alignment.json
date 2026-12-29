@@ -2,7 +2,7 @@
   "title": "What is deliberative alignment?",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/deliberative-alignment",
       "words": 1191
     }
@@ -10,7 +10,6 @@
   "by": [
     "sarah-hastings-woodhouse"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-05-23",
   "about": "How OpenAI's deliberative alignment trains models on safety rules with AI judges, compared with other methods, and its limits",
   "explains": [

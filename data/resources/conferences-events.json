@@ -2,7 +2,7 @@
   "title": "Conferences & Events",
   "links": [
     {
-      "type": "website",
+      "platform": "The Safety Apprentice",
       "url": "https://safetyapprentice.com/conferences.html",
       "words": 689
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-williams-king"
   ],
-  "platform": "The Safety Apprentice",
   "published": "2026-09-14",
   "about": "Guide to recurring AI safety conferences, workshops and retreats, and how they help researchers network and newcomers join",
   "explains": [

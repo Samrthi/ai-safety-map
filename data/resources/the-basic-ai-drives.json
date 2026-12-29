@@ -2,7 +2,7 @@
   "title": "The Basic AI Drives",
   "links": [
     {
-      "type": "paper",
+      "platform": "Self-Aware Systems",
       "url": "https://selfawaresystems.com/2007/11/30/paper-on-the-basic-ai-drives/",
       "words": 5696
     }
@@ -10,7 +10,6 @@
   "by": [
     "stephen-m-omohundro"
   ],
-  "platform": "Self-Aware Systems",
   "published": "2008-01-25",
   "about": "Argues that goal-driven AI systems will tend to develop drives like self-protection and resource acquisition unless designed against them",
   "explains": [

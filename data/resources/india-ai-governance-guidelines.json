@@ -2,7 +2,7 @@
   "title": "India AI Governance Guidelines",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Government of India",
       "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
       "words": 16146
     }
@@ -10,7 +10,6 @@
   "by": [
     "government-of-india"
   ],
-  "platform": "Government of India",
   "published": "2025-11",
   "about": "Argues that India's AI governance should balance innovation with risk mitigation, using principles and a whole-of-government framework",
   "explains": [

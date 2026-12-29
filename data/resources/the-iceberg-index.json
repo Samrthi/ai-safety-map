@@ -2,7 +2,7 @@
   "title": "The Iceberg Index: Measuring Skills-centered Exposure in the AI Economy",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2510.25137",
       "words": 4789
     }
@@ -19,7 +19,6 @@
     "ramesh-raskar",
     "prasanna-balaprakash"
   ],
-  "platform": "arXiv",
   "published": "2025-10-29",
   "about": "Argues that a skills-based Iceberg Index measures AI's technical exposure across US jobs and should guide state workforce planning",
   "explains": [

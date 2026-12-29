@@ -2,7 +2,7 @@
   "title": "Introduction",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/introduction",
       "words": 701
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "AI systems can learn goals different from those intended even after successful training, which can lead to scheming",
   "explains": [

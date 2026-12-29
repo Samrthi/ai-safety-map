@@ -2,7 +2,7 @@
   "title": "The Turing Trap: The Promise & Peril of Human-Like Artificial Intelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2201.04200",
       "words": 6477
     }
@@ -10,7 +10,6 @@
   "by": [
     "erik-brynjolfsson"
   ],
-  "platform": "arXiv",
   "published": "2022-01-11",
   "about": "Argues that AI which automates human work instead of augmenting it concentrates wealth and power, and urges policies that favor augmentation",
   "explains": [

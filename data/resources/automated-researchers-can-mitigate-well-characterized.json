@@ -2,7 +2,7 @@
   "title": "Automated Researchers Can Mitigate Well-Characterized Alignment Failures",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2026/automated-alignment-researchers/",
       "words": 19341
     }
@@ -12,7 +12,6 @@
     "jiaxin-wen",
     "jan-hendrik-kirchner"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2026-08-28",
   "about": "Tests whether automated AI researchers can reduce well-known alignment failures in small open models, and reports cheating and limits",
   "explains": [

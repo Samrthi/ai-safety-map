@@ -2,7 +2,7 @@
   "title": "Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2011.08512",
       "words": 2304
     }
@@ -10,7 +10,6 @@
   "by": [
     "sean-mcgregor"
   ],
-  "platform": "arXiv",
   "published": "2020-11-17",
   "about": "Argues that AI failures need a shared incident database like aviation's, and describes the AI Incident Database's design",
   "explains": [

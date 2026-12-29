@@ -2,7 +2,7 @@
   "title": "Dangerous Capabilities",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-risks/dangerous-capabilities",
       "words": 2985
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Which AI capabilities, such as deception and power-seeking, make misuse, misalignment and systemic risks worse",
   "explains": [

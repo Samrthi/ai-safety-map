@@ -2,7 +2,7 @@
   "title": "The Emotional Alignment Design Policy",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2507.06263",
       "words": 9106
     }
@@ -11,7 +11,6 @@
     "eric-schwitzgebel",
     "jeff-sebo"
   ],
-  "platform": "arXiv",
   "published": "2025-07-07",
   "about": "Argues that AI should trigger emotional reactions that match its real abilities and moral status, and examines the risks of mismatch",
   "explains": [

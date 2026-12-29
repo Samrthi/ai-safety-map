@@ -2,7 +2,7 @@
   "title": "Reading the evidence",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-1-reading-the-evidence",
       "words": 1323
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-18",
   "about": "Whether AI models act differently when they know they are tested, and how far safety tests can be trusted",
   "explains": [

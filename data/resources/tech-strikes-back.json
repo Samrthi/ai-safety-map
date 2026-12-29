@@ -2,7 +2,7 @@
   "title": "Tech Strikes Back",
   "links": [
     {
-      "type": "article",
+      "platform": "The New Atlantis",
       "url": "https://www.thenewatlantis.com/publications/tech-strikes-back",
       "words": 5156
     }
@@ -10,7 +10,6 @@
   "by": [
     "nadia-asparouhova"
   ],
-  "platform": "The New Atlantis",
   "published": "2024-01-22",
   "about": "Traces the rise of effective accelerationism, which opposes AI caution and sees AI safety as a rival, to shifts in tech culture",
   "explains": [

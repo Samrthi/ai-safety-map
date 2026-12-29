@@ -2,12 +2,12 @@
   "title": "The Case Against AI Control Research",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/8wBN8cdNAv3c7vt6p/the-case-against-ai-control-research",
       "words": 1995
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/16479442-the-case-against-ai-control-research-by-johnswentworth",
       "minutes": 13
     }
@@ -15,7 +15,6 @@
   "by": [
     "john-wentworth"
   ],
-  "platform": "LessWrong",
   "published": "2025-01-21",
   "about": "Argues that AI control research mostly fails to reduce AI risk, since scheming is a small part of the danger",
   "explains": [],

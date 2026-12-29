@@ -2,7 +2,7 @@
   "title": "Practices for Automated Benchmark Evaluations of Language Models",
   "links": [
     {
-      "type": "policy document",
+      "platform": "NIST",
       "url": "https://doi.org/10.6028/NIST.AI.800-2.ipd",
       "words": 12418
     }
@@ -10,7 +10,6 @@
   "by": [
     "nist"
   ],
-  "platform": "NIST",
   "published": "2026-01",
   "about": "How to define, run and report automated benchmark tests of language models and AI agents, with voluntary best practices",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "An International Agreement to Prevent the Premature Creation of Artificial Superintelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2511.10783",
       "words": 33454
     }
@@ -13,7 +13,6 @@
     "peter-barnett",
     "brian-abeyta"
   ],
-  "platform": "arXiv",
   "published": "2025-11-13",
   "about": "Proposes an international treaty to halt premature superintelligence development through compute limits, chip tracking, and research restrictions",
   "explains": [

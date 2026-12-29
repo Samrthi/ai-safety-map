@@ -2,7 +2,7 @@
   "title": "Research as a Stochastic Decision Process",
   "links": [
     {
-      "type": "post",
+      "platform": "cs.stanford.edu",
       "url": "https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html",
       "words": 3873
     }
@@ -10,7 +10,6 @@
   "by": [
     "jacob-steinhardt"
   ],
-  "platform": "Jacob Steinhardt",
   "published": "2018-12-29",
   "about": "Offers methods for uncertain research: order work by information gained per unit time, de-risk parts early, and prune whole approaches fast",
   "explains": [

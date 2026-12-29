@@ -2,7 +2,7 @@
   "title": "Market concentration implications of foundation models: The Invisible Hand of ChatGPT",
   "links": [
     {
-      "type": "paper",
+      "platform": "Brookings Institution",
       "url": "https://www.brookings.edu/articles/market-concentration-implications-of-foundation-models-the-invisible-hand-of-chatgpt/",
       "words": 967
     }
@@ -11,7 +11,6 @@
     "anton-korinek",
     "jai-vipra"
   ],
-  "platform": "Brookings Institution",
   "published": "2023-09-07",
   "about": "Argues that foundation model markets tend toward concentration due to high fixed costs and should be kept contestable",
   "explains": [

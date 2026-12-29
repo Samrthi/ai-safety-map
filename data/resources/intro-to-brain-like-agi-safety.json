@@ -2,7 +2,7 @@
   "title": "Intro to Brain-Like-AGI Safety",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/s/HzcM2dkCq7fwXBej8",
       "words": 90830
     }
@@ -10,7 +10,6 @@
   "by": [
     "steven-byrnes"
   ],
-  "platform": "LessWrong",
   "published": "2022-01-26",
   "about": "Argues that AGI built like a human brain would by default get dangerous motives, and explains how motives and plans arise in it",
   "explains": [

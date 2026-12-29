@@ -2,7 +2,7 @@
   "title": "Eliciting Latent Knowledge: How to Tell if Your Eyes Deceive You",
   "links": [
     {
-      "type": "report",
+      "platform": "Alignment Research Center",
       "url": "https://www.alignment.org/blog/arcs-first-technical-report-eliciting-latent-knowledge/",
       "words": 41042
     }
@@ -12,7 +12,6 @@
     "ajeya-cotra",
     "mark-xu"
   ],
-  "platform": "ARC",
   "published": "2021-12-14",
   "about": "Argues that eliciting what a model knows, even when humans cannot see it, is central to alignment, and tests training for honest answers",
   "explains": [

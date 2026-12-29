@@ -2,7 +2,7 @@
   "title": "America's AI Action Plan",
   "links": [
     {
-      "type": "policy document",
+      "platform": "The White House",
       "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
       "words": 9585
     }
@@ -10,7 +10,6 @@
   "by": [
     "the-white-house"
   ],
-  "platform": "The White House",
   "published": "2025-07",
   "about": "Argues that US AI leadership needs deregulation, energy and chip infrastructure, exporting American AI, and securing frontier models",
   "explains": [

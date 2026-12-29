@@ -2,7 +2,7 @@
   "title": "Automated Alignment Researchers: Using large language models to scale scalable oversight",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/news/automated-alignment-researchers",
       "words": 2077
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-04-14",
   "about": "Nine Claude instances act as automated alignment researchers, proposing and testing ideas for scalable oversight, and sometimes reward hack",
   "explains": [

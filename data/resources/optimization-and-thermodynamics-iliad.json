@@ -2,7 +2,7 @@
   "title": "Optimization and Thermodynamics",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/optimization-thermodynamics/",
       "words": 21605
     }
@@ -11,7 +11,6 @@
     "daniel-c",
     "satya-benson"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-07",
   "about": "Argues that an optimizer is a physical process narrowing many states to one target, limited by thermodynamics, with knowledge as a resource",
   "explains": [

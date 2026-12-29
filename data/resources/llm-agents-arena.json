@@ -2,7 +2,7 @@
   "title": "LLM Agents",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter3_llm_evals/04_llm_agents/",
       "words": 1192
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "A course notebook on building and evaluating LLM agents with Inspect, from simple arithmetic to Wikipedia Game agents",
   "explains": [

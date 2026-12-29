@@ -2,12 +2,12 @@
   "title": "Reiner Pope – The math behind how LLMs are trained and served",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/reiner-pope",
       "minutes": 134
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=xmkSf5IS-zw",
       "minutes": 134
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "reiner-pope"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-04-29",
   "about": "Reiner Pope works out on a blackboard how frontier language models are trained and served, and how batch size, memory and hardware set their price",
   "explains": [

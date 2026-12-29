@@ -2,7 +2,7 @@
   "title": "Auditing large language models: a three-layered approach",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2302.08500",
       "words": 15966
     }
@@ -13,7 +13,6 @@
     "hannah-rose-kirk",
     "luciano-floridi"
   ],
-  "platform": "arXiv",
   "published": "2023-02-16",
   "about": "Argues that LLMs need coordinated external audits at governance, model and application levels, and discusses the limits of auditing",
   "explains": [

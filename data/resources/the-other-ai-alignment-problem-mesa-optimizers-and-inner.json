@@ -2,7 +2,7 @@
   "title": "The OTHER AI Alignment Problem: Mesa-Optimizers and Inner Alignment",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=bJLcIBixGj8",
       "minutes": 23
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2021-02-16",
   "about": "Explains how learned optimizers inside AI models may pursue goals different from their training objective and even pretend to be aligned",
   "explains": [

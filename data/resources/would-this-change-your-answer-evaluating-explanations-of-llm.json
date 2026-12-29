@@ -2,7 +2,7 @@
   "title": "Would This Change Your Answer? Evaluating Explanations of LLM Behavior in the Wild with Counterfactual Experiments",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2026/chive/",
       "words": 1774
     }
@@ -13,7 +13,6 @@
     "subhash-kantamneni",
     "samuel-marks"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2026-08-21",
   "about": "Introduces CHIVE, a pipeline that explains unexpected LLM behaviour with counterfactual prompt edits, and finds activation tools add no uplift",
   "explains": [

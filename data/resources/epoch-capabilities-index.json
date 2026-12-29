@@ -2,15 +2,14 @@
   "title": "Epoch Capabilities Index",
   "links": [
     {
-      "type": "website",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/benchmarks/eci#overview"
     }
   ],
   "by": [
     "epoch-ai"
   ],
-  "platform": "Epoch AI",
-  "published": "2026-12-26",
+  "published": null,
   "about": "How the Epoch Capabilities Index combines many AI benchmarks into one score, and the limits of benchmark estimates",
   "explains": [
     "capability-evaluations",

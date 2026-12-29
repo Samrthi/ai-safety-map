@@ -2,7 +2,7 @@
   "title": "Can AI doom be a form of hype?",
   "links": [
     {
-      "type": "post",
+      "platform": "Global Policy",
       "url": "https://www.globalpolicyjournal.com/blog/21/10/2026/can-ai-doom-be-form-hype",
       "words": 1148
     }
@@ -10,7 +10,6 @@
   "by": [
     "adam-chalmers"
   ],
-  "platform": "Global Policy",
   "published": "2026-10-21",
   "about": "Asks whether AI doom language in IPO filings is a form of hype, comparing risk disclosures across US prospectuses",
   "explains": [],

@@ -2,14 +2,13 @@
   "title": "Speculations Concerning the First Ultraintelligent Machine",
   "links": [
     {
-      "type": "paper",
+      "platform": "Advances in Computers",
       "url": "https://doi.org/10.1016/S0065-2458(08)60418-0"
     }
   ],
   "by": [
     "irving-john-good"
   ],
-  "platform": "Advances in Computers",
   "published": "1966",
   "about": "Argues that a machine more intelligent than any human would design even better ones and set off an intelligence explosion",
   "explains": [

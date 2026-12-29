@@ -2,7 +2,7 @@
   "title": "How to share your work",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety-project/4/3",
       "words": 160
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "How AI safety researchers can share their work publicly and get feedback before publishing",
   "explains": [

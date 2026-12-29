@@ -2,14 +2,13 @@
   "title": "An Introduction to Cybernetics",
   "links": [
     {
-      "type": "book",
+      "platform": "ashby.info",
       "url": "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf"
     }
   ],
   "by": [
     "w-ross-ashby"
   ],
-  "platform": "Internet Archive",
   "published": "1956",
   "about": "How control and communication work in machines and living beings, with feedback, stability and variety",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Safety research approaches",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-1-safety-research-approaches",
       "words": 2077
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "Sorts AI safety research into families such as scalable oversight, interpretability and AI control, and the main debates and evidence for each",
   "explains": [

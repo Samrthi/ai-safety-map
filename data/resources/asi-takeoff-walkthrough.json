@@ -2,14 +2,13 @@
   "title": "ASI Takeoff walkthrough",
   "links": [
     {
-      "type": "website",
+      "platform": "Intelligence Rising",
       "url": "https://www.intelligencerising.org/asi-takeoff"
     }
   ],
   "by": [
     "intelligence-rising"
   ],
-  "platform": "Intelligence Rising",
   "published": null,
   "about": "Shows how a role-play works in which teams play two AI companies and two governments in four possible worlds of AI takeoff",
   "explains": [

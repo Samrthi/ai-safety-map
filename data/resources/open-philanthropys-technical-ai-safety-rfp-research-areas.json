@@ -2,7 +2,7 @@
   "title": "Open Philanthropy's Technical AI Safety RFP: Research Areas",
   "links": [
     {
-      "type": "website",
+      "platform": "Coefficient Giving",
       "url": "https://www.openphilanthropy.org/tais-rfp-research-areas/",
       "words": 15500
     }
@@ -10,7 +10,6 @@
   "by": [
     "coefficient-giving"
   ],
-  "platform": "Coefficient Giving",
   "published": "2025",
   "about": "Describes 21 technical AI safety research areas the funder wants proposals on, from control evaluations and alignment faking to interpretability, unlearning and theory",
   "explains": [

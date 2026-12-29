@@ -2,7 +2,7 @@
   "title": "AI policy by country",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-3-ai-policy-by-country",
       "words": 1806
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "A reading list on how the US, China and the EU govern AI, including US-China competition and the EU AI Act",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Why it's hard to get hired right now",
   "links": [
     {
-      "type": "post",
+      "platform": "The Safety Apprentice",
       "url": "https://safetyapprentice.com/hard-to-get-hired.html",
       "words": 477
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-williams-king"
   ],
-  "platform": "The Safety Apprentice",
   "published": "2026-09-14",
   "about": "How to get hired in AI safety despite a tight, senior-focused job market, using mentored collaboration, fellowships and job boards",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The Engineer’s Interpretability Sequence",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/s/a6ne2ve5uturEEQK7",
       "words": 27055
     }
@@ -10,7 +10,6 @@
   "by": [
     "stephen-casper"
   ],
-  "platform": "LessWrong",
   "published": "2023-02-09",
   "about": "Argues that interpretability research should take an engineering approach, and critiques mechanistic interpretability and evaluation practices",
   "explains": [

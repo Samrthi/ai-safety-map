@@ -2,7 +2,7 @@
   "title": "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?",
   "links": [
     {
-      "type": "article",
+      "platform": "Quanta Magazine",
       "url": "https://quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019",
       "words": 1687
     }
@@ -10,7 +10,6 @@
   "by": [
     "konstantin-kakaes"
   ],
-  "platform": "Quanta Magazine",
   "published": "2026-10-19",
   "about": "How mathematicians are checking and reacting to OpenAI's AI-generated proof of the quasi-Riemann hypothesis",
   "explains": [],

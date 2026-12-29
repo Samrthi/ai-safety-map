@@ -2,12 +2,12 @@
   "title": "How AI could enable catastrophic pandemics",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/how-ai-could-enable-catastrophic-pandemics",
       "words": 2203
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/18393114-how-ai-could-enable-catastrophic-pandemics",
       "minutes": 17
     }
@@ -15,7 +15,6 @@
   "by": [
     "will-saunter"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-10-16",
   "about": "How AI tools could lower the barrier to engineering pandemic pathogens and bioweapons, and the defences needed",
   "explains": [

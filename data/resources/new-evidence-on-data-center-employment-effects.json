@@ -2,7 +2,7 @@
   "title": "New evidence on data center employment effects",
   "links": [
     {
-      "type": "report",
+      "platform": "Brookings Institution",
       "url": "https://www.brookings.edu/articles/new-evidence-on-data-center-employment-effects/",
       "words": 1183
     }
@@ -11,7 +11,6 @@
     "dany-bahar",
     "greg-wright"
   ],
-  "platform": "Brookings Institution",
   "published": "2026-05-04",
   "about": "How US data centers affect local jobs, wages and home prices, set against the 2026 backlash over their electricity costs",
   "explains": [

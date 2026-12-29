@@ -2,14 +2,13 @@
   "title": "Anthropic Bias",
   "links": [
     {
-      "type": "book",
+      "platform": "anthropic-principle.com",
       "url": "https://anthropic-principle.com/anthropic-bias/"
     }
   ],
   "by": [
     "nick-bostrom"
   ],
-  "platform": null,
   "published": "2002",
   "about": "How the fact that we are here to observe distorts our evidence, with the Doomsday argument as one example",
   "explains": [

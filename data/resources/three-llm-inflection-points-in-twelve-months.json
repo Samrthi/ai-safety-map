@@ -2,7 +2,7 @@
   "title": "Three LLM inflection points in twelve months",
   "links": [
     {
-      "type": "post",
+      "platform": "Simon Willison's Weblog",
       "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
       "words": 1290
     }
@@ -10,7 +10,6 @@
   "by": [
     "simon-willison"
   ],
-  "platform": "Simon Willison",
   "published": "2026-11-24",
   "about": "Argues that coding agents and LLMs had three inflection points in the past year and asks whether Fable 5.2 is another",
   "explains": [

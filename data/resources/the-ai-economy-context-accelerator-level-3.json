@@ -2,7 +2,7 @@
   "title": "The AI economy",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-4-the-ai-economy",
       "words": 1309
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "Reading guides on AI spending bubble risk, data center energy and water effects, and the spread of home robots",
   "explains": [

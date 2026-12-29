@@ -2,7 +2,7 @@
   "title": "Gradual disempowerment",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/gradual-disempowerment/",
       "words": 1997
     }
@@ -10,7 +10,6 @@
   "by": [
     "cody-fenwick"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-04-04",
   "about": "How humanity could slowly lose control to AI systems that follow human directions, without any scheming",
   "explains": [

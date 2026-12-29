@@ -2,7 +2,7 @@
   "title": "The state of AI safety in four fake graphs",
   "links": [
     {
-      "type": "post",
+      "platform": "Windows On Theory",
       "url": "https://windowsontheory.org/2026/03/30/the-state-of-ai-safety-in-four-fake-graphs/",
       "words": 652
     }
@@ -10,7 +10,6 @@
   "by": [
     "boaz-barak"
   ],
-  "platform": "Windows On Theory",
   "published": "2026-03-30",
   "about": "Surveys where AI safety stands, arguing that governments are not ready and doubting that an AI pause is the answer",
   "explains": [],

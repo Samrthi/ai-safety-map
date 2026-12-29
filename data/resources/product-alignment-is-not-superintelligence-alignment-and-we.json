@@ -2,12 +2,12 @@
   "title": "Product Alignment is not Superintelligence Alignment (and we need the latter to survive)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/mrwYCNocXCP2hrWt8/product-alignment-is-not-superintelligence-alignment-and-we",
       "words": 977
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18946818-product-alignment-is-not-superintelligence-alignment-and-we-need-the-latter-to-survive-by-plex",
       "minutes": 4
     }
@@ -15,7 +15,6 @@
   "by": [
     "plex"
   ],
-  "platform": "LessWrong",
   "published": "2026-03-31",
   "about": "Argues that making current AI products do what users ask is not the same as solving superintelligence alignment, which a good future needs",
   "explains": [

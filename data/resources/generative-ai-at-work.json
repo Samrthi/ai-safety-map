@@ -2,7 +2,7 @@
   "title": "Generative AI at Work",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2304.11771",
       "words": 16476
     }
@@ -12,7 +12,6 @@
     "danielle-li",
     "lindsey-raymond"
   ],
-  "platform": "arXiv",
   "published": "2023-04-23",
   "about": "Finds that a generative AI assistant raised support agents' productivity by 15%, mostly for less-skilled and newer workers",
   "explains": [

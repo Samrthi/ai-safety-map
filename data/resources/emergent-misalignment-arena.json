@@ -2,7 +2,7 @@
   "title": "Emergent Misalignment",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter4_alignment_science/1_emergent_misalignment/",
       "words": 1746
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "Exercises on how narrow bad-advice fine-tuning makes models broadly misaligned, and how to measure it",
   "explains": [

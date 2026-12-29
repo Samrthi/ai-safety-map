@@ -2,7 +2,7 @@
   "title": "Incident Analysis for AI Agents",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2508.14231",
       "words": 8930
     }
@@ -12,7 +12,6 @@
     "xavier-roberts-gaal",
     "alan-chan"
   ],
-  "platform": "arXiv",
   "published": "2025-08-19",
   "about": "Argues that investigating AI agent incidents needs a framework covering system, contextual, and cognitive causes, plus richer logs",
   "explains": [

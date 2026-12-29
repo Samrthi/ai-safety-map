@@ -2,7 +2,7 @@
   "title": "Offenes Antwortschreiben (in German)",
   "links": [
     {
-      "type": "open letter",
+      "platform": "Marxists Internet Archive",
       "url": "https://www.marxists.org/deutsch/referenz/lassalle/1863/03/antwortschreiben.htm",
       "words": 12035
     }
@@ -10,7 +10,6 @@
   "by": [
     "ferdinand-lassalle"
   ],
-  "platform": "Marxists Internet Archive",
   "published": "1863-03",
   "about": "Argues that the iron wage law keeps workers poor, and that state-aided producer associations and universal suffrage are the remedy",
   "explains": [

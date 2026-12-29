@@ -2,7 +2,7 @@
   "title": "Could a Neuroscientist Understand a Microprocessor?",
   "links": [
     {
-      "type": "paper",
+      "platform": "PLOS Computational Biology",
       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005268",
       "words": 9147
     }
@@ -11,7 +11,6 @@
     "eric-jonas",
     "konrad-kording"
   ],
-  "platform": "PLOS Computational Biology",
   "published": "2017",
   "about": "Argues that neuroscience data-analysis methods fail to recover the hierarchical function of a microprocessor, so may fall short for brains",
   "explains": [

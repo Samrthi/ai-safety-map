@@ -2,7 +2,7 @@
   "title": "Nobel Prize in Chemistry 2024",
   "links": [
     {
-      "type": "website",
+      "platform": "The Nobel Prize",
       "url": "https://www.nobelprize.org/prizes/chemistry/2024/popular-information/",
       "words": 2975
     }
@@ -10,7 +10,6 @@
   "by": [
     "ann-fernholm"
   ],
-  "platform": "The Nobel Prize",
   "published": "2024-10-09",
   "about": "How AlphaFold solved protein structure prediction and how computational methods like Rosetta enabled de novo protein design",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Thoughts on AI 2027",
   "links": [
     {
-      "type": "post",
+      "platform": "MIRI",
       "url": "https://intelligence.org/2025/04/09/thoughts-on-ai-2027/",
       "words": 6195
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/16954253-thoughts-on-ai-2027-by-max-harms",
       "minutes": 40
     }
@@ -15,7 +15,6 @@
   "by": [
     "max-harms"
   ],
-  "platform": "MIRI",
   "published": "2025-04-09",
   "about": "A MIRI critique of the AI 2027 forecast, covering its timelines, takeoff, race dynamics, and the case for slowing down",
   "explains": [],

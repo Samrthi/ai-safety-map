@@ -2,7 +2,7 @@
   "title": "Most* small probabilities aren’t pascalian",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/5y3vzEAXhGskBhtAD/most-small-probabilities-aren-t-pascalian",
       "words": 1791
     }
@@ -10,7 +10,6 @@
   "by": [
     "gregory-lewis"
   ],
-  "platform": "EA Forum",
   "published": "2022-08-07",
   "about": "Argues that risks around one in a million are not Pascal's mugging, so existential risk work rests on ordinary expected-value reasoning",
   "explains": [],

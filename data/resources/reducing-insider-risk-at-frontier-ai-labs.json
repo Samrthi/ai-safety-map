@@ -2,7 +2,7 @@
   "title": "Reducing Insider Risk at Frontier AI Labs",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
       "words": 51548
     }
@@ -13,7 +13,6 @@
     "james-gimbi",
     "henry-alexander-bradley"
   ],
-  "platform": "RAND",
   "published": "2026-12-10",
   "about": "How frontier AI labs can manage insider risk to valuable AI assets while keeping openness, productivity and workforce trust",
   "explains": [

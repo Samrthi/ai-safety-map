@@ -2,7 +2,7 @@
   "title": "Compute Governance",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/compute-governance",
       "words": 2253
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why AI chips and compute are a useful target for governance, and how their supply chain allows tracking and control",
   "explains": [

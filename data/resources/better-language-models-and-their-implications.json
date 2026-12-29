@@ -2,7 +2,7 @@
   "title": "Better language models and their implications",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/better-language-models/",
       "words": 2381
     }
@@ -20,7 +20,6 @@
     "danny-hernandez",
     "david-luan"
   ],
-  "platform": "OpenAI",
   "published": "2019-02-14",
   "about": "Introduces GPT-2, a large language model, and the staged release chosen over risks of fake content and disinformation",
   "explains": [

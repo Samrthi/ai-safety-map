@@ -2,7 +2,7 @@
   "title": "ASI existential risk: reconsidering alignment as a goal",
   "links": [
     {
-      "type": "post",
+      "platform": "michaelnotebook.com",
       "url": "https://michaelnotebook.com/xriskbrief/",
       "words": 10953
     }
@@ -10,7 +10,6 @@
   "by": [
     "michael-nielsen"
   ],
-  "platform": "Michael Nielsen",
   "published": "2025-04-14",
   "about": "Argues that alignment is a subsidiary goal, since superintelligence risk comes mainly from the power it confers",
   "explains": [

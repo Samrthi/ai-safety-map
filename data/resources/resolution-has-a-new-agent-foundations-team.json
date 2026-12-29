@@ -2,12 +2,12 @@
   "title": "Resolution has a new Agent Foundations team",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/qTNm8qzqhhpno58fZ/resolution-has-a-new-agent-foundations-team",
       "words": 618
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19746154-linkpost-resolution-has-a-new-agent-foundations-team-by-jeremy-gillen",
       "minutes": 4
     }
@@ -15,7 +15,6 @@
   "by": [
     "jeremy-gillen"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-03",
   "about": "Announces an Agent Foundations team at Resolution AI for theoretical research on minds and agents, justified as a route to safe superintelligence",
   "explains": [

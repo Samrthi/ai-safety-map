@@ -2,7 +2,7 @@
   "title": "The 2026 Singapore Consensus on Global AI Safety Research Priorities",
   "links": [
     {
-      "type": "report",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2608.14611",
       "words": 41796
     }
@@ -129,7 +129,6 @@
     "tan-zhi-xuan",
     "soren-mindermann"
   ],
-  "platform": "arXiv",
   "published": "2026-07-09",
   "about": "Sets out an international scientific consensus on AI safety research priorities, plus a companion on managing risks from autonomous AI agents",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Who I Follow",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/9nMvhXvceaiKEzkB3/who-i-follow",
       "words": 1820
     }
@@ -10,7 +10,6 @@
   "by": [
     "against-moloch"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-19",
   "about": "Recommends newsletters, podcasts, researchers and groups to follow for AI safety, forecasting, policy and industry news",
   "explains": [

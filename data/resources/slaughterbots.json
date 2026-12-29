@@ -2,7 +2,7 @@
   "title": "Slaughterbots",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=9CO6M2HsoIA",
       "minutes": 8
     }
@@ -10,7 +10,6 @@
   "by": [
     "future-of-life-institute"
   ],
-  "platform": "YouTube",
   "published": "2017-11-12",
   "about": "Cheap swarms of AI micro-drones that kill targets picked by data, as a warning against machines that choose to kill",
   "explains": [],

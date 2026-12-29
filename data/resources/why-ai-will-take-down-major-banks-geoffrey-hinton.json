@@ -2,7 +2,7 @@
   "title": "Why AI Will Take Down Major Banks - Geoffrey Hinton",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=B-HMzJ-ixyg",
       "minutes": 14
     }
@@ -11,7 +11,6 @@
     "geoffrey-hinton",
     "future-of-life-institute"
   ],
-  "platform": "YouTube",
   "published": "2026-12-11",
   "about": "Geoffrey Hinton on the risks of advanced AI, from unemployment and loss of control to attacks on banks, and on whistleblower protection and international cooperation",
   "explains": [

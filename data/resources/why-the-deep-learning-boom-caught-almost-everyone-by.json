@@ -2,12 +2,12 @@
   "title": "Why the deep learning boom caught almost everyone by surprise",
   "links": [
     {
-      "type": "post",
+      "platform": "Understanding AI",
       "url": "https://www.understandingai.org/p/why-the-deep-learning-boom-caught",
       "words": 3611
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/why-the-deep-learning-boom-caught",
       "minutes": 24
     }
@@ -15,7 +15,6 @@
   "by": [
     "timothy-b-lee"
   ],
-  "platform": "Understanding AI",
   "published": "2024-11-05",
   "about": "How neural networks, the ImageNet dataset and Nvidia GPUs combined to produce AlexNet and the modern AI era",
   "explains": [

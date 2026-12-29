@@ -2,7 +2,7 @@
   "title": "Option 4: Meta",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/3/6",
       "words": 169
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Asks how a frontier AI developer's framework should handle a dangerous capability through limits, protections, evaluations, and accountability",
   "explains": [

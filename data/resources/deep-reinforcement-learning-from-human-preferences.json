@@ -2,7 +2,7 @@
   "title": "Deep reinforcement learning from human preferences",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1706.03741",
       "words": 5135
     }
@@ -15,7 +15,6 @@
     "shane-legg",
     "dario-amodei"
   ],
-  "platform": "arXiv",
   "published": "2017-06-12",
   "about": "Argues that learning a reward function from non-expert human comparisons lets deep reinforcement learning agents learn complex tasks with little feedback",
   "explains": [

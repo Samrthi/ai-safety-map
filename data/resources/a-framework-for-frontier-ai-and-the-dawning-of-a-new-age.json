@@ -2,12 +2,12 @@
   "title": "A Framework for Frontier AI and the Dawning of a New Age",
   "links": [
     {
-      "type": "post",
+      "platform": "demishassabis.substack.com",
       "url": "https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age",
       "words": 1370
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/a-framework-for-frontier-ai-and-the",
       "minutes": 10
     }
@@ -15,7 +15,6 @@
   "by": [
     "demis-hassabis"
   ],
-  "platform": "Demis Hassabis",
   "published": "2026-07-14",
   "about": "Argues that AGI is near and that frontier AI needs a US-led technical standards body with pre-release testing and international cooperation",
   "explains": [

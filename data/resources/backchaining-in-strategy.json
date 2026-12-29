@@ -2,7 +2,7 @@
   "title": "\"Backchaining\" in Strategy",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/DwoPGM8ytBCXrZpM7/backchaining-in-strategy",
       "words": 427
     }
@@ -10,7 +10,6 @@
   "by": [
     "davis-kingsley"
   ],
-  "platform": "LessWrong",
   "published": "2018-02-09",
   "about": "How backchaining plans from a target outcome back to the needed actions, and why it works poorly for distant, uncertain goals",
   "explains": [

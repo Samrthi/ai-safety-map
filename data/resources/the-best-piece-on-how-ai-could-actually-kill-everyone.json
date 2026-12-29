@@ -2,7 +2,7 @@
   "title": "The Best Piece on How AI Could Actually Kill Everyone",
   "links": [
     {
-      "type": "post",
+      "platform": "agi.fyi",
       "url": "https://agi.fyi/risk",
       "words": 2565
     }
@@ -10,7 +10,6 @@
   "by": [
     "georgia-ray"
   ],
-  "platform": "agi.fyi",
   "published": "2026-11-23",
   "about": "Recommends explainers and scholarly reviews on how advanced AI could cause human extinction, for lay audiences",
   "explains": [

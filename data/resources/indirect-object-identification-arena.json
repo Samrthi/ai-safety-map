@@ -2,7 +2,7 @@
   "title": "Indirect Object Identification",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/21_ioi/",
       "words": 2804
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "How to study the indirect object identification circuit in GPT-2 small using attention inspection, logit attribution and activation patching",
   "explains": [

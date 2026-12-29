@@ -2,12 +2,12 @@
   "title": "Introducing Better Futures",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/introducing-better-futures",
       "words": 1815
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/0dZLwFubWPlSwGirU5q91f",
       "minutes": 15
     }
@@ -15,7 +15,6 @@
   "by": [
     "william-macaskill"
   ],
-  "platform": "Forethought",
   "published": "2025-08-03",
   "about": "Argues that improving the quality of futures where humanity survives deserves priority comparable to avoiding catastrophe",
   "explains": [

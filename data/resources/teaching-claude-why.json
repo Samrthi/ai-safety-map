@@ -2,7 +2,7 @@
   "title": "Teaching Claude why",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2026/teaching-claude-why/",
       "words": 11367
     }
@@ -20,7 +20,6 @@
     "evan-hubinger",
     "sara-price"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2026-05-08",
   "about": "Compares alignment training methods that generalize beyond the blackmail case, such as constitution documents and fictional stories",
   "explains": [

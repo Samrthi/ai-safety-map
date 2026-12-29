@@ -2,12 +2,12 @@
   "title": "0. CAST: Corrigibility as Singular Target",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/NQK8KHSrZRF5erTba/0-cast-corrigibility-as-singular-target-1",
       "words": 2556
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/15545041-0-cast-corrigibility-as-singular-target-by-max-harms",
       "minutes": 20
     }
@@ -15,7 +15,6 @@
   "by": [
     "max-harms"
   ],
-  "platform": "LessWrong",
   "published": "2024-06-07",
   "about": "Argues that AI should aim solely at corrigibility, a single intuitive property, rather than at goals like human values",
   "explains": [

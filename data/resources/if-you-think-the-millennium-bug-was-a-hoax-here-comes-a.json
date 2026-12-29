@@ -2,7 +2,7 @@
   "title": "If you think the millennium bug was a hoax, here comes a history lesson",
   "links": [
     {
-      "type": "article",
+      "platform": "The Conversation",
       "url": "https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042",
       "words": 1008
     }
@@ -10,7 +10,6 @@
   "by": [
     "nir-oren"
   ],
-  "platform": "The Conversation",
   "published": "2019-12-30",
   "about": "Argues that the Y2K bug was a real threat, and that its quiet outcome came from successful prevention, not from hype",
   "explains": [

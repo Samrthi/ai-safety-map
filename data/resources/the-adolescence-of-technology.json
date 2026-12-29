@@ -2,12 +2,12 @@
   "title": "The Adolescence of Technology",
   "links": [
     {
-      "type": "post",
+      "platform": "darioamodei.com",
       "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
       "words": 24201
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18582487-dario-amodei-the-adolescence-of-technology-by-habryka",
       "minutes": 114
     }
@@ -15,7 +15,6 @@
   "by": [
     "dario-amodei"
   ],
-  "platform": "Dario Amodei",
   "published": "2026-01-26",
   "about": "Argues that powerful AI poses serious risks in autonomy, misuse, power concentration and economic disruption, and maps defenses for each",
   "explains": [

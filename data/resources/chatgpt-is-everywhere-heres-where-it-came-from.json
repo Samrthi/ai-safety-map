@@ -2,7 +2,7 @@
   "title": "ChatGPT is everywhere. Here’s where it came from",
   "links": [
     {
-      "type": "article",
+      "platform": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2023/02/08/1068068/chatgpt-is-everywhere-heres-where-it-came-from/",
       "words": 1174
     }
@@ -10,7 +10,6 @@
   "by": [
     "will-douglas-heaven"
   ],
-  "platform": "MIT Technology Review",
   "published": "2023-02-08",
   "about": "Traces how ChatGPT grew out of decades of neural network research, from RNNs and transformers through GPT-3 and RLHF to launch",
   "explains": [

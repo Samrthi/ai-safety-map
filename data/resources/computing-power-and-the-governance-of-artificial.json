@@ -2,7 +2,7 @@
   "title": "Computing Power and the Governance of Artificial Intelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2402.08797",
       "words": 28405
     }
@@ -28,7 +28,6 @@
     "yoshua-bengio",
     "diane-coyle"
   ],
-  "platform": "arXiv",
   "published": "2024-02-13",
   "about": "Argues that computing power is an unusually effective lever for governing AI, since it is detectable, excludable and quantifiable",
   "explains": [

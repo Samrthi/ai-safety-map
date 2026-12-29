@@ -2,7 +2,7 @@
   "title": "What a compute-centric framework says about AI takeoff speeds",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Gc9FGtdXhK9sCSEYu/what-a-compute-centric-framework-says-about-ai-takeoff",
       "words": 4928
     }
@@ -10,7 +10,6 @@
   "by": [
     "tom-davidson"
   ],
-  "platform": "LessWrong",
   "published": "2023-01-23",
   "about": "Argues that a compute-centric model gives fast AI takeoff odds and shows how automating AI R&D speeds the move from 20% to 100% automation",
   "explains": [

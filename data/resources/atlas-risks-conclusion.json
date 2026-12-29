@@ -2,7 +2,7 @@
   "title": "Conclusion",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-risks/conclusion",
       "words": 362
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Argues that a good future with AI is still possible and calls for a global, multidisciplinary approach to AI safety",
   "explains": [

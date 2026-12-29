@@ -2,7 +2,7 @@
   "title": "No matter how you ask, more Americans are negative than positive about AI",
   "links": [
     {
-      "type": "post",
+      "platform": "Our World in Data",
       "url": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
       "words": 1145
     }
@@ -10,7 +10,6 @@
   "by": [
     "max-roser"
   ],
-  "platform": "Our World in Data",
   "published": "2026-11-16",
   "about": "Across five probability-based US polls, more Americans are negative than positive about AI, with concern across both parties",
   "explains": [],

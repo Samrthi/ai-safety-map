@@ -2,7 +2,7 @@
   "title": "How much energy do data centers and artificial intelligence use?",
   "links": [
     {
-      "type": "post",
+      "platform": "Our World in Data",
       "url": "https://ourworldindata.org/how-much-energy-do-data-centers-and-artificial-intelligence-use",
       "words": 2450
     }
@@ -10,7 +10,6 @@
   "by": [
     "hannah-ritchie"
   ],
-  "platform": "Our World in Data",
   "published": "2026-07-20",
   "about": "How much electricity data centers and AI use, globally and per query, with estimates and caveats about future demand",
   "explains": [

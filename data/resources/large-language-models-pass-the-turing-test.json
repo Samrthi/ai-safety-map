@@ -2,7 +2,7 @@
   "title": "Large Language Models Pass the Turing Test",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2503.23674",
       "words": 7446
     }
@@ -11,7 +11,6 @@
     "cameron-r-jones",
     "benjamin-k-bergen"
   ],
-  "platform": "arXiv",
   "published": "2025-03-31",
   "about": "Reports that persona-prompted GPT-4.5 passed a three-party Turing test and discusses what the test does and does not measure",
   "explains": [

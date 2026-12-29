@@ -2,7 +2,7 @@
   "title": "Uncertainty about facts can be reported without damaging public trust in news – study",
   "links": [
     {
-      "type": "article",
+      "platform": "University of Cambridge",
       "url": "https://www.cam.ac.uk/research/news/uncertainty-about-facts-can-be-reported-without-damaging-public-trust-in-news-study",
       "words": 944
     }
@@ -10,7 +10,6 @@
   "by": [
     "university-of-cambridge"
   ],
-  "platform": "University of Cambridge",
   "published": "2020-03-23",
   "about": "Finds that reporting numerical ranges with estimates conveys uncertainty to the public without reducing trust in data or reporters",
   "explains": [

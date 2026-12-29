@@ -2,12 +2,12 @@
   "title": "The best cause will disappoint you: An intro to the optimisers curse",
   "links": [
     {
-      "type": "post",
+      "platform": "Timeline Topography Tales",
       "url": "https://titotal.substack.com/p/the-best-cause-will-disappoint-you",
       "words": 4131
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/702bDgpy0hi9aFOcSY1i4J",
       "minutes": 28
     }
@@ -15,7 +15,6 @@
   "by": [
     "titotal"
   ],
-  "platform": "titotal",
   "published": "2026-02-11",
   "about": "Why picking the top-ranked option from noisy estimates overstates its value, and how a Bayesian correction helps",
   "explains": [

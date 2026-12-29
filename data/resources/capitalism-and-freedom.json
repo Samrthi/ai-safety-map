@@ -2,14 +2,13 @@
   "title": "Capitalism and Freedom",
   "links": [
     {
-      "type": "book",
+      "platform": "University of Chicago Press",
       "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo68666099.html"
     }
   ],
   "by": [
     "milton-friedman"
   ],
-  "platform": "University of Chicago Press",
   "published": "1962",
   "about": "Argues that competitive capitalism is both a route to economic freedom and a necessary condition for political freedom",
   "explains": [

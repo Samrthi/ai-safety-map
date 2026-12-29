@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence Strategy for the Department of War",
   "links": [
     {
-      "type": "policy document",
+      "platform": "US Department of War",
       "url": "https://media.defense.gov/2026/Jan/12/2003855671/-1/-1/0/ARTIFICIAL-INTELLIGENCE-STRATEGY-FOR-THE-DEPARTMENT-OF-WAR.PDF",
       "words": 2800
     }
@@ -10,7 +10,6 @@
   "by": [
     "us-department-of-war"
   ],
-  "platform": "US Department of War",
   "published": "2026-01-09",
   "about": "Directs the US Department of War to become AI-first, prioritising speed over caution, with pace-setting projects, rapid model updates and 'any lawful use' contract terms",
   "explains": [

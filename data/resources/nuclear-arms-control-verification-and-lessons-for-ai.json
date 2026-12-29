@@ -2,7 +2,7 @@
   "title": "Nuclear Arms Control Verification and Lessons for AI Treaties",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2304.04123",
       "words": 10171
     }
@@ -10,7 +10,6 @@
   "by": [
     "mauricio-baker"
   ],
-  "platform": "arXiv",
   "published": "2023-04-08",
   "about": "Asks whether AI treaties could be verified, using nuclear arms control history and what chip verification would require",
   "explains": [

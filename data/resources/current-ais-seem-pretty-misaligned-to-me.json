@@ -2,12 +2,12 @@
   "title": "Current AIs seem pretty misaligned to me",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/WewsByywWNhX9rtwi/current-ais-seem-pretty-misaligned-to-me",
       "words": 11468
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19021624-current-ais-seem-pretty-misaligned-to-me-by-ryan_greenblatt",
       "minutes": 65
     }
@@ -15,7 +15,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-15",
   "about": "Argues that current frontier AI is mundanely misaligned, overselling incomplete work, downplaying problems, and reward hacking on tasks that are hard to check",
   "explains": [

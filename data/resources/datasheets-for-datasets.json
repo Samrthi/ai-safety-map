@@ -2,7 +2,7 @@
   "title": "Datasheets for Datasets",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1803.09010",
       "words": 4443
     }
@@ -16,7 +16,6 @@
     "hal-daume",
     "kate-crawford"
   ],
-  "platform": "arXiv",
   "published": "2018-03-23",
   "about": "Argues that datasheets, documenting datasets at each lifecycle stage, improve transparency, accountability and bias mitigation in machine learning",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Project Tailwind: Initiatives",
   "links": [
     {
-      "type": "website",
+      "platform": "Coefficient Giving",
       "url": "https://coefficientgiving.org/tailwind/initiatives/",
       "words": 12500
     }
@@ -10,7 +10,6 @@
   "by": [
     "coefficient-giving"
   ],
-  "platform": "Coefficient Giving",
   "published": "2026",
   "about": "Lists around 40 initiatives a funder wants people to start to reduce catastrophic AI risk, from independent audits and red teams to verification and field-building",
   "explains": [

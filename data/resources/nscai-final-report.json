@@ -2,7 +2,7 @@
   "title": "NSCAI Final Report",
   "links": [
     {
-      "type": "report",
+      "platform": "cybercemetery.unt.edu",
       "url": "https://cybercemetery.unt.edu/nscai/20211005231038mp_/https:/www.nscai.gov/wp-content/uploads/2021/03/Full-Report-Digital-1.pdf",
       "words": 271475
     }
@@ -10,7 +10,6 @@
   "by": [
     "national-security-commission-on-artificial-intelligence"
   ],
-  "platform": null,
   "published": "2021-03",
   "about": "Argues that the US must defend itself against threats from AI, use AI for national security and win the technology race with China",
   "explains": [

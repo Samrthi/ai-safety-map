@@ -2,7 +2,7 @@
   "title": "December 2026 Alignment Risk Update",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
       "words": 25437
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-12-10",
   "about": "Revises Anthropic's assessment of misalignment risk in its internally deployed Model 7, using evidence on capability, monitoring and control",
   "explains": [

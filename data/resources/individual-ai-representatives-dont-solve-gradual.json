@@ -2,7 +2,7 @@
   "title": "Individual AI representatives don't solve Gradual Disempowerement",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/E96XcEPECbsipAvFi/individual-ai-representatives-don-t-solve-gradual",
       "words": 986
     }
@@ -10,7 +10,6 @@
   "by": [
     "jan-kulveit"
   ],
-  "platform": "LessWrong",
   "published": "2025-06-04",
   "about": "Argues that giving each person an aligned AI representative does not stop gradual disempowerment, since companies, states and coordination problems still shift power",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Open Problems in Technical AI Governance",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2407.14981",
       "words": 23604
     }
@@ -42,7 +42,6 @@
     "mykel-j-kochenderfer",
     "robert-f-trager"
   ],
-  "platform": "arXiv",
   "published": "2024-07-20",
   "about": "Argues for technical AI governance and maps open technical problems across six capacities and four targets such as data, compute, models and deployment",
   "explains": [

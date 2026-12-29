@@ -2,7 +2,7 @@
   "title": "Policy Gradients and Misgeneralization",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/policy-gradients-misgeneralization/",
       "words": 690
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-quarel"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-06",
   "about": "Training a neural network with policy gradients in a toy environment, where reward shaping that keeps the optimal policy unchanged can still be exploited",
   "explains": [

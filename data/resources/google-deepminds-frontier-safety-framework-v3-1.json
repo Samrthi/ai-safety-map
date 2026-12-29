@@ -2,7 +2,7 @@
   "title": "Google DeepMind’s Frontier Safety Framework v3.1",
   "links": [
     {
-      "type": "post",
+      "platform": "Frontier Risk",
       "url": "https://frontierrisk.substack.com/p/google-deepminds-frontier-safety",
       "words": 1773
     }
@@ -10,7 +10,6 @@
   "by": [
     "sophie-williams"
   ],
-  "platform": "Sophie Williams",
   "published": "2026-06-04",
   "about": "Argues that Google DeepMind's updated safety framework still has gaps in governance and external accountability",
   "explains": [

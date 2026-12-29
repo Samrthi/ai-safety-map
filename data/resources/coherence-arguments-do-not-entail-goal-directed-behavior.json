@@ -2,7 +2,7 @@
   "title": "Coherence arguments do not entail goal-directed behavior",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/NxF5G6CJiof6cemTw/coherence-arguments-do-not-entail-goal-directed-behavior",
       "words": 2189
     }
@@ -10,7 +10,6 @@
   "by": [
     "rohin-shah"
   ],
-  "platform": "LessWrong",
   "published": "2018-12-03",
   "about": "Argues that coherence theorems only show an AI looks like an expected utility maximizer, not that it is goal-directed",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Opinion on AI R&D Automation and Recursive Self-Improvement",
   "links": [
     {
-      "type": "report",
+      "platform": "European Commission",
       "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
       "words": 3952
     }
@@ -10,7 +10,6 @@
   "by": [
     "eu-ai-scientific-panel"
   ],
-  "platform": "European Commission",
   "published": "2026-12-17",
   "about": "Argues that automating AI research and recursive self-improvement raise loss-of-control risk, and urges limits and oversight while alignment is unsolved",
   "explains": [

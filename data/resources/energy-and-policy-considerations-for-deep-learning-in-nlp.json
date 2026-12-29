@@ -2,7 +2,7 @@
   "title": "Energy and Policy Considerations for Deep Learning in NLP",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1906.02243",
       "words": 3188
     }
@@ -12,7 +12,6 @@
     "ananya-ganesh",
     "andrew-mccallum"
   ],
-  "platform": "arXiv",
   "published": "2019-06-05",
   "about": "Argues that training large NLP models has heavy financial and environmental costs, and urges efficiency and fair access to compute",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Grokking the Intentional Stance",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/jHSi6BwDKTLt5dmsG/grokking-the-intentional-stance",
       "words": 6004
     }
@@ -10,7 +10,6 @@
   "by": [
     "jack-koch"
   ],
-  "platform": "LessWrong",
   "published": "2021-08-31",
   "about": "Argues that whether an AI is an agent depends on how well the intentional stance predicts its behavior",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The strategy-stealing assumption",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/nRAMpjnb6Z4Qv3imF/the-strategy-stealing-assumption",
       "words": 3515
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "LessWrong",
   "published": "2019-09-16",
   "about": "Argues that the strategy-stealing assumption is a plausible default for influence between humans and unaligned AI, and lists ways it could fail",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The Bitter Lesson",
   "links": [
     {
-      "type": "post",
+      "platform": "incompleteideas.net",
       "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
       "words": 892
     }
@@ -10,7 +10,6 @@
   "by": [
     "rich-sutton"
   ],
-  "platform": null,
   "published": "2019-03-13",
   "about": "Argues that general methods that use computation, like search and learning, beat approaches built on human knowledge in AI",
   "explains": [

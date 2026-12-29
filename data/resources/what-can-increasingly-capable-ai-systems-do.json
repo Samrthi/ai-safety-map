@@ -2,7 +2,7 @@
   "title": "What can increasingly capable AI systems do?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/2/2",
       "words": 184
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "What increasingly capable AI systems can do today, how fast they are improving, and how to forecast their future",
   "explains": [

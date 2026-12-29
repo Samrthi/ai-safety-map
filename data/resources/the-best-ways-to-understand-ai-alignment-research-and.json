@@ -2,7 +2,7 @@
   "title": "The Best Ways to Understand AI Alignment Research (and Whether It's on Track)",
   "links": [
     {
-      "type": "post",
+      "platform": "agi.fyi",
       "url": "https://agi.fyi/alignment",
       "words": 450
     }
@@ -10,7 +10,6 @@
   "by": [
     "ben-pace"
   ],
-  "platform": "agi.fyi",
   "published": "2026-09-17",
   "about": "How to judge AI alignment research by examining experiments and their setups before trusting the authors' interpretations",
   "explains": [

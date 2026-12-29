@@ -2,7 +2,7 @@
   "title": "VPG",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter2_rl/22_vpg/",
       "words": 527
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "How to implement Vanilla Policy Gradient on a GPU CartPole task, using a REINFORCE loss with a baseline and probe environments",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Choose your focus",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/6/2",
       "words": 199
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Guides the reader to write a personal AI safety action plan, picking a technique and naming organisations to join",
   "explains": [],

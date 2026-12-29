@@ -2,7 +2,7 @@
   "title": "Real-Time Detection of Hallucinated Entities in Long-Form Generation",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2509.03531",
       "words": 6041
     }
@@ -15,7 +15,6 @@
     "cameron-holmes",
     "neel-nanda"
   ],
-  "platform": "arXiv",
   "published": "2025-08-26",
   "about": "Detects fabricated entities in long LLM answers in real time, using linear and LoRA probes on the model's hidden activations",
   "explains": [

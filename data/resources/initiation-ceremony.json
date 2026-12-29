@@ -2,12 +2,12 @@
   "title": "Initiation Ceremony",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/fnEWQAYxcRnaYBqaZ/initiation-ceremony",
       "words": 1023
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/213+Initiation+Ceremony.mp3",
       "minutes": 7
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-03-28",
   "about": "Narrates a fictional initiation into a Bayesian society, where a novice must solve a conditional-probability riddle",
   "explains": [

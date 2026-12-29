@@ -2,7 +2,7 @@
   "title": "Avoiding Obfuscation with Prover-Estimator Debate",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2506.13609",
       "words": 7579
     }
@@ -15,7 +15,6 @@
     "jiawei-li",
     "zhiyang-xun"
   ],
-  "platform": "arXiv",
   "published": "2025-06-16",
   "about": "Argues that prover-estimator debate, a recursive debate protocol, reduces the obfuscated arguments problem in AI debate for scalable oversight",
   "explains": [

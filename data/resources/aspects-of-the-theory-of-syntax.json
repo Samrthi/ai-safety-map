@@ -2,14 +2,13 @@
   "title": "Aspects of the Theory of Syntax",
   "links": [
     {
-      "type": "book",
+      "platform": "MIT Press",
       "url": "https://mitpress.mit.edu/9780262527408/aspects-of-the-theory-of-syntax/"
     }
   ],
   "by": [
     "noam-chomsky"
   ],
-  "platform": "MIT Press",
   "published": "1965",
   "about": "How the structure of language is best described: Chomsky's theory of transformational generative grammar, centred on syntax",
   "explains": [

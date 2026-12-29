@@ -2,12 +2,12 @@
   "title": "#236 – Max Harms on why teaching AI right from wrong could get everyone killed",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/max-harms-miri-superintelligence-corrigibility/",
       "minutes": 160
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=45hVEb7GLLQ",
       "minutes": 160
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "max-harms"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-02-24",
   "about": "Why superintelligence would likely cause human extinction, and a proposal to train AI with corrigibility as its only goal",
   "explains": [

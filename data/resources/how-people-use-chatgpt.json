@@ -2,7 +2,7 @@
   "title": "How People Use ChatGPT",
   "links": [
     {
-      "type": "paper",
+      "platform": "OpenAI",
       "url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
       "words": 11837
     }
@@ -16,7 +16,6 @@
     "carl-shan",
     "kevin-wadman"
   ],
-  "platform": "OpenAI",
   "published": "2025-09-15",
   "about": "Finds growing non-work use of ChatGPT, common writing and advice tasks, and narrowing gender gaps",
   "explains": [

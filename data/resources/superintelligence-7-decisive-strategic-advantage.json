@@ -2,7 +2,7 @@
   "title": "Superintelligence 7: Decisive strategic advantage",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/vkjWGJrFWBnzHtxrw/superintelligence-7-decisive-strategic-advantage",
       "words": 1741
     }
@@ -10,7 +10,6 @@
   "by": [
     "katja-grace"
   ],
-  "platform": "LessWrong",
   "published": "2014-10-28",
   "about": "Asks whether a single AI project could gain a decisive strategic advantage and form a singleton, with a guest critique by Paul Christiano",
   "explains": [

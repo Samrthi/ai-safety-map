@@ -2,7 +2,7 @@
   "title": "Introduction",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/introduction",
       "words": 369
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why governance is needed to manage large-scale risks from frontier AI, and how it works alongside technical safety research",
   "explains": [

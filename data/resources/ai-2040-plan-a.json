@@ -2,7 +2,7 @@
   "title": "AI 2040: Plan A",
   "links": [
     {
-      "type": "website",
+      "platform": "ai-2040.com",
       "url": "https://ai-2040.com",
       "words": 6228
     }
@@ -15,7 +15,6 @@
     "ryan-greenblatt",
     "daniel-kokotajlo"
   ],
-  "platform": null,
   "published": "2026-06-01",
   "about": "Argues for a US-China deal to slow and verify frontier AI instead of racing to superintelligence",
   "explains": [

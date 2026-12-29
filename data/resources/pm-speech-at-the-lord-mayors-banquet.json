@@ -2,7 +2,7 @@
   "title": "PM speech at the Lord Mayor's Banquet",
   "links": [
     {
-      "type": "other",
+      "platform": "GOV.UK",
       "url": "https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026",
       "words": 3184
     }
@@ -10,7 +10,6 @@
   "by": [
     "andy-burnham"
   ],
-  "platform": "GOV.UK",
   "published": "2026-11-16",
   "about": "Argues that Britain should lead with values and interests in foreign policy, and plans to seek global AI guardrails at the G20",
   "explains": [

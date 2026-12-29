@@ -2,7 +2,7 @@
   "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
       "words": 11867
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-11-05",
   "about": "Assesses how much AI is speeding up AI research at Anthropic, using capability benchmarks, and what limits that speedup",
   "explains": [

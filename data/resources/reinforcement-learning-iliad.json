@@ -2,7 +2,7 @@
   "title": "Reinforcement Learning",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/reinforcement-learning/",
       "words": 4450
     }
@@ -11,7 +11,6 @@
     "leon-lang",
     "david-quarel"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-13",
   "about": "Proofs of core reinforcement learning results in known Markov decision processes, including Bellman equations and Q-learning convergence",
   "explains": [

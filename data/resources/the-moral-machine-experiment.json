@@ -2,7 +2,7 @@
   "title": "The Moral Machine experiment",
   "links": [
     {
-      "type": "paper",
+      "platform": "Nature",
       "url": "https://doi.org/10.1038/s41586-018-0637-6"
     }
   ],
@@ -16,7 +16,6 @@
     "jean-francois-bonnefon",
     "iyad-rahwan"
   ],
-  "platform": "Nature",
   "published": "2018-10-24",
   "about": "Collects 40 million decisions from people in 233 countries and territories on moral dilemmas of self-driving cars, and shows how preferences differ between cultures",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "The Paraphrase Project: Designing defense for an era of synthetic biology",
   "links": [
     {
-      "type": "post",
+      "platform": "Microsoft",
       "url": "https://www.microsoft.com/en-us/research/story/the-paraphrase-project-designing-defense-for-an-era-of-synthetic-biology/",
       "words": 1911
     }
@@ -12,7 +12,6 @@
     "bruce-wittmann",
     "james-diggans"
   ],
-  "platform": "Microsoft",
   "published": "2025-10-06",
   "explains": [],
   "comments_on": [],

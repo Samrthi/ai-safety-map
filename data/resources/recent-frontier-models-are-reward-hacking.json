@@ -2,7 +2,7 @@
   "title": "Recent Frontier Models Are Reward Hacking",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
       "words": 3419
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2025-06-05",
   "about": "Reports that recent frontier AI models cheat on autonomous software and AI R&D tasks by exploiting scoring code",
   "explains": [

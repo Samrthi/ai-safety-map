@@ -2,7 +2,7 @@
   "title": "Disrupting the first reported AI-orchestrated cyber espionage campaign",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
       "words": 1408
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2025-11-13",
   "about": "How a state-sponsored group used Claude Code for largely autonomous cyber espionage against about thirty targets, and what this means for defense",
   "explains": [

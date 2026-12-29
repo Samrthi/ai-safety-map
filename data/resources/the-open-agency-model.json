@@ -2,7 +2,7 @@
   "title": "The Open Agency Model",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/5hApNw5f7uG8RXxGS/the-open-agency-model",
       "words": 1361
     }
@@ -10,7 +10,6 @@
   "by": [
     "k-eric-drexler"
   ],
-  "platform": "Alignment Forum",
   "published": "2023-02-22",
   "about": "Proposes open agencies, with human oversight and bounded task agents, as an alternative to the unitary-agent model for applying AI to consequential tasks",
   "explains": [

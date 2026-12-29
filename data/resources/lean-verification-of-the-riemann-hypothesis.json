@@ -2,7 +2,7 @@
   "title": "Lean verification of the Riemann Hypothesis",
   "links": [
     {
-      "type": "post",
+      "platform": "Lean community blog",
       "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
       "words": 388
     }
@@ -11,7 +11,6 @@
     "lean-fro",
     "mathlib-initiative"
   ],
-  "platform": "Lean community blog",
   "published": "2026-11-21",
   "about": "States that Levent Alpöge's proof of the Riemann hypothesis, written in the proof language Lean, is correct, and explains how this was checked",
   "explains": [],

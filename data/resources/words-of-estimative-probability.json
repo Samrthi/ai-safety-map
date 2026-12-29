@@ -2,7 +2,7 @@
   "title": "Words of Estimative Probability",
   "links": [
     {
-      "type": "paper",
+      "platform": "Studies in Intelligence",
       "url": "https://www.cia.gov/resources/csi/static/Words-of-Estimative-Probability.pdf",
       "words": 6700
     }
@@ -10,7 +10,6 @@
   "by": [
     "sherman-kent"
   ],
-  "platform": "Studies in Intelligence",
   "published": "1964",
   "about": "Argues that intelligence reports need fixed words for how likely something is, so readers know how sure the authors are",
   "explains": [

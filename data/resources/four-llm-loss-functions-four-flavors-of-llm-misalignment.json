@@ -2,12 +2,12 @@
   "title": "Four LLM loss functions → four flavors of LLM misalignment",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/GRmvZsHXH4vaijPMv/four-llm-loss-functions-four-flavors-of-llm-misalignment",
       "words": 1881
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19629738-four-llm-loss-functions-four-flavors-of-llm-misalignment-by-steven-byrnes",
       "minutes": 14
     }
@@ -15,7 +15,6 @@
   "by": [
     "steven-byrnes"
   ],
-  "platform": "LessWrong",
   "published": "2026-08-10",
   "about": "Argues that each LLM training loss function produces its own kind of misalignment, such as sycophancy, reward hacking or trickery under LLM judges",
   "explains": [

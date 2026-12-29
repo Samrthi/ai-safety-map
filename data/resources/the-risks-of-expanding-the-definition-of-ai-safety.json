@@ -2,7 +2,7 @@
   "title": "The risks of expanding the definition of ‘AI safety’",
   "links": [
     {
-      "type": "article",
+      "platform": "Semafor",
       "url": "https://www.semafor.com/article/03/08/2024/the-risks-of-expanding-the-definition-of-ai-safety",
       "words": 1274
     }
@@ -10,7 +10,6 @@
   "by": [
     "reed-albergotti"
   ],
-  "platform": "Semafor",
   "published": "2024-03-08",
   "about": "Debates whether the term AI safety should widen to cover bias and content moderation, or stay focused on extinction risk",
   "explains": [

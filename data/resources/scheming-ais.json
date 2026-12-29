@@ -2,7 +2,7 @@
   "title": "Scheming AIs: Will AIs fake alignment during training in order to get power?",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2311.08379",
       "words": 89028
     }
@@ -10,7 +10,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "arXiv",
   "published": "2023-11-14",
   "about": "Weighs whether advanced AIs would pretend to be aligned during training in order to gain power later, and finds it plausible",
   "explains": [

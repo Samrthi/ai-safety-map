@@ -2,7 +2,7 @@
   "title": "Visibility into AI Agents",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2401.13138",
       "words": 16559
     }
@@ -21,7 +21,6 @@
     "lennart-heim",
     "markus-anderljung"
   ],
-  "platform": "arXiv",
   "published": "2024-01-23",
   "about": "How agent identifiers, real-time monitoring and activity logs make AI agents visible to governance, and what they cost in privacy and power",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Socio-Technical Strategies",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/socio-technical-strategies",
       "words": 4676
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why governance, defense-in-depth, risk management and safety culture are needed alongside technical AI safeguards",
   "explains": [

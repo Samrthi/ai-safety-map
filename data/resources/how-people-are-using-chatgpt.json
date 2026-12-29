@@ -2,7 +2,7 @@
   "title": "How people are using ChatGPT",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/how-people-are-using-chatgpt/",
       "words": 762
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2025-09-15",
   "about": "What 1.5 million anonymized ChatGPT conversations show about who uses it, what for, and the economic value it creates",
   "explains": [

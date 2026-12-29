@@ -2,7 +2,7 @@
   "title": "AI 2040: FAQ",
   "links": [
     {
-      "type": "website",
+      "platform": "ai-2040.com",
       "url": "https://ai-2040.com/supplements/faq",
       "words": 1492
     }
@@ -15,7 +15,6 @@
     "ryan-greenblatt",
     "daniel-kokotajlo"
   ],
-  "platform": null,
   "published": "2026",
   "about": "Defends Plan A, a plan to slow the AI race through international verification, and answers common objections",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Governance Architectures",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/governance-architectures",
       "words": 5847
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Argues that frontier AI needs company self-governance, national rules, and international coordination working together",
   "explains": [

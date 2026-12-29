@@ -2,12 +2,12 @@
   "title": "We Must Pace the Frontier",
   "links": [
     {
-      "type": "post",
+      "platform": "darioamodei.com",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
       "words": 3889
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/we-must-pace-the-frontier-by-dario",
       "minutes": 23
     }
@@ -15,7 +15,6 @@
   "by": [
     "dario-amodei"
   ],
-  "platform": "Dario Amodei",
   "published": "2026-09-12",
   "about": "Argues that AI progress should be paced so safety keeps up, using embedded third-party evaluators and democratic and global coordination",
   "explains": [

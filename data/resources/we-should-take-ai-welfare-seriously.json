@@ -2,7 +2,7 @@
   "title": "We should take AI welfare seriously",
   "links": [
     {
-      "type": "post",
+      "platform": "Experience Machines",
       "url": "https://experiencemachines.substack.com/p/we-should-take-ai-welfare-seriously",
       "words": 2242
     }
@@ -10,7 +10,6 @@
   "by": [
     "robert-long"
   ],
-  "platform": "Robert Long",
   "published": "2024-11-01",
   "about": "Argues that some AI systems may be conscious or morally significant, so AI companies should acknowledge, assess, and prepare for their welfare",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "LLM inference prices have fallen rapidly but unequally across tasks",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/data-insights/llm-inference-price-trends",
       "words": 282
     }
@@ -13,7 +13,6 @@
     "david-owen",
     "tom-adamczewski"
   ],
-  "platform": "Epoch AI",
   "published": "2025-03-12",
   "about": "Finds that LLM inference prices have fallen fast but unevenly across benchmark performance levels",
   "explains": [],

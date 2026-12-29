@@ -2,7 +2,7 @@
   "title": "Review of the Anthropic Sabotage Risk Report: Claude Opus 4.6",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/assets/sabotage-risk-report-opus-4-6-review-feb-2026.pdf",
       "words": 7121
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-02",
   "about": "Assesses whether Anthropic's claims that Claude Opus 4.6 poses very low sabotage and catastrophic misalignment risk are supported by its evidence",
   "explains": [

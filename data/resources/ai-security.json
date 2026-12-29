@@ -2,7 +2,7 @@
   "title": "AI security",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/career-reviews/ai-security/",
       "words": 4213
     }
@@ -11,7 +11,6 @@
     "aaron-gertler",
     "ezra-hausdorff"
   ],
-  "platform": "80,000 Hours",
   "published": "2022-12-19",
   "about": "Why security expertise matters for preventing catastrophic AI outcomes, and the roles and entry paths in AI security work",
   "explains": [

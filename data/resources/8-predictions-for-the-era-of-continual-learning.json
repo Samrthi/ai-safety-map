@@ -2,12 +2,12 @@
   "title": "8 Predictions for the Era of Continual Learning",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/era-of-continual-learning",
       "words": 1372
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=iewm45atodE",
       "minutes": 9
     }
@@ -15,7 +15,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-08-07",
   "about": "Predicts how continual learning would change AI, including why checks before deployment and frozen-weight alignment techniques may fail and why labs would deploy earlier",
   "explains": [

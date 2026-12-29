@@ -2,7 +2,7 @@
   "title": "An update on AI’s most important number",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number",
       "words": 1555
     }
@@ -11,7 +11,6 @@
     "josh-you",
     "lynette-bye"
   ],
-  "platform": "Epoch AI",
   "published": "2026-08-27",
   "about": "Asks whether record revenue growth at OpenAI and Anthropic reflects capability progress or diffusion of existing AI",
   "explains": [

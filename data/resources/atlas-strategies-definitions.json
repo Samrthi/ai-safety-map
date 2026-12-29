@@ -2,7 +2,7 @@
   "title": "Definitions",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/definitions",
       "words": 1438
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Distinguishes AI safety, AI alignment, AI ethics, and AI control, and explains how each term is used",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Demis Hassabis on the New Coming Age",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/3RfJLcmkztSTq9afc/demis-hassabis-on-the-new-coming-age",
       "words": 3186
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/4W4gK6RFM0CgivJd0ueqJq",
       "minutes": 21
     }
@@ -15,7 +15,6 @@
   "by": [
     "zvi-mowshowitz"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-19",
   "about": "Commentary on Hassabis's proposal for a FINRA-style body to set frontier AI standards, the critiques of it, and a DeepMind resignation",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Elephants Don't Play Chess",
   "links": [
     {
-      "type": "paper",
+      "platform": "Robotics and Autonomous Systems",
       "url": "https://people.csail.mit.edu/brooks/papers/elephants.pdf",
       "words": 7776
     }
@@ -10,7 +10,6 @@
   "by": [
     "rodney-a-brooks"
   ],
-  "platform": "Robotics and Autonomous Systems",
   "published": "1990",
   "about": "Argues that symbol-based AI is flawed, and that grounded, bottom-up robots with subsumption layers offer a better route to intelligence",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Anthropic to rewrite part of its leaked AI bill after safety backlash",
   "links": [
     {
-      "type": "article",
+      "platform": "TNW",
       "url": "https://thenextweb.com/news/anthropic-leaked-ai-safety-bill-backlash-frontier",
       "words": 1060
     }
@@ -10,7 +10,6 @@
   "by": [
     "ana-maria-stanciuc"
   ],
-  "platform": "TNW",
   "published": "2026-10-20",
   "about": "Anthropic promises to rewrite parts of its leaked federal AI safety bill after safety advocates criticized it",
   "explains": [

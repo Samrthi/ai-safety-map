@@ -2,12 +2,12 @@
   "title": "What I learned about power from LBJ and Robert Moses",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/lessons-in-power",
       "words": 4091
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=kX_WmQK_tt0",
       "minutes": 25
     }
@@ -15,7 +15,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-10-29",
   "about": "Draws general lessons on how individuals gain, keep and use political power from Robert Caro's biographies of Lyndon Johnson and Robert Moses",
   "explains": [

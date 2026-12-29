@@ -2,7 +2,7 @@
   "title": "Prosaic AI alignment",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/YTq4X6inEudiHkHDF/prosaic-ai-alignment",
       "words": 2476
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "Alignment Forum",
   "published": "2018-11-20",
   "about": "Argues that prosaic AGI built from existing deep learning is a plausible near-term risk, and alignment for it should be the top priority",
   "explains": [

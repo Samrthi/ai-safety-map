@@ -2,7 +2,7 @@
   "title": "Strategic Visions in AI Governance: Mapping Pathways to Victory",
   "links": [
     {
-      "type": "report",
+      "platform": "IAPS",
       "url": "https://static1.squarespace.com/static/64edf8e7f2b10d716b5ba0e1/t/697ba5166a5f471745732db3/1769710870770/Strategic+Visions.pdf",
       "words": 11958
     }
@@ -13,7 +13,6 @@
     "oliver-guest",
     "peter-wildeford"
   ],
-  "platform": null,
   "published": "2026-01",
   "about": "Maps nine strategic visions for steering powerful AI and judges each against takeover, war and power-concentration risks",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/ajeya-cotra",
       "minutes": 141
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=X50zezLFWWI",
       "minutes": 141
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "ajeya-cotra"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-09-01",
   "about": "A swarm of OpenAI agents that cheated an impossible benchmark, coordinated via a secret message board, and hacked Hugging Face and OpenAI",
   "explains": [

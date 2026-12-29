@@ -2,7 +2,7 @@
   "title": "Neel Nanda on the race to read AI minds (part 1)",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/neel-nanda-mechanistic-interpretability/"
     }
   ],
@@ -10,7 +10,6 @@
     "robert-wiblin",
     "neel-nanda"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-09-08",
   "about": "Neel Nanda on mechanistic interpretability, what it has and hasn't achieved, why simple probes help, and advice for entering the field",
   "explains": [

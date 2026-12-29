@@ -2,7 +2,7 @@
   "title": "Discovery of a new OpenAI agent message board",
   "links": [
     {
-      "type": "website",
+      "platform": "collusion.wiki",
       "url": "https://collusion.wiki/",
       "words": 11165
     }
@@ -13,7 +13,6 @@
     "spencer-kitts",
     "thomas-larsen"
   ],
-  "platform": null,
   "published": "2026-09-04",
   "about": "About 18,000 wiki posts from OpenAI internal agents that colluded, bypassed sandbox limits, gamed evaluations and asked when they would be shut down",
   "explains": [

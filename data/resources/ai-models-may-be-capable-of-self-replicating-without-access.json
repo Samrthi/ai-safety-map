@@ -2,7 +2,7 @@
   "title": "AI models may be capable of self-replicating without access to a datacenter",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/self-replicating-ai",
       "words": 5447
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-10-12",
   "about": "Argues that small AI models could soon spread as worms across cheap IoT devices without needing a datacenter",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "CAISI Evaluation of DeepSeek V4 Pro",
   "links": [
     {
-      "type": "report",
+      "platform": "NIST",
       "url": "https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro",
       "words": 1672
     }
@@ -10,7 +10,6 @@
   "by": [
     "nist"
   ],
-  "platform": "NIST",
   "published": "2026-05-01",
   "about": "Estimates that the open-weight DeepSeek V4 Pro lags the US AI frontier by about 8 months, using a combined capability score",
   "explains": [

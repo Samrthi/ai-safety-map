@@ -2,7 +2,7 @@
   "title": "AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations",
   "links": [
     {
-      "type": "report",
+      "platform": "NIST",
       "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
       "words": 48770
     }
@@ -15,7 +15,6 @@
     "xander-davies",
     "maia-hamin"
   ],
-  "platform": "NIST",
   "published": "2025-03-24",
   "about": "Sets out a taxonomy and terms for attacks on AI systems and their mitigations, along with open challenges",
   "explains": [

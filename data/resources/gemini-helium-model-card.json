@@ -2,19 +2,18 @@
   "title": "Gemini Helium Model Card",
   "links": [
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/models/model-cards/gemini-helium/",
       "words": 1635
     },
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf"
     }
   ],
   "by": [
     "google-deepmind"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-12-18",
   "about": "Describes Gemini Helium, adapted from Gemini 4 Hydrogen for high-volume workloads and parallel subagents, with benchmark results, limitations and safety evaluation results",
   "explains": [],

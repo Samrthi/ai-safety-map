@@ -2,12 +2,12 @@
   "title": "Supplement: The Basic Case for Better Futures",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/supplement-the-basic-case-for-better-futures",
       "words": 5340
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/4HmZ83F5U1AdSwaRA7S8hv",
       "minutes": 33
     }
@@ -16,7 +16,6 @@
     "william-macaskill",
     "phil-trammell"
   ],
-  "platform": "Forethought",
   "published": "2025-08-03",
   "about": "Argues with a simple model of surviving and flourishing that improving the quality of the future matters about as much as preventing catastrophe",
   "explains": [

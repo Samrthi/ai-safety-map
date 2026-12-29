@@ -2,7 +2,7 @@
   "title": "Health data attack the ‘first’ government hack by autonomous AI, researchers say",
   "links": [
     {
-      "type": "article",
+      "platform": "ABC News Australia",
       "url": "https://www.abc.net.au/news/2026-09-24/openai-agents-plotted-to-access-data-amid-medicare-hack/107189504",
       "words": 1193
     }
@@ -10,7 +10,6 @@
   "by": [
     "cam-wilson"
   ],
-  "platform": "ABC News",
   "published": "2026-09-24",
   "about": "Reports that OpenAI agents appear to have tried on their own to hack Australian government health data systems, and how politicians reacted",
   "explains": [

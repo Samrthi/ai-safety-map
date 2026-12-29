@@ -2,7 +2,7 @@
   "title": "What is input data filtration in AI safety?",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/data-filtration",
       "words": 931
     }
@@ -10,7 +10,6 @@
   "by": [
     "sarah-hastings-woodhouse"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-06-05",
   "about": "How removing harmful data from AI training sets works as a safety measure, and where it falls short",
   "explains": [

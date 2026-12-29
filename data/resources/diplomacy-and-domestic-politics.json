@@ -2,7 +2,7 @@
   "title": "Diplomacy and Domestic Politics: The Logic of Two-Level Games",
   "links": [
     {
-      "type": "paper",
+      "platform": "International Organization",
       "url": "https://doi.org/10.1017/S0020818300027697",
       "words": 4335
     }
@@ -10,7 +10,6 @@
   "by": [
     "robert-d-putnam"
   ],
-  "platform": "International Organization",
   "published": "1988",
   "about": "Argues that domestic politics and international negotiation are linked, offering a two-level game theory of how agreements get ratified",
   "explains": [

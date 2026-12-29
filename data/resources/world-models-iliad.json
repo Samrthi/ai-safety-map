@@ -2,7 +2,7 @@
   "title": "World Models",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/world-models/",
       "words": 512
     }
@@ -10,7 +10,6 @@
   "by": [
     "fernando-e-rosas"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-24",
   "about": "Formalises world models for reinforcement learning agents, and how agents build abstractions as coarse-grainings of them",
   "explains": [

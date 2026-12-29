@@ -2,7 +2,7 @@
   "title": "The Problem With the Word ‘Alignment’",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/p3aL6BwpbPhqxnayL/the-problem-with-the-word-alignment-1",
       "words": 1804
     }
@@ -11,7 +11,6 @@
     "peli-grietzer",
     "particlemania"
   ],
-  "platform": "LessWrong",
   "published": "2024-05-21",
   "about": "Argues that the word alignment hides several distinct problems and assumptions, and proposes a sociotechnical, institutional view of AI risk instead",
   "explains": [],

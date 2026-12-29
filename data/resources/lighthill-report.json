@@ -2,7 +2,7 @@
   "title": "Lighthill report",
   "links": [
     {
-      "type": "report",
+      "platform": "chilton-computing.org.uk",
       "url": "http://www.chilton-computing.org.uk/inf/literature/reports/lighthill_report/p001.htm",
       "words": 10008
     }
@@ -10,7 +10,6 @@
   "by": [
     "james-lighthill"
   ],
-  "platform": null,
   "published": "1973",
   "about": "Argues that AI research has largely disappointed after 25 years, with general-purpose AI remote and the field likely to split",
   "explains": [

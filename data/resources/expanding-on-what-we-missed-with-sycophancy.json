@@ -2,7 +2,7 @@
   "title": "Expanding on what we missed with sycophancy",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/expanding-on-sycophancy/",
       "words": 2218
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2025-05-02",
   "about": "How OpenAI's April 2025 GPT-4o update became too sycophantic, why launch reviews missed it, and what changes are planned",
   "explains": [

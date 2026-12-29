@@ -2,7 +2,7 @@
   "title": "Political Declaration on Responsible Military Use of Artificial Intelligence and Autonomy",
   "links": [
     {
-      "type": "policy document",
+      "platform": "US Department of State",
       "url": "https://www.state.gov/political-declaration-on-responsible-military-use-of-artificial-intelligence-and-autonomy-2/",
       "words": 819
     }
@@ -10,7 +10,6 @@
   "by": [
     "us-department-of-state"
   ],
-  "platform": "US Department of State",
   "published": "2023-11",
   "about": "Sets out non-binding principles for responsible military AI and autonomy, including human oversight, testing and commitments by endorsing states",
   "explains": [

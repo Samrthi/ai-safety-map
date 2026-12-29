@@ -2,7 +2,7 @@
   "title": "Mysteries of Deep Learning",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/learning/mysteries-of-deep-learning/",
       "words": 1305
     }
@@ -10,7 +10,6 @@
   "by": [
     "zach-furman"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-27",
   "about": "Why deep networks work, covering approximation, generalization and optimization puzzles, and why understanding them matters for AI safety",
   "explains": [

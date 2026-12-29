@@ -2,7 +2,7 @@
   "title": "Advancing independent research on AI alignment",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/advancing-independent-research-ai-alignment/",
       "words": 686
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-02-19",
   "about": "OpenAI's $7.5M grant to The Alignment Project, a global fund for independent alignment research, and why work outside the frontier labs matters",
   "explains": [],

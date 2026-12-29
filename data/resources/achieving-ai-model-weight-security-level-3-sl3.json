@@ -2,7 +2,7 @@
   "title": "Achieving AI Model Weight Security Level 3 (SL3)",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/research_reports/RRA4704-1.html",
       "words": 10377
     }
@@ -14,7 +14,6 @@
     "matthew-j-malone",
     "wesley-hurd"
   ],
-  "platform": "RAND",
   "published": "2026-08-25",
   "about": "Presents RAND's SL3 controls for guarding frontier AI model weights against organized crime and insiders, and argues they should stay voluntary",
   "explains": [

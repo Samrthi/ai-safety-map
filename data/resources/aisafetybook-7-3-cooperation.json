@@ -2,7 +2,7 @@
   "title": "Cooperation",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/cooperation",
       "words": 6082
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How cooperation can arise among AIs and between AIs and humans, and whether it helps or backfires for AI safety",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Goodhart Taxonomy",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/EbFABnst8LsidYs5Y/goodhart-taxonomy",
       "words": 2455
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-garrabrant"
   ],
-  "platform": "LessWrong",
   "published": "2017-12-30",
   "about": "Four ways a proxy measure breaks when it is optimized, from regressional to adversarial",
   "explains": [

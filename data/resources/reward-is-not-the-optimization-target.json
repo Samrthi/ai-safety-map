@@ -2,7 +2,7 @@
   "title": "Reward is not the optimization target",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target",
       "words": 3211
     }
@@ -10,7 +10,6 @@
   "by": [
     "alexander-matt-turner"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-25",
   "about": "Argues that reward is not what RL agents optimize, but a reinforcement schedule that shapes their cognition",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Is there a Half-Life for the Success Rates of AI Agents?",
   "links": [
     {
-      "type": "post",
+      "platform": "tobyord.com",
       "url": "https://www.tobyord.com/writing/half-life",
       "words": 3130
     }
@@ -10,7 +10,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "Toby Ord",
   "published": "2025-05-07",
   "about": "Argues that AI agents' success rates fit a constant hazard rate, so each agent has a half-life measured in human task time",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Anthropic’s compute spending is increasing by 4x per year, outpacing OpenAI’s 3x",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/data-insights/anthropic-openai-compute-spend-growth",
       "words": 1227
     }
@@ -10,7 +10,6 @@
   "by": [
     "josh-you"
   ],
-  "platform": "Epoch AI",
   "published": "2026-11-18",
   "about": "Compares compute spending growth at Anthropic and OpenAI, finding Anthropic's spending rising about 4x per year versus OpenAI's 3x",
   "explains": [],

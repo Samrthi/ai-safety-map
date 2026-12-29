@@ -2,7 +2,7 @@
   "title": "If Loud Aliens Explain Human Earliness, Quiet Aliens Are Also Rare",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2102.01522",
       "words": 10794
     }
@@ -13,7 +13,6 @@
     "calvin-mccarter",
     "jonathan-paulson"
   ],
-  "platform": "arXiv",
   "published": "2021-02-01",
   "about": "Argues that fast-expanding \"loud\" alien civilizations explain why humanity appeared so early, implying quiet alien civilizations are rare",
   "explains": [

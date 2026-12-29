@@ -2,12 +2,12 @@
   "title": "Model evaluation for extreme risks",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2305.15324",
       "words": 6579
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/14735822-model-evaluation-for-extreme-risks",
       "minutes": 56
     }
@@ -35,7 +35,6 @@
     "paul-christiano",
     "allan-dafoe"
   ],
-  "platform": "arXiv",
   "published": "2023-05-24",
   "about": "Argues that evaluating dangerous capabilities and alignment is key governance infrastructure for managing extreme risks from general-purpose AI",
   "explains": [

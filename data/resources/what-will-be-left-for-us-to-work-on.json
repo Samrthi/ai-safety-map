@@ -2,7 +2,7 @@
   "title": "What will be left for us to work on?",
   "links": [
     {
-      "type": "post",
+      "platform": "AI as Normal Technology",
       "url": "https://www.normaltech.ai/p/what-will-be-left-for-us-to-work",
       "words": 7600
     }
@@ -10,7 +10,6 @@
   "by": [
     "arvind-narayanan"
   ],
-  "platform": "AI as Normal Technology",
   "published": "2026-07-13",
   "about": "Argues that AI spreads slowly, that self-improvement won't suddenly end human work, and that evaluation becomes central",
   "explains": [

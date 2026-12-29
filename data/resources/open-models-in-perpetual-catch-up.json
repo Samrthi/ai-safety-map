@@ -2,7 +2,7 @@
   "title": "Open models in perpetual catch-up",
   "links": [
     {
-      "type": "post",
+      "platform": "Interconnects",
       "url": "https://www.interconnects.ai/p/open-models-in-perpetual-catch-up",
       "words": 2169
     }
@@ -10,7 +10,6 @@
   "by": [
     "nathan-lambert"
   ],
-  "platform": "Interconnects",
   "published": "2026-02-17",
   "about": "Explains why open-weight models stay about six months behind the best closed frontier models",
   "explains": [

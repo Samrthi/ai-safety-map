@@ -2,7 +2,7 @@
   "title": "Training compute growth is driven by larger clusters, longer training, and better hardware",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/data-insights/training-compute-decomposition",
       "words": 180
     }
@@ -11,7 +11,6 @@
     "luke-emberson",
     "david-owen"
   ],
-  "platform": "Epoch AI",
   "published": "2025-01-08",
   "about": "Breaks down frontier AI training compute growth into larger clusters, better hardware per unit and longer training runs",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The most overlooked roles in AI safety",
   "links": [
     {
-      "type": "post",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/2026/01/the-most-overlooked-roles-in-ai-safety/",
       "words": 486
     }
@@ -10,7 +10,6 @@
   "by": [
     "conor-barnes"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-01-28",
   "about": "Which roles in technical AI safety are hardest to fill, such as research management, executive talent, founders and support roles",
   "explains": [

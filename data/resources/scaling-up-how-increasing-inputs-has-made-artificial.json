@@ -2,7 +2,7 @@
   "title": "Scaling up: how increasing inputs has made artificial intelligence more capable",
   "links": [
     {
-      "type": "post",
+      "platform": "Our World in Data",
       "url": "https://ourworldindata.org/scaling-up-ai",
       "words": 2103
     }
@@ -10,7 +10,6 @@
   "by": [
     "veronika-samborska"
   ],
-  "platform": "Our World in Data",
   "published": "2025-01-20",
   "about": "Argues that recent AI progress has come mostly from scaling up training data, model parameters and compute",
   "explains": [

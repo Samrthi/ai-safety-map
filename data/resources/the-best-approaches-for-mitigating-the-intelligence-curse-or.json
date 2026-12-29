@@ -2,7 +2,7 @@
   "title": "The best approaches for mitigating \"the intelligence curse\" (or gradual disempowerment); my quick guesses at the best object-level interventions",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/BXW2bqxmYbLuBrm7E/the-best-approaches-for-mitigating-the-intelligence-curse-or",
       "words": 1510
     }
@@ -10,7 +10,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "LessWrong",
   "published": "2025-05-31",
   "about": "Ranks interventions against the intelligence curse, where human labor and power lose value, such as interoperability and personal AI advisors",
   "explains": [

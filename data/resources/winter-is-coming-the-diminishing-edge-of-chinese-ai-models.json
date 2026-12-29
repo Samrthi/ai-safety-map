@@ -2,7 +2,7 @@
   "title": "Winter Is Coming: The Diminishing Edge of Chinese AI Models",
   "links": [
     {
-      "type": "report",
+      "platform": "Rhodium Group",
       "url": "https://rhg.com/research/winter-is-coming-the-diminishing-edge-of-chinese-ai-models/",
       "words": 4912
     }
@@ -11,7 +11,6 @@
     "ciel-qi",
     "endeavour-tian"
   ],
-  "platform": "Rhodium Group",
   "published": "2026-12-10",
   "about": "How US compute and distillation limits, rising prices and financing pressure are eroding the edge of Chinese AI models",
   "explains": [

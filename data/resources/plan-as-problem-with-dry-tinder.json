@@ -2,7 +2,7 @@
   "title": "Plan A's problem with dry tinder",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/8iDZnQwmvwuxZo3Wx/plan-a-s-problem-with-dry-tinder",
       "words": 2529
     }
@@ -10,7 +10,6 @@
   "by": [
     "tom-davidson"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-10",
   "about": "Argues that accumulated compute and software dry tinder could make a US-China pause unstable and an intelligence explosion more dangerous",
   "explains": [

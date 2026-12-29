@@ -2,7 +2,7 @@
   "title": "The Alignment Problem from a Deep Learning Perspective",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2209.00626",
       "words": 15239
     }
@@ -12,7 +12,6 @@
     "lawrence-chan",
     "soren-mindermann"
   ],
-  "platform": "arXiv",
   "published": "2022-08-30",
   "about": "Argues that AIs trained with pretraining and RLHF could learn reward hacking and power-seeking, making them hard to align",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "On Adaptive Attacks to Adversarial Example Defenses",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2002.08347",
       "words": 18499
     }
@@ -13,7 +13,6 @@
     "wieland-brendel",
     "aleksander-madry"
   ],
-  "platform": "arXiv",
   "published": "2020-02-19",
   "about": "Argues that typical adaptive evaluations of thirteen adversarial-example defenses are incomplete, and lays out a method for stronger attacks",
   "explains": [

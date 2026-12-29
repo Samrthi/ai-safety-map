@@ -2,12 +2,12 @@
   "title": "Are You Living in a Computer Simulation?",
   "links": [
     {
-      "type": "paper",
+      "platform": "The Philosophical Quarterly",
       "url": "https://simulation-argument.com/simulation/",
       "words": 5660
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/22QOLiVVYNfczWjfVkp6he",
       "minutes": 38
     }
@@ -15,7 +15,6 @@
   "by": [
     "nick-bostrom"
   ],
-  "platform": "The Philosophical Quarterly",
   "published": "2003",
   "about": "Argues that one of three things must hold: doom before posthumanity, few posthuman simulators, or we live in a simulation",
   "explains": [

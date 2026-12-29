@@ -2,7 +2,7 @@
   "title": "What future do you want?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/1/4",
       "words": 502
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "A writing exercise on the future you want from AI, and why building safe AI is technically hard",
   "explains": [

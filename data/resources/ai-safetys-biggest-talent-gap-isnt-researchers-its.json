@@ -2,12 +2,12 @@
   "title": "AI Safety's Biggest Talent Gap Isn't Researchers. It's Generalists.",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/QCrT2DTJNfvuqtppB/ai-safety-s-biggest-talent-gap-isn-t-researchers-it-s",
       "words": 2158
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6HA3a7eQO9XXs5MFIH5AWV",
       "minutes": 14
     }
@@ -17,7 +17,6 @@
     "agustin-covarrubias",
     "alexandra-bates"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-13",
   "about": "Argues that the field's biggest talent gap is generalists like program managers and org leaders, not researchers",
   "explains": [

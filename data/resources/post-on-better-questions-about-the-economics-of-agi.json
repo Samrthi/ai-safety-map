@@ -2,7 +2,7 @@
   "title": "Post on better questions about the economics of AGI",
   "links": [
     {
-      "type": "post",
+      "platform": "X",
       "url": "https://x.com/jankulveit/status/2114278079308693519",
       "words": 370
     }
@@ -10,7 +10,6 @@
   "by": [
     "jan-kulveit"
   ],
-  "platform": "X",
   "published": "2026-10-25",
   "about": "Argues that economists should tackle forward-looking questions about AGI, such as sovereign AIs and recursive self-improvement, instead of assuming that little changes",
   "explains": [],

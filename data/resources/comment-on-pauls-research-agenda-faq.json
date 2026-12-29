@@ -2,7 +2,7 @@
   "title": "Comment on \"Paul's research agenda FAQ\"",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Djs38EWYZG8o7JMWY/paul-s-research-agenda-faq?commentId=79jM2ecef73zupPR4",
       "words": 5645
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2018-07-01",
   "about": "Clarifies common confusions about Paul Christiano's alignment agenda, including amplification, distillation, corrigibility and HCH",
   "explains": [

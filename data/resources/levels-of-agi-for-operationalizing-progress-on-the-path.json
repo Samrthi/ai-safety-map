@@ -2,7 +2,7 @@
   "title": "Levels of AGI for Operationalizing Progress on the Path to AGI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2311.02462",
       "words": 7157
     }
@@ -17,7 +17,6 @@
     "clement-farabet",
     "shane-legg"
   ],
-  "platform": "arXiv",
   "published": "2023-11-04",
   "about": "Argues for a leveled, capability-based definition of AGI, measured by performance and generality, with per-level risk assessment",
   "explains": [

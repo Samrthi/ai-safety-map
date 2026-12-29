@@ -2,14 +2,13 @@
   "title": "Code of Practice on Transparency of AI-generated Content",
   "links": [
     {
-      "type": "policy document",
+      "platform": "European Commission",
       "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
     }
   ],
   "by": [
     "european-commission"
   ],
-  "platform": "European Commission",
   "published": "2026-06-10",
   "about": "Explains the EU code that helps providers and deployers meet AI Act rules on marking and labelling AI-generated content",
   "explains": [

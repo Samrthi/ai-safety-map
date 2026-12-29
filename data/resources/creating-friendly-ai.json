@@ -2,7 +2,7 @@
   "title": "Creating Friendly AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIRI",
       "url": "https://intelligence.org/files/CFAI.pdf",
       "words": 124172
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "MIRI",
   "published": "2001",
   "about": "Argues that a self-improving AI needs a stable, benevolent goal system, and shows how its mind would differ from a human one",
   "explains": [

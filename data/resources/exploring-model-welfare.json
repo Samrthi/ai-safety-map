@@ -2,7 +2,7 @@
   "title": "Exploring model welfare",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/exploring-model-welfare",
       "words": 411
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2025-04-24",
   "about": "Asks whether AI models could be conscious or have experiences that deserve moral concern, and why research on model welfare began",
   "explains": [

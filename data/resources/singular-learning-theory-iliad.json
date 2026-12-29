@@ -2,7 +2,7 @@
   "title": "Singular Learning Theory",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/learning/singular-learning-theory/",
       "words": 18502
     }
@@ -12,7 +12,6 @@
     "matthew-farrugia-roberts",
     "zach-furman"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-27",
   "about": "How singular learning theory explains neural network learning using degeneracy and the local learning coefficient",
   "explains": [

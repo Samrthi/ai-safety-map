@@ -2,7 +2,7 @@
   "title": "Jake Mendel on alignment progress and pacing AI",
   "links": [
     {
-      "type": "post",
+      "platform": "X",
       "url": "https://x.com/jakemendel99/status/2100976069083832506",
       "words": 290
     }
@@ -10,7 +10,6 @@
   "by": [
     "jake-mendel"
   ],
-  "platform": "X",
   "published": "2026-09-18",
   "about": "Argues that alignment of superintelligence is unsolved and mainstream alignment work will not matter for it, so regulation, pacing and international coordination matter more",
   "explains": [],

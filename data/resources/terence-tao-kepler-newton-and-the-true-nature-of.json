@@ -2,12 +2,12 @@
   "title": "Terence Tao – Kepler, Newton, and the true nature of mathematical discovery",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/terence-tao",
       "minutes": 84
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Q8Fkpi18QXU",
       "minutes": 84
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "terence-tao"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-03-20",
   "about": "Mathematician Terence Tao on how discoveries in mathematics and science are made, and how AI changes finding ideas and checking proofs",
   "explains": [

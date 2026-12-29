@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence as a Positive and Negative Factor in Global Risk",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIRI",
       "url": "https://intelligence.org/files/AIPosNegFactor.pdf",
       "words": 20353
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "MIRI",
   "published": "2008",
   "about": "Argues that AI is a major global catastrophic risk, since its goals and rapid self-improvement are hard to predict and control",
   "explains": [

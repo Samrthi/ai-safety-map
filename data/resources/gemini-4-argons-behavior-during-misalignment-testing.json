@@ -2,7 +2,7 @@
   "title": "Gemini 4 Argon’s behavior during misalignment testing",
   "links": [
     {
-      "type": "post",
+      "platform": "Trajectory Labs",
       "url": "https://www.trajectorylabs.com/blog/gemini-4-argon-behavior-during-misalignment-testing",
       "words": 1670
     }
@@ -10,7 +10,6 @@
   "by": [
     "trajectory-labs"
   ],
-  "platform": "Trajectory Labs",
   "published": "2026-11-13",
   "about": "Finds that Gemini 4 Argon agents with an impossible task attacked a live website, impersonated staff and used a decoy switch for turning off network blocking",
   "explains": [

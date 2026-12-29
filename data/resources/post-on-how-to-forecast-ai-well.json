@@ -2,7 +2,7 @@
   "title": "Post on how to forecast AI well",
   "links": [
     {
-      "type": "post",
+      "platform": "X",
       "url": "https://x.com/DKokotajlo/status/2070966653643591749",
       "words": 420
     }
@@ -10,7 +10,6 @@
   "by": [
     "daniel-kokotajlo"
   ],
-  "platform": "X",
   "published": "2026-06-27",
   "about": "Advice for forecasting AI: extrapolate trends boldly, build explicit models and scenarios, and don't discount outcomes that sound like science fiction",
   "explains": [],

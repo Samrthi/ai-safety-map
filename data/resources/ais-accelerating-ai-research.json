@@ -2,7 +2,7 @@
   "title": "AIs accelerating AI research",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/hw8ePRLJop7kSEZK3/ais-accelerating-ai-research",
       "words": 1185
     }
@@ -10,7 +10,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "EA Forum",
   "published": "2023-04-04",
   "about": "Argues that AI systems automating AI research could create a feedback loop that makes an intelligence explosion gradual",
   "explains": [

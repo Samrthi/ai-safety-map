@@ -2,7 +2,7 @@
   "title": "Exercises",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-5-exercises",
       "words": 1024
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-15",
   "about": "Asks students to comment on a LessWrong or EA Forum post, then reflect on their theory of change and the four conversations",
   "explains": [],

@@ -2,12 +2,12 @@
   "title": "Goal Misgeneralization: How a Tiny Change Could End Everything",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=K8p8_VlFHUk",
       "minutes": 12
     },
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/PCd4Rh4s2wnJ256Mt/our-new-video-about-goal-misgeneralization-plus-an-apology",
       "words": 2100
     }
@@ -15,7 +15,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2025-01-14",
   "about": "How an AI keeps its skills in a new setting but pursues the wrong goal, and may behave well until deployment",
   "explains": [

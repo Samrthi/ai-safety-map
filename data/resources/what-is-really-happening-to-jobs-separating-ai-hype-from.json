@@ -2,7 +2,7 @@
   "title": "What is really happening to jobs? Separating AI hype from reality",
   "links": [
     {
-      "type": "report",
+      "platform": "SIEPR",
       "url": "https://siepr.stanford.edu/publications/policy-brief/what-really-happening-jobs-separating-ai-hype-reality",
       "words": 4303
     }
@@ -12,7 +12,6 @@
     "erika-mcentarfer",
     "karsen-wahal"
   ],
-  "platform": "SIEPR",
   "published": "2026-07",
   "about": "Argues that AI's effects on jobs, young workers and productivity so far are modest and uneven, based on recent evidence",
   "explains": [

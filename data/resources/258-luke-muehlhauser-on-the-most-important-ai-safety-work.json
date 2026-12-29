@@ -2,12 +2,12 @@
   "title": "#258 – Luke Muehlhauser on the most important AI safety work nobody is doing",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/luke-muehlhauser-ai-safety-grantmaking-founding/",
       "minutes": 156
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=DlR1W-qJHPc",
       "minutes": 156
     }
@@ -16,7 +16,6 @@
     "luisa-rodriguez",
     "luke-muehlhauser"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-10-29",
   "about": "Which AI safety projects and institutions are missing, with views on warning shots, timelines, US policy, export controls and China",
   "explains": [

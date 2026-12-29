@@ -2,7 +2,7 @@
   "title": "In defense of Oracle (\"Tool\") AI research",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/AKtn6reGFm5NBCgnd/in-defense-of-oracle-tool-ai-research",
       "words": 1163
     }
@@ -10,7 +10,6 @@
   "by": [
     "steven-byrnes"
   ],
-  "platform": "LessWrong",
   "published": "2019-08-07",
   "about": "Argues that non-self-improving Tool or Oracle AI, which only answers questions, would make coordination easier, not pointless",
   "explains": [

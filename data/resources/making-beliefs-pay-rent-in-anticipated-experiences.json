@@ -2,12 +2,12 @@
   "title": "Making Beliefs Pay Rent (in Anticipated Experiences)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/a7n8GdKiAZRX86T5A/making-beliefs-pay-rent-in-anticipated-experiences",
       "words": 1112
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/011+Pt+B+Making+Beliefs+Pay+Rent.mp3",
       "minutes": 7
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-07-28",
   "about": "Argues that beliefs must be tied to anticipated experiences, since beliefs that predict nothing cannot be tested or evicted",
   "explains": [

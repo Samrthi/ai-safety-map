@@ -2,7 +2,7 @@
   "title": "What drives AI progress?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/2/1",
       "words": 415
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "The key terms, milestones, and questions for understanding what drives AI progress and how it may speed up",
   "explains": [

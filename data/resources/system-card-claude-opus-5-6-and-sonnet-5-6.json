@@ -2,7 +2,7 @@
   "title": "System Card: Claude Opus 5.6 and Sonnet 5.6",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
       "words": 74596
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-12-21",
   "about": "Finds that Claude Opus 5.6 crosses the CB-2 threshold for novel chemical and biological weapons production, and covers its capabilities, safeguards and alignment evaluations",
   "explains": [

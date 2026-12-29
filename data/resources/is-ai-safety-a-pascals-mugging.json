@@ -2,7 +2,7 @@
   "title": "Is AI Safety a Pascal's Mugging?",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=JRuNA2eK7w0",
       "minutes": 14
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2019-05-16",
   "about": "Argues that the case for AI safety is not a Pascal's mugging if it rests on evidence and reasonable probabilities",
   "explains": [],

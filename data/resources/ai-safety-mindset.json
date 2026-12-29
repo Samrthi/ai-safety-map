@@ -2,7 +2,7 @@
   "title": "AI safety mindset",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/p/AI_safety_mindset",
       "words": 6759
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2015-12-23",
   "about": "Argues that AI safety needs a security mindset: assume designs fail, look for flaws, and build AIs that do not want to harm us",
   "explains": [

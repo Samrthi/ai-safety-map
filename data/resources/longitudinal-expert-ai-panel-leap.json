@@ -2,15 +2,14 @@
   "title": "Longitudinal Expert AI Panel (LEAP)",
   "links": [
     {
-      "type": "website",
+      "platform": "Forecasting Research Institute",
       "url": "https://leap.forecastingresearch.org/"
     }
   ],
   "by": [
     "forecasting-research-institute"
   ],
-  "platform": "Forecasting Research Institute",
-  "published": "2026-12",
+  "published": null,
   "about": "Tracks monthly forecasts from experts, superforecasters and the public on AI progress and impact; Wave 14 covers workplace adoption, jobs and cyber risk",
   "explains": [
     "forecasting",

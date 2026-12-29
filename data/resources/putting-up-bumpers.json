@@ -2,7 +2,7 @@
   "title": "Putting up Bumpers",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/HXJXPjzWyS5aAoRCw/putting-up-bumpers",
       "words": 603
     }
@@ -10,7 +10,6 @@
   "by": [
     "samuel-r-bowman"
   ],
-  "platform": "Alignment Forum",
   "published": "2025-04-23",
   "about": "Argues that early AGI misalignment can be caught and corrected through iterated audits and monitoring, without fully solving alignment",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Conservative Agency via Attainable Utility Preservation",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1902.09725",
       "words": 4287
     }
@@ -12,7 +12,6 @@
     "dylan-hadfield-menell",
     "prasad-tadepalli"
   ],
-  "platform": "arXiv",
   "published": "2019-02-26",
   "about": "Argues that penalizing changes in an agent's ability to optimize auxiliary rewards limits side effects and keeps agents correctable",
   "explains": [

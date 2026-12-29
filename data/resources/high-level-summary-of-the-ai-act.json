@@ -2,12 +2,12 @@
   "title": "High-level summary of the AI Act",
   "links": [
     {
-      "type": "website",
+      "platform": "Future of Life Institute",
       "url": "https://artificialintelligenceact.eu/high-level-summary/",
       "words": 2880
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/15058861-high-level-summary-of-the-ai-act",
       "minutes": 18
     }
@@ -15,7 +15,6 @@
   "by": [
     "future-of-life-institute"
   ],
-  "platform": "Future of Life Institute",
   "published": "2024-02-27",
   "about": "A plain summary of the EU AI Act's risk levels, banned practices, duties for providers and deployers, and timelines",
   "explains": [

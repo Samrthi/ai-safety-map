@@ -2,7 +2,7 @@
   "title": "Superintelligence Strategy: Expert Version",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2503.05628",
       "words": 16699
     }
@@ -12,7 +12,6 @@
     "eric-schmidt",
     "alexandr-wang"
   ],
-  "platform": "arXiv",
   "published": "2025-03-07",
   "about": "Argues that states should manage advanced AI through deterrence, nonproliferation of chips and weights, and competitiveness",
   "explains": [

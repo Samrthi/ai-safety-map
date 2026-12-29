@@ -2,7 +2,7 @@
   "title": "Astronomical suffering from slightly misaligned artificial intelligence",
   "links": [
     {
-      "type": "post",
+      "platform": "reducing-suffering.org",
       "url": "https://reducing-suffering.org/near-miss/",
       "words": 3192
     }
@@ -10,7 +10,6 @@
   "by": [
     "brian-tomasik"
   ],
-  "platform": "Brian Tomasik",
   "published": "2018-12-13",
   "about": "Argues that near-miss AI alignment failures could cause astronomical suffering, not just extinction",
   "explains": [

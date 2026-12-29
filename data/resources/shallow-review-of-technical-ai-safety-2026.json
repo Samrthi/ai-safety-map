@@ -2,14 +2,13 @@
   "title": "Shallow Review of Technical AI Safety, 2026",
   "links": [
     {
-      "type": "website",
+      "platform": "Arb Research",
       "url": "https://shallowreview.ai/overview"
     }
   ],
   "by": [
     "arb-research"
   ],
-  "platform": "Arb Research",
   "published": "2026-12-22",
   "about": "Maps over 50 technical AI safety research agendas in 2026, with a yearly summary of results on misalignment, interpretability, evaluations, monitoring and control",
   "explains": [

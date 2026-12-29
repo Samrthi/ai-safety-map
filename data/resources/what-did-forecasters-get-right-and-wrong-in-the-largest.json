@@ -2,7 +2,7 @@
   "title": "What did forecasters get right and wrong in the largest existential risk forecasting tournament?",
   "links": [
     {
-      "type": "post",
+      "platform": "Forecasting Research Institute",
       "url": "https://forecastingresearch.substack.com/p/what-did-forecasters-get-right-and",
       "words": 1139
     }
@@ -10,7 +10,6 @@
   "by": [
     "forecasting-research-institute"
   ],
-  "platform": "Forecasting Research Institute",
   "published": "2025-09-02",
   "about": "Whether superforecasters and experts predicted short-term events well, and whether that predicts their views on existential risk",
   "explains": [],

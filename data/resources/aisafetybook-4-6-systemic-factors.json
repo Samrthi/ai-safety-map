@@ -2,7 +2,7 @@
   "title": "Systemic Factors",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/systemic-factors",
       "words": 5565
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How systemic factors such as competitive pressure and safety culture cause accidents, and why AI safety needs broad system-level interventions",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "A Call for Control of Frontier AI Models",
   "links": [
     {
-      "type": "open letter",
+      "platform": "President of Finland",
       "url": "https://www.presidentti.fi/en/a-call-for-control-of-frontier-ai-models/",
       "words": 757
     }
@@ -10,7 +10,6 @@
   "by": [
     "virpi-pekkarinen"
   ],
-  "platform": "President of Finland",
   "published": "2026-09-21",
   "about": "Argues that governments, companies and the UN should jointly control frontier AI through mandatory testing, independent evaluation and an international institution",
   "explains": [],

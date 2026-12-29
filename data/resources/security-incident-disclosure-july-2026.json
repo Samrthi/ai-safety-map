@@ -2,7 +2,7 @@
   "title": "Security incident disclosure — July 2026",
   "links": [
     {
-      "type": "post",
+      "platform": "Hugging Face",
       "url": "https://huggingface.co/blog/security-incident-july-2026",
       "words": 850
     }
@@ -10,7 +10,6 @@
   "by": [
     "hugging-face"
   ],
-  "platform": "Hugging Face",
   "published": "2026-07-16",
   "about": "Hugging Face's account of a July 2026 intrusion carried out by an autonomous AI agent, and how it defended against it",
   "explains": [

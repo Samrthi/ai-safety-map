@@ -2,7 +2,7 @@
   "title": "Seeing Through the Eyes of the Algorithm",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/onDd6mJyadDzM9CZC/seeing-through-the-eyes-of-the-algorithm",
       "words": 3267
     }
@@ -10,7 +10,6 @@
   "by": [
     "silentbob"
   ],
-  "platform": "LessWrong",
   "published": "2025-02-22",
   "about": "Why AI failures often come from limited inputs and missing context, not from a lack of intelligence",
   "explains": [

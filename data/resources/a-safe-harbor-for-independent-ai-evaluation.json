@@ -2,7 +2,7 @@
   "title": "A Safe Harbor for Independent AI Evaluation",
   "links": [
     {
-      "type": "open letter",
+      "platform": "Massachusetts Institute of Technology",
       "url": "https://sites.mit.edu/ai-safe-harbor/",
       "words": 3333
     }
@@ -10,7 +10,6 @@
   "by": [
     "massachusetts-institute-of-technology"
   ],
-  "platform": "Massachusetts Institute of Technology",
   "published": "2024-03-05",
   "about": "Asks AI companies to protect good faith independent evaluation of their models from account bans and legal reprisal",
   "explains": [

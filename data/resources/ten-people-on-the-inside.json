@@ -2,12 +2,12 @@
   "title": "Ten people on the inside",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/ten-people-on-the-inside",
       "words": 1138
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/1Msvkied7WdZDAQG6Jyf5x",
       "minutes": 7
     }
@@ -15,7 +15,6 @@
   "by": [
     "buck-shlegeris"
   ],
-  "platform": "Redwood Research",
   "published": "2025-01-28",
   "about": "Argues that a small safety team inside a rushed AI lab should pursue cheap misalignment measures that need little overhead, and seek outside help",
   "explains": [

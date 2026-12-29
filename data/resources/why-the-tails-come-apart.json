@@ -2,7 +2,7 @@
   "title": "Why the tails come apart",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/dC7mP5nSwvpL65Qu5/why-the-tails-come-apart",
       "words": 2184
     }
@@ -10,7 +10,6 @@
   "by": [
     "gregory-lewis"
   ],
-  "platform": "LessWrong",
   "published": "2014-08-01",
   "about": "Why extreme values of correlated variables seldom coincide, and what this means for Effective Altruism's focus on the best options",
   "explains": [

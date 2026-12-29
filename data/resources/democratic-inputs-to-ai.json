@@ -2,7 +2,7 @@
   "title": "Democratic inputs to AI",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/democratic-inputs-to-ai/",
       "words": 1895
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2023-05-25",
   "about": "Argues that AI behavior rules should be set through democratic public processes, and announces grants to prototype such processes",
   "explains": [

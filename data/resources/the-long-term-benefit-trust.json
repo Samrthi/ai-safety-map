@@ -2,7 +2,7 @@
   "title": "The Long-Term Benefit Trust",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/index/the-long-term-benefit-trust",
       "words": 1940
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2023-09-19",
   "about": "Describes the Long-Term Benefit Trust, a governance body that elects part of Anthropic's board to balance public benefit against stockholder interests",
   "explains": [

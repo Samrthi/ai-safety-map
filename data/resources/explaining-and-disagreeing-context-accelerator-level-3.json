@@ -2,7 +2,7 @@
   "title": "Explaining and disagreeing",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3#3-3-explaining-and-disagreeing",
       "words": 1205
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "How to explain ideas and disagree well, including reporting uncertainty, finding cruxes, and talking about AI risk",
   "explains": [

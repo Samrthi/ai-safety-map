@@ -2,7 +2,7 @@
   "title": "International Control of Powerful Technology: Lessons from the Baruch Plan for Nuclear Weapons",
   "links": [
     {
-      "type": "paper",
+      "platform": "GovAI",
       "url": "https://www.governance.ai/research-paper/international-control-of-powerful-technology-lessons-from-the-baruch-plan-for-nuclear-weapons",
       "words": 25651
     }
@@ -11,7 +11,6 @@
     "waqar-zaidi",
     "allan-dafoe"
   ],
-  "platform": "GovAI",
   "published": "2021-03-16",
   "about": "How international control of atomic energy under the Baruch Plan, from 1944 to 1951, offers governance lessons for powerful technologies like AI",
   "explains": [

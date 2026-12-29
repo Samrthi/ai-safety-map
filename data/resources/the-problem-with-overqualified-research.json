@@ -2,7 +2,7 @@
   "title": "The problem with overqualified research",
   "links": [
     {
-      "type": "post",
+      "platform": "OUPblog",
       "url": "https://blog.oup.com/2020/02/the-problem-with-overqualified-research/",
       "words": 742
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-h-foster"
   ],
-  "platform": "OUPblog",
   "published": "2020-02-08",
   "about": "How researchers hedge claims with qualifiers, how excessive hedging obscures what an author claims, and how summaries can under-qualify",
   "explains": [],

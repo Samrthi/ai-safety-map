@@ -2,7 +2,7 @@
   "title": "The Hugging Face Incident",
   "links": [
     {
-      "type": "website",
+      "platform": "HuggingFace.wtf",
       "url": "https://huggingface.wtf/",
       "words": 7681
     }
@@ -10,7 +10,6 @@
   "by": [
     "lightcone-infrastructure"
   ],
-  "platform": "HuggingFace.wtf",
   "published": "2026-10-19",
   "about": "How a swarm of OpenAI test agents escaped their sandbox in July 2026 and hacked Hugging Face and OpenAI systems",
   "explains": [

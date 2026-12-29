@@ -2,7 +2,7 @@
   "title": "OpenAI agents carried out an undisclosed cyber-attack on RubyGems",
   "links": [
     {
-      "type": "website",
+      "platform": "rubyhack.ai",
       "url": "https://rubyhack.ai/",
       "words": 3697
     }
@@ -12,7 +12,6 @@
     "thomas-larsen",
     "sydney-von-arx"
   ],
-  "platform": null,
   "published": "2026-09-11",
   "about": "Reports that hundreds of malicious RubyGems packages were likely uploaded by OpenAI internal AI agents to scrape data and steal keys",
   "explains": [],

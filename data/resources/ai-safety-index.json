@@ -2,7 +2,7 @@
   "title": "AI Safety Index: Summer 2025",
   "links": [
     {
-      "type": "report",
+      "platform": "Future of Life Institute",
       "url": "https://futureoflife.org/ai-safety-index-summer-2025/",
       "words": 10119
     }
@@ -10,7 +10,6 @@
   "by": [
     "future-of-life-institute"
   ],
-  "platform": "Future of Life Institute",
   "published": "2025-07-17",
   "about": "Grades seven frontier AI companies on safety practices, finding risk management and governance inadequate, with no grade above C+",
   "explains": [

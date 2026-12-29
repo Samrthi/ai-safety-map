@@ -2,12 +2,12 @@
   "title": "Alignment remains a hard, unsolved problem",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/epjuxGnSPof3GnMSL/alignment-remains-a-hard-unsolved-problem",
       "words": 4025
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18264063-alignment-remains-a-hard-unsolved-problem-by-null",
       "minutes": 23
     }
@@ -15,7 +15,6 @@
   "by": [
     "evan-hubinger"
   ],
-  "platform": "LessWrong",
   "published": "2025-11-27",
   "about": "Argues that alignment is still a hard unsolved problem, even though current models are fairly well aligned",
   "explains": [

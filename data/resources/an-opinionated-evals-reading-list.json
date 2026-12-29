@@ -2,7 +2,7 @@
   "title": "An Opinionated Evals Reading List",
   "links": [
     {
-      "type": "post",
+      "platform": "Apollo Research",
       "url": "https://www.apolloresearch.ai/science/an-opinionated-evals-reading-list",
       "words": 3737
     }
@@ -10,7 +10,6 @@
   "by": [
     "apollo-research"
   ],
-  "platform": "Apollo Research",
   "published": "2024-08-15",
   "about": "A commented reading list on AI evaluations, covering agents, benchmarks, the science of evals, red teaming and governance",
   "explains": [

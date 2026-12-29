@@ -2,7 +2,7 @@
   "title": "Choose your focus",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/5/1",
       "words": 233
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Prompts the reader to pick an action plan for helping AI safety, noting few people work full-time on steering AGI",
   "explains": [

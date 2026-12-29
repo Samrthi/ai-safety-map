@@ -2,7 +2,7 @@
   "title": "The Pre-Mortem Method",
   "links": [
     {
-      "type": "post",
+      "platform": "Psychology Today",
       "url": "https://www.psychologytoday.com/ie/blog/seeing-what-others-dont/202101/the-pre-mortem-method",
       "words": 764
     }
@@ -10,7 +10,6 @@
   "by": [
     "gary-klein"
   ],
-  "platform": "Psychology Today",
   "published": "2021-01-14",
   "about": "Describes the pre-mortem method, where a team imagines a plan has failed and lists why, and shows it reduces overconfidence",
   "explains": [

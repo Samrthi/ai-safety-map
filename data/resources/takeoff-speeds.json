@@ -2,7 +2,7 @@
   "title": "Takeoff speeds",
   "links": [
     {
-      "type": "post",
+      "platform": "The sideways view",
       "url": "https://sideways-view.com/2018/02/24/takeoff-speeds/",
       "words": 4818
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "Paul Christiano",
   "published": "2018-02-24",
   "about": "Argues that a slow, gradual AI takeoff is more likely than a fast one and rebuts the main arguments for fast takeoff",
   "explains": [

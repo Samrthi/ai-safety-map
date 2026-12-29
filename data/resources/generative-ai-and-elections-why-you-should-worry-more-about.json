@@ -2,7 +2,7 @@
   "title": "Generative AI and elections: why you should worry more about humans than AI systems",
   "links": [
     {
-      "type": "post",
+      "platform": "Reuters Institute",
       "url": "https://reutersinstitute.politics.ox.ac.uk/news/generative-ai-and-elections-why-you-should-worry-more-about-humans-ai-systems",
       "words": 5092
     }
@@ -11,7 +11,6 @@
     "felix-m-simon",
     "sacha-altay"
   ],
-  "platform": "Reuters Institute",
   "published": "2025-07-17",
   "about": "Argues that fears of generative AI swaying elections are overblown compared with the risk from humans",
   "explains": [],

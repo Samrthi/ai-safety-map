@@ -2,7 +2,7 @@
   "title": "Safe Design Principles",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/safe-design-principles",
       "words": 3018
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Eight safety engineering design principles, such as redundancy and defense in depth, and how they could apply to AI",
   "explains": [

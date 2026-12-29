@@ -2,7 +2,7 @@
   "title": "Top 10 China AI Stories in 2026: A Year-End Review",
   "links": [
     {
-      "type": "post",
+      "platform": "Recode China AI",
       "url": "https://www.recodechinaai.com/p/top-10-china-ai-stories-in-2026-a",
       "words": 3691
     }
@@ -10,7 +10,6 @@
   "by": [
     "tony-peng"
   ],
-  "platform": "Recode China AI",
   "published": "2026-12-14",
   "about": "Reviews China's 2026 AI sector, covering frontier models, the Nvidia export control fight, chips, robotics and safety attention",
   "explains": [

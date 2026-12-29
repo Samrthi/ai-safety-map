@@ -2,7 +2,7 @@
   "title": "Challenges",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/challenges",
       "words": 1389
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why AI safety is hard, including opaque models, uncertain risks, difficult measurement, and safety washing that gives false security",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Scaling Laws For Scalable Oversight",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2504.18530",
       "words": 4525
     }
@@ -13,7 +13,6 @@
     "subhash-kantamneni",
     "max-tegmark"
   ],
-  "platform": "arXiv",
   "published": "2025-04-25",
   "about": "Argues that oversight success scales with the capability of overseer and overseen, and fits scaling laws across four oversight games",
   "explains": [

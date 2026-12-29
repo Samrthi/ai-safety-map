@@ -2,7 +2,7 @@
   "title": "The Hopium Wars: the AGI Entente Delusion",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/oJQnRDbgSS8i6DwNu/the-hopium-wars-the-agi-entente-delusion",
       "words": 2796
     }
@@ -10,7 +10,6 @@
   "by": [
     "max-tegmark"
   ],
-  "platform": "LessWrong",
   "published": "2024-10-13",
   "about": "Argues that a US-led race to AGI with China risks losing control, and proposes a tool AI approach built on national safety standards",
   "explains": [],

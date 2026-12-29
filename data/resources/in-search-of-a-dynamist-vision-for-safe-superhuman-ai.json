@@ -2,12 +2,12 @@
   "title": "In search of a dynamist vision for safe superhuman AI",
   "links": [
     {
-      "type": "post",
+      "platform": "Rising Tide",
       "url": "https://helentoner.substack.com/p/dynamism-vs-stasis",
       "words": 2515
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/17783091-in-search-of-a-dynamist-vision-for-safe-superhuman-ai",
       "minutes": 17
     }
@@ -15,7 +15,6 @@
   "by": [
     "helen-toner"
   ],
-  "platform": "Helen Toner",
   "published": "2025-05-12",
   "about": "Argues that parts of AI safety thinking are too centralizing, and that safe superhuman AI should leave room for experimentation and human agency",
   "explains": [

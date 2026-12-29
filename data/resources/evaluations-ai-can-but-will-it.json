@@ -2,7 +2,7 @@
   "title": "Evaluations: AI can, but will it?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/3/1",
       "words": 273
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "The difference between testing what AI models can do and what they tend to do, and when companies run such evaluations",
   "explains": [

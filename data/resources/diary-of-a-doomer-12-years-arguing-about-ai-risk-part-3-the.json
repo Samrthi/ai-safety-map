@@ -2,7 +2,7 @@
   "title": "Diary of a \"Doomer\": 12+ years arguing about AI risk (part 3: the LLM era)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/vmE5AH26HJA6Phgzd/diary-of-a-doomer-12-years-arguing-about-ai-risk-part-3-the",
       "words": 992
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-krueger"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-26",
   "about": "How alignment and AI x-risk concerns moved from a niche topic to a mainstream research concern with large language models around 2020 to 2022",
   "explains": [

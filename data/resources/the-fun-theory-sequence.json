@@ -2,7 +2,7 @@
   "title": "The Fun Theory Sequence",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/K4aGvLnHvYgX9pZHS/the-fun-theory-sequence",
       "words": 4029
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2009-01-25",
   "about": "What makes a future worth living, why human values are complex, and why this matters for designing AI goals",
   "explains": [

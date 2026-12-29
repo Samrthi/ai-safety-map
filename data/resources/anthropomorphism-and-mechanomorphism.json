@@ -2,7 +2,7 @@
   "title": "Anthropomorphism and Mechanomorphism",
   "links": [
     {
-      "type": "website",
+      "platform": "ifanyonebuildsit.com",
       "url": "https://ifanyonebuildsit.com/3/anthropomorphism-and-mechanomorphism",
       "words": 3506
     }
@@ -11,7 +11,6 @@
     "eliezer-yudkowsky",
     "nate-soares"
   ],
-  "platform": "If Anyone Builds It, Everyone Dies",
   "published": "2025-09-16",
   "about": "Argues that human analogies and mindless-machine stereotypes both lead to wrong predictions about AI",
   "explains": [

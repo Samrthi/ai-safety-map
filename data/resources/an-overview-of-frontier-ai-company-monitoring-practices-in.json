@@ -2,12 +2,12 @@
   "title": "An overview of frontier AI company monitoring practices in mid 2026",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/E4Jpmo3igPnGnXtL4/an-overview-of-frontier-ai-company-monitoring-practices-in",
       "words": 2166
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19951972-an-overview-of-frontier-ai-company-monitoring-practices-in-mid-2026-by-francis-rhys-ward",
       "minutes": 16
     }
@@ -15,7 +15,6 @@
   "by": [
     "francis-rhys-ward"
   ],
-  "platform": "LessWrong",
   "published": "2026-10-07",
   "about": "What public evidence shows about how frontier AI companies monitor their internally deployed coding agents",
   "explains": [

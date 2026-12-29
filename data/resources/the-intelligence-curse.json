@@ -2,12 +2,12 @@
   "title": "The Intelligence Curse",
   "links": [
     {
-      "type": "website",
+      "platform": "intelligence-curse.ai",
       "url": "https://intelligence-curse.ai/",
       "words": 21349
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/17866116-the-intelligence-curse",
       "minutes": 139
     }
@@ -16,7 +16,6 @@
     "luke-drago",
     "rudolf-laine"
   ],
-  "platform": null,
   "published": "2025-04",
   "about": "Argues that AI replacing human labor will make people economically irrelevant and concentrate wealth and power in AI owners",
   "explains": [

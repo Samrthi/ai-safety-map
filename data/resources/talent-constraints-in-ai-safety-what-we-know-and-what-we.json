@@ -2,7 +2,7 @@
   "title": "Talent Constraints in AI Safety: What We Know and What We Don’t",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/NrYkhgh6ZGrGtxxnc/talent-constraints-in-ai-safety-what-we-know-and-what-we-don",
       "words": 6546
     }
@@ -10,7 +10,6 @@
   "by": [
     "weronika-zurek"
   ],
-  "platform": "EA Forum",
   "published": "2026-05-14",
   "about": "Asks what is known and unknown about talent constraints in AI safety across research, policy, operations, grantmaking and leadership",
   "explains": [

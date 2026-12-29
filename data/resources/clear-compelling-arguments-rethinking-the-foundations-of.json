@@ -2,7 +2,7 @@
   "title": "Clear, Compelling Arguments: Rethinking the Foundations of Frontier AI Safety Cases",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2603.08760",
       "words": 6989
     }
@@ -12,7 +12,6 @@
     "ibrahim-habli",
     "phillip-morgan"
   ],
-  "platform": "arXiv",
   "published": "2026-03-08",
   "about": "Appraises how safety cases from safety-critical industries are applied to frontier AI, using deceptive alignment as a case study",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Control Inversion",
   "links": [
     {
-      "type": "report",
+      "platform": "control-inversion.ai",
       "url": "https://control-inversion.ai/",
       "words": 20222
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthony-aguirre"
   ],
-  "platform": null,
   "published": "2025-11-06",
   "about": "Argues that superintelligence would be uncontrollable and absorb power, so racing to build it is self-defeating",
   "explains": [

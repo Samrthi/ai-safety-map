@@ -2,7 +2,7 @@
   "title": "Goodhart's Imperius",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/hBKnkx8xvmhGZPdmg/goodhart-s-imperius-1",
       "words": 2279
     }
@@ -10,7 +10,6 @@
   "by": [
     "duncan-sabien"
   ],
-  "platform": "LessWrong",
   "published": "2021-10-29",
   "about": "Argues that Goodhart's law holds and proxies leak, using examples from test design, diet and the brain's reward-based conditioning",
   "explains": [

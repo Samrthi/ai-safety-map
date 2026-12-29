@@ -2,7 +2,7 @@
   "title": "Concerns about AI are especially widespread in high-income countries",
   "links": [
     {
-      "type": "report",
+      "platform": "Pew Research Center",
       "url": "https://www.pewresearch.org/global/2026/09/17/concerns-about-ai-are-especially-widespread-in-high-income-countries/",
       "words": 948
     }
@@ -13,7 +13,6 @@
     "moira-fagan",
     "jordan-lippert"
   ],
-  "platform": "Pew Research Center",
   "published": "2026-09-17",
   "about": "Survey of AI opinion in 36 countries finds concern about AI is highest in high-income countries",
   "explains": [],

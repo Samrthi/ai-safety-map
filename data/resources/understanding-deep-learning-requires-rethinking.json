@@ -2,7 +2,7 @@
   "title": "Understanding deep learning requires rethinking generalization",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1611.03530",
       "words": 7940
     }
@@ -14,7 +14,6 @@
     "benjamin-recht",
     "oriol-vinyals"
   ],
-  "platform": "arXiv",
   "published": "2016-11-10",
   "about": "Argues that classical complexity measures cannot explain why large neural networks generalize, based on random label experiments",
   "explains": [

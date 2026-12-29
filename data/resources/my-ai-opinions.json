@@ -2,12 +2,12 @@
   "title": "My AI Opinions",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/my-ai-opinions",
       "words": 6270
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/my-ai-opinions",
       "minutes": 37
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2026-06-11",
   "about": "Gives personal probability forecasts on AGI timelines, superintelligence, existential risk and pause policy, with arguments for and against",
   "explains": [

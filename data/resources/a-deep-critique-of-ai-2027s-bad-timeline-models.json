@@ -2,12 +2,12 @@
   "title": "A deep critique of AI 2027’s bad timeline models",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/PAYfmG2aRbdb74mEp/a-deep-critique-of-ai-2027-s-bad-timeline-models",
       "words": 12121
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/2rYzKuAZyWUlaLESfgh35P",
       "minutes": 73
     }
@@ -15,7 +15,6 @@
   "by": [
     "titotal"
   ],
-  "platform": "LessWrong",
   "published": "2025-06-19",
   "about": "Critiques the AI 2027 timelines model that forecasts superhuman coder ability, questioning its curves and assumptions",
   "explains": [],

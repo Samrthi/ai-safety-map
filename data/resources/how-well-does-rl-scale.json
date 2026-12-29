@@ -2,12 +2,12 @@
   "title": "How Well Does RL Scale?",
   "links": [
     {
-      "type": "post",
+      "platform": "tobyord.com",
       "url": "https://www.tobyord.com/writing/how-well-does-rl-scale",
       "words": 2032
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18107169-how-well-does-rl-scale-by-toby_ord",
       "minutes": 16
     }
@@ -15,7 +15,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "Toby Ord",
   "published": "2025-10-20",
   "about": "Argues that reinforcement learning scales far less efficiently than inference or pre-training compute and is nearing its practical limit",
   "explains": [

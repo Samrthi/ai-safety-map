@@ -2,7 +2,7 @@
   "title": "Teaching AI right from wrong",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/2/3",
       "words": 642
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "How reinforcement learning from human feedback turns human scores into a training signal for language models, and its limits",
   "explains": [

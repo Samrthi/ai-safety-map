@@ -2,7 +2,7 @@
   "title": "Distributional AGI Safety",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2512.16856",
       "words": 9114
     }
@@ -14,7 +14,6 @@
     "sebastien-krier",
     "simon-osindero"
   ],
-  "platform": "arXiv",
   "published": "2025-12-18",
   "about": "Argues that AGI may first appear as a patchwork of sub-AGI agents, and proposes a market-based sandbox to govern their interactions safely",
   "explains": [

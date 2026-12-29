@@ -2,7 +2,7 @@
   "title": "Overview of Catastrophic AI Risks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/overview-of-catastrophic-ai-risks",
       "words": 1302
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Why AI could be as destructive as nuclear weapons, and the four sources of catastrophic AI risk",
   "explains": [

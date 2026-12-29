@@ -2,7 +2,7 @@
   "title": "What is Weak-to-Strong Generalisation?",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/what-is-weak-to-strong-generalisation",
       "words": 821
     }
@@ -10,7 +10,6 @@
   "by": [
     "sarah-hastings-woodhouse"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-05-01",
   "about": "How weaker AI models might supervise stronger ones, with OpenAI's experiments and the approach's limits",
   "explains": [

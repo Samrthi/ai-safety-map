@@ -2,7 +2,7 @@
   "title": "Sequence thinking vs. cluster thinking",
   "links": [
     {
-      "type": "post",
+      "platform": "The GiveWell Blog",
       "url": "https://blog.givewell.org/2014/06/10/sequence-thinking-vs-cluster-thinking/",
       "words": 8800
     }
@@ -10,7 +10,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "The GiveWell Blog",
   "published": "2014-06-10",
   "about": "Argues that weighing several mental models (cluster thinking) leads to better decisions than one chain of best guesses (sequence thinking), which still helps generate ideas",
   "explains": [

@@ -2,14 +2,13 @@
   "title": "Computing Machinery and Intelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "Mind",
       "url": "https://doi.org/10.1093/mind/LIX.236.433"
     }
   ],
   "by": [
     "alan-turing"
   ],
-  "platform": "Mind",
   "published": "1950-10-01",
   "about": "Replaces the question whether machines can think with the imitation game, answers nine objections and suggests building a machine that learns like a child",
   "explains": [

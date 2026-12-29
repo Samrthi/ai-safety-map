@@ -2,7 +2,7 @@
   "title": "What mistakes has the AI safety movement made?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/cGzQBRDrpNHoYtbKN/what-mistakes-has-the-ai-safety-movement-made",
       "words": 3611
     }
@@ -10,7 +10,6 @@
   "by": [
     "euan-mclean"
   ],
-  "platform": "LessWrong",
   "published": "2024-05-23",
   "about": "Critiques the AI safety movement's past and present mistakes, such as overly theoretical research, poor messaging and ties to AGI companies",
   "explains": [

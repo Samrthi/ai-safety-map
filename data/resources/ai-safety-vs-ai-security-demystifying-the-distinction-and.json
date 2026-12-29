@@ -2,7 +2,7 @@
   "title": "AI Safety vs. AI Security: Demystifying the Distinction and Boundaries",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2506.18932",
       "words": 6329
     }
@@ -12,7 +12,6 @@
     "huan-sun",
     "ness-shroff"
   ],
-  "platform": "arXiv",
   "published": "2025-06-21",
   "about": "Defines AI safety and AI security as different risks, explores how they interact, and argues for one unified risk management approach",
   "explains": [

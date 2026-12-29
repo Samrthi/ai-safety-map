@@ -2,7 +2,7 @@
   "title": "Deep Learning",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/deep-learning",
       "words": 8659
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "What deep learning is, how neural networks and Transformers work, how models are trained, and key milestones in their history",
   "explains": [

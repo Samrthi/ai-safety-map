@@ -2,7 +2,7 @@
   "title": "Building a Defense-in-Depth Biosecurity Strategy for the AI Era",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4900/RRA4999-1/RAND_RRA4999-1.pdf",
       "words": 30378
     }
@@ -15,7 +15,6 @@
     "katie-dammer",
     "david-glickstein"
   ],
-  "platform": "RAND",
   "published": "2026-08-18",
   "about": "Proposes a defense-in-depth strategy of nine layered measures to stop AI from enabling high-consequence biological weapons attacks",
   "explains": [

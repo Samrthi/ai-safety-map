@@ -2,17 +2,17 @@
   "title": "The Four Pillars: A Hypothesis for Countering Catastrophic Biological Risk",
   "links": [
     {
-      "type": "post",
+      "platform": "Defenses in Depth",
       "url": "https://defensesindepth.bio/the-four-pillars-a-hypothesis-for-countering-catastrophic-biological-risk/",
       "words": 4505
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/18453513-the-four-pillars-a-hypothesis-for-countering-catastrophic-biological-risk",
       "minutes": 30
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=fPM78lbBeaA",
       "minutes": 13
     }
@@ -20,7 +20,6 @@
   "by": [
     "andrew-snyder-beattie"
   ],
-  "platform": "Defenses in Depth",
   "published": "2025-10-01",
   "about": "Argues that biological risks are severe and proposes four biodefense pillars: PPE, biohardening, pathogen-agnostic detection, and rapid countermeasures",
   "explains": [

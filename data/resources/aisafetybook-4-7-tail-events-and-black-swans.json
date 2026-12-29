@@ -2,7 +2,7 @@
   "title": "Tail Events and Black Swans",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/tail-events-and-black-swans",
       "words": 7625
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Why standard risk methods fail for rare, high-impact events, and how to uncover unknown risks from AI",
   "explains": [

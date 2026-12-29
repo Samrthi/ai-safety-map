@@ -2,7 +2,7 @@
   "title": "Grokking and Modular Arithmetic",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/32_grokking/",
       "words": 1215
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "How a small transformer learns modular addition, using a Fourier basis circuit that can be reverse engineered",
   "explains": [

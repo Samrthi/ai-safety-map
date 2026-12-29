@@ -2,7 +2,7 @@
   "title": "A Global Convention for the Intelligence Explosion",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/a-global-convention-to-govern-the-intelligence-explosion",
       "words": 2783
     }
@@ -10,7 +10,6 @@
   "by": [
     "william-macaskill"
   ],
-  "platform": "Forethought",
   "published": "2026-01-26",
   "about": "Argues that the US should pause frontier AI at a threshold and convene an international convention to draft treaties on the intelligence explosion",
   "explains": [

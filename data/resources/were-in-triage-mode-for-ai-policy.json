@@ -2,7 +2,7 @@
   "title": "We're in Triage Mode for AI Policy",
   "links": [
     {
-      "type": "post",
+      "platform": "milesbrundage.substack.com",
       "url": "https://milesbrundage.substack.com/p/were-in-triage-mode-for-ai-policy",
       "words": 2259
     }
@@ -10,7 +10,6 @@
   "by": [
     "miles-brundage"
   ],
-  "platform": null,
   "published": "2026-02-22",
   "about": "Argues that AI policy is far behind AI progress, so the best achievable goal is an 80/20 mitigation of the worst risks",
   "explains": [],

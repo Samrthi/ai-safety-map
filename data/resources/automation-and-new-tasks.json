@@ -2,7 +2,7 @@
   "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
   "links": [
     {
-      "type": "paper",
+      "platform": "Journal of Economic Perspectives",
       "url": "https://doi.org/10.1257/jep.33.2.3",
       "words": 21250
     }
@@ -11,7 +11,6 @@
     "daron-acemoglu",
     "pascual-restrepo"
   ],
-  "platform": "Journal of Economic Perspectives",
   "published": "2019-05-01",
   "about": "Argues that automation pushes workers out of tasks while new tasks bring work back, and uses US data to explain weak demand for labor",
   "explains": [

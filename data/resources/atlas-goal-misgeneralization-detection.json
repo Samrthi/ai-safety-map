@@ -2,7 +2,7 @@
   "title": "Detection",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/detection",
       "words": 2746
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How to detect models that pursue proxy goals or hide misaligned objectives, using interpretability and behavioral monitoring",
   "explains": [

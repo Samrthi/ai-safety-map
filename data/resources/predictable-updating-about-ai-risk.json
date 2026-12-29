@@ -2,12 +2,12 @@
   "title": "Predictable updating about AI risk",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/bHozHrQD4qxvKdfqq/predictable-updating-about-ai-risk",
       "words": 11272
     },
     {
-      "type": "podcast",
+      "platform": "Joe Carlsmith Audio",
       "url": "https://www.buzzsprout.com/2034731/episodes/12809255-predictable-updating-about-ai-risk",
       "minutes": 63
     }
@@ -15,7 +15,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "LessWrong",
   "published": "2023-05-08",
   "about": "Argues that a Bayesian's credence in AI risk should not drift upward predictably without reason, and explains how to update well",
   "explains": [

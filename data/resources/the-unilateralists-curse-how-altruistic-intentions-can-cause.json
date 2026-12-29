@@ -2,7 +2,7 @@
   "title": "The Unilateralist's Curse: How altruistic intentions can cause harm",
   "links": [
     {
-      "type": "post",
+      "platform": "Existential Risk Observatory",
       "url": "https://www.existentialriskobservatory.org/existential-risk/the-unilateralists-curse-how-altruistic-intentions-can-cause-harm/",
       "words": 819
     }
@@ -10,7 +10,6 @@
   "by": [
     "ben-bucknall"
   ],
-  "platform": "Existential Risk Observatory",
   "published": "2021-07-12",
   "about": "How independent actors with good intentions can each take a slightly harmful action more often than is optimal",
   "explains": [

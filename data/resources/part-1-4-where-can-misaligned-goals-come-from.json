@@ -2,7 +2,7 @@
   "title": "Part 1: 4. Where can misaligned goals come from?",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=KKMETIVEzXA",
       "minutes": 9
     }
@@ -10,7 +10,6 @@
   "by": [
     "google-deepmind"
   ],
-  "platform": "YouTube",
   "published": "2025-02-24",
   "about": "Explains where misaligned AI goals come from, such as specification gaming and goal misgeneralization, and how they can lead to deceptive alignment",
   "explains": [

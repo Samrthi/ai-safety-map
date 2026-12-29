@@ -2,7 +2,7 @@
   "title": "Man-Computer Symbiosis",
   "links": [
     {
-      "type": "paper",
+      "platform": "IRE Transactions on Human Factors in Electronics",
       "url": "https://groups.csail.mit.edu/medg/people/psz/Licklider.html",
       "words": 6311
     }
@@ -10,7 +10,6 @@
   "by": [
     "j-c-r-licklider"
   ],
-  "platform": "IRE Transactions on Human Factors in Electronics",
   "published": "1960",
   "about": "Argues that close human-computer partnership will outperform humans alone, with people setting goals and machines doing routine work",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The Fusion Power Generator Scenario",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/2NaAhMPGub8F2Pbr7/the-fusion-power-generator-scenario",
       "words": 938
     }
@@ -10,7 +10,6 @@
   "by": [
     "john-wentworth"
   ],
-  "platform": "LessWrong",
   "published": "2020-08-08",
   "about": "Argues that AI safety cannot rely on humans asking the right questions, so tool AI is not inherently safe",
   "explains": [],

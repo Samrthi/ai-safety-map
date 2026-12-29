@@ -2,7 +2,7 @@
   "title": "How to have a good research meeting with your advisor",
   "links": [
     {
-      "type": "post",
+      "platform": "Medium",
       "url": "https://medium.com/@jurgens_24580/reflections-on-strategies-for-successful-meetings-with-undergraduate-researchers-ae22306ecd8d",
       "words": 3500
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-jurgens"
   ],
-  "platform": "Medium",
   "published": "2018-06-22",
   "about": "How undergraduate researchers can make advisor meetings productive, such as bringing an agenda, checking the data first and proposing next steps",
   "explains": [

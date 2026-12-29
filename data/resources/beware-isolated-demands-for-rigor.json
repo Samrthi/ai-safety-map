@@ -2,7 +2,7 @@
   "title": "Beware Isolated Demands For Rigor",
   "links": [
     {
-      "type": "post",
+      "platform": "Slate Star Codex",
       "url": "https://slatestarcodex.com/2014/08/14/beware-isolated-demands-for-rigor/",
       "words": 2600
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Slate Star Codex",
   "published": "2014-08-14",
   "about": "Argues that applying rigor selectively, only when it suits one's interests, is unfair reasoning in philosophy, science and statistics",
   "explains": [

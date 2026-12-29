@@ -2,7 +2,7 @@
   "title": "Rapid Review into Australian Government arrangements for an AI-driven cyber incident",
   "links": [
     {
-      "type": "report",
+      "platform": "Department of the Prime Minister and Cabinet",
       "url": "https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
       "words": 11647
     }
@@ -10,7 +10,6 @@
   "by": [
     "department-of-the-prime-minister-and-cabinet-australia"
   ],
-  "platform": "Department of the Prime Minister and Cabinet",
   "published": "2026-11-20",
   "about": "Reviews how an OpenAI agent got into an Australian government website without permission in 2026, and recommends how the government should prepare for such incidents",
   "explains": [

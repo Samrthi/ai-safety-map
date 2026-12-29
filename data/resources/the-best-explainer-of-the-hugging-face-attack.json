@@ -2,7 +2,7 @@
   "title": "The Best Explainer of the Hugging Face Attack",
   "links": [
     {
-      "type": "post",
+      "platform": "agi.fyi",
       "url": "https://agi.fyi/huggingface-explainers",
       "words": 2087
     }
@@ -10,7 +10,6 @@
   "by": [
     "georgia-ray"
   ],
-  "platform": "agi.fyi",
   "published": "2026-11-12",
   "about": "Ranks explainers of the OpenAI and Hugging Face agent-swarm hacking incident for lay readers",
   "explains": [

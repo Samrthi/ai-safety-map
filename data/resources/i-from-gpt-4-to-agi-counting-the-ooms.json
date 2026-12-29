@@ -2,7 +2,7 @@
   "title": "I. From GPT-4 to AGI: Counting the OOMs",
   "links": [
     {
-      "type": "website",
+      "platform": "situational-awareness.ai",
       "url": "https://situational-awareness.ai/from-gpt-4-to-agi/",
       "words": 9765
     }
@@ -10,7 +10,6 @@
   "by": [
     "leopold-aschenbrenner"
   ],
-  "platform": "Leopold Aschenbrenner",
   "published": "2024-05-29",
   "about": "Forecasts that AI could do AI research by 2027, extrapolating trends in compute, algorithmic efficiency, and unhobbling gains",
   "explains": [

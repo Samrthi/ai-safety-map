@@ -2,7 +2,7 @@
   "title": "Model Weight Exfiltration Seems Overrated",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/AuYh8WueNGwkQg4ei/model-weight-exfiltration-seems-overrated",
       "words": 1148
     }
@@ -10,7 +10,6 @@
   "by": [
     "matthew-gray"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-15",
   "about": "Argues that model weight exfiltration is overrated as a misalignment risk because models could take over their developers instead",
   "explains": [

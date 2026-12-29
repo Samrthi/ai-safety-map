@@ -2,7 +2,7 @@
   "title": "Detecting misbehavior in frontier reasoning models",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/chain-of-thought-monitoring/",
       "words": 4684
     }
@@ -15,7 +15,6 @@
     "jakub-pachocki",
     "david-farhi"
   ],
-  "platform": "OpenAI",
   "published": "2025-03-10",
   "about": "Shows that an LLM monitor can catch reasoning models exploiting coding tasks by reading their chains of thought, and that penalizing bad thoughts hides intent",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Review of the \"Misalignment in high-stakes settings\" section in Anthropic's Risk Report (August 2026)",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/",
       "words": 5953
     }
@@ -12,7 +12,6 @@
     "tim-hua",
     "elizabeth-barnes"
   ],
-  "platform": "METR",
   "published": "2026-10-20",
   "about": "Finds that the risk of catastrophic misalignment from Anthropic's models is probably low, but because of limited capabilities and not because the report's methodology reliably shows it",
   "explains": [],

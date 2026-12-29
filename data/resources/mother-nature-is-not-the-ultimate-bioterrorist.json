@@ -2,7 +2,7 @@
   "title": "Mother Nature is not 'the ultimate bioterrorist'",
   "links": [
     {
-      "type": "article",
+      "platform": "STAT",
       "url": "https://www.statnews.com/2021/01/08/mother-nature-is-not-the-ultimate-bioterrorist/",
       "words": 1205
     }
@@ -10,7 +10,6 @@
   "by": [
     "chris-bakerlee"
   ],
-  "platform": "STAT",
   "published": "2021-01-08",
   "about": "Argues that calling nature the ultimate bioterrorist misleadingly dismisses deliberate biological threats that humans increasingly enable",
   "explains": [],

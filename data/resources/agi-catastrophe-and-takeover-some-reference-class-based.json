@@ -2,7 +2,7 @@
   "title": "AGI Catastrophe and Takeover: Some Reference Class-Based Priors",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/MDNcMLQfxg2n9qXEZ/agi-catastrophe-and-takeover-some-reference-class-based",
       "words": 1806
     }
@@ -10,7 +10,6 @@
   "by": [
     "zach-groff"
   ],
-  "platform": "EA Forum",
   "published": "2023-05-24",
   "about": "Estimates the chance of human extinction and AGI takeover by 2070, using reference classes like past extinctions and inventions",
   "explains": [

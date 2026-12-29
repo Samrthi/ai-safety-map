@@ -2,14 +2,13 @@
   "title": "Robustness in the Strategy of Scientific Model Building",
   "links": [
     {
-      "type": "paper",
+      "platform": "Robustness in Statistics",
       "url": "https://doi.org/10.1016/B978-0-12-438150-6.50018-2"
     }
   ],
   "by": [
     "george-e-p-box"
   ],
-  "platform": "Robustness in Statistics",
   "published": "1979",
   "explains": [
     "epistemics"

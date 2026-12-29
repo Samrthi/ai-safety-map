@@ -2,12 +2,12 @@
   "title": "The Long (Self-)Correction",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/2iCmDWewnZWQxxwtt/the-long-self-correction-2",
       "words": 596
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19564917-the-long-self-correction-by-wei-dai",
       "minutes": 4
     }
@@ -15,7 +15,6 @@
   "by": [
     "wei-dai"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-24",
   "about": "Argues that humans are too flawed to safely build powerful AI, so a long self-correction process should replace an AI pause",
   "explains": [],

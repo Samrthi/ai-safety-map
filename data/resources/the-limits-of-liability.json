@@ -2,7 +2,7 @@
   "title": "The Limits of Liability",
   "links": [
     {
-      "type": "post",
+      "platform": "LawAI",
       "url": "https://law-ai.org/the-limits-of-liability/",
       "words": 720
     }
@@ -10,7 +10,6 @@
   "by": [
     "gabriel-weil"
   ],
-  "platform": "LawAI",
   "published": "2024-08",
   "about": "Argues that tort liability should be central to AI governance but cannot handle public goods, structural harms, uninsurable risks, regulatory arbitrage or government actors",
   "explains": [],

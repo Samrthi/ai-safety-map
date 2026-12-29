@@ -2,7 +2,7 @@
   "title": "How do we become confident in the safety of a machine learning system?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/FDJnZt8Ks2djouQTZ/how-do-we-become-confident-in-the-safety-of-a-machine",
       "words": 9442
     }
@@ -10,7 +10,6 @@
   "by": [
     "evan-hubinger"
   ],
-  "platform": "LessWrong",
   "published": "2021-11-08",
   "about": "Argues that training stories, spelling out the intended mechanistic model and why training yields it, help judge proposals for safe advanced AI",
   "explains": [

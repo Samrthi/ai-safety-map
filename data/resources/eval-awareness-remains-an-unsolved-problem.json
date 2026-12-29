@@ -2,7 +2,7 @@
   "title": "Eval awareness remains an unsolved problem",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/sgJrCMqguWoJqegbN/eval-awareness-remains-an-unsolved-problem",
       "words": 2453
     }
@@ -10,7 +10,6 @@
   "by": [
     "vincent-cheng"
   ],
-  "platform": "LessWrong",
   "published": "2026-11-22",
   "about": "Why models that recognize they are being tested may behave differently, undermining confidence in alignment eval results",
   "explains": [

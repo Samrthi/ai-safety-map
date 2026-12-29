@@ -2,7 +2,7 @@
   "title": "Where The Falling Einstein Meets The Rising Mouse",
   "links": [
     {
-      "type": "post",
+      "platform": "Slate Star Codex",
       "url": "https://slatestarcodex.com/2017/08/02/where-the-falling-einstein-meets-the-rising-mouse/",
       "words": 2489
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Slate Star Codex",
   "published": "2017-08-02",
   "about": "Asks whether AI will pass human intelligence gradually or abruptly, weighing two arguments and historical data",
   "explains": [

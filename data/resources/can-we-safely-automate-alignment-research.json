@@ -2,12 +2,12 @@
   "title": "Can we safely automate alignment research?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/nJcuj4rtuefeTRFHp/can-we-safely-automate-alignment-research",
       "words": 20702
     },
     {
-      "type": "podcast",
+      "platform": "Joe Carlsmith Audio",
       "url": "https://www.buzzsprout.com/2034731/episodes/17069901-can-we-safely-automate-alignment-research",
       "minutes": 90
     }
@@ -15,7 +15,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "LessWrong",
   "published": "2025-04-30",
   "about": "Asks whether AI systems can safely automate alignment research, and how evaluation difficulty and scheming could make that automation fail",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "This best-selling book is freaking out national security advisors",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Nl7-bRFSZBs",
       "minutes": 43
     }
@@ -10,7 +10,6 @@
   "by": [
     "aric-floyd"
   ],
-  "platform": "YouTube",
   "published": "2026-03-10",
   "about": "Walks through a fictional scenario in which a superintelligent AI escapes control and drives humanity to extinction, and how far its claims hold",
   "explains": [

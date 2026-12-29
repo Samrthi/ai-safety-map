@@ -2,7 +2,7 @@
   "title": "Emergent Misalignment Is Not Magical",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2608.29118",
       "words": 5635
     }
@@ -13,7 +13,6 @@
     "heran-wang",
     "chenhao-tan"
   ],
-  "platform": "arXiv",
   "published": "2026-08-29",
   "about": "Argues that emergent misalignment is a predictable effect of training data, not a hidden evil persona",
   "explains": [

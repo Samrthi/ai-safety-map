@@ -2,7 +2,7 @@
   "title": "Base Camp for Mt. Ethics",
   "links": [
     {
-      "type": "paper",
+      "platform": "nickbostrom.com",
       "url": "https://nickbostrom.com/papers/mountethics.pdf",
       "words": 7334
     }
@@ -10,7 +10,6 @@
   "by": [
     "nick-bostrom"
   ],
-  "platform": null,
   "published": "2022",
   "about": "Proposes that moral norms are idealized patterns of blame and credit, and sketches a hierarchy of ever higher moralities",
   "explains": [

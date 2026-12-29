@@ -2,12 +2,12 @@
   "title": "Why Not Slow AI Progress?",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/why-not-slow-ai-progress",
       "words": 2764
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/why-not-slow-ai-progress",
       "minutes": 22
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2022-08-08",
   "about": "Argues that AI safety advocates should not oppose or slow AI capabilities companies, weighing race dynamics and options for slowing AI",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Open-Source Agent Evaluation Platform",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-12-17-hawk/",
       "words": 1134
     }
@@ -10,7 +10,6 @@
   "by": [
     "mischa-spiegelmock"
   ],
-  "platform": "METR",
   "published": "2026-12-17",
   "about": "Describes Hawk, METR's open-source platform for running large-scale, long-duration agentic evaluations, built on the UK AI Security Institute's Inspect library",
   "explains": [

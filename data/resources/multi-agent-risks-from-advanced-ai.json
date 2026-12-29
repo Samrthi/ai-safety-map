@@ -2,7 +2,7 @@
   "title": "Multi-Agent Risks from Advanced AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2502.14143",
       "words": 31826
     }
@@ -53,7 +53,6 @@
     "georgios-piliouras",
     "iyad-rahwan"
   ],
-  "platform": "arXiv",
   "published": "2025-02-19",
   "about": "A taxonomy of risks from multi-agent AI systems, covering miscoordination, conflict, collusion, and seven risk factors",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Ironies of automation",
   "links": [
     {
-      "type": "paper",
+      "platform": "Automatica",
       "url": "https://www.complexcognition.co.uk/2021/06/ironies-of-automation.html",
       "words": 4850
     }
@@ -10,7 +10,6 @@
   "by": [
     "lisanne-bainbridge"
   ],
-  "platform": "Automatica",
   "published": "1983-11",
   "about": "Argues that the more a process is automated, the more crucial and the harder becomes the human's remaining task of watching and stepping in",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "words": 922
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-12-10",
   "about": "Reports rising catastrophic misalignment risk and uncertain automated AI R&D risk, and describes new security steps",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "We asked 10+ AI safety orgs about their hiring needs. What they need most — people who can hit the ground running.",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/we-asked-ai-safety-orgs-about-their-hiring-needs",
       "words": 614
     }
@@ -10,7 +10,6 @@
   "by": [
     "li-lian-ang"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026-02-20",
   "about": "What more than ten AI safety organizations look for when hiring: people who work independently and care about AI risk",
   "explains": [

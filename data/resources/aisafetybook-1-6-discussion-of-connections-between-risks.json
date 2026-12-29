@@ -2,7 +2,7 @@
   "title": "Discussion of Connections Between Risks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/connections-between-risks",
       "words": 1238
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How the four AI risk sources interact and amplify each other, and which mitigation options follow",
   "explains": [

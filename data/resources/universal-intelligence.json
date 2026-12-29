@@ -2,7 +2,7 @@
   "title": "Universal Intelligence: A Definition of Machine Intelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/0712.3329",
       "words": 22135
     }
@@ -11,7 +11,6 @@
     "shane-legg",
     "marcus-hutter"
   ],
-  "platform": "arXiv",
   "published": "2007-12-20",
   "about": "Argues that machine intelligence can be defined formally as an agent's expected performance across computable environments, weighted by simplicity",
   "explains": [

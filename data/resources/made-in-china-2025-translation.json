@@ -2,7 +2,7 @@
   "title": "Made in China 2025 (translation)",
   "links": [
     {
-      "type": "policy document",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/publication/notice-of-the-state-council-on-the-publication-of-made-in-china-2025/",
       "words": 1570
     }
@@ -10,7 +10,6 @@
   "by": [
     "state-council-of-china"
   ],
-  "platform": "CSET",
   "published": "2015-05",
   "about": "How China plans to upgrade its industry and become a leading manufacturing power by 2049",
   "explains": [

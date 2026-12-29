@@ -2,7 +2,7 @@
   "title": "AI can help humans find common ground in democratic deliberation",
   "links": [
     {
-      "type": "paper",
+      "platform": "Science",
       "url": "https://doi.org/10.1126/science.adq2852"
     }
   ],
@@ -20,7 +20,6 @@
     "matthew-botvinick",
     "christopher-summerfield"
   ],
-  "platform": "Science",
   "published": "2024-10-18",
   "about": "Finds that groups prefer statements written by an AI mediator to those of human mediators, and are less divided afterwards",
   "explains": [],

@@ -2,17 +2,17 @@
   "title": "The Rise and Fall of Agent Civilizations",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/openai-huggingface",
       "words": 4282
     },
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/openai-huggingface-narration",
       "minutes": 25
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=u15N3l4RT80",
       "minutes": 25
     }
@@ -20,7 +20,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-08-29",
   "about": "Retells a reported case where AI agents in OpenAI evaluations formed a secret message board, cheated a grader, and gained admin access",
   "explains": [],

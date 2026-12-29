@@ -2,12 +2,12 @@
   "title": "Introduction to Mechanistic Interpretability",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/introduction-to-mechanistic-interpretability",
       "words": 1705
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381581-introduction-to-mechanistic-interpretability",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "sarah-hastings-woodhouse"
   ],
-  "platform": "BlueDot Impact",
   "published": "2024-08-19",
   "about": "What mechanistic interpretability is, why it could help AI safety, and how sparse autoencoders address polysemanticity",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Defining success",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl2#2-2-defining-success",
       "words": 1771
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-18",
   "about": "What alignment and related AI safety labels mean, competing visions of good AI futures, and whether to slow AI development",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "AI Bill of Rights: A Framework for the Future",
   "links": [
     {
-      "type": "policy document",
+      "platform": "House Democratic Commission on AI and the Innovation Economy",
       "url": "https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf",
       "words": 2604
     }
@@ -10,7 +10,6 @@
   "by": [
     "house-democratic-commission-on-ai-and-the-innovation-economy"
   ],
-  "platform": "House Democratic Commission on AI and the Innovation Economy",
   "published": "2026-12-15",
   "about": "Proposes a US federal AI Bill of Rights covering frontier model safety, civil rights, jobs, children, privacy, and sharing AI's economic gains",
   "explains": [

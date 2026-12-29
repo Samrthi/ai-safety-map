@@ -2,7 +2,7 @@
   "title": "Unsolved Problems in ML Safety",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2109.13916",
       "words": 14810
     }
@@ -13,7 +13,6 @@
     "john-schulman",
     "jacob-steinhardt"
   ],
-  "platform": "arXiv",
   "published": "2021-09-28",
   "about": "Argues that ML safety needs a research roadmap covering four problems: robustness, monitoring, alignment and systemic safety",
   "explains": [

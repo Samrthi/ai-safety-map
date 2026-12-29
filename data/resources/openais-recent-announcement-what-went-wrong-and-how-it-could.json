@@ -2,7 +2,7 @@
   "title": "OpenAI’s Recent Announcement: What Went Wrong, and How It Could Be Better",
   "links": [
     {
-      "type": "post",
+      "platform": "EFF",
       "url": "https://www.eff.org/deeplinks/2019/03/openais-recent-announcement-what-went-wrong-and-how-it-could-be-better",
       "words": 1203
     }
@@ -11,7 +11,6 @@
     "sydney-li",
     "danny-obrien"
   ],
-  "platform": "EFF",
   "published": "2019-03-04",
   "about": "Argues that OpenAI's 2019 decision to withhold the full GPT-2 model was poorly justified and that release choices need broader outside input",
   "explains": [],

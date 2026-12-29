@@ -2,7 +2,7 @@
   "title": "Goals and the misalignment argument",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-2-goals-and-the-misalignment-argument",
       "words": 1392
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-16",
   "about": "Terminal and instrumental goals and the AI misalignment argument, including orthogonality and instrumental convergence",
   "explains": [

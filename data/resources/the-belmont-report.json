@@ -2,7 +2,7 @@
   "title": "The Belmont Report",
   "links": [
     {
-      "type": "policy document",
+      "platform": "US Department of Health and Human Services",
       "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
       "words": 5700
     }
@@ -10,7 +10,6 @@
   "by": [
     "national-commission-for-the-protection-of-human-subjects-of-biomedical-and-behavioral-research"
   ],
-  "platform": "US Department of Health and Human Services",
   "published": "1979",
   "about": "Sets out three ethical principles for human-subjects research, respect for persons, beneficence and justice, and applies them to consent, risk-benefit assessment and subject selection",
   "explains": [

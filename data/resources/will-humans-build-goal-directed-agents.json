@@ -2,7 +2,7 @@
   "title": "Will humans build goal-directed agents?",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/9zpT9dikrrebdq3Jf/will-humans-build-goal-directed-agents",
       "words": 1674
     }
@@ -10,7 +10,6 @@
   "by": [
     "rohin-shah"
   ],
-  "platform": "Alignment Forum",
   "published": "2019-01-05",
   "about": "Asks whether humans will build goal-directed AI agents, and concludes that AI may develop them by default",
   "explains": [

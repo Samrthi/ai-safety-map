@@ -2,7 +2,7 @@
   "title": "The case for AGI safety products",
   "links": [
     {
-      "type": "post",
+      "platform": "mariushobbhahn.substack.com",
       "url": "https://mariushobbhahn.substack.com/p/the-case-for-agi-safety-products",
       "words": 1547
     }
@@ -10,7 +10,6 @@
   "by": [
     "marius-hobbhahn"
   ],
-  "platform": "Marius's Substack",
   "published": "2026-01-21",
   "about": "Argues that for-profit AI safety products can be profitable and speed up frontier AI safety, mainly through agent monitoring",
   "explains": [

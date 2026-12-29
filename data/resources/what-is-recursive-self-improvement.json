@@ -2,7 +2,7 @@
   "title": "What is recursive self-improvement?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AISafety.info",
       "url": "https://aisafety.info/questions/8AV9/What-is-recursive-self-improvement",
       "words": 227
     }
@@ -10,8 +10,7 @@
   "by": [
     "aisafety-info"
   ],
-  "platform": "AISafety.info",
-  "published": "2026-12-24",
+  "published": null,
   "about": "How recursive self-improvement, a feedback loop in which AI improves its own ability to improve, could outpace human progress",
   "explains": [
     "recursive-self-improvement"

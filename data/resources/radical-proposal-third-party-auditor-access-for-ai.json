@@ -2,7 +2,7 @@
   "title": "Radical Proposal: Third-Party Auditor Access for AI Accountability",
   "links": [
     {
-      "type": "post",
+      "platform": "Stanford HAI",
       "url": "https://hai.stanford.edu/news/radical-proposal-third-party-auditor-access-ai-accountability",
       "words": 733
     }
@@ -10,7 +10,6 @@
   "by": [
     "katharine-miller"
   ],
-  "platform": "Stanford HAI",
   "published": "2021-10-20",
   "about": "Proposes policies that would enable third-party algorithmic audits of AI, mainly in the US, through incident reporting and auditor data access",
   "explains": [

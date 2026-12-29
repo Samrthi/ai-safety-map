@@ -2,12 +2,12 @@
   "title": "Julian Michael – Empirical Progress on Debate [Alignment Workshop]",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=QzumRZ9NjRw",
       "minutes": 13
     },
     {
-      "type": "article",
+      "platform": "FAR.AI",
       "url": "https://www.far.ai/event-recordings/julian-michael-empirical-progress-on-debate",
       "words": 2400
     }
@@ -15,7 +15,6 @@
   "by": [
     "julian-michael"
   ],
-  "platform": "YouTube",
   "published": "2024-12-13",
   "about": "Experimental evidence that debate can help humans oversee AI, compared with consultancy, and the gaps still open",
   "explains": [

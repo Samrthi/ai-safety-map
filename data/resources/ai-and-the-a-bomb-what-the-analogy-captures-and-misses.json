@@ -2,7 +2,7 @@
   "title": "AI and the A-bomb: What the analogy captures and misses",
   "links": [
     {
-      "type": "article",
+      "platform": "Bulletin of the Atomic Scientists",
       "url": "https://thebulletin.org/2024/09/ai-and-the-a-bomb-what-the-analogy-captures-and-misses/",
       "words": 2107
     }
@@ -11,7 +11,6 @@
     "kevin-klyman",
     "raphael-piliero"
   ],
-  "platform": "Bulletin of the Atomic Scientists",
   "published": "2024-09-09",
   "about": "Argues that the nuclear weapons analogy helps AI governance in some ways but misses key differences, and suggests lessons from other domains",
   "explains": [],

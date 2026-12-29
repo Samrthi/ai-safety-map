@@ -2,14 +2,13 @@
   "title": "The Republic",
   "links": [
     {
-      "type": "book",
+      "platform": "Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/1497"
     }
   ],
   "by": [
     "plato"
   ],
-  "platform": "Project Gutenberg",
   "published": null,
   "about": "Asks whether the just are happier than the unjust, and sketches an ideal city ruled by philosopher kings",
   "explains": [

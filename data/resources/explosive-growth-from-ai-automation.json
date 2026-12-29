@@ -2,7 +2,7 @@
   "title": "Explosive growth from AI automation: A review of the arguments",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2309.11690",
       "words": 14405
     }
@@ -11,7 +11,6 @@
     "ege-erdil",
     "tamay-besiroglu"
   ],
-  "platform": "arXiv",
   "published": "2023-09-20",
   "about": "Argues that AI automation could plausibly drive explosive economic growth, while weighing nine counterarguments as not decisive",
   "explains": [

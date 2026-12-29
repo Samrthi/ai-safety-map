@@ -2,7 +2,7 @@
   "title": "Post on the race for a \"cognitive core\"",
   "links": [
     {
-      "type": "post",
+      "platform": "X",
       "url": "https://x.com/karpathy/status/1938626382248149433",
       "words": 230
     }
@@ -10,7 +10,6 @@
   "by": [
     "andrej-karpathy"
   ],
-  "platform": "X",
   "published": "2025-06-27",
   "about": "Predicts a race to build a small always-on on-device model that trades encyclopedic knowledge for capability, multimodality, tool use and private local personalization",
   "explains": [

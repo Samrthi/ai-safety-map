@@ -2,14 +2,13 @@
   "title": "Artificial You",
   "links": [
     {
-      "type": "book",
+      "platform": "Princeton University Press",
       "url": "https://press.princeton.edu/books/hardcover/9780691180144/artificial-you"
     }
   ],
   "by": [
     "susan-schneider"
   ],
-  "platform": "Princeton University Press",
   "published": "2019",
   "about": "Argues that AI and brain enhancement may change minds, so we must understand consciousness and the self, and how to test machines for it",
   "explains": [],

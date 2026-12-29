@@ -2,14 +2,13 @@
   "title": "The Gray Rhino",
   "links": [
     {
-      "type": "book",
+      "platform": "wucker.com",
       "url": "https://www.wucker.com/writing/the-gray-rhino/"
     }
   ],
   "by": [
     "michele-wucker"
   ],
-  "platform": null,
   "published": "2016",
   "about": "Argues that leaders neglect highly probable, high-impact dangers that are visible in advance, and how to act on them",
   "explains": [],

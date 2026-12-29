@@ -2,7 +2,7 @@
   "title": "How should we handle open weights as models get more capable?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/ai-governance/5/2",
       "words": 191
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Asks how to handle open-weight AI models as they grow more capable, given their benefits and risks such as unsafe variants",
   "explains": [],

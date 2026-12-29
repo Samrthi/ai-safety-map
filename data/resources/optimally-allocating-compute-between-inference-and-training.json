@@ -2,7 +2,7 @@
   "title": "Optimally allocating compute between inference and training",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/optimally-allocating-compute-between-inference-and-training",
       "words": 2213
     }
@@ -10,7 +10,6 @@
   "by": [
     "ege-erdil"
   ],
-  "platform": "Epoch AI",
   "published": "2024-03-29",
   "about": "Argues that training and inference compute should be roughly equal, based on a trade-off of one order of magnitude between them",
   "explains": [

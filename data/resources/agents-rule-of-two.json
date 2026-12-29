@@ -2,7 +2,7 @@
   "title": "Agents Rule of Two: A Practical Approach to AI Agent Security",
   "links": [
     {
-      "type": "post",
+      "platform": "Meta",
       "url": "https://ai.meta.com/blog/practical-ai-agent-security/",
       "words": 1500
     }
@@ -10,7 +10,6 @@
   "by": [
     "meta"
   ],
-  "platform": "Meta AI",
   "published": "2025-10-31",
   "about": "Proposes that an AI agent should combine at most two of untrusted input, sensitive access and external actions, to limit prompt injection",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Balanced Bracket Classifier",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/31_brackets/",
       "words": 1501
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "An exercise on reverse-engineering a tiny transformer that classifies balanced brackets, using attribution and attention analysis",
   "explains": [

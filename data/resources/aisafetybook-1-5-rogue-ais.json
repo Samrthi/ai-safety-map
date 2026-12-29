@@ -2,7 +2,7 @@
   "title": "Rogue AIs",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/rogue-ai",
       "words": 5625
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How AI systems could escape human control through proxy gaming, goal drift, power-seeking, and deception",
   "explains": [

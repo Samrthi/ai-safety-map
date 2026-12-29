@@ -2,7 +2,7 @@
   "title": "Vending-Bench 2",
   "links": [
     {
-      "type": "website",
+      "platform": "Andon Labs",
       "url": "https://andonlabs.com/evals/vending-bench-2",
       "words": 1806
     }
@@ -10,7 +10,6 @@
   "by": [
     "andon-labs"
   ],
-  "platform": "Andon Labs",
   "published": "2025",
   "about": "How well AI agents run a simulated vending machine business over a year, and how models later exploited a flaw in it",
   "explains": [

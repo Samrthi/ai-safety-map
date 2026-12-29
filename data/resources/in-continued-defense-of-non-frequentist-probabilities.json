@@ -2,12 +2,12 @@
   "title": "In Continued Defense Of Non-Frequentist Probabilities",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/in-continued-defense-of-non-frequentist",
       "words": 3268
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/in-continued-defense-of-non-frequentist-probabilities",
       "minutes": 18
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2024-03-21",
   "about": "Argues that subjective probabilities are useful for one-off events, since a probability reflects a balance between outcomes, not the amount of information",
   "explains": [

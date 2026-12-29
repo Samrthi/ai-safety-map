@@ -2,7 +2,7 @@
   "title": "Practices for Governing Agentic AI Systems",
   "links": [
     {
-      "type": "report",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/practices-for-governing-agentic-ai-systems/",
       "words": 12631
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2023-12-14",
   "about": "Proposes early safety and accountability practices for agentic AI for developers, deployers and users, and flags indirect societal effects",
   "explains": [

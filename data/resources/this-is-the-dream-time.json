@@ -2,7 +2,7 @@
   "title": "This is the Dream Time",
   "links": [
     {
-      "type": "post",
+      "platform": "Overcoming Bias",
       "url": "https://www.overcomingbias.com/p/this-is-the-dream-timehtml",
       "words": 1601
     }
@@ -10,7 +10,6 @@
   "by": [
     "robin-hanson"
   ],
-  "platform": "Overcoming Bias",
   "published": "2009-09-29",
   "about": "Argues that today's beliefs are unusually deluded, driven by signaling and persuasive stories, and will look like a dreamtime to descendants",
   "explains": [

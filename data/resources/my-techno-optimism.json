@@ -2,7 +2,7 @@
   "title": "My techno-optimism",
   "links": [
     {
-      "type": "post",
+      "platform": "vitalik.eth.limo",
       "url": "https://vitalik.eth.limo/general/2023/11/27/techno_optimism.html",
       "words": 10951
     }
@@ -10,7 +10,6 @@
   "by": [
     "vitalik-buterin"
   ],
-  "platform": "Vitalik Buterin",
   "published": "2023-11-27",
   "about": "Argues that technology brings large benefits and that its direction matters, and proposes d/acc as a way to cut AI and other tech risks",
   "explains": [

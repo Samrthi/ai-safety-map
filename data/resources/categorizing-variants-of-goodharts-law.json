@@ -2,7 +2,7 @@
   "title": "Categorizing Variants of Goodhart's Law",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1803.04585",
       "words": 3615
     }
@@ -11,7 +11,6 @@
     "david-manheim",
     "scott-garrabrant"
   ],
-  "platform": "arXiv",
   "published": "2018-03-13",
   "about": "How optimizing a proxy metric breaks its link to the true goal, sorting Goodhart's Law into four failure modes",
   "explains": [

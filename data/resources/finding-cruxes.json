@@ -2,7 +2,7 @@
   "title": "Finding Cruxes",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/THj3Q6p9NsDvmsMAF/finding-cruxes",
       "words": 1558
     }
@@ -10,7 +10,6 @@
   "by": [
     "logan-smith"
   ],
-  "platform": "LessWrong",
   "published": "2019-09-20",
   "about": "How to find the real reasons behind a belief by checking whether it would still hold if each stated reason were false",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2507.09089",
       "words": 15419
     }
@@ -13,7 +13,6 @@
     "elizabeth-barnes",
     "david-rein"
   ],
-  "platform": "arXiv",
   "published": "2025-07-12",
   "about": "Finds that AI tools slowed experienced open-source developers by 19% in a randomized trial, although a speedup was expected",
   "explains": [

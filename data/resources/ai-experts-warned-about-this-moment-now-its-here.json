@@ -2,7 +2,7 @@
   "title": "AI experts warned about this moment. Now it's here.",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=iUrDib8uFVA",
       "minutes": 5
     }
@@ -10,7 +10,6 @@
   "by": [
     "aric-floyd"
   ],
-  "platform": "YouTube",
   "published": "2026-11-27",
   "about": "Warns that AI companies are starting to automate their own AI research, which could soon lead to superhuman AI, and calls for laws against it",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "AI Governance at the Frontier: Unpacking Foundational Assumptions",
   "links": [
     {
-      "type": "report",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/publication/ai-governance-at-the-frontier/",
       "words": 9309
     }
@@ -13,7 +13,6 @@
     "vikram-venkatram",
     "ngor-luong"
   ],
-  "platform": "CSET",
   "published": "2025-11-12",
   "about": "Compares five US AI governance proposals and identifies the shared and unique assumptions behind them",
   "explains": [

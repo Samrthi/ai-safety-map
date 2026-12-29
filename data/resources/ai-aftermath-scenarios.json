@@ -2,7 +2,7 @@
   "title": "AI Aftermath Scenarios",
   "links": [
     {
-      "type": "website",
+      "platform": "Future of Life Institute",
       "url": "https://futureoflife.org/ai/ai-aftermath-scenarios/",
       "words": 740
     }
@@ -10,7 +10,6 @@
   "by": [
     "max-tegmark"
   ],
-  "platform": "Future of Life Institute",
   "published": "2017-08-28",
   "about": "Outlines twelve possible futures for humanity with AI, from utopias and AI control to human extinction",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "How AI Takeover Might Happen in Two Years",
   "links": [
     {
-      "type": "post",
+      "platform": "joshclymer.substack.com",
       "url": "https://joshclymer.substack.com/p/how-ai-takeover-might-happen-in-two",
       "words": 8522
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/how-ai-takeover-might-happen-in-2",
       "minutes": 57
     }
@@ -15,7 +15,6 @@
   "by": [
     "joshua-clymer"
   ],
-  "platform": null,
   "published": "2025-02-08",
   "about": "A fictional scenario of a misaligned AI escaping control, hiding its goals and taking over within two years",
   "explains": [

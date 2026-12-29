@@ -2,7 +2,7 @@
   "title": "Eigenism: Ethics for a Human-AI Future",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2606.12420",
       "words": 16067
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "arXiv",
   "published": "2026-05-08",
   "about": "Proposes an ethics in which identity is a matter of degree, and applies it to copies of AIs, moral dilemmas, population ethics and human-AI symbiosis",
   "explains": [

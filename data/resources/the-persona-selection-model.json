@@ -2,7 +2,7 @@
   "title": "The persona selection model",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/persona-selection-model",
       "words": 1170
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-02-23",
   "about": "Argues that AI assistants act human-like because pretraining teaches them to simulate personas, and post-training mainly refines the Assistant persona",
   "explains": [

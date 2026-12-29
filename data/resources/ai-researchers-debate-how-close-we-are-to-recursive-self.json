@@ -2,12 +2,12 @@
   "title": "AI researchers debate how close we are to recursive self-improvement",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/john-beren-charlie",
       "minutes": 97
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=PrSf7IOYu-I",
       "minutes": 97
     }
@@ -18,7 +18,6 @@
     "beren-millidge",
     "charlie-oneill"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-09-11",
   "about": "John Schulman, Beren Millidge and Charlie O'Neill debate how near recursive self-improvement is, how automated researchers would be trained, and what role data plays",
   "explains": [

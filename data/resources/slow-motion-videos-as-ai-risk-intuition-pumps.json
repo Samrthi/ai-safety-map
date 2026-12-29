@@ -2,7 +2,7 @@
   "title": "Slow motion videos as AI risk intuition pumps",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Ccsx339LE9Jhoii9K/slow-motion-videos-as-ai-risk-intuition-pumps",
       "words": 464
     }
@@ -10,7 +10,6 @@
   "by": [
     "andrew-critch"
   ],
-  "platform": "LessWrong",
   "published": "2022-06-14",
   "about": "Argues that slow-motion videos best convey the speed gap between digital minds and humans in AI risk",
   "explains": [

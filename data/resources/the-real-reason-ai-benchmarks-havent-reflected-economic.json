@@ -2,7 +2,7 @@
   "title": "The real reason AI benchmarks haven’t reflected economic impacts",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gradient-updates/the-real-reason-ai-benchmarks-havent-reflected-economic-impacts",
       "words": 1118
     }
@@ -11,7 +11,6 @@
     "anson-ho",
     "jean-stanislas-denain"
   ],
-  "platform": "Epoch AI",
   "published": "2025-03-28",
   "about": "Argues that AI benchmarks miss real economic impact because they were built for being just within reach of models, not for realism",
   "explains": [

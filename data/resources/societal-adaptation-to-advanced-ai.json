@@ -2,12 +2,12 @@
   "title": "Societal Adaptation to Advanced AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2405.10295",
       "words": 7119
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/15101772-societal-adaptation-to-advanced-ai",
       "minutes": 46
     }
@@ -19,7 +19,6 @@
     "lennart-heim",
     "markus-anderljung"
   ],
-  "platform": "arXiv",
   "published": "2024-05-16",
   "about": "Argues that society should add measures that reduce harms from advanced AI, alongside controls on capabilities, via a three-step cycle",
   "explains": [

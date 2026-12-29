@@ -2,7 +2,7 @@
   "title": "Where is all the AI persuasion?",
   "links": [
     {
-      "type": "post",
+      "platform": "blog.karthiktadepalli.com",
       "url": "https://blog.karthiktadepalli.com/p/persuasion",
       "words": 2021
     }
@@ -10,7 +10,6 @@
   "by": [
     "karthik-tadepalli"
   ],
-  "platform": "Karthik Tadepalli",
   "published": "2026-11-17",
   "about": "Argues that AI persuasion works in lab studies but shows little real-world impact in elections and social media",
   "explains": [],

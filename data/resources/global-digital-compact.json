@@ -2,7 +2,7 @@
   "title": "Global Digital Compact",
   "links": [
     {
-      "type": "policy document",
+      "platform": "United Nations",
       "url": "https://www.un.org/digital-emerging-technologies/global-digital-compact",
       "words": 7184
     }
@@ -10,7 +10,6 @@
   "by": [
     "united-nations"
   ],
-  "platform": "United Nations",
   "published": "2024-09",
   "about": "Argues that digital cooperation must close divides and govern AI and data internationally through UN-led principles and follow-up",
   "explains": [

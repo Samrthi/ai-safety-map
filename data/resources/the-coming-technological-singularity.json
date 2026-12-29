@@ -2,7 +2,7 @@
   "title": "The Coming Technological Singularity",
   "links": [
     {
-      "type": "paper",
+      "platform": "edoras.sdsu.edu",
       "url": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
       "words": 5747
     }
@@ -10,7 +10,6 @@
   "by": [
     "vernor-vinge"
   ],
-  "platform": null,
   "published": "1993",
   "about": "Argues that superhuman intelligence will likely arrive within thirty years, that it cannot be confined or prevented, and explores how humanity might survive it",
   "explains": [

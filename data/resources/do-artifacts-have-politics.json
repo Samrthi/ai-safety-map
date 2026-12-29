@@ -2,7 +2,7 @@
   "title": "Do Artifacts Have Politics?",
   "links": [
     {
-      "type": "paper",
+      "platform": "Daedalus",
       "url": "https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf",
       "words": 9169
     }
@@ -10,7 +10,6 @@
   "by": [
     "langdon-winner"
   ],
-  "platform": "Daedalus",
   "published": "1980",
   "about": "Argues that technologies can carry politics, through design choices that settle social questions and through forms that require certain power structures",
   "explains": [],

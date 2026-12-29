@@ -2,7 +2,7 @@
   "title": "Dissecting racial bias in an algorithm used to manage the health of populations",
   "links": [
     {
-      "type": "paper",
+      "platform": "Science",
       "url": "https://doi.org/10.1126/science.aax2342",
       "words": 7594
     }
@@ -13,7 +13,6 @@
     "christine-vogeli",
     "sendhil-mullainathan"
   ],
-  "platform": "Science",
   "published": "2019-10-25",
   "about": "Finds that a widely used health algorithm underestimates how ill Black patients are, because it predicts costs instead of illness",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Why Engaging with Global Majority AI Policy Matters",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/qa45pfzGntyJtDdaX/why-engaging-with-global-majority-ai-policy-matters",
       "words": 723
     }
@@ -10,7 +10,6 @@
   "by": [
     "heramb"
   ],
-  "platform": "LessWrong",
   "published": "2025-07-02",
   "about": "Argues that AI safety work should engage with policy in Global Majority countries, which face locally specific risks",
   "explains": [

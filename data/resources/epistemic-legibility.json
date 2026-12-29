@@ -2,7 +2,7 @@
   "title": "Epistemic Legibility",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/jbE85wCkRr9z7tqmD/epistemic-legibility",
       "words": 6117
     }
@@ -10,7 +10,6 @@
   "by": [
     "elizabeth-van-nostrand"
   ],
-  "platform": "LessWrong",
   "published": "2022-02-09",
   "about": "What epistemic legibility means: how easy a work's claims and evidence are to check and argue with",
   "explains": [

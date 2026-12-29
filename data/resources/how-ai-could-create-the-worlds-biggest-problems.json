@@ -2,12 +2,12 @@
   "title": "How AI could create the world’s biggest problems",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/artificial-intelligence/",
       "words": 12521
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/5F7Hq9rQCrFB0MPgMtHAAa",
       "minutes": 90
     }
@@ -15,7 +15,6 @@
   "by": [
     "zershaaneh-qureshi"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-02-24",
   "about": "Argues that advanced AI could transform the world within decades, bringing serious existential risks that deserve priority",
   "explains": [

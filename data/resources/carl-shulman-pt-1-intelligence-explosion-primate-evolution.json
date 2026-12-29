@@ -2,12 +2,12 @@
   "title": "Carl Shulman (Pt 1) - Intelligence Explosion, Primate Evolution, Robot Doublings, & Alignment",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/carl-shulman",
       "minutes": 164
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=_kRg-ZP1vQc",
       "minutes": 164
     }
@@ -16,7 +16,6 @@
     "carl-shulman",
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2023-06-14",
   "about": "Carl Shulman on how an intelligence explosion could unfold through AI doing AI research, and whether alignment through training might succeed",
   "explains": [

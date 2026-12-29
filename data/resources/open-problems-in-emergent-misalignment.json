@@ -2,7 +2,7 @@
   "title": "Open problems in emergent misalignment",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/AcTEiu5wYDgrbmXow/open-problems-in-emergent-misalignment",
       "words": 2085
     }
@@ -11,7 +11,6 @@
     "jan-betley",
     "daniel-tan"
   ],
-  "platform": "LessWrong",
   "published": "2025-03-01",
   "about": "Lists open research problems and follow-up experiments on how narrow finetuning can make models broadly misaligned",
   "explains": [

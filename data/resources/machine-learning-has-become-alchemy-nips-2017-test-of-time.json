@@ -2,7 +2,7 @@
   "title": "Machine learning has become alchemy (NIPS 2017 Test of Time Award talk)",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=x7psGHgatGM",
       "minutes": 23
     }
@@ -10,7 +10,6 @@
   "by": [
     "ali-rahimi"
   ],
-  "platform": "YouTube",
   "published": "2017",
   "about": "Argues that machine learning has become alchemy: brittle methods that nobody understands well, in need of more rigorous experiments",
   "explains": [],

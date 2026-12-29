@@ -2,7 +2,7 @@
   "title": "Condensation",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/interpretability/condensation/",
       "words": 9100
     }
@@ -10,7 +10,6 @@
   "by": [
     "satya-benson"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-10-01",
   "about": "How an agent can organize shared information into addressed latent variables, with a theorem for comparing two such models",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Appendix: National Governance",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/appendix-national-governance",
       "words": 2186
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How the EU, the US, and China regulate AI through different philosophies, with lessons from nuclear safety regulation",
   "explains": [

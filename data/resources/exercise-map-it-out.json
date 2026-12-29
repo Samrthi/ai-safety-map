@@ -2,7 +2,7 @@
   "title": "Exercise: Map it out",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/ai-governance/2/2",
       "words": 152
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "How frontier AI models are governed today, covering institutions, actors, and whether powers exist or are only proposed",
   "explains": [

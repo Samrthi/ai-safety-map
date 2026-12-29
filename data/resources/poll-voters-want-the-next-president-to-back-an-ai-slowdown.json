@@ -2,7 +2,7 @@
   "title": "Poll: Voters want the next president to back an AI slowdown",
   "links": [
     {
-      "type": "article",
+      "platform": "Transformer",
       "url": "https://www.transformernews.ai/p/poll-voters-want-the-next-president",
       "words": 1177
     }
@@ -10,7 +10,6 @@
   "by": [
     "jasper-jackson"
   ],
-  "platform": "Transformer",
   "published": "2026-12-17",
   "about": "Asks whether US voters want the next president to slow AI development, and whether AI positions could shape 2028 votes",
   "explains": [],

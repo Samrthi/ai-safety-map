@@ -2,7 +2,7 @@
   "title": "AI safety fieldbuilding",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/career-reviews/ai-safety-fieldbuilding/",
       "words": 4390
     }
@@ -10,7 +10,6 @@
   "by": [
     "aaron-gertler"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-04-13",
   "about": "Argues that AI safety fieldbuilding, recruiting and training talent and building infrastructure, is one of the most impactful careers",
   "explains": [

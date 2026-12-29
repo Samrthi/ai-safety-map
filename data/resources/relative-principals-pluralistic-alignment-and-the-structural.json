@@ -2,7 +2,7 @@
   "title": "Relative Principals, Pluralistic Alignment, and the Structural Value Alignment Problem",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2604.20805",
       "words": 9228
     }
@@ -10,7 +10,6 @@
   "by": [
     "travis-lacroix"
   ],
-  "platform": "arXiv",
   "published": "2026-04-22",
   "about": "Argues that alignment is a question of governance, because it depends on how goals are set, who knows what, and whose interests count",
   "explains": [

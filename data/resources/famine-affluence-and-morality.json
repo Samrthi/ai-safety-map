@@ -2,7 +2,7 @@
   "title": "Famine, Affluence, and Morality",
   "links": [
     {
-      "type": "paper",
+      "platform": "JSTOR",
       "url": "https://www.jstor.org/stable/2265052",
       "words": 7639
     }
@@ -10,7 +10,6 @@
   "by": [
     "peter-singer"
   ],
-  "platform": "JSTOR",
   "published": "1972",
   "about": "Argues that people in rich countries have a duty to give money against famine, however far away the suffering is",
   "explains": [],

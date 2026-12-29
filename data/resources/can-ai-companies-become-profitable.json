@@ -2,7 +2,7 @@
   "title": "Can AI companies become profitable?",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gradient-updates/can-ai-companies-become-profitable",
       "words": 4653
     }
@@ -12,7 +12,6 @@
     "hannah-petrovic",
     "anson-ho"
   ],
-  "platform": "Epoch AI",
   "published": "2026-01-28",
   "about": "Asks whether AI companies can become profitable, using OpenAI's GPT-5 as a case study of margins and recouping model development costs",
   "explains": [

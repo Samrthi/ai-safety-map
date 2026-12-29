@@ -2,7 +2,7 @@
   "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
       "words": 26784
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-11-20",
   "about": "Argues that public evidence cannot rule out fast AI R&D acceleration soon, and that such capabilities are hard to measure",
   "explains": [

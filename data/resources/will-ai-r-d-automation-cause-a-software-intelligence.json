@@ -2,12 +2,12 @@
   "title": "Will AI R&D Automation Cause a Software Intelligence Explosion?",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion",
       "words": 19617
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/3Y9tIX7IujBt2hLBbe0kf9",
       "minutes": 111
     }
@@ -16,7 +16,6 @@
     "daniel-eth",
     "tom-davidson"
   ],
-  "platform": "Forethought",
   "published": "2025-03-26",
   "about": "Asks whether automating AI research could trigger a software-only intelligence explosion, and what governance responses would follow",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2607.27191",
       "words": 18470
     }
@@ -33,7 +33,6 @@
     "rishi-bommasani",
     "arvind-narayanan"
   ],
-  "platform": "arXiv",
   "published": "2026-07-29",
   "about": "Tests whether AI agents can do open-ended research, finding they handle engineering well but fail at research judgment and creativity",
   "explains": [

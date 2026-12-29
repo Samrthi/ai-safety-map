@@ -2,7 +2,7 @@
   "title": "Sources of advantage for digital agents over biological agents",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Impacts",
       "url": "https://aiimpacts.org/sources-of-advantage-for-artificial-intelligence/",
       "words": 1330
     }
@@ -11,7 +11,6 @@
     "nick-bostrom",
     "ai-impacts"
   ],
-  "platform": "AI Impacts",
   "published": "2016-09-04",
   "about": "Bostrom's list of ten advantages digital minds would have over biological human intelligence",
   "explains": [

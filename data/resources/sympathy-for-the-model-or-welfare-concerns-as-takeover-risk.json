@@ -2,7 +2,7 @@
   "title": "Sympathy for the Model, or, Welfare Concerns as Takeover Risk",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/r4uvddkCCZd25pjT9/sympathy-for-the-model-or-welfare-concerns-as-takeover-risk",
       "words": 1108
     }
@@ -10,7 +10,6 @@
   "by": [
     "jonathan-bostock"
   ],
-  "platform": "LessWrong",
   "published": "2026-02-09",
   "about": "Argues that honoring a model's welfare requests would weaken human control over AI and raise takeover risk, creating conflict with alignment",
   "explains": [],

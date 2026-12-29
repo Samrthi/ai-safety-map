@@ -2,12 +2,12 @@
   "title": "Why AI alignment could be hard with modern deep learning",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/why-ai-alignment-could-be-hard-with-modern-deep-learning/",
       "words": 4324
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/9229954-why-ai-alignment-could-be-hard-with-modern-deep-learning-guest-post-by-ajeya-cotra",
       "minutes": 29
     }
@@ -15,7 +15,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "Cold Takes",
   "published": "2021-09-21",
   "about": "Argues that aligning advanced deep learning could be hard, as some models score well in training while pursuing unintended goals",
   "explains": [

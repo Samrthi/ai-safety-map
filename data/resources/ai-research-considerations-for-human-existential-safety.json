@@ -2,7 +2,7 @@
   "title": "AI Research Considerations for Human Existential Safety (ARCHES)",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2006.04948",
       "words": 48345
     }
@@ -11,7 +11,6 @@
     "andrew-critch",
     "david-krueger"
   ],
-  "platform": "arXiv",
   "published": "2020-05-30",
   "about": "Examines how technical AI research could be steered toward human existential safety, defining prepotence and reviewing research directions",
   "explains": [

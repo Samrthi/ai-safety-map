@@ -2,7 +2,7 @@
   "title": "There Is a Solution to AI's Existential Risk Problem",
   "links": [
     {
-      "type": "article",
+      "platform": "TIME",
       "url": "https://time.com/7171432/conditional-ai-safety-treaty-trump/",
       "words": 850
     }
@@ -10,7 +10,6 @@
   "by": [
     "otto-barten"
   ],
-  "platform": "TIME",
   "published": "2024-11-15",
   "about": "Proposes a Conditional AI Safety Treaty: signatories halt unsafe training once evaluations show that AI is too close to loss of control",
   "explains": [],

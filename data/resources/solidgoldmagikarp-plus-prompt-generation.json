@@ -2,12 +2,12 @@
   "title": "SolidGoldMagikarp (plus, prompt generation)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/aPeJE8bSo6rAFoLqg/solidgoldmagikarp-plus-prompt-generation",
       "words": 3639
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/12208959-solidgoldmagikarp-plus-prompt-generation",
       "minutes": 34
     }
@@ -16,7 +16,6 @@
     "jessica-rumbelow",
     "matthew-watkins"
   ],
-  "platform": "LessWrong",
   "published": "2023-02-05",
   "about": "Presents prompt generation as an interpretability method and documents anomalous tokens that make GPT models behave oddly",
   "explains": [

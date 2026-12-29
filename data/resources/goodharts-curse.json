@@ -2,7 +2,7 @@
   "title": "Goodhart's Curse",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/w/goodhart-s-curse",
       "words": 2772
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2016-10-23",
   "about": "Argues that strongly optimizing a proxy measure systematically seeks out places where it overstates the true value, which makes AI alignment hard",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Working with academic communities to build scientific understanding",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
       "words": 1871
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-10-26",
   "about": "Announces three new results by OpenAI's models in mathematics, computer science and physics, and explains how academics help to check and explain them",
   "explains": [

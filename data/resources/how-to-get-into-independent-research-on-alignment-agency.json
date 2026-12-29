@@ -2,7 +2,7 @@
   "title": "How To Get Into Independent Research On Alignment/Agency",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/P3Yt66Wh5g7SbkKuT/how-to-get-into-independent-research-on-alignment-agency",
       "words": 3854
     }
@@ -10,7 +10,6 @@
   "by": [
     "john-wentworth"
   ],
-  "platform": "LessWrong",
   "published": "2021-11-19",
   "about": "How to become an independent alignment researcher, including how to get funded, write a research strategy and start",
   "explains": [

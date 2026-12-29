@@ -2,7 +2,7 @@
   "title": "Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2001.00973",
       "words": 9173
     }
@@ -18,7 +18,6 @@
     "daniel-theron",
     "parker-barnes"
   ],
-  "platform": "arXiv",
   "published": "2020-01-03",
   "about": "Argues that internal algorithmic audits can catch AI harms before deployment, and proposes SMACTR, a five-stage audit framework",
   "explains": [

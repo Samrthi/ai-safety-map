@@ -2,7 +2,7 @@
   "title": "The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
   "links": [
     {
-      "type": "report",
+      "platform": "OECD",
       "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf",
       "words": 3397
     }
@@ -10,7 +10,6 @@
   "by": [
     "oecd"
   ],
-  "platform": "OECD",
   "published": "2026-12-01",
   "about": "Asks whether AI is causing job losses, using 2026 OECD survey evidence on which workers are most affected",
   "explains": [],

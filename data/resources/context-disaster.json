@@ -2,7 +2,7 @@
   "title": "Context disaster",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/p/context_disaster",
       "words": 6725
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2015-06-08",
   "about": "Why good behavior seen in a weak AI may not carry over to a smarter, less constrained AI",
   "explains": [

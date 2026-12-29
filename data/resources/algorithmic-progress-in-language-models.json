@@ -2,7 +2,7 @@
   "title": "Algorithmic progress in language models",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/algorithmic-progress-in-language-models",
       "words": 1241
     }
@@ -18,7 +18,6 @@
     "neil-thompson",
     "jaime-sevilla"
   ],
-  "platform": "Epoch AI",
   "published": "2024-03-12",
   "about": "How much the compute needed to train language models has fallen over time, and how that compares with gains from scaling compute and data",
   "explains": [

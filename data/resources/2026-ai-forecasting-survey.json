@@ -2,14 +2,13 @@
   "title": "2026 AI Forecasting Survey",
   "links": [
     {
-      "type": "website",
+      "platform": "AI Digest",
       "url": "https://forecast2026.ai"
     }
   ],
   "by": [
     "ai-digest"
   ],
-  "platform": null,
   "published": "2026",
   "about": "Reports crowd forecasts from 642 people for end-2026 AI benchmarks, revenues and public opinion, plus median views on human-level AI timing and risk",
   "explains": [],

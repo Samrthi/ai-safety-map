@@ -2,7 +2,7 @@
   "title": "We're actually running out of benchmarks to upper bound AI capabilities",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/gfkJp8Mr9sBm83Rcz/we-re-actually-running-out-of-benchmarks-to-upper-bound-ai",
       "words": 1219
     }
@@ -10,7 +10,6 @@
   "by": [
     "lawrence-chan"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-07",
   "about": "Argues that fixed AI benchmarks are now saturated, so they can no longer upper bound frontier model capabilities",
   "explains": [

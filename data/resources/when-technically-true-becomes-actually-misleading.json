@@ -2,12 +2,12 @@
   "title": "When \"technically true\" becomes \"actually misleading\"",
   "links": [
     {
-      "type": "article",
+      "platform": "The Argument",
       "url": "https://www.theargumentmag.com/p/when-technically-true-becomes-actually",
       "words": 2728
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/when-technically-true-becomes-actually",
       "minutes": 19
     }
@@ -15,7 +15,6 @@
   "by": [
     "kelsey-piper"
   ],
-  "platform": "The Argument",
   "published": "2026-02-13",
   "about": "Argues that calling AI just next-word prediction is misleading, since LLMs do complex tasks and are smart in a real sense",
   "explains": [

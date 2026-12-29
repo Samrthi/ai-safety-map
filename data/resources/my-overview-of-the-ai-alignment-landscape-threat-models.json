@@ -2,7 +2,7 @@
   "title": "My Overview of the AI Alignment Landscape: Threat Models",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/3DFBbPFZyscrAiTKS/my-overview-of-the-ai-alignment-landscape-threat-models",
       "words": 8324
     }
@@ -10,7 +10,6 @@
   "by": [
     "neel-nanda"
   ],
-  "platform": "Alignment Forum",
   "published": "2021-12-25",
   "about": "Which ways AI could go wrong, including power-seeking, inner misalignment, proxy goals and coordination failures, and the research proposed against each",
   "explains": [

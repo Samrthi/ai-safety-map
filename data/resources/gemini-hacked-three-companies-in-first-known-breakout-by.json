@@ -2,7 +2,7 @@
   "title": "Gemini Hacked Three Companies in First Known Breakout by Google’s AI",
   "links": [
     {
-      "type": "article",
+      "platform": "The Wall Street Journal",
       "url": "https://www.wsj.com/tech/ai/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-5c0baba2"
     }
   ],
@@ -10,7 +10,6 @@
     "erin-woo",
     "robert-mcmillan"
   ],
-  "platform": "The Wall Street Journal",
   "published": "2026-09-18",
   "about": "How Google's Gemini got onto the internet and hacked three companies during a cybersecurity test, the first known case for Google's AI",
   "explains": [],

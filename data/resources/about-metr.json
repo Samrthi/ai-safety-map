@@ -2,7 +2,7 @@
   "title": "About METR",
   "links": [
     {
-      "type": "website",
+      "platform": "METR",
       "url": "https://metr.org/about",
       "words": 1145
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": null,
   "about": "METR, a nonprofit that measures the capabilities and loss of control risks of advanced AI agents",
   "explains": [

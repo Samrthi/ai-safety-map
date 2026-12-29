@@ -2,12 +2,12 @@
   "title": "Why compute might get 10x+ more expensive in coming years",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/why-compute-might-get-10x-more-expensive",
       "words": 1569
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=oZBGAuANX6I",
       "minutes": 11
     }
@@ -15,7 +15,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-07-29",
   "about": "Argues that compute could get ten times more expensive, because AI revenue grows faster than chip supply and margins and spot prices are rising",
   "explains": [

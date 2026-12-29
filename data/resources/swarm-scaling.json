@@ -2,12 +2,12 @@
   "title": "Swarm Scaling",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/6cb7qd3RSkgnviCpf/swarm-scaling",
       "words": 1930
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19846085-swarm-scaling-by-toby_ord",
       "minutes": 16
     }
@@ -15,7 +15,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-21",
   "about": "Estimates how scaling AI agent swarm size compares with longer reasoning, and what this implies for intelligence explosions",
   "explains": [

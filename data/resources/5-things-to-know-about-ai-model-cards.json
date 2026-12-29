@@ -2,7 +2,7 @@
   "title": "5 things to know about AI model cards",
   "links": [
     {
-      "type": "article",
+      "platform": "IAPP",
       "url": "https://iapp.org/news/a/5-things-to-know-about-ai-model-cards",
       "words": 1765
     }
@@ -10,7 +10,6 @@
   "by": [
     "anokhy-desai"
   ],
-  "platform": "IAPP",
   "published": "2023-08-23",
   "about": "How AI model cards work as transparency tools, what they contain, and where they fall short, especially on training data",
   "explains": [

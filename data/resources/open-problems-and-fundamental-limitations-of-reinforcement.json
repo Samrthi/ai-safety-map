@@ -2,7 +2,7 @@
   "title": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2307.15217",
       "words": 11048
     }
@@ -41,7 +41,6 @@
     "dorsa-sadigh",
     "dylan-hadfield-menell"
   ],
-  "platform": "arXiv",
   "published": "2023-07-27",
   "about": "Surveys open problems and fundamental limits of reinforcement learning from human feedback for finetuning LLMs",
   "explains": [

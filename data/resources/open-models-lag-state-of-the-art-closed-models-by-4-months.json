@@ -2,7 +2,7 @@
   "title": "Open models lag state-of-the-art closed models by 4 months",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/data-insights/open-closed-eci-gap",
       "words": 576
     }
@@ -11,7 +11,6 @@
     "jack-edwards",
     "luke-emberson"
   ],
-  "platform": "Epoch AI",
   "published": "2026-05-29",
   "about": "Measures how many months open-weight AI models trail frontier closed models on the Epoch Capabilities Index",
   "explains": [

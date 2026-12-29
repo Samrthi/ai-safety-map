@@ -2,12 +2,12 @@
   "title": "How to get into AI safety in three months",
   "links": [
     {
-      "type": "post",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/2026/09/how-to-get-into-ai-safety-in-three-months/",
       "words": 3199
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/1dAHWJmwlogMsb4x70fX2Z",
       "minutes": 18
     }
@@ -15,7 +15,6 @@
   "by": [
     "matt-beard"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-09-16",
   "about": "A three-month plan for getting into AI safety: learn the basics, test the fit, apply for fellowships and jobs, network and work in public",
   "explains": [

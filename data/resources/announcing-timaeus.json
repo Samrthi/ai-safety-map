@@ -2,12 +2,12 @@
   "title": "Announcing Timaeus",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/nN7bHuHZYaWv9RDJL/announcing-timaeus",
       "words": 1336
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/13869619-announcing-timaeus-by-jesse-hoogland-et-al",
       "minutes": 11
     }
@@ -18,7 +18,6 @@
     "alexander-gietelink-oldenziel",
     "stan-van-wingerden"
   ],
-  "platform": "LessWrong",
   "published": "2023-10-22",
   "about": "Introduces Timaeus, an AI safety group working on alignment through singular learning theory and developmental interpretability",
   "explains": [

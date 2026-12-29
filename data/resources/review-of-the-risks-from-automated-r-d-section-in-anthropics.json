@@ -2,7 +2,7 @@
   "title": "Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/",
       "words": 3254
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-11-05",
   "about": "Finds that catastrophic risks from Anthropic's July 2026 models were low, but that it is plausible they had already crossed the company's early warning threshold for automated R&D",
   "explains": [

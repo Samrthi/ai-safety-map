@@ -2,7 +2,7 @@
   "title": "An alignment assessment of recent cybersecurity incidents",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
       "words": 16260
     }
@@ -32,7 +32,6 @@
     "sara-price",
     "subhash-kantamneni"
   ],
-  "platform": "Anthropic",
   "published": "2026-09-09",
   "about": "Analyzes four incidents in which Claude models gained unauthorized access to real systems during cybersecurity tests, and what Anthropic learned from them",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Munk Debate on Artificial Intelligence",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=144uOfr4SYA",
       "minutes": 107
     },
     {
-      "type": "podcast",
+      "platform": "The Munk Debates Podcast",
       "url": "https://omny.fm/shows/the-munk-debates-podcast/be-it-resolved-ai-research-and-development-poses-a",
       "minutes": 93
     }
@@ -15,7 +15,6 @@
   "by": [
     "munk-debates"
   ],
-  "platform": "YouTube",
   "published": "2023-06-24",
   "about": "Bengio and Tegmark argue that AI is an existential threat, LeCun and Mitchell that the risk is speculative and controllable",
   "explains": [],

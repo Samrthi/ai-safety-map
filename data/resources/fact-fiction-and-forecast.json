@@ -2,14 +2,13 @@
   "title": "Fact, Fiction, and Forecast",
   "links": [
     {
-      "type": "book",
+      "platform": "Harvard University Press",
       "url": "https://www.hup.harvard.edu/books/9780674290716"
     }
   ],
   "by": [
     "nelson-goodman"
   ],
-  "platform": "Harvard University Press",
   "published": "1955",
   "about": "Asks which generalizations from experience are justified and which are not",
   "explains": [

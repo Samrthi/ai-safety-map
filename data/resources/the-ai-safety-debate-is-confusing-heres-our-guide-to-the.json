@@ -2,7 +2,7 @@
   "title": "The AI safety debate is confusing. Here's our guide to the different factions",
   "links": [
     {
-      "type": "article",
+      "platform": "KJZZ",
       "url": "https://www.kjzz.org/npr-top-stories/2026-09-26/the-ai-safety-debate-is-confusing-heres-our-guide-to-the-different-factions",
       "words": 1923
     }
@@ -10,7 +10,6 @@
   "by": [
     "katie-mcque"
   ],
-  "platform": "KJZZ",
   "published": "2026-09-26",
   "about": "A guide to the factions in the AI safety debate and their views on AI's promise and risks",
   "explains": [

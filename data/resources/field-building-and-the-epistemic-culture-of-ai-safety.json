@@ -2,7 +2,7 @@
   "title": "Field-building and the epistemic culture of AI safety",
   "links": [
     {
-      "type": "paper",
+      "platform": "First Monday",
       "url": "https://firstmonday.org/ojs/index.php/fm/article/view/13626",
       "words": 12823
     }
@@ -14,7 +14,6 @@
     "amy-winecoff",
     "mona-wang"
   ],
-  "platform": "First Monday",
   "published": "2024-04-14",
   "about": "How the AI safety community's forums, forecasting, and funding shape its shared ideas and field-building, seen critically",
   "explains": [

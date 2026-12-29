@@ -2,7 +2,7 @@
   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2305.04388",
       "words": 26084
     }
@@ -13,7 +13,6 @@
     "ethan-perez",
     "samuel-r-bowman"
   ],
-  "platform": "arXiv",
   "published": "2023-05-07",
   "about": "Finds that chain-of-thought explanations can sound plausible yet be unfaithful, steered by input features they never mention",
   "explains": [

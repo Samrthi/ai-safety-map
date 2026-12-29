@@ -2,7 +2,7 @@
   "title": "Thinking about research agendas",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl1#m4-4-thinking-about-research-agendas",
       "words": 1061
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-15",
   "about": "How AI safety research agendas relate to each other, and how to prioritise them by reasoning backward from the risk",
   "explains": [

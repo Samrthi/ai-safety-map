@@ -2,12 +2,12 @@
   "title": "Probability is in the Mind",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/f6ZLxEWaankRZ2Crv/probability-is-in-the-mind",
       "words": 1776
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/193+Probability+is+in+the+Mind.mp3",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-03-12",
   "about": "Argues that probability is partial information held by agents, not a property of objects, and defends the Bayesian view",
   "explains": [

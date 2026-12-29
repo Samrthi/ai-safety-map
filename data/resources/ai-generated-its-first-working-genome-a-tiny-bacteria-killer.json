@@ -2,7 +2,7 @@
   "title": "AI generated its first working genome: a tiny bacteria killer",
   "links": [
     {
-      "type": "article",
+      "platform": "Science News",
       "url": "https://www.sciencenews.org/article/ai-genome-bacteria-phage",
       "words": 603
     }
@@ -10,7 +10,6 @@
   "by": [
     "erin-garcia-de-jesus"
   ],
-  "platform": "Science News",
   "published": "2025-10-01",
   "about": "Reports that AI models Evo 1 and Evo 2 designed working genomes for bacteria-killing viruses, with lab results and expert comments",
   "explains": [],

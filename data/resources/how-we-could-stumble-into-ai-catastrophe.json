@@ -2,12 +2,12 @@
   "title": "How we could stumble into AI catastrophe",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/how-we-could-stumble-into-ai-catastrophe/",
       "words": 9351
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/12031233-how-we-could-stumble-into-ai-catastrophe",
       "minutes": 29
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2023-01-13",
   "about": "How transformative AI built soon in a world like today's could lead to global catastrophe through misalignment, and how to avoid it",
   "explains": [

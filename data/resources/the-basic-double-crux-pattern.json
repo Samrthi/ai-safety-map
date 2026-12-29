@@ -2,7 +2,7 @@
   "title": "The Basic Double Crux pattern",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/hNztRARB52Riy36Kz/the-basic-double-crux-pattern",
       "words": 1195
     }
@@ -10,7 +10,6 @@
   "by": [
     "eli-tyre"
   ],
-  "platform": "LessWrong",
   "published": "2020-07-22",
   "about": "How the Double Crux technique finds the core claims that keep two people in an intractable disagreement",
   "explains": [

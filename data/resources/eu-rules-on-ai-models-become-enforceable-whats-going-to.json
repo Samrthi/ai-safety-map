@@ -2,7 +2,7 @@
   "title": "EU rules on AI models become enforceable. What's going to change?",
   "links": [
     {
-      "type": "article",
+      "platform": "Euronews",
       "url": "https://www.euronews.com/2026/08/02/eu-rules-on-ai-models-become-enforceable-whats-going-to-change",
       "words": 1060
     }
@@ -10,7 +10,6 @@
   "by": [
     "luca-bertuzzi"
   ],
-  "platform": "Euronews",
   "published": "2026-08-01",
   "about": "What the EU AI Act's rules for frontier AI models require once they become enforceable, and the challenges facing the AI Office",
   "explains": [

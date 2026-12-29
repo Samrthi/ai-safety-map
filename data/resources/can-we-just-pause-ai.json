@@ -2,7 +2,7 @@
   "title": "Can we just... pause AI?",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=tUB_uvSqiw8",
       "minutes": 15
     }
@@ -10,7 +10,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2026-01-10",
   "about": "Lays out the arguments, arms-race problems and enforcement limits around pausing frontier AI, and what else society can do, such as evaluations and security",
   "explains": [

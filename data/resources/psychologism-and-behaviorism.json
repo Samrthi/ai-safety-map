@@ -2,7 +2,7 @@
   "title": "Psychologism and Behaviorism",
   "links": [
     {
-      "type": "paper",
+      "platform": "The Philosophical Review",
       "url": "https://doi.org/10.2307/2184371",
       "words": 16316
     }
@@ -10,7 +10,6 @@
   "by": [
     "ned-block"
   ],
-  "platform": "The Philosophical Review",
   "published": "1981-01",
   "about": "Argues that intelligence depends on how a system works inside, not only on its behavior, so passing the Turing test is not enough",
   "explains": [

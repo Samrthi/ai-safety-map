@@ -2,7 +2,7 @@
   "title": "China’s artificial intelligence goals and strategic choices for Europe",
   "links": [
     {
-      "type": "post",
+      "platform": "Bruegel",
       "url": "https://www.bruegel.org/analysis/chinas-artificial-intelligence-goals-and-strategic-choices-europe",
       "words": 2598
     }
@@ -11,7 +11,6 @@
     "alicia-garcia-herrero",
     "theo-storella"
   ],
-  "platform": "Bruegel",
   "published": "2026-09-10",
   "about": "Compares China's AI strategy, covering industry and military goals, with US private-sector and EU regulation-led approaches",
   "explains": [

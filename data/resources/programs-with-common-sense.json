@@ -2,7 +2,7 @@
   "title": "Programs with Common Sense",
   "links": [
     {
-      "type": "paper",
+      "platform": "jmc.stanford.edu",
       "url": "http://jmc.stanford.edu/articles/mcc59.html",
       "words": 5441
     }
@@ -10,7 +10,6 @@
   "by": [
     "john-mccarthy"
   ],
-  "platform": null,
   "published": "1959",
   "about": "Argues that programs can gain common sense by deducing consequences from formal statements, through an advice taker that learns from being told things",
   "explains": [

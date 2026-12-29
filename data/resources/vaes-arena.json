@@ -2,7 +2,7 @@
   "title": "VAEs",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter0_fundamentals/51_vaes/",
       "words": 913
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "How to build Variational Autoencoders that generate MNIST images, using the reparameterization trick and transposed convolutions",
   "explains": [

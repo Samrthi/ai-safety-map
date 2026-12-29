@@ -2,7 +2,7 @@
   "title": "Franck Report",
   "links": [
     {
-      "type": "report",
+      "platform": "Atomic Archive",
       "url": "https://www.atomicarchive.com/resources/documents/manhattan-project/franck-report.html",
       "words": 4811
     }
@@ -16,7 +16,6 @@
     "j-c-stearns",
     "leo-szilard"
   ],
-  "platform": "Atomic Archive",
   "published": "1945",
   "about": "Argues that nuclear arms races cannot be stopped by secrecy or resource control, and urges international control of nuclear weapons",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "How AI-driven feedback loops could make things very crazy, very fast",
   "links": [
     {
-      "type": "post",
+      "platform": "benjamintodd.org",
       "url": "https://benjamintodd.org/p/how-ai-driven-feedback-loops-could",
       "words": 3918
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/7BytuOxX1pKQ9g0kxvBde0",
       "minutes": 26
     }
@@ -15,7 +15,6 @@
   "by": [
     "benjamin-todd"
   ],
-  "platform": "Benjamin Todd",
   "published": "2025-12-05",
   "about": "How feedback loops in algorithms, chips and robots could drive an intelligence, technological and industrial explosion, and how fast that could go",
   "explains": [

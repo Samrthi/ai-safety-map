@@ -2,7 +2,7 @@
   "title": "Don’t Build An AI Safety Movement",
   "links": [
     {
-      "type": "post",
+      "platform": "writing.antonleicht.me",
       "url": "https://writing.antonleicht.me/p/dont-build-an-ai-safety-movement",
       "words": 3292
     }
@@ -10,7 +10,6 @@
   "by": [
     "anton-leicht"
   ],
-  "platform": "Anton Leicht",
   "published": "2025-09-03",
   "about": "Argues against building a popular AI safety movement, and prefers narrow, issue-specific organisations instead",
   "explains": [],

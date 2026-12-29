@@ -2,12 +2,12 @@
   "title": "On restraining AI development for the sake of safety",
   "links": [
     {
-      "type": "post",
+      "platform": "joecarlsmith.com",
       "url": "https://joecarlsmith.com/2026/03/19/on-restraining-ai-development-for-the-sake-of-safety",
       "words": 17423
     },
     {
-      "type": "podcast",
+      "platform": "Joe Carlsmith Audio",
       "url": "https://www.buzzsprout.com/2034731/episodes/18869440-on-restraining-ai-development-for-the-sake-of-safety",
       "minutes": 82
     }
@@ -15,7 +15,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "Joe Carlsmith",
   "published": "2026-03-19",
   "about": "Argues that slowing or pausing frontier AI development for safety can be worth pursuing, and examines its feasibility and possible downsides",
   "explains": [

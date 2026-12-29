@@ -2,7 +2,7 @@
   "title": "Anthropic is not living up to its ideals",
   "links": [
     {
-      "type": "post",
+      "platform": "So8res",
       "url": "https://so8res.substack.com/p/anthropic-is-not-living-up-to-its",
       "words": 3179
     }
@@ -10,7 +10,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "Nate Soares",
   "published": "2026-11-19",
   "about": "Argues that Anthropic and other frontier AI labs are not doing enough to stop an AI race that could cause human extinction",
   "explains": [],

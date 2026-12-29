@@ -2,7 +2,7 @@
   "title": "Malicious Use",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/malicious-use",
       "words": 3806
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How bad actors could use advanced AI for bioterrorism, rogue agents, disinformation, and concentration of power",
   "explains": [

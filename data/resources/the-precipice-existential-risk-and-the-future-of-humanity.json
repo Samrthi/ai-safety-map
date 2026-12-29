@@ -2,12 +2,12 @@
   "title": "The precipice: existential risk and the future of humanity | Toby Ord | EA Global: Virtual 2020",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=CrMIEz_mSJM",
       "minutes": 20
     },
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/BAfEgTaK5BsperQEc",
       "words": 3500
     }
@@ -15,7 +15,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "YouTube",
   "published": "2020-03-21",
   "about": "Toby Ord's talk on existential risk, the case for protecting humanity's future, risk estimates, and a three-phase strategy toward existential security",
   "explains": [

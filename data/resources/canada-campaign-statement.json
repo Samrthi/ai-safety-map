@@ -2,7 +2,7 @@
   "title": "Canada Campaign Statement",
   "links": [
     {
-      "type": "open letter",
+      "platform": "ControlAI",
       "url": "https://controlai.com/canada-statement/en",
       "words": 1139
     }
@@ -10,7 +10,6 @@
   "by": [
     "controlai"
   ],
-  "platform": "ControlAI",
   "published": "2026",
   "about": "Argues that superintelligent AI threatens national security and human extinction, so Canada should seek an international ban on it",
   "explains": [

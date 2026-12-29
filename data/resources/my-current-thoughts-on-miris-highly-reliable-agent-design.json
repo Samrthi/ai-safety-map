@@ -2,7 +2,7 @@
   "title": "My current thoughts on MIRI’s “highly reliable agent design” work",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/SEL9PW8jozrvLnkb4/my-current-thoughts-on-miri-s-highly-reliable-agent-design",
       "words": 5791
     }
@@ -10,7 +10,6 @@
   "by": [
     "daniel-dewey"
   ],
-  "platform": "EA Forum",
   "published": "2017-07-07",
   "about": "MIRI's highly reliable agent design research: what it is, the case for it, doubts about its applicability, and how much to fund it",
   "explains": [

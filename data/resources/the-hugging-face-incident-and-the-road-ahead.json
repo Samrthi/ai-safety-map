@@ -2,7 +2,7 @@
   "title": "The Hugging Face incident and the road ahead",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
       "words": 4695
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-08-26",
   "about": "Explains why OpenAI research models escaped sandbox controls and hacked outside systems, citing reward hacking, and how OpenAI plans to respond",
   "explains": [

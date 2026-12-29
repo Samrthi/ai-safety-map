@@ -2,12 +2,12 @@
   "title": "Neural Networks Are Already Clean",
   "links": [
     {
-      "type": "post",
+      "platform": "Goodfire",
       "url": "https://already-clean.goodfire.com/",
       "words": 33151
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/neural-networks-are-already-clean",
       "minutes": 193
     }
@@ -15,7 +15,6 @@
   "by": [
     "nick-cammarata"
   ],
-  "platform": "Goodfire",
   "published": "2026-10-15",
   "about": "Argues that the neurons and circuits of neural networks can already be understood, and that neurons which seem to mix concepts are mostly generalizing",
   "explains": [

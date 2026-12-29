@@ -2,7 +2,7 @@
   "title": "Ascended Economy?",
   "links": [
     {
-      "type": "post",
+      "platform": "Slate Star Codex",
       "url": "https://slatestarcodex.com/2016/05/30/ascended-economy/",
       "words": 2747
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Slate Star Codex",
   "published": "2016-05-30",
   "about": "Argues that an economy run by algorithmic corporations could drift beyond human control and be hard to align with human goals",
   "explains": [

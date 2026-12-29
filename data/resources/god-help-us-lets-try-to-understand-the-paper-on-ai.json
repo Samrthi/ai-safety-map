@@ -2,7 +2,7 @@
   "title": "God Help Us, Let's Try To Understand The Paper On AI Monosemanticity",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/god-help-us-lets-try-to-understand",
       "words": 2940
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2023-11-27",
   "about": "How sparse autoencoders extract monosemantic features from a small language model, and why scaling this is still hard",
   "explains": [

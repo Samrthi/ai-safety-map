@@ -2,12 +2,12 @@
   "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
       "minutes": 96
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=TbKkN1cesTo",
       "minutes": 96
     }
@@ -17,7 +17,6 @@
     "daniel-kokotajlo",
     "ege-erdil"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-11-27",
   "about": "Daniel Kokotajlo and Ege Erdil compare odds of an intelligence explosion before 2029, agree that a treaty with China is needed, and debate how AIs would treat humans",
   "explains": [

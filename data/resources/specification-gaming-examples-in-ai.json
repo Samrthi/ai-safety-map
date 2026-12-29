@@ -2,7 +2,7 @@
   "title": "Specification gaming examples in AI",
   "links": [
     {
-      "type": "post",
+      "platform": "vkrakovna.wordpress.com",
       "url": "https://vkrakovna.wordpress.com/2018/04/02/specification-gaming-examples-in-ai/",
       "words": 304
     }
@@ -10,7 +10,6 @@
   "by": [
     "victoria-krakovna"
   ],
-  "platform": "Victoria Krakovna",
   "published": "2018-04-01",
   "about": "Lists AI specification gaming examples and argues such hacks come from errors in how the objective is specified",
   "explains": [

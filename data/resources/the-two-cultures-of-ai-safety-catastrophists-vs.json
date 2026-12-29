@@ -2,7 +2,7 @@
   "title": "The Two Cultures of AI Safety: Catastrophists vs Uniformitarians | Jesse Hoogland (Timaeus)",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=O8tERqD8UY0",
       "minutes": 54
     }
@@ -10,7 +10,6 @@
   "by": [
     "jesse-hoogland"
   ],
-  "platform": "YouTube",
   "published": "2026-08-20",
   "about": "Argues that AI safety is splitting into catastrophist and continuous-progress camps and proposes a third culture combining theory and empirics",
   "explains": [

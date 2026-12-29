@@ -2,7 +2,7 @@
   "title": "Clarifying limitations of time horizon",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/notes/2026-01-22-time-horizon-limitations/",
       "words": 1777
     }
@@ -10,7 +10,6 @@
   "by": [
     "thomas-kwa"
   ],
-  "platform": "METR",
   "published": "2026-01-22",
   "about": "Clarifies the limits of the time horizon metric for AI capability, including measurement error, benchmark validity, and what conclusions still hold",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Steganography & Backdoors",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/safety/steganography/",
       "words": 3650
     }
@@ -12,7 +12,6 @@
     "louis-jaburi",
     "julian-schulz"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-27",
   "about": "How messages can be hidden in innocent-looking text and how backdoors can be concealed in neural network weights",
   "explains": [

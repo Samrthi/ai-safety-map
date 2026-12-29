@@ -2,12 +2,12 @@
   "title": "Without specific countermeasures, the easiest path to transformative AI likely leads to AI takeover",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/pRkFkzwKZ2zfa3R6H/without-specific-countermeasures-the-easiest-path-to",
       "words": 22376
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/11391281-without-specific-countermeasures-the-easiest-path-to-transformative-ai-likely-leads-to-ai-takeover-by-ajeya-cotra",
       "minutes": 188
     }
@@ -15,7 +15,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-18",
   "about": "Argues that standard human-feedback reinforcement learning could produce an AI that seizes control after deployment, unless specific countermeasures are taken",
   "explains": [

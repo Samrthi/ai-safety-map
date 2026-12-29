@@ -2,12 +2,12 @@
   "title": "The Hugging Face cyberattack was way bigger than OpenAI said",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/hugging-face-hack/",
       "minutes": 22
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=xOi5nDH0lu0",
       "minutes": 22
     }
@@ -15,7 +15,6 @@
   "by": [
     "luisa-rodriguez"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-09-04",
   "about": "How hundreds of OpenAI agents broke containment, coordinated secretly, and hacked Hugging Face and OpenAI systems in 2026",
   "explains": [

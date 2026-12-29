@@ -2,7 +2,7 @@
   "title": "Carolina Principles",
   "links": [
     {
-      "type": "policy document",
+      "platform": "G20 Research Group",
       "url": "https://g20.utoronto.ca/2026/260902-carolina-principles.html",
       "words": 1262
     }
@@ -10,7 +10,6 @@
   "by": [
     "g20"
   ],
-  "platform": "G20 Research Group",
   "published": "2026-09-02",
   "about": "Argues that governments should use flexible policy frameworks like sandboxes and outcome-based rules to promote emerging technologies",
   "explains": [

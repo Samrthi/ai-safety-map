@@ -2,7 +2,7 @@
   "title": "A Longlist of Theories of Impact for Interpretability",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/uK6sQCNMw8WKzJeCQ/a-longlist-of-theories-of-impact-for-interpretability",
       "words": 1457
     }
@@ -10,7 +10,6 @@
   "by": [
     "neel-nanda"
   ],
-  "platform": "LessWrong",
   "published": "2022-03-11",
   "about": "Lists ways mechanistic interpretability could reduce existential risk from AI, and asks whether its tools can be used in training without being gamed",
   "explains": [

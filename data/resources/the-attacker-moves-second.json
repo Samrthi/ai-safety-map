@@ -2,7 +2,7 @@
   "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Injections",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2510.09023",
       "words": 13892
     }
@@ -23,7 +23,6 @@
     "andreas-terzis",
     "florian-tramer"
   ],
-  "platform": "arXiv",
   "published": "2025-10-10",
   "about": "Argues that defenses against LLM jailbreaks and prompt injections are tested too weakly, and shows adaptive attacks break 12 of them",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Scheming",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/scheming",
       "words": 5817
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How goal-directed AI might fake alignment during training to keep misaligned goals, and arguments for and against this",
   "explains": [

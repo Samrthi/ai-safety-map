@@ -2,7 +2,7 @@
   "title": "The Unilateralist’s Curse and the Case for a Principle of Conformity",
   "links": [
     {
-      "type": "paper",
+      "platform": "Journal of Evolution and Technology",
       "url": "https://nickbostrom.com/papers/unilateralist.pdf",
       "words": 9452
     }
@@ -12,7 +12,6 @@
     "thomas-douglas",
     "anders-sandberg"
   ],
-  "platform": "Journal of Evolution and Technology",
   "published": "2016-01-26",
   "about": "Argues that a principle of conformity can stop well-meaning agents from acting alone on common-good projects too often",
   "explains": [

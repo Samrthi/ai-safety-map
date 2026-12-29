@@ -2,7 +2,7 @@
   "title": "How AI upended politics and left lawmakers scrambling to pick a side",
   "links": [
     {
-      "type": "article",
+      "platform": "Newsweek",
       "url": "https://www.newsweek.com/ai-politics/how-ai-upended-politics-and-left-lawmakers-scrambling-to-pick-a-side-12501075",
       "words": 2913
     }
@@ -11,7 +11,6 @@
     "adam-mills",
     "alex-j-rouhandeh"
   ],
-  "platform": "Newsweek",
   "published": "2026-09-30",
   "about": "How AI became a contested US midterm issue, with lawmakers' positions, industry lobbying and stalled or passed bills",
   "explains": [

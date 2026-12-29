@@ -2,14 +2,13 @@
   "title": "Human Compatible",
   "links": [
     {
-      "type": "book",
+      "platform": "Penguin Random House",
       "url": "https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/"
     }
   ],
   "by": [
     "stuart-russell"
   ],
-  "platform": "Penguin Random House",
   "published": "2019",
   "about": "Argues that AI stays under human control only if machines are built to be unsure about what people want",
   "explains": [

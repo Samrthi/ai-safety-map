@@ -2,7 +2,7 @@
   "title": "Evolution provides no evidence for the sharp left turn",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/MasQBKhGCbEn7E48R/evolution-provides-no-evidence-for-the-sharp-left-turn",
       "words": 4879
     }
@@ -10,7 +10,6 @@
   "by": [
     "quintin-pope"
   ],
-  "platform": "EA Forum",
   "published": "2023-04-11",
   "about": "Argues that human evolution is a poor analogy for AI training, so it gives no evidence for a sharp left turn",
   "explains": [],

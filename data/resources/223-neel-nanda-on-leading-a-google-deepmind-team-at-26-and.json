@@ -2,12 +2,12 @@
   "title": "#223 – Neel Nanda on leading a Google DeepMind team at 26 – and advice if you want to work at an AI company (part 2)",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/neel-nanda-career-advice-frontier-ai-companies/",
       "minutes": 109
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=MfMq4sVJSFc",
       "minutes": 109
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "neel-nanda"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-09-15",
   "about": "Career advice for AI safety work, using LLMs in research, and why Neel Nanda refuses to give p(doom) or timeline predictions",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The technical challenge",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/4/2",
       "words": 224
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Argues that aligning powerful AI with human values is unsolved, and that current safety methods may not scale to AGI",
   "explains": [

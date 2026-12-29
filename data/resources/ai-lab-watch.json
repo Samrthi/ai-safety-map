@@ -2,14 +2,13 @@
   "title": "AI Lab Watch",
   "links": [
     {
-      "type": "website",
+      "platform": "AI Lab Watch",
       "url": "https://ailabwatch.org/"
     }
   ],
   "by": [
     "zach-stein-perlman"
   ],
-  "platform": "AI Lab Watch",
   "published": "2025-09",
   "about": "Tracks and scores what frontier AI companies do on safety, and sets out what they should do",
   "explains": [

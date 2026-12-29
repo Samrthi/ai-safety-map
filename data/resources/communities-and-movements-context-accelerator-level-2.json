@@ -2,7 +2,7 @@
   "title": "Communities and movements",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl2#2-3-communities-and-movements",
       "words": 2863
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "Guide to the AI safety community, its rationalist and effective altruist roots, communication norms, and advocacy movements",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Are AI data centers driving up your electric bill? A USAFacts deep dive.",
   "links": [
     {
-      "type": "post",
+      "platform": "USAFacts",
       "url": "https://usafacts.org/articles/are-ai-data-centers-driving-up-your-electric-bill/",
       "words": 3682
     }
@@ -10,7 +10,6 @@
   "by": [
     "usafacts"
   ],
-  "platform": "USAFacts",
   "published": "2026-08-11",
   "about": "Asks whether AI data centers are raising US household electricity bills, using price data and demand forecasts",
   "explains": [

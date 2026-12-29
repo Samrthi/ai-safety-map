@@ -2,7 +2,7 @@
   "title": "AI capabilities can be significantly improved without expensive retraining",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/ai-capabilities-can-be-significantly-improved-without-expensive-retraining",
       "words": 769
     }
@@ -13,7 +13,6 @@
     "pablo-villalobos",
     "guillem-bas"
   ],
-  "platform": "Epoch AI",
   "published": "2023-12-12",
   "about": "Argues that AI models can be substantially improved after training through cheap enhancements, with implications for safety rules and compute regulation",
   "explains": [

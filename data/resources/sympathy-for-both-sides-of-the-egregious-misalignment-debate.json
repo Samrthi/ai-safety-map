@@ -2,12 +2,12 @@
   "title": "Sympathy for both sides of the egregious misalignment debate",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/DZaZ3fqHnvfLCftPu/sympathy-for-both-sides-of-the-egregious-misalignment-debate",
       "words": 1354
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19340084-sympathy-for-both-sides-of-the-egregious-misalignment-debate-by-steven-byrnes",
       "minutes": 9
     }
@@ -15,7 +15,6 @@
   "by": [
     "steven-byrnes"
   ],
-  "platform": "LessWrong",
   "published": "2026-06-12",
   "about": "Weighs the debate on whether superintelligence will be egregiously misaligned, arguing both sides are partly right and critiquing each",
   "explains": [],

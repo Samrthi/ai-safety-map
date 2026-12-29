@@ -2,7 +2,7 @@
   "title": "But why would the AI kill us?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/87EzRDAHkQJptLthE/but-why-would-the-ai-kill-us",
       "words": 1004
     }
@@ -10,7 +10,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "LessWrong",
   "published": "2023-04-17",
   "about": "Argues that an AI indifferent to humanity would still plausibly kill everyone, for resources and to remove rivals",
   "explains": [

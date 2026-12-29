@@ -2,12 +2,12 @@
   "title": "Counterarguments to the basic AI x-risk case",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/LDRQ5Zfqwi8GjzPYG/counterarguments-to-the-basic-ai-x-risk-case",
       "words": 10299
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/11628887-counterarguments-to-the-basic-ai-x-risk-case",
       "minutes": 75
     }
@@ -15,7 +15,6 @@
   "by": [
     "katja-grace"
   ],
-  "platform": "LessWrong",
   "published": "2022-10-14",
   "about": "Lists gaps and counterarguments to the basic case that superhuman AI could cause existential risk, covering goals, alignment and takeoff speed",
   "explains": [

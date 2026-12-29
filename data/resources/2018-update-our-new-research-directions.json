@@ -2,7 +2,7 @@
   "title": "2018 Update: Our New Research Directions",
   "links": [
     {
-      "type": "post",
+      "platform": "MIRI",
       "url": "https://intelligence.org/2018/11/22/2018-update-our-new-research-directions/",
       "words": 9255
     }
@@ -10,7 +10,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "MIRI",
   "published": "2018-11-22",
   "about": "MIRI's new deconfusion research directions, and why most of its research will now stay nondisclosed by default",
   "explains": [

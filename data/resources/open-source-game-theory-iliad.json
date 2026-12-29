@@ -2,7 +2,7 @@
   "title": "Open-Source Game Theory",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/open-source-game-theory/",
       "words": 966
     }
@@ -11,7 +11,6 @@
     "daniel-c",
     "satya-benson"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-14",
   "about": "Explains how agents that can read each other's code can reach conditional cooperation, and the conflict risks this creates",
   "explains": [

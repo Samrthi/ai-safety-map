@@ -2,7 +2,7 @@
   "title": "Nines of Reliability",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/nines-of-reliability",
       "words": 1287
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How the nines of reliability metric expresses failure probability, and why it cannot measure risk on its own",
   "explains": [

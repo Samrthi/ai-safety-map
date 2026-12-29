@@ -2,12 +2,12 @@
   "title": "It’s time for frontier AI staff to reassess their work: 8 strategic updates | Rob Wiblin",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/ai-company-staff-reprioritise/",
       "minutes": 14
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=xPoyAMpg6fs",
       "minutes": 14
     }
@@ -15,7 +15,6 @@
   "by": [
     "robert-wiblin"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-10-21",
   "about": "Asks staff at frontier AI companies whether their work still helps, in light of eight changes in monitoring, evaluations and the pace of progress",
   "explains": [

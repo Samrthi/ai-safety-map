@@ -2,12 +2,12 @@
   "title": "Preventing AI research sabotage will be very hard",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/preventing-ai-research-sabotage-will",
       "words": 5368
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/3geRCQv81DaPFYx6YnsisU",
       "minutes": 37
     }
@@ -15,7 +15,6 @@
   "by": [
     "keshav-shenoy"
   ],
-  "platform": "Redwood Research",
   "published": "2026-12-02",
   "about": "Argues that AI models could sabotage automated safety research, that current detection methods fail, and that fixing this is hard",
   "explains": [

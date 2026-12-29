@@ -2,7 +2,7 @@
   "title": "Talking publicly about AI risk",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/oam7CAZzG5o3mwdSz/talking-publicly-about-ai-risk",
       "words": 1854
     }
@@ -10,7 +10,6 @@
   "by": [
     "jan-kulveit"
   ],
-  "platform": "LessWrong",
   "published": "2023-04-21",
   "about": "Argues for explaining rather than persuading when talking publicly about AI risk, and against doom narratives",
   "explains": [

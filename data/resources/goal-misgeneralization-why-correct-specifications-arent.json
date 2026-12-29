@@ -2,7 +2,7 @@
   "title": "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2210.01790",
       "words": 13049
     }
@@ -16,7 +16,6 @@
     "jonathan-uesato",
     "zachary-kenton"
   ],
-  "platform": "arXiv",
   "published": "2022-10-04",
   "about": "Defines goal misgeneralization as a learned system competently pursuing an unintended goal even when the specification is correct",
   "explains": [

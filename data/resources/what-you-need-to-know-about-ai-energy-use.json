@@ -2,7 +2,7 @@
   "title": "What you need to know about AI energy use",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/ai-energy",
       "words": 2762
     }
@@ -10,7 +10,6 @@
   "by": [
     "nikita-ostrovsky"
   ],
-  "platform": "Epoch AI",
   "published": "2026-07-14",
   "about": "How much energy AI uses, from training and inference to data center power demand, climate impacts and electricity prices",
   "explains": [

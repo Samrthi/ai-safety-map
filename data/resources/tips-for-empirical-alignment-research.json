@@ -2,12 +2,12 @@
   "title": "Tips for Empirical Alignment Research",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/dZFpEdKyb9Bf4xYn7/tips-for-empirical-alignment-research",
       "words": 7047
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/14646817-tips-for-empirical-alignment-research",
       "minutes": 40
     }
@@ -15,7 +15,6 @@
   "by": [
     "ethan-perez"
   ],
-  "platform": "Alignment Forum",
   "published": "2024-02-29",
   "about": "Practical advice for empirical alignment research with language models: fast experiments, reading papers, good work habits and common pitfalls",
   "explains": [

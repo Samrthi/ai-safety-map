@@ -2,7 +2,7 @@
   "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2303.10130",
       "words": 12125
     }
@@ -13,7 +13,6 @@
     "pamela-mishkin",
     "daniel-rock"
   ],
-  "platform": "arXiv",
   "published": "2023-03-17",
   "about": "Argues that LLMs show general-purpose technology traits and expose many US jobs to automation, measured with a new task-exposure rubric",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The Future of Humanity",
   "links": [
     {
-      "type": "paper",
+      "platform": "nickbostrom.com",
       "url": "https://nickbostrom.com/papers/the-future-of-humanity/",
       "words": 13162
     }
@@ -10,7 +10,6 @@
   "by": [
     "nick-bostrom"
   ],
-  "platform": null,
   "published": "2009",
   "about": "Argues that humanity's future deserves realistic study, surveying extinction, collapse, plateau and posthumanity scenarios",
   "explains": [

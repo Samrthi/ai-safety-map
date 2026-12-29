@@ -2,7 +2,7 @@
   "title": "Lecture I: Governing the Algorithmic City",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2410.20720",
       "words": 23994
     }
@@ -10,7 +10,6 @@
   "by": [
     "seth-lazar"
   ],
-  "platform": "arXiv",
   "published": "2024-10-17",
   "about": "How algorithmic intermediaries wield power over social relations, and how that power can be justified",
   "explains": [],

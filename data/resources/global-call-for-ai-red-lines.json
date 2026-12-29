@@ -2,7 +2,7 @@
   "title": "Global Call for AI Red Lines",
   "links": [
     {
-      "type": "open letter",
+      "platform": "red-lines.ai",
       "url": "https://red-lines.ai/",
       "words": 4910
     }
@@ -12,7 +12,6 @@
     "the-future-society",
     "center-for-human-compatible-ai-chai"
   ],
-  "platform": null,
   "published": "2025-09",
   "about": "Argues that governments should reach an enforceable international treaty on AI red lines by the end of 2026",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "The Scramble: getting in position to pace the frontier",
   "links": [
     {
-      "type": "post",
+      "platform": "The Power Law",
       "url": "https://blog.peterwildeford.com/p/the-scramble-getting-in-position",
       "words": 2985
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19777864-the-scramble-getting-in-position-to-pace-the-frontier-by-peter-wildeford",
       "minutes": 19
     }
@@ -15,7 +15,6 @@
   "by": [
     "peter-wildeford"
   ],
-  "platform": "The Power Law",
   "published": "2026-08-20",
   "about": "Proposes a crisis-style plan for an interim US-China deal to slow frontier AI before recursive self-improvement",
   "explains": [

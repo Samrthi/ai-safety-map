@@ -2,7 +2,7 @@
   "title": "A Narrow Path",
   "links": [
     {
-      "type": "website",
+      "platform": "narrowpath.co",
       "url": "https://www.narrowpath.co/",
       "words": 23893
     }
@@ -13,7 +13,6 @@
     "dave-kasten",
     "james-newport"
   ],
-  "platform": null,
   "published": "2024",
   "about": "Argues that superintelligence poses extinction risk and proposes a treaty-backed plan to prohibit it and keep AI under human control",
   "explains": [

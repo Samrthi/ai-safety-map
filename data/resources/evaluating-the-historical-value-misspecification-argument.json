@@ -2,7 +2,7 @@
   "title": "Evaluating the historical value misspecification argument",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/i5kijcjFJD6bn7dwq/evaluating-the-historical-value-misspecification-argument",
       "words": 4073
     }
@@ -10,7 +10,6 @@
   "by": [
     "matthew-barnett"
   ],
-  "platform": "LessWrong",
   "published": "2023-10-05",
   "about": "Argues that GPT-4's grasp of human values suggests alignment may be easier than MIRI researchers claimed",
   "explains": [],

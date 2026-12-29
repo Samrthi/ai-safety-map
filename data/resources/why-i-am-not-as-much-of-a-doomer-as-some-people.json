@@ -2,12 +2,12 @@
   "title": "Why I Am Not (As Much Of) A Doomer (As Some People)",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/why-i-am-not-as-much-of-a-doomer",
       "words": 4012
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/why-i-am-not-as-much-of-a-doomer-as-some-people",
       "minutes": 23
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2023-03-14",
   "about": "Weighs arguments on whether unaligned AI could cause human extinction, and lands at a probability of about 33%",
   "explains": [

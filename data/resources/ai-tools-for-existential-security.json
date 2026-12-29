@@ -2,12 +2,12 @@
   "title": "AI Tools for Existential Security",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/ai-tools-for-existential-security",
       "words": 3185
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/5EqHtueUKKZb25lVi5mymd",
       "minutes": 28
     }
@@ -16,7 +16,6 @@
     "lizka-vaintrob",
     "owen-cotton-barratt"
   ],
-  "platform": "Forethought",
   "published": "2025-03-14",
   "about": "Argues that AI progress can be steered so AI applications help manage existential risks, and that speeding these up is underused",
   "explains": [

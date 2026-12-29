@@ -2,7 +2,7 @@
   "title": "Why Tool AIs Want to Be Agent AIs",
   "links": [
     {
-      "type": "post",
+      "platform": "Gwern.net",
       "url": "https://gwern.net/tool-ai",
       "words": 9533
     }
@@ -10,7 +10,6 @@
   "by": [
     "gwern-branwen"
   ],
-  "platform": "Gwern.net",
   "published": "2016-09-07",
   "about": "Argues that tool AIs will be outcompeted by agent AIs, because agency brings economic and intelligence advantages",
   "explains": [],

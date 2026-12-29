@@ -2,12 +2,12 @@
   "title": "Your work at [large AI safety ecosystem org] is not replaceable",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/nfoBG6dQ9gGXShdXF/your-work-at-large-ai-safety-ecosystem-org-is-not",
       "words": 1810
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/05f4dB8WLcV7Nal7cXa0vG",
       "minutes": 9
     }
@@ -15,7 +15,6 @@
   "by": [
     "brenton-mayer"
   ],
-  "platform": "EA Forum",
   "published": "2026-10-15",
   "about": "Argues that working at a large AI safety organisation is not replaceable, because hiring only takes people above a bar and their work would otherwise go undone",
   "explains": [],

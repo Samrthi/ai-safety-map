@@ -2,7 +2,7 @@
   "title": "We're Not Ready for Superintelligence",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=5KVDDfAkRgc",
       "minutes": 34
     }
@@ -10,7 +10,6 @@
   "by": [
     "aric-floyd"
   ],
-  "platform": "YouTube",
   "published": "2025-07-09",
   "about": "Presents and critiques the AI 2027 scenario of rapid progress toward superhuman AI, ending in extinction or power concentration",
   "explains": [

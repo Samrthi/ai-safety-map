@@ -2,7 +2,7 @@
   "title": "What are probing classifiers and can they help us understand what’s happening inside AI models?",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/what-are-probing-classifiers",
       "words": 1283
     }
@@ -10,7 +10,6 @@
   "by": [
     "sarah-hastings-woodhouse"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-05-15",
   "about": "How probing classifiers can reveal what happens inside neural networks, and where they fall short for AI safety",
   "explains": [

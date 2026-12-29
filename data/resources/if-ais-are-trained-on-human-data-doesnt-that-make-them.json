@@ -2,7 +2,7 @@
   "title": "If AIs are trained on human data, doesn't that make them likelier to care about human concepts?",
   "links": [
     {
-      "type": "website",
+      "platform": "ifanyonebuildsit.com",
       "url": "https://ifanyonebuildsit.com/5/if-ais-are-trained-on-human-data-doesnt-that-make-them-likelier-to-care-about-human-concepts",
       "words": 354
     }
@@ -11,7 +11,6 @@
     "eliezer-yudkowsky",
     "nate-soares"
   ],
-  "platform": "If Anyone Builds It, Everyone Dies",
   "published": "2025-09-16",
   "about": "Argues that training AIs on human data does not reliably make them care about human values, since training yields unpredictable drives",
   "explains": [],

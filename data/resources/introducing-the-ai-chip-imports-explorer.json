@@ -2,7 +2,7 @@
   "title": "Introducing the AI Chip Imports explorer",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/latest/introducing-the-ai-chip-imports-explorer",
       "words": 1107
     }
@@ -11,7 +11,6 @@
     "lucio-melito",
     "isabel-juniewicz"
   ],
-  "platform": "Epoch AI",
   "published": "2026-10-27",
   "about": "Estimates how much AI compute reached each country from 2022 to 2026, using customs records and H100 equivalents",
   "explains": [

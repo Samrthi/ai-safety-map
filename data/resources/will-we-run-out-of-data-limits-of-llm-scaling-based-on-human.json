@@ -2,7 +2,7 @@
   "title": "Will we run out of data? Limits of LLM scaling based on human-generated data",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2211.04325",
       "words": 6612
     }
@@ -15,7 +15,6 @@
     "lennart-heim",
     "marius-hobbhahn"
   ],
-  "platform": "arXiv",
   "published": "2022-10-26",
   "about": "Asks whether running out of public human text will limit LLM scaling, and what could replace it, such as synthetic data",
   "explains": [

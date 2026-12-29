@@ -2,7 +2,7 @@
   "title": "Four Principles of Explainable Artificial Intelligence",
   "links": [
     {
-      "type": "report",
+      "platform": "NIST",
       "url": "https://www.nist.gov/publications/four-principles-explainable-artificial-intelligence",
       "words": 17058
     }
@@ -16,7 +16,6 @@
     "david-a-broniatowski",
     "mark-a-przybocki"
   ],
-  "platform": "NIST",
   "published": "2021-09-29",
   "about": "Argues that four principles should guide explainable AI, covering explanation, meaning, accuracy and knowledge limits",
   "explains": [

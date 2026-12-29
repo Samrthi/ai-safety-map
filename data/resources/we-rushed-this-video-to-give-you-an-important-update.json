@@ -2,7 +2,7 @@
   "title": "We rushed this video to give you an important update",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=tC_FB086zH0",
       "minutes": 10
     }
@@ -10,7 +10,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2026-12-13",
   "about": "Argues recent evidence shows AI already speeding up AI research, so an intelligence explosion looks near, while alignment tools lag and slowdowns are needed",
   "explains": [

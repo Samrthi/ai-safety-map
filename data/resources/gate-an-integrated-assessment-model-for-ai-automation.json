@@ -2,7 +2,7 @@
   "title": "GATE: An Integrated Assessment Model for AI Automation",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2503.04941",
       "words": 19405
     }
@@ -18,7 +18,6 @@
     "matej-vrzla",
     "robert-sandler"
   ],
-  "platform": "arXiv",
   "published": "2025-03-06",
   "about": "Presents GATE, a model linking AI compute, algorithmic progress and labor automation to macroeconomic growth",
   "explains": [

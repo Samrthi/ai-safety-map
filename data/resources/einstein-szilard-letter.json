@@ -2,7 +2,7 @@
   "title": "Einstein-Szilard letter",
   "links": [
     {
-      "type": "other",
+      "platform": "Atomic Archive",
       "url": "https://www.atomicarchive.com/resources/documents/beginnings/einstein.html",
       "words": 579
     }
@@ -11,7 +11,6 @@
     "albert-einstein",
     "leo-szilard"
   ],
-  "platform": "Atomic Archive",
   "published": "1939",
   "about": "Argues that a nuclear chain reaction in uranium could yield vast power and bombs, and urges President Roosevelt to act early",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "How Educational Courses Help Build Fields: Lessons from AI Safety Fundamentals",
   "links": [
     {
-      "type": "post",
+      "platform": "jamiebernardi.com",
       "url": "https://jamiebernardi.com/2024/03/20/how-educational-courses-help-build-fields-lessons-from-ai-safety-fundamentals/",
       "words": 3759
     }
@@ -10,7 +10,6 @@
   "by": [
     "jamie-bernardi"
   ],
-  "platform": "Jamie Bernardi",
   "published": "2024-03-20",
   "about": "Argues that educational courses are an important way to build the AI safety and governance fields",
   "explains": [

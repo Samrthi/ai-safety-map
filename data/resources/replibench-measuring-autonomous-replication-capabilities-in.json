@@ -2,7 +2,7 @@
   "title": "RepliBench: measuring autonomous replication capabilities in AI systems",
   "links": [
     {
-      "type": "post",
+      "platform": "UK AISI",
       "url": "https://www.aisi.gov.uk/blog/replibench-measuring-autonomous-replication-capabilities-in-ai-systems",
       "words": 1507
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-ai-security-institute"
   ],
-  "platform": "UK AISI",
   "published": "2025-04-22",
   "about": "A benchmark of 20 agentic tests that checks whether frontier AI agents have the skills needed to replicate autonomously",
   "explains": [

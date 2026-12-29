@@ -2,7 +2,7 @@
   "title": "How Long Until AI Doesn’t Need Humans?",
   "links": [
     {
-      "type": "article",
+      "platform": "Asterisk",
       "url": "https://asteriskmag.com/issues/14/how-long-until-ai-doesn-t-need-humans",
       "words": 4889
     }
@@ -11,7 +11,6 @@
     "ajeya-cotra",
     "timothy-b-lee"
   ],
-  "platform": "Asterisk",
   "published": "2026-04",
   "about": "Debates how soon AI could sustain its own physical infrastructure without human labor, and which forecasts to watch",
   "explains": [

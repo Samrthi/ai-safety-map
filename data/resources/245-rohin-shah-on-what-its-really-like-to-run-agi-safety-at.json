@@ -2,12 +2,12 @@
   "title": "#245 – Rohin Shah on what it’s really like to run AGI safety at Google DeepMind (and where I disagree with ‘doomers’)",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/rohin-shah-google-deepmind-agi-safety/",
       "minutes": 168
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Tv3mGA3wqh8",
       "minutes": 168
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "rohin-shah"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-06-02",
   "about": "Argues that catastrophic misalignment is plausible but not the default, and describes AGI safety work inside a frontier lab",
   "explains": [

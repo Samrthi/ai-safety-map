@@ -2,7 +2,7 @@
   "title": "Stable totalitarianism",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/risks-of-stable-totalitarianism/",
       "words": 6534
     }
@@ -10,7 +10,6 @@
   "by": [
     "stephen-clare"
   ],
-  "platform": "80,000 Hours",
   "published": "2024-06-19",
   "about": "Argues that a long-lasting totalitarian regime, possibly enabled by advanced AI, could be a serious long-term risk worth preventing",
   "explains": [

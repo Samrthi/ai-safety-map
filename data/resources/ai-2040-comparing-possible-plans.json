@@ -2,7 +2,7 @@
   "title": "AI 2040: Comparing Possible Plans",
   "links": [
     {
-      "type": "website",
+      "platform": "ai-2040.com",
       "url": "https://ai-2040.com/supplements/comparing-possible-plans",
       "words": 2852
     }
@@ -10,7 +10,6 @@
   "by": [
     "eli-lifland"
   ],
-  "platform": null,
   "published": "2026",
   "about": "Compares AI governance plans, from verified slowdown to a race, by their intermediate metrics and chances of a good future",
   "explains": [

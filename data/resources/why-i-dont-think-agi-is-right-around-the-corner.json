@@ -2,17 +2,17 @@
   "title": "Why I don’t think AGI is right around the corner",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/timelines-june-2025",
       "words": 2764
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=nyvmYnz6EAg",
       "minutes": 17
     },
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/why-i-dont-think-agi-is-right-around",
       "minutes": 14
     }
@@ -20,7 +20,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2025-06-02",
   "about": "Argues that AGI is not imminent, because current LLMs lack continual learning and struggle with long-horizon computer work",
   "explains": [],

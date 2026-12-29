@@ -2,7 +2,7 @@
   "title": "Petri: An open-source auditing tool to accelerate AI safety research",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/petri-open-source-auditing",
       "words": 1268
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2025-10-06",
   "about": "Petri, an open-source tool where AI agents run simulated conversations with models to audit them for misaligned behaviour, with pilot results",
   "explains": [

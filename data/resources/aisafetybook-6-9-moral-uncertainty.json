@@ -2,7 +2,7 @@
   "title": "Moral Uncertainty",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/moral-uncertainty",
       "words": 5167
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How AI systems should handle conflicting ethical theories, comparing approaches such as My Favorite Theory and the Moral Parliament",
   "explains": [

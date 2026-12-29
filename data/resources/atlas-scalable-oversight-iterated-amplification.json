@@ -2,7 +2,7 @@
   "title": "Iterated Amplification",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/iterated-amplification",
       "words": 2545
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How Iterated Amplification uses AI helpers and task splitting to strengthen human oversight and turn it into training signals",
   "explains": [

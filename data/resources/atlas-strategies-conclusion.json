@@ -2,7 +2,7 @@
   "title": "Conclusion",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/conclusion",
       "words": 371
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Argues that no single AI safety approach is enough and that the tradeoffs between approaches need further research",
   "explains": [

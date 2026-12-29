@@ -2,7 +2,7 @@
   "title": "Multiple stage fallacy",
   "links": [
     {
-      "type": "post",
+      "platform": "Arbital",
       "url": "https://arbital.greaterwrong.com/p/multiple_stage_fallacy",
       "words": 776
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "Arbital",
   "published": "2016-06-19",
   "about": "Argues that the multiple-stage fallacy multiplies absolute rather than conditional stage probabilities, shown with a 2015 Trump nomination forecast",
   "explains": [

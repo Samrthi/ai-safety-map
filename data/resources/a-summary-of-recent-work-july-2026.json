@@ -2,7 +2,7 @@
   "title": "A Summary of Recent Work (July 2026)",
   "links": [
     {
-      "type": "post",
+      "platform": "GDM Alignment Blog",
       "url": "https://gdmalignment.substack.com/p/agi-safety-and-alignment-at-google",
       "words": 2668
     }
@@ -11,7 +11,6 @@
     "rohin-shah",
     "sebastian-farquhar"
   ],
-  "platform": "GDM Alignment Blog",
   "published": "2026-07-31",
   "about": "Google DeepMind's July 2026 safety work on chain-of-thought monitoring, control, and interpretability",
   "explains": [

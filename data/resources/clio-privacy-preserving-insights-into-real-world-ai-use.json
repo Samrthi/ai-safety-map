@@ -2,7 +2,7 @@
   "title": "Clio: Privacy-Preserving Insights into Real-World AI Use",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2412.13678",
       "words": 7772
     }
@@ -30,7 +30,6 @@
     "jared-kaplan",
     "deep-ganguli"
   ],
-  "platform": "arXiv",
   "published": "2024-12-18",
   "about": "How Clio uses AI assistants to surface aggregated, privacy-preserving patterns of real-world Claude use for safety monitoring",
   "explains": [

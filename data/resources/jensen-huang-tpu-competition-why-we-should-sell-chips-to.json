@@ -2,12 +2,12 @@
   "title": "Jensen Huang – TPU competition, why we should sell chips to China, & Nvidia’s supply chain moat",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/jensen-huang",
       "minutes": 103
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Hrbq66XqtCo",
       "minutes": 103
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "jensen-huang"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-04-15",
   "about": "Nvidia's chief argues against export controls on AI chips to China, answers Dwarkesh's cyber-offense concern, and discusses supply-chain bottlenecks and competition from TPUs",
   "explains": [

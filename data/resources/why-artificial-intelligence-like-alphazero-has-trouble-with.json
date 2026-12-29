@@ -2,7 +2,7 @@
   "title": "Why Artificial Intelligence Like AlphaZero Has Trouble With the Real World",
   "links": [
     {
-      "type": "article",
+      "platform": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/why-artificial-intelligence-like-alphazero-has-trouble-with-the-real-world-20180221/",
       "words": 2929
     }
@@ -10,7 +10,6 @@
   "by": [
     "joshua-sokol"
   ],
-  "platform": "Quanta Magazine",
   "published": "2018-02-21",
   "about": "How game-playing AIs like AlphaZero may struggle to carry their success over to messy real-world problems",
   "explains": [

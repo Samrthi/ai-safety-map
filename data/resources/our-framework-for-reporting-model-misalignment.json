@@ -2,7 +2,7 @@
   "title": "Our framework for reporting model misalignment",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/model-misalignment-reporting-framework/",
       "words": 1843
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-12-23",
   "about": "Argues that AI developers should publicly disclose misalignment cases, and presents OpenAI's framework with six initial reports",
   "explains": [

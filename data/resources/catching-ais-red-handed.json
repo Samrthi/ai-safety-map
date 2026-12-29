@@ -2,7 +2,7 @@
   "title": "Catching AIs red-handed",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/i2nmBfCXnadeGmhzW/catching-ais-red-handed",
       "words": 6970
     }
@@ -11,7 +11,6 @@
     "ryan-greenblatt",
     "buck-shlegeris"
   ],
-  "platform": "LessWrong",
   "published": "2024-01-05",
   "about": "Argues that catching a scheming AI red-handed while it tries to escape changes the safety situation and makes control-based plans work",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Randomized Trial of a Generative AI Chatbot for Mental Health Treatment",
   "links": [
     {
-      "type": "paper",
+      "platform": "NEJM AI",
       "url": "https://doi.org/10.1056/AIoa2400802"
     }
   ],
@@ -18,7 +18,6 @@
     "tess-z-griffin",
     "nicholas-c-jacobson"
   ],
-  "platform": "NEJM AI",
   "published": "2025-03-27",
   "about": "Finds in a trial with 210 adults that a therapy chatbot reduced symptoms of depression, anxiety and eating disorders compared with a waiting list",
   "explains": [],

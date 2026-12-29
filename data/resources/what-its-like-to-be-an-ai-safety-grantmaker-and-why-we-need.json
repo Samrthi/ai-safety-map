@@ -2,7 +2,7 @@
   "title": "What it's like to be an AI safety grantmaker (and why we need more of them)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/tJeb8gz7gKtYpsrwH/what-it-s-like-to-be-an-ai-safety-grantmaker-and-why-we-need",
       "words": 3980
     }
@@ -10,7 +10,6 @@
   "by": [
     "julian-hazell"
   ],
-  "platform": "LessWrong",
   "published": "2026-03-31",
   "about": "What AI safety grantmaking involves, why it is an underrated career path, and what its downsides are",
   "explains": [

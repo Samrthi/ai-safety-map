@@ -2,7 +2,7 @@
   "title": "Governance",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/governance",
       "words": 1436
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "What AI governance means, who takes part in it, and which tools can steer AI, such as incentives and regulations",
   "explains": [

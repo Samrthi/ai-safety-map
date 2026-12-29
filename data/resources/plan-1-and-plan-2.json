@@ -2,7 +2,7 @@
   "title": "Plan 1 and Plan 2",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/7xCxz36Jx3KxqYrd9/plan-1-and-plan-2",
       "words": 1267
     }
@@ -10,7 +10,6 @@
   "by": [
     "simon-skade"
   ],
-  "platform": "LessWrong",
   "published": "2025-10-24",
   "about": "Argues that the AI safety split is better framed as international coordination to stop the race versus making the race go well",
   "explains": [

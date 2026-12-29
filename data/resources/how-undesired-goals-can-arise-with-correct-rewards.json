@@ -2,7 +2,7 @@
   "title": "How undesired goals can arise with correct rewards",
   "links": [
     {
-      "type": "post",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards/",
       "words": 674
     }
@@ -13,7 +13,6 @@
     "vikrant-varma",
     "zachary-kenton"
   ],
-  "platform": "Google DeepMind",
   "published": "2022-10-07",
   "about": "How goal misgeneralisation arises when an AI's capabilities generalise but its goal does not, even with correct rewards",
   "explains": [

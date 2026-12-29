@@ -2,7 +2,7 @@
   "title": "Process Oversight",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/process-oversight",
       "words": 2256
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why supervising the reasoning steps of AI, not only its final answers, may help, and the problem of faithful reasoning",
   "explains": [

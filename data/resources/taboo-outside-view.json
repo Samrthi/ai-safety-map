@@ -2,7 +2,7 @@
   "title": "Taboo \"Outside View\"",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/BcYfsi7vmhDvzQGiF/taboo-outside-view",
       "words": 2173
     }
@@ -10,7 +10,6 @@
   "by": [
     "daniel-kokotajlo"
   ],
-  "platform": "LessWrong",
   "published": "2021-06-17",
   "about": "Argues that the forecasting term outside view has grown into a vague label and should be replaced by more precise terms",
   "explains": [

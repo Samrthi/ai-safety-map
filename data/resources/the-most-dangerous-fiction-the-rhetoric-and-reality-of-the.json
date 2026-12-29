@@ -2,7 +2,7 @@
   "title": "The Most Dangerous Fiction: The Rhetoric and Reality of the AI Race",
   "links": [
     {
-      "type": "paper",
+      "platform": "SSRN",
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5278644",
       "words": 9948
     }
@@ -10,7 +10,6 @@
   "by": [
     "sean-o-heigeartaigh"
   ],
-  "platform": "SSRN",
   "published": "2025",
   "about": "Argues that there is little evidence of China racing to AGI, and that the story of a US-China race, told mostly in the US, could become self-fulfilling",
   "explains": [

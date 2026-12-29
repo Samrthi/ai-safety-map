@@ -2,14 +2,13 @@
   "title": "Intelligent Machinery, A Heretical Theory",
   "links": [
     {
-      "type": "paper",
+      "platform": "Philosophia Mathematica",
       "url": "https://doi.org/10.1093/philmat/4.3.256"
     }
   ],
   "by": [
     "alan-turing"
   ],
-  "platform": "Philosophia Mathematica",
   "published": "1951",
   "about": "Questions the common belief that a machine cannot be made to think for you",
   "explains": [],

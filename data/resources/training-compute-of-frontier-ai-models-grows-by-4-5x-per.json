@@ -2,7 +2,7 @@
   "title": "Training compute of frontier AI models grows by 4-5x per year",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year",
       "words": 5815
     }
@@ -11,7 +11,6 @@
     "jaime-sevilla",
     "edu-roldan"
   ],
-  "platform": "Epoch AI",
   "published": "2024-05-28",
   "about": "Estimates that training compute for frontier AI models grows about 4 to 5 times per year, and what that trend implies for forecasting",
   "explains": [

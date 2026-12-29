@@ -2,7 +2,7 @@
   "title": "Safety from Honesty in a Disinterested AI Predictor",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2606.29657",
       "words": 18811
     }
@@ -25,7 +25,6 @@
     "iulian-serban",
     "joumana-ghosn"
   ],
-  "platform": "arXiv",
   "published": "2026-06-28",
   "about": "Argues that a Scientist AI trained toward Bayesian posteriors can predict agents and consequences without pursuing goals of its own",
   "explains": [

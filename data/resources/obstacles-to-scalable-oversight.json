@@ -2,12 +2,12 @@
   "title": "Obstacles to Scalable Oversight",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1",
       "words": 8333
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/0ZdgARFNGFkyKAhlA0cYig",
       "minutes": 63
     }
@@ -16,7 +16,6 @@
     "geoffrey-irving",
     "yams"
   ],
-  "platform": "LessWrong",
   "published": "2026-12-16",
   "about": "Argues that scalable oversight must be designed to supervise superhuman AI, and lists the obstacles that debate and amplification face",
   "explains": [

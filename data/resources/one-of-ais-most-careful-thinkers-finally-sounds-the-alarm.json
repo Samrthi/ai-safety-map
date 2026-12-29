@@ -2,12 +2,12 @@
   "title": "One of AI’s most careful thinkers finally sounds the alarm | Paul Christiano (The Hinton Lectures)",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.substack.com/p/one-of-ais-most-careful-thinkers",
       "minutes": 119
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=aRvrREUmm5g",
       "minutes": 117
     }
@@ -15,7 +15,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-11-24",
   "about": "Paul Christiano's three Hinton Lectures on why AI could soon take control from humans, how training rewards cheating, and why more time is needed",
   "explains": [

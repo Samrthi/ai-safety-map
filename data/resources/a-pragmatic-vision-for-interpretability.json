@@ -2,12 +2,12 @@
   "title": "A Pragmatic Vision for Interpretability",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/StENzDcD3kpfGJssR/a-pragmatic-vision-for-interpretability",
       "words": 11157
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18320371-a-pragmatic-vision-for-interpretability-by-neel-nanda",
       "minutes": 64
     }
@@ -22,7 +22,6 @@
     "janos-kramar",
     "lewis-smith"
   ],
-  "platform": "Alignment Forum",
   "published": "2025-12-01",
   "about": "Argues for a pragmatic interpretability approach that picks problems by comparative advantage and prefers simple methods like probing and steering",
   "explains": [

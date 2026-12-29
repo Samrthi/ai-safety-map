@@ -2,7 +2,7 @@
   "title": "Don't accelerate problems you're trying to solve",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/4Pi3WhFb4jPphBzme/don-t-accelerate-problems-you-re-trying-to-solve",
       "words": 1584
     }
@@ -11,7 +11,6 @@
     "andrea-miotti",
     "remember"
   ],
-  "platform": "LessWrong",
   "published": "2023-02-15",
   "about": "Argues that AI safety researchers should not speed up public AI capabilities progress, even for alignment's sake",
   "explains": [],

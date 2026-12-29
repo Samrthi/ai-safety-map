@@ -2,7 +2,7 @@
   "title": "Systemic Risks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-risks/systemic-risks",
       "words": 4406
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How AI can cause sudden collapses or slow erosion in markets, information, power structures and human skills",
   "explains": [

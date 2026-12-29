@@ -2,12 +2,12 @@
   "title": "Policy on the AI Exponential",
   "links": [
     {
-      "type": "post",
+      "platform": "darioamodei.com",
       "url": "https://darioamodei.com/post/policy-on-the-ai-exponential",
       "words": 6239
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/policy-on-the-ai-exponential-by-dario",
       "minutes": 37
     }
@@ -15,7 +15,6 @@
   "by": [
     "dario-amodei"
   ],
-  "platform": "Dario Amodei",
   "published": "2026-06-10",
   "about": "Argues that slow democratic policymaking must catch up with fast AI progress, and proposes concrete government actions for frontier AI, jobs and civil liberties",
   "explains": [

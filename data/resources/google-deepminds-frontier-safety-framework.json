@@ -2,7 +2,7 @@
   "title": "Google DeepMind's Frontier Safety Framework",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Google DeepMind",
       "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
       "words": 8045
     }
@@ -10,7 +10,6 @@
   "by": [
     "google-deepmind"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-04-17",
   "about": "Google DeepMind's protocol for spotting and reducing severe risks from frontier AI models",
   "explains": [

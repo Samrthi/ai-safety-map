@@ -2,7 +2,7 @@
   "title": "A simple technical explanation of RLH(AI)F",
   "links": [
     {
-      "type": "post",
+      "platform": "Kairos.fm",
       "url": "https://kairos.fm/simple-technical-rlhaif/",
       "words": 2568
     }
@@ -10,7 +10,6 @@
   "by": [
     "li-lian-ang"
   ],
-  "platform": "Kairos.fm",
   "published": "2024-09-21",
   "about": "How large language models are refined with human feedback and with AI feedback, and where both fall short",
   "explains": [

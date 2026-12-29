@@ -2,7 +2,7 @@
   "title": "Open Problems in Cooperative AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2012.08630",
       "words": 18711
     }
@@ -17,7 +17,6 @@
     "kate-larson",
     "thore-graepel"
   ],
-  "platform": "arXiv",
   "published": "2020-12-15",
   "about": "Argues that cooperation problems are everywhere, so AI research should build cooperative abilities like communication and commitment",
   "explains": [

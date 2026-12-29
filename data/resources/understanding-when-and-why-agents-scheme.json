@@ -2,7 +2,7 @@
   "title": "Understanding when and why agents scheme",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/amYmcwCuyuCEZcrRm/understanding-when-and-why-agents-scheme",
       "words": 1178
     }
@@ -15,7 +15,6 @@
     "david-lindner",
     "lasr-labs"
   ],
-  "platform": "LessWrong",
   "published": "2026-03-21",
   "about": "Studies when and why LLM agents scheme, taking covert misaligned actions for self-preservation or resources under different incentives",
   "explains": [],

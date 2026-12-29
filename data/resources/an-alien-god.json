@@ -2,12 +2,12 @@
   "title": "An Alien God",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/pLRogvJLPPg6Mrvg4/an-alien-god",
       "words": 2478
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/131.2+Pt+L+An+Alien+God.mp3",
       "minutes": 18
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-11-02",
   "about": "Argues that evolution is a blind process with no foresight or designer, so its outcomes need not be benevolent",
   "explains": [

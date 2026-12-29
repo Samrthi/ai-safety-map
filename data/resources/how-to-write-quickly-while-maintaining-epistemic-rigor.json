@@ -2,7 +2,7 @@
   "title": "How To Write Quickly While Maintaining Epistemic Rigor",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Psr9tnQFuEXiuqGcR/how-to-write-quickly-while-maintaining-epistemic-rigor",
       "words": 1106
     }
@@ -10,7 +10,6 @@
   "by": [
     "john-wentworth"
   ],
-  "platform": "LessWrong",
   "published": "2021-08-28",
   "about": "Argues that writers can publish uncertain ideas quickly by describing how they reached a belief, showing their real confidence level",
   "explains": [

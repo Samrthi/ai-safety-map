@@ -2,15 +2,14 @@
   "title": "How AI Chips Are Made",
   "links": [
     {
-      "type": "website",
+      "platform": "chipsupplychain.org",
       "url": "https://chipsupplychain.org/"
     }
   ],
   "by": [
     "yashvardhan-sharma"
   ],
-  "platform": "Yashvardhan Sharma",
-  "published": "2026-12-25",
+  "published": null,
   "about": "How the AI chip supply chain works, from design software to fabs and packaging, and who controls each stage",
   "explains": [
     "semiconductor-supply-chain",

@@ -2,7 +2,7 @@
   "title": "Nearest unblocked strategy",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/w/nearest-unblocked-strategy",
       "words": 1911
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2015-04-06",
   "about": "Why patching AI behaviors one at a time fails: blocking a bad behavior makes a very similar one the next optimum, which evades the penalty",
   "explains": [

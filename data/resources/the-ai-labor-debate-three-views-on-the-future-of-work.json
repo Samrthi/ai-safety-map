@@ -2,7 +2,7 @@
   "title": "The AI Labor Debate: Three Views on the Future of Work",
   "links": [
     {
-      "type": "report",
+      "platform": "Carnegie",
       "url": "https://assets.carnegieendowment.org/files/Tawil_AI%20Labor%20Debate_final.pdf",
       "words": 9623
     }
@@ -10,7 +10,6 @@
   "by": [
     "teddy-tawil"
   ],
-  "platform": "Carnegie",
   "published": "2026-04",
   "about": "Sorts views on AI's effect on jobs into alarmed, patient and excited camps, and recommends labor data and wage insurance",
   "explains": [

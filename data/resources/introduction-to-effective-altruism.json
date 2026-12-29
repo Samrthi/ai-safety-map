@@ -2,7 +2,7 @@
   "title": "Introduction to Effective Altruism",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Centre for Effective Altruism",
       "url": "https://www.effectivealtruism.org/articles/introduction-to-effective-altruism",
       "words": 3283
     }
@@ -10,7 +10,6 @@
   "by": [
     "centre-for-effective-altruism"
   ],
-  "platform": "EA Forum",
   "published": "2022-08-01",
   "about": "Effective altruism, a field and community seeking the best ways to help others, with cause areas like pandemic prevention and global health",
   "explains": [

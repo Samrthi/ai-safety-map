@@ -2,7 +2,7 @@
   "title": "Rishi Sunak & Elon Musk: Talk AI, Tech & the Future",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=R2meHtrO1n8",
       "minutes": 51
     }
@@ -11,7 +11,6 @@
     "elon-musk",
     "rishi-sunak"
   ],
-  "platform": "YouTube",
   "published": "2023-11-03",
   "about": "Musk's view that superintelligence needs a government referee, and that AI will make jobs optional and bring abundance",
   "explains": [],

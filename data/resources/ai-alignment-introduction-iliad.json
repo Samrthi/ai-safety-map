@@ -2,7 +2,7 @@
   "title": "AI Alignment Introduction",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/alignment/ai-alignment-intro/",
       "words": 6258
     }
@@ -11,7 +11,6 @@
     "leon-lang",
     "margot-stakenborg"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-18",
   "about": "A reading guide for an intro to AI alignment, covering alignment targets, instrumental convergence, and timelines",
   "explains": [

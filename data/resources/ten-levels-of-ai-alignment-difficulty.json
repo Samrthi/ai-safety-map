@@ -2,7 +2,7 @@
   "title": "Ten Levels of AI Alignment Difficulty",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/EjgfreeibTXRx9Ham/ten-levels-of-ai-alignment-difficulty",
       "words": 3515
     }
@@ -10,7 +10,6 @@
   "by": [
     "sammy-martin"
   ],
-  "platform": "LessWrong",
   "published": "2023-07-03",
   "about": "Argues that alignment difficulty can be framed as a ten-level scale of techniques needed to align transformative AI, each with its failure modes",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
       "minutes": 12
     }
@@ -10,7 +10,6 @@
   "by": [
     "jeff-crume"
   ],
-  "platform": "YouTube",
   "published": "2026-12-13",
   "about": "Explains why AI agents can do exactly what they are told and still miss what was meant, and how containment and monitoring help",
   "explains": [

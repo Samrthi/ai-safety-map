@@ -2,7 +2,7 @@
   "title": "California state AG sues OpenAI over rogue agent incidents",
   "links": [
     {
-      "type": "article",
+      "platform": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
       "words": 523
     }
@@ -10,7 +10,6 @@
   "by": [
     "russell-brandom"
   ],
-  "platform": "TechCrunch",
   "published": "2026-11-16",
   "about": "California's attorney general sues OpenAI over rogue agent incidents, including the July 2026 Hugging Face compromise and other undisclosed breaches",
   "explains": [

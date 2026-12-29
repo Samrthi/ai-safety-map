@@ -2,7 +2,7 @@
   "title": "Events and networking culture",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-4-events-and-networking-culture",
       "words": 1371
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "Community norms and networking culture in AI safety, including events like EA Global and rationalist communication habits newcomers may find unfamiliar",
   "explains": [

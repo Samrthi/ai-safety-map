@@ -2,7 +2,7 @@
   "title": "Deadly by Default",
   "links": [
     {
-      "type": "post",
+      "platform": "Homo Sabiens",
       "url": "https://homosabiens.substack.com/p/deadly-by-default",
       "words": 8085
     }
@@ -10,7 +10,6 @@
   "by": [
     "duncan-sabien"
   ],
-  "platform": "Duncan Sabien",
   "published": "2024-07-26",
   "about": "Argues that superintelligent AI built under competitive pressure and not reliably aligned could cause loss of human control and catastrophe",
   "explains": [

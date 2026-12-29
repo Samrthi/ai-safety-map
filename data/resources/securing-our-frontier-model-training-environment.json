@@ -2,7 +2,7 @@
   "title": "Securing our frontier model training environment",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/securing-our-frontier-model-training-environment/",
       "words": 3159
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-10-23",
   "about": "How OpenAI hardens its training environments, and what red-teaming found about sandbox escapes and covert channels",
   "explains": [

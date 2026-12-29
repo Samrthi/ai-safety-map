@@ -2,7 +2,7 @@
   "title": "Intro to RL",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter2_rl/01_intro_rl/",
       "words": 641
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "Reinforcement learning basics: planning with MDPs and the Bellman equation, then temporal difference methods like SARSA and Q-learning",
   "explains": [

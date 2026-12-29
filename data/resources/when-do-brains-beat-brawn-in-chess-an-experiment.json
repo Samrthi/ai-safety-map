@@ -2,7 +2,7 @@
   "title": "When do \"brains beat brawn\" in Chess? An experiment",
   "links": [
     {
-      "type": "post",
+      "platform": "Timeline Topography Tales",
       "url": "https://titotal.substack.com/p/when-do-brains-beat-brawn-in-chess",
       "words": 2247
     }
@@ -10,7 +10,6 @@
   "by": [
     "titotal"
   ],
-  "platform": "titotal",
   "published": "2023-06-28",
   "about": "Tests how much material a strong human needs to beat Stockfish, arguing intelligence alone does not guarantee victory",
   "explains": [],

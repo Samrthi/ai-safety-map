@@ -2,7 +2,7 @@
   "title": "Intro to Mechanistic Interpretability: TransformerLens & induction circuits",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/02_intro_mech_interp/",
       "words": 939
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-23",
   "about": "How to use the TransformerLens library to study induction circuits in GPT-2 style transformers through attention, hooks and ablation",
   "explains": [

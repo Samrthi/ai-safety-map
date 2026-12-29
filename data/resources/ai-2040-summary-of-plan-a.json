@@ -2,7 +2,7 @@
   "title": "AI 2040: Summary of Plan A",
   "links": [
     {
-      "type": "website",
+      "platform": "ai-2040.com",
       "url": "https://ai-2040.com/summary",
       "words": 421
     }
@@ -15,7 +15,6 @@
     "ryan-greenblatt",
     "daniel-kokotajlo"
   ],
-  "platform": null,
   "published": "2026",
   "about": "Summarizes Plan A, a proposal to delay superintelligence until it is confirmed safe, backed by compute tracking and verification",
   "explains": [

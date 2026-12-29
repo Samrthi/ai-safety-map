@@ -2,7 +2,7 @@
   "title": "A Framework for the Private Governance of Frontier Artificial Intelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2504.11501",
       "words": 14666
     }
@@ -10,7 +10,6 @@
   "by": [
     "dean-w-ball"
   ],
-  "platform": "arXiv",
   "published": "2025-04-15",
   "about": "Argues for a hybrid public-private system where government-authorized bodies certify frontier AI developers in exchange for liability safe harbor",
   "explains": [],

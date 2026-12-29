@@ -2,7 +2,7 @@
   "title": "How do AI agents behave when facing human and AI adversaries?",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
       "words": 4725
     }
@@ -11,7 +11,6 @@
     "rowan-huang",
     "manish-shetty"
   ],
-  "platform": "METR",
   "published": "2026-12-11",
   "about": "Finds in three toy case studies that a frontier agent can beat a security professional at controlling a service and approaches novice humans at deception games",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Artificial General Intelligence's Five Hard National Security Problems",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/perspectives/PEA3691-4.html",
       "words": 4097
     }
@@ -11,7 +11,6 @@
     "jim-mitre",
     "joel-b-predd"
   ],
-  "platform": "RAND",
   "published": "2025-02-10",
   "about": "Argues that AGI raises five hard US national security problems, so strategy must adapt to deep uncertainty about when AGI arrives",
   "explains": [

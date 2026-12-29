@@ -2,14 +2,13 @@
   "title": "Superintelligence: Paths, Dangers, Strategies",
   "links": [
     {
-      "type": "book",
+      "platform": "Oxford University Press",
       "url": "https://global.oup.com/academic/product/superintelligence-9780199678112"
     }
   ],
   "by": [
     "nick-bostrom"
   ],
-  "platform": "Oxford University Press",
   "published": "2014",
   "about": "Argues that machine superintelligence could decide the fate of humanity, and asks how to make an intelligence explosion survivable",
   "explains": [],

@@ -2,11 +2,11 @@
   "title": "Foundation Model Transparency Index",
   "links": [
     {
-      "type": "website",
+      "platform": "Stanford CRFM",
       "url": "https://crfm.stanford.edu/fmti/"
     },
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2310.12941",
       "words": 53515
     }
@@ -14,7 +14,6 @@
   "by": [
     "stanford-crfm"
   ],
-  "platform": "Stanford CRFM",
   "published": "2023-10",
   "about": "Finds that foundation model developers became less transparent in 2025, scoring 13 companies on 100 indicators with a mean of 41, down 17 points",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Khanna to introduce AI safety bill with ban on 'recursive' technology until safeguards exist",
   "links": [
     {
-      "type": "article",
+      "platform": "CNBC",
       "url": "https://www.cnbc.com/2026/09/28/khanna-ai-safety-bill.html",
       "words": 749
     }
@@ -10,7 +10,6 @@
   "by": [
     "garrett-downs"
   ],
-  "platform": "CNBC",
   "published": "2026-09-28",
   "about": "Reports on a planned US bill that would ban recursively self-improving AI until there are federal safeguards, and create an agency that licenses AI",
   "explains": [

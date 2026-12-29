@@ -2,14 +2,13 @@
   "title": "A Treatise of Human Nature",
   "links": [
     {
-      "type": "book",
+      "platform": "Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/4705"
     }
   ],
   "by": [
     "david-hume"
   ],
-  "platform": "Project Gutenberg",
   "published": "1739",
   "about": "Argues that passions drive behavior, and that our belief in cause and effect rests on habit",
   "explains": [

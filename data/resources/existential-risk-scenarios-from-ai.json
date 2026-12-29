@@ -2,7 +2,7 @@
   "title": "Existential Risk Scenarios from AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIT AI Risk Repository",
       "url": "https://airisk.mit.edu/existential-risks",
       "words": 27086
     }
@@ -29,7 +29,6 @@
     "kun-zhao",
     "otto-barten"
   ],
-  "platform": "MIT AI Risk Repository",
   "published": "2026",
   "about": "Maps 95 published AI existential risk scenarios into eight families of causal pathways to guide intervention and assessment",
   "explains": [

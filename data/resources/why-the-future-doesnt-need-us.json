@@ -2,12 +2,12 @@
   "title": "Why the Future Doesn't Need Us",
   "links": [
     {
-      "type": "article",
+      "platform": "WIRED",
       "url": "https://www.wired.com/2000/04/joy-2/",
       "words": 12055
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/1XfEAl4Vm2Zp5O7slnrI0u",
       "minutes": 73
     }
@@ -15,7 +15,6 @@
   "by": [
     "bill-joy"
   ],
-  "platform": "WIRED",
   "published": "2000-04-01",
   "about": "Argues that self-replicating genetics, nanotechnology and robotics threaten human extinction, and calls for relinquishing dangerous research",
   "explains": [

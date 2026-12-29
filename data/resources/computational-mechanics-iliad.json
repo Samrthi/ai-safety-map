@@ -2,7 +2,7 @@
   "title": "Computational Mechanics",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/interpretability/computational-mechanics/",
       "words": 6735
     }
@@ -12,7 +12,6 @@
     "adam-shai",
     "paul-riechers"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-27",
   "about": "Course module on computational mechanics, hidden Markov models and belief states, and whether transformers encode belief-state geometry",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Reasoning Transparency",
   "links": [
     {
-      "type": "post",
+      "platform": "Coefficient Giving",
       "url": "https://www.openphilanthropy.org/research/reasoning-transparency/",
       "words": 5131
     }
@@ -10,7 +10,6 @@
   "by": [
     "luke-muehlhauser"
   ],
-  "platform": "Coefficient Giving",
   "published": "2017-12-01",
   "about": "How analysts should write so readers can judge the evidence and update, including how to express confidence in claims",
   "explains": [

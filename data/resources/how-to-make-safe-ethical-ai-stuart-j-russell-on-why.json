@@ -2,7 +2,7 @@
   "title": "How to Make Safe & Ethical AI: Stuart J. Russell on Why Artificial Intelligence Must Support Human Interests",
   "links": [
     {
-      "type": "post",
+      "platform": "The Rockefeller Foundation",
       "url": "https://www.rockefellerfoundation.org/bellagio-breakthroughs/how-to-make-a-safe-ethical-ai/",
       "words": 1463
     }
@@ -10,7 +10,6 @@
   "by": [
     "the-rockefeller-foundation"
   ],
-  "platform": "The Rockefeller Foundation",
   "published": "2026-11-24",
   "about": "Argues that AI must be safe and controllable, and that licensing-style regulation of AI is needed",
   "explains": [

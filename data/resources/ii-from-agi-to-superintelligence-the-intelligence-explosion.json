@@ -2,7 +2,7 @@
   "title": "II. From AGI to Superintelligence: the Intelligence Explosion",
   "links": [
     {
-      "type": "website",
+      "platform": "situational-awareness.ai",
       "url": "https://situational-awareness.ai/from-agi-to-superintelligence/",
       "words": 9142
     }
@@ -10,7 +10,6 @@
   "by": [
     "leopold-aschenbrenner"
   ],
-  "platform": "Leopold Aschenbrenner",
   "published": "2024-05-29",
   "about": "Argues that automating AI research could trigger an intelligence explosion, quickly taking AGI to vastly superhuman AI",
   "explains": [

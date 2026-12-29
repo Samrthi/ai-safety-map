@@ -2,12 +2,12 @@
   "title": "The Urgency of Interpretability",
   "links": [
     {
-      "type": "post",
+      "platform": "darioamodei.com",
       "url": "https://www.darioamodei.com/post/the-urgency-of-interpretability",
       "words": 5723
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/the-urgency-of-interpretability-by",
       "minutes": 32
     }
@@ -15,7 +15,6 @@
   "by": [
     "dario-amodei"
   ],
-  "platform": "Dario Amodei",
   "published": "2025-04-24",
   "about": "Argues that interpretability must mature before powerful AI arrives, and that researchers and governments can speed it up",
   "explains": [

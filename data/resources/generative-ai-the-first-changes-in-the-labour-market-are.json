@@ -2,7 +2,7 @@
   "title": "Generative AI: the first changes in the labour market are affecting young people",
   "links": [
     {
-      "type": "post",
+      "platform": "Banque de France",
       "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people",
       "words": 1549
     }
@@ -14,7 +14,6 @@
     "simon-bunel",
     "oscar-degos"
   ],
-  "platform": "Banque de France",
   "published": "2026-10-08",
   "about": "Early French evidence that generative AI is reducing permanent hiring of young workers in exposed jobs",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Introduction",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/introduction",
       "words": 649
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Maps what AI can do now, why progress has been fast through scaling, and how timelines and takeoff shape safety planning",
   "explains": [

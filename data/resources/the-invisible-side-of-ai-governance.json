@@ -2,12 +2,12 @@
   "title": "The Invisible Side of AI Governance",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/AWKkDLDnShemNCSzZ/the-invisible-side-of-ai-governance",
       "words": 4531
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19392326-the-invisible-side-of-ai-governance-by-charbel-raphael",
       "minutes": 28
     }
@@ -15,7 +15,6 @@
   "by": [
     "charbel-raphael-segerie"
   ],
-  "platform": "LessWrong",
   "published": "2026-06-20",
   "about": "Argues that much impactful AI governance happens as invisible insider work, and weighs it against visible outside advocacy",
   "explains": [

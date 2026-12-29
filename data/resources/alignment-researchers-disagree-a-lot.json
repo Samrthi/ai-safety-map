@@ -2,7 +2,7 @@
   "title": "Alignment researchers disagree a lot",
   "links": [
     {
-      "type": "post",
+      "platform": "Planned Obsolescence",
       "url": "https://www.planned-obsolescence.org/p/disagreement-in-alignment",
       "words": 761
     }
@@ -10,7 +10,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "Planned Obsolescence",
   "published": "2023-03-26",
   "about": "Explains why AI alignment research is pre-paradigmatic and full of disagreement, including differing views on takeover risk",
   "explains": [

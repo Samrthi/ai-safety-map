@@ -2,7 +2,7 @@
   "title": "A Pascal's Wager for AI Doomers (16 Apr 2026)",
   "links": [
     {
-      "type": "post",
+      "platform": "Pluralistic",
       "url": "https://pluralistic.net/2026/04/16/pascals-wager/",
       "words": 2641
     }
@@ -10,7 +10,6 @@
   "by": [
     "cory-doctorow"
   ],
-  "platform": "Pluralistic",
   "published": "2026-04-16",
   "about": "Argues that AI doom worries distract from present harms and that existential risk is a Pascal's wager",
   "explains": [],

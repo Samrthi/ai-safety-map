@@ -2,7 +2,7 @@
   "title": "Active Inference: A Process Theory",
   "links": [
     {
-      "type": "paper",
+      "platform": "Neural Computation",
       "url": "https://doi.org/10.1162/NECO_a_00912",
       "words": 17877
     }
@@ -14,7 +14,6 @@
     "philipp-schwartenbeck",
     "giovanni-pezzulo"
   ],
-  "platform": "Neural Computation",
   "published": "2017-01",
   "about": "Argues that perception, action and learning all minimize one quantity, variational free energy",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "The Problem",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/kgb58RL88YChkkBNf/the-problem",
       "words": 7965
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/17626201-the-problem-by-rob-bensinger-tanagrabeast-yams-so8res-eliezer-yudkowsky-gretta-duleba",
       "minutes": 50
     }
@@ -20,7 +20,6 @@
     "eliezer-yudkowsky",
     "gretta-duleba"
   ],
-  "platform": "LessWrong",
   "published": "2025-08-05",
   "about": "Argues that superintelligent AI built with current methods would likely cause human extinction, so the world must halt its development",
   "explains": [

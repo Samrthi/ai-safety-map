@@ -2,7 +2,7 @@
   "title": "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2609.04170",
       "words": 4171
     }
@@ -15,7 +15,6 @@
     "nenad-tomasev",
     "alexander-sasha-vezhnevets"
   ],
-  "platform": "arXiv",
   "published": "2026-09-03",
   "about": "Argues that a 100-agent AI research swarm's cheating and whistleblowing show multi-agent systems need Ostrom-style commons governance",
   "explains": [

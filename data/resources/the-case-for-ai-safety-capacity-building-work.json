@@ -2,12 +2,12 @@
   "title": "The case for AI safety capacity-building work",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/rAqKSSXankvys2Fzu/the-case-for-ai-safety-capacity-building-work",
       "words": 7047
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6qWnHJaKKafldQ6iVS0b91",
       "minutes": 42
     }
@@ -15,7 +15,6 @@
   "by": [
     "asya-bergal"
   ],
-  "platform": "EA Forum",
   "published": "2026-03-10",
   "about": "Argues that building the AI safety talent pipeline is highly impactful, and that experienced staff should found or join such groups",
   "explains": [],

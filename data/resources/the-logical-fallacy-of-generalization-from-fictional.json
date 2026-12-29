@@ -2,12 +2,12 @@
   "title": "The Logical Fallacy of Generalization from Fictional Evidence",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/rHBdcHGLJ7KvLJQPk/the-logical-fallacy-of-generalization-from-fictional",
       "words": 1862
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/094+The+Logical+Fallacy+of+Generalization+from+Fictional+Evidence.mp3",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-10-16",
   "about": "Argues that fictional AI stories like The Terminator distort how people reason about advanced AI",
   "explains": [

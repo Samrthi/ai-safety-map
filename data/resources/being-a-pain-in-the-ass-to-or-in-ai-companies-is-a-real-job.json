@@ -2,12 +2,12 @@
   "title": "Being a pain in the ass to (or in) AI companies is a real job now | Rob Wiblin",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/hold-frontier-ai-companies-accountable/",
       "minutes": 29
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=YX-yelkbuVU",
       "minutes": 29
     }
@@ -15,7 +15,6 @@
   "by": [
     "robert-wiblin"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-11-03",
   "about": "Argues that insiders, journalists and advocates should hold AI companies to account, with criticism of Anthropic, OpenAI and Google DeepMind and ways to apply pressure",
   "explains": [

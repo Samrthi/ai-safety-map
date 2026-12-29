@@ -2,7 +2,7 @@
   "title": "Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2407.04694",
       "words": 30318
     }
@@ -18,7 +18,6 @@
     "alexander-meinke",
     "owain-evans"
   ],
-  "platform": "arXiv",
   "published": "2024-07-05",
   "about": "Tests whether LLMs know they are LLMs and act on it, using a 13,000-question benchmark; models score above chance but below humans",
   "explains": [

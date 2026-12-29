@@ -2,12 +2,12 @@
   "title": "On DeepSeek and Export Controls",
   "links": [
     {
-      "type": "post",
+      "platform": "darioamodei.com",
       "url": "https://darioamodei.com/post/on-deepseek-and-export-controls",
       "words": 3466
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/on-deepseek-and-export-controls-by",
       "minutes": 21
     }
@@ -15,7 +15,6 @@
   "by": [
     "dario-amodei"
   ],
-  "platform": "Dario Amodei",
   "published": "2025-01",
   "about": "Argues that DeepSeek's V3 and R1 releases do not weaken the case for US chip export controls against China",
   "explains": [

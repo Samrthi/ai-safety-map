@@ -2,7 +2,7 @@
   "title": "A Toy Model of Mechanistic (Un)Faithfulness",
   "links": [
     {
-      "type": "post",
+      "platform": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/2025/faithfulness-toy-model/index.html",
       "words": 2871
     }
@@ -10,7 +10,6 @@
   "by": [
     "chris-olah"
   ],
-  "platform": "Transformer Circuits",
   "published": "2025-08-07",
   "about": "Asks whether sparse replacements for model parts learn the same mechanisms as the original model",
   "explains": [

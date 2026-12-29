@@ -2,7 +2,7 @@
   "title": "Claude's character",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/claude-character",
       "words": 1676
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2024-06-08",
   "about": "How Claude's character is trained during post-training, and why character counts as a core alignment goal",
   "explains": [

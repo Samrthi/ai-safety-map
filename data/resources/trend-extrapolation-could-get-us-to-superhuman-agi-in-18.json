@@ -2,12 +2,12 @@
   "title": "Trend extrapolation could get us to superhuman AGI in 18 months",
   "links": [
     {
-      "type": "post",
+      "platform": "benjamintodd.org",
       "url": "https://benjamintodd.org/p/ai-trend-extrapolation",
       "words": 3443
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=S-wANWKwqa0",
       "minutes": 16
     }
@@ -15,7 +15,6 @@
   "by": [
     "benjamin-todd"
   ],
-  "platform": "Benjamin Todd",
   "published": "2026-11-13",
   "about": "Argues that continuing the trends of the last four years leads to human-level AI workers within a few years and to superhuman AI soon after",
   "explains": [

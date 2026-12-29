@@ -2,12 +2,12 @@
   "title": "How might we safely pass the buck to AI?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/TTFsKxQThrqgWeXYJ/how-might-we-safely-pass-the-buck-to-ai",
       "words": 9178
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6PN9JgciKZbVDUJLFlFBx7",
       "minutes": 72
     }
@@ -15,7 +15,6 @@
   "by": [
     "joshua-clymer"
   ],
-  "platform": "LessWrong",
   "published": "2025-02-19",
   "about": "Argues that AI developers can safely hand alignment research to AI agents once those agents prove more capable and trustworthy than human researchers",
   "explains": [

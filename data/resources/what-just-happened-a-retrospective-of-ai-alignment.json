@@ -2,12 +2,12 @@
   "title": "What just happened? A retrospective of AI alignment",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/9RL9MuGZjzm4q3gKG/what-just-happened-a-retrospective-of-ai-alignment",
       "words": 5698
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19621637-what-just-happened-a-retrospective-of-ai-alignment-by-richard_ngo",
       "minutes": 30
     }
@@ -15,7 +15,6 @@
   "by": [
     "richard-ngo"
   ],
-  "platform": "LessWrong",
   "published": "2026-08-09",
   "about": "Argues that AI alignment drifted from science toward engineering, prestige and power, and critiques its funding and habits",
   "explains": [

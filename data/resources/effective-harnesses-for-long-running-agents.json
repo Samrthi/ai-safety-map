@@ -2,7 +2,7 @@
   "title": "Effective harnesses for long-running agents",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://anthropic.com/engineering/effective-harnesses-for-long-running-agents",
       "words": 2053
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2025-11-26",
   "about": "How to structure long-running AI coding agents so they make steady progress across many context windows",
   "explains": [

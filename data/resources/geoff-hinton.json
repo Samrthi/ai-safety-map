@@ -2,7 +2,7 @@
   "title": "Geoff Hinton: On Radiology",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=2HMPRXstSvQ",
       "minutes": 1
     }
@@ -10,7 +10,6 @@
   "by": [
     "geoffrey-hinton"
   ],
-  "platform": "YouTube",
   "published": "2016-11-24",
   "about": "Claims that we should stop training radiologists because deep learning will outperform them within five to ten years",
   "explains": [],

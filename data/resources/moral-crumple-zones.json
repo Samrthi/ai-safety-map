@@ -2,7 +2,7 @@
   "title": "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction",
   "links": [
     {
-      "type": "paper",
+      "platform": "Engaging Science, Technology, and Society",
       "url": "https://doi.org/10.17351/ests2019.260",
       "words": 1559
     }
@@ -10,7 +10,6 @@
   "by": [
     "madeleine-clare-elish"
   ],
-  "platform": "Engaging Science, Technology, and Society",
   "published": "2019-03-23",
   "about": "Argues that blame for accidents in automated systems often falls on the nearby human operator, who has limited control",
   "explains": [

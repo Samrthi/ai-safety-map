@@ -2,12 +2,12 @@
   "title": "Taking AI Welfare Seriously",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2411.00986",
       "words": 24732
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/61ZB2BjfYJcJj9HfSCJXDY",
       "minutes": 140
     }
@@ -24,7 +24,6 @@
     "jonathan-birch",
     "david-chalmers"
   ],
-  "platform": "arXiv",
   "published": "2024-11-04",
   "about": "Argues that near-future AI may be conscious or robustly agentic, so AI welfare and moral patienthood need attention now",
   "explains": [

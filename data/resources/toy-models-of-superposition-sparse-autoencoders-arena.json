@@ -2,7 +2,7 @@
   "title": "Toy Models of Superposition & Sparse Autoencoders",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/34_superposition/",
       "words": 1999
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "Explains superposition and sparse autoencoders for interpreting neural networks, using toy models and feature geometry",
   "explains": [

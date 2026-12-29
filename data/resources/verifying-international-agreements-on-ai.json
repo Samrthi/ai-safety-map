@@ -2,7 +2,7 @@
   "title": "Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2507.15916",
       "words": 36803
     }
@@ -14,7 +14,6 @@
     "miles-brundage",
     "lennart-heim"
   ],
-  "platform": "arXiv",
   "published": "2025-07-21",
   "about": "Argues that six independent verification layers, from AI chips to personnel programs, could let states check compliance with AI agreements",
   "explains": [

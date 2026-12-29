@@ -2,7 +2,7 @@
   "title": "Organizational Risks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/organizational-risks",
       "words": 4327
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How accidents happen in organizations even without competition or bad actors, and how safety culture can reduce them",
   "explains": [

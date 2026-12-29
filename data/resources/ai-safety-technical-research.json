@@ -2,7 +2,7 @@
   "title": "AI safety technical research",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/career-reviews/ai-safety-technical-research/",
       "words": 10189
     }
@@ -10,7 +10,6 @@
   "by": [
     "benjamin-hilton"
   ],
-  "platform": "80,000 Hours",
   "published": "2023-06-19",
   "about": "Why technical AI safety research matters, what the work involves, the main approaches, and how to enter the field",
   "explains": [

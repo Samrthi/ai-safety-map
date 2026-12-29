@@ -2,7 +2,7 @@
   "title": "Interpretability team priorities update",
   "links": [
     {
-      "type": "post",
+      "platform": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/2026/priorities-update/",
       "words": 1647
     }
@@ -10,7 +10,6 @@
   "by": [
     "jack-lindsey"
   ],
-  "platform": "Transformer Circuits",
   "published": "2026-12-03",
   "about": "Why interpretability research is now needed for present-day safety, such as monitoring models and alignment investigations, and what Anthropic's team works on next",
   "explains": [

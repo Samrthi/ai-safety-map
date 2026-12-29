@@ -2,12 +2,12 @@
   "title": "The Memetics of AI Successionism",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/XFDjzKXZqKdvZ2QKL/the-memetics-of-ai-successionism",
       "words": 3038
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18110719-the-memetics-of-ai-successionism-by-jan_kulveit",
       "minutes": 21
     }
@@ -15,7 +15,6 @@
   "by": [
     "jan-kulveit"
   ],
-  "platform": "LessWrong",
   "published": "2025-10-28",
   "about": "Explains how successionist ideas, which frame AI replacing humanity as desirable or inevitable, spread, and proposes defenses against them",
   "explains": [

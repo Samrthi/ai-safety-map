@@ -2,7 +2,7 @@
   "title": "The Artilect War",
   "links": [
     {
-      "type": "paper",
+      "platform": "AGI-08 conference",
       "url": "https://agi-conf.org/2008/artilectwar.pdf",
       "words": 3765
     }
@@ -10,7 +10,6 @@
   "by": [
     "hugo-de-garis"
   ],
-  "platform": "AGI-08 conference",
   "published": "2008",
   "about": "Argues that humanity will split into Cosmists, Terrans and Cyborgs over godlike superintelligent machines, risking a war that could kill billions",
   "explains": [

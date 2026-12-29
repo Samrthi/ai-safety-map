@@ -2,7 +2,7 @@
   "title": "Instrumental Convergence",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/power-seeking/",
       "words": 4918
     }
@@ -10,7 +10,6 @@
   "by": [
     "leon-lang"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-30",
   "about": "Formalizes power-seeking in Markov decision processes and proves when trained agents tend to seek power for most reward functions",
   "explains": [

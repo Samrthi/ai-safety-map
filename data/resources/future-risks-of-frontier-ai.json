@@ -2,7 +2,7 @@
   "title": "Future Risks of Frontier AI",
   "links": [
     {
-      "type": "report",
+      "platform": "GOV.UK",
       "url": "https://assets.publishing.service.gov.uk/media/653bc393d10f3500139a6ac5/future-risks-of-frontier-ai-annex-a.pdf",
       "words": 14921
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-government"
   ],
-  "platform": "GOV.UK",
   "published": "2023-10",
   "about": "Surveys current and future frontier AI capabilities and risks, and sketches five scenarios for 2030 to inform policymakers",
   "explains": [

@@ -2,14 +2,13 @@
   "title": "Capital in the Twenty-First Century",
   "links": [
     {
-      "type": "book",
+      "platform": "Harvard University Press",
       "url": "https://www.hup.harvard.edu/books/9780674979857"
     }
   ],
   "by": [
     "thomas-piketty"
   ],
-  "platform": "Harvard University Press",
   "published": "2013",
   "about": "Argues that wealth and income become more unequal when returns on capital outpace economic growth",
   "explains": [

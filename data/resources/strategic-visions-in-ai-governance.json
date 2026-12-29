@@ -2,7 +2,7 @@
   "title": "Strategic Visions in AI Governance",
   "links": [
     {
-      "type": "post",
+      "platform": "oscardelaney.substack.com",
       "url": "https://oscardelaney.substack.com/p/strategic-visions-in-ai-governance",
       "words": 2917
     }
@@ -10,7 +10,6 @@
   "by": [
     "oscar-delaney"
   ],
-  "platform": "Oscar Delaney",
   "published": "2026-01-29",
   "about": "Summarizes nine strategic visions for governing the transition to superintelligence and the cruxes that decide between them",
   "explains": [

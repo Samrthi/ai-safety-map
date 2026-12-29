@@ -2,7 +2,7 @@
   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
   "links": [
     {
-      "type": "post",
+      "platform": "UK AISI",
       "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
       "words": 1464
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-ai-security-institute"
   ],
-  "platform": "UK AISI",
   "published": "2026-12-08",
   "about": "Finds that the open-weight Kimi K3.1 Pro performs comparably to the closed Claude Mythos 5 on offensive cyber ranges",
   "explains": [],

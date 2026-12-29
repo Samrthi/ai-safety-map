@@ -2,7 +2,7 @@
   "title": "AI Safety Communication Tips",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/tN73bSLeXWfiiCw7a/ai-safety-communication-tips",
       "words": 1251
     }
@@ -10,7 +10,6 @@
   "by": [
     "brett-bricker"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-30",
   "about": "Practical tips from a communication scholar on how AI safety researchers can reach public audiences",
   "explains": [

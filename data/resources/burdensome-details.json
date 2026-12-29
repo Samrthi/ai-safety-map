@@ -2,12 +2,12 @@
   "title": "Burdensome Details",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Yq6aA4M3JKWaQepPJ/burdensome-details",
       "words": 1270
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/006+Burdensome+Details.mp3",
       "minutes": 9
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-09-20",
   "about": "Argues that each added detail lowers a forecast's probability, and explains the conjunction fallacy that makes people miss this",
   "explains": [

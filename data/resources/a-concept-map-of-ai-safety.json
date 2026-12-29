@@ -2,14 +2,13 @@
   "title": "A concept map of AI safety",
   "links": [
     {
-      "type": "website",
+      "platform": "Safe AI Germany",
       "url": "https://safeaigermany.org/concept-map/"
     }
   ],
   "by": [
     "david-williams-king"
   ],
-  "platform": "Safe AI Germany",
   "published": null,
   "about": "Sorts the core concepts of AI safety into foundations, threat models, alignment approaches, evaluation and governance, with key texts and open problems for each",
   "explains": [

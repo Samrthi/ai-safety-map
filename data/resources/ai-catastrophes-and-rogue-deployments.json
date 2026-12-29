@@ -2,12 +2,12 @@
   "title": "AI catastrophes and rogue deployments",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://redwoodresearch.substack.com/p/ai-catastrophes-and-rogue-deployments",
       "words": 2338
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/15341950-ai-catastrophes-and-rogue-deployments-by-buck",
       "minutes": 15
     }
@@ -15,7 +15,6 @@
   "by": [
     "buck-shlegeris"
   ],
-  "platform": "Redwood Research",
   "published": "2024-06-03",
   "about": "Argues that AI catastrophes should be classified by whether they involve a rogue deployment, a model run without its safety measures",
   "explains": [

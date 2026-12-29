@@ -2,7 +2,7 @@
   "title": "The Economics of Recursive Self-Improvement",
   "links": [
     {
-      "type": "paper",
+      "platform": "elasticity.institute",
       "url": "https://elasticity.institute/rsi-paper.pdf",
       "words": 10993
     }
@@ -18,7 +18,6 @@
     "parker-whitfill",
     "cheryl-wu"
   ],
-  "platform": null,
   "published": "2026-07-13",
   "about": "Models when AI improving AI research leads to self-sustaining acceleration, and checks the conditions with data on progress",
   "explains": [

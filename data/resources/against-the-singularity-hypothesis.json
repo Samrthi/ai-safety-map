@@ -2,7 +2,7 @@
   "title": "Against the singularity hypothesis",
   "links": [
     {
-      "type": "paper",
+      "platform": "Philosophical Studies",
       "url": "https://doi.org/10.1007/s11098-024-02143-5",
       "words": 11859
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-thorstad"
   ],
-  "platform": "Philosophical Studies",
   "published": "2024-05-10",
   "about": "Argues that the case for an intelligence explosion rests on growth assumptions with little support, and that its philosophical defenses fail",
   "explains": [

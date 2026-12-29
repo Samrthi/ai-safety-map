@@ -2,7 +2,7 @@
   "title": "Which AI harms & risks will mobilise the public to act?",
   "links": [
     {
-      "type": "report",
+      "platform": "Social Change Lab",
       "url": "https://www.socialchangelab.org/research/which-ai-harms-and-risks.html",
       "words": 490
     }
@@ -13,7 +13,6 @@
     "ben-kenward",
     "sam-nadel"
   ],
-  "platform": "Social Change Lab",
   "published": "2026",
   "about": "Which AI harms, such as warfare or bias, best raise public concern and willingness to act",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Augmenting Human Intellect: A Conceptual Framework",
   "links": [
     {
-      "type": "report",
+      "platform": "Doug Engelbart Institute",
       "url": "https://www.dougengelbart.org/content/view/138",
       "words": 44769
     }
@@ -10,7 +10,6 @@
   "by": [
     "douglas-engelbart"
   ],
-  "platform": "Doug Engelbart Institute",
   "published": "1962",
   "about": "Argues that computer-based augmentation can raise human intellectual effectiveness, and proposes a framework and research program to test it",
   "explains": [

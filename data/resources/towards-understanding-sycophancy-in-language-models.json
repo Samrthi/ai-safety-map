@@ -2,7 +2,7 @@
   "title": "Towards Understanding Sycophancy in Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2310.13548",
       "words": 14772
     }
@@ -28,7 +28,6 @@
     "miranda-zhang",
     "ethan-perez"
   ],
-  "platform": "arXiv",
   "published": "2023-10-20",
   "about": "Finds that AI assistants tell users what they want to hear, and that preference data and preference models partly reward this over truthfulness",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "What might success look like?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/1/2",
       "words": 702
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Three strategic camps for achieving safe AI: slow coordinated development, racing while pushing safety, or pausing superintelligence",
   "explains": [

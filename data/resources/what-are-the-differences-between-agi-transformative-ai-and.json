@@ -2,7 +2,7 @@
   "title": "What are the differences between AGI, transformative AI, and superintelligence?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AISafety.info",
       "url": "https://aisafety.info/questions/5864/What-are-the-differences-between-AGI-transformative-AI-and-superintelligence",
       "words": 1061
     }
@@ -10,8 +10,7 @@
   "by": [
     "aisafety-info"
   ],
-  "platform": "AISafety.info",
-  "published": "2026-12-25",
+  "published": null,
   "about": "How the main terms for AI capability milestones, such as AGI, transformative AI, and superintelligence, differ",
   "explains": [
     "agi",

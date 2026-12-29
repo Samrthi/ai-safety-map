@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence Research Needs Responsible Publication Norms",
   "links": [
     {
-      "type": "article",
+      "platform": "Lawfare",
       "url": "https://www.lawfaremedia.org/article/artificial-intelligence-research-needs-responsible-publication-norms",
       "words": 2094
     }
@@ -10,7 +10,6 @@
   "by": [
     "rebecca-crootof"
   ],
-  "platform": "Lawfare",
   "published": "2019-10-24",
   "about": "Argues that AI researchers need shared norms for when to withhold or limit releasing powerful models",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Moral status of digital minds",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/moral-status-digital-minds/",
       "words": 17319
     }
@@ -10,7 +10,6 @@
   "by": [
     "cody-fenwick"
   ],
-  "platform": "80,000 Hours",
   "published": "2024-09-11",
   "about": "Argues that the moral status of possibly conscious AI systems is a pressing, neglected problem that needs research and policy attention",
   "explains": [

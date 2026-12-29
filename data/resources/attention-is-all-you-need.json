@@ -2,7 +2,7 @@
   "title": "Attention Is All You Need",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1706.03762",
       "words": 4301
     }
@@ -17,7 +17,6 @@
     "lukasz-kaiser",
     "illia-polosukhin"
   ],
-  "platform": "arXiv",
   "published": "2017-06-12",
   "about": "Introduces the Transformer, a sequence model built only on self-attention, which beats recurrent and convolutional models on translation",
   "explains": [

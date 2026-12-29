@@ -2,7 +2,7 @@
   "title": "No Easy Eutopia: Why Great Futures Are Hard to Achieve",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/no-easy-eutopia",
       "words": 11285
     }
@@ -11,7 +11,6 @@
     "william-macaskill",
     "fin-moorhouse"
   ],
-  "platform": "Forethought",
   "published": "2025-08-03",
   "about": "Argues that most plausible moral views make a near-best future hard to reach, so good futures are fragile and narrow targets",
   "explains": [

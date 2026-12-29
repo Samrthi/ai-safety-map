@@ -2,7 +2,7 @@
   "title": "2026 Report: Executive Summary",
   "links": [
     {
-      "type": "report",
+      "platform": "International AI Safety Report",
       "url": "https://internationalaisafetyreport.org/publication/2026-report-executive-summary",
       "words": 1473
     }
@@ -10,7 +10,6 @@
   "by": [
     "yoshua-bengio"
   ],
-  "platform": "International AI Safety Report",
   "published": "2026-02-03",
   "about": "How uneven progress in general-purpose AI creates misuse, malfunction and systemic risks, and how these risks are managed",
   "explains": [

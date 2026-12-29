@@ -2,12 +2,12 @@
   "title": "Value is Fragile",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/GNnHHmm8EzePmKzPk/value-is-fragile",
       "words": 1835
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/279+Value+is+Fragile.mp3",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2009-01-29",
   "about": "Argues that human values are complex and fragile, so a future without faithfully inherited human morals would be valueless",
   "explains": [

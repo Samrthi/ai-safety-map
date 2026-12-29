@@ -2,12 +2,12 @@
   "title": "AIs can now often do massive easy-to-verify SWE tasks",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/ais-can-now-often-do-massive-easy",
       "words": 5070
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6Ai8i2Ypr0VWPSZfF0xCMF",
       "minutes": 29
     }
@@ -15,7 +15,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "Redwood Research",
   "published": "2026-04-07",
   "about": "Why Ryan Greenblatt shortened his AI timelines, based on fast gains in AI performance on easy-to-verify software tasks",
   "explains": [

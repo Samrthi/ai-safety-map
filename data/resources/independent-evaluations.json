@@ -2,7 +2,7 @@
   "title": "Independent Evaluations",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/ai-governance/1/2",
       "words": 365
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "How AI models are evaluated, covering safety evaluation types, the external validity gap, and independent time horizon and capability tracking",
   "explains": [

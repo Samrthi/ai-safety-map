@@ -2,7 +2,7 @@
   "title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2501.16946",
       "words": 12528
     }
@@ -15,7 +15,6 @@
     "david-krueger",
     "david-duvenaud"
   ],
-  "platform": "arXiv",
   "published": "2025-01-28",
   "about": "Argues that gradual AI progress, without any sudden takeover, could slowly erode human influence and cause an irreversible catastrophe",
   "explains": [

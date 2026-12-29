@@ -2,12 +2,12 @@
   "title": "How to Align AI: Put It in a Sandwich",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=5mco9zAamRk",
       "minutes": 15
     },
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/rzCF2T7iLPEgNa59Y/rational-animations-video-about-scalable-oversight-and",
       "words": 2624
     }
@@ -15,7 +15,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2025-07-06",
   "about": "How scalable oversight lets humans supervise AI that may become smarter than them, and how sandwiching tests this with non-experts",
   "explains": [

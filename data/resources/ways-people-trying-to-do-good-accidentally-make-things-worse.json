@@ -2,7 +2,7 @@
   "title": "Ways people trying to do good accidentally make things worse, and how to avoid them",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/articles/accidental-harm/",
       "words": 7125
     }
@@ -10,7 +10,6 @@
   "by": [
     "robert-wiblin"
   ],
-  "platform": "80,000 Hours",
   "published": "2018-10-16",
   "about": "Six ways people trying to do good can accidentally make things worse, and how to reduce those risks in fragile fields",
   "explains": [

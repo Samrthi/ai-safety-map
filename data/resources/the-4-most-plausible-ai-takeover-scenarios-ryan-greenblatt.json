@@ -2,12 +2,12 @@
   "title": "The 4 Most Plausible AI Takeover Scenarios | Ryan Greenblatt, Chief Scientist at Redwood Research",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/ryan-greenblatt-ai-automation-sabotage-takeover/",
       "minutes": 174
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=-CJxwXAFvsw",
       "minutes": 174
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "ryan-greenblatt"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-07-08",
   "about": "Ryan Greenblatt discusses the most plausible ways AI could take over and which control and alignment strategies to prioritize",
   "explains": [

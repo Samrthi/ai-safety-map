@@ -2,7 +2,7 @@
   "title": "Advancing chip design with OpenAI models",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
       "words": 1152
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-11-18",
   "about": "Reports how OpenAI's models improved the design of chips, among them its own inference chip Jalapeño and processors from AMD",
   "explains": [],

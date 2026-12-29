@@ -2,7 +2,7 @@
   "title": "The hot mess theory of AI misalignment: More intelligent agents behave less coherently",
   "links": [
     {
-      "type": "post",
+      "platform": "sohl-dickstein.github.io",
       "url": "https://sohl-dickstein.github.io/2023/03/09/coherence.html",
       "words": 5629
     }
@@ -10,7 +10,6 @@
   "by": [
     "jascha-sohl-dickstein"
   ],
-  "platform": "Jascha Sohl-Dickstein",
   "published": "2023-03-09",
   "about": "Argues that more intelligent agents behave less coherently, so superhuman pursuit of a misaligned goal is less likely than feared",
   "explains": [

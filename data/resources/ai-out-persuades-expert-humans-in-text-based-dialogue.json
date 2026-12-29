@@ -2,7 +2,7 @@
   "title": "AI out-persuades expert humans in text-based dialogue",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2606.16475",
       "words": 61392
     }
@@ -17,7 +17,6 @@
     "helen-margetts",
     "christopher-summerfield"
   ],
-  "platform": "arXiv",
   "published": "2026-06-15",
   "about": "Finds that conversational AI can out-persuade expert human debaters and canvassers in text, even for real donations",
   "explains": [],

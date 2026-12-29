@@ -2,12 +2,12 @@
   "title": "Changing the world through slack & hobbies",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/DdDt5NXkfuxAnAvGJ/changing-the-world-through-slack-and-hobbies",
       "words": 3094
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/11168036-changing-the-world-through-slack-hobbies-by-steven-byrnes",
       "minutes": 22
     }
@@ -15,7 +15,6 @@
   "by": [
     "steven-byrnes"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-21",
   "about": "Argues that unpaid side projects and hobbies can drive important AI safety work, and that newcomers should build slack before seeking funded roles",
   "explains": [],

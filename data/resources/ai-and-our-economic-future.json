@@ -2,7 +2,7 @@
   "title": "AI and Our Economic Future",
   "links": [
     {
-      "type": "paper",
+      "platform": "Journal of Economic Perspectives",
       "url": "https://doi.org/10.1257/jep.20261505",
       "words": 9715
     }
@@ -10,7 +10,6 @@
   "by": [
     "charles-i-jones"
   ],
-  "platform": "Journal of Economic Perspectives",
   "published": "2026-08-01",
   "about": "Argues that AI could drive explosive growth, but that weak links in the economy will delay the gains",
   "explains": [

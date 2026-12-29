@@ -2,19 +2,18 @@
   "title": "Gemini 4 Carbon Model Card",
   "links": [
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
       "words": 1660
     },
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf"
     }
   ],
   "by": [
     "google-deepmind"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-11-10",
   "about": "Describes Gemini 4 Carbon, Google's model for long-horizon agentic work, with benchmark results, intended uses, limitations and a summary of safety evaluations",
   "explains": [

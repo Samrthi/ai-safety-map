@@ -2,7 +2,7 @@
   "title": "The Book of Why",
   "links": [
     {
-      "type": "book",
+      "platform": "bayes.cs.ucla.edu",
       "url": "https://bayes.cs.ucla.edu/WHY/"
     }
   ],
@@ -10,7 +10,6 @@
     "judea-pearl",
     "dana-mackenzie"
   ],
-  "platform": null,
   "published": "2018",
   "about": "Argues that data alone cannot answer why questions, and that machines need models of cause and effect to reach human-level intelligence",
   "explains": [

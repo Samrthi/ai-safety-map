@@ -2,7 +2,7 @@
   "title": "Following the transition",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/4/3",
       "words": 231
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Presents a plan to delay superintelligence until it can be made safe, with compute tracking, a training pause, and safety-case rules",
   "explains": [

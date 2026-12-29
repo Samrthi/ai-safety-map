@@ -2,7 +2,7 @@
   "title": "Reinforcement Learning Towards Broadly and Persistently Beneficial Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2606.24014",
       "words": 10278
     }
@@ -17,7 +17,6 @@
     "johannes-heidecke",
     "karan-singhal"
   ],
-  "platform": "arXiv",
   "published": "2026-06-22",
   "about": "Tests whether reinforcement learning on beneficial traits makes alignment generalize, resist harmful finetuning, and leave models monitorable",
   "explains": [

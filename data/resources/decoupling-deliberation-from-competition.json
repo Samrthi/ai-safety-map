@@ -2,7 +2,7 @@
   "title": "Decoupling deliberation from competition",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/7jSvfeyh8ogu8GcE6/decoupling-deliberation-from-competition",
       "words": 2902
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "Alignment Forum",
   "published": "2021-05-25",
   "about": "Argues that humanity should decouple deliberation about what we want from competition like racing and money, which aligned AI could enable",
   "explains": [

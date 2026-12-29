@@ -2,7 +2,7 @@
   "title": "Ethics guidelines for trustworthy AI",
   "links": [
     {
-      "type": "policy document",
+      "platform": "European Commission",
       "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
       "words": 23002
     }
@@ -10,7 +10,6 @@
   "by": [
     "european-commission"
   ],
-  "platform": "European Commission",
   "published": "2019-04-08",
   "about": "Argues that trustworthy AI should rest on ethical principles, seven requirements and an assessment list, grounded in EU fundamental rights",
   "explains": [

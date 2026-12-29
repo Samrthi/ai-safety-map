@@ -2,7 +2,7 @@
   "title": "IIIb. Lock Down the Labs: Security for AGI",
   "links": [
     {
-      "type": "website",
+      "platform": "situational-awareness.ai",
       "url": "https://situational-awareness.ai/lock-down-the-labs/",
       "words": 5063
     }
@@ -10,7 +10,6 @@
   "by": [
     "leopold-aschenbrenner"
   ],
-  "platform": "Leopold Aschenbrenner",
   "published": "2024-05-29",
   "about": "Argues that AI labs must urgently protect AGI model weights and secrets from state espionage, especially by China, since current security is inadequate",
   "explains": [

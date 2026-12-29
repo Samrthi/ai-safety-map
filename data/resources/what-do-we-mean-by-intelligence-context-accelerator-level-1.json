@@ -2,7 +2,7 @@
   "title": "What do we mean by intelligence?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl1#m2-1-underlying-process",
       "words": 1438
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "Why intelligence is hard to define, with competing definitions from AI safety thinkers and a Go exercise on skill rankings",
   "explains": [

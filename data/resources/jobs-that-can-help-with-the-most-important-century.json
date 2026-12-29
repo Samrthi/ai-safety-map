@@ -2,12 +2,12 @@
   "title": "Jobs that can help with the most important century",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/jobs-that-can-help-with-the-most-important-century/",
       "words": 9563
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/12226882-jobs-that-can-help-with-the-most-important-century",
       "minutes": 31
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2023-02-10",
   "about": "Which jobs could help the world handle transformative AI, from safety research and security to government, forecasting and community building",
   "explains": [

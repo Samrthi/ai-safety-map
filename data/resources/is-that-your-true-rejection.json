@@ -2,12 +2,12 @@
   "title": "Is That Your True Rejection?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/s/gFvira6tHpLXnqCLH/p/TGux5Fhcd7GmTfNGC",
       "words": 980
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/077+Is+That+Your+True+Rejection.mp3",
       "minutes": 8
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-12-06",
   "about": "Argues that stated reasons for rejecting an idea often hide the real, mostly intuitive causes of disagreement",
   "explains": [

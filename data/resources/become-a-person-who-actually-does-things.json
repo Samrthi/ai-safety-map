@@ -2,12 +2,12 @@
   "title": "Become a person who Actually Does Things",
   "links": [
     {
-      "type": "post",
+      "platform": "neelnanda.io",
       "url": "https://www.neelnanda.io/blog/become-a-person-who-actually-does-things",
       "words": 934
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381758-become-a-person-who-actually-does-things",
       "minutes": 5
     }
@@ -15,7 +15,6 @@
   "by": [
     "neel-nanda"
   ],
-  "platform": "Neel Nanda",
   "published": "2020-06-12",
   "about": "Argues that people can build a habit of acting on their goals instead of endlessly deliberating",
   "explains": [],

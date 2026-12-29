@@ -2,7 +2,7 @@
   "title": "It is October 2026",
   "links": [
     {
-      "type": "post",
+      "platform": "blog.karthiktadepalli.com",
       "url": "https://blog.karthiktadepalli.com/p/early",
       "words": 1389
     }
@@ -10,7 +10,6 @@
   "by": [
     "karthik-tadepalli"
   ],
-  "platform": "Karthik Tadepalli",
   "published": "2026-10-08",
   "about": "How an economist went from dismissing AI in 2022 to working on AI safety in 2026, through growth arguments, self-improving AI and a rogue-agent incident",
   "explains": [

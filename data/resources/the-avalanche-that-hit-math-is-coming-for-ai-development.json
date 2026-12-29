@@ -2,17 +2,17 @@
   "title": "The avalanche that hit math is coming for AI development",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/rsi",
       "words": 8779
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/5udNjeb56YlfvXjDGnopcz",
       "minutes": 44
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=1NHPDzpfR6Y",
       "minutes": 44
     }
@@ -20,7 +20,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-11-13",
   "about": "Argues that AI will soon automate AI research, as it has begun to do in math, and that superintelligence could arrive by 2030",
   "explains": [

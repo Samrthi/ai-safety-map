@@ -2,7 +2,7 @@
   "title": "MONA: Managed Myopia with Approval Feedback",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/zWySWKuXnhMDhgwc3/mona-managed-myopia-with-approval-feedback-2",
       "words": 2641
     }
@@ -12,7 +12,6 @@
     "david-lindner",
     "rohin-shah"
   ],
-  "platform": "Alignment Forum",
   "published": "2025-01-23",
   "about": "Introduces MONA, a training method meant to reduce multi-step reward hacking by RL agents, with its results and limits",
   "explains": [

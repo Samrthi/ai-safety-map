@@ -2,7 +2,7 @@
   "title": "On scalable oversight with weak LLMs judging strong LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2407.04622",
       "words": 7080
     }
@@ -20,7 +20,6 @@
     "noah-goodman",
     "rohin-shah"
   ],
-  "platform": "arXiv",
   "published": "2024-07-05",
   "about": "Tests whether weaker LLM judges can reliably pick the right answer when stronger LLMs debate or consult for their answers",
   "explains": [

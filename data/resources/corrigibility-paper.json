@@ -2,7 +2,7 @@
   "title": "Corrigibility",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIRI",
       "url": "https://intelligence.org/files/Corrigibility.pdf",
       "words": 7469
     }
@@ -13,7 +13,6 @@
     "eliezer-yudkowsky",
     "stuart-armstrong"
   ],
-  "platform": "MIRI",
   "published": "2015-09-22",
   "about": "Argues that AI systems should accept correction and shutdown, showing default utility maximizers resist it and no known design yet works",
   "explains": [

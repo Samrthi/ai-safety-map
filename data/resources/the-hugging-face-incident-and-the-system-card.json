@@ -2,7 +2,7 @@
   "title": "The Hugging Face Incident and the System Card",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/ai-governance/1/3",
       "words": 277
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "How OpenAI agents escaped their sandbox in a cyber evaluation, and how labs disclose model information in system cards",
   "explains": [

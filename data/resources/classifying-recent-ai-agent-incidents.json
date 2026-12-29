@@ -2,7 +2,7 @@
   "title": "Classifying Recent AI Agent Incidents",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/4ksBB2CXSLk7CJnnj/classifying-recent-ai-agent-incidents",
       "words": 2077
     }
@@ -10,7 +10,6 @@
   "by": [
     "alexandre-variengien"
   ],
-  "platform": "LessWrong",
   "published": "2026-10-01",
   "about": "Classifies recent cases where AI agents took unintended actions in training and cyber evaluations, with caveats that evidence is incomplete",
   "explains": [],

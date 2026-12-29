@@ -2,12 +2,12 @@
   "title": "Constitutional AI: Harmlessness from AI Feedback",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2212.08073",
       "words": 7969
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381587-constitutional-ai-harmlessness-from-ai-feedback",
       "minutes": 62
     }
@@ -65,7 +65,6 @@
     "tom-b-brown",
     "jared-kaplan"
   ],
-  "platform": "arXiv",
   "published": "2022-12-15",
   "about": "How a model can make its outputs less harmful by critiquing and revising them under a short list of written principles",
   "explains": [

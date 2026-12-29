@@ -2,7 +2,7 @@
   "title": "Inside OpenAI’s Reboot",
   "links": [
     {
-      "type": "article",
+      "platform": "TIME",
       "url": "https://time.com/article/2026/08/26/openai-sam-altman-interview/",
       "words": 4285
     }
@@ -10,7 +10,6 @@
   "by": [
     "alex-heath"
   ],
-  "platform": "TIME",
   "published": "2026-08-26",
   "about": "How OpenAI's 2026 reboot followed a sandbox escape incident, bringing a slowdown, a safety pivot and new plans on AGI",
   "explains": [

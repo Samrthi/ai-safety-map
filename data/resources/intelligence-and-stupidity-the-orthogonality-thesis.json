@@ -2,7 +2,7 @@
   "title": "Intelligence and Stupidity: The Orthogonality Thesis",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=hEUO6pjwFOo",
       "minutes": 13
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2018-01-11",
   "about": "Explains the orthogonality thesis, that an agent's intelligence is independent of its goals, and answers critics who call a single-minded stamp collector stupid",
   "explains": [

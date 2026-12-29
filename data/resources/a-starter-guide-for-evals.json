@@ -2,7 +2,7 @@
   "title": "A starter guide for evals",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/2PiawPFJeyCQGcwXG/a-starter-guide-for-evals",
       "words": 3596
     }
@@ -14,7 +14,6 @@
     "rusheb-shah",
     "alexander-meinke"
   ],
-  "platform": "LessWrong",
   "published": "2024-01-08",
   "about": "What model evaluations are, why they matter, and how to start working in the field",
   "explains": [

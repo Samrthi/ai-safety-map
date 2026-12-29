@@ -2,7 +2,7 @@
   "title": "Red Teams",
   "links": [
     {
-      "type": "website",
+      "platform": "civilservant.org.uk",
       "url": "https://www.civilservant.org.uk/process-red_teams.html",
       "words": 250
     }
@@ -10,7 +10,6 @@
   "by": [
     "martin-stanley"
   ],
-  "platform": "Martin Stanley",
   "published": "2026-08-18",
   "about": "How independent red teams test an organisation's plans for weak assumptions, flawed logic and group-think, and their limits",
   "explains": [

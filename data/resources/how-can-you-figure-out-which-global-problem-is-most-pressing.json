@@ -2,7 +2,7 @@
   "title": "How can you figure out which global problem is most pressing?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/articles/problem-framework/",
       "words": 6018
     }
@@ -10,7 +10,6 @@
   "by": [
     "robert-wiblin"
   ],
-  "platform": "80,000 Hours",
   "published": "2016-04-01",
   "about": "How to compare global problems by scale, neglectedness, solvability and personal fit to find the most pressing ones",
   "explains": [

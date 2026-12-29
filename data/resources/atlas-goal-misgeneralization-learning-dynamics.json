@@ -2,7 +2,7 @@
   "title": "Learning Dynamics",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/learning-dynamics",
       "words": 2407
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How training dynamics, such as loss landscapes and inductive biases, determine which goals a model learns",
   "explains": [

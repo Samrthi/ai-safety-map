@@ -2,12 +2,12 @@
   "title": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/noam-brown",
       "minutes": 80
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=6AgOfiZOWiY",
       "minutes": 80
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "noam-brown"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-09-17",
   "about": "An OpenAI researcher discusses agent swarms, what math progress implies for automating AI research, degrading chains of thought, and how to tell when alignment is solved",
   "explains": [

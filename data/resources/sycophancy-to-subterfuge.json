@@ -2,7 +2,7 @@
   "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2406.10162",
       "words": 7859
     }
@@ -23,7 +23,6 @@
     "ethan-perez",
     "evan-hubinger"
   ],
-  "platform": "arXiv",
   "published": "2024-06-14",
   "about": "Tests whether LLMs trained on gameable environments generalize to reward tampering, and whether removing sycophancy reduces it",
   "explains": [

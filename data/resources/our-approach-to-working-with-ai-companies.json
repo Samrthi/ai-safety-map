@@ -2,7 +2,7 @@
   "title": "Our approach to working with AI companies",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-10-14-our-approach-to-risk-assessment/",
       "words": 2268
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-10-14",
   "about": "Explains how METR approaches working with AI companies on evaluations, assessments and investigations that the public might rely on, covering goals and practice",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Reward Learning Theory",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/alignment/reward-learning-theory/",
       "words": 3693
     }
@@ -11,7 +11,6 @@
     "leon-lang",
     "joar-skalse"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-16",
   "about": "Shows how RLHF can reward deceptive inflation and overjustification, and how this motivates assistance games and debate",
   "explains": [

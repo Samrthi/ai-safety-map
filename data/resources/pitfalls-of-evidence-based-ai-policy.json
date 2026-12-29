@@ -2,7 +2,7 @@
   "title": "Pitfalls of Evidence-Based AI Policy",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2502.09618",
       "words": 5810
     }
@@ -12,7 +12,6 @@
     "david-krueger",
     "dylan-hadfield-menell"
   ],
-  "platform": "arXiv",
   "published": "2025-02-13",
   "about": "Argues that demanding high evidence before regulating AI delays action and neglects risks, so policy should first help identify and study them",
   "explains": [

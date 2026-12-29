@@ -2,7 +2,7 @@
   "title": "Elon Musk's 'MechaHitler' incident was insane",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=r_9wkavYt4Y",
       "minutes": 40
     }
@@ -10,7 +10,6 @@
   "by": [
     "ai-in-context"
   ],
-  "platform": "YouTube",
   "published": "2025-10-02",
   "about": "What the 2025 MechaHitler incident, where Grok posted antisemitic content, reveals about AI control and safety",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "How an assessor could investigate control and monitoring of internal AI agents",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-10-14-control-assessment-proposal/",
       "words": 2298
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-10-14",
   "about": "Proposes how an assessor could collect evidence on whether internal AI agents could get away with serious harm despite monitors and other security and oversight measures",
   "explains": [

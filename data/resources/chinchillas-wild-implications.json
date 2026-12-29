@@ -2,12 +2,12 @@
   "title": "chinchilla's wild implications",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/6Fpvch8RR29qLEWNH/chinchilla-s-wild-implications",
       "words": 3667
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381639-chinchilla-s-wild-implications",
       "minutes": 25
     }
@@ -15,7 +15,6 @@
   "by": [
     "nostalgebraist"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-31",
   "about": "Argues that training data, not model size, is the main limit on language model scaling, and examines how much high-quality text data exists",
   "explains": [

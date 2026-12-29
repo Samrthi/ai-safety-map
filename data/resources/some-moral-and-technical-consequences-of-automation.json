@@ -2,14 +2,13 @@
   "title": "Some Moral and Technical Consequences of Automation",
   "links": [
     {
-      "type": "paper",
+      "platform": "Science",
       "url": "https://doi.org/10.1126/science.131.3410.1355"
     }
   ],
   "by": [
     "norbert-wiener"
   ],
-  "platform": "Science",
   "published": "1960-05-06",
   "about": "Warns that machines that learn may develop unforeseen strategies faster than their programmers can follow",
   "explains": [],

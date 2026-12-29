@@ -2,7 +2,7 @@
   "title": "Do Not Surrender to the Tech Tree",
   "links": [
     {
-      "type": "post",
+      "platform": "Macroscience",
       "url": "https://www.macroscience.org/p/do-not-surrender-to-the-tech-tree",
       "words": 5338
     }
@@ -10,7 +10,6 @@
   "by": [
     "tao-burga"
   ],
-  "platform": "Macroscience",
   "published": "2026-02-12",
   "about": "Argues that humans can still steer technology during short windows of opportunity, and should build AI safeguards in time",
   "explains": [

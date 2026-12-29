@@ -2,7 +2,7 @@
   "title": "How to network towards a more fulfilling career",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/career-guide/how-to-network/",
       "words": 3973
     }
@@ -10,7 +10,6 @@
   "by": [
     "benjamin-todd"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-05-12",
   "about": "How to network well, build genuine connections, and find a community that multiplies your impact",
   "explains": [

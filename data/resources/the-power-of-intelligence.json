@@ -2,12 +2,12 @@
   "title": "The Power of Intelligence",
   "links": [
     {
-      "type": "post",
+      "platform": "MIRI",
       "url": "https://intelligence.org/2007/07/10/the-power-of-intelligence/",
       "words": 1266
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=q9Figerh89g",
       "minutes": 7
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "MIRI",
   "published": "2007-07-10",
   "about": "Argues that intelligence is a real and extremely powerful force, using evolution and human achievements to answer those who dismiss what a mind can do",
   "explains": [

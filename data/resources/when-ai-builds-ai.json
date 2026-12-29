@@ -2,7 +2,7 @@
   "title": "When AI Builds AI",
   "links": [
     {
-      "type": "report",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/wp-content/uploads/CSET-When-AI-Builds-AI.pdf",
       "words": 8944
     }
@@ -10,7 +10,6 @@
   "by": [
     "center-for-security-and-emerging-technology"
   ],
-  "platform": "CSET",
   "published": "2026-01",
   "about": "How AI is already helping build better AI, whether this could cause a rapid intelligence explosion, and what to watch",
   "explains": [

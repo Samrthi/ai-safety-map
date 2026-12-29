@@ -2,7 +2,7 @@
   "title": "How Machines Learn",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=R9OHn5ZF4Uo",
       "minutes": 9
     }
@@ -10,7 +10,6 @@
   "by": [
     "cgp-grey"
   ],
-  "platform": "YouTube",
   "published": "2017-12-18",
   "about": "How algorithms are trained by building, testing and selecting, and why nobody understands how the resulting bots work",
   "explains": [

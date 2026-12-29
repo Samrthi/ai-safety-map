@@ -2,7 +2,7 @@
   "title": "My research methodology",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/EF5M6CmKRd6qZk27Z/my-research-methodology",
       "words": 4711
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "Alignment Forum",
   "published": "2021-03-22",
   "about": "Argues that worst-case alignment research should find competitive ML algorithms with no plausible misalignment failure story",
   "explains": [

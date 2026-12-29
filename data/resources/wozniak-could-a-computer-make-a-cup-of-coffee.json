@@ -2,7 +2,7 @@
   "title": "Wozniak: Could a Computer Make a Cup of Coffee?",
   "links": [
     {
-      "type": "video",
+      "platform": "Fast Company",
       "url": "https://www.fastcompany.com/1568187/wozniak-could-computer-make-cup-coffee",
       "minutes": 2
     }
@@ -10,7 +10,6 @@
   "by": [
     "steve-wozniak"
   ],
-  "platform": "Fast Company",
   "published": null,
   "about": "Argues that a computer lacks the human experience to make coffee in a strange kitchen",
   "explains": [],

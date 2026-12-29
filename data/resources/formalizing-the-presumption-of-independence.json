@@ -2,7 +2,7 @@
   "title": "Formalizing the presumption of independence",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2211.06738",
       "words": 24227
     }
@@ -12,7 +12,6 @@
     "eric-neyman",
     "mark-xu"
   ],
-  "platform": "arXiv",
   "published": "2022-11-12",
   "about": "Argues that a formal heuristic estimator could capture the presumption of independence, allowing defeasible probability estimates for unprovable claims",
   "explains": [

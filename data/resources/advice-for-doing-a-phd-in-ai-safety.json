@@ -2,7 +2,7 @@
   "title": "Advice (for doing a PhD (in AI (Safety)))",
   "links": [
     {
-      "type": "post",
+      "platform": "lewishammond.com",
       "url": "https://lewishammond.com/2024/12/29/advice-for-doing-a-phd-in-ai-safety/",
       "words": 5544
     }
@@ -10,7 +10,6 @@
   "by": [
     "lewis-hammond"
   ],
-  "platform": "Lewis Hammond",
   "published": "2024-12-29",
   "about": "Practical advice for a PhD in AI or AI safety: finding and choosing problems, doing and sharing research, and working with others",
   "explains": [

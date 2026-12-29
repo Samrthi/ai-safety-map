@@ -2,7 +2,7 @@
   "title": "Darwin among the Machines",
   "links": [
     {
-      "type": "article",
+      "platform": "Project Gutenberg",
       "url": "https://www.gutenberg.org/files/3279/3279-h/3279-h.htm#page179",
       "words": 1650
     }
@@ -10,7 +10,6 @@
   "by": [
     "samuel-butler"
   ],
-  "platform": "Project Gutenberg",
   "published": "1863",
   "about": "Argues that machines are evolving into our successors and will rule over us, so people should destroy them now",
   "explains": [

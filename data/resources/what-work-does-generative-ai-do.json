@@ -2,7 +2,7 @@
   "title": "What Work Does Generative AI Do?",
   "links": [
     {
-      "type": "post",
+      "platform": "Federal Reserve Bank of St. Louis",
       "url": "https://www.stlouisfed.org/on-the-economy/2026/sep/what-work-does-generative-ai-do",
       "words": 1731
     }
@@ -13,7 +13,6 @@
     "david-deming",
     "tyler-schumacher"
   ],
-  "platform": "Federal Reserve Bank of St. Louis",
   "published": "2026-09-01",
   "about": "Shows that generative AI adoption among US workers is widespread but shallow, and depends more on the worker than the job",
   "explains": [],

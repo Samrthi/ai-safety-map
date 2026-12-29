@@ -2,7 +2,7 @@
   "title": "Evidence Communication: A different way to communicate science",
   "links": [
     {
-      "type": "article",
+      "platform": "Nature",
       "url": "https://media.nature.com/original/magazine-assets/d41586-020-03189-1/18668964",
       "words": 4125
     }
@@ -14,7 +14,6 @@
     "theresa-m-marteau",
     "david-spiegelhalter"
   ],
-  "platform": "Nature",
   "published": "2020-11-18",
   "about": "How researchers can communicate scientific findings to the public and decision-makers, including uncertainty, timing and presentation",
   "explains": [

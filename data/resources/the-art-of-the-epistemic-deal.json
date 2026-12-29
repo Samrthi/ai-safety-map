@@ -2,7 +2,7 @@
   "title": "The art of the epistemic deal",
   "links": [
     {
-      "type": "post",
+      "platform": "Good Bones",
       "url": "https://acotra.substack.com/p/the-art-of-the-epistemic-deal",
       "words": 674
     }
@@ -10,7 +10,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "Ajeya Cotra",
   "published": "2026-10-23",
   "about": "Argues that beliefs about AI risk are shaped by haggling over the wording of caveats in high-stakes documents",
   "explains": [

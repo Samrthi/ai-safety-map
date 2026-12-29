@@ -2,7 +2,7 @@
   "title": "Physics of Deep Learning",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/learning/qft/",
       "words": 41849
     }
@@ -13,7 +13,6 @@
     "brianna-grado-white",
     "charles-renshaw-whitman"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-11-12",
   "about": "Lecture notes on the physics of deep learning, covering large-width limits, grokking and neural scaling laws",
   "explains": [

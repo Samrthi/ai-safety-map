@@ -2,7 +2,7 @@
   "title": "Every good regulator of a system must be a model of that system",
   "links": [
     {
-      "type": "paper",
+      "platform": "International Journal of Systems Science",
       "url": "https://doi.org/10.1080/00207727008920220"
     }
   ],
@@ -10,7 +10,6 @@
     "roger-c-conant",
     "w-ross-ashby"
   ],
-  "platform": "International Journal of Systems Science",
   "published": "1970-10",
   "about": "Proves that the simplest regulator that controls a system as well as possible must be a model of that system",
   "explains": [

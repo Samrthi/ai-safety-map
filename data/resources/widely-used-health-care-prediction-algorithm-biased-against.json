@@ -2,7 +2,7 @@
   "title": "Widely used health care prediction algorithm biased against black people",
   "links": [
     {
-      "type": "article",
+      "platform": "UC Berkeley News",
       "url": "https://news.berkeley.edu/2019/10/24/widely-used-health-care-prediction-algorithm-biased-against-black-people/",
       "words": 964
     }
@@ -10,7 +10,6 @@
   "by": [
     "kara-manke"
   ],
-  "platform": "UC Berkeley News",
   "published": "2019-10-24",
   "about": "How a widely used health algorithm missed sicker Black patients by using health costs as a proxy for health, and how it was fixed",
   "explains": [],

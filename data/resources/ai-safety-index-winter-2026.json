@@ -2,7 +2,7 @@
   "title": "AI Safety Index, Winter 2026",
   "links": [
     {
-      "type": "report",
+      "platform": "Future of Life Institute",
       "url": "https://futureoflife.org/wp-content/uploads/2026/12/AI-Safety-Index-Winter-2026-Full-Report.pdf",
       "words": 93670
     }
@@ -10,7 +10,6 @@
   "by": [
     "future-of-life-institute"
   ],
-  "platform": "Future of Life Institute",
   "published": "2026-12",
   "about": "Grades eleven frontier AI companies on risk assessment, safety frameworks, current harms, existential safety, governance and information sharing",
   "explains": [

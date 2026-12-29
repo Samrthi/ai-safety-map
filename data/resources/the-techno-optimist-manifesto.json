@@ -2,12 +2,12 @@
   "title": "The Techno-Optimist Manifesto",
   "links": [
     {
-      "type": "post",
+      "platform": "a16z",
       "url": "https://a16z.com/the-techno-optimist-manifesto/",
       "words": 5329
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/27ODrS6pSGiHt31Zk4SD4O",
       "minutes": 32
     }
@@ -16,7 +16,6 @@
     "marc-andreessen",
     "andreessen-horowitz"
   ],
-  "platform": "a16z",
   "published": "2023-10-16",
   "about": "Argues that technology, free markets, intelligence and energy drive abundance, and rejects precautionary rules and slowing AI down",
   "explains": [],

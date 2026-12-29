@@ -2,7 +2,7 @@
   "title": "The Reverse-Centaur's Guide to Criticizing AI",
   "links": [
     {
-      "type": "post",
+      "platform": "Pluralistic",
       "url": "https://pluralistic.net/2025/12/05/pop-that-bubble/",
       "words": 8747
     }
@@ -10,7 +10,6 @@
   "by": [
     "cory-doctorow"
   ],
-  "platform": "Pluralistic",
   "published": "2025-12-05",
   "about": "Argues that AI hype is driven by investor and labor replacement finance, so critics should target those forces",
   "explains": [],

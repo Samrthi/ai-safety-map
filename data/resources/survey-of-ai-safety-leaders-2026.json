@@ -2,7 +2,7 @@
   "title": "Survey of AI safety leaders 2026",
   "links": [
     {
-      "type": "report",
+      "platform": "Quorum AI",
       "url": "https://www.quorumai.org/research/download?report=survey-ai-safety-leaders-2026",
       "words": 2198
     }
@@ -10,7 +10,6 @@
   "by": [
     "quorum-ai"
   ],
-  "platform": "Quorum AI",
   "published": "2026-02",
   "about": "Surveys 59 AI safety and x-risk leaders on existential risk estimates, AGI timelines, and which fields need more resources",
   "explains": [

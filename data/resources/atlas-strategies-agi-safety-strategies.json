@@ -2,7 +2,7 @@
   "title": "AGI Safety Strategies",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/agi-safety-strategies",
       "words": 6187
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Surveys strategies for making human-level AI safe, such as alignment research, monitoring and containment, and chain-of-thought transparency, with critiques of each",
   "explains": [

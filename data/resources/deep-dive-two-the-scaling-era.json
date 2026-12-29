@@ -2,7 +2,7 @@
   "title": "Deep Dive Two: The Scaling Era",
   "links": [
     {
-      "type": "report",
+      "platform": "One Hundred Year Study on Artificial Intelligence (AI100)",
       "url": "https://ai100.stanford.edu/reports/2026-report/deep-dives/deep-dive-two-scaling-era",
       "words": 3144
     }
@@ -10,7 +10,6 @@
   "by": [
     "one-hundred-year-study-on-artificial-intelligence-ai100"
   ],
-  "platform": "One Hundred Year Study on Artificial Intelligence (AI100)",
   "published": "2026",
   "about": "How the race for compute, data and data-center investment grew from scaling laws, and why efficiency and data quality may now matter more",
   "explains": [

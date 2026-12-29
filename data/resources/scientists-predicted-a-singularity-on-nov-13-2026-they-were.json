@@ -2,7 +2,7 @@
   "title": "Scientists predicted a singularity on Nov 13, 2026. They were right.",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=vV7dRkjTPo4",
       "minutes": 17
     }
@@ -10,7 +10,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2026-10-31",
   "about": "Explains how AI could restore hyperbolic growth through a software-only singularity and an industrial explosion, and why little time to align such systems would remain",
   "explains": [

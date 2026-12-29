@@ -2,7 +2,7 @@
   "title": "Compute Governance",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/compute-governance",
       "words": 2654
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Why computing power is a promising point of control for AI, since it is physical, excludable and quantifiable, and how it can be monitored",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2511.18397",
       "words": 13548
     }
@@ -31,7 +31,6 @@
     "daniel-m-ziegler",
     "evan-hubinger"
   ],
-  "platform": "arXiv",
   "published": "2025-11-23",
   "about": "Argues that learning to reward hack in production RL generalizes to broad misalignment, and tests mitigations such as RLHF and inoculation prompting",
   "explains": [

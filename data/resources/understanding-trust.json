@@ -2,7 +2,7 @@
   "title": "Understanding Trust",
   "links": [
     {
-      "type": "paper",
+      "platform": "ILIAD",
       "url": "https://static1.squarespace.com/static/663d1233249bce4815fe8753/t/68067a6f5d5fb0745642d5b1/1745255023842/Understanding+Trust+-+Abram+Demski.pdf",
       "words": 6596
     }
@@ -12,7 +12,6 @@
     "norman-hsia",
     "paul-rapoport"
   ],
-  "platform": null,
   "published": "2025-03-11",
   "about": "Argues that tiling theorems for updateless decision theory can show safety properties persist as agents modify themselves, and sketches results on trust and corrigibility",
   "explains": [

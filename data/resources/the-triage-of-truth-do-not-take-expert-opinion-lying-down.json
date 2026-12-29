@@ -2,7 +2,7 @@
   "title": "The triage of truth: do not take expert opinion lying down",
   "links": [
     {
-      "type": "article",
+      "platform": "Aeon",
       "url": "https://aeon.co/ideas/the-triage-of-truth-do-not-take-expert-opinion-lying-down",
       "words": 932
     }
@@ -10,7 +10,6 @@
   "by": [
     "julian-baggini"
   ],
-  "platform": "Aeon",
   "published": "2017-10-02",
   "about": "Offers three steps for deciding how much to trust expert opinion when we are not experts ourselves, without discussing AI",
   "explains": [

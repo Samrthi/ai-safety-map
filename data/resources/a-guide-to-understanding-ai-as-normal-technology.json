@@ -2,7 +2,7 @@
   "title": "A guide to understanding AI as normal technology",
   "links": [
     {
-      "type": "post",
+      "platform": "AI as Normal Technology",
       "url": "https://www.normaltech.ai/p/a-guide-to-understanding-ai-as-normal",
       "words": 6076
     }
@@ -11,7 +11,6 @@
     "arvind-narayanan",
     "sayash-kapoor"
   ],
-  "platform": "AI as Normal Technology",
   "published": "2025-09-09",
   "about": "Argues that AI's societal impact will unfold slowly through deployment and diffusion, contrary to superintelligence forecasts",
   "explains": [

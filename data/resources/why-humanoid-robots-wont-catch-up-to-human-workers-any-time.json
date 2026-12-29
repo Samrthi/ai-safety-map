@@ -2,7 +2,7 @@
   "title": "Why humanoid robots won’t catch up to human workers any time soon",
   "links": [
     {
-      "type": "post",
+      "platform": "Understanding AI",
       "url": "https://www.understandingai.org/p/why-humanoid-robots-wont-catch-up",
       "words": 3732
     }
@@ -10,7 +10,6 @@
   "by": [
     "kai-williams"
   ],
-  "platform": "Understanding AI",
   "published": "2026-09-01",
   "about": "Argues that humanoid robots are far from replacing human workers soon, since manipulation and safety remain unsolved",
   "explains": [

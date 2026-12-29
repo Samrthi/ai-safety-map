@@ -2,7 +2,7 @@
   "title": "Project ideas",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety-project/1/3",
       "words": 1122
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Student project ideas for technical AI safety, from benchmark work to replicating alignment faking",
   "explains": [

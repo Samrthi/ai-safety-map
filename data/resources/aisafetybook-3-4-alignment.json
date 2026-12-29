@@ -2,7 +2,7 @@
   "title": "Alignment",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/alignment",
       "words": 9365
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "How deception, power-seeking, and techniques like RLHF and unlearning affect whether AI systems can be kept controllable",
   "explains": [

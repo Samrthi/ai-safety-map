@@ -2,7 +2,7 @@
   "title": "Learning to reason with LLMs",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/learning-to-reason-with-llms/",
       "words": 5568
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2024-09-12",
   "about": "Announces o1, a reasoning model trained with reinforcement learning to think through a long chain of thought before answering",
   "explains": [

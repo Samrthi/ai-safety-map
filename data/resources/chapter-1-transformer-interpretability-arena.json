@@ -2,7 +2,7 @@
   "title": "Chapter 1: Transformer Interpretability",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter1_transformer_interp/",
       "words": 212
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-23",
   "about": "Outlines course tutorials on transformer interpretability, including linear probes, activation steering, sparse autoencoders and circuit analysis",
   "explains": [

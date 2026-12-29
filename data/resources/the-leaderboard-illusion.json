@@ -2,7 +2,7 @@
   "title": "The Leaderboard Illusion",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2504.20879",
       "words": 24903
     }
@@ -22,7 +22,6 @@
     "marzieh-fadaee",
     "sara-hooker"
   ],
-  "platform": "arXiv",
   "published": "2025-04-29",
   "about": "Argues that Chatbot Arena rankings are unreliable because private testing and unequal data access let favored providers inflate scores",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "How to write well",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety-project/4/2",
       "words": 177
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Practical advice on writing well: lead with the why, state the main point clearly, keep it simple, and get feedback early",
   "explains": [

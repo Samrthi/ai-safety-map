@@ -2,7 +2,7 @@
   "title": "AI Impact Summit Declaration, New Delhi",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Government of India",
       "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2231208",
       "words": 1772
     }
@@ -10,7 +10,6 @@
   "by": [
     "government-of-india"
   ],
-  "platform": "Government of India",
   "published": "2026-02-19",
   "about": "A voluntary declaration by 92 countries on equitable, trusted and efficient AI",
   "explains": [

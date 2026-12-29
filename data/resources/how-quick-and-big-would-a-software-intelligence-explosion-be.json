@@ -2,12 +2,12 @@
   "title": "How quick and big would a software intelligence explosion be?",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/how-quick-and-big-would-a-software-intelligence-explosion-be",
       "words": 10124
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/3gFFicMS9qDnKjeTDFZmQk",
       "minutes": 67
     }
@@ -16,7 +16,6 @@
     "tom-davidson",
     "tom-houlden"
   ],
-  "platform": "Forethought",
   "published": "2025-08-04",
   "about": "Estimates how fast software-driven AI progress would speed up once AI fully automates AI research, likely squeezing 3 years into under 1",
   "explains": [

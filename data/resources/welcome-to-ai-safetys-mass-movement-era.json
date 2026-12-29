@@ -2,7 +2,7 @@
   "title": "Welcome to AI safety's mass movement era",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/4vJbhP9YLWpJEcScW/welcome-to-ai-safety-s-mass-movement-era",
       "words": 1140
     }
@@ -10,7 +10,6 @@
   "by": [
     "karthik-tadepalli"
   ],
-  "platform": "LessWrong",
   "published": "2026-11-13",
   "about": "Argues that AI safety is entering a mass movement era as it reaches the public, with the climate movement as a warning",
   "explains": [

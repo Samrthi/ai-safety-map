@@ -2,7 +2,7 @@
   "title": "When Reporting an AI Security Incident Is Not Mandatory",
   "links": [
     {
-      "type": "article",
+      "platform": "Lawfare",
       "url": "https://www.lawfaremedia.org/article/when-reporting-an-ai-security-incident-is-not-mandatory",
       "words": 3545
     }
@@ -11,7 +11,6 @@
     "mackenzie-arnold",
     "stephan-llerena"
   ],
-  "platform": "Lawfare",
   "published": "2026-07-24",
   "about": "Argues that mandatory AI incident laws would not clearly cover the Hugging Face sandbox escape, and proposes reporting rules",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "What is a Singleton? A World Order with a Single Decision-Making Agency",
   "links": [
     {
-      "type": "paper",
+      "platform": "Journal of Evolution and Technology",
       "url": "https://nickbostrom.com/fut/singleton",
       "words": 1782
     }
@@ -10,7 +10,6 @@
   "by": [
     "nick-bostrom"
   ],
-  "platform": "Journal of Evolution and Technology",
   "published": "2005",
   "about": "Bostrom's idea of a singleton, a world order with one top-level decision maker, and its benefits and risks",
   "explains": [

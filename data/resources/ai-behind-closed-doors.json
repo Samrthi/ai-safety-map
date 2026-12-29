@@ -2,7 +2,7 @@
   "title": "AI Behind Closed Doors: a Primer on The Governance of Internal Deployment",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2504.12170",
       "words": 29184
     }
@@ -18,7 +18,6 @@
     "nicholas-goldowsky-dill",
     "lee-sharkey"
   ],
-  "platform": "arXiv",
   "published": "2025-04-16",
   "about": "Argues that frontier AI used first inside AI companies is largely ungoverned, and reviews the risks and possible safeguards",
   "explains": [

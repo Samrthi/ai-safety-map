@@ -2,7 +2,7 @@
   "title": "Appendix: Expert Surveys",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/appendix-expert-surveys",
       "words": 1832
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Collects expert survey results on AI existential risk, shrinking timelines to human-level AI, and the need for safety work",
   "explains": [],

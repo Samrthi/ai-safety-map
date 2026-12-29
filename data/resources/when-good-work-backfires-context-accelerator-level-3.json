@@ -2,7 +2,7 @@
   "title": "When good work backfires",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl3#3-1-when-good-work-backfires",
       "words": 2070
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "A reading guide on how AI safety work and research can backfire by speeding up AI or causing harm",
   "explains": [

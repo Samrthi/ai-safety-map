@@ -2,7 +2,7 @@
   "title": "Managing frontier AI risk: From training to deployment",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/managing-frontier-ai-risk/",
       "words": 2570
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-11-18",
   "about": "How OpenAI manages frontier AI risk in stages, from research to external release, with sandboxing and monitoring",
   "explains": [

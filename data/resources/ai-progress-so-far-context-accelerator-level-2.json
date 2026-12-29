@@ -2,7 +2,7 @@
   "title": "AI progress so far",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl2#2-2-what-drives-ai-progress",
       "words": 3254
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-26",
   "about": "A reading guide on how compute, data and algorithms drive AI progress, and what current capabilities show",
   "explains": [

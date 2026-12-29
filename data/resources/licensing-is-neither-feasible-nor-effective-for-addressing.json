@@ -2,7 +2,7 @@
   "title": "Licensing is neither feasible nor effective for addressing AI risks",
   "links": [
     {
-      "type": "post",
+      "platform": "AI as Normal Technology",
       "url": "https://www.normaltech.ai/p/licensing-is-neither-feasible-nor",
       "words": 958
     }
@@ -11,7 +11,6 @@
     "sayash-kapoor",
     "arvind-narayanan"
   ],
-  "platform": "AI as Normal Technology",
   "published": "2023-06-10",
   "about": "Argues that licensing or limiting advanced AI models is hard to enforce and may worsen AI risks",
   "explains": [],

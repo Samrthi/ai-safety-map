@@ -2,7 +2,7 @@
   "title": "AI Safety Talent Needs in 2026: Insights for Field-Building Organizations",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/jwwrC4n9H53doRjRH/ai-safety-talent-needs-in-2026-insights-for-field-building",
       "words": 1689
     }
@@ -10,7 +10,6 @@
   "by": [
     "jteichma"
   ],
-  "platform": "EA Forum",
   "published": "2026-03-25",
   "about": "Finds the AI safety talent bottlenecks in 2026, such as senior mentors and hard hiring, based on 23 interviews",
   "explains": [

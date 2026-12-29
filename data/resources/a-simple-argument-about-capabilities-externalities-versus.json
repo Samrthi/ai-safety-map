@@ -2,7 +2,7 @@
   "title": "A simple argument about capabilities externalities versus opportunity costs",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/SBjaxhtZNa296KQnJ/a-simple-argument-about-capabilities-externalities-versus",
       "words": 2862
     }
@@ -10,7 +10,6 @@
   "by": [
     "linh-chi-nguyen"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-30",
   "about": "Argues that AI safety researchers should weigh opportunity costs above capabilities externalities",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Optimization & Hyperparameters",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter0_fundamentals/03_optimization/",
       "words": 844
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-22",
   "about": "How SGD, RMSprop and Adam train deep learning models, and what loss landscapes look like",
   "explains": [

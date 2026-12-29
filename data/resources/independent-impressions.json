@@ -2,7 +2,7 @@
   "title": "Independent impressions",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/2WS3i7eY4CdLH99eg/independent-impressions",
       "words": 432
     }
@@ -10,7 +10,6 @@
   "by": [
     "michael-aird"
   ],
-  "platform": "EA Forum",
   "published": "2021-09-26",
   "about": "Defines independent impressions versus all things considered beliefs under peer disagreement and proposes norms for reporting them to avoid information cascades",
   "explains": [

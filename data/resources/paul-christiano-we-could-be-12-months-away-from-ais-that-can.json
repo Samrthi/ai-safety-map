@@ -2,12 +2,12 @@
   "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/paul-christiano-2",
       "minutes": 99
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
       "minutes": 99
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "paul-christiano"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-11-16",
   "about": "Lays out a one-in-three chance that superintelligence capable of overthrowing a government arrives within a year, argues for pausing until weights are secure, and assesses alignment plans",
   "explains": [

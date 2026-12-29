@@ -2,12 +2,12 @@
   "title": "#244 – Benjamin Todd on why we’re updating our career advice for the strangest time in history",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/benjamin-todd-careers-in-age-of-ai/",
       "minutes": 67
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=YrEMun5nenU",
       "minutes": 67
     }
@@ -16,7 +16,6 @@
     "zershaaneh-qureshi",
     "benjamin-todd"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-05-26",
   "about": "How soon AI could automate AI research, what that means for jobs and wages, and how people can move into work that matters",
   "explains": [

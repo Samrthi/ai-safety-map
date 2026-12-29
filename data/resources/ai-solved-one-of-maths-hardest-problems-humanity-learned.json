@@ -2,7 +2,7 @@
   "title": "AI solved one of math's hardest problems. Humanity learned nothing (so far)",
   "links": [
     {
-      "type": "article",
+      "platform": "NPR",
       "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
       "words": 1329
     }
@@ -10,7 +10,6 @@
   "by": [
     "geoff-brumfiel"
   ],
-  "platform": "NPR",
   "published": "2026-09-22",
   "about": "OpenAI claims an AI solved the Navier-Stokes problem, but mathematicians find the 166-page proof hard to understand",
   "explains": [

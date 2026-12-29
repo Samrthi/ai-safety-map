@@ -2,7 +2,7 @@
   "title": "Securing the future of AI agents",
   "links": [
     {
-      "type": "post",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
       "words": 1080
     }
@@ -11,7 +11,6 @@
     "rohin-shah",
     "four-flynn"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-06-18",
   "about": "Google DeepMind's AI Control Roadmap for securing internal AI agents that could be capable but misaligned",
   "explains": [

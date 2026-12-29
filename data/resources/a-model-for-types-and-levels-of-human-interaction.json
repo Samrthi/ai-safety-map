@@ -2,7 +2,7 @@
   "title": "A model for types and levels of human interaction with automation",
   "links": [
     {
-      "type": "paper",
+      "platform": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
       "url": "https://doi.org/10.1109/3468.844354"
     }
   ],
@@ -11,7 +11,6 @@
     "t-b-sheridan",
     "c-d-wickens"
   ],
-  "platform": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
   "published": "2000-05",
   "about": "Proposes four kinds of tasks that can be automated, each at levels from fully manual to fully automatic",
   "explains": [

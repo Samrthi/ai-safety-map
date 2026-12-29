@@ -2,7 +2,7 @@
   "title": "An Ethical Governor for Constraining Lethal Action in an Autonomous System",
   "links": [
     {
-      "type": "report",
+      "platform": "Georgia Tech",
       "url": "https://sites.cc.gatech.edu/ai/robot-lab/online-publications/GIT-GVU-09-02.pdf",
       "words": 5237
     }
@@ -12,7 +12,6 @@
     "patrick-ulam",
     "brittany-duncan"
   ],
-  "platform": "Georgia Tech",
   "published": "2009",
   "about": "How an ethical governor can block lethal actions by an autonomous military robot that break laws of war or rules of engagement",
   "explains": [

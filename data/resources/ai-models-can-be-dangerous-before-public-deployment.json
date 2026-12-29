@@ -2,7 +2,7 @@
   "title": "AI models can be dangerous before public deployment",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2025-01-17-ai-models-dangerous-before-public-deployment/",
       "words": 1317
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2025-01-17",
   "about": "Argues that safety rules for pre-release testing miss risks during development, such as theft and internal use",
   "explains": [

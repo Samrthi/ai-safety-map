@@ -2,7 +2,7 @@
   "title": "Racing to the precipice: a model of artificial intelligence development",
   "links": [
     {
-      "type": "paper",
+      "platform": "AI & Society",
       "url": "https://doi.org/10.1007/s00146-015-0590-y",
       "words": 2985
     }
@@ -12,7 +12,6 @@
     "nick-bostrom",
     "carl-shulman"
   ],
-  "platform": "AI & Society",
   "published": "2015-08-01",
   "about": "Argues that AI development races push teams to skimp on safety, and models how team count and shared information change disaster risk",
   "explains": [

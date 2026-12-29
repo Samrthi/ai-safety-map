@@ -2,7 +2,7 @@
   "title": "Fired OpenAI employees question the company's commitment to safety",
   "links": [
     {
-      "type": "article",
+      "platform": "NPR",
       "url": "https://www.kuow.org/npr-news/2026-10-09/fired-openai-employees-question-the-companys-commitment-to-safety",
       "words": 1102
     }
@@ -10,7 +10,6 @@
   "by": [
     "huo-jingnan"
   ],
-  "platform": "NPR",
   "published": "2026-10-09",
   "about": "Three fired OpenAI safety staff allege they were punished for speaking out about safety, which OpenAI denies",
   "explains": [

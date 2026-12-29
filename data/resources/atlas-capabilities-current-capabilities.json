@@ -2,7 +2,7 @@
   "title": "Current Capabilities",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-capabilities/current-capabilities",
       "words": 3011
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "What AI systems can do as of late 2025, from games and text to reasoning, software, and robotics",
   "explains": [

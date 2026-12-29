@@ -2,7 +2,7 @@
   "title": "Why Don't We Just... Shoggoth+Face+Paraphraser?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Tzdwetw55JNqFTkzK/why-don-t-we-just-shoggoth-face-paraphraser",
       "words": 4341
     }
@@ -11,7 +11,6 @@
     "daniel-kokotajlo",
     "abram-demski"
   ],
-  "platform": "LessWrong",
   "published": "2024-11-19",
   "about": "Proposes and debates a training setup that paraphrases and blinds chain-of-thought so deception stays visible in readable reasoning",
   "explains": [

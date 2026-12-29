@@ -2,7 +2,7 @@
   "title": "What AI evaluations for preventing catastrophic risks can and cannot do",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2412.08653",
       "words": 4185
     }
@@ -11,7 +11,6 @@
     "peter-barnett",
     "lisa-thiergart"
   ],
-  "platform": "arXiv",
   "published": "2024-11-26",
   "about": "Argues that AI capability evaluations can give lower bounds and some misuse evidence, but cannot show upper bounds or reliably forecast capabilities",
   "explains": [

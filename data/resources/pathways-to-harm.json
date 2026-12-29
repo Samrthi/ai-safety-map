@@ -2,7 +2,7 @@
   "title": "Pathways to Harm",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/3/1",
       "words": 156
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Outlines three ways advanced AI could cause catastrophic harm: loss of control, authoritarian control, and bad actors, with a focus on biology",
   "explains": [

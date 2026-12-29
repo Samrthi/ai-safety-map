@@ -2,7 +2,7 @@
   "title": "The software engineer’s guide to making your first AI safety contribution in <1 week",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/swe-ai-safety-project-guide",
       "words": 1425
     }
@@ -10,7 +10,6 @@
   "by": [
     "li-lian-ang"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-12-05",
   "about": "Gives experienced software engineers a practical way to make a first AI safety contribution within one week through their own project",
   "explains": [

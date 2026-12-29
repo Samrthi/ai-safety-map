@@ -2,7 +2,7 @@
   "title": "AI Safety Funder Bulletin",
   "links": [
     {
-      "type": "website",
+      "platform": "Manifund",
       "url": "https://manifund.org/ais-funder-bulletin",
       "words": 8584
     }
@@ -10,7 +10,6 @@
   "by": [
     "manifund"
   ],
-  "platform": "Manifund",
   "published": "2026-11-01",
   "about": "A digest of who funds AI safety work, with profiles of funders, their grant sizes and open calls",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Introducing the Frontier Safety Framework",
   "links": [
     {
-      "type": "post",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/discover/blog/introducing-the-frontier-safety-framework/",
       "words": 1038
     }
@@ -12,7 +12,6 @@
     "helen-king",
     "allan-dafoe"
   ],
-  "platform": "Google DeepMind",
   "published": "2024-05-17",
   "about": "Describes how Google DeepMind's Frontier Safety Framework sets critical capability levels, early-warning evaluations, and mitigations",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2508.09224",
       "words": 5730
     }
@@ -16,7 +16,6 @@
     "andrea-vallone",
     "saachi-jain"
   ],
-  "platform": "arXiv",
   "published": "2025-08-12",
   "about": "Argues that safe-completion training, which scores output safety and helpfulness, beats binary refusal training on safety and helpfulness",
   "explains": [

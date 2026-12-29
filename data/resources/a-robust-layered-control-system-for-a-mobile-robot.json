@@ -2,7 +2,7 @@
   "title": "A Robust Layered Control System for a Mobile Robot",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIT AI Memo",
       "url": "https://dspace.mit.edu/handle/1721.1/6432",
       "words": 8587
     }
@@ -10,7 +10,6 @@
   "by": [
     "rodney-a-brooks"
   ],
-  "platform": "MIT AI Memo",
   "published": "1985-09",
   "about": "A way to control mobile robots with layers of simple behaviors, where higher layers can override lower ones",
   "explains": [

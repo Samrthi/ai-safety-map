@@ -2,7 +2,7 @@
   "title": "Internal Deployment Gaps in AI Regulation",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2601.08005",
       "words": 6881
     }
@@ -11,7 +11,6 @@
     "joe-kwon",
     "stephen-casper"
   ],
-  "platform": "arXiv",
   "published": "2026-01-12",
   "about": "Identifies three oversight gaps in how 2025 frontier AI rules handle internally deployed AI systems, and maps possible fixes",
   "explains": [

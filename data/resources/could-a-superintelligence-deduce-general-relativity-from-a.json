@@ -2,7 +2,7 @@
   "title": "Could a superintelligence deduce general relativity from a falling apple? An investigation",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/ALsuxpdqeTXwgEJeZ/could-a-superintelligence-deduce-general-relativity-from-a",
       "words": 2751
     }
@@ -10,7 +10,6 @@
   "by": [
     "titotal"
   ],
-  "platform": "LessWrong",
   "published": "2023-04-23",
   "about": "Argues that a superintelligence could not deduce general relativity from a few webcam frames, since deduction needs isolated variables and real experiments",
   "explains": [],

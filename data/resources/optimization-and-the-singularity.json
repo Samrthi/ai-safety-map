@@ -2,7 +2,7 @@
   "title": "Optimization and the Singularity",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/HFTn3bAT6uXSNwv4m/optimization-and-the-singularity",
       "words": 2621
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-06-23",
   "about": "Argues that intelligence is optimization power and that self-improving AI breaks past patterns, so Singularity growth should not be extrapolated from economic doubling-time graphs",
   "explains": [

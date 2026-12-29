@@ -2,7 +2,7 @@
   "title": "Chapter 9 - Engineering the future — what we should do instead",
   "links": [
     {
-      "type": "website",
+      "platform": "keepthefuturehuman.ai",
       "url": "https://keepthefuturehuman.ai/essay/docs/chapter-9",
       "words": 5328
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthony-aguirre"
   ],
-  "platform": "Anthony Aguirre",
   "published": "2025-03-05",
   "about": "Proposes controllable Tool AI as an alternative to AGI and superintelligence, and discusses the risks and governance such tools would need",
   "explains": [

@@ -2,15 +2,14 @@
   "title": "Field map",
   "links": [
     {
-      "type": "website",
+      "platform": "AISafety.com",
       "url": "https://aisafety.com/map"
     }
   ],
   "by": [
     "aisafety-com"
   ],
-  "platform": "AISafety.com",
-  "published": "2026-12-28",
+  "published": null,
   "about": "A map of the organizations, programs, funders, communities and media in AI safety, with a short description of each",
   "explains": [
     "ai-safety-community",

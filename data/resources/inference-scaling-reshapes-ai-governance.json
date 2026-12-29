@@ -2,7 +2,7 @@
   "title": "Inference Scaling Reshapes AI Governance",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/inference-scaling-reshapes-ai-governance",
       "words": 6425
     }
@@ -10,7 +10,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "Forethought",
   "published": "2025-02-13",
   "about": "Argues that scaling inference compute instead of pretraining changes AI governance, especially compute thresholds, open weights, weight security and transparency",
   "explains": [

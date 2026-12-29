@@ -2,7 +2,7 @@
   "title": "Layered AI Defenses Have Holes: Vulnerabilities and Key Recommendations",
   "links": [
     {
-      "type": "post",
+      "platform": "FAR.AI",
       "url": "https://far.ai/news/defense-in-depth",
       "words": 1335
     }
@@ -10,7 +10,6 @@
   "by": [
     "far-ai"
   ],
-  "platform": "FAR.AI",
   "published": "2025-07-01",
   "about": "How a staged attack called STACK defeats layered safeguards against AI misuse, and how to test and build such defenses better",
   "explains": [

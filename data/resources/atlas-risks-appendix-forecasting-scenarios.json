@@ -2,7 +2,7 @@
   "title": "Appendix: Forecasting Scenarios",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-risks/appendix-forecasting-scenarios",
       "words": 2206
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Two forecast scenarios showing how automation and AI races could lead to loss of human control or catastrophe",
   "explains": [

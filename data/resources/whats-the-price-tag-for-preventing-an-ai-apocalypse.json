@@ -2,7 +2,7 @@
   "title": "What’s the Price Tag for Preventing an AI Apocalypse?",
   "links": [
     {
-      "type": "article",
+      "platform": "Stanford Graduate School of Business",
       "url": "https://www.gsb.stanford.edu/insights/whats-price-tag-preventing-ai-apocalypse",
       "words": 912
     }
@@ -10,7 +10,6 @@
   "by": [
     "dave-gilson"
   ],
-  "platform": "Stanford Graduate School of Business",
   "published": "2026-01-23",
   "about": "Models how much society should spend to reduce existential risk from superhuman AI, and why race dynamics make this hard",
   "explains": [

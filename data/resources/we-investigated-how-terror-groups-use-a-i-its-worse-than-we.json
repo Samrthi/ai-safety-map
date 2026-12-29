@@ -2,7 +2,7 @@
   "title": "We Investigated How Terror Groups Use A.I. It’s Worse Than We Thought.",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=qg422_64apg",
       "minutes": 10
     }
@@ -10,7 +10,6 @@
   "by": [
     "antonia-juelich"
   ],
-  "platform": "YouTube",
   "published": "2026-12-02",
   "about": "Reports how terrorist groups such as Boko Haram used AI chatbots to plan attacks, and argues for customer identity checks and other rules",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Our updated Preparedness Framework",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/updating-our-preparedness-framework/",
       "words": 929
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2025-04-15",
   "about": "How OpenAI's updated Preparedness Framework tracks severe-harm AI capabilities, sets risk thresholds and reviews safeguards before deployment",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-12-15-monitorability/",
       "words": 2660
     }
@@ -21,7 +21,6 @@
     "rif-a-saurous",
     "elizabeth-barnes"
   ],
-  "platform": "METR",
   "published": "2026-12-15",
   "about": "Finds that from August 2024 to July 2026 AI agents got better at hiding prompted side tasks and monitors got better at catching them",
   "explains": [

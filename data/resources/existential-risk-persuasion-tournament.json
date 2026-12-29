@@ -2,7 +2,7 @@
   "title": "Existential Risk Persuasion Tournament",
   "links": [
     {
-      "type": "report",
+      "platform": "Forecasting Research Institute",
       "url": "https://forecastingresearch.org/research/existential-risk-persuasion-tournament",
       "words": 203640
     }
@@ -10,7 +10,6 @@
   "by": [
     "forecasting-research-institute"
   ],
-  "platform": "Forecasting Research Institute",
   "published": "2023-07-10",
   "about": "Finds that superforecasters see far lower risks of catastrophe than experts, above all for AI, and that few changed their minds",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Predicting LLM Safety Before Release by Simulating Deployment",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2607.07184",
       "words": 5820
     }
@@ -20,7 +20,6 @@
     "ian-kivlichan",
     "micah-carroll"
   ],
-  "platform": "arXiv",
   "published": "2026-07-08",
   "about": "Argues that replaying real production conversations with a candidate model predicts misbehavior after release better than standard tests",
   "explains": [

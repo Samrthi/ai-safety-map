@@ -2,12 +2,12 @@
   "title": "Don’t Let AI Developers Hire Their Own Referees",
   "links": [
     {
-      "type": "article",
+      "platform": "AI Frontiers",
       "url": "https://ai-frontiers.org/articles/dont-let-ai-developers-hire-their-own-referees",
       "words": 3141
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/7t57EY6O8fCUadJuOz5jHn",
       "minutes": 23
     }
@@ -15,7 +15,6 @@
   "by": [
     "gabriel-weil"
   ],
-  "platform": "AI Frontiers",
   "published": "2026-07-29",
   "about": "Argues that AI developers should not hire their own verifiers, and that insurers should check safety instead",
   "explains": [],

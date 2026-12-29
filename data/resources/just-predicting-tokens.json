@@ -2,7 +2,7 @@
   "title": "\"Just Predicting Tokens\"",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=nc8KPtnBK38",
       "minutes": 2
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2026-07-30",
   "about": "Argues that a very good next-token predictor would need real computational structure and would be radically superintelligent",
   "explains": [

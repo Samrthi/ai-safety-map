@@ -2,7 +2,7 @@
   "title": "Current AI Risks More Alarming than Apocalyptic Future Scenarios",
   "links": [
     {
-      "type": "article",
+      "platform": "UZH News",
       "url": "https://news.uzh.ch/en/articles/media/2025/fear-of-ki-risks.html",
       "words": 544
     }
@@ -10,7 +10,6 @@
   "by": [
     "university-of-zurich"
   ],
-  "platform": "UZH News",
   "published": "2025-04-23",
   "about": "Finds that people worry more about present AI harms than about existential risks, and that catastrophe warnings do not reduce this concern",
   "explains": [],

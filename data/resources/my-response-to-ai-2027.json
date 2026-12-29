@@ -2,7 +2,7 @@
   "title": "My response to AI 2027",
   "links": [
     {
-      "type": "post",
+      "platform": "vitalik.eth.limo",
       "url": "https://vitalik.eth.limo/general/2025/07/10/2027.html",
       "words": 3653
     }
@@ -10,7 +10,6 @@
   "by": [
     "vitalik-buterin"
   ],
-  "platform": "Vitalik Buterin",
   "published": "2025-07-10",
   "about": "Argues that defensive technologies and policy choices can limit a superintelligent AI's power, rather than assuming one AI would easily win",
   "explains": [

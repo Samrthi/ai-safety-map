@@ -2,7 +2,7 @@
   "title": "What the hell happened with AGI timelines in 2025?",
   "links": [
     {
-      "type": "post",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.substack.com/p/what-the-hell-happened-with-agi-timelines",
       "words": 6503
     }
@@ -10,7 +10,6 @@
   "by": [
     "robert-wiblin"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-03-13",
   "about": "Why AGI timelines shortened in early 2025, lengthened later that year, and shortened again by February 2026",
   "explains": [

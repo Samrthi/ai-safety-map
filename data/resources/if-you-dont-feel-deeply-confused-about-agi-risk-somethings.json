@@ -2,7 +2,7 @@
   "title": "If you don’t feel deeply confused about AGI risk, something’s wrong",
   "links": [
     {
-      "type": "post",
+      "platform": "Stable Equilibrium",
       "url": "https://davebanerjee.substack.com/p/if-you-dont-feel-deeply-confused",
       "words": 1499
     }
@@ -10,7 +10,6 @@
   "by": [
     "dave-banerjee"
   ],
-  "platform": "Dave Banerjee",
   "published": "2026-02-21",
   "about": "Argues that AI safety fellowships leave too little room to think through AI risk from first principles, and explains which incentives cause this",
   "explains": [],

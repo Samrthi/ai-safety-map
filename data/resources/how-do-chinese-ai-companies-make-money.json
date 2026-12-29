@@ -2,7 +2,7 @@
   "title": "How do Chinese AI companies make money?",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/how-do-chinese-ai-companies-make-money",
       "words": 5201
     }
@@ -11,7 +11,6 @@
     "cheryl-wu",
     "anson-ho"
   ],
-  "platform": "Epoch AI",
   "published": "2026-10-06",
   "about": "How Chinese AI companies earn revenue through apps, API access, enterprise deals and licensing, and how open weights affect prices",
   "explains": [

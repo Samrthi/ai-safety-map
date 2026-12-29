@@ -2,7 +2,7 @@
   "title": "Are Emergent Abilities of Large Language Models a Mirage?",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2304.15004",
       "words": 3030
     }
@@ -12,7 +12,6 @@
     "brando-miranda",
     "sanmi-koyejo"
   ],
-  "platform": "arXiv",
   "published": "2023-04-28",
   "about": "Argues that claimed emergent abilities of LLMs are a mirage caused by metric choice and small test sets",
   "explains": [],

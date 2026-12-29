@@ -2,7 +2,7 @@
   "title": "Governance Problems",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/governance-problems",
       "words": 1356
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why AI governance differs from other technology governance, and how to pick targets that can be measured and controlled",
   "explains": [

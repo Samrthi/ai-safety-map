@@ -2,7 +2,7 @@
   "title": "Risk Reporting for Developers’ Internal AI Model Use",
   "links": [
     {
-      "type": "report",
+      "platform": "IAPS",
       "url": "https://www.iaps.ai/research/risk-reporting-for-developers-internal-ai-model-use",
       "words": 7974
     }
@@ -13,7 +13,6 @@
     "theo-bearman",
     "oliver-guest"
   ],
-  "platform": "IAPS",
   "published": "2026-04-29",
   "about": "Explains how frontier developers should write risk reports on AI models used internally before release, covering autonomous misbehavior and insider threats",
   "explains": [

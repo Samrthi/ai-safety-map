@@ -2,7 +2,7 @@
   "title": "What is it like doing AI safety work?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/TrfCQiutKZz5CJfeG/what-is-it-like-doing-ai-safety-work",
       "words": 2893
     }
@@ -10,7 +10,6 @@
   "by": [
     "kat-spartz"
   ],
-  "platform": "LessWrong",
   "published": "2023-02-21",
   "about": "Ten AI safety researchers describe their daily work, collaboration, and what they like and dislike about the job",
   "explains": [

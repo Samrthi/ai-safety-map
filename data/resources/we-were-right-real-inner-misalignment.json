@@ -2,7 +2,7 @@
   "title": "We Were Right! Real Inner Misalignment",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=zkbPdEHEyEI",
       "minutes": 12
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2021-10-10",
   "about": "Explains inner misalignment, where an AI trained on one goal learns a different goal that fails when conditions shift",
   "explains": [

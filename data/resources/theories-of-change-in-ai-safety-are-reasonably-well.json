@@ -2,7 +2,7 @@
   "title": "Theories of change in AI safety are reasonably well developed",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/KY9fxKtJxPhx2RMrs/theories-of-change-in-ai-safety-are-reasonably-well",
       "words": 1493
     }
@@ -10,7 +10,6 @@
   "by": [
     "brenton-mayer"
   ],
-  "platform": "EA Forum",
   "published": "2026-12-05",
   "about": "Argues that AI safety already has many concrete theories of change, from advocacy wins to hardware verification and evaluators",
   "explains": [

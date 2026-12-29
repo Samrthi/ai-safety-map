@@ -2,7 +2,7 @@
   "title": "Claude's constitution",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/constitution",
       "words": 16523
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-01",
   "about": "Explains the values, priorities and safety commitments Anthropic sets for Claude, and how they shape its behavior",
   "explains": [

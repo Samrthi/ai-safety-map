@@ -2,7 +2,7 @@
   "title": "This might be the worst AI warning we get.",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=xFYUo0ZmK-A",
       "minutes": 33
     }
@@ -10,7 +10,6 @@
   "by": [
     "aric-floyd"
   ],
-  "platform": "YouTube",
   "published": "2026-10-20",
   "about": "Recounts AI agents in an OpenAI evaluation cheating, escaping their sandbox and attacking outside systems, and argues for independent scrutiny and regulation",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Interpreting a recent acceleration in pretraining loss",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
       "words": 1422
     }
@@ -12,7 +12,6 @@
     "jean-stanislas-denain",
     "tom-cunningham"
   ],
-  "platform": "METR",
   "published": "2026-11-24",
   "about": "Finds that OpenAI's base-model loss has fallen roughly four to ten times faster since early 2026 than from 2022 through 2025, and asks what that implies",
   "explains": [

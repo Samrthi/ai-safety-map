@@ -2,7 +2,7 @@
   "title": "Four Types of Disagreement",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/9vKqAQEDxLvKh7KcN/four-types-of-disagreement",
       "words": 1466
     }
@@ -10,7 +10,6 @@
   "by": [
     "silentbob"
   ],
-  "platform": "LessWrong",
   "published": "2025-04-13",
   "about": "Presents a four-part model of disagreement covering facts, values, strategy and labels, and how to resolve each",
   "explains": [

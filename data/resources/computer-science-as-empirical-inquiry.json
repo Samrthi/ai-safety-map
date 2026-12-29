@@ -2,7 +2,7 @@
   "title": "Computer science as empirical inquiry",
   "links": [
     {
-      "type": "paper",
+      "platform": "Communications of the ACM",
       "url": "https://doi.org/10.1145/360018.360022"
     }
   ],
@@ -10,7 +10,6 @@
     "allen-newell",
     "herbert-a-simon"
   ],
-  "platform": "Communications of the ACM",
   "published": "1976-03",
   "about": "Argues that computer science is an empirical science, and that intelligence comes from systems of physical symbols that solve problems by heuristic search",
   "explains": [

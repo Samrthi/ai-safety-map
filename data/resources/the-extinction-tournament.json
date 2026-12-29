@@ -2,12 +2,12 @@
   "title": "The Extinction Tournament",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/the-extinction-tournament",
       "words": 3531
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/the-extinction-tournament",
       "minutes": 28
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2023-07-20",
   "about": "How domain experts and superforecasters differed in their estimates of extinction risk, and what the gap means for AI risk",
   "explains": [

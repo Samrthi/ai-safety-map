@@ -2,7 +2,7 @@
   "title": "The Loss of Control Playbook: Degrees, Dynamics, and Preparedness",
   "links": [
     {
-      "type": "report",
+      "platform": "Apollo Research",
       "url": "https://lossofcontrol.ai/",
       "words": 23178
     }
@@ -13,7 +13,6 @@
     "alejandro-ortega",
     "matteo-pistillo"
   ],
-  "platform": "Apollo Research",
   "published": "2025-11-19",
   "about": "Defines degrees of AI loss of control and proposes a framework and preparedness measures for a future state of vulnerability",
   "explains": [

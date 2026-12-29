@@ -2,12 +2,12 @@
   "title": "Iterated Development and Study of Schemers (IDSS)",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/iterated-scheming-testbed-development",
       "words": 2445
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/3GKFSatQZUZfaS5UwdRj7G",
       "minutes": 15
     }
@@ -15,7 +15,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "Redwood Research",
   "published": "2025-10-10",
   "about": "Proposes building weak schemers to test detection and mitigation, then raising their capability step by step",
   "explains": [

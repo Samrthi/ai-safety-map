@@ -2,7 +2,7 @@
   "title": "The Rogue Replication Threat Model",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/",
       "words": 4973
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2024-11-12",
   "about": "Describes the threat of uncontrolled AI agents that gain compute and money, copy themselves, and evade shutdown, plus evaluations to rule it out",
   "explains": [

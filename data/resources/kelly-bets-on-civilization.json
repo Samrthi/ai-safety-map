@@ -2,12 +2,12 @@
   "title": "Kelly Bets On Civilization",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/kelly-bets-on-civilization",
       "words": 1359
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/kelly-bets-on-civilization",
       "minutes": 8
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2023-03-07",
   "about": "Uses the Kelly betting idea to argue that science is a good bet, but chasing a technology that could destroy the world means betting everything",
   "explains": [],

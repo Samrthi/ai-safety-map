@@ -2,7 +2,7 @@
   "title": "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2411.04872",
       "words": 16860
     }
@@ -33,7 +33,6 @@
     "shreepranav-varma-enugandla",
     "mark-wildon"
   ],
-  "platform": "arXiv",
   "published": "2024-11-07",
   "about": "Introduces a benchmark of unpublished research-level math problems, checked automatically, of which AI models solved less than 2 percent in 2024",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Evaluation Design",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/evaluation-design",
       "words": 2402
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How tools, context, and resources change test results, and how automated evaluations feed into audits and safety decisions",
   "explains": [

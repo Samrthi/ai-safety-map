@@ -2,7 +2,7 @@
   "title": "Evidence of Learned Look-Ahead in a Chess-Playing Neural Network",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2406.00877",
       "words": 5030
     }
@@ -15,7 +15,6 @@
     "scott-emmons",
     "stuart-russell"
   ],
-  "platform": "arXiv",
   "published": "2024-06-02",
   "about": "Argues that a chess network learns to look ahead internally, shown by probing its activations and ablating attention heads",
   "explains": [

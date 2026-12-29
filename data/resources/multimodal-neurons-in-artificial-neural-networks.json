@@ -2,7 +2,7 @@
   "title": "Multimodal Neurons in Artificial Neural Networks",
   "links": [
     {
-      "type": "paper",
+      "platform": "Distill",
       "url": "https://distill.pub/2021/multimodal-neurons/",
       "words": 1872
     }
@@ -17,7 +17,6 @@
     "alec-radford",
     "chris-olah"
   ],
-  "platform": "Distill",
   "published": "2021-03-04",
   "about": "How single neurons in the image model CLIP stand for people, places, emotions and words, and how written words can trick them",
   "explains": [

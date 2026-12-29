@@ -2,7 +2,7 @@
   "title": "Towards understanding-based safety evaluations",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/uqAdqrvxqGqeBHjTP/towards-understanding-based-safety-evaluations",
       "words": 1442
     }
@@ -10,7 +10,6 @@
   "by": [
     "evan-hubinger"
   ],
-  "platform": "LessWrong",
   "published": "2023-03-15",
   "about": "Argues that safety evaluations should aim to understand models, not only test behavior, since deceptive models could evade behavioral tests",
   "explains": [

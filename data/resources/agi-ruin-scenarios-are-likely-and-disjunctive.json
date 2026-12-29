@@ -2,7 +2,7 @@
   "title": "AGI ruin scenarios are likely (and disjunctive)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/ervaGwJ2ZcwqfCcLx/agi-ruin-scenarios-are-likely-and-disjunctive",
       "words": 1824
     }
@@ -10,7 +10,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-27",
   "about": "Argues that AGI ruin is likely, because many separate things must go right for humanity to survive",
   "explains": [

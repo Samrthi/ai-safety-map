@@ -2,7 +2,7 @@
   "title": "Why AI Agents are either the best or worst thing we’ve ever built",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=WnzR5aOElvw",
       "minutes": 20
     }
@@ -10,7 +10,6 @@
   "by": [
     "hannah-fry"
   ],
-  "platform": "YouTube",
   "published": "2026-05-01",
   "about": "What happens when a homemade AI agent gets email, money and freedom to act, and who is responsible when such agents fail",
   "explains": [

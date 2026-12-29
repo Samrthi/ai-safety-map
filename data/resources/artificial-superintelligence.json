@@ -2,7 +2,7 @@
   "title": "Artificial Superintelligence: U.S. Strategy for an Uncertain Future",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/perspectives/PEA5105-1.html",
       "words": 13799
     }
@@ -21,7 +21,6 @@
     "alvin-moon",
     "tobias-sytsma"
   ],
-  "platform": "RAND",
   "published": "2026-09-15",
   "about": "Argues that the United States should pursue a Freedom of Action strategy to preserve options and secure advantage on the path to superintelligence",
   "explains": [

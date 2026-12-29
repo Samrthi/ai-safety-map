@@ -2,12 +2,12 @@
   "title": "What will computer chips look like in 2045?",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/intel-tour",
       "minutes": 69
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=frYSOKvNiiE",
       "minutes": 69
     }
@@ -15,7 +15,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-10-22",
   "about": "How the chip industry designs and makes its most advanced chips, what comes next, and which bottlenecks limit how fast AI compute can grow",
   "explains": [

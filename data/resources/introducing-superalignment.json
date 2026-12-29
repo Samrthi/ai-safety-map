@@ -2,7 +2,7 @@
   "title": "Introducing Superalignment",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/introducing-superalignment/",
       "words": 1042
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2023-07-05",
   "about": "Argues that current alignment methods like RLHF cannot scale to superintelligence, and announces a team to build an automated alignment researcher",
   "explains": [

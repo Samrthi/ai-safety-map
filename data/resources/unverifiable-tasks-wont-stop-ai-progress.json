@@ -2,7 +2,7 @@
   "title": "“Unverifiable” tasks won’t stop AI progress",
   "links": [
     {
-      "type": "post",
+      "platform": "benjamintodd.org",
       "url": "https://benjamintodd.org/p/verifiable-tasks",
       "words": 4565
     }
@@ -10,7 +10,6 @@
   "by": [
     "benjamin-todd"
   ],
-  "platform": "Benjamin Todd",
   "published": "2026-12-07",
   "about": "Argues that AI is improving quickly even at tasks that are hard to verify, such as judgment and research taste, citing benchmarks and real use",
   "explains": [

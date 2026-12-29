@@ -2,12 +2,12 @@
   "title": "Forecasting transformative AI: what's the burden of proof?",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/forecasting-transformative-ai-whats-the-burden-of-proof/",
       "words": 4671
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/9219381-forecasting-transformative-ai-what-s-the-burden-of-proof",
       "minutes": 28
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2021-08-17",
   "about": "Argues that well-researched forecasts of transformative AI this century deserve serious consideration despite the too-wild reaction",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Taken out of context: On measuring situational awareness in LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2309.00667",
       "words": 7053
     }
@@ -17,7 +17,6 @@
     "daniel-kokotajlo",
     "owain-evans"
   ],
-  "platform": "arXiv",
   "published": "2023-09-01",
   "about": "Tests whether LLMs can use facts learned in training to pass unseen tests, a building block for dangerous situational awareness",
   "explains": [

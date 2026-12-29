@@ -2,7 +2,7 @@
   "title": "Losing Humanity",
   "links": [
     {
-      "type": "report",
+      "platform": "Human Rights Watch",
       "url": "https://www.hrw.org/report/2012/11/19/losing-humanity/case-against-killer-robots",
       "words": 18425
     }
@@ -10,7 +10,6 @@
   "by": [
     "bonnie-docherty"
   ],
-  "platform": "Human Rights Watch",
   "published": "2012-11-19",
   "about": "Argues that fully autonomous weapons should be banned because they would breach humanitarian law and weaken accountability",
   "explains": [

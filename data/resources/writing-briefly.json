@@ -2,12 +2,12 @@
   "title": "Writing, Briefly",
   "links": [
     {
-      "type": "post",
+      "platform": "paulgraham.com",
       "url": "https://paulgraham.com/writing44.html",
       "words": 459
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381749-writing-briefly",
       "minutes": 3
     }
@@ -15,7 +15,6 @@
   "by": [
     "paul-graham"
   ],
-  "platform": "Paul Graham",
   "published": "2005-03",
   "about": "How writing helps generate ideas, with a list of practical tips for writing well",
   "explains": [],

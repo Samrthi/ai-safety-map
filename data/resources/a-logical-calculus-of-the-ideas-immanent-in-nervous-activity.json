@@ -2,7 +2,7 @@
   "title": "A logical calculus of the ideas immanent in nervous activity",
   "links": [
     {
-      "type": "paper",
+      "platform": "The bulletin of mathematical biophysics",
       "url": "https://doi.org/10.1007/BF02478259"
     }
   ],
@@ -10,7 +10,6 @@
     "warren-s-mcculloch",
     "walter-pitts"
   ],
-  "platform": "The bulletin of mathematical biophysics",
   "published": "1943-12",
   "explains": [
     "history-of-ai"

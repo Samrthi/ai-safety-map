@@ -2,7 +2,7 @@
   "title": "Economic Possibilities for our Grandchildren",
   "links": [
     {
-      "type": "article",
+      "platform": "econ.yale.edu",
       "url": "http://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
       "words": 3978
     }
@@ -10,7 +10,6 @@
   "by": [
     "john-maynard-keynes"
   ],
-  "platform": null,
   "published": "1930",
   "about": "Argues that economic progress will solve the struggle for subsistence within a century, leaving humanity to use abundant leisure well",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Buck Shlegeris on controlling AI that wants to take over – so we can use it anyway",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/buck-shlegeris-ai-control-scheming/",
       "minutes": 139
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=BHKIM1P7ZvM",
       "minutes": 139
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "buck-shlegeris"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-04-04",
   "about": "How companies can safely deploy possibly scheming AI through AI control safeguards, and where that approach falls short",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Concrete project ideas for tamper-resistance & open-weight model safety",
   "links": [
     {
-      "type": "post",
+      "platform": "Google Docs",
       "url": "https://docs.google.com/document/d/10XkZpUabt4fEK8BUtd8Jz26-M8ARQ6c5iJCbefaUtQI/view",
       "words": 5370
     }
@@ -10,7 +10,6 @@
   "by": [
     "stephen-casper"
   ],
-  "platform": "Google Docs",
   "published": null,
   "about": "Research ideas for making open-weight AI models resistant to harmful tampering, such as adversarial fine-tuning",
   "explains": [

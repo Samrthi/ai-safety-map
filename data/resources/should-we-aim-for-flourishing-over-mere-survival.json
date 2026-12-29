@@ -2,12 +2,12 @@
   "title": "Should We Aim for Flourishing Over Mere Survival?",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/30ERMitXwYzyneQ1eX4Z3U",
       "minutes": 174
     },
     {
-      "type": "other",
+      "platform": "Google Docs",
       "url": "https://docs.google.com/document/d/1JfaLcd_7_x88PpYUXuTQ0GCxcDSZr0EeETjhEeyjzgA/edit"
     }
   ],
@@ -15,7 +15,6 @@
     "fin-moorhouse",
     "william-macaskill"
   ],
-  "platform": "Forethought",
   "published": "2025-08-04",
   "about": "Whether making the future much better matters as much as avoiding extinction, how hard a near-best future is to reach, and what follows from that",
   "explains": [

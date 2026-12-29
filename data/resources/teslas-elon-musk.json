@@ -2,7 +2,7 @@
   "title": "Tesla's Elon Musk: We're 'Summoning the Demon' with Artificial Intelligence",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Tzb_CSRO-0g",
       "minutes": 1
     }
@@ -10,7 +10,6 @@
   "by": [
     "elon-musk"
   ],
-  "platform": "YouTube",
   "published": "2014-10",
   "about": "Musk's warning at MIT that building AI is like summoning a demon you cannot be sure you can control",
   "explains": [],

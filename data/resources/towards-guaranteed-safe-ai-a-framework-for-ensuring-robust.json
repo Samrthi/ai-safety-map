@@ -2,7 +2,7 @@
   "title": "Towards Guaranteed Safe AI: A Framework for Ensuring Robust and Reliable AI Systems",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2405.06624",
       "words": 14068
     }
@@ -26,7 +26,6 @@
     "jeannette-wing",
     "joshua-tenenbaum"
   ],
-  "platform": "arXiv",
   "published": "2024-05-10",
   "about": "Argues that guaranteed safe AI, pairing world models with formal specifications and verifiers, beats empirical testing",
   "explains": [

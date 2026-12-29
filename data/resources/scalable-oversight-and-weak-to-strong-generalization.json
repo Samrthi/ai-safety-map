@@ -2,7 +2,7 @@
   "title": "Scalable Oversight and Weak-to-Strong Generalization: Compatible approaches to the same problem",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/hw2tGSsvLLyjFoLFS/scalable-oversight-and-weak-to-strong-generalization",
       "words": 1989
     }
@@ -13,7 +13,6 @@
     "ryan-greenblatt",
     "fabien-roger"
   ],
-  "platform": "LessWrong",
   "published": "2023-12-16",
   "about": "Argues that scalable oversight and weak-to-strong generalization are compatible ways to train AI when humans cannot judge its outputs",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Testing models and what they show",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl2#2-2-testing-models-and-what-they-show",
       "words": 1847
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-25",
   "about": "How AI models are tested, including benchmark limits, auditing methods, and reported misbehavior like scheming and shutdown resistance",
   "explains": [

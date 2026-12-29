@@ -2,7 +2,7 @@
   "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/",
       "words": 1066
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-11-09",
   "about": "Finds that Claude Mythos 5.2 is a substantial step above Fable 5.1 on verifiable tasks, but is unlikely to be able to fully automate AI R&D at Anthropic",
   "explains": [],

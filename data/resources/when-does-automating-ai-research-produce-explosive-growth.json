@@ -2,7 +2,7 @@
   "title": "When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks",
   "links": [
     {
-      "type": "paper",
+      "platform": "NBER",
       "url": "https://www.nber.org/papers/w35155"
     }
   ],
@@ -12,7 +12,6 @@
     "tom-houlden",
     "anton-korinek"
   ],
-  "platform": "NBER",
   "published": "2026-04-30",
   "about": "Shows with a growth model that automating AI research can make growth explosive, once feedback loops in technology and the economy outweigh diminishing returns",
   "explains": [

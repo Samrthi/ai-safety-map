@@ -2,7 +2,7 @@
   "title": "White House wants US review before UK AI Security Institute tests",
   "links": [
     {
-      "type": "article",
+      "platform": "TNW",
       "url": "https://thenextweb.com/news/white-house-openai-anthropic-uk-ai-security-institute-models",
       "words": 546
     }
@@ -10,7 +10,6 @@
   "by": [
     "alina-maria-stan"
   ],
-  "platform": "TNW",
   "published": "2026-09-25",
   "about": "The White House asks OpenAI and Anthropic to hold new models from UK AI Security Institute testing until a US review",
   "explains": [

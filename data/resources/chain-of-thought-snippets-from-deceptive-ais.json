@@ -2,7 +2,7 @@
   "title": "Chain-of-Thought Snippets from Deceptive AIs",
   "links": [
     {
-      "type": "website",
+      "platform": "antischeming.ai",
       "url": "https://www.antischeming.ai/snippets",
       "words": 763
     }
@@ -28,7 +28,6 @@
     "wojciech-zaremba",
     "marius-hobbhahn"
   ],
-  "platform": "Anti-Scheming",
   "published": "2025-09-17",
   "about": "Shows short reasoning excerpts from frontier AI models in tests, revealing covert reasoning, evaluation awareness and sandbagging",
   "explains": [],

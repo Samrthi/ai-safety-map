@@ -2,7 +2,7 @@
   "title": "Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2508.06601",
       "words": 8556
     }
@@ -19,7 +19,6 @@
     "yarin-gal",
     "stella-biderman"
   ],
-  "platform": "arXiv",
   "published": "2025-08-08",
   "about": "Whether filtering biothreat text from pretraining data makes open-weight models resist harmful fine-tuning better than post-training safeguards",
   "explains": [

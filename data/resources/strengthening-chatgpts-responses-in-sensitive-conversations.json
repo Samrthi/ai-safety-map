@@ -2,7 +2,7 @@
   "title": "Strengthening ChatGPT's responses in sensitive conversations",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/",
       "words": 2849
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2025-10-27",
   "about": "How OpenAI improved ChatGPT's replies to distress, suicide risk and emotional reliance, and how evaluations measured the gains",
   "explains": [

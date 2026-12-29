@@ -2,7 +2,7 @@
   "title": "HonestCyberEval: An AI Cyber Risk Benchmark for Automated Software Exploitation",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2410.21939",
       "words": 3796
     }
@@ -11,7 +11,6 @@
     "dan-ristea",
     "vasilios-mavroudis"
   ],
-  "platform": "arXiv",
   "published": "2024-10-29",
   "about": "How well leading LLMs find and exploit planted vulnerabilities in Nginx, and the cyber-offence risk this shows",
   "explains": [

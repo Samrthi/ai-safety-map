@@ -2,12 +2,12 @@
   "title": "Risks from power-seeking AI systems",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/loss-of-control/",
       "words": 16480
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6Uuh6VsKUDxeJ4oY4l61lD",
       "minutes": 90
     }
@@ -17,7 +17,6 @@
     "cody-fenwick",
     "zershaaneh-qureshi"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-07-17",
   "about": "Argues that advanced AI with long-term goals may seek power and disempower humanity, and surveys responses and objections",
   "explains": [

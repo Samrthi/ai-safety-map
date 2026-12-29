@@ -2,7 +2,7 @@
   "title": "The Road to AGI",
   "links": [
     {
-      "type": "website",
+      "platform": "ai-timeline.org",
       "url": "https://ai-timeline.org/"
     }
   ],
@@ -10,7 +10,6 @@
     "james-campbell",
     "emiliano-garcia-lopez"
   ],
-  "platform": null,
   "published": "2026-10-03",
   "about": "A timeline of AI from 2015 to 2026, with model releases, papers, deals, safety incidents and political events",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "AI governance needs a theory of victory",
   "links": [
     {
-      "type": "report",
+      "platform": "Convergence Analysis",
       "url": "https://www.convergenceanalysis.org/publications/ai-governance-needs-a-theory-of-victory",
       "words": 5933
     }
@@ -11,7 +11,6 @@
     "corin-katzke",
     "justin-bullock"
   ],
-  "platform": "Convergence Analysis",
   "published": "2024-06-21",
   "about": "Argues that AI governance needs a theory of victory and compares three such theories, using nuclear risk history as a case study",
   "explains": [

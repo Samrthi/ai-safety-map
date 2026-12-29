@@ -2,7 +2,7 @@
   "title": "Post on Anthropic's worldview",
   "links": [
     {
-      "type": "post",
+      "platform": "X",
       "url": "https://x.com/hlntnr/status/2068051164357431431",
       "words": 170
     }
@@ -10,7 +10,6 @@
   "by": [
     "helen-toner"
   ],
-  "platform": "X",
   "published": "2026-06-19",
   "about": "Explains Anthropic's worldview as a story of monsters in the forest: others will go anyway, so Anthropic goes first and reports back",
   "explains": [

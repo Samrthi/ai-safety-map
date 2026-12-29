@@ -2,7 +2,7 @@
   "title": "What does it take to catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2303.11341",
       "words": 11143
     }
@@ -10,7 +10,6 @@
   "by": [
     "yonadav-shavit"
   ],
-  "platform": "arXiv",
   "published": "2023-03-20",
   "about": "Argues that governments could verify large-scale AI training rules by monitoring specialized chips and their supply chains",
   "explains": [

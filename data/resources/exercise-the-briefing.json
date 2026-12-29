@@ -2,7 +2,7 @@
   "title": "Exercise: The Briefing",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/ai-governance/1/4",
       "words": 214
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Asks the reader to write a 250-word briefing on an OpenAI and Hugging Face incident for one of three audiences",
   "explains": [],

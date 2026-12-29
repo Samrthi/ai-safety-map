@@ -2,7 +2,7 @@
   "title": "A Playbook for AI Risk Reduction (focused on misaligned AI)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Fbk9H6ipfybHyqjrp/a-playbook-for-ai-risk-reduction-focused-on-misaligned-ai",
       "words": 4240
     }
@@ -10,7 +10,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "LessWrong",
   "published": "2023-06-06",
   "about": "Four kinds of action to reduce catastrophic risk from misaligned AI, and why many of them can each help",
   "explains": [

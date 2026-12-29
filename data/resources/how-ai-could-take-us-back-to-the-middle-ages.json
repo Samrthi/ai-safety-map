@@ -2,12 +2,12 @@
   "title": "how ai could take us back to the middle ages",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=hTdjVLIbig8",
       "minutes": 21
     },
     {
-      "type": "post",
+      "platform": "future tense",
       "url": "https://futuretensetv.substack.com/p/the-flaw-in-silicon-valleys-story",
       "words": 4400
     }
@@ -15,7 +15,6 @@
   "by": [
     "mateus-de-sousa-shields"
   ],
-  "platform": "YouTube",
   "published": "2026-09-29",
   "about": "Argues that technology helps workers only when they have power, as history since the Middle Ages shows, and that AI could take that power away",
   "explains": [

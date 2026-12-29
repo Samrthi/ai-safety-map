@@ -2,7 +2,7 @@
   "title": "Research Taste Exercises [rough note]",
   "links": [
     {
-      "type": "post",
+      "platform": "colah.github.io",
       "url": "https://colah.github.io/notes/taste/",
       "words": 1723
     }
@@ -10,7 +10,6 @@
   "by": [
     "chris-olah"
   ],
-  "platform": "Chris Olah",
   "published": "2021-01-09",
   "about": "Offers concrete exercises and common failure modes for building research taste, the judgment needed to choose good research problems",
   "explains": [

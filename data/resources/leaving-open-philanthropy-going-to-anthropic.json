@@ -2,12 +2,12 @@
   "title": "Leaving Open Philanthropy, going to Anthropic",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/3ucdmfGKMGPcibmF6/leaving-open-philanthropy-going-to-anthropic",
       "words": 7286
     },
     {
-      "type": "podcast",
+      "platform": "Joe Carlsmith Audio",
       "url": "https://www.buzzsprout.com/2034731/episodes/18109395-leaving-open-philanthropy-going-to-anthropic",
       "minutes": 32
     }
@@ -15,7 +15,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "LessWrong",
   "published": "2025-11-03",
   "about": "Why Joe Carlsmith moves from Open Philanthropy to Anthropic to work on Claude's model spec, with the case for and against working at frontier labs",
   "explains": [

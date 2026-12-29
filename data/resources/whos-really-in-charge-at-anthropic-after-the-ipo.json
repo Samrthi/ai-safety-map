@@ -2,7 +2,7 @@
   "title": "Who's really in charge at Anthropic after the IPO?",
   "links": [
     {
-      "type": "article",
+      "platform": "TechCrunch",
       "url": "https://techcrunch.com/2026/10/27/whos-really-in-charge-at-anthropic-after-the-ipo/",
       "words": 650
     }
@@ -10,7 +10,6 @@
   "by": [
     "tim-fernholz"
   ],
-  "platform": "TechCrunch",
   "published": "2026-10-27",
   "about": "How Anthropic's governance after its IPO splits board control, leaving common shareholders with limited say",
   "explains": [

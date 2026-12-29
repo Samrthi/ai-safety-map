@@ -2,12 +2,12 @@
   "title": "Is Power-Seeking AI an Existential Risk?",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2206.13353",
       "words": 36087
     },
     {
-      "type": "podcast",
+      "platform": "Joe Carlsmith Audio",
       "url": "https://www.buzzsprout.com/2034731/episodes/12113681-is-power-seeking-ai-an-existential-risk",
       "minutes": 201
     }
@@ -15,7 +15,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "arXiv",
   "published": "2022-06-16",
   "about": "Argues that misaligned, power-seeking AI agents could permanently disempower humanity by 2070, and assigns probabilities to each premise",
   "explains": [

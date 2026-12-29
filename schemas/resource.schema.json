@@ -9,7 +9,6 @@
     "title",
     "links",
     "by",
-    "platform",
     "published",
     "explains",
     "comments_on",
@@ -28,25 +27,14 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "type",
+          "platform",
           "url"
         ],
         "properties": {
-          "type": {
-            "enum": [
-              "article",
-              "post",
-              "paper",
-              "report",
-              "policy document",
-              "open letter",
-              "website",
-              "video",
-              "podcast",
-              "book",
-              "learning material",
-              "other"
-            ]
+          "platform": {
+            "description": "Where it was published. If that place has no name, its address.",
+            "type": "string",
+            "minLength": 1
           },
           "url": {
             "type": "string",
@@ -73,14 +61,6 @@
         "type": "string",
         "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
       }
-    },
-    "platform": {
-      "description": "Where it was published. null if that does not apply.",
-      "type": [
-        "string",
-        "null"
-      ],
-      "minLength": 1
     },
     "published": {
       "description": "When it was published: YYYY, YYYY-MM or YYYY-MM-DD. null if unknown.",

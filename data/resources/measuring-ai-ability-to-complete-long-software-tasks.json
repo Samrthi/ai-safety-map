@@ -2,7 +2,7 @@
   "title": "Measuring AI Ability to Complete Long Software Tasks",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
       "words": 1445
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2025-03-19",
   "about": "Finds AI agents' task completion length doubles about every 7 months, and extrapolates when week-long tasks become possible",
   "explains": [

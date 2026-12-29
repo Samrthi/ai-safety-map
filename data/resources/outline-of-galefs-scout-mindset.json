@@ -2,7 +2,7 @@
   "title": "Outline of Galef's \"Scout Mindset\"",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/yFJ7vCjefBxnTchmG/outline-of-galef-s-scout-mindset",
       "words": 3818
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-bensinger"
   ],
-  "platform": "LessWrong",
   "published": "2021-08-10",
   "about": "How motivated reasoning differs from accuracy seeking, and tools for seeing clearly and updating beliefs, from Julia Galef's book",
   "explains": [

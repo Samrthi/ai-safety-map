@@ -2,7 +2,7 @@
   "title": "AI Safety under the EU AI Code of Practice — A New Global Standard?",
   "links": [
     {
-      "type": "post",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/article/eu-ai-code-safety/",
       "words": 1778
     }
@@ -10,7 +10,6 @@
   "by": [
     "mia-hoffmann"
   ],
-  "platform": "CSET",
   "published": "2025-07-30",
   "about": "How the EU AI Code of Practice handles safety for general-purpose AI, and whether it could become a global standard",
   "explains": [

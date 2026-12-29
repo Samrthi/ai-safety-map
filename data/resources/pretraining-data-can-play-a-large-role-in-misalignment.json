@@ -2,7 +2,7 @@
   "title": "Pretraining data can play a large role in misalignment",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
       "words": 12447
     }
@@ -26,7 +26,6 @@
     "arthur-conmy",
     "nina-panickssery"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2026-12-09",
   "about": "Argues with experiments on base models that pretraining data contributes to misalignment, and recommends filtering it",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "RLHF",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter2_rl/04_rlhf/",
       "words": 1374
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-23",
   "about": "Tutorial on fine-tuning a base language model with RLHF using GRPO against a reward function, plus LoRA for parameter-efficient tuning",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "What future do you want?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/1/2",
       "words": 158
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "A reflection on which future you want to see, and which human abilities to keep as AI becomes more capable",
   "explains": [

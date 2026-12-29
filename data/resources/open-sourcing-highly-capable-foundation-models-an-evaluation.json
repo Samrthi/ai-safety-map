@@ -2,7 +2,7 @@
   "title": "Open-Sourcing Highly Capable Foundation Models: An evaluation of risks, benefits, and alternative methods for pursuing open-source objectives",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2311.09227",
       "words": 19637
     }
@@ -31,7 +31,6 @@
     "julian-hazell",
     "abhishek-gupta"
   ],
-  "platform": "arXiv",
   "published": "2023-09-29",
   "about": "Argues that highly capable open-weight models may pose misuse risks that can outweigh their benefits, and surveys safer alternatives",
   "explains": [

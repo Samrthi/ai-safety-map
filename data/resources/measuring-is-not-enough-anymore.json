@@ -2,7 +2,7 @@
   "title": "Measuring Is Not Enough Anymore",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/4TMKvGmoAWjXBGwWk/measuring-is-not-enough-anymore",
       "words": 1516
     }
@@ -10,7 +10,6 @@
   "by": [
     "lennart-finke"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-11",
   "about": "Argues that general AI capability measurement may raise existential risk and that safety groups should favour work with clear views on AI development",
   "explains": [

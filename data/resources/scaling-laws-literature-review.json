@@ -2,7 +2,7 @@
   "title": "Scaling laws literature review",
   "links": [
     {
-      "type": "report",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/publications/scaling-laws-literature-review",
       "words": 1718
     }
@@ -10,7 +10,6 @@
   "by": [
     "pablo-villalobos"
   ],
-  "platform": "Epoch AI",
   "published": "2023-01-26",
   "about": "Reviews the papers on neural scaling laws, which link model size, data and compute to test loss, and their limits",
   "explains": [

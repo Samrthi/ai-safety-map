@@ -2,7 +2,7 @@
   "title": "Have an Unreasonably Specific Story About The Future",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/8t8jdTyq6X2B7D8St/have-an-unreasonably-specific-story-about-the-future",
       "words": 1358
     }
@@ -10,7 +10,6 @@
   "by": [
     "jay-bailey"
   ],
-  "platform": "LessWrong",
   "published": "2026-04-02",
   "about": "Argues that AI safety workers should tell concrete, checkable stories linking their daily work to the good outcomes they want",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "A small number of samples can poison LLMs of any size",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/small-samples-poison",
       "words": 1573
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2025-10-09",
   "about": "Finds that about 250 malicious documents can backdoor LLMs regardless of model or training data size",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Roadmap through AI safety programs for early-career technical researchers",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/muH6H9i8CtNAubcoo/roadmap-through-ai-safety-programs-for-early-career",
       "words": 1526
     }
@@ -10,7 +10,6 @@
   "by": [
     "mikhail-mironov"
   ],
-  "platform": "LessWrong",
   "published": "2026-05-19",
   "about": "Orders AI safety fellowships and training programs into a path that builds skills, networks and career capital toward a full-time research job",
   "explains": [

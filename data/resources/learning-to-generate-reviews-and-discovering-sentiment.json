@@ -2,7 +2,7 @@
   "title": "Learning to Generate Reviews and Discovering Sentiment",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1704.01444",
       "words": 3872
     }
@@ -12,7 +12,6 @@
     "rafal-jozefowicz",
     "ilya-sutskever"
   ],
-  "platform": "arXiv",
   "published": "2017-04-05",
   "about": "Finds that a byte-level language model trained on Amazon reviews learns a single sentiment unit that controls generated text",
   "explains": [

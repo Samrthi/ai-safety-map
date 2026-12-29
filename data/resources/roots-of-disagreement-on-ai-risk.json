@@ -2,7 +2,7 @@
   "title": "Roots of Disagreement on AI Risk",
   "links": [
     {
-      "type": "report",
+      "platform": "Forecasting Research Institute",
       "url": "https://forecastingresearch.org/research/roots-of-disagreement-on-ai-risk",
       "words": 35598
     }
@@ -16,7 +16,6 @@
     "zachary-jacobs",
     "philip-e-tetlock"
   ],
-  "platform": "Forecasting Research Institute",
   "published": "2024-03-11",
   "about": "Why skeptical forecasters and concerned AI experts disagree about the chance of AI causing existential catastrophe by 2100",
   "explains": [

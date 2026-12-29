@@ -2,7 +2,7 @@
   "title": "Frontier Models are Capable of In-context Scheming",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2412.04984",
       "words": 19554
     }
@@ -15,7 +15,6 @@
     "rusheb-shah",
     "marius-hobbhahn"
   ],
-  "platform": "arXiv",
   "published": "2024-12-06",
   "about": "Tests whether frontier models can covertly scheme against their developers or users when given goals in context, and whether they then lie",
   "explains": [

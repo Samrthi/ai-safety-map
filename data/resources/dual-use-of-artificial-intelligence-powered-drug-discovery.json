@@ -2,7 +2,7 @@
   "title": "Dual use of artificial-intelligence-powered drug discovery",
   "links": [
     {
-      "type": "paper",
+      "platform": "Nature Machine Intelligence",
       "url": "https://doi.org/10.1038/s42256-022-00465-9",
       "words": 2626
     }
@@ -13,7 +13,6 @@
     "cedric-invernizzi",
     "sean-ekins"
   ],
-  "platform": "Nature Machine Intelligence",
   "published": "2022-03-07",
   "about": "How a drug-discovery AI, run with inverted goals, generated tens of thousands of predicted toxic molecules",
   "explains": [

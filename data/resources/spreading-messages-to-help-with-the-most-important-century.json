@@ -2,12 +2,12 @@
   "title": "Spreading messages to help with the most important century",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/spreading-messages-to-help-with-the-most-important-century/",
       "words": 5343
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/12114899-spreading-messages-to-help-with-the-most-important-century",
       "minutes": 20
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2023-01-25",
   "about": "Which ideas about AI risk are worth spreading and which are not, and how to explain them so that they are really understood",
   "explains": [

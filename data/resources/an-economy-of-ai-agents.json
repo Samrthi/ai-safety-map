@@ -2,7 +2,7 @@
   "title": "An Economy of AI Agents",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2509.01063",
       "words": 7903
     }
@@ -11,7 +11,6 @@
     "gillian-k-hadfield",
     "andrew-koh"
   ],
-  "platform": "arXiv",
   "published": "2025-09-01",
   "about": "Argues that economists must study AI agents' market effects, and that markets need new legal and identity infrastructure for them",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "DeepSeek AI Systemic Risk Management Policy",
   "links": [
     {
-      "type": "policy document",
+      "platform": "DeepSeek",
       "url": "https://web.archive.org/web/20261204024659/https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
       "words": 5381
     }
@@ -10,7 +10,6 @@
   "by": [
     "deepseek"
   ],
-  "platform": "DeepSeek",
   "published": "2026-12",
   "about": "Sets out DeepSeek's plan for finding and reducing systemic risks from frontier AI models, both open-weight and hosted",
   "explains": [

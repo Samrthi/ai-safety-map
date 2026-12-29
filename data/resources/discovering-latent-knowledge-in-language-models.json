@@ -2,12 +2,12 @@
   "title": "Discovering Latent Knowledge in Language Models Without Supervision",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2212.03827",
       "words": 5653
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381680-discovering-latent-knowledge-in-language-models-without-supervision",
       "minutes": 37
     }
@@ -18,7 +18,6 @@
     "dan-klein",
     "jacob-steinhardt"
   ],
-  "platform": "arXiv",
   "published": "2022-12-07",
   "about": "Argues that a model's internal activations encode what it knows, and that Contrast-Consistent Search can recover this without labels",
   "explains": [

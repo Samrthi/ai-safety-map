@@ -2,7 +2,7 @@
   "title": "What’s at stake in AI’s trillion-dollar gamble",
   "links": [
     {
-      "type": "article",
+      "platform": "MIT Technology Review",
       "url": "https://www.technologyreview.com/2026/09/15/1144028/ai-infrastructure-boom-investment-bubble-risk/",
       "words": 3539
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-rotman"
   ],
-  "platform": "MIT Technology Review",
   "published": "2026-09-15",
   "about": "Asks whether the roughly $1 trillion spent on AI data centers can pay off, given debt financing and a possible bubble",
   "explains": [

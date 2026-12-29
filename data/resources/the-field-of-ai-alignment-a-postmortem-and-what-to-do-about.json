@@ -2,12 +2,12 @@
   "title": "The Field of AI Alignment: A Postmortem, and What To Do About It",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/nwpyhyagpPYDn4dAW/the-field-of-ai-alignment-a-postmortem-and-what-to-do-about",
       "words": 2309
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/16342872-the-field-of-ai-alignment-a-postmortem-and-what-to-do-about-it-by-johnswentworth",
       "minutes": 14
     }
@@ -15,7 +15,6 @@
   "by": [
     "john-wentworth"
   ],
-  "platform": "LessWrong",
   "published": "2024-12-26",
   "about": "Argues that alignment researchers mostly work on easy problems instead of the hard bottlenecks, and proposes how to change this",
   "explains": [],

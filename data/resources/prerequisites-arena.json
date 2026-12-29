@@ -2,7 +2,7 @@
   "title": "Prerequisites",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter0_fundamentals/00_prereqs/",
       "words": 397
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-23",
   "about": "Lists the math background an ML course needs, such as linear algebra, probability and calculus, plus tensor exercises that need no GPU",
   "explains": [

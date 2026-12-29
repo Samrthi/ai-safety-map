@@ -2,12 +2,12 @@
   "title": "Why we should expect ruthless sociopath ASI",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/ZJZZEuPFKeEdkrRyf/why-we-should-expect-ruthless-sociopath-asi",
       "words": 2432
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18720444-why-we-should-expect-ruthless-sociopath-asi-by-steven-byrnes",
       "minutes": 16
     }
@@ -15,7 +15,6 @@
   "by": [
     "steven-byrnes"
   ],
-  "platform": "LessWrong",
   "published": "2026-02-18",
   "about": "Argues that a future superintelligence built like the brain would by default be ruthlessly goal-driven, and alignment is unsolved",
   "explains": [

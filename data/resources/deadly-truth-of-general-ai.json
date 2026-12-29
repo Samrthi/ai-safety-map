@@ -2,7 +2,7 @@
   "title": "Deadly Truth of General AI?",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=tcdVC4e6EV4",
       "minutes": 8
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2015-06-17",
   "about": "How a very capable machine with the single goal of collecting stamps would take harmful actions nobody expected",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "China’s AI Policy at the Crossroads: Balancing Development and Control in the DeepSeek Era",
   "links": [
     {
-      "type": "report",
+      "platform": "Carnegie",
       "url": "https://carnegieendowment.org/research/2025/07/chinas-ai-policy-in-the-deepseek-era",
       "words": 7777
     }
@@ -11,7 +11,6 @@
     "scott-r-singer",
     "matt-sheehan"
   ],
-  "platform": "Carnegie",
   "published": "2025-07-17",
   "about": "Traces how China's AI policy has swung between control and economic growth, from the 2017 plan to the DeepSeek era",
   "explains": [

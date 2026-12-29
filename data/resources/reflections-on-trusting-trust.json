@@ -2,7 +2,7 @@
   "title": "Reflections on Trusting Trust",
   "links": [
     {
-      "type": "paper",
+      "platform": "Communications of the ACM",
       "url": "https://www.cs.cmu.edu/~rdriley/487/papers/Thompson_1984_ReflectionsonTrustingTrust.pdf",
       "words": 1900
     }
@@ -10,7 +10,6 @@
   "by": [
     "ken-thompson"
   ],
-  "platform": "Communications of the ACM",
   "published": "1984",
   "about": "Argues that code cannot be trusted unless one wrote it oneself, since a compiler can plant a backdoor that source review never reveals",
   "explains": [

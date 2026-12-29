@@ -2,12 +2,12 @@
   "title": "Adam Marblestone — AI is missing something fundamental about the brain",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/adam-marblestone",
       "minutes": 110
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=_9V_Hbe-N1A",
       "minutes": 110
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "adam-marblestone"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2025-12-30",
   "about": "Neuroscientist Adam Marblestone on how brains learn so much from little data, what innate reward functions do, and what AI models lack",
   "explains": [

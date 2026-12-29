@@ -2,7 +2,7 @@
   "title": "AI Pause Will Likely Backfire",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/JYEAL8g7ArqGoTaX6/ai-pause-will-likely-backfire",
       "words": 4014
     }
@@ -10,7 +10,6 @@
   "by": [
     "nora-belrose"
   ],
-  "platform": "EA Forum",
   "published": "2023-09-16",
   "about": "Argues that realistic AI pauses would backfire by creating hardware overhang, faster takeoff and weaker safety feedback loops, since alignment is already going well",
   "explains": [],

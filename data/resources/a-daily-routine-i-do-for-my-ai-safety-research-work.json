@@ -2,7 +2,7 @@
   "title": "A daily routine I do for my AI safety research work",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/NENrmKWoEzXXmQjhr/a-daily-routine-i-do-for-my-ai-safety-research-work",
       "words": 152
     }
@@ -10,7 +10,6 @@
   "by": [
     "stephen-casper"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-19",
   "about": "How a PhD student in AI safety keeps up with the field each day through social media, forums, arXiv and newsletters",
   "explains": [

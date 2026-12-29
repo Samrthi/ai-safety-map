@@ -2,12 +2,12 @@
   "title": "Introduction to AI Control",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/ai-control",
       "words": 1567
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/17866972-introduction-to-ai-control",
       "minutes": 10
     }
@@ -15,7 +15,6 @@
   "by": [
     "sarah-hastings-woodhouse"
   ],
-  "platform": "BlueDot Impact",
   "published": "2025-04-26",
   "about": "AI Control, a research agenda that limits what misaligned AI can do to prevent harm, using trusted monitoring and human approval",
   "explains": [

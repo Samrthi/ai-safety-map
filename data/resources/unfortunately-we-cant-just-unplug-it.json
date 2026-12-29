@@ -2,7 +2,7 @@
   "title": "Unfortunately, We Can't Just Unplug It",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=9U-FdOWTxPw",
       "minutes": 16
     }
@@ -10,7 +10,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "YouTube",
   "published": "2026-11-16",
   "about": "Argues that ever smarter AI could escape human control and that switching it off would not be easy, using the 2026 attack by OpenAI agents",
   "explains": [

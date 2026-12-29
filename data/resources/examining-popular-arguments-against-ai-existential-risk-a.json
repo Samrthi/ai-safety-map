@@ -2,7 +2,7 @@
   "title": "Examining Popular Arguments Against AI Existential Risk: A Philosophical Analysis",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2501.04064",
       "words": 9203
     }
@@ -16,7 +16,6 @@
     "bartlomiej-chomanski",
     "carina-prunkl"
   ],
-  "platform": "arXiv",
   "published": "2025-01-07",
   "about": "Reconstructs and critiques three popular arguments against AI existential risk, including the Distraction Argument and the Argument from Human Frailty",
   "explains": [

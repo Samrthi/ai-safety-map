@@ -2,7 +2,7 @@
   "title": "AI safety advocacy",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/career-reviews/ai-safety-advocacy/",
       "words": 5965
     }
@@ -10,7 +10,6 @@
   "by": [
     "matt-beard"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-05-20",
   "about": "Argues that AI safety advocacy, such as lobbying and public communication, is an impactful and neglected career path",
   "explains": [

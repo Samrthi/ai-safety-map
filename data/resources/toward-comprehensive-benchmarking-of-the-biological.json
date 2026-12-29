@@ -2,7 +2,7 @@
   "title": "Toward Comprehensive Benchmarking of the Biological Knowledge of Frontier Large Language Models",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/research_reports/RRA3797-1.html",
       "words": 845
     }
@@ -21,7 +21,6 @@
     "barbara-del-castello",
     "alyssa-worland"
   ],
-  "platform": "RAND",
   "published": "2025-11-25",
   "about": "Tests 39 frontier open-weight models on biology and chemistry knowledge to judge chemical and biological weapons risk",
   "explains": [

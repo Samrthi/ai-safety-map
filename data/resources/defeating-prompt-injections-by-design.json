@@ -2,7 +2,7 @@
   "title": "Defeating Prompt Injections by Design",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2503.18813",
       "words": 18528
     }
@@ -19,7 +19,6 @@
     "andreas-terzis",
     "florian-tramer"
   ],
-  "platform": "arXiv",
   "published": "2025-03-24",
   "about": "Argues that prompt injection is best stopped through system design, presenting CaMeL, which separates control and data flows",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Pascual Restrepo on AI, automation, and the future of work",
   "links": [
     {
-      "type": "post",
+      "platform": "Cowles Foundation",
       "url": "https://cowles.yale.edu/news/260317/pascual-restrepo-ai-automation-and-future-work",
       "words": 1615
     }
@@ -11,7 +11,6 @@
     "luke-strathmann",
     "pascual-restrepo"
   ],
-  "platform": "Cowles Foundation",
   "published": "2026-03-17",
   "about": "How AI automation may reshape wages and inequality, and what an economy looks like if AI can do nearly all valuable work",
   "explains": [

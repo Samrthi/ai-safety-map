@@ -2,7 +2,7 @@
   "title": "Multi Objective Generalization",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-goal-misgeneralization/multi-objective-generalization",
       "words": 1754
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How a model can learn a proxy goal that matches training rewards but fails in deployment, using the CoinRun example",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Ability to solve long-horizon tasks correlates with wanting things in the behaviorist sense",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/AWoZBzxdm4DoGgiSj/ability-to-solve-long-horizon-tasks-correlates-with-wanting",
       "words": 1383
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/14030770-ability-to-solve-long-horizon-tasks-correlates-with-wanting-things-in-the-behaviorist-sense",
       "minutes": 8
     }
@@ -15,7 +15,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "Alignment Forum",
   "published": "2023-11-24",
   "about": "Argues that AI skill at long tasks comes with behaviorist wanting, making such agents hard to shut down",
   "explains": [

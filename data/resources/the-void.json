@@ -2,7 +2,7 @@
   "title": "the void",
   "links": [
     {
-      "type": "post",
+      "platform": "Tumblr",
       "url": "https://www.tumblr.com/nostalgebraist/785766737747574784/the-void",
       "words": 17311
     }
@@ -10,7 +10,6 @@
   "by": [
     "nostalgebraist"
   ],
-  "platform": "nostalgebraist",
   "published": "2025-06-08",
   "about": "Argues that the assistant character of language models is an under-specified void, and criticizes Anthropic's alignment experiments and threat models",
   "explains": [

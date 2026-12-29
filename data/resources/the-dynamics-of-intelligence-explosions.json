@@ -2,7 +2,7 @@
   "title": "The Dynamics of Intelligence Explosions",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2608.14426",
       "words": 13240
     }
@@ -10,7 +10,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "arXiv",
   "published": "2026-08-14",
   "about": "Argues that singular intelligence explosions need generation time to approach zero, making them harder to achieve than economics-inspired models suggest",
   "explains": [

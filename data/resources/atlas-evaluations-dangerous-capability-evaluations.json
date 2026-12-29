@@ -2,7 +2,7 @@
   "title": "Dangerous Capability Evaluations",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/dangerous-capability-evaluations",
       "words": 6588
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How to test the maximum harm an AI could cause in areas such as cybercrime, deception, and autonomous replication",
   "explains": [

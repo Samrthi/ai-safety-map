@@ -2,12 +2,12 @@
   "title": "AGI and Lock-in",
   "links": [
     {
-      "type": "report",
+      "platform": "Forethought",
       "url": "https://www.forethought.org/research/agi-and-lock-in",
       "words": 15840
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/4LyYp1MfxNrZju6p7hhJX0",
       "minutes": 101
     }
@@ -17,7 +17,6 @@
     "jess-riedel",
     "carl-shulman"
   ],
-  "platform": "Forethought",
   "published": "2022-10-08",
   "about": "Argues that AGI could make extreme lock-in feasible, so the long-run future might be fixed early",
   "explains": [

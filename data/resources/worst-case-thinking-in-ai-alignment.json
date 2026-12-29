@@ -2,12 +2,12 @@
   "title": "Worst-case thinking in AI alignment",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/yTvBSFrXhZfL8vr5a/worst-case-thinking-in-ai-alignment",
       "words": 1922
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381734-worst-case-thinking-in-ai-alignment",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "buck-shlegeris"
   ],
-  "platform": "LessWrong",
   "published": "2021-12-23",
   "about": "Argues that worst-case assumptions in AI alignment rest on distinct reasons, and that each reason calls for a different response",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Rationale for a Large Text Compression Benchmark",
   "links": [
     {
-      "type": "post",
+      "platform": "mattmahoney.net",
       "url": "https://mattmahoney.net/dc/rationale.html",
       "words": 4757
     }
@@ -10,7 +10,6 @@
   "by": [
     "matt-mahoney"
   ],
-  "platform": "Matt Mahoney",
   "published": "2009-07-23",
   "about": "Argues that compressing text as well as possible would take as much intelligence as passing the Turing test, and explains the rules of a compression benchmark",
   "explains": [

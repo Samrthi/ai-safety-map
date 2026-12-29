@@ -2,7 +2,7 @@
   "title": "Figure out what needs to be true",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety-project/2/2",
       "words": 191
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Advises listing at least five assumptions a research project depends on and recording them in a project log",
   "explains": [

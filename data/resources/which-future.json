@@ -2,7 +2,7 @@
   "title": "Which Future?",
   "links": [
     {
-      "type": "post",
+      "platform": "michaelnotebook.com",
       "url": "https://michaelnotebook.com/whichfuture/",
       "words": 7665
     }
@@ -10,7 +10,6 @@
   "by": [
     "michael-nielsen"
   ],
-  "platform": "Michael Nielsen",
   "published": "2026-01-28",
   "about": "How to navigate transformative technology risks, especially artificial superintelligence, and why alignment remains an ongoing problem",
   "explains": [],

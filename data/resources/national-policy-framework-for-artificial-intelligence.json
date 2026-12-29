@@ -2,7 +2,7 @@
   "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
   "links": [
     {
-      "type": "policy document",
+      "platform": "The White House",
       "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
       "words": 1706
     }
@@ -10,7 +10,6 @@
   "by": [
     "the-white-house"
   ],
-  "platform": "The White House",
   "published": "2026-03-20",
   "about": "Argues that Congress should adopt a light national AI framework that preempts state laws while protecting children, creators and communities",
   "explains": [

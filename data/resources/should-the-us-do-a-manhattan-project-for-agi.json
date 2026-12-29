@@ -2,7 +2,7 @@
   "title": "Should the US do a Manhattan Project for AGI?",
   "links": [
     {
-      "type": "post",
+      "platform": "The Power Law",
       "url": "https://peterwildeford.substack.com/cp/179934553",
       "words": 2425
     }
@@ -12,7 +12,6 @@
     "bill-anderson-samways",
     "peter-wildeford"
   ],
-  "platform": "The Power Law",
   "published": "2025-11-21",
   "about": "Whether the US should run a government-led Manhattan Project-style program to build AGI",
   "explains": [

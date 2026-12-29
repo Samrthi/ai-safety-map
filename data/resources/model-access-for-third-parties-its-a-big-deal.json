@@ -2,12 +2,12 @@
   "title": "Model access for third-parties — it's a big deal!",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/RuGZ5tMdqpnraJahJ/model-access-for-third-parties-it-s-a-big-deal",
       "words": 1928
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19435627-model-access-for-third-parties-it-s-a-big-deal-by-cleo-nardo",
       "minutes": 14
     }
@@ -15,7 +15,6 @@
   "by": [
     "cleo-nardo"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-01",
   "about": "Argues that outside safety researchers need access to frontier labs' best internal models and examines five ways that access gap could widen",
   "explains": [

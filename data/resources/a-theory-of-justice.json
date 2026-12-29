@@ -2,14 +2,13 @@
   "title": "A Theory of Justice",
   "links": [
     {
-      "type": "book",
+      "platform": "Harvard University Press",
       "url": "https://www.hup.harvard.edu/books/9780674000780"
     }
   ],
   "by": [
     "john-rawls"
   ],
-  "platform": "Harvard University Press",
   "published": "1971",
   "about": "Which principles of justice free and rational people would accept if no one knew their own place in society",
   "explains": [

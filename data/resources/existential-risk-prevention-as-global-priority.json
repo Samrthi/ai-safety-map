@@ -2,12 +2,12 @@
   "title": "Existential Risk Prevention as Global Priority",
   "links": [
     {
-      "type": "paper",
+      "platform": "Global Policy",
       "url": "https://existential-risk.com/concept.pdf",
       "words": 12034
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/0Yxfx3uU7kDvdnss90KnWi",
       "minutes": 92
     }
@@ -15,7 +15,6 @@
   "by": [
     "nick-bostrom"
   ],
-  "platform": "Global Policy",
   "published": "2012",
   "about": "Argues that reducing existential risk should be a top global priority, sorts such risks into four classes and defends the maxipok rule",
   "explains": [

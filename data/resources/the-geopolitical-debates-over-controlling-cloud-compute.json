@@ -2,7 +2,7 @@
   "title": "The Geopolitical Debates Over Controlling Cloud Compute",
   "links": [
     {
-      "type": "report",
+      "platform": "Carnegie",
       "url": "https://carnegieendowment.org/research/2026/05/the-geopolitical-debates-over-controlling-cloud-compute",
       "words": 2934
     }
@@ -10,7 +10,6 @@
   "by": [
     "noah-tan"
   ],
-  "platform": "Carnegie",
   "published": "2026-05-05",
   "about": "Whether and how the US should limit Chinese access to frontier AI compute through cloud services",
   "explains": [

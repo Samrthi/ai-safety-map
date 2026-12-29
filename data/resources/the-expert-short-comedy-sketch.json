@@ -2,7 +2,7 @@
   "title": "The Expert (Short Comedy Sketch)",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=BKorP55Aqvg",
       "minutes": 8
     }
@@ -10,7 +10,6 @@
   "by": [
     "lauris-beinerts"
   ],
-  "platform": "YouTube",
   "published": "2014-03-23",
   "about": "A comedy sketch where an expert is asked to draw impossible red lines, with no discussion of AI",
   "explains": [],

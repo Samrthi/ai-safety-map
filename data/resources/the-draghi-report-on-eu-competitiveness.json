@@ -2,7 +2,7 @@
   "title": "The Draghi report on EU competitiveness",
   "links": [
     {
-      "type": "report",
+      "platform": "European Commission",
       "url": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en",
       "words": 39387
     }
@@ -10,7 +10,6 @@
   "by": [
     "mario-draghi"
   ],
-  "platform": "European Commission",
   "published": "2024-09-09",
   "about": "Argues that EU competitiveness requires faster productivity, innovation and investment, and that AI adoption and chip dependence are key challenges",
   "explains": [

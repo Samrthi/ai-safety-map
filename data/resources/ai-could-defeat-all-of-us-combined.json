@@ -2,12 +2,12 @@
   "title": "AI Could Defeat All Of Us Combined",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/ai-could-defeat-all-of-us-combined/",
       "words": 4983
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/10749983-ai-could-defeat-all-of-us-combined",
       "minutes": 24
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2022-06-09",
   "about": "Argues that a population of misaligned human-level AIs could defeat all of humanity combined, by gaining resources and hiding from shutdown",
   "explains": [

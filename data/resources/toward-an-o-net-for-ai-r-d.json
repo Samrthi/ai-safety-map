@@ -2,7 +2,7 @@
   "title": "Toward an O*NET for AI R&D",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d",
       "words": 2312
     }
@@ -12,7 +12,6 @@
     "joe-kwon",
     "anson-ho"
   ],
-  "platform": "Epoch AI",
   "published": "2026-06-17",
   "about": "Proposes an O*NET style task list for AI R&D to track its automation and forecast timelines",
   "explains": [

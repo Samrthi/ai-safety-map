@@ -2,7 +2,7 @@
   "title": "There Should Be More AI Safety Hubs",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/jXQ9hPL8RqkH5ybnt/there-should-be-more-ai-safety-hubs",
       "words": 900
     }
@@ -10,7 +10,6 @@
   "by": [
     "seth-lifland"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-08",
   "about": "Argues that the AI safety movement should open more city-based co-working hubs to grow its talent",
   "explains": [

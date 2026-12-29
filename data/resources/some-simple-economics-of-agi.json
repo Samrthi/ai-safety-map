@@ -2,7 +2,7 @@
   "title": "Some Simple Economics of AGI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2602.20946",
       "words": 40010
     }
@@ -12,7 +12,6 @@
     "xiang-hui",
     "jane-wu"
   ],
-  "platform": "arXiv",
   "published": "2026-02-24",
   "about": "Argues that verification, not intelligence, becomes the main limit on growth as AI automates work, and maps risks of unverified agent use",
   "explains": [

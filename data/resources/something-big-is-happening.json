@@ -2,12 +2,12 @@
   "title": "Something Big Is Happening",
   "links": [
     {
-      "type": "post",
+      "platform": "shumer.dev",
       "url": "https://shumer.dev/something-big-is-happening",
       "words": 4897
     },
     {
-      "type": "podcast",
+      "platform": "Big Questions with Cal Fussman",
       "url": "https://bigquestions-calfussman.libsyn.com/something-big-is-happening",
       "minutes": 39
     }
@@ -15,7 +15,6 @@
   "by": [
     "matt-shumer"
   ],
-  "platform": null,
   "published": "2026-02-09",
   "about": "Argues that AI has begun improving itself and will soon disrupt most knowledge work, so people should start adapting now",
   "explains": [

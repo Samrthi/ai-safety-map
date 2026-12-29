@@ -2,7 +2,7 @@
   "title": "Preferences",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/preferences",
       "words": 4403
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Whether AI should satisfy people's revealed, stated, and idealized preferences, and how this relates to wellbeing, ethics, and training methods like RLHF",
   "explains": [

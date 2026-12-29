@@ -2,7 +2,7 @@
   "title": "The Difference Between “AI Safety” and “Responsible AI”",
   "links": [
     {
-      "type": "post",
+      "platform": "The Batch",
       "url": "https://www.deeplearning.ai/the-batch/the-difference-between-ai-safety-and-responsible-ai",
       "words": 594
     }
@@ -10,7 +10,6 @@
   "by": [
     "andrew-ng"
   ],
-  "platform": "The Batch",
   "published": "2025-02-12",
   "about": "Argues that AI safety is the wrong framing, and that responsible AI, focused on harmful uses, is the better approach",
   "explains": [],

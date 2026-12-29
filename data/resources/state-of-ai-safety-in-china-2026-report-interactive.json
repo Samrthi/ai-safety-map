@@ -2,7 +2,7 @@
   "title": "State of AI Safety in China (2026) report + interactive companion website released",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Safety in China",
       "url": "https://aisafetychina.substack.com/p/state-of-ai-safety-in-china-2026",
       "words": 1704
     }
@@ -11,7 +11,6 @@
     "gabriel-wagner",
     "erik-lindblad"
   ],
-  "platform": "AI Safety in China",
   "published": "2026-07-14",
   "about": "Reviews China's AI safety governance, technical safety research, expert views and industry safety commitments in 2026",
   "explains": [

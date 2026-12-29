@@ -2,7 +2,7 @@
   "title": "Evals Consensus statement",
   "links": [
     {
-      "type": "open letter",
+      "platform": "evals-consensus.ai",
       "url": "https://evals-consensus.ai/endorse/",
       "words": 900
     }
@@ -10,7 +10,6 @@
   "by": [
     "evals-consensus"
   ],
-  "platform": null,
   "published": "2026",
   "about": "Recommends 27 expert-agreed practices for designing, running, documenting and reporting AI evaluations, drawn from a Delphi process with cross-sector stakeholders",
   "explains": [

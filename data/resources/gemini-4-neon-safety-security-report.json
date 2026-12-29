@@ -2,7 +2,7 @@
   "title": "Gemini 4 Neon Safety & Security Report",
   "links": [
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_neon_safety_report.pdf",
       "words": 16075
     }
@@ -10,7 +10,6 @@
   "by": [
     "google-deepmind"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-11",
   "about": "Reports that Gemini 4 Neon matches or exceeds Hydrogen and performs comparably to Carbon on severe misuse and prompt injection, while improving alignment and agentic behavior",
   "explains": [

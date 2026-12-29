@@ -2,7 +2,7 @@
   "title": "What open letters have been written about AI safety?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AISafety.info",
       "url": "https://aisafety.info/questions/NM5D/What-open-letters-have-been-written-about-AI-safety",
       "words": 557
     }
@@ -10,8 +10,7 @@
   "by": [
     "aisafety-info"
   ],
-  "platform": "AISafety.info",
-  "published": "2026-12-23",
+  "published": null,
   "about": "Compares open letters on AI risk by who signed them and what each asked for, from Asilomar to the superintelligence statement",
   "explains": [
     "advocacy",

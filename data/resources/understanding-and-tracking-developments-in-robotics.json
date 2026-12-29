@@ -2,7 +2,7 @@
   "title": "Understanding and tracking developments in robotics",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/mLLy3Mrco7CxzoLoL/understanding-and-tracking-developments-in-robotics",
       "words": 1494
     }
@@ -10,7 +10,6 @@
   "by": [
     "janvi"
   ],
-  "platform": "LessWrong",
   "published": "2026-03-26",
   "about": "Argues that robotics progress matters for AI takeover risk, for industrial growth and for national competition",
   "explains": [

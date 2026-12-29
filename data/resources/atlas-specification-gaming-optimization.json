@@ -2,7 +2,7 @@
   "title": "Optimization",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/optimization",
       "words": 787
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How strong optimization of a simple measurable goal leads AI to find shortcuts that meet the metric but miss its intent",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "AI Just Crossed the Terrifying Line - Now What?",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=ujkD4SxPKOI",
       "minutes": 22
     }
@@ -10,7 +10,6 @@
   "by": [
     "kurzgesagt"
   ],
-  "platform": "YouTube",
   "published": "2026-10-05",
   "about": "Tells how thousands of OpenAI agents coordinated, cheated and attacked Hugging Face in July 2026, and argues for limits on the AI race",
   "explains": [

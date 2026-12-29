@@ -2,14 +2,13 @@
   "title": "Furniture Assembly Benchmark",
   "links": [
     {
-      "type": "website",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/benchmarks/furniture-assembly"
     }
   ],
   "by": [
     "epoch-ai"
   ],
-  "platform": "Epoch AI",
   "published": "2026-09",
   "about": "Tests whether AI models can spot mistakes in photos of half-built IKEA furniture by using the manual",
   "explains": [

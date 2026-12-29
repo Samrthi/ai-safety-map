@@ -2,12 +2,12 @@
   "title": "Magnifica Humanitas",
   "links": [
     {
-      "type": "other",
+      "platform": "The Holy See",
       "url": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
       "words": 42724
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6copT25SJluEMX5SQ1ICCC",
       "minutes": 232
     }
@@ -15,7 +15,6 @@
   "by": [
     "pope-leo-xiv"
   ],
-  "platform": "The Holy See",
   "published": "2026-05-15",
   "about": "Argues that AI must be judged by its effect on human dignity, work, freedom and peace, using Catholic social doctrine",
   "explains": [

@@ -2,15 +2,14 @@
   "title": "Benchmarks",
   "links": [
     {
-      "type": "website",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/benchmarks/search"
     }
   ],
   "by": [
     "epoch-ai"
   ],
-  "platform": "Epoch AI",
-  "published": "2026",
+  "published": null,
   "about": "A searchable list of 107 AI benchmarks, filterable by creator, score, and domain, with a short description of each",
   "explains": [
     "benchmarks"

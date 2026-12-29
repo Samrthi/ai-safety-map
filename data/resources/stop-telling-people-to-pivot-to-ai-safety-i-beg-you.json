@@ -2,12 +2,12 @@
   "title": "Stop telling people to pivot to AI safety, I beg you",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/xLgJJC3CD3y3AhtKn/stop-telling-people-to-pivot-to-ai-safety-i-beg-you",
       "words": 468
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19939426-stop-telling-people-to-pivot-to-ai-safety-i-beg-you-by-haoxing-du",
       "minutes": 3
     }
@@ -15,7 +15,6 @@
   "by": [
     "haoxing-du"
   ],
-  "platform": "LessWrong",
   "published": "2026-10-09",
   "about": "Argues that AI safety is not talent-constrained, so pushing many people to switch into the field is holding it back",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "I Did This Without Your Knowledge",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/3375SZNGA5dKHQMie/i-did-this-without-your-knowledge",
       "words": 13630
     }
@@ -10,7 +10,6 @@
   "by": [
     "joec"
   ],
-  "platform": "LessWrong",
   "published": "2026-10-17",
   "about": "Tells how a family lives on after an AI has taken control of the world and of people's bodies, unsure whether it means well",
   "explains": [

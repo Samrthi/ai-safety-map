@@ -2,7 +2,7 @@
   "title": "How do AI models persuade?",
   "links": [
     {
-      "type": "post",
+      "platform": "UK AISI",
       "url": "https://www.aisi.gov.uk/blog/how-do-ai-models-persuade-exploring-the-levers-of-ai-enabled-persuasion-through-large-scale-experiments",
       "words": 838
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-ai-security-institute"
   ],
-  "platform": "UK AISI",
   "published": "2025-12-04",
   "about": "Finds that AI persuasion depends more on post-training and information density than on scale, and that persuasive models make less accurate claims",
   "explains": [],

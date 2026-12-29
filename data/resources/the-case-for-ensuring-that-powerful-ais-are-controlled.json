@@ -2,12 +2,12 @@
   "title": "The case for ensuring that powerful AIs are controlled",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/kcKrE9mzEHrdqtDpE/the-case-for-ensuring-that-powerful-ais-are-controlled",
       "words": 8415
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/14424742-human-voice-the-case-for-ensuring-that-powerful-ais-are-controlled-by-ryan_greenblatt-buck",
       "minutes": 64
     }
@@ -16,7 +16,6 @@
     "ryan-greenblatt",
     "buck-shlegeris"
   ],
-  "platform": "LessWrong",
   "published": "2024-01-24",
   "about": "Argues that AI labs should ensure control over powerful models, with safety measures that work even if the AIs are scheming",
   "explains": [

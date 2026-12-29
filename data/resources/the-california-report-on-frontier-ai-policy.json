@@ -2,7 +2,7 @@
   "title": "The California Report on Frontier AI Policy",
   "links": [
     {
-      "type": "report",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2506.17303",
       "words": 23268
     }
@@ -32,7 +32,6 @@
     "mariano-florentino-cuellar",
     "li-fei-fei"
   ],
-  "platform": "arXiv",
   "published": "2025-06-17",
   "about": "Sets out policy principles for governing frontier AI in California, centered on transparency, outside assessment and reporting of adverse events",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Regulating Artificial Intelligence Systems: Risks, Challenges, Competencies, and Strategies",
   "links": [
     {
-      "type": "paper",
+      "platform": "Harvard Journal of Law & Technology",
       "url": "https://jolt.law.harvard.edu/articles/pdf/v29/29HarvJLTech353.pdf",
       "words": 21422
     }
@@ -10,7 +10,6 @@
   "by": [
     "matthew-scherer"
   ],
-  "platform": "Harvard Journal of Law & Technology",
   "published": "2016",
   "about": "Argues that AI's autonomy and opacity strain tort law, and proposes liability based on certification, shared by agencies and courts",
   "explains": [

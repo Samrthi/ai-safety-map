@@ -2,7 +2,7 @@
   "title": "On Pessimization",
   "links": [
     {
-      "type": "post",
+      "platform": "Mind the Future",
       "url": "https://www.mindthefuture.info/p/on-pessimization",
       "words": 3097
     }
@@ -10,7 +10,6 @@
   "by": [
     "richard-ngo"
   ],
-  "platform": "Mind the Future",
   "published": "2025-08-16",
   "about": "Argues that pursuing a goal can backfire and produce its opposite, with examples from advocacy, AI safety and society",
   "explains": [],

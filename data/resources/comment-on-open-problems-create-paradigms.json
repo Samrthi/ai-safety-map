@@ -2,7 +2,7 @@
   "title": "Comment on Open Problems Create Paradigms",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/whXFkYEDiDk8tSBqH/open-problems-create-paradigms?commentId=2Yw4qZZr9F26PKsN5",
       "words": 1291
     }
@@ -10,7 +10,6 @@
   "by": [
     "ruben-bloom"
   ],
-  "platform": "LessWrong",
   "published": "2020-11-09",
   "about": "Argues that AI alignment research needs shared context, agendas, methods and paradigms before it can be coordinated and sped up",
   "explains": [],

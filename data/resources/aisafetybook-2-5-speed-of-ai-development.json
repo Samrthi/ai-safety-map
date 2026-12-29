@@ -2,7 +2,7 @@
   "title": "Speed of AI Development",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/development-speed",
       "words": 1475
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Argues that human-level AI may arrive sooner than many expect, based on expert estimates and compute, data and investment trends",
   "explains": [

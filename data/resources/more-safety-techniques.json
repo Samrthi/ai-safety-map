@@ -2,7 +2,7 @@
   "title": "More safety techniques",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/2/4",
       "words": 156
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "A course assignment asking students to explain one more AI safety technique beyond RLHF and the problem of overseeing superhuman models",
   "explains": [],

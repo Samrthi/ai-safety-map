@@ -2,12 +2,12 @@
   "title": "When is a capability truly worrying?",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Policy Perspectives",
       "url": "https://www.aipolicyperspectives.com/p/when-is-a-capability-truly-worrying",
       "words": 1613
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/when-is-a-capability-truly-worrying",
       "minutes": 12
     }
@@ -15,7 +15,6 @@
   "by": [
     "sebastien-krier"
   ],
-  "platform": "AI Policy Perspectives",
   "published": "2024-02-05",
   "about": "Asks how to set thresholds for dangerous AI capabilities, arguing evaluations must reflect real-world misuse",
   "explains": [

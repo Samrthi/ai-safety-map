@@ -2,7 +2,7 @@
   "title": "Hard Takeoff",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/tjH8XPxAnr6JRbh7k/hard-takeoff",
       "words": 3198
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-12-02",
   "about": "Argues that recursive self-improvement could make AI progress suddenly fast, a scenario known as AI go FOOM",
   "explains": [

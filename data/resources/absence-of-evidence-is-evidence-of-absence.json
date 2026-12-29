@@ -2,12 +2,12 @@
   "title": "Absence of Evidence Is Evidence of Absence",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/s/6xgy8XYEisLk3tCjH/p/mnS2WYLCGJP2kQkRn",
       "words": 761
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/027+Absence+of+Evidence+is+Evidence+of+Absence.mp3",
       "minutes": 5
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2007-08-12",
   "about": "Critiques Earl Warren's 1942 claim that missing sabotage proved a Fifth Column, using Bayesian reasoning about evidence",
   "explains": [

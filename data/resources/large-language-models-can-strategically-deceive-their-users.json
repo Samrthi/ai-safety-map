@@ -2,7 +2,7 @@
   "title": "Large Language Models can Strategically Deceive their Users when Put Under Pressure",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2311.07590",
       "words": 3621
     }
@@ -12,7 +12,6 @@
     "mikita-balesni",
     "marius-hobbhahn"
   ],
-  "platform": "arXiv",
   "published": "2023-11-09",
   "about": "Tests whether GPT-4 trading agents under pressure make illegal insider trades and then hide the reasons from their manager",
   "explains": [

@@ -2,14 +2,13 @@
   "title": "On the Edge",
   "links": [
     {
-      "type": "book",
+      "platform": "Penguin Random House",
       "url": "https://www.penguinrandomhouse.com/books/529280/on-the-edge-by-nate-silver/"
     }
   ],
   "by": [
     "nate-silver"
   ],
-  "platform": "Penguin Random House",
   "published": "2024",
   "about": "How gamblers, hedge fund managers, crypto speculators and people who bet the world's future on AI think about risk",
   "explains": [],

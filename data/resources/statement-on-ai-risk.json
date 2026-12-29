@@ -2,14 +2,13 @@
   "title": "Statement on AI Risk",
   "links": [
     {
-      "type": "open letter",
+      "platform": "aistatement.com",
       "url": "https://aistatement.com/"
     }
   ],
   "by": [
     "center-for-ai-safety"
   ],
-  "platform": "Center for AI Safety",
   "published": "2023-05",
   "about": "Argues that reducing the risk of extinction from AI should be a global priority, next to pandemics and nuclear war",
   "explains": [],

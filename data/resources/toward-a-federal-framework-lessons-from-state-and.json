@@ -2,7 +2,7 @@
   "title": "Toward a Federal Framework: Lessons from State and International Frontier AI Regulation",
   "links": [
     {
-      "type": "report",
+      "platform": "CSIS",
       "url": "https://www.csis.org/analysis/toward-federal-framework-lessons-state-and-international-frontier-ai-regulation",
       "words": 9007
     }
@@ -11,7 +11,6 @@
     "laura-caroli",
     "aalok-mehta"
   ],
-  "platform": "CSIS",
   "published": "2026-08-03",
   "about": "Compares US state frontier AI bills with the EU AI Act and industry frameworks, and recommends a federal approach",
   "explains": [

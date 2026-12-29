@@ -2,12 +2,12 @@
   "title": "Against Learning From Dramatic Events",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/against-learning-from-dramatic-events",
       "words": 3688
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/against-learning-from-dramatic-events",
       "minutes": 21
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2024-01-16",
   "about": "Argues that single dramatic events like attacks or lab leaks should not change beliefs much, using base-rate reasoning",
   "explains": [],

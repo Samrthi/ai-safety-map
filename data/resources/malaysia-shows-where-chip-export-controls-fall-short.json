@@ -2,7 +2,7 @@
   "title": "Malaysia Shows Where Chip Export Controls Fall Short",
   "links": [
     {
-      "type": "post",
+      "platform": "CNAS",
       "url": "https://www.cnas.org/publications/cnas-insights/cnas-insights-malaysia-shows-where-chip-export-controls-fall-short",
       "words": 2015
     }
@@ -11,7 +11,6 @@
     "michelle-nie-duncan",
     "yashvardhan-sharma"
   ],
-  "platform": "CNAS",
   "published": "2026-12-09",
   "about": "Argues that US chip export controls have loopholes, especially remote access to chips in Malaysia, and proposes fixes",
   "explains": [],

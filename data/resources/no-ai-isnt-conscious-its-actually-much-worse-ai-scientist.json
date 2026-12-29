@@ -2,7 +2,7 @@
   "title": "No, AI Isn’t Conscious; It’s Actually Much Worse | AI Scientist",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=FS_hLDTDI1w",
       "minutes": 19
     }
@@ -10,7 +10,6 @@
   "by": [
     "roman-yampolskiy"
   ],
-  "platform": "YouTube",
   "published": "2026-07-01",
   "about": "Roman Yampolskiy argues that a general superintelligence could not be controlled and would likely end humanity, so work on general AI should stop",
   "explains": [

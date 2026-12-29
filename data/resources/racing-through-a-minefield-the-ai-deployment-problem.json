@@ -2,12 +2,12 @@
   "title": "Racing through a minefield: the AI deployment problem",
   "links": [
     {
-      "type": "post",
+      "platform": "Cold Takes",
       "url": "https://www.cold-takes.com/racing-through-a-minefield-the-ai-deployment-problem/",
       "words": 4008
     },
     {
-      "type": "podcast",
+      "platform": "Cold Takes Audio",
       "url": "https://www.buzzsprout.com/1851795/episodes/11907514-racing-through-a-minefield-the-ai-deployment-problem",
       "minutes": 21
     }
@@ -15,7 +15,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "Cold Takes",
   "published": "2022-12-22",
   "about": "How cautious AI developers and governments can deploy powerful, possibly misaligned AI without causing catastrophe while racing",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Without fundamental advances, misalignment and catastrophe are the default outcomes of training powerful AI",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/GfZfDHZHCuYwrHGCd/without-fundamental-advances-misalignment-and-catastrophe",
       "words": 20914
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/14431715-human-voice-without-fundamental-advances-misalignment-and-catastrophe-are-the-default-outcomes-of-training-powerful-ai-by-jeremy-gillen-peterbarnett",
       "minutes": 101
     }
@@ -16,7 +16,6 @@
     "jeremy-gillen",
     "peter-barnett"
   ],
-  "platform": "LessWrong",
   "published": "2024-01-26",
   "about": "Argues that AI built with current behavioral training will likely be misaligned and catastrophic by default unless fundamental advances occur",
   "explains": [

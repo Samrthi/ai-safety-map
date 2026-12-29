@@ -2,7 +2,7 @@
   "title": "Sarah Paine — Why wars are so difficult to end",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=f6cjAEr08qk",
       "minutes": 53
     }
@@ -11,7 +11,6 @@
     "dwarkesh-patel",
     "sarah-paine"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-09-25",
   "about": "Historian Sarah Paine on why wars are hard to end, with lessons from the Russo-Japanese, Korean and Gulf wars about objectives and overreach",
   "explains": [

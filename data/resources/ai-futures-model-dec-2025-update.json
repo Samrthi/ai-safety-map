@@ -2,7 +2,7 @@
   "title": "AI Futures Model: Dec 2025 Update",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Futures Project",
       "url": "https://blog.ai-futures.org/p/ai-futures-model-dec-2025-update",
       "words": 9336
     }
@@ -13,7 +13,6 @@
     "brendan-halstead",
     "alex-kastner"
   ],
-  "platform": "AI Futures Project",
   "published": "2025-12-31",
   "about": "Presents an updated model forecasting when AI reaches automated coding and superintelligence, and how it compares with earlier forecasts",
   "explains": [

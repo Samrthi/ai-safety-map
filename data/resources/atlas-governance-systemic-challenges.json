@@ -2,7 +2,7 @@
   "title": "Systemic Challenges",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/systemic-challenges",
       "words": 3454
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "The systemic challenges facing AI governance, such as race dynamics, spreading capabilities, and power concentrated in few actors",
   "explains": [

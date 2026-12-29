@@ -2,7 +2,7 @@
   "title": "MIRI announces new \"Death With Dignity\" strategy",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/j9Q8bRmwCgXRYAgcJ/miri-announces-new-death-with-dignity-strategy",
       "words": 5326
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2022-04-02",
   "about": "Argues that AI alignment is almost certainly unsolvable in time, so researchers should help humanity die with more dignity",
   "explains": [

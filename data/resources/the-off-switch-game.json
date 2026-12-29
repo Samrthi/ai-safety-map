@@ -2,7 +2,7 @@
   "title": "The Off-Switch Game",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1611.08219",
       "words": 4819
     }
@@ -13,7 +13,6 @@
     "pieter-abbeel",
     "stuart-russell"
   ],
-  "platform": "arXiv",
   "published": "2016-11-24",
   "about": "Argues that a robot unsure of what humans want will allow itself to be switched off, shown in a formal game",
   "explains": [

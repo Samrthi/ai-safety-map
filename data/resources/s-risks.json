@@ -2,7 +2,7 @@
   "title": "‘S-risks’",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/s-risks/",
       "words": 1400
     }
@@ -10,7 +10,6 @@
   "by": [
     "benjamin-hilton"
   ],
-  "platform": "80,000 Hours",
   "published": "2022-09-16",
   "about": "Explains suffering risks, or s-risks, why they might be pressing, and what can be done about them",
   "explains": [

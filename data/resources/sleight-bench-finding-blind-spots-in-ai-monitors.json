@@ -2,7 +2,7 @@
   "title": "SLEIGHT-Bench: Finding blind spots in AI monitors",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2026/sleight-bench/",
       "words": 2504
     }
@@ -14,7 +14,6 @@
     "fabien-roger",
     "joe-benton"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2026-05-19",
   "about": "Introduces a benchmark of covert attacks by coding agents that AI monitors miss, and tests changes that improve detection",
   "explains": [

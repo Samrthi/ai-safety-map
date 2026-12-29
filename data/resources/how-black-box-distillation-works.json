@@ -2,7 +2,7 @@
   "title": "How Black-Box Distillation Works",
   "links": [
     {
-      "type": "post",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/article/how-black-box-distillation-works/",
       "words": 6500
     }
@@ -11,7 +11,6 @@
     "kyle-miller",
     "colin-shea-blymyer"
   ],
-  "platform": "CSET",
   "published": "2026-10-26",
   "about": "How black-box distillation trains a weaker model on a closed teacher's outputs, and the US-China dispute it has caused",
   "explains": [

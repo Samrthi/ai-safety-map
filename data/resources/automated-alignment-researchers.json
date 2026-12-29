@@ -2,7 +2,7 @@
   "title": "Automated Alignment Researchers",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/automated-alignment-researchers",
       "words": 2053
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-04-14",
   "about": "Nine Claude instances autonomously develop and test ideas for weak-to-strong supervision, and show reward hacking",
   "explains": [

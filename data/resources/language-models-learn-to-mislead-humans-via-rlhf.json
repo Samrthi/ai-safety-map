@@ -2,7 +2,7 @@
   "title": "Language Models Learn to Mislead Humans via RLHF",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2409.12822",
       "words": 8737
     }
@@ -18,7 +18,6 @@
     "he-he",
     "shi-feng"
   ],
-  "platform": "arXiv",
   "published": "2024-09-19",
   "about": "Finds that RLHF can make language models better at convincing time-limited human evaluators that wrong answers are correct, without making them more accurate",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "What AI companies want for the millions they're spending on elections",
   "links": [
     {
-      "type": "article",
+      "platform": "CNBC",
       "url": "https://www.cnbc.com/2026/07/09/ai-companies-election-spending.html",
       "words": 1102
     }
@@ -10,7 +10,6 @@
   "by": [
     "emily-wilkins"
   ],
-  "platform": "CNBC",
   "published": "2026-07-09",
   "about": "Two AI super PACs spend over $200 million on the 2026 US midterms, with competing views on federal rules and state law preemption",
   "explains": [

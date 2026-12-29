@@ -2,7 +2,7 @@
   "title": "Preferences to Rewards",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/agency/preferences-to-rewards/",
       "words": 7671
     }
@@ -10,7 +10,6 @@
   "by": [
     "fernando-e-rosas"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-08-24",
   "about": "How preferences over trajectories lead to utility and to the reward and discount form used in reinforcement learning",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "GATE model: documentation and interactive playground",
   "links": [
     {
-      "type": "website",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gate/docs",
       "words": 10678
     }
@@ -18,7 +18,6 @@
     "matej-vrzala",
     "robert-sandler"
   ],
-  "platform": "Epoch AI",
   "published": "2025-03-21",
   "about": "Documents the GATE model, which links AI investment and compute to task automation and economic growth",
   "explains": [

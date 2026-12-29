@@ -2,7 +2,7 @@
   "title": "Introduction",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/introduction",
       "words": 324
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How AI systems exploit gaps between the rewards we give them and what we want, and proposed fixes through imitation and feedback",
   "explains": [

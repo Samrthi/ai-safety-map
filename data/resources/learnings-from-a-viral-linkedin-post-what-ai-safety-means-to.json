@@ -2,7 +2,7 @@
   "title": "Learnings from a 'viral' Linkedin post: What AI Safety means to talent outside the ecosystem",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/EhLhrrEEG6Jo9kYJv/learnings-from-a-viral-linkedin-post-what-ai-safety-means-to",
       "words": 2214
     }
@@ -10,7 +10,6 @@
   "by": [
     "jen-baik"
   ],
-  "platform": "EA Forum",
   "published": "2026-06-03",
   "about": "What talks with professionals who answered a LinkedIn post showed about how outsiders see AI safety, and how the field could reach them",
   "explains": [

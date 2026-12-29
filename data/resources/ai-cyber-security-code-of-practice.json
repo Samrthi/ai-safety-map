@@ -2,7 +2,7 @@
   "title": "AI Cyber Security Code of Practice",
   "links": [
     {
-      "type": "policy document",
+      "platform": "GOV.UK",
       "url": "https://www.gov.uk/government/publications/ai-cyber-security-code-of-practice",
       "words": 4644
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-government"
   ],
-  "platform": "GOV.UK",
   "published": "2025-01-31",
   "about": "Sets out a voluntary UK code with baseline cyber security requirements for AI systems across their whole lifecycle",
   "explains": [

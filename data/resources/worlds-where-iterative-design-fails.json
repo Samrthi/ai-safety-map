@@ -2,12 +2,12 @@
   "title": "Worlds Where Iterative Design Fails",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/xFotXGEotcKouifky/worlds-where-iterative-design-fails",
       "words": 3149
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/11297246-worlds-where-iterative-design-fails-by-john-wentworth",
       "minutes": 24
     }
@@ -15,7 +15,6 @@
   "by": [
     "john-wentworth"
   ],
-  "platform": "Alignment Forum",
   "published": "2022-08-30",
   "about": "Argues that alignment is hard because iterative design can hide problems, miss the right questions, and optimize proxies",
   "explains": [

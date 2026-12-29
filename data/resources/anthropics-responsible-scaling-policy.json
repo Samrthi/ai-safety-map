@@ -2,7 +2,7 @@
   "title": "Anthropic's Responsible Scaling Policy",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/responsible-scaling-policy",
       "words": 3782
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2023-09",
   "about": "Anthropic's policy page on safeguards against catastrophic misuse, model-weight theft, and its risk reports",
   "explains": [

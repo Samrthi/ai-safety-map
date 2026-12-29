@@ -2,7 +2,7 @@
   "title": "With the RAISE Act, New York Aligns With California on Frontier AI Laws",
   "links": [
     {
-      "type": "post",
+      "platform": "Carnegie",
       "url": "https://carnegieendowment.org/emissary/2026/02/ai-state-law-new-york-raise-act-california-sb53",
       "words": 1358
     }
@@ -11,7 +11,6 @@
     "alasdair-phillips-robins",
     "scott-r-singer"
   ],
-  "platform": "Carnegie",
   "published": "2026-02-05",
   "about": "How New York's RAISE Act copies California's frontier AI transparency law, and how federal preemption may affect both states",
   "explains": [

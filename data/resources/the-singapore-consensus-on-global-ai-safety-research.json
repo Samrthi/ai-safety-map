@@ -2,7 +2,7 @@
   "title": "The Singapore Consensus on Global AI Safety Research Priorities",
   "links": [
     {
-      "type": "report",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2506.20702",
       "words": 16289
     }
@@ -96,7 +96,6 @@
     "hongjiang-zhang",
     "djordje-zikelic"
   ],
-  "platform": "arXiv",
   "published": "2025-06-25",
   "about": "Argues that technical AI safety research priorities cover risk assessment, trustworthy system development and post-deployment control",
   "explains": [

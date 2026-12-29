@@ -2,12 +2,12 @@
   "title": "The economy and national security after AGI | Carl Shulman (Part 1)",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/carl-shulman-economy-agi/",
       "minutes": 255
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=wTci0CdOPIc",
       "minutes": 255
     }
@@ -16,7 +16,6 @@
     "robert-wiblin",
     "carl-shulman"
   ],
-  "platform": "80,000 Hours",
   "published": "2024-06-28",
   "about": "What the economy, politics and moral status of AI minds could look like if cheap, superhuman AGI arrived",
   "explains": [

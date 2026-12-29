@@ -2,7 +2,7 @@
   "title": "What Does China Think About an AI Slowdown?",
   "links": [
     {
-      "type": "report",
+      "platform": "Carnegie",
       "url": "https://carnegieendowment.org/research/2026/11/what-does-china-think-about-an-ai-slowdown",
       "words": 2057
     }
@@ -11,7 +11,6 @@
     "matt-sheehan",
     "sophie-zhuang"
   ],
-  "platform": "Carnegie",
   "published": "2026-11-19",
   "about": "How China's government, media, and policy experts reacted to calls for slowing AI, and why they are skeptical rather than opposed",
   "explains": [

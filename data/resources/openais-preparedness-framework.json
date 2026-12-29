@@ -2,7 +2,7 @@
   "title": "OpenAI's Preparedness Framework",
   "links": [
     {
-      "type": "policy document",
+      "platform": "OpenAI",
       "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
       "words": 10383
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2025-04-15",
   "about": "How OpenAI's safety policy sets risk categories, capability thresholds, and safeguards against severe harms from frontier AI",
   "explains": [

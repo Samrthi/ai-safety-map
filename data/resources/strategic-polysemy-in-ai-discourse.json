@@ -2,7 +2,7 @@
   "title": "Strategic Polysemy in AI Discourse: A Philosophical Analysis of Language, Hype, and Power",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2604.21043",
       "words": 9791
     }
@@ -12,7 +12,6 @@
     "fintan-mallory",
     "sasha-luccioni"
   ],
-  "platform": "arXiv",
   "published": "2026-04-22",
   "about": "Argues that anthropomorphic AI terms like hallucination and agent carry hidden meanings that fuel hype and blur accountability",
   "explains": [],

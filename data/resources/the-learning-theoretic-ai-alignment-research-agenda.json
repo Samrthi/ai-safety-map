@@ -2,7 +2,7 @@
   "title": "The Learning-Theoretic AI Alignment Research Agenda",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/5bd75cc58225bf0670375575/the-learning-theoretic-ai-alignment-research-agenda",
       "words": 9545
     }
@@ -10,7 +10,6 @@
   "by": [
     "vanessa-kosoy"
   ],
-  "platform": "Alignment Forum",
   "published": "2018-07-04",
   "about": "Argues that AI alignment should rest on learning theory, and outlines subproblems such as value learning, daemons and self-improvement",
   "explains": [

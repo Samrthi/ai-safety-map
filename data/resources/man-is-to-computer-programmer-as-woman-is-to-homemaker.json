@@ -2,7 +2,7 @@
   "title": "Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/1607.06520",
       "words": 7887
     }
@@ -14,7 +14,6 @@
     "venkatesh-saligrama",
     "adam-tauman-kalai"
   ],
-  "platform": "arXiv",
   "published": "2016-07-21",
   "about": "Shows that word embeddings encode gender stereotypes and proposes geometric methods to remove this bias while keeping useful structure",
   "explains": [

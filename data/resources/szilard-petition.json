@@ -2,7 +2,7 @@
   "title": "Szilárd petition",
   "links": [
     {
-      "type": "other",
+      "platform": "Atomic Archive",
       "url": "https://www.atomicarchive.com/resources/documents/manhattan-project/szilard-petition.html",
       "words": 647
     }
@@ -10,7 +10,6 @@
   "by": [
     "leo-szilard"
   ],
-  "platform": "Atomic Archive",
   "published": "1945",
   "about": "Argues that the United States should not use atomic bombs on Japan before its surrender terms are made public",
   "explains": [],

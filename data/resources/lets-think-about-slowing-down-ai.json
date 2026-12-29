@@ -2,12 +2,12 @@
   "title": "Let's think about slowing down AI",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/uFNgRumrDTpBfQGrs/let-s-think-about-slowing-down-ai",
       "words": 11356
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/14735835-let-s-think-about-slowing-down-ai",
       "minutes": 75
     }
@@ -15,7 +15,6 @@
   "by": [
     "katja-grace"
   ],
-  "platform": "LessWrong",
   "published": "2022-12-22",
   "about": "Argues that slowing advanced AI through restraint, coordination and regulation deserves serious consideration, and that race arguments against it are weak",
   "explains": [

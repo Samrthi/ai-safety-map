@@ -2,7 +2,7 @@
   "title": "Against Export Controls (and China Threat Models)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/sAcgHzLKRsvZQhtEY/against-export-controls-and-china-threat-models",
       "words": 8288
     }
@@ -10,7 +10,6 @@
   "by": [
     "utilistrutil"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-24",
   "about": "Argues that US chip export controls on China are overrated and may even raise AI misalignment risk",
   "explains": [],

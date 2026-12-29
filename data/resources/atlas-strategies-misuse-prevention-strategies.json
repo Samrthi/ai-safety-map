@@ -2,7 +2,7 @@
   "title": "Misuse Prevention Strategies",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-strategies/misuse-prevention-strategies",
       "words": 4879
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How to stop people from misusing AI models through access controls, securing model weights, and technical and legal safeguards",
   "explains": [

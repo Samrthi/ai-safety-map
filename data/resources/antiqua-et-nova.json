@@ -2,7 +2,7 @@
   "title": "Antiqua et nova",
   "links": [
     {
-      "type": "other",
+      "platform": "The Holy See",
       "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
       "words": 19026
     }
@@ -10,7 +10,6 @@
   "by": [
     "holy-see"
   ],
-  "platform": "The Holy See",
   "published": "2025-01-28",
   "about": "Argues that AI differs from human intelligence and calls for ethical guidance of AI rooted in human dignity and the common good",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Seizing the opportunities of safe, secure and trustworthy artificial intelligence systems for sustainable development",
   "links": [
     {
-      "type": "policy document",
+      "platform": "United Nations",
       "url": "https://docs.un.org/en/A/RES/78/265",
       "words": 3713
     }
@@ -10,7 +10,6 @@
   "by": [
     "united-nations-general-assembly"
   ],
-  "platform": "United Nations",
   "published": "2024-03-21",
   "about": "Calls for international cooperation and domestic governance of trustworthy AI, to close digital divides and advance sustainable development",
   "explains": [

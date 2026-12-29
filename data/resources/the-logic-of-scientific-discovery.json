@@ -2,14 +2,13 @@
   "title": "The Logic of Scientific Discovery",
   "links": [
     {
-      "type": "book",
+      "platform": "Routledge",
       "url": "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper/p/book/9780415278447"
     }
   ],
   "by": [
     "karl-popper"
   ],
-  "platform": "Routledge",
   "published": "1934",
   "about": "Introduces falsificationism, the idea that a scientific theory must be possible to prove wrong",
   "explains": [

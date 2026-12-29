@@ -2,7 +2,7 @@
   "title": "The current balance of power in open models",
   "links": [
     {
-      "type": "post",
+      "platform": "Interconnects",
       "url": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
       "words": 2894
     }
@@ -10,7 +10,6 @@
   "by": [
     "nathan-lambert"
   ],
-  "platform": "Interconnects",
   "published": "2026-09-21",
   "about": "Argues that Chinese labs now lead in open-weight language models, with implications for US-China competition and open-model risks",
   "explains": [

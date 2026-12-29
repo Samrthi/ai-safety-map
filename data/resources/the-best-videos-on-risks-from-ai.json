@@ -2,7 +2,7 @@
   "title": "The Best Videos On Risks From AI",
   "links": [
     {
-      "type": "post",
+      "platform": "agi.fyi",
       "url": "https://agi.fyi/best-videos",
       "words": 1597
     }
@@ -10,7 +10,6 @@
   "by": [
     "justin-kuiper"
   ],
-  "platform": "agi.fyi",
   "published": "2026-09-17",
   "about": "Recommends YouTube videos that explain AI risk, including training, shutdown resistance, scheming and self-improvement",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Pacing the Frontier: An Agenda",
   "links": [
     {
-      "type": "website",
+      "platform": "pacing.tech",
       "url": "https://pacing.tech/",
       "words": 19000
     }
@@ -22,7 +22,6 @@
     "david-duvenaud",
     "shahar-avin"
   ],
-  "platform": null,
   "published": "2026",
   "about": "Argues that AI needs a dedicated research field on pacing, the deliberate slowing of frontier AI, and how to do it",
   "explains": [

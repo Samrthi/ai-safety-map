@@ -2,7 +2,7 @@
   "title": "Alignment concepts and failure modes",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-3-alignment-concepts-and-failure-modes",
       "words": 1740
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-17",
   "about": "A reading list on AI alignment failure modes, such as inner misalignment, sycophancy, corrigibility, and the sharp left turn",
   "explains": [

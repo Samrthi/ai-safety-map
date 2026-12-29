@@ -2,7 +2,7 @@
   "title": "IIId. The Free World Must Prevail",
   "links": [
     {
-      "type": "website",
+      "platform": "situational-awareness.ai",
       "url": "https://situational-awareness.ai/the-free-world-must-prevail/",
       "words": 5381
     }
@@ -10,7 +10,6 @@
   "by": [
     "leopold-aschenbrenner"
   ],
-  "platform": "Leopold Aschenbrenner",
   "published": "2024-05-29",
   "about": "Argues that superintelligence could give decisive military and economic advantage, so the US must stay well ahead of China",
   "explains": [

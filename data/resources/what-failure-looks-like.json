@@ -2,12 +2,12 @@
   "title": "What failure looks like",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like",
       "words": 2529
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/12530575-what-failure-looks-like-by-paul-christiano",
       "minutes": 18
     }
@@ -15,7 +15,6 @@
   "by": [
     "paul-christiano"
   ],
-  "platform": "Alignment Forum",
   "published": "2019-03-17",
   "about": "Argues that failing to align AI could cause catastrophe either slowly, through proxy measures taking over, or suddenly, through power-seeking AI",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Tiktok's enshittification",
   "links": [
     {
-      "type": "post",
+      "platform": "Pluralistic",
       "url": "https://pluralistic.net/2023/01/21/potemkin-ai/",
       "words": 5105
     }
@@ -10,7 +10,6 @@
   "by": [
     "cory-doctorow"
   ],
-  "platform": "Pluralistic",
   "published": "2023-01-21",
   "about": "Argues that platforms follow an enshittification cycle, moving value from users to business customers and then shareholders, with TikTok as an example",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Conclusion",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/safety-engineering-conclusion",
       "words": 2094
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Summarizes how to manage risk in complex systems through decomposition, reliability metrics, safe design and tail events",
   "explains": [

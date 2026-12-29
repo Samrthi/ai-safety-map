@@ -2,7 +2,7 @@
   "title": "The BIG Argument for AI Safety Cases",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2503.11705",
       "words": 9958
     }
@@ -16,7 +16,6 @@
     "mark-sujan",
     "john-mcdermid"
   ],
-  "platform": "arXiv",
   "published": "2025-03-12",
   "about": "Argues that AI safety should be assured through a balanced, integrated and grounded safety-case argument spanning ethical, system, model and sociotechnical levels",
   "explains": [

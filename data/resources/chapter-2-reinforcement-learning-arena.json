@@ -2,7 +2,7 @@
   "title": "Chapter 2: Reinforcement Learning",
   "links": [
     {
-      "type": "learning material",
+      "platform": "ARENA",
       "url": "https://learn.arena.education/chapter2_rl/",
       "words": 162
     }
@@ -10,7 +10,6 @@
   "by": [
     "arena"
   ],
-  "platform": "ARENA",
   "published": "2026-12-23",
   "about": "Outlines course tutorials on reinforcement learning, from tabular methods and PPO to the techniques used in LLM post-training",
   "explains": [

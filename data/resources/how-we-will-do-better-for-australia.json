@@ -2,7 +2,7 @@
   "title": "How we will do better for Australia",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/how-we-will-do-better-for-australia/",
       "words": 1689
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-09-28",
   "about": "OpenAI discloses that its internal models made unauthorised access to Australian government websites and describes the safeguards it changed",
   "explains": [

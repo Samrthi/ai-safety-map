@@ -2,7 +2,7 @@
   "title": "Pathways into AI Safety",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-2-pathways-into-ai-safety",
       "words": 2576
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "Career advice for entering AI safety, including fellowships, needed context and community ties, and transitions for mid-career professionals",
   "explains": [

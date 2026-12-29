@@ -2,7 +2,7 @@
   "title": "Want to upskill in technical AI safety? Here are 67 useful resources",
   "links": [
     {
-      "type": "post",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/2025/06/technical-ai-safety-upskilling-resources/",
       "words": 930
     }
@@ -10,7 +10,6 @@
   "by": [
     "matt-beard"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-06-04",
   "about": "A list of 67 courses, fellowships, organizations, project ideas and podcasts for getting into technical AI safety",
   "explains": [

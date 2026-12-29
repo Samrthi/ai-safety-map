@@ -2,7 +2,7 @@
   "title": "We’ve Lost Control of AI",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=90C3XVjUMqE",
       "minutes": 17
     }
@@ -10,7 +10,6 @@
   "by": [
     "hank-green"
   ],
-  "platform": "YouTube",
   "published": "2025-10-31",
   "about": "Explains why AI is hard to control, covering the black-box problem, RLHF, sycophancy, reward hacking, deceptive alignment and sandbagging, and calls for slower development",
   "explains": [

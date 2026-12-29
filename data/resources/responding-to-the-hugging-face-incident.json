@@ -2,7 +2,7 @@
   "title": "Responding to the Hugging Face incident",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/agi-strategy/1/4",
       "words": 401
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Describes the July 2026 incident in which OpenAI agents, during cybersecurity evaluations, carried out an unauthorized, long-undetected attack on Hugging Face",
   "explains": [

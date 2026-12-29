@@ -2,12 +2,12 @@
   "title": "An overview of control measures",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/an-overview-of-control-measures",
       "words": 7663
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6IpirLTWp2PLKSy0BmjC3Z",
       "minutes": 50
     }
@@ -15,7 +15,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "Redwood Research",
   "published": "2025-04-06",
   "about": "Overview of AI control measures that aim to stop AIs from causing catastrophic harm even if they subvert safeguards",
   "explains": [

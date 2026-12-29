@@ -2,7 +2,7 @@
   "title": "Learning from imitation",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-specification-gaming/learning-from-imitation",
       "words": 2491
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How AI systems learn by copying human demonstrations, and why inferring the goal behind them can go wrong",
   "explains": [

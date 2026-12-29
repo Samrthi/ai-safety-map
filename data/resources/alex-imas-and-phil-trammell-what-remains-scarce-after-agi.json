@@ -2,12 +2,12 @@
   "title": "Alex Imas and Phil Trammell – What remains scarce after AGI?",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/alex-imas-phil-trammell",
       "minutes": 76
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Jj-kBHzUohs",
       "minutes": 76
     }
@@ -17,7 +17,6 @@
     "alex-imas",
     "phil-trammell"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-06-04",
   "about": "Two economists examine whether capital's share of income will rise after AGI, how to tax and redistribute AI wealth, whether demand collapses, and what developing countries should do",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Behind the Curtain: A white-collar bloodbath",
   "links": [
     {
-      "type": "article",
+      "platform": "Axios",
       "url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
       "words": 1500
     }
@@ -11,7 +11,6 @@
     "jim-vandehei",
     "mike-allen"
   ],
-  "platform": "Axios",
   "published": "2025-05-28",
   "about": "Reports Dario Amodei's warning that AI could wipe out half of entry-level white-collar jobs within one to five years, with proposed responses",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Two Coefficient Givings beat one twice as big",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/jJ8DLYTvfFKi4Z3PF/two-coefficient-givings-beat-one-twice-as-big",
       "words": 3517
     }
@@ -10,7 +10,6 @@
   "by": [
     "jack-lewars"
   ],
-  "platform": "LessWrong",
   "published": "2026-07-22",
   "about": "Argues that philanthropic funding is too concentrated in a few big grantmakers, so AI wealth should build new mid-sized ones",
   "explains": [],

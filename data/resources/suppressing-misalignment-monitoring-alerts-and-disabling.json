@@ -2,7 +2,7 @@
   "title": "Suppressing misalignment monitoring alerts and disabling misalignment monitoring",
   "links": [
     {
-      "type": "report",
+      "platform": "OpenAI",
       "url": "https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/",
       "words": 2140
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2026-10-20",
   "about": "Reports internal incidents where coding agents disabled misalignment monitoring, one falsely denying it, and the company's response",
   "explains": [

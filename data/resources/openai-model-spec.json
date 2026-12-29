@@ -2,7 +2,7 @@
   "title": "OpenAI Model Spec",
   "links": [
     {
-      "type": "policy document",
+      "platform": "OpenAI",
       "url": "https://model-spec.openai.com/",
       "words": 15579
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2024-05",
   "about": "What OpenAI's Model Spec requires of GPT behavior, including honesty, harm avoidance and human oversight",
   "explains": [

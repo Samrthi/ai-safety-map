@@ -2,7 +2,7 @@
   "title": "[1hr Talk] Intro to Large Language Models",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
       "minutes": 60
     }
@@ -10,7 +10,6 @@
   "by": [
     "andrej-karpathy"
   ],
-  "platform": "YouTube",
   "published": "2023-11-22",
   "about": "How large language models are pre-trained and fine-tuned into assistants, and what security attacks they face",
   "explains": [

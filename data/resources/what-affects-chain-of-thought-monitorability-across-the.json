@@ -2,7 +2,7 @@
   "title": "What affects chain-of-thought monitorability across the model lifecycle?",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/",
       "words": 4515
     }
@@ -24,7 +24,6 @@
     "katherine-lee",
     "jakub-pachocki"
   ],
-  "platform": "OpenAI",
   "published": "2026-11-10",
   "about": "How pretraining, architecture, reinforcement learning, and model-generated training data affect how well chain of thought can be monitored",
   "explains": [

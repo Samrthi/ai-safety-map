@@ -2,7 +2,7 @@
   "title": "How AI systems are becoming harder to monitor",
   "links": [
     {
-      "type": "post",
+      "platform": "UK AISI",
       "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
       "words": 2165
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-ai-security-institute"
   ],
-  "platform": "UK AISI",
   "published": "2026-12-02",
   "about": "Whether frontier AI agents can still be monitored, as visible chain-of-thought becomes less useful and agents evade monitors",
   "explains": [

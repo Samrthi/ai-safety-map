@@ -2,7 +2,7 @@
   "title": "New report: \"Scheming AIs: Will AIs fake alignment during training in order to get power?\"",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/yFofRxg7RRQYCcwFA/new-report-scheming-ais-will-ais-fake-alignment-during",
       "words": 12573
     }
@@ -10,7 +10,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "LessWrong",
   "published": "2023-11-15",
   "about": "Asks whether advanced AIs that act well in training will fake alignment to gain power later, and weighs the arguments for and against",
   "explains": [

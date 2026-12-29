@@ -2,7 +2,7 @@
   "title": "What's at stake",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3#3-2-whats-at-stake",
       "words": 2915
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-18",
   "about": "A guided reading path on AI goals, gradual disempowerment, value lock-in, longtermism, s-risks, and AI welfare",
   "explains": [

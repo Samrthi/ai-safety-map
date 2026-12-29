@@ -2,7 +2,7 @@
   "title": "Activating AI Safety Level 3 protections",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/news/activating-asl3-protections",
       "words": 1666
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2025-05-22",
   "about": "Announces the first use of Anthropic's AI Safety Level 3 protections, against weapons misuse and theft of model weights, with Claude Opus 4",
   "explains": [

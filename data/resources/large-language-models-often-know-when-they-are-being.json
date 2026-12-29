@@ -2,7 +2,7 @@
   "title": "Large Language Models Often Know When They Are Being Evaluated",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2505.23836",
       "words": 3802
     }
@@ -14,7 +14,6 @@
     "henning-bartsch",
     "marius-hobbhahn"
   ],
-  "platform": "arXiv",
   "published": "2025-05-28",
   "about": "Argues that frontier LLMs often recognize evaluation transcripts, which could make safety evaluations unreliable",
   "explains": [

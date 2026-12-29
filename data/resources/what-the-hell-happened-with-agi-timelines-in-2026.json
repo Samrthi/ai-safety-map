@@ -2,12 +2,12 @@
   "title": "What the hell happened with AGI timelines in 2026?",
   "links": [
     {
-      "type": "podcast",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/podcast/episodes/2026-agi-timelines/",
       "minutes": 50
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=31Uhv12ZLHU",
       "minutes": 49
     }
@@ -15,7 +15,6 @@
   "by": [
     "robert-wiblin"
   ],
-  "platform": "80,000 Hours",
   "published": "2026-08-04",
   "about": "How new evidence on AI capabilities, revenue and compute costs changed views on AGI timelines and the case for slowing AI",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Red-Teaming Anthropic's Internal Agent Monitoring Systems",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-03-25-red-teaming-anthropic-agent-monitoring",
       "words": 1500
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-rein"
   ],
-  "platform": "METR",
   "published": "2026-03-26",
   "about": "Reports how a METR red-teaming exercise found exploitable gaps in Anthropic's internal agent monitoring systems",
   "explains": [

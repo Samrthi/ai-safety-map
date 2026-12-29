@@ -2,12 +2,12 @@
   "title": "Making deals with early schemers",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/psqkwsKrKHCfkhrQx/making-deals-with-early-schemers",
       "words": 4591
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/5r11xWtCIQbgXzNpZ3Fjdn",
       "minutes": 29
     }
@@ -17,7 +17,6 @@
     "olli-jarviniemi",
     "buck-shlegeris"
   ],
-  "platform": "LessWrong",
   "published": "2025-06-20",
   "about": "Argues that deals with early misaligned AIs could reduce takeover risk from later schemers, and examines the incentives and credibility problems",
   "explains": [

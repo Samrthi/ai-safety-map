@@ -2,14 +2,13 @@
   "title": "Muse Spark Safety & Preparedness Report",
   "links": [
     {
-      "type": "report",
+      "platform": "Meta",
       "url": "https://ai.meta.com/static-resource/muse-spark-safety-and-preparedness-report/"
     }
   ],
   "by": [
     "meta"
   ],
-  "platform": "Meta AI",
   "published": "2026-05-26",
   "about": "Reports Meta's pre-deployment evaluations of Muse Spark for chemical, biological, cyber and loss-of-control risk, robustness and behaviour, concluding moderate-or-lower risk with mitigations",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Focus Attention on Accountability for AI − not on AGI and Longtermist Abstractions",
   "links": [
     {
-      "type": "post",
+      "platform": "AlgorithmWatch",
       "url": "https://algorithmwatch.org/en/agi-and-longtermist-abstractions/",
       "words": 4026
     }
@@ -12,7 +12,6 @@
     "angela-muller",
     "matthias-spielkamp"
   ],
-  "platform": "AlgorithmWatch",
   "published": "2025-09-29",
   "about": "Argues that AI governance should focus on present-day accountability and democratic rights, not on AGI and existential risk",
   "explains": [],

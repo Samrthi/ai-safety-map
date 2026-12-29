@@ -2,7 +2,7 @@
   "title": "Ngo and Yudkowsky on alignment difficulty",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/7im8at9PmhbT4JHsW/ngo-and-yudkowsky-on-alignment-difficulty",
       "words": 29134
     }
@@ -11,7 +11,6 @@
     "richard-ngo",
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2021-11-15",
   "about": "How hard AGI alignment is, debated by Richard Ngo and Eliezer Yudkowsky over pivotal acts and whether capable AI will act as consequentialist agents",
   "explains": [

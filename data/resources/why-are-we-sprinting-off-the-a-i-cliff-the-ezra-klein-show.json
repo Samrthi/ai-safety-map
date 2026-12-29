@@ -2,19 +2,18 @@
   "title": "Why Are We Sprinting Off the A.I. Cliff? | The Ezra Klein Show",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=fjZ90V_JREk",
       "minutes": 30
     },
     {
-      "type": "article",
+      "platform": "The New York Times",
       "url": "https://www.nytimes.com/2026/09/20/opinion/ai-ban-self-improvement-recursive-models.html"
     }
   ],
   "by": [
     "ezra-klein"
   ],
-  "platform": "YouTube",
   "published": "2026-09-20",
   "about": "Argues that AI companies race toward recursive self-improvement while losing control of their systems, and that this step should be stopped by law",
   "explains": [

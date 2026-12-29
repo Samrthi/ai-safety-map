@@ -2,7 +2,7 @@
   "title": "AI R&D Risk Update: December 2026",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://anthropic.com/dec-2026-aird-risk-update",
       "words": 16123
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-12-10",
   "about": "Reports that an internal Anthropic model has crossed the company's threshold for automating AI research, with the evidence, the risks and the measures taken",
   "explains": [

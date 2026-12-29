@@ -2,7 +2,7 @@
   "title": "Universal Declaration of Human Rights",
   "links": [
     {
-      "type": "policy document",
+      "platform": "United Nations",
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
       "words": 1902
     }
@@ -10,7 +10,6 @@
   "by": [
     "united-nations"
   ],
-  "platform": "United Nations",
   "published": "1948-12-10",
   "about": "Sets out the basic rights and freedoms of all people in thirty articles",
   "explains": [

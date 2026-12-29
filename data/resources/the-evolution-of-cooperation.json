@@ -2,14 +2,13 @@
   "title": "The Evolution of Cooperation",
   "links": [
     {
-      "type": "book",
+      "platform": "Hachette",
       "url": "https://www.hachettebookgroup.com/titles/robert-axelrod/the-evolution-of-cooperation/9781541606845/"
     }
   ],
   "by": [
     "robert-axelrod"
   ],
-  "platform": "Hachette",
   "published": "1984",
   "about": "How cooperation can emerge from selfish strategies, using the Prisoner's Dilemma tournament and Tit for Tat",
   "explains": [

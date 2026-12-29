@@ -2,7 +2,7 @@
   "title": "The Concept of Agent in Biology: Motivations and Meanings",
   "links": [
     {
-      "type": "paper",
+      "platform": "Biological Theory",
       "url": "https://link.springer.com/article/10.1007/s13752-023-00439-z",
       "words": 4704
     }
@@ -10,7 +10,6 @@
   "by": [
     "samir-okasha"
   ],
-  "platform": "Biological Theory",
   "published": "2023-06-28",
   "about": "How biologists use the concept of agency, with two motivations and four concepts: minimal, intelligent, rational and intentional",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Prioritization of Risks from Artificial Intelligence: A Delphi Study of 272 International Experts",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2606.04490",
       "words": 31106
     }
@@ -197,7 +197,6 @@
     "marta-ziosi",
     "neil-thompson"
   ],
-  "platform": "arXiv",
   "published": "2026-06-03",
   "about": "A three-round expert survey of 272 people that ranks 24 AI risks by severity, vulnerability and responsibility",
   "explains": [

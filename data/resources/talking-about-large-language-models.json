@@ -2,7 +2,7 @@
   "title": "Talking About Large Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2212.03551",
       "words": 9294
     }
@@ -10,7 +10,6 @@
   "by": [
     "murray-shanahan"
   ],
-  "platform": "arXiv",
   "published": "2022-12-07",
   "about": "Argues that terms like believes, knows and reasons mislead when applied to LLMs, which at their core only predict the next token",
   "explains": [

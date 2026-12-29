@@ -2,7 +2,7 @@
   "title": "Role-Play with Large Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2305.16367",
       "words": 5680
     }
@@ -12,7 +12,6 @@
     "kyle-mcdonell",
     "laria-reynolds"
   ],
-  "platform": "arXiv",
   "published": "2023-05-25",
   "about": "Argues that LLM dialogue agents should be described as role-playing characters, not as having beliefs, selfhood or intentions",
   "explains": [

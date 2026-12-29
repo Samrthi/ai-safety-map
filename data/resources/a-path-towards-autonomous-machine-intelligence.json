@@ -2,14 +2,13 @@
   "title": "A Path Towards Autonomous Machine Intelligence",
   "links": [
     {
-      "type": "paper",
+      "platform": "OpenReview",
       "url": "https://openreview.net/forum?id=BZ5a1r-kVsf"
     }
   ],
   "by": [
     "yann-lecun"
   ],
-  "platform": "OpenReview",
   "published": "2022",
   "about": "Proposes an architecture for autonomous agents that learn a model of the world by self-supervision and use it to predict, reason and plan",
   "explains": [

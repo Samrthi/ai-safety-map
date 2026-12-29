@@ -2,7 +2,7 @@
   "title": "Isn't this all just fear-mongering by AI leaders to increase status and raise investment?",
   "links": [
     {
-      "type": "website",
+      "platform": "ifanyonebuildsit.com",
       "url": "https://ifanyonebuildsit.com/12/isnt-this-all-just-fear-mongering-by-ai-leaders-to-increase-status-and-raise-investment",
       "words": 751
     }
@@ -11,7 +11,6 @@
     "eliezer-yudkowsky",
     "nate-soares"
   ],
-  "platform": "If Anyone Builds It, Everyone Dies",
   "published": "2025-09-16",
   "about": "Argues that AI extinction warnings must be judged on the arguments themselves, not on whether AI leaders raise them for status or investment",
   "explains": [],

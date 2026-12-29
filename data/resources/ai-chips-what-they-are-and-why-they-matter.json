@@ -2,7 +2,7 @@
   "title": "AI Chips: What They Are and Why They Matter",
   "links": [
     {
-      "type": "report",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/publication/ai-chips-what-they-are-and-why-they-matter/",
       "words": 1571
     }
@@ -10,7 +10,6 @@
   "by": [
     "saif-khan"
   ],
-  "platform": "CSET",
   "published": "2020-04-01",
   "about": "Explains that specialized AI chips are essential for advanced AI, and that the concentrated chip supply chain gives the US and allies an advantage",
   "explains": [

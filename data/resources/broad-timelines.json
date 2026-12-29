@@ -2,12 +2,12 @@
   "title": "Broad Timelines",
   "links": [
     {
-      "type": "post",
+      "platform": "tobyord.com",
       "url": "https://www.tobyord.com/writing/broad-timelines",
       "words": 4845
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/7kYrBTJoZx0bxZWNwVkxbO",
       "minutes": 30
     }
@@ -15,7 +15,6 @@
   "by": [
     "toby-ord"
   ],
-  "platform": "Toby Ord",
   "published": "2026-03-09",
   "about": "Argues that under deep uncertainty about AI timelines, people should hold broad distributions and hedge their safety plans",
   "explains": [],

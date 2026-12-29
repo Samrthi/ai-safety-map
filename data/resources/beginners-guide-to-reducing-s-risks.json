@@ -2,7 +2,7 @@
   "title": "Beginner’s guide to reducing s-risks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Center on Long-Term Risk",
       "url": "https://longtermrisk.org/research/beginners-guide-to-reducing-s-risks/",
       "words": 10424
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthony-digiovanni"
   ],
-  "platform": "Center on Long-Term Risk",
   "published": "2023-09-05",
   "about": "Why suffering risks could be a top priority, the three ways they could arise, and how to reduce them",
   "explains": [

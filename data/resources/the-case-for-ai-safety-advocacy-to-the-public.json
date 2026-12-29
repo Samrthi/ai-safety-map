@@ -2,7 +2,7 @@
   "title": "The Case for AI Safety Advocacy to the Public",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/Y4SaFM5LfsZzbnymu/the-case-for-ai-safety-advocacy-to-the-public",
       "words": 4092
     }
@@ -10,7 +10,6 @@
   "by": [
     "holly-elmore"
   ],
-  "platform": "EA Forum",
   "published": "2023-09-20",
   "about": "Argues that public advocacy, especially for a global pause on frontier AI, is a large, neglected way to advance AI safety",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Why the Legendary Erdős Problems Are Falling to AI",
   "links": [
     {
-      "type": "article",
+      "platform": "Quanta Magazine",
       "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/",
       "words": 3287
     }
@@ -10,7 +10,6 @@
   "by": [
     "konstantin-kakaes"
   ],
-  "platform": "Quanta Magazine",
   "published": "2026-08-03",
   "about": "How AI models, including recent LLMs, have begun solving Erdős problems and advancing research mathematics",
   "explains": [],

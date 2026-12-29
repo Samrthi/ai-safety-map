@@ -2,7 +2,7 @@
   "title": "AI as Normal Technology",
   "links": [
     {
-      "type": "paper",
+      "platform": "Knight First Amendment Institute",
       "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
       "words": 18785
     }
@@ -11,7 +11,6 @@
     "arvind-narayanan",
     "sayash-kapoor"
   ],
-  "platform": "Knight First Amendment Institute",
   "published": "2025-04-15",
   "about": "Argues that AI should be seen as normal technology, not a superintelligent entity, and that policy should focus on resilience",
   "explains": [

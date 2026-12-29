@@ -2,7 +2,7 @@
   "title": "Safety cases for frontier AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2410.21572",
       "words": 13096
     }
@@ -14,7 +14,6 @@
     "jonas-schuett",
     "markus-anderljung"
   ],
-  "platform": "arXiv",
   "published": "2024-10-28",
   "about": "Argues that safety cases, arguments backed by evidence that a system is safe enough, could help govern frontier AI",
   "explains": [

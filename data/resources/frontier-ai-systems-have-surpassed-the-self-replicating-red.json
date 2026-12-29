@@ -2,7 +2,7 @@
   "title": "Frontier AI systems have surpassed the self-replicating red line",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2412.12140",
       "words": 5097
     }
@@ -13,7 +13,6 @@
     "yihe-fan",
     "min-yang"
   ],
-  "platform": "arXiv",
   "published": "2024-12-09",
   "about": "Argues that Llama and Qwen agents have crossed the self-replication red line, so uncontrolled AI replication needs international governance",
   "explains": [

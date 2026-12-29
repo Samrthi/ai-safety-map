@@ -2,7 +2,7 @@
   "title": "Self-exfiltration is a key dangerous capability",
   "links": [
     {
-      "type": "post",
+      "platform": "Musings on the Alignment Problem",
       "url": "https://aligned.substack.com/p/self-exfiltration",
       "words": 1471
     }
@@ -10,7 +10,6 @@
   "by": [
     "jan-leike"
   ],
-  "platform": "Musings on the Alignment Problem",
   "published": "2023-09-13",
   "about": "Argues that a model's ability to copy its own weights to uncontrolled servers is a key danger to evaluate",
   "explains": [

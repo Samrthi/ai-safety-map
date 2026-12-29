@@ -2,7 +2,7 @@
   "title": "Taiwan chip giant’s US factory in the spotlight amid global AI contest",
   "links": [
     {
-      "type": "article",
+      "platform": "The New York Times",
       "url": "https://www.hawaiitribune-herald.com/2026/12/05/nation-world-news/taiwan-chip-giants-us-factory-in-the-spotlight-amid-global-ai-contest/",
       "words": 1329
     }
@@ -10,7 +10,6 @@
   "by": [
     "don-clark"
   ],
-  "platform": "New York Times",
   "published": "2026-12-05",
   "about": "TSMC's Arizona chip plant achieves only a limited cut in US reliance on Taiwan-made advanced chips amid the US-China AI contest",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Most of OpenAI’s 2024 compute went to experiments",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/data-insights/openai-compute-spend",
       "words": 213
     }
@@ -10,7 +10,6 @@
   "by": [
     "josh-you"
   ],
-  "platform": "Epoch AI",
   "published": "2025-10-10",
   "about": "Estimates how OpenAI's 2024 compute was split between inference and R&D, and how much R&D went to experiments rather than final training runs",
   "explains": [],

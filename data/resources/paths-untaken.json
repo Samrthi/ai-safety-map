@@ -2,7 +2,7 @@
   "title": "Paths Untaken",
   "links": [
     {
-      "type": "post",
+      "platform": "Verfassungsblog",
       "url": "https://verfassungsblog.de/paths-untaken/",
       "words": 2386
     }
@@ -10,7 +10,6 @@
   "by": [
     "matthijs-maas"
   ],
-  "platform": "Verfassungsblog",
   "published": "2022-08-09",
   "about": "Asks whether humanity could delay or restrain advanced AI, using historical cases of technological restraint",
   "explains": [

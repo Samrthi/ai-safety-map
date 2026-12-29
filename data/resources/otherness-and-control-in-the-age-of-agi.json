@@ -2,7 +2,7 @@
   "title": "Otherness and control in the age of AGI",
   "links": [
     {
-      "type": "post",
+      "platform": "joecarlsmith.com",
       "url": "https://joecarlsmith.com/2024/01/02/otherness-and-control-in-the-age-of-agi/",
       "words": 2365
     }
@@ -10,7 +10,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "Joe Carlsmith",
   "published": "2024-01-02",
   "about": "Introduces a ten-essay series on how agents with different values should relate and how power should be sought and shared in an AGI future",
   "explains": [

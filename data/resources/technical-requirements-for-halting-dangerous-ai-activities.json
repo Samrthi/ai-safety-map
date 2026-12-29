@@ -2,7 +2,7 @@
   "title": "Technical Requirements for Halting Dangerous AI Activities",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2507.09801",
       "words": 3275
     }
@@ -12,7 +12,6 @@
     "aaron-scher",
     "david-abecassis"
   ],
-  "platform": "arXiv",
   "published": "2025-07-13",
   "about": "How hardware, monitoring and security measures could let a government coordinate a halt on dangerous AI development",
   "explains": [

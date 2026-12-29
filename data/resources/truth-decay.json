@@ -2,7 +2,7 @@
   "title": "Truth Decay",
   "links": [
     {
-      "type": "report",
+      "platform": "RAND",
       "url": "https://www.rand.org/pubs/research_reports/RR2314.html",
       "words": 1106
     }
@@ -11,7 +11,6 @@
     "jennifer-kavanagh",
     "michael-d-rich"
   ],
-  "platform": "RAND",
   "published": "2018-01-15",
   "about": "Explores Truth Decay, the falling role of facts in US public debate, driven by social media and polarization",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Richard Ngo – Reframing AGI Threat Models [Alignment Workshop]",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=4v3uqWeVmco",
       "minutes": 6
     },
     {
-      "type": "article",
+      "platform": "FAR.AI",
       "url": "https://www.far.ai/event-recordings/richard-ngo-reframing-agi-threat-models",
       "words": 1100
     }
@@ -15,7 +15,6 @@
   "by": [
     "richard-ngo"
   ],
-  "platform": "YouTube",
   "published": "2024-12-17",
   "about": "Argues that the misuse versus misalignment split is not useful and proposes misaligned coalitions of humans and AIs seeking illegitimate power as a frame",
   "explains": [],

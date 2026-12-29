@@ -2,7 +2,7 @@
   "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2507.11473",
       "words": 3457
     }
@@ -50,7 +50,6 @@
     "rohin-shah",
     "vladimir-mikulik"
   ],
-  "platform": "arXiv",
   "published": "2025-07-15",
   "about": "Argues that monitoring AI reasoning chains is a valuable but fragile safety opportunity that training pressure could weaken",
   "explains": [

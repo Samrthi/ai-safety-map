@@ -2,7 +2,7 @@
   "title": "Limitations",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/limitations",
       "words": 3185
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "Why AI evaluations can show risks but not prove their absence, and why negative results are hard to interpret",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Model Organisms of Misalignment: The Case for a New Pillar of Alignment Research",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Forum",
       "url": "https://www.alignmentforum.org/posts/ChDH335ckdvpxXaXX/model-organisms-of-misalignment-the-case-for-a-new-pillar-of-1",
       "words": 5575
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/13374715-model-organisms-of-misalignment-the-case-for-a-new-pillar-of-alignment-research-by-evhub-nicholas-schiefer-carson-denison-ethan-perez",
       "minutes": 36
     }
@@ -18,7 +18,6 @@
     "carson-denison",
     "ethan-perez"
   ],
-  "platform": "Alignment Forum",
   "published": "2023-08-08",
   "about": "Argues for deliberately built model organisms of misalignment as a new pillar of alignment research, and answers the objections to them",
   "explains": [

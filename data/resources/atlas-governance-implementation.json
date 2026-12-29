@@ -2,7 +2,7 @@
   "title": "Implementation",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-governance/implementation",
       "words": 2133
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How AI safety policy is put into practice through standards, oversight tools, enforcement, and the gaps across borders",
   "explains": [

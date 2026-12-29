@@ -2,7 +2,7 @@
   "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/openai-anthropic-safety-evaluation/",
       "words": 11502
     }
@@ -10,7 +10,6 @@
   "by": [
     "openai"
   ],
-  "platform": "OpenAI",
   "published": "2025-08-27",
   "about": "Compares OpenAI and Anthropic models on instruction hierarchy, jailbreaks, hallucination and scheming in a joint safety evaluation",
   "explains": [

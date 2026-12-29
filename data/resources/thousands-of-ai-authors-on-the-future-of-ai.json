@@ -2,7 +2,7 @@
   "title": "Thousands of AI Authors on the Future of AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2401.02843",
       "words": 10477
     }
@@ -16,7 +16,6 @@
     "jan-brauner",
     "rick-korzekwa"
   ],
-  "platform": "arXiv",
   "published": "2024-01-05",
   "about": "Surveys 2,778 AI researchers on when human-level AI will arrive, how good or bad it will be, and extinction risk",
   "explains": [

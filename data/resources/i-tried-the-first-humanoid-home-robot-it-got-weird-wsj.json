@@ -2,7 +2,7 @@
   "title": "I Tried the First Humanoid Home Robot. It Got Weird. | WSJ",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=f3c4mQty_so",
       "minutes": 9
     }
@@ -10,7 +10,6 @@
   "by": [
     "joanna-stern"
   ],
-  "platform": "YouTube",
   "published": "2025-10-28",
   "about": "Shows that 1X's Neo home robot is mostly run by remote human operators, whose videos help train its AI",
   "explains": [

@@ -2,14 +2,13 @@
   "title": "EU Action Plan on Cybersecurity and Artificial Intelligence",
   "links": [
     {
-      "type": "policy document",
+      "platform": "European Commission",
       "url": "https://digital-strategy.ec.europa.eu/en/library/eu-action-plan-cybersecurity-and-artificial-intelligence"
     }
   ],
   "by": [
     "european-commission"
   ],
-  "platform": "European Commission",
   "published": "2026-07-07",
   "about": "Describes the EU plan for safe AI use and AI-driven cyber defense, built on the bloc's existing cybersecurity and AI rules",
   "explains": [

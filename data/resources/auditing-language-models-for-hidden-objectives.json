@@ -2,7 +2,7 @@
   "title": "Auditing language models for hidden objectives",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2503.10965",
       "words": 25909
     }
@@ -44,7 +44,6 @@
     "tom-henighan",
     "evan-hubinger"
   ],
-  "platform": "arXiv",
   "published": "2025-03-14",
   "about": "Compares eight techniques for uncovering a hidden objective in a language model, tested in a blind auditing game",
   "explains": [

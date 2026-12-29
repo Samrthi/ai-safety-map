@@ -2,7 +2,7 @@
   "title": "The Intelligence Age",
   "links": [
     {
-      "type": "post",
+      "platform": "ia.samaltman.com",
       "url": "https://ia.samaltman.com/",
       "words": 1119
     }
@@ -10,7 +10,6 @@
   "by": [
     "sam-altman"
   ],
-  "platform": "Sam Altman",
   "published": "2024-09-23",
   "about": "Sam Altman argues that AI will bring prosperity, since deep learning improves predictably with scale",
   "explains": [

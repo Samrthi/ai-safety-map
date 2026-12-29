@@ -2,7 +2,7 @@
   "title": "Why We Opted Not to Work at the AI Labs",
   "links": [
     {
-      "type": "article",
+      "platform": "Lawfare",
       "url": "https://www.lawfaremedia.org/article/why-we-opted-not-to-work-at-the-ai-labs",
       "words": 2130
     }
@@ -11,7 +11,6 @@
     "bharat-chandar",
     "kevin-frazier"
   ],
-  "platform": "Lawfare",
   "published": "2026-09-15",
   "about": "Argues that AI labs draw academics away from universities, weakening the independent experts needed to govern AI",
   "explains": [],

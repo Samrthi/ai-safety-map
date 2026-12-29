@@ -2,12 +2,12 @@
   "title": "Magical Categories",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/PoDAyQMWEXBBBEJ5P/magical-categories",
       "words": 2639
     },
     {
-      "type": "podcast",
+      "platform": "MIRI",
       "url": "https://s3.us-east-2.amazonaws.com/podcast.intelligence.org/razmedia/274+Magical+Categories.mp3",
       "minutes": 20
     }
@@ -15,7 +15,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-08-24",
   "about": "Argues that teaching an AI values like good by induction from labeled examples fails, because training data cannot pin down the intended concept",
   "explains": [

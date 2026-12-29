@@ -2,14 +2,13 @@
   "title": "Adversarial Collaboration: An EDGE Lecture by Daniel Kahneman",
   "links": [
     {
-      "type": "video",
+      "platform": "Edge",
       "url": "https://www.edge.org/adversarial-collaboration-daniel-kahneman"
     }
   ],
   "by": [
     "daniel-kahneman"
   ],
-  "platform": "Edge",
   "published": "2022-02",
   "about": "Argues that adversarial collaboration beats angry scientific debate, even though few minds change, and still advances science",
   "explains": [

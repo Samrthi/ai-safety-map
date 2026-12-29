@@ -2,7 +2,7 @@
   "title": "Exercises",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl1#m5-6-exercises",
       "words": 548
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "Asks students to comment on a LessWrong or EA Forum post on an AI safety topic and turn their notes into a draft post",
   "explains": [],

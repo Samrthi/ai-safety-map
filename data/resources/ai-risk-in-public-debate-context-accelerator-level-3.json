@@ -2,7 +2,7 @@
   "title": "AI risk in public debate",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl3#3-2-ai-risk-in-public-debate",
       "words": 1939
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "A reading guide to how AI risk is argued in public, covering polls, lobbying fights over rules, and a UK superintelligence ban bill",
   "explains": [

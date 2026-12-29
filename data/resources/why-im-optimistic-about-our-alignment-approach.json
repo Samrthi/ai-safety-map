@@ -2,7 +2,7 @@
   "title": "Why I’m optimistic about our alignment approach",
   "links": [
     {
-      "type": "post",
+      "platform": "Musings on the Alignment Problem",
       "url": "https://aligned.substack.com/p/alignment-optimism",
       "words": 6580
     }
@@ -10,7 +10,6 @@
   "by": [
     "jan-leike"
   ],
-  "platform": "Musings on the Alignment Problem",
   "published": "2022-12-05",
   "about": "Argues for optimism about OpenAI's alignment approach, which uses RLHF, AI-assisted evaluation and automated alignment research",
   "explains": [

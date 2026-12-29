@@ -2,7 +2,7 @@
   "title": "Is the AI Doomsday Narrative the Product of a Big Tech Conspiracy?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/NFWkErajAMHe5taHu/is-the-ai-doomsday-narrative-the-product-of-a-big-tech-1",
       "words": 3343
     }
@@ -10,7 +10,6 @@
   "by": [
     "garrison-lovely"
   ],
-  "platform": "LessWrong",
   "published": "2024-12-04",
   "about": "Tracks what tech executives say about AI extinction risk, and how their views shift under commercial and regulatory pressure",
   "explains": [

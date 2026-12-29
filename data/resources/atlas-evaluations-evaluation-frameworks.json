@@ -2,7 +2,7 @@
   "title": "Evaluation Frameworks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/evaluation-frameworks",
       "words": 2023
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How technical and governance frameworks use evaluation results as gates for scaling and deploying AI",
   "explains": [

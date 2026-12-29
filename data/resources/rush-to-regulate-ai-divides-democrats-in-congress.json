@@ -2,7 +2,7 @@
   "title": "Rush to regulate AI divides Democrats in Congress",
   "links": [
     {
-      "type": "article",
+      "platform": "Roll Call",
       "url": "https://rollcall.com/2026/06/10/rush-to-regulate-ai-divides-democrats-in-congress/",
       "words": 1441
     }
@@ -10,7 +10,6 @@
   "by": [
     "allison-mollenkamp"
   ],
-  "platform": "Roll Call",
   "published": "2026-06-10",
   "about": "Divided Democrats in Congress respond to a draft bipartisan federal AI framework that would preempt state laws",
   "explains": [

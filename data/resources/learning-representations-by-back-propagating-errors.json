@@ -2,7 +2,7 @@
   "title": "Learning representations by back-propagating errors",
   "links": [
     {
-      "type": "paper",
+      "platform": "Nature",
       "url": "https://doi.org/10.1038/323533a0",
       "words": 3752
     }
@@ -12,7 +12,6 @@
     "geoffrey-hinton",
     "ronald-j-williams"
   ],
-  "platform": "Nature",
   "published": "1986-10",
   "about": "Introduces back-propagation, which adjusts the weights of a neural network step by step to reduce its errors, so hidden units learn useful features",
   "explains": [

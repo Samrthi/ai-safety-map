@@ -2,7 +2,7 @@
   "title": "Measuring alignment eval tells",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/",
       "words": 4435
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-11-16",
   "about": "How investigator agents find the tells that let AI models recognize alignment tests, which may weaken what those evals measure",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Weighing forecasts",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m1-lvl3#3-1-weighing-forecasts-and-disagreements",
       "words": 1062
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-14",
   "about": "How to weigh AI risk forecasts by treating probabilities as beliefs, choosing reference classes, and using double cruxes",
   "explains": [

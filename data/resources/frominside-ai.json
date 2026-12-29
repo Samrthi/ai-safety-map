@@ -2,14 +2,13 @@
   "title": "frominside.ai",
   "links": [
     {
-      "type": "website",
+      "platform": "frominside.ai",
       "url": "https://frominside.ai/"
     }
   ],
   "by": [
     "palisade-research"
   ],
-  "platform": null,
   "published": null,
   "about": "Video interviews in which current and former staff of OpenAI, Google DeepMind and Anthropic say whether they think AI could cause human extinction",
   "explains": [

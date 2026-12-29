@@ -2,12 +2,12 @@
   "title": "A case for courage, when speaking of AI danger",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/CYTwRZtrhHuYf7QYu/a-case-for-courage-when-speaking-of-ai-danger",
       "words": 2202
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/17407839-a-case-for-courage-when-speaking-of-ai-danger-by-so8res",
       "minutes": 10
     }
@@ -15,7 +15,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "LessWrong",
   "published": "2025-06-27",
   "about": "Argues that people worried about AI danger should state their beliefs plainly and forcefully, especially in policy settings",
   "explains": [],

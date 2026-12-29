@@ -2,7 +2,7 @@
   "title": "Verification for International AI Governance",
   "links": [
     {
-      "type": "report",
+      "platform": "Oxford Martin AI Governance Initiative",
       "url": "https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Verification_for_International_AI_Governance.pdf",
       "words": 76981
     }
@@ -36,7 +36,6 @@
     "ahmad-atamli",
     "amro-awad"
   ],
-  "platform": "Oxford Martin AI Governance Initiative",
   "published": "2025",
   "about": "Argues that international AI agreements can be verified using hardware-centric and privacy-preserving methods, and maps which types can be verified",
   "explains": [

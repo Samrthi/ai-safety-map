@@ -2,7 +2,7 @@
   "title": "Superintelligence 23: Coherent extrapolated volition",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/EQFfj5eC5mqBMxF2s/superintelligence-23-coherent-extrapolated-volition",
       "words": 2112
     }
@@ -10,7 +10,6 @@
   "by": [
     "katja-grace"
   ],
-  "platform": "LessWrong",
   "published": "2015-02-17",
   "about": "Explains Coherent Extrapolated Volition, a proposal for AI to carry out what humanity would want after idealized reflection, and its critiques",
   "explains": [

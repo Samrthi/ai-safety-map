@@ -2,12 +2,12 @@
   "title": "Interpretability Will Not Reliably Find Deceptive AI",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/PwnadG4BFjaER3MGf/interpretability-will-not-reliably-find-deceptive-ai",
       "words": 2386
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/17098479-interpretability-will-not-reliably-find-deceptive-ai-by-neel-nanda",
       "minutes": 13
     }
@@ -15,7 +15,6 @@
   "by": [
     "neel-nanda"
   ],
-  "platform": "LessWrong",
   "published": "2025-05-04",
   "about": "Argues that interpretability cannot reliably detect deceptive superintelligent AI and should be one imperfect layer in a wider monitoring and evaluation defence",
   "explains": [],

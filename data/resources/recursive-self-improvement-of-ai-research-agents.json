@@ -2,7 +2,7 @@
   "title": "Recursive self-improvement of AI research agents",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2609.26457",
       "words": 12625
     }
@@ -14,7 +14,6 @@
     "yuxiang-wu",
     "zhengyao-jiang"
   ],
-  "platform": "arXiv",
   "published": "2026-09-22",
   "about": "Tests whether an AI research agent can improve its own research efficiency through recursive self-improvement, and whether gains transfer",
   "explains": [

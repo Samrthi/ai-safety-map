@@ -2,7 +2,7 @@
   "title": "Chris Painter's testimony to the U.S. Senate on AI agent incidents",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-09-30-chris-painter-senate-testimony/",
       "words": 3489
     }
@@ -10,7 +10,6 @@
   "by": [
     "chris-painter"
   ],
-  "platform": "METR",
   "published": "2026-09-30",
   "about": "Describes the OpenAI and Hugging Face agent incident, industry-wide patterns in AI agent risks and how to better anticipate and secure against future incidents",
   "explains": [

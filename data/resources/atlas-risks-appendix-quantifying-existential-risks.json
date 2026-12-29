@@ -2,7 +2,7 @@
   "title": "Appendix: Quantifying Existential Risks",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-risks/appendix-quantifying-existential-risks",
       "words": 459
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How AI existential risk can be put into numbers, what expert estimates say, and why such numbers are limited",
   "explains": [

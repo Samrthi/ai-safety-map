@@ -2,7 +2,7 @@
   "title": "How x-risk projects are different from startups",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/wHyy9fuATeFPkHSDk/how-x-risk-projects-are-different-from-startups",
       "words": 295
     }
@@ -10,7 +10,6 @@
   "by": [
     "jan-kulveit"
   ],
-  "platform": "EA Forum",
   "published": "2019-04-05",
   "about": "Argues that x-risk projects need more caution than startups because their potential harm can be far larger than their size",
   "explains": [],

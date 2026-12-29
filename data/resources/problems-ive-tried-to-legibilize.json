@@ -2,12 +2,12 @@
   "title": "Problems I've Tried to Legibilize",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/7XGdkATAvCTvn4FGu/problems-i-ve-tried-to-legibilize",
       "words": 516
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/18207775-problems-i-ve-tried-to-legibilize-by-wei-dai",
       "minutes": 4
     }
@@ -15,7 +15,6 @@
   "by": [
     "wei-dai"
   ],
-  "platform": "LessWrong",
   "published": "2025-11-09",
   "about": "Lists AI safety problems that were hard to make legible to funders and policymakers, and argues decisionmakers should weigh illegible ones too",
   "explains": [

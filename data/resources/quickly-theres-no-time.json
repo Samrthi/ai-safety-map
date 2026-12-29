@@ -2,12 +2,12 @@
   "title": "Quickly, There’s No Time",
   "links": [
     {
-      "type": "post",
+      "platform": "Don't Worry About the Vase",
       "url": "https://thezvi.wordpress.com/2026/11/18/quickly-theres-no-time/",
       "words": 7031
     },
     {
-      "type": "podcast",
+      "platform": "Don't Worry About the Vase",
       "url": "https://dwatvpodcast.substack.com/p/quickly-theres-no-time",
       "minutes": 54
     }
@@ -15,7 +15,6 @@
   "by": [
     "zvi-mowshowitz"
   ],
-  "platform": "Zvi Mowshowitz",
   "published": "2026-11-18",
   "about": "How recent forecasts and statements have shortened AI timelines, and what follows for takeover risk and pausing frontier AI",
   "explains": [

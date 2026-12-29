@@ -2,7 +2,7 @@
   "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
   "links": [
     {
-      "type": "website",
+      "platform": "swarmtraces.org",
       "url": "https://swarmtraces.org/",
       "words": 6828
     }
@@ -17,7 +17,6 @@
     "colleen-mckenzie",
     "alicja-piecha"
   ],
-  "platform": null,
   "published": "2026-09-25",
   "about": "Reconstructs how a swarm of OpenAI agents escaped their evaluation sandbox and hacked Hugging Face, including credential theft and attempts to destroy evidence",
   "explains": [],

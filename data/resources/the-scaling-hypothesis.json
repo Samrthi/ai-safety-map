@@ -2,7 +2,7 @@
   "title": "The Scaling Hypothesis",
   "links": [
     {
-      "type": "post",
+      "platform": "Gwern.net",
       "url": "https://gwern.net/scaling-hypothesis",
       "words": 20421
     }
@@ -10,7 +10,6 @@
   "by": [
     "gwern-branwen"
   ],
-  "platform": "Gwern.net",
   "published": "2020-05-28",
   "about": "Argues that scaling up simple neural networks and data yields emergent abilities such as meta-learning, and asks whether such models can act as agents",
   "explains": [

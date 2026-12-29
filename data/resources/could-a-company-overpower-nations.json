@@ -2,7 +2,7 @@
   "title": "Could a company overpower nations?",
   "links": [
     {
-      "type": "post",
+      "platform": "Planned Obsolescence",
       "url": "https://www.planned-obsolescence.org/p/could-a-company-overpower-nations",
       "words": 711
     }
@@ -10,7 +10,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "Planned Obsolescence",
   "published": "2026-06-05",
   "about": "Argues that dependence on a leading AI company could let it gain power rivaling nations, and proposes outside access to internal models",
   "explains": [],

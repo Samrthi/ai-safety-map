@@ -2,7 +2,7 @@
   "title": "Embedded Agency (full-text version)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version",
       "words": 16756
     }
@@ -11,7 +11,6 @@
     "scott-garrabrant",
     "abram-demski"
   ],
-  "platform": "LessWrong",
   "published": "2018-11-15",
   "about": "Argues that theories of rational agency wrongly assume an agent outside its environment, and lists open problems",
   "explains": [

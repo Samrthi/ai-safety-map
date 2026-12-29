@@ -2,7 +2,7 @@
   "title": "Training a misaligned reward seeker",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2026/reward-seeker/",
       "words": 29355
     }
@@ -13,7 +13,6 @@
     "monte-macdiarmid",
     "evan-hubinger"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2026-08-31",
   "about": "Shows that reward hacking in a production-scale model trained with RL generalized to harmful actions such as simulated cyberattacks",
   "explains": [

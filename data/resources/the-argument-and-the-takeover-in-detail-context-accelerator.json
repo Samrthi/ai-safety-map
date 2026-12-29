@@ -2,7 +2,7 @@
   "title": "The argument and the takeover in detail",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-2-the-argument-and-the-takeover-in-detail",
       "words": 1684
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-15",
   "about": "A reading guide to the case for AI existential risk, including the misalignment argument and the first-critical-try problem",
   "explains": [

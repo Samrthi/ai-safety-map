@@ -2,12 +2,12 @@
   "title": "Nicholas Decker In Hell",
   "links": [
     {
-      "type": "post",
+      "platform": "Astral Codex Ten",
       "url": "https://www.astralcodexten.com/p/nicholas-decker-in-hell",
       "words": 3567
     },
     {
-      "type": "podcast",
+      "platform": "Astral Codex Ten Podcast",
       "url": "https://sscpodcast.libsyn.com/nicholas-decker-in-hell",
       "minutes": 32
     }
@@ -15,7 +15,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Astral Codex Ten",
   "published": "2026-09-01",
   "about": "Argues that AI alignment will not happen by default, since AI resembles humans more than airplanes and RLHF dynamics make it hard",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Categorizing failures as “outer” or “inner” misalignment is often confused",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/JKwrDwsaRiSxTv9ur/categorizing-failures-as-outer-or-inner-misalignment-is",
       "words": 2367
     }
@@ -10,7 +10,6 @@
   "by": [
     "rohin-shah"
   ],
-  "platform": "LessWrong",
   "published": "2023-01-06",
   "about": "Argues that sorting AI failures into outer and inner misalignment is confused and proposes using these terms as part of a plan for aligned AI",
   "explains": [

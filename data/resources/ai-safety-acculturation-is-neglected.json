@@ -2,12 +2,12 @@
   "title": "AI Safety Acculturation is Neglected",
   "links": [
     {
-      "type": "post",
+      "platform": "jenn.site",
       "url": "https://www.jenn.site/ai-safety-acculturation-is-neglected/",
       "words": 1518
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19697253-ai-safety-acculturation-is-neglected-by-jenn",
       "minutes": 9
     }
@@ -15,7 +15,6 @@
   "by": [
     "jenn"
   ],
-  "platform": "Jenn",
   "published": "2026-08-24",
   "about": "Looks at the culture gap between rationalist and professional AI safety members, and ideas for bridging it",
   "explains": [

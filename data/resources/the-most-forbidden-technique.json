@@ -2,12 +2,12 @@
   "title": "The Most Forbidden Technique",
   "links": [
     {
-      "type": "post",
+      "platform": "Don't Worry About the Vase",
       "url": "https://thezvi.substack.com/p/the-most-forbidden-technique",
       "words": 4996
     },
     {
-      "type": "podcast",
+      "platform": "Don't Worry About the Vase",
       "url": "https://dwatvpodcast.substack.com/p/the-most-forbidden-technique",
       "minutes": 38
     }
@@ -15,7 +15,6 @@
   "by": [
     "zvi-mowshowitz"
   ],
-  "platform": "Don't Worry About the Vase",
   "published": "2025-03-12",
   "about": "Argues that training AI against interpretability or chain-of-thought monitors teaches models to hide their intent, so CoT should stay unrestricted",
   "explains": [],

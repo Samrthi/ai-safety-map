@@ -2,14 +2,13 @@
   "title": "A Brief History of Artificial Intelligence",
   "links": [
     {
-      "type": "book",
+      "platform": "Macmillan",
       "url": "https://us.macmillan.com/books/9781250770738/abriefhistoryofartificialintelligence/"
     }
   ],
   "by": [
     "michael-wooldridge"
   ],
-  "platform": "Macmillan",
   "published": "2021",
   "about": "The history of AI from its founders to driverless cars and translation, with conscious machines as a distant prospect",
   "explains": [

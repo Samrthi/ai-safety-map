@@ -2,12 +2,12 @@
   "title": "Preventing catastrophic pandemics",
   "links": [
     {
-      "type": "learning material",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/problem-profiles/preventing-catastrophic-pandemics/",
       "words": 9066
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/427VPl9jb2W23XlMXK9Ms0",
       "minutes": 48
     }
@@ -16,7 +16,6 @@
     "aaron-gertler",
     "80-000-hours"
   ],
-  "platform": "80,000 Hours",
   "published": "2020-04-23",
   "about": "Argues that engineered pandemics are a serious but neglected risk to humanity, and surveys the main ways to reduce it",
   "explains": [

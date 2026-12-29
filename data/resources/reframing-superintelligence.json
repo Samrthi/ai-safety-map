@@ -2,7 +2,7 @@
   "title": "Reframing Superintelligence: Comprehensive AI Services as General Intelligence",
   "links": [
     {
-      "type": "report",
+      "platform": "Future of Humanity Institute",
       "url": "https://owainevans.github.io/pdfs/Reframing_Superintelligence_FHI-TR-2019.pdf",
       "words": 1506
     }
@@ -10,7 +10,6 @@
   "by": [
     "k-eric-drexler"
   ],
-  "platform": "Future of Humanity Institute",
   "published": "2019-01-08",
   "about": "Argues that superintelligence can come as many narrow AI services instead of one self-improving agent, which would be safer",
   "explains": [

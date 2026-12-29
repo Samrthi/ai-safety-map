@@ -2,7 +2,7 @@
   "title": "Competing AI strategies for the US and China",
   "links": [
     {
-      "type": "post",
+      "platform": "Brookings Institution",
       "url": "https://www.brookings.edu/articles/competing-ai-strategies-for-the-us-and-china/",
       "words": 3675
     }
@@ -10,7 +10,6 @@
   "by": [
     "kyle-chan"
   ],
-  "platform": "Brookings Institution",
   "published": "2026-04-16",
   "about": "How China's AI strategy compares with America's, and what the US should do about export controls and AI safety",
   "explains": [

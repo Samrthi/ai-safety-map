@@ -2,7 +2,7 @@
   "title": "What Multipolar Failure Looks Like, and Robust Agent-Agnostic Processes (RAAPs)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic",
       "words": 6457
     }
@@ -10,7 +10,6 @@
   "by": [
     "andrew-critch"
   ],
-  "platform": "LessWrong",
   "published": "2021-03-31",
   "about": "Argues that multi-agent processes no single agent controls could destroy humanity, as in competitive production and flash wars",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Beyond Corporate Promises: How Government Can Follow Through on AI Preparedness",
   "links": [
     {
-      "type": "post",
+      "platform": "CSET",
       "url": "https://cset.georgetown.edu/article/beyond-corporate-promises/",
       "words": 2384
     }
@@ -10,7 +10,6 @@
   "by": [
     "kendrea-beers"
   ],
-  "platform": "CSET",
   "published": "2025-07-21",
   "about": "Argues that the US government can make light-touch progress on frontier AI preparedness by sharing expertise and building on voluntary company frameworks",
   "explains": [

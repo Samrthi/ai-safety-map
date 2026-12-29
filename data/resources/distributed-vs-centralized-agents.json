@@ -2,7 +2,7 @@
   "title": "Distributed vs centralized agents",
   "links": [
     {
-      "type": "post",
+      "platform": "Mind the Future",
       "url": "https://www.mindthefuture.info/p/distributed-vs-centralized-agents",
       "words": 295
     }
@@ -10,7 +10,6 @@
   "by": [
     "richard-ngo"
   ],
-  "platform": "Mind the Future",
   "published": "2026-02-09",
   "about": "Distinguishes distributed agents from centralized agents, which are described by expected utility maximization, and weighs robustness against efficiency",
   "explains": [

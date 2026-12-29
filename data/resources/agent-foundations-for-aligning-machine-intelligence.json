@@ -2,7 +2,7 @@
   "title": "Agent Foundations for Aligning Machine Intelligence with Human Interests: A Technical Research Agenda",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIRI",
       "url": "https://intelligence.org/files/TechnicalAgenda.pdf",
       "words": 11061
     }
@@ -11,7 +11,6 @@
     "nate-soares",
     "benya-fallenstein"
   ],
-  "platform": "MIRI",
   "published": "2017",
   "about": "Argues that basic research on agents, decision theory, corrigibility and values is needed now to align AI smarter than humans",
   "explains": [

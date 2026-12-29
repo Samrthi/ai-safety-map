@@ -2,12 +2,12 @@
   "title": "We Need A ‘Science of Evals’",
   "links": [
     {
-      "type": "post",
+      "platform": "Apollo Research",
       "url": "https://www.apolloresearch.ai/blog/we-need-a-science-of-evals",
       "words": 2978
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381561-we-need-a-science-of-evals",
       "minutes": 20
     }
@@ -15,7 +15,6 @@
   "by": [
     "marius-hobbhahn"
   ],
-  "platform": "Apollo Research",
   "published": "2024-01-22",
   "about": "Argues that AI model evaluations need a rigorous Science of Evals, with valid measures, trustworthy results, and full capability elicitation",
   "explains": [

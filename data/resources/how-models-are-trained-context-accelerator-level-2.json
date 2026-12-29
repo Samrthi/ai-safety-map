@@ -2,7 +2,7 @@
   "title": "How models are trained",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl2#2-1-how-models-are-trained",
       "words": 5043
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-20",
   "about": "How language models are post-trained with RLHF, Constitutional AI and RLVR, and where these methods can fail",
   "explains": [

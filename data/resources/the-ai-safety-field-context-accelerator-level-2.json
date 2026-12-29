@@ -2,7 +2,7 @@
   "title": "The AI safety field",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m5-lvl2#2-1-the-ai-safety-field",
       "words": 1368
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "A reading guide to the AI safety field, its organizations, careers, funding, and research venues",
   "explains": [

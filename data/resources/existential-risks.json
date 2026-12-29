@@ -2,7 +2,7 @@
   "title": "Existential Risks: Analyzing Human Extinction Scenarios and Related Hazards",
   "links": [
     {
-      "type": "paper",
+      "platform": "Journal of Evolution and Technology",
       "url": "https://nickbostrom.com/existential/risks",
       "words": 13964
     }
@@ -10,7 +10,6 @@
   "by": [
     "nick-bostrom"
   ],
-  "platform": "Journal of Evolution and Technology",
   "published": "2001",
   "about": "Argues that human-made existential risks, such as nanotech, superintelligence and engineered pandemics, need a dedicated taxonomy and proactive policy",
   "explains": [

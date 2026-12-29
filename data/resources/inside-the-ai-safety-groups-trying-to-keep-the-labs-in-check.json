@@ -2,7 +2,7 @@
   "title": "Inside the AI safety groups trying to keep the labs in check",
   "links": [
     {
-      "type": "article",
+      "platform": "Fortune",
       "url": "https://fortune.com/2026/12/19/ai-safety-groups-metr-redwood-research-police-ai-labs-constellation/",
       "words": 2176
     }
@@ -11,7 +11,6 @@
     "beatrice-nolan",
     "jeremy-kahn"
   ],
-  "platform": "Fortune",
   "published": "2026-12-19",
   "about": "How Constellation, a Berkeley center for more than 25 AI safety groups, and outside evaluators work to check frontier AI labs",
   "explains": [

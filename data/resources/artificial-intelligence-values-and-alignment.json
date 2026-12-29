@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence, Values and Alignment",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2001.09768",
       "words": 12776
     }
@@ -10,7 +10,6 @@
   "by": [
     "iason-gabriel"
   ],
-  "platform": "arXiv",
   "published": "2020-01-13",
   "about": "Argues that aligning AI with values is a political and normative problem as much as a technical one",
   "explains": [

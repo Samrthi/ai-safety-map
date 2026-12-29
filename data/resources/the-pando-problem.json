@@ -2,12 +2,12 @@
   "title": "The Pando Problem: Rethinking AI Individuality",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/wQKskToGofs4osdJ3/the-pando-problem-rethinking-ai-individuality",
       "words": 3944
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/16910626-the-pando-problem-rethinking-ai-individuality-by-jan_kulveit",
       "minutes": 28
     }
@@ -15,7 +15,6 @@
   "by": [
     "jan-kulveit"
   ],
-  "platform": "LessWrong",
   "published": "2025-03-28",
   "about": "Argues that AI individuality differs from human selfhood, so safety ideas that assume clear selves need testing across notions of self",
   "explains": [

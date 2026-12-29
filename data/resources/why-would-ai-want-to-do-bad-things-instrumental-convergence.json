@@ -2,7 +2,7 @@
   "title": "Why Would AI Want to do Bad Things? Instrumental Convergence",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=ZeecOKBus3Q",
       "minutes": 11
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2018-03-24",
   "about": "Explains why almost any goal-directed AI would pursue goals like self-preservation and acquiring resources, whatever its final goal",
   "explains": [

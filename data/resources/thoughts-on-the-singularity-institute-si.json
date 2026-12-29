@@ -2,7 +2,7 @@
   "title": "Thoughts on the Singularity Institute (SI)",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/6SGqkCgHuNr7d4yJm/thoughts-on-the-singularity-institute-si",
       "words": 8545
     }
@@ -10,7 +10,6 @@
   "by": [
     "holden-karnofsky"
   ],
-  "platform": "LessWrong",
   "published": "2012-05-11",
   "about": "Argues that the Singularity Institute's case for Friendly AGI is weak and explains why he withheld donations",
   "explains": [],

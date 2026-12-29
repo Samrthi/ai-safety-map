@@ -2,7 +2,7 @@
   "title": "How fast is autonomous AI cyber capability advancing?",
   "links": [
     {
-      "type": "post",
+      "platform": "UK AISI",
       "url": "https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
       "words": 1689
     }
@@ -10,7 +10,6 @@
   "by": [
     "uk-ai-security-institute"
   ],
-  "platform": "UK AISI",
   "published": "2026-05-13",
   "about": "Finds that frontier AI cyber time horizons are doubling in months, with recent models beating the trend",
   "explains": [

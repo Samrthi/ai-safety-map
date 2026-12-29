@@ -2,7 +2,7 @@
   "title": "Mechanistic Interpretability",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/interpretability/mechanistic-interpretability/",
       "words": 890
     }
@@ -10,7 +10,6 @@
   "by": [
     "julian-schulz"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-07",
   "about": "A course-style reading plan on mechanistic interpretability, its core concepts, main methods, open problems, and relevance to AI safety",
   "explains": [

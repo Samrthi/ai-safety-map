@@ -2,7 +2,7 @@
   "title": "Asilomar AI Principles",
   "links": [
     {
-      "type": "open letter",
+      "platform": "Future of Life Institute",
       "url": "https://futureoflife.org/open-letter/ai-principles/",
       "words": 1157
     }
@@ -10,7 +10,6 @@
   "by": [
     "future-of-life-institute"
   ],
-  "platform": "Future of Life Institute",
   "published": "2017-08-11",
   "about": "Sets out 23 principles for beneficial AI, covering safety, value alignment, human control, shared benefit and catastrophic risk",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "When is Goodhart catastrophic?",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/fuSaKr6t6Zuh6GKaQ/when-is-goodhart-catastrophic",
       "words": 2739
     }
@@ -11,7 +11,6 @@
     "drake-thomas",
     "thomas-kwa"
   ],
-  "platform": "LessWrong",
   "published": "2023-05-09",
   "about": "Asks when optimizing a flawed proxy stays useful or becomes catastrophic, depending on the error distribution",
   "explains": [

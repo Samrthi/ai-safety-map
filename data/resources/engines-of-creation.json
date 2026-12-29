@@ -2,14 +2,13 @@
   "title": "Engines of Creation",
   "links": [
     {
-      "type": "book",
+      "platform": "Internet Archive",
       "url": "https://web.archive.org/web/20150107180903/http://e-drexler.com/d/06/00/EOC/EOC_Table_of_Contents.html"
     }
   ],
   "by": [
     "k-eric-drexler"
   ],
-  "platform": null,
   "published": "1986",
   "about": "Argues that nanotechnology and thinking machines could bring great benefits or threaten life, and that societies need plans to handle them",
   "explains": [

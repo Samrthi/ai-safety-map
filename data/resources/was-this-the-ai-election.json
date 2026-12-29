@@ -2,7 +2,7 @@
   "title": "Was this the AI election?",
   "links": [
     {
-      "type": "article",
+      "platform": "Transformer",
       "url": "https://www.transformernews.ai/p/was-this-the-ai-election",
       "words": 4204
     }
@@ -12,7 +12,6 @@
     "veronica-irwin",
     "celia-ford"
   ],
-  "platform": "Transformer",
   "published": "2026-10-30",
   "about": "Whether AI became an election issue in the 2026 US midterms, plus news on Anthropic's IPO and recent AI incidents",
   "explains": [

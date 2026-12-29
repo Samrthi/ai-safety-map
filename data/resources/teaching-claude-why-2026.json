@@ -2,7 +2,7 @@
   "title": "Teaching Claude why",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/teaching-claude-why",
       "words": 2117
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-05-08",
   "about": "Finds that training on the evaluation itself generalizes poorly, while teaching constitutional principles and ethical reasoning generalizes better and persists through RL",
   "explains": [

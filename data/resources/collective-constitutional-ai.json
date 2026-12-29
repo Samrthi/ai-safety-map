@@ -2,7 +2,7 @@
   "title": "Collective Constitutional AI",
   "links": [
     {
-      "type": "post",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input",
       "words": 3361
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2023-10-17",
   "about": "How about 1,000 Americans drafted a constitution for an AI using Polis, and how a model trained on it compared with Anthropic's own",
   "explains": [

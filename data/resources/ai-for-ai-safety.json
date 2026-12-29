@@ -2,12 +2,12 @@
   "title": "AI for AI safety",
   "links": [
     {
-      "type": "post",
+      "platform": "joecarlsmith.substack.com",
       "url": "https://joecarlsmith.substack.com/p/ai-for-ai-safety",
       "words": 6378
     },
     {
-      "type": "podcast",
+      "platform": "Joe Carlsmith Audio",
       "url": "https://www.buzzsprout.com/2034731/episodes/16790183-ai-for-ai-safety",
       "minutes": 28
     }
@@ -15,7 +15,6 @@
   "by": [
     "joe-carlsmith"
   ],
-  "platform": "Joe Carlsmith",
   "published": "2025-03-14",
   "about": "Argues that AI labor should strengthen safety progress and risk evaluation, framed as a race between capability and safety feedback loops",
   "explains": [

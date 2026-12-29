@@ -2,7 +2,7 @@
   "title": "Now is the Time for Moonshots",
   "links": [
     {
-      "type": "post",
+      "platform": "lukedrago.substack.com",
       "url": "https://lukedrago.substack.com/p/now-is-the-time-for-moonshots",
       "words": 1373
     }
@@ -10,7 +10,6 @@
   "by": [
     "luke-drago"
   ],
-  "platform": "Luke Drago",
   "published": "2025-02-28",
   "about": "Argues that AI will upend corporate career ladders, so ambitious young people should take on bold projects of their own instead",
   "explains": [],

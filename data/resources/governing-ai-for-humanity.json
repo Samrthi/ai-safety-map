@@ -2,7 +2,7 @@
   "title": "Governing AI for Humanity",
   "links": [
     {
-      "type": "report",
+      "platform": "United Nations",
       "url": "https://www.un.org/sites/un2.un.org/files/governing_ai_for_humanity_final_report_en.pdf",
       "words": 41366
     }
@@ -10,7 +10,6 @@
   "by": [
     "united-nations"
   ],
-  "platform": "United Nations",
   "published": "2024-09",
   "about": "Argues that global AI governance needs an inclusive UN-anchored framework, and weighs creating an international AI agency",
   "explains": [

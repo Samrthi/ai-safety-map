@@ -2,14 +2,13 @@
   "title": "A new Moore's Law for AI agents",
   "links": [
     {
-      "type": "website",
+      "platform": "AI Digest",
       "url": "https://theaidigest.org/time-horizons"
     }
   ],
   "by": [
     "ai-digest"
   ],
-  "platform": "AI Digest",
   "published": "2026-03",
   "about": "How the length of tasks AI agents can finish has grown exponentially, and how AI research could speed up that growth",
   "explains": [

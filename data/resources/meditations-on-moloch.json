@@ -2,7 +2,7 @@
   "title": "Meditations On Moloch",
   "links": [
     {
-      "type": "post",
+      "platform": "Slate Star Codex",
       "url": "https://slatestarcodex.com/2014/07/30/meditations-on-moloch/",
       "words": 14407
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-alexander"
   ],
-  "platform": "Slate Star Codex",
   "published": "2014-07-30",
   "about": "Argues that competitive traps wear away human values, and that superintelligence may either escape these traps or become the ultimate one",
   "explains": [

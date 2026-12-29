@@ -2,12 +2,12 @@
   "title": "The Misguided Quest for Mechanistic AI Interpretability",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Frontiers",
       "url": "https://aifrontiersmedia.substack.com/p/the-misguided-quest-for-mechanistic",
       "words": 2363
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/29nIgBSsO91zcYKFh4yLwl",
       "minutes": 16
     }
@@ -16,7 +16,6 @@
     "dan-hendrycks",
     "laura-hiscott"
   ],
-  "platform": "AI Frontiers",
   "published": "2025-05-15",
   "about": "Argues that mechanistic interpretability has shown no returns and is unlikely to work for large AI models, so top-down methods should be favored",
   "explains": [

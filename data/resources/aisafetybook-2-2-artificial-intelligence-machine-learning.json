@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence & Machine Learning",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/artificial-intelligence-and-machine-learning",
       "words": 10823
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Defines AI and machine learning, traces their history, and lists the types of AI from narrow to superintelligence",
   "explains": [

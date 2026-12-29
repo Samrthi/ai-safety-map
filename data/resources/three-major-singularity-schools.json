@@ -2,7 +2,7 @@
   "title": "Three Major Singularity Schools",
   "links": [
     {
-      "type": "post",
+      "platform": "MIRI",
       "url": "https://intelligence.org/2007/09/30/three-major-singularity-schools/",
       "words": 765
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "MIRI",
   "published": "2007-09-30",
   "about": "Argues that three Singularity schools support each other at their core but contradict in their strong claims",
   "explains": [

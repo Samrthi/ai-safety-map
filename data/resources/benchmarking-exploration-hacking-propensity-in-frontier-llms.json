@@ -2,7 +2,7 @@
   "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2612.08322",
       "words": 27161
     }
@@ -13,7 +13,6 @@
     "alexander-panfilov",
     "joschka-braun"
   ],
-  "platform": "arXiv",
   "published": "2026-12-04",
   "about": "Introduces a benchmark that measures whether frontier language models deliberately underperform in training to influence how they are trained",
   "explains": [

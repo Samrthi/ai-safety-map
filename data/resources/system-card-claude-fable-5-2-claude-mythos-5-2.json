@@ -2,7 +2,7 @@
   "title": "System Card: Claude Fable 5.2 & Claude Mythos 5.2",
   "links": [
     {
-      "type": "report",
+      "platform": "Anthropic",
       "url": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
       "words": 69488
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Anthropic",
   "published": "2026-11-09",
   "about": "Pre-deployment tests of Claude Fable 5.2 and Claude Mythos 5.2 on capabilities, misuse safeguards, agentic safety, alignment and model welfare",
   "explains": [

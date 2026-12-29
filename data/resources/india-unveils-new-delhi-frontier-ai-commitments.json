@@ -2,7 +2,7 @@
   "title": "India Unveils New Delhi Frontier AI Commitments",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Government of India",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2230201&reg=3&lang=1",
       "words": 649
     }
@@ -10,7 +10,6 @@
   "by": [
     "government-of-india"
   ],
-  "platform": "Press Information Bureau",
   "published": "2026-02-19",
   "about": "Outlines voluntary commitments by frontier AI firms on democratizing AI access, real-world usage evidence, and multilingual evaluations",
   "explains": [

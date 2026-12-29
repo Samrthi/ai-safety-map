@@ -2,7 +2,7 @@
   "title": "LLM Novice Uplift on Dual-Use, In Silico Biology Tasks",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2602.23329",
       "words": 11897
     }
@@ -28,7 +28,6 @@
     "seth-donoughe",
     "julian-michael"
   ],
-  "platform": "arXiv",
   "published": "2026-02-26",
   "about": "Finds that LLM access substantially uplifts novices on dual-use in silico biology tasks, with safeguards rarely impeding use",
   "explains": [

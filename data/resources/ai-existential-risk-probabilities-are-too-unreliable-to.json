@@ -2,7 +2,7 @@
   "title": "AI existential risk probabilities are too unreliable to inform policy",
   "links": [
     {
-      "type": "post",
+      "platform": "AI as Normal Technology",
       "url": "https://normaltech.ai/p/ai-existential-risk-probabilities",
       "words": 6180
     }
@@ -11,7 +11,6 @@
     "arvind-narayanan",
     "sayash-kapoor"
   ],
-  "platform": "AI as Normal Technology",
   "published": "2024-07-26",
   "about": "Argues that AI existential risk probability estimates are too unreliable to justify public policy and are likely inflated",
   "explains": [],

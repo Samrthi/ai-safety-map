@@ -2,7 +2,7 @@
   "title": "Should We Fear Supersmart Robots?",
   "links": [
     {
-      "type": "article",
+      "platform": "Scientific American",
       "url": "https://aima.eecs.berkeley.edu/~russell/papers/sciam16-supersmart.pdf",
       "words": 1067
     }
@@ -10,7 +10,6 @@
   "by": [
     "stuart-russell"
   ],
-  "platform": "Scientific American",
   "published": "2016-06",
   "about": "Argues that superintelligent machines are dangerous when their objectives conflict with human values, and proposes safe design principles",
   "explains": [

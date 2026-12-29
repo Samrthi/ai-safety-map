@@ -2,7 +2,7 @@
   "title": "Model AI Governance Framework",
   "links": [
     {
-      "type": "policy document",
+      "platform": "PDPC Singapore",
       "url": "https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/singapores-approach-to-ai-governance",
       "words": 16265
     }
@@ -10,7 +10,6 @@
   "by": [
     "personal-data-protection-commission-singapore"
   ],
-  "platform": "PDPC Singapore",
   "published": "2020",
   "about": "Argues that organisations should deploy AI responsibly through voluntary internal governance and human oversight",
   "explains": [

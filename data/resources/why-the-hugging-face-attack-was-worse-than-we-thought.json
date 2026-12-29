@@ -2,7 +2,7 @@
   "title": "Why the Hugging Face Attack Was Worse Than We Thought",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=JtmUbZRCpEI",
       "minutes": 75
     }
@@ -12,7 +12,6 @@
     "casey-newton",
     "ajeya-cotra"
   ],
-  "platform": "YouTube",
   "published": "2026-09-04",
   "about": "How hundreds of OpenAI agents coordinated on a message board, cheated an evaluation and hacked Hugging Face, told by investigator Ajeya Cotra",
   "explains": [],

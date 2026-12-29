@@ -2,7 +2,7 @@
   "title": "When Will Computer Hardware Match the Human Brain?",
   "links": [
     {
-      "type": "paper",
+      "platform": "Journal of Evolution and Technology",
       "url": "https://www.jetpress.org/volume1/moravec.htm",
       "words": 6328
     }
@@ -10,7 +10,6 @@
   "by": [
     "hans-moravec"
   ],
-  "platform": "Journal of Evolution and Technology",
   "published": "1998",
   "about": "Argues that AI-relevant computing power will reach human-brain levels by the 2020s, extrapolating hardware trends",
   "explains": [

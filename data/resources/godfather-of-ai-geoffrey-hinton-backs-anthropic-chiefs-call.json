@@ -2,7 +2,7 @@
   "title": "'Godfather of AI' Geoffrey Hinton backs Anthropic chief's call to slow down development",
   "links": [
     {
-      "type": "article",
+      "platform": "ABC News Australia",
       "url": "https://www.abc.net.au/news/2026-09-14/godfather-of-ai-geoffrey-hinton-backs-ai-slow-down/107150010",
       "words": 852
     }
@@ -10,7 +10,6 @@
   "by": [
     "oscar-coleman"
   ],
-  "platform": "ABC News Australia",
   "published": "2026-09-14",
   "about": "Geoffrey Hinton backs Dario Amodei's call for a global AI slowdown, citing the risk of losing control of AI",
   "explains": [],

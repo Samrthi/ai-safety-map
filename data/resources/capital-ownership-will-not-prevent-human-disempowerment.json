@@ -2,12 +2,12 @@
   "title": "Capital Ownership Will Not Prevent Human Disempowerment",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/bmmFLoBAWGnuhnqq5/capital-ownership-will-not-prevent-human-disempowerment",
       "words": 4610
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/16420479-capital-ownership-will-not-prevent-human-disempowerment-by-beren",
       "minutes": 25
     }
@@ -15,7 +15,6 @@
   "by": [
     "beren-millidge"
   ],
-  "platform": "LessWrong",
   "published": "2025-01-05",
   "about": "Argues that owning capital will not keep humans in control of the economy once AI automates most work, as aristocracy lost power during industrialisation",
   "explains": [

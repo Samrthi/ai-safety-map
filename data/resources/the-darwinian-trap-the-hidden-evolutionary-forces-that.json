@@ -2,7 +2,7 @@
   "title": "The Darwinian Trap: The Hidden Evolutionary Forces That Explain Our World (and Threaten Our Future)",
   "links": [
     {
-      "type": "book",
+      "platform": "Penguin Random House",
       "url": "https://www.penguinrandomhouse.com/books/723275/the-darwinian-trap-by-kristian-ronn/",
       "words": 564
     }
@@ -10,7 +10,6 @@
   "by": [
     "kristian-ronn"
   ],
-  "platform": "Penguin Random House",
   "published": "2024-09-24",
   "about": "Argues that evolved impulses and bad incentives push people into harmful races, also with AI, and that new systems of cooperation can stop this",
   "explains": [

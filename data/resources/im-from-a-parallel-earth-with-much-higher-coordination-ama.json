@@ -2,7 +2,7 @@
   "title": "I'm from a parallel Earth with much higher coordination: AMA",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/gvA4j8pGYG4xtaTkw/i-m-from-a-parallel-earth-with-much-higher-coordination-ama",
       "words": 17792
     }
@@ -11,7 +11,6 @@
     "ben-pace",
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2021-04-05",
   "about": "Imagines how a parallel world called dath ilan handles coordination problems in economics, property, law, and family life",
   "explains": [

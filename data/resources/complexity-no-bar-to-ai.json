@@ -2,7 +2,7 @@
   "title": "Complexity no Bar to AI",
   "links": [
     {
-      "type": "post",
+      "platform": "Gwern.net",
       "url": "https://gwern.net/complexity",
       "words": 9521
     }
@@ -10,7 +10,6 @@
   "by": [
     "gwern-branwen"
   ],
-  "platform": "Gwern.net",
   "published": "2014-06-01",
   "about": "Critiques the claim that computational complexity limits AI's impact and blocks fast, singularity-style intelligence growth",
   "explains": [],

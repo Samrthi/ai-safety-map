@@ -2,7 +2,7 @@
   "title": "Beyond Preferences in AI Alignment",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2408.16984",
       "words": 28904
     }
@@ -13,7 +13,6 @@
     "matija-franklin",
     "hal-ashton"
   ],
-  "platform": "arXiv",
   "published": "2024-08-30",
   "about": "Argues that AI alignment should move beyond preference matching toward negotiated normative standards for the social roles AI plays",
   "explains": [

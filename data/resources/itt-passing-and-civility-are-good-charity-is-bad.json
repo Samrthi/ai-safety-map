@@ -2,12 +2,12 @@
   "title": "ITT-passing and civility are good; \"charity\" is bad; steelmanning is niche",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/MdZyLnLHuaHrCskjy/itt-passing-and-civility-are-good-charity-is-bad",
       "words": 1919
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/11168047-itt-passing-and-civility-are-good-charity-is-bad-steelmanning-is-niche-by-rob-bensinger",
       "minutes": 13
     }
@@ -15,7 +15,6 @@
   "by": [
     "rob-bensinger"
   ],
-  "platform": "LessWrong",
   "published": "2022-07-05",
   "about": "Argues that charity and steelmanning are poor discussion norms, and that debates should aim at truth-seeking, not charity",
   "explains": [],

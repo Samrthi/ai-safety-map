@@ -2,7 +2,7 @@
   "title": "Inner and outer alignment decompose one hard problem into two extremely hard problems",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/gHefoxiznGfsbiAu9/inner-and-outer-alignment-decompose-one-hard-problem-into",
       "words": 15183
     }
@@ -10,7 +10,6 @@
   "by": [
     "alexander-matt-turner"
   ],
-  "platform": "LessWrong",
   "published": "2022-12-02",
   "about": "Argues that the outer and inner alignment split is a weak framing and that human value formation offers a better model",
   "explains": [],

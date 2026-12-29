@@ -2,7 +2,7 @@
   "title": "Liberals are increasingly likely to worry about AI ending humanity",
   "links": [
     {
-      "type": "report",
+      "platform": "YouGov",
       "url": "https://yougov.com/en-us/articles/55558-liberals-are-increasingly-likely-to-worry-about-ai-ending-humanity",
       "words": 607
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-montgomery"
   ],
-  "platform": "YouGov",
   "published": "2026-09-14",
   "about": "Finds that half of US adults worry AI could end humanity, with concern rising and differing by party",
   "explains": [],

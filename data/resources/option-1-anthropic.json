@@ -2,7 +2,7 @@
   "title": "Option 1: Anthropic",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/3/3",
       "words": 169
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Five questions on how an AI developer should handle a dangerous capability, covering limits, safeguards, early warnings, pausing, and accountability",
   "explains": [

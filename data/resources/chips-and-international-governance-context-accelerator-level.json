@@ -2,7 +2,7 @@
   "title": "Chips and international governance",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m4-lvl3#3-4-chips-and-international-governance",
       "words": 1434
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-18",
   "about": "Covers AI chip supply chains, US and allied export controls, and draft international agreements for governing AI, including verification",
   "explains": [

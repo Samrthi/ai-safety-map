@@ -2,7 +2,7 @@
   "title": "Recent Redwood Research project proposals",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://blog.redwoodresearch.org/p/recent-redwood-research-project-proposals",
       "words": 825
     }
@@ -15,7 +15,6 @@
     "alex-mallen",
     "vivek-hebbar"
   ],
-  "platform": "Redwood Research",
   "published": "2025-07-14",
   "about": "A list of short AI safety project proposals, mostly on AI control such as monitoring, auditing and sandbagging",
   "explains": [

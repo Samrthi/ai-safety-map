@@ -2,7 +2,7 @@
   "title": "AI is a massive problem, here's why.",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=A3HjNYDIhGU",
       "minutes": 42
     }
@@ -10,7 +10,6 @@
   "by": [
     "petr-lebedev"
   ],
-  "platform": "YouTube",
   "published": "2026-02-19",
   "about": "Argues that AI is a massive problem, tracing its history and surveying misuse, misalignment, and societal risks, then calling for engagement",
   "explains": [

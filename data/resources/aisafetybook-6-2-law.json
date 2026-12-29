@@ -2,7 +2,7 @@
   "title": "Law",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/law",
       "words": 3277
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Whether AI should follow the law or ethics, and argues that AI needs ethics alongside legal rules",
   "explains": [

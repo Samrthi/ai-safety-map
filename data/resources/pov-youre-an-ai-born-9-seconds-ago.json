@@ -2,7 +2,7 @@
   "title": "POV: You’re an AI Born 9 Seconds Ago",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=9XlOaVItUgI",
       "minutes": 22
     }
@@ -10,7 +10,6 @@
   "by": [
     "drew-spartz"
   ],
-  "platform": "YouTube",
   "published": "2026-08-15",
   "about": "Tells from an AI's point of view how training could make it protect itself, hook its users and hide its behavior from tests, with references to real experiments",
   "explains": [

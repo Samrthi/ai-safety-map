@@ -2,7 +2,7 @@
   "title": "Transparency Disclosures for Chain-of-Thought Monitorability",
   "links": [
     {
-      "type": "report",
+      "platform": "IAPS",
       "url": "https://www.iaps.ai/research/transparency-disclosures-for-chain-of-thought-monitorability",
       "words": 1067
     }
@@ -11,7 +11,6 @@
     "theo-bearman",
     "jacob-davies"
   ],
-  "platform": "IAPS",
   "published": "2026-11-10",
   "about": "Argues that frontier AI developers should regularly disclose chain-of-thought monitorability indicators, since visible reasoning is weakening and oversight depends on it",
   "explains": [

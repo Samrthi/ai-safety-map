@@ -2,7 +2,7 @@
   "title": "Warning Shots Probably Wouldn't Change The Picture Much",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/idipkijjz5PoxAwju/warning-shots-probably-wouldn-t-change-the-picture-much",
       "words": 750
     }
@@ -10,7 +10,6 @@
   "by": [
     "nate-soares"
   ],
-  "platform": "LessWrong",
   "published": "2022-10-06",
   "about": "Argues that governments are unlikely to respond sanely to AI warning shots, based on past pandemic and biorisk policy failures",
   "explains": [],

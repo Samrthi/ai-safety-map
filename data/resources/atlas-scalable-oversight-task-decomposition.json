@@ -2,7 +2,7 @@
   "title": "Task Decomposition",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-scalable-oversight/task-decomposition",
       "words": 1289
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How breaking complex tasks into smaller checkable subtasks helps humans oversee more capable AI systems",
   "explains": [

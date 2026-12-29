@@ -2,7 +2,7 @@
   "title": "9: Defeat may be irreversibly catastrophic",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AISafety.info",
       "url": "https://aisafety.info/questions/NM3P/9-Defeat-may-be-irreversibly-catastrophic",
       "words": 454
     }
@@ -10,8 +10,7 @@
   "by": [
     "aisafety-info"
   ],
-  "platform": "AISafety.info",
-  "published": "2026-12-25",
+  "published": null,
   "about": "Argues that an AI takeover where misaligned AI keeps control permanently could be irreversibly catastrophic, even causing extinction",
   "explains": [
     "existential-risk",

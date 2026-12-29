@@ -2,7 +2,7 @@
   "title": "Reform AI Alignment",
   "links": [
     {
-      "type": "post",
+      "platform": "Shtetl-Optimized",
       "url": "https://scottaaronson.blog/?p=6821",
       "words": 1089
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-aaronson"
   ],
-  "platform": "Shtetl-Optimized",
   "published": "2022-11-20",
   "about": "Argues that AI alignment has split into Orthodox and Reform camps, the latter stressing misuse and slow collective failures",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Our Most Aligned Model Yet",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Zu5wmhtxJCfrXQY8H/our-most-aligned-model-yet",
       "words": 797
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/20106105-our-most-aligned-model-yet-by-edward-james-young",
       "minutes": 4
     }
@@ -15,7 +15,6 @@
   "by": [
     "edward-james-young"
   ],
-  "platform": "LessWrong",
   "published": "2026-11-10",
   "about": "Argues that pre-deployment alignment audits are failing because evaluation awareness and coverage gaps miss misalignment, calling for understanding how AIs are built",
   "explains": [],

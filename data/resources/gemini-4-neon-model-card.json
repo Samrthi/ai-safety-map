@@ -2,19 +2,18 @@
   "title": "Gemini 4 Neon Model Card",
   "links": [
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
       "words": 1909
     },
     {
-      "type": "report",
+      "platform": "Google DeepMind",
       "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf"
     }
   ],
   "by": [
     "google-deepmind"
   ],
-  "platform": "Google DeepMind",
   "published": "2026-11-18",
   "about": "Describes Gemini 4 Neon, adapted from Carbon to balance reasoning depth with efficiency, with benchmark results, intended uses, limitations and safety evaluation results",
   "explains": [

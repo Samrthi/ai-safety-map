@@ -2,7 +2,7 @@
   "title": "Emergent Misalignment is Easy, Narrow Misalignment is Hard",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2602.07852",
       "words": 11055
     }
@@ -13,7 +13,6 @@
     "senthooran-rajamanoharan",
     "neel-nanda"
   ],
-  "platform": "arXiv",
   "published": "2026-02-08",
   "about": "Why finetuning on narrow harmful data makes models broadly misaligned, based on inductive biases",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Tackling AI security risks to unleash growth and deliver Plan for Change",
   "links": [
     {
-      "type": "post",
+      "platform": "GOV.UK",
       "url": "https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change",
       "words": 1031
     }
@@ -10,7 +10,6 @@
   "by": [
     "department-for-science-innovation-and-technology"
   ],
-  "platform": "GOV.UK",
   "published": "2025-02-14",
   "about": "The UK renames its AI Safety Institute to the AI Security Institute to focus on serious risks such as weapons misuse, cyberattacks and crime",
   "explains": [

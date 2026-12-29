@@ -2,7 +2,7 @@
   "title": "How to sort evidence from B.S.",
   "links": [
     {
-      "type": "post",
+      "platform": "Clearer Thinking",
       "url": "https://www.clearerthinking.org/post/how-to-sort-evidence-from-b-s",
       "words": 2505
     }
@@ -11,7 +11,6 @@
     "spencer-greenberg",
     "travis-m"
   ],
-  "platform": "Clearer Thinking",
   "published": "2025-07-23",
   "about": "How to tell real evidence from weak claims using odds, Bayesian updating, and the limits of small correlational studies",
   "explains": [

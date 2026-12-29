@@ -2,12 +2,12 @@
   "title": "How to succeed as an early-stage researcher: the “lean startup” approach",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/jfHPBbYFzCrbdEXXd/how-to-succeed-as-an-early-stage-researcher-the-lean-startup",
       "words": 2575
     },
     {
-      "type": "podcast",
+      "platform": "BlueDot Narrated",
       "url": "https://www.buzzsprout.com/2334908/episodes/16381757-how-to-succeed-as-an-early-stage-researcher-the-lean-startup-approach",
       "minutes": 15
     }
@@ -15,7 +15,6 @@
   "by": [
     "toby-shevlane"
   ],
-  "platform": "EA Forum",
   "published": "2021-09-07",
   "about": "Argues that early-stage researchers should use a lean startup approach to pick ideas, get feedback, and get their work read",
   "explains": [

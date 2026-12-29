@@ -2,7 +2,7 @@
   "title": "AI capabilities progress has sped up",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/data-insights/ai-capabilities-progress-has-sped-up",
       "words": 7973
     }
@@ -11,7 +11,6 @@
     "yafah-edelman",
     "jaeho-lee"
   ],
-  "platform": "Epoch AI",
   "published": "2025-12-23",
   "about": "Finds that frontier AI capability progress accelerated around April 2024, based on capability index and time-horizon data",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
   "links": [
     {
-      "type": "policy document",
+      "platform": "NIST",
       "url": "https://doi.org/10.6028/NIST.AI.600-1",
       "words": 21014
     }
@@ -10,7 +10,6 @@
   "by": [
     "nist"
   ],
-  "platform": "NIST",
   "published": "2024-07-26",
   "about": "Catalogs risks unique to or worsened by generative AI and suggests organizational actions to manage them",
   "explains": [

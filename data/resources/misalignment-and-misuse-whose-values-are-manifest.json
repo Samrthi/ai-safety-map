@@ -2,7 +2,7 @@
   "title": "Misalignment and misuse: whose values are manifest?",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Impacts",
       "url": "https://aiimpacts.org/misalignment-and-misuse-whose-values-are-manifest/",
       "words": 480
     }
@@ -10,7 +10,6 @@
   "by": [
     "katja-grace"
   ],
-  "platform": "AI Impacts",
   "published": "2020-11-18",
   "about": "Argues that the misuse, misalignment, and accident split is unhelpful, using a business AI case where good and bad values combine into a worthless future",
   "explains": [

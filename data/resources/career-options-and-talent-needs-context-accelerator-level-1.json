@@ -2,7 +2,7 @@
   "title": "Career options and talent needs",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-1-career-options-and-talent-needs",
       "words": 794
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "Guides readers through the talent AI safety needs and the kinds of work available, from research and engineering to policy and operations",
   "explains": [

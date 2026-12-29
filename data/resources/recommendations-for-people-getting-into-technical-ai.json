@@ -2,7 +2,7 @@
   "title": "Recommendations for People Getting into Technical AI Governance Research",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/GRPswd5v7haob97fA/recommendations-for-people-getting-into-technical-ai",
       "words": 229
     }
@@ -13,7 +13,6 @@
     "peter-barnett",
     "naci-cankaya"
   ],
-  "platform": "LessWrong",
   "published": "2026-09-09",
   "about": "A guide for newcomers to technical AI governance research, with reading lists and research advice",
   "explains": [

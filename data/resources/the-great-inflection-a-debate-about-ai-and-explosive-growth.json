@@ -2,7 +2,7 @@
   "title": "The Great Inflection? A Debate About AI and Explosive Growth",
   "links": [
     {
-      "type": "article",
+      "platform": "Asterisk",
       "url": "https://asteriskmag.com/issues/03/the-great-inflection-a-debate-about-ai-and-explosive-growth",
       "words": 6784
     }
@@ -11,7 +11,6 @@
     "matt-clancy",
     "tamay-besiroglu"
   ],
-  "platform": "Asterisk",
   "published": "2023-06",
   "about": "Economists Matt Clancy and Tamay Besiroglu debate whether AI that automates cognitive work will trigger explosive economic growth",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Grant Sanderson – AI and the future of math",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/grant-sanderson-2",
       "minutes": 94
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=TfyPshgMbug",
       "minutes": 94
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "grant-sanderson"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-06-30",
   "about": "Mathematician Grant Sanderson on how fast AI progresses in mathematics, whether it can make conceptual breakthroughs, and what that means for mathematicians and students",
   "explains": [

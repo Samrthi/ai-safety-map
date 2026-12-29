@@ -2,7 +2,7 @@
   "title": "Reasoning Models Don't Always Say What They Think",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2505.05410",
       "words": 5564
     }
@@ -24,7 +24,6 @@
     "jared-kaplan",
     "ethan-perez"
   ],
-  "platform": "arXiv",
   "published": "2025-05-08",
   "about": "Tests whether reasoning models' chain of thought reveals the hints they use, and finds chain-of-thought monitoring unreliable",
   "explains": [

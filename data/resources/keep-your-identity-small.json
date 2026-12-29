@@ -2,7 +2,7 @@
   "title": "Keep Your Identity Small",
   "links": [
     {
-      "type": "post",
+      "platform": "paulgraham.com",
       "url": "https://www.paulgraham.com/identity.html",
       "words": 866
     }
@@ -10,7 +10,6 @@
   "by": [
     "paul-graham"
   ],
-  "platform": "Paul Graham",
   "published": "2009-02",
   "about": "Argues that identity-driven partisanship blocks clear thinking, so people should attach as few labels to themselves as possible",
   "explains": [],

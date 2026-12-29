@@ -2,7 +2,7 @@
   "title": "Open Problems in Mechanistic Interpretability",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2501.16496",
       "words": 42705
     }
@@ -38,7 +38,6 @@
     "daniel-murfet",
     "tom-mcgrath"
   ],
-  "platform": "arXiv",
   "published": "2025-01-27",
   "about": "Reviews open problems in mechanistic interpretability, which aims to understand the internal mechanisms of neural networks, and argues for research priorities",
   "explains": [

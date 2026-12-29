@@ -2,7 +2,7 @@
   "title": "An FAQ on reinforcement learning environments",
   "links": [
     {
-      "type": "post",
+      "platform": "Epoch AI",
       "url": "https://epoch.ai/gradient-updates/state-of-rl-envs",
       "words": 3452
     }
@@ -11,7 +11,6 @@
     "jean-stanislas-denain",
     "chris-barber"
   ],
-  "platform": "Epoch AI",
   "published": "2026-01-12",
   "about": "What reinforcement learning environments are, how frontier labs use them, what they cost, and the problem of reward hacking",
   "explains": [

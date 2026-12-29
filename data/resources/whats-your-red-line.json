@@ -2,7 +2,7 @@
   "title": "What’s Your Red Line?",
   "links": [
     {
-      "type": "open letter",
+      "platform": "whatsyourredline.ai",
       "url": "https://whatsyourredline.ai/",
       "words": 338
     }
@@ -10,7 +10,6 @@
   "by": [
     "ai-in-context"
   ],
-  "platform": null,
   "published": "2026-12-08",
   "about": "Asks people who build advanced AI to decide in advance which lines they will not cross, and to speak up or leave if that happens",
   "explains": [],

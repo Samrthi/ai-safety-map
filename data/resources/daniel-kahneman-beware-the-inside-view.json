@@ -2,7 +2,7 @@
   "title": "Daniel Kahneman: Beware the ‘inside view’",
   "links": [
     {
-      "type": "article",
+      "platform": "McKinsey",
       "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view",
       "words": 1371
     }
@@ -10,7 +10,6 @@
   "by": [
     "daniel-kahneman"
   ],
-  "platform": "McKinsey",
   "published": "2011-11-01",
   "about": "Recounts how a team's textbook forecast ignored base rates, and explains the inside view versus the outside view",
   "explains": [

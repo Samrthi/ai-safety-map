@@ -2,7 +2,7 @@
   "title": "How Much Should We Spend to Reduce A.I.'s Existential Risk?",
   "links": [
     {
-      "type": "paper",
+      "platform": "NBER",
       "url": "https://www.nber.org/papers/w33602",
       "words": 7074
     }
@@ -10,7 +10,6 @@
   "by": [
     "charles-i-jones"
   ],
-  "platform": "NBER",
   "published": "2025-03-20",
   "about": "Argues that spending at least 1% of GDP per year to reduce existential risk from AI is justified",
   "explains": [

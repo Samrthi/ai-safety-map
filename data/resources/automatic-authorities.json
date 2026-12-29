@@ -2,7 +2,7 @@
   "title": "Automatic Authorities: Power and AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2404.05990",
       "words": 10001
     }
@@ -10,7 +10,6 @@
   "by": [
     "seth-lazar"
   ],
-  "platform": "arXiv",
   "published": "2024-04-09",
   "about": "Argues that AI systems that exercise power over people need procedural legitimacy and proper authority, not just good ends",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "When is it important that open-weight models aren't released? My thoughts on the benefits and dangers of open-weight models in response to developments in CBRN capabilities.",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/TeF8Az2EiWenR9APF/when-is-it-important-that-open-weight-models-aren-t-released",
       "words": 3048
     }
@@ -10,7 +10,6 @@
   "by": [
     "ryan-greenblatt"
   ],
-  "platform": "LessWrong",
   "published": "2025-06-09",
   "about": "Asks when open-weight AI models that could help make bioweapons should not be released, weighing pandemic risk against benefits",
   "explains": [],

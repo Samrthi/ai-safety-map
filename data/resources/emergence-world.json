@@ -2,7 +2,7 @@
   "title": "Emergence World: A Platform for Evaluating Long-Horizon Multi-Agent Autonomy",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2606.08367",
       "words": 16013
     }
@@ -15,7 +15,6 @@
     "aditya-vempaty",
     "satya-nitta"
   ],
-  "platform": "arXiv",
   "published": "2026-06-06",
   "about": "Argues that safety tests for autonomous agents must run over long horizons and in multi-agent groups, presenting a simulation platform",
   "explains": [

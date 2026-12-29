@@ -2,7 +2,7 @@
   "title": "Coherent decisions imply consistent utilities",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/RQpNHSiWaXTvDxt6R/coherent-decisions-imply-consistent-utilities",
       "words": 8027
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2019-05-12",
   "about": "Argues that coherent decisions imply consistent utilities and probabilities, so expected utility is the default for rational agents, including advanced AIs",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Automated Alignment is Harder Than You Think",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://lesswrong.com/posts/gpuYFbMNH8PJXpmny/automated-alignment-is-harder-than-you-think-1",
       "words": 947
     },
     {
-      "type": "podcast",
+      "platform": "LessWrong (Curated & Popular)",
       "url": "https://www.buzzsprout.com/2037297/episodes/19189323-automated-alignment-is-harder-than-you-think-by-aleksandr-bowkis-marie_db-jacob-pfau-geoffrey-irving",
       "minutes": 8
     }
@@ -18,7 +18,6 @@
     "jacob-pfau",
     "geoffrey-irving"
   ],
-  "platform": "LessWrong",
   "published": "2026-05-14",
   "about": "Argues that automating alignment research can give misleading safety results, because errors in hard-to-supervise tasks go undetected",
   "explains": [

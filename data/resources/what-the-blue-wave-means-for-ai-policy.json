@@ -2,7 +2,7 @@
   "title": "What the Blue Wave Means for AI Policy",
   "links": [
     {
-      "type": "article",
+      "platform": "Lawfare",
       "url": "https://www.lawfaremedia.org/article/what-the-blue-wave-means-for-ai-policy",
       "words": 4188
     }
@@ -12,7 +12,6 @@
     "kate-klonick",
     "athena-smith"
   ],
-  "platform": "Lawfare",
   "published": "2026-12-07",
   "about": "How the 2026 US midterm elections could reshape federal and state AI regulation, data-center policy and US-EU AI governance",
   "explains": [

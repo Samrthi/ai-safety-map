@@ -2,14 +2,13 @@
   "title": "AGI Governance Bibliography",
   "links": [
     {
-      "type": "website",
+      "platform": "MINT Lab",
       "url": "https://bibliography.mintresearch.org/"
     }
   ],
   "by": [
     "seth-lazar"
   ],
-  "platform": "MINT Lab",
   "published": "2026-09-11",
   "about": "Lists 545 texts on governing AGI, sorted by topic, and sums up each in a few sentences",
   "explains": [

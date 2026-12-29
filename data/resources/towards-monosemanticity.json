@@ -2,7 +2,7 @@
   "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
   "links": [
     {
-      "type": "paper",
+      "platform": "Transformer Circuits",
       "url": "https://transformer-circuits.pub/2023/monosemantic-features",
       "words": 18695
     }
@@ -33,7 +33,6 @@
     "tom-henighan",
     "chris-olah"
   ],
-  "platform": "Transformer Circuits",
   "published": "2023-10-04",
   "about": "Explains how sparse autoencoders break a one-layer transformer's MLP activations into more monosemantic, interpretable features",
   "explains": [

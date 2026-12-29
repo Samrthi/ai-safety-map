@@ -2,7 +2,7 @@
   "title": "Anthropic’s RSP v3.0: How it Works, What’s Changed, and Some Reflections",
   "links": [
     {
-      "type": "post",
+      "platform": "GovAI",
       "url": "https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
       "words": 3475
     }
@@ -11,7 +11,6 @@
     "sophie-williams",
     "jonas-freund"
   ],
-  "platform": "GovAI",
   "published": "2026-03-05",
   "about": "Explains how Anthropic's revised Responsible Scaling Policy works, what changed, and its strengths and weaknesses",
   "explains": [

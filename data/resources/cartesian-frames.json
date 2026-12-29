@@ -2,7 +2,7 @@
   "title": "Cartesian Frames",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2109.10996",
       "words": 10031
     }
@@ -12,7 +12,6 @@
     "daniel-a-herrmann",
     "josiah-lopez-wild"
   ],
-  "platform": "arXiv",
   "published": "2021-09-22",
   "about": "Presents Cartesian frames, a formal way to model an agent's available acts and subagents, and argues it offers new tools for decision theory",
   "explains": [

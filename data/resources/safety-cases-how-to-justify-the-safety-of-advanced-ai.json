@@ -2,7 +2,7 @@
   "title": "Safety Cases: How to Justify the Safety of Advanced AI Systems",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2403.10462",
       "words": 13606
     }
@@ -13,7 +13,6 @@
     "david-krueger",
     "thomas-larsen"
   ],
-  "platform": "arXiv",
   "published": "2024-03-15",
   "about": "How developers and regulators could build safety cases, structured arguments that advanced AI is unlikely to cause catastrophe",
   "explains": [

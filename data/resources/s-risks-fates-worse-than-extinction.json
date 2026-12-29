@@ -2,12 +2,12 @@
   "title": "S-Risks: Fates Worse Than Extinction",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=fqnJcZiDMDo",
       "minutes": 11
     },
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/bDoGbZX7Jzjr2x3Aa/s-risks-fates-worse-than-extinction",
       "words": 1834
     }
@@ -15,7 +15,6 @@
   "by": [
     "rational-animations"
   ],
-  "platform": "YouTube",
   "published": "2024-05-04",
   "about": "Argues that risks of astronomical suffering, or s-risks, are a fate worse than extinction and deserve attention",
   "explains": [

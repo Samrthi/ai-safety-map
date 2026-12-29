@@ -2,7 +2,7 @@
   "title": "For once, Big Tech agreed on something — now it's being sued for it",
   "links": [
     {
-      "type": "article",
+      "platform": "Euronews",
       "url": "https://www.euronews.com/2026/09/21/for-once-big-tech-agreed-on-something-now-its-being-sued-for-it",
       "words": 784
     }
@@ -10,7 +10,6 @@
   "by": [
     "jonathan-benton"
   ],
-  "platform": "Euronews",
   "published": "2026-09-21",
   "about": "A lawsuit claims Anthropic, OpenAI, xAI and Google DeepMind secretly coordinated to slow AI development, framed as price-fixing",
   "explains": [

@@ -2,12 +2,12 @@
   "title": "Perplexity and Intelligence",
   "links": [
     {
-      "type": "post",
+      "platform": "OpenAI",
       "url": "https://openai.com/index/perplexity-and-intelligence/",
       "words": 1594
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/perplexity-and-intelligence-by-jakub",
       "minutes": 13
     }
@@ -15,7 +15,6 @@
   "by": [
     "jakub-pachocki"
   ],
-  "platform": "OpenAI",
   "published": "2026-11-22",
   "about": "Argues that perplexity, how well a model predicts unseen text, is the best shared measure of AI progress and could be used to limit its pace",
   "explains": [

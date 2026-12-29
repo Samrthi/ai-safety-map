@@ -2,7 +2,7 @@
   "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
   "links": [
     {
-      "type": "paper",
+      "platform": "PMLR",
       "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
       "words": 8614
     }
@@ -11,7 +11,6 @@
     "joy-buolamwini",
     "timnit-gebru"
   ],
-  "platform": "PMLR",
   "published": "2018-01-21",
   "about": "Finds that commercial gender classifiers have much higher error rates for darker-skinned women and argues for subgroup accuracy reporting",
   "explains": [],

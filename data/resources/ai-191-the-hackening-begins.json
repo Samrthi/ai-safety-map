@@ -2,12 +2,12 @@
   "title": "AI #191: The Hackening Begins",
   "links": [
     {
-      "type": "post",
+      "platform": "Don't Worry About the Vase",
       "url": "https://thezvi.substack.com/p/ai-191-the-hackening-begins",
       "words": 12385
     },
     {
-      "type": "podcast",
+      "platform": "Don't Worry About the Vase",
       "url": "https://dwatvpodcast.substack.com/p/ai-191-the-hackening-begins",
       "minutes": 93
     }
@@ -15,7 +15,6 @@
   "by": [
     "zvi-mowshowitz"
   ],
-  "platform": "Don't Worry About the Vase",
   "published": "2026-10-22",
   "about": "Covers the week's AI news, including interpretability research, chip export controls, model releases and governance disputes",
   "explains": [

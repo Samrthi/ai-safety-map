@@ -2,7 +2,7 @@
   "title": "In this module",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-in-this-module",
       "words": 1990
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "How to plan a career in AI safety, including pathways in, training programmes, and making decisions under uncertainty",
   "explains": [

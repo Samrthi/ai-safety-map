@@ -2,7 +2,7 @@
   "title": "Making difficult career decisions",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl1#m6-4-difficult-career-decisions",
       "words": 1363
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "How to make career decisions in AI safety under uncertainty, including frontier company roles and PhDs",
   "explains": [

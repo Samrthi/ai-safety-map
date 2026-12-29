@@ -2,7 +2,7 @@
   "title": "Future Shock Levels",
   "links": [
     {
-      "type": "post",
+      "platform": "SL4",
       "url": "http://sl4.org/shocklevels.html",
       "words": 636
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "SL4",
   "published": "1999",
   "about": "Argues that ideas about future technology should be introduced in steps matched to the audience's readiness, using Shock Levels",
   "explains": [

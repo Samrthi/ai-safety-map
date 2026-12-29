@@ -2,7 +2,7 @@
   "title": "How to win a best paper award (or, an opinionated take on how to do important research)",
   "links": [
     {
-      "type": "post",
+      "platform": "nicholas.carlini.com",
       "url": "https://nicholas.carlini.com/writing/2026/how-to-win-a-best-paper-award.html",
       "words": 9678
     }
@@ -10,7 +10,6 @@
   "by": [
     "nicholas-carlini"
   ],
-  "platform": "Nicholas Carlini",
   "published": "2026-03-09",
   "about": "Advice on doing important ML and security research, covering research taste, collaboration, luck, and writing compelling papers",
   "explains": [

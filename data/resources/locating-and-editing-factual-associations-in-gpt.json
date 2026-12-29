@@ -2,7 +2,7 @@
   "title": "Locating and Editing Factual Associations in GPT",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2202.05262",
       "words": 4984
     }
@@ -13,7 +13,6 @@
     "alex-andonian",
     "yonatan-belinkov"
   ],
-  "platform": "arXiv",
   "published": "2022-02-10",
   "about": "Argues that factual associations in GPT are stored in mid-layer MLP modules and can be directly edited with ROME",
   "explains": [

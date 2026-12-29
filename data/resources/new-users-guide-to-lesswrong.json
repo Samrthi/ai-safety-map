@@ -2,7 +2,7 @@
   "title": "New User's Guide to LessWrong",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/LbbrnRvc9QwjJeics/new-user-s-guide-to-lesswrong",
       "words": 3664
     }
@@ -10,7 +10,6 @@
   "by": [
     "ruben-bloom"
   ],
-  "platform": "LessWrong",
   "published": "2023-05-17",
   "about": "What LessWrong is about: reasoning toward true beliefs, its Sequences-based norms, and its strong focus on AI safety",
   "explains": [

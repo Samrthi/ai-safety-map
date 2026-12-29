@@ -2,7 +2,7 @@
   "title": "The Rocket Alignment Problem",
   "links": [
     {
-      "type": "post",
+      "platform": "MIRI",
       "url": "https://intelligence.org/2018/10/03/rocket-alignment/",
       "words": 4723
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "MIRI",
   "published": "2018-10-03",
   "about": "Argues through a fictional rocketry dialogue that alignment is unsolved, so foundational formal research must come first",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Exercise: Governance Under Acceleration",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/ai-governance/4/2",
       "words": 291
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "How to stress-test a governance approach if an intelligence explosion has begun, with failure points and safeguards",
   "explains": [

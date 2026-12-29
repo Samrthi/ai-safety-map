@@ -2,7 +2,7 @@
   "title": "Framework for a Hypercapable World",
   "links": [
     {
-      "type": "post",
+      "platform": "AI Prospects",
       "url": "https://aiprospects.substack.com/p/options-for-a-hypercapable-world",
       "words": 2860
     }
@@ -10,7 +10,6 @@
   "by": [
     "k-eric-drexler"
   ],
-  "platform": "AI Prospects",
   "published": "2026-01-14",
   "about": "Argues that superintelligent-level AI can be steered through bounded, institution-like agents, and that abundance and verification ease race dilemmas",
   "explains": [

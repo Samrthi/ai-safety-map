@@ -2,7 +2,7 @@
   "title": "Racing and slowing down",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m2-lvl3#3-3-racing-and-slowing-down",
       "words": 2164
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-22",
   "about": "Whether AI developers should race toward advanced AI or slow down, including pausing, pacing, US-China competition and enforcement",
   "explains": [

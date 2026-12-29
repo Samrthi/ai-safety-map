@@ -2,7 +2,7 @@
   "title": "On the Opportunities and Risks of Foundation Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2108.07258",
       "words": 80875
     }
@@ -123,7 +123,6 @@
     "kaitlyn-zhou",
     "percy-liang"
   ],
-  "platform": "arXiv",
   "published": "2021-08-16",
   "about": "What foundation models are, what they can do, where they are used, and which technical and social risks they bring",
   "explains": [

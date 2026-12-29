@@ -2,7 +2,7 @@
   "title": "AI Principles",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Google",
       "url": "https://ai.google/principles/",
       "words": 664
     }
@@ -10,7 +10,6 @@
   "by": [
     "google"
   ],
-  "platform": "Google",
   "published": "2025",
   "about": "Presents Google's AI principles of bold innovation, responsible development and collaborative progress, and how they are governed",
   "explains": [

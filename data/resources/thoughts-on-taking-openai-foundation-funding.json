@@ -2,7 +2,7 @@
   "title": "Thoughts on Taking OpenAI Foundation Funding",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/Hoxj8tEGGQ7HaLzf4/thoughts-on-taking-openai-foundation-funding",
       "words": 1382
     }
@@ -10,7 +10,6 @@
   "by": [
     "jeff-kaufman"
   ],
-  "platform": "LessWrong",
   "published": "2026-08-20",
   "about": "Why SecureBio accepted a $17.2M OpenAI Foundation grant, weighing conflicts of interest against gains in pandemic early warning",
   "explains": [

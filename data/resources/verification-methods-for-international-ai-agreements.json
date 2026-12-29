@@ -2,7 +2,7 @@
   "title": "Verification methods for international AI agreements",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2408.16074",
       "words": 5782
     }
@@ -13,7 +13,6 @@
     "jack-william-miller",
     "peter-barnett"
   ],
-  "platform": "arXiv",
   "published": "2024-08-28",
   "about": "Ten methods for checking compliance with international AI agreements, drawing on nuclear precedents, and how each could be evaded",
   "explains": [

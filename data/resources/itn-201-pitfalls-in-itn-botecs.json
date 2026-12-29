@@ -2,7 +2,7 @@
   "title": "ITN 201: pitfalls in ITN BOTECs",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/ECYrN8aY42KyQbPZe/itn-201-pitfalls-in-itn-botecs",
       "words": 5469
     }
@@ -10,7 +10,6 @@
   "by": [
     "lizka-vaintrob"
   ],
-  "platform": "EA Forum",
   "published": "2025-08-13",
   "about": "Pitfalls in quick back-of-envelope estimates of importance, tractability and neglectedness, and the risk of over-trusting such prioritization models",
   "explains": [

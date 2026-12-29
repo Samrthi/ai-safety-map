@@ -2,12 +2,12 @@
   "title": "How can we solve diffuse threats like research sabotage with AI control?",
   "links": [
     {
-      "type": "post",
+      "platform": "Redwood Research",
       "url": "https://redwoodresearch.substack.com/p/how-can-we-solve-diffuse-threats",
       "words": 2111
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/0PDCiknV2pVtUXIwNDF4vc",
       "minutes": 16
     }
@@ -15,7 +15,6 @@
   "by": [
     "vivek-hebbar"
   ],
-  "platform": "Redwood Research",
   "published": "2025-04-30",
   "about": "How AI control could handle diffuse threats like research sabotage by misaligned AIs, where many subtle bad actions add up",
   "explains": [

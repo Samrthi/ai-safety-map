@@ -2,7 +2,7 @@
   "title": "Option 3: Google DeepMind",
   "links": [
     {
-      "type": "learning material",
+      "platform": "BlueDot Impact",
       "url": "https://bluedot.org/courses/technical-ai-safety/3/5",
       "words": 169
     }
@@ -10,7 +10,6 @@
   "by": [
     "bluedot-impact"
   ],
-  "platform": "BlueDot Impact",
   "published": "2026",
   "about": "Reflection questions on how a frontier AI developer handles dangerous capabilities, including scaling limits, protections, evaluations, pauses, and accountability",
   "explains": [

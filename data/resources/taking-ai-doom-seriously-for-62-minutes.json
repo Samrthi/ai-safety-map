@@ -2,7 +2,7 @@
   "title": "Taking AI Doom Seriously For 62 Minutes",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=Qg5QXY_qZuI",
       "minutes": 62
     }
@@ -10,7 +10,6 @@
   "by": [
     "justin-helps"
   ],
-  "platform": "YouTube",
   "published": "2025-12-31",
   "about": "Argues that human-level AI is plausible, would seek power and would lack human values, so slowing down is wise",
   "explains": [

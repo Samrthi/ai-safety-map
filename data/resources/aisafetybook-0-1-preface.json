@@ -2,7 +2,7 @@
   "title": "Preface",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety, Ethics, and Society",
       "url": "https://www.aisafetybook.com/textbook/preface",
       "words": 1399
     }
@@ -10,7 +10,6 @@
   "by": [
     "dan-hendrycks"
   ],
-  "platform": "AI Safety, Ethics, and Society",
   "published": "2024",
   "about": "Introduces Dan Hendrycks' book on catastrophic AI risk and how its three sections are organized",
   "explains": [

@@ -2,14 +2,13 @@
   "title": "What We Talk to When We Talk to Language Models",
   "links": [
     {
-      "type": "paper",
+      "platform": "PhilPapers",
       "url": "https://philpapers.org/archive/CHAWWT-8.pdf"
     }
   ],
   "by": [
     "david-chalmers"
   ],
-  "platform": "PhilPapers",
   "published": "2025",
   "about": "Argues that in a chat with a language model we talk to a virtual instance or thread of it, not to a persona",
   "explains": [],

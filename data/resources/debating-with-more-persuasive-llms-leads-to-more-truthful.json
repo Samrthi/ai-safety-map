@@ -2,7 +2,7 @@
   "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2402.06782",
       "words": 30592
     }
@@ -19,7 +19,6 @@
     "tim-rocktaschel",
     "ethan-perez"
   ],
-  "platform": "arXiv",
   "published": "2024-02-09",
   "about": "Finds that AI debate helps non-expert judges pick correct answers, and that more persuasive debaters yield more truthful outcomes",
   "explains": [

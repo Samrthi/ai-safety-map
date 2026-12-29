@@ -2,7 +2,7 @@
   "title": "Disruptive Technologies: Catching the Wave",
   "links": [
     {
-      "type": "article",
+      "platform": "Harvard Business Review",
       "url": "https://hbr.org/1995/01/disruptive-technologies-catching-the-wave"
     }
   ],
@@ -10,7 +10,6 @@
     "joseph-l-bower",
     "clayton-m-christensen"
   ],
-  "platform": "Harvard Business Review",
   "published": "1995-01",
   "explains": [
     "ai-investment"

@@ -2,7 +2,7 @@
   "title": "Alignment in Practice 2",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Iliad Intensive",
       "url": "https://iliad-intensive.org/alignment/alignment-in-practice-ii/",
       "words": 8581
     }
@@ -10,7 +10,6 @@
   "by": [
     "garrett-baker"
   ],
-  "platform": "Iliad Intensive",
   "published": "2026-09-16",
   "about": "How LLMs are trained, the alignment failures this produces, and how evals and AI control detect and contain them",
   "explains": [

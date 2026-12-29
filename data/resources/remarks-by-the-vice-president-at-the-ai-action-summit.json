@@ -2,7 +2,7 @@
   "title": "Remarks by the Vice President at the AI Action Summit in Paris",
   "links": [
     {
-      "type": "other",
+      "platform": "The American Presidency Project",
       "url": "https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france",
       "words": 1800
     }
@@ -10,7 +10,6 @@
   "by": [
     "jd-vance"
   ],
-  "platform": "The American Presidency Project",
   "published": "2025-02-11",
   "about": "JD Vance argues that the US will put AI opportunity before safety, with light regulation, American chips and pro-worker policies",
   "explains": [],

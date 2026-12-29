@@ -2,7 +2,7 @@
   "title": "Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2501.18837",
       "words": 25823
     }
@@ -52,7 +52,6 @@
     "jared-kaplan",
     "ethan-perez"
   ],
-  "platform": "arXiv",
   "published": "2025-01-31",
   "explains": [],
   "comments_on": [],

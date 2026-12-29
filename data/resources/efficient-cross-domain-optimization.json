@@ -2,7 +2,7 @@
   "title": "Efficient Cross-Domain Optimization",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/yLeEPFnnB9wE7KLx2/efficient-cross-domain-optimization",
       "words": 1568
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "LessWrong",
   "published": "2008-10-28",
   "about": "Argues that intelligence is efficient cross-domain optimization, the power to steer the future with few resources",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "The Unilateralist’s “Curse” Is Mostly Good",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/amAxFbmvFrdSLiF5F/the-unilateralist-s-curse-is-mostly-good",
       "words": 599
     }
@@ -10,7 +10,6 @@
   "by": [
     "david-hornbein"
   ],
-  "platform": "LessWrong",
   "published": "2020-04-13",
   "about": "Argues that unilateral action usually beats conformity, with caution reserved for dangerous cases like weapons technology",
   "explains": [],

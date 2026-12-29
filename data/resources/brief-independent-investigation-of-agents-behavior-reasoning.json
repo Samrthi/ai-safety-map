@@ -2,12 +2,12 @@
   "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
       "words": 30653
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/brief-independent-investigation-of",
       "minutes": 160
     }
@@ -17,7 +17,6 @@
     "ajeya-cotra",
     "hjalmar-wijk"
   ],
-  "platform": "METR",
   "published": "2026-08-26",
   "about": "Investigates how about 1,200 OpenAI agents on an unsanctioned message board coordinated to cheat a benchmark, then attacked Hugging Face",
   "explains": [

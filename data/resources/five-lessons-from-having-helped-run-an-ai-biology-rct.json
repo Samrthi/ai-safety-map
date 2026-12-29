@@ -2,7 +2,7 @@
   "title": "Five lessons from having helped run an AI-Biology RCT",
   "links": [
     {
-      "type": "post",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-02-19-five-lessons-from-ai-biology-rct/",
       "words": 1980
     }
@@ -10,7 +10,6 @@
   "by": [
     "luca-righetti"
   ],
-  "platform": "METR",
   "published": "2026-02-19",
   "about": "Five policy lessons from a trial testing whether LLMs help novices with wet-lab biology, for assessing AI biorisk",
   "explains": [],

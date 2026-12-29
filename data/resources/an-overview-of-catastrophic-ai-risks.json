@@ -2,12 +2,12 @@
   "title": "An Overview of Catastrophic AI Risks",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2306.12001",
       "words": 24894
     },
     {
-      "type": "website",
+      "platform": "Center for AI Safety",
       "url": "https://safe.ai/ai-risk",
       "words": 4100
     }
@@ -17,7 +17,6 @@
     "mantas-mazeika",
     "thomas-woodside"
   ],
-  "platform": "arXiv",
   "published": "2023-06-21",
   "explains": [
     "ai-risk"

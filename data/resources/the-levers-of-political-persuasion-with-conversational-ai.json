@@ -2,7 +2,7 @@
   "title": "The Levers of Political Persuasion with Conversational AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2507.13919",
       "words": 8915
     }
@@ -19,7 +19,6 @@
     "david-g-rand",
     "christopher-summerfield"
   ],
-  "platform": "arXiv",
   "published": "2025-07-18",
   "about": "Tests what makes conversational AI persuasive on political issues, and how factually accurate its claims are",
   "explains": [],

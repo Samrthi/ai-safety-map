@@ -2,7 +2,7 @@
   "title": "AI \"Stop Button\" Problem - Computerphile",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=3TYT1QfdfsM",
       "minutes": 20
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-miles"
   ],
-  "platform": "YouTube",
   "published": "2017-03-03",
   "about": "Why an AI with a goal may resist being switched off, why simple reward fixes fail, and why corrigibility is still unsolved",
   "explains": [

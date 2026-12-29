@@ -2,7 +2,7 @@
   "title": "OpenAI Had a Plan to Kill Regulation. It Backfired",
   "links": [
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=dIbykh5yFu4",
       "minutes": 19
     }
@@ -10,7 +10,6 @@
   "by": [
     "mateus-de-sousa-shields"
   ],
-  "platform": "YouTube",
   "published": "2026-06-21",
   "about": "How OpenAI and its allies used a political fund and campaigns against AI laws in the US, and how the effort led to a stronger law in Illinois",
   "explains": [

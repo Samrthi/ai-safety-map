@@ -2,7 +2,7 @@
   "title": "Frontier AI Regulation: Managing Emerging Risks to Public Safety",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2307.03718",
       "words": 17544
     }
@@ -33,7 +33,6 @@
     "robert-f-trager",
     "kevin-wolf"
   ],
-  "platform": "arXiv",
   "published": "2023-07-06",
   "about": "Argues that highly capable foundation models need government regulation, with initial safety standards for development and deployment",
   "explains": [

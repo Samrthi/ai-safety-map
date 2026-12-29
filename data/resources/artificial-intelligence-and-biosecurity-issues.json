@@ -2,7 +2,7 @@
   "title": "Artificial Intelligence and Biosecurity Issues",
   "links": [
     {
-      "type": "report",
+      "platform": "Congressional Research Service",
       "url": "https://www.everycrsreport.com/files/2026-11-16_IF13269_f79eac1700125cdefb153b4dab9ea70e3218006c.pdf",
       "words": 1801
     }
@@ -10,7 +10,6 @@
   "by": [
     "todd-kuiken"
   ],
-  "platform": "Congressional Research Service",
   "published": "2026-11-16",
   "about": "How AI intersects with biosecurity, covering misuse risks, DNA synthesis screening, and options for Congress",
   "explains": [

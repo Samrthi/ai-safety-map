@@ -2,7 +2,7 @@
   "title": "Timeless Decision Theory",
   "links": [
     {
-      "type": "paper",
+      "platform": "MIRI",
       "url": "https://intelligence.org/files/TDT.pdf",
       "words": 53818
     }
@@ -10,7 +10,6 @@
   "by": [
     "eliezer-yudkowsky"
   ],
-  "platform": "MIRI",
   "published": "2010",
   "about": "Argues that timeless decision theory handles Newcomb and Solomon dilemmas better than causal and evidential theories, and stays reflectively consistent",
   "explains": [

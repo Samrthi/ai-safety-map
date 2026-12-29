@@ -2,12 +2,12 @@
   "title": "Dario Amodei — \"We are near the end of the exponential\"",
   "links": [
     {
-      "type": "podcast",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/dario-amodei-2",
       "minutes": 142
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=n1E9IZfvGMA",
       "minutes": 142
     }
@@ -16,7 +16,6 @@
     "dwarkesh-patel",
     "dario-amodei"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-02-13",
   "about": "Anthropic CEO Dario Amodei on how fast AI is progressing, timelines to a country of geniuses in a data center, and US-China competition",
   "explains": [

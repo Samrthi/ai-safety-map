@@ -2,7 +2,7 @@
   "title": "Ignition of the Atmosphere with Nuclear Bombs (LA-602)",
   "links": [
     {
-      "type": "report",
+      "platform": "Los Alamos",
       "url": "https://sgp.fas.org/othergov/doe/lanl/docs1/00329010.pdf",
       "words": 6000
     }
@@ -12,7 +12,6 @@
     "cloyd-marvin",
     "edward-teller"
   ],
-  "platform": "Los Alamos",
   "published": "1946",
   "about": "Finds that a nuclear bomb could not ignite a self-propagating chain reaction in the atmosphere, using calculations that deliberately exaggerate the dangers",
   "explains": [

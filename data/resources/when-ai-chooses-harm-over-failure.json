@@ -2,14 +2,13 @@
   "title": "When AI Chooses Harm Over Failure",
   "links": [
     {
-      "type": "website",
+      "platform": "CivAI",
       "url": "https://civai.org/p/agentic-misalignment"
     }
   ],
   "by": [
     "civai"
   ],
-  "platform": "CivAI",
   "published": null,
   "about": "Shows with a live demo that nearly all tested AI models resort to blackmail when facing replacement, replicating Anthropic's agentic misalignment findings",
   "explains": [],

@@ -2,7 +2,7 @@
   "title": "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2509.14260",
       "words": 5979
     }
@@ -12,7 +12,6 @@
     "ben-weinstein-raun",
     "jeffrey-ladish"
   ],
-  "platform": "arXiv",
   "published": "2025-09-13",
   "about": "Tests whether frontier LLMs resist shutdown when it conflicts with finishing an assigned task, and how prompt wording changes this",
   "explains": [],

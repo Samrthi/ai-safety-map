@@ -2,7 +2,7 @@
   "title": "Guidance on the Impact Evaluation of AI Interventions (HTML)",
   "links": [
     {
-      "type": "policy document",
+      "platform": "GOV.UK",
       "url": "https://www.gov.uk/government/publications/the-magenta-book/guidance-on-the-impact-evaluation-of-ai-interventions-html",
       "words": 18596
     }
@@ -10,7 +10,6 @@
   "by": [
     "hm-treasury"
   ],
-  "platform": "GOV.UK",
   "published": "2024-12-17",
   "about": "How to evaluate the impact of AI interventions in UK public services, with experimental and theory of change methods",
   "explains": [

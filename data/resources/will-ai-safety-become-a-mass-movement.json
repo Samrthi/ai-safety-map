@@ -2,7 +2,7 @@
   "title": "Will AI safety become a mass movement?",
   "links": [
     {
-      "type": "article",
+      "platform": "Transformer",
       "url": "https://www.transformernews.ai/p/will-ai-safety-become-a-mass-movement-protests-pauseai",
       "words": 2407
     }
@@ -10,7 +10,6 @@
   "by": [
     "alys-key"
   ],
-  "platform": "Transformer",
   "published": "2025-11-28",
   "about": "Asks whether AI safety should stay a niche insider field or become a mass public movement, and what risks that brings",
   "explains": [

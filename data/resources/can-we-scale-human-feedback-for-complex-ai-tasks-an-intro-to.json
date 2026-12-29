@@ -2,7 +2,7 @@
   "title": "Can we scale human feedback for complex AI tasks? An intro to scalable oversight.",
   "links": [
     {
-      "type": "post",
+      "platform": "BlueDot Impact",
       "url": "https://blog.bluedot.org/p/scalable-oversight-intro/",
       "words": 3015
     }
@@ -10,7 +10,6 @@
   "by": [
     "adam-jones"
   ],
-  "platform": "BlueDot Impact",
   "published": "2024-03-18",
   "about": "Explains why human feedback becomes unreliable on complex AI tasks and surveys scalable oversight methods meant to help humans judge AI better",
   "explains": [

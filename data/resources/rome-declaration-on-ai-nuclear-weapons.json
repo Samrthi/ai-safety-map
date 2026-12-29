@@ -2,7 +2,7 @@
   "title": "Rome Declaration on AI & Nuclear Weapons",
   "links": [
     {
-      "type": "open letter",
+      "platform": "Global Nobel Assembly",
       "url": "https://globalnobelassembly.org/rome-declaration",
       "words": 900
     }
@@ -10,7 +10,6 @@
   "by": [
     "global-nobel-laureates-assembly"
   ],
-  "platform": "Global Nobel Assembly",
   "published": "2026-07",
   "about": "Calls for human control over nuclear launch, a treaty against AI in nuclear command, a coordinated slowdown and no unmonitored recursive self-improvement",
   "explains": [],

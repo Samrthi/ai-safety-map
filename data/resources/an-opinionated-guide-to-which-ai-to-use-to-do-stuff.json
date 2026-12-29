@@ -2,7 +2,7 @@
   "title": "An opinionated guide to which AI to use to do stuff",
   "links": [
     {
-      "type": "post",
+      "platform": "One Useful Thing",
       "url": "https://www.oneusefulthing.org/p/an-opinionated-guide-to-which-ai-b22",
       "words": 2378
     }
@@ -10,7 +10,6 @@
   "by": [
     "ethan-mollick"
   ],
-  "platform": "One Useful Thing",
   "published": "2026-07-23",
   "about": "How to choose AI tools for real work, comparing chatbots and agents, computer access, permissions, and prompt-injection risk",
   "explains": [

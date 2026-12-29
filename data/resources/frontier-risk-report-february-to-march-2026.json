@@ -2,7 +2,7 @@
   "title": "Frontier Risk Report (February to March 2026)",
   "links": [
     {
-      "type": "report",
+      "platform": "METR",
       "url": "https://metr.org/blog/2026-05-19-frontier-risk-report",
       "words": 89222
     }
@@ -10,7 +10,6 @@
   "by": [
     "metr"
   ],
-  "platform": "METR",
   "published": "2026-05-19",
   "about": "Assesses whether internal AI agents at frontier developers could start rogue deployments that evade human control",
   "explains": [

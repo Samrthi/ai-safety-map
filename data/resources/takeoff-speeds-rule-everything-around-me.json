@@ -2,7 +2,7 @@
   "title": "Takeoff speeds rule everything around me",
   "links": [
     {
-      "type": "post",
+      "platform": "Planned Obsolescence",
       "url": "https://www.planned-obsolescence.org/p/takeoff-speeds-rule-everything-around",
       "words": 1023
     }
@@ -10,7 +10,6 @@
   "by": [
     "ajeya-cotra"
   ],
-  "platform": "Planned Obsolescence",
   "published": "2026-02-12",
   "about": "Argues that disagreement about AI x-risk is mostly about takeoff speed, the pace at which AI moves from science to the physical world",
   "explains": [

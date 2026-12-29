@@ -2,7 +2,7 @@
   "title": "Open lesson \"Russia Focused on the Future\" (in Russian)",
   "links": [
     {
-      "type": "other",
+      "platform": "President of Russia",
       "url": "http://kremlin.ru/events/president/news/55493",
       "words": 4802
     }
@@ -10,7 +10,6 @@
   "by": [
     "vladimir-putin"
   ],
-  "platform": "President of Russia",
   "published": "2017-09-01",
   "about": "Argues that Russia's future rests on education and technology choices, with brief remarks on AI leadership, drones and job displacement",
   "explains": [

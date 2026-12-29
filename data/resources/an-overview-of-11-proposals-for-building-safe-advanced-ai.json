@@ -2,7 +2,7 @@
   "title": "An overview of 11 proposals for building safe advanced AI",
   "links": [
     {
-      "type": "paper",
+      "platform": "arXiv",
       "url": "https://arxiv.org/abs/2012.07532",
       "words": 11253
     }
@@ -10,7 +10,6 @@
   "by": [
     "evan-hubinger"
   ],
-  "platform": "arXiv",
   "published": "2020-12-04",
   "about": "Compares 11 proposals for building safe advanced AI under current machine learning, scoring each on alignment and competitiveness",
   "explains": [

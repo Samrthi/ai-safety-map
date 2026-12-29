@@ -2,7 +2,7 @@
   "title": "Tort law should be the centerpiece of AI governance",
   "links": [
     {
-      "type": "post",
+      "platform": "LawAI",
       "url": "https://law-ai.org/tort-law-should-be-the-centerpiece-of-ai-governance/",
       "words": 3296
     }
@@ -10,7 +10,6 @@
   "by": [
     "gabriel-weil"
   ],
-  "platform": "LawAI",
   "published": "2024-08-06",
   "about": "Argues that tort liability should be the central tool of frontier AI governance, not administrative regulation",
   "explains": [

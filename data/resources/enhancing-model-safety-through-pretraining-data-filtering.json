@@ -2,7 +2,7 @@
   "title": "Enhancing model safety through pretraining data filtering",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2025/pretraining-data-filtering/",
       "words": 2553
     }
@@ -17,7 +17,6 @@
     "carson-denison",
     "linda-petrini"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2025-08-19",
   "about": "Tests whether removing harmful chemical, biological and nuclear information from pretraining data makes models safer",
   "explains": [

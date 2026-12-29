@@ -2,7 +2,7 @@
   "title": "Geometric Rationality",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/s/4hmf7rdfuXDJkxhfg",
       "words": 12743
     }
@@ -10,7 +10,6 @@
   "by": [
     "scott-garrabrant"
   ],
-  "platform": "LessWrong",
   "published": "2022-11-21",
   "about": "Argues that maximizing expected logarithms, or geometric rationality, beats arithmetic expectation for bargaining, betting and belief updating",
   "explains": [

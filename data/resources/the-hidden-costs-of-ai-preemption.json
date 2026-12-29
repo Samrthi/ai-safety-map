@@ -2,7 +2,7 @@
   "title": "The Hidden Costs of AI Preemption",
   "links": [
     {
-      "type": "article",
+      "platform": "The Regulatory Review",
       "url": "https://www.theregreview.org/2026/10/07/knapp-the-hidden-costs-of-ai-preemption/",
       "words": 1123
     }
@@ -10,7 +10,6 @@
   "by": [
     "noah-knapp"
   ],
-  "platform": "The Regulatory Review",
   "published": "2026-10-07",
   "about": "Argues that Congress should set a federal floor for AI laws that states can exceed, and fund any mandates it places on states",
   "explains": [],

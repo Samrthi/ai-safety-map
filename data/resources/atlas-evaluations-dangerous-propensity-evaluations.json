@@ -2,7 +2,7 @@
   "title": "Dangerous Propensity Evaluations",
   "links": [
     {
-      "type": "learning material",
+      "platform": "AI Safety Atlas",
       "url": "https://ai-safety-atlas.com/chapter/atlas-evaluations/dangerous-propensity-evaluations",
       "words": 3062
     }
@@ -13,7 +13,6 @@
     "charles-martinet",
     "jeanne-salle"
   ],
-  "platform": "AI Safety Atlas",
   "published": "2025",
   "about": "How to measure an AI's default tendencies, such as deception, scheming, sycophancy, and hallucination",
   "explains": [

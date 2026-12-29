@@ -2,7 +2,7 @@
   "title": "Shrinking AGI timelines: a review of expert forecasts",
   "links": [
     {
-      "type": "post",
+      "platform": "80,000 Hours",
       "url": "https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/",
       "words": 1690
     }
@@ -10,7 +10,6 @@
   "by": [
     "benjamin-todd"
   ],
-  "platform": "80,000 Hours",
   "published": "2025-03-21",
   "about": "Reviews expert forecasts for AGI timing and concludes that AGI before 2030 is within expert opinion",
   "explains": [

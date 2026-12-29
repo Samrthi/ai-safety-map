@@ -2,7 +2,7 @@
   "title": "Paris Call for AI Safety and Security",
   "links": [
     {
-      "type": "policy document",
+      "platform": "Élysée",
       "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
       "words": 1079
     }
@@ -10,7 +10,6 @@
   "by": [
     "government-of-france"
   ],
-  "platform": "Élysée",
   "published": "2026-11-09",
   "about": "Argues that frontier AI safety needs shared evaluation standards, accountability, incident reporting and international cooperation",
   "explains": [

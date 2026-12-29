@@ -2,7 +2,7 @@
   "title": "Recommendations for technical AI safety research directions",
   "links": [
     {
-      "type": "post",
+      "platform": "Alignment Science Blog",
       "url": "https://alignment.anthropic.com/2025/recommended-directions",
       "words": 5117
     }
@@ -10,7 +10,6 @@
   "by": [
     "anthropic"
   ],
-  "platform": "Alignment Science Blog",
   "published": "2025-01-10",
   "about": "Open technical AI safety research directions, covering model cognition, chain-of-thought faithfulness, AI control and scalable oversight",
   "explains": [

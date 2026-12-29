@@ -2,12 +2,12 @@
   "title": "What will be scarce?",
   "links": [
     {
-      "type": "post",
+      "platform": "Ghosts of Electricity",
       "url": "https://aleximas.substack.com/p/what-will-be-scarce",
       "words": 5436
     },
     {
-      "type": "podcast",
+      "platform": "Askwho Casts AI",
       "url": "https://askwhocastsai.substack.com/p/what-will-be-scarce-by-alex-imas",
       "minutes": 41
     }
@@ -15,7 +15,6 @@
   "by": [
     "alex-imas"
   ],
-  "platform": null,
   "published": "2026-04-14",
   "about": "Argues that as AI makes goods cheap, work shifts to a relational sector where the human element keeps labor substantial",
   "explains": [],

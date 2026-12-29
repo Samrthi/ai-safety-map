@@ -2,7 +2,7 @@
   "title": "Optimality is the tiger, and agents are its teeth",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/kpPnReyBC54KESiSn/optimality-is-the-tiger-and-agents-are-its-teeth",
       "words": 4784
     }
@@ -10,7 +10,6 @@
   "by": [
     "veedrac"
   ],
-  "platform": "LessWrong",
   "published": "2022-04-02",
   "about": "Argues that AI danger comes from general optimization power, not hidden goals, and that agents are how that power becomes an existential threat",
   "explains": [

@@ -2,7 +2,7 @@
   "title": "Updating beliefs",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m6-lvl2#2-2-updating-beliefs",
       "words": 1039
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-23",
   "about": "How to update beliefs on evidence, covering calibration, forecasting and biases such as motivated reasoning, with some AI risk sources",
   "explains": [

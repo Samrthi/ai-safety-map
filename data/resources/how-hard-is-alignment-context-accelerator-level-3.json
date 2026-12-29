@@ -2,7 +2,7 @@
   "title": "How hard is alignment?",
   "links": [
     {
-      "type": "learning material",
+      "platform": "Lens Academy",
       "url": "https://lensacademy.org/courses/context-accelerator/module/c-acc-m3-lvl3#3-4-how-hard-is-alignment",
       "words": 598
     }
@@ -10,7 +10,6 @@
   "by": [
     "lens-academy"
   ],
-  "platform": "Lens Academy",
   "published": "2026-12-15",
   "about": "Surveys expert views on how hard AI alignment is, from easy to very hard",
   "explains": [

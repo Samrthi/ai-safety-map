@@ -2,12 +2,12 @@
   "title": "The next big breakthrough will be AIs learning on the job",
   "links": [
     {
-      "type": "post",
+      "platform": "Dwarkesh Podcast",
       "url": "https://www.dwarkesh.com/p/the-next-paradigm",
       "words": 3679
     },
     {
-      "type": "video",
+      "platform": "YouTube",
       "url": "https://www.youtube.com/watch?v=20p5-kQXF_Q",
       "minutes": 20
     }
@@ -15,7 +15,6 @@
   "by": [
     "dwarkesh-patel"
   ],
-  "platform": "Dwarkesh Podcast",
   "published": "2026-06-26",
   "about": "Argues that the next breakthrough is AI that keeps learning on the job, because training on verifiable tasks may not generalize to open-ended work",
   "explains": [

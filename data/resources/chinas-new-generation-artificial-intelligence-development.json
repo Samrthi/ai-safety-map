@@ -2,7 +2,7 @@
   "title": "China's New Generation Artificial Intelligence Development Plan (full translation)",
   "links": [
     {
-      "type": "policy document",
+      "platform": "New America",
       "url": "https://www.newamerica.org/insights/full-translation-chinas-new-generation-artificial-intelligence-development-plan-2017/",
       "words": 11800
     }
@@ -10,7 +10,6 @@
   "by": [
     "state-council-of-china"
   ],
-  "platform": "New America",
   "published": "2017",
   "about": "Sets out China's State Council plan to lead the world in AI by 2030, covering research, industry, military-civil integration, ethics and safety oversight",
   "explains": [

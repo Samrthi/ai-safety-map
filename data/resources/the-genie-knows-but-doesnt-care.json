@@ -2,7 +2,7 @@
   "title": "The genie knows, but doesn't care",
   "links": [
     {
-      "type": "post",
+      "platform": "LessWrong",
       "url": "https://www.lesswrong.com/posts/NyFuuKQ8uCEDtd2du/the-genie-knows-but-doesn-t-care",
       "words": 2374
     }
@@ -10,7 +10,6 @@
   "by": [
     "rob-bensinger"
   ],
-  "platform": "LessWrong",
   "published": "2013-09-06",
   "about": "Argues that a superintelligent AI may understand human wishes yet not care, so safe AI needs correct values programmed in before self-modification",
   "explains": [

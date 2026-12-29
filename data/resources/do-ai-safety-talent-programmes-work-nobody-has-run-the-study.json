@@ -2,12 +2,12 @@
   "title": "Do AI safety talent programmes work? Nobody has run the study that would tell us.",
   "links": [
     {
-      "type": "post",
+      "platform": "EA Forum",
       "url": "https://forum.effectivealtruism.org/posts/S5yBGo4fnqm2zKMKj/do-ai-safety-talent-programmes-work-nobody-has-run-the-study",
       "words": 2031
     },
     {
-      "type": "podcast",
+      "platform": "Spotify",
       "url": "https://open.spotify.com/episode/6wmATFrE7gCbEROy9SqpdF",
       "minutes": 13
     }
@@ -15,7 +15,6 @@
   "by": [
     "laura-thomas-walters"
   ],
-  "platform": "EA Forum",
   "published": "2026-09-07",
   "about": "Finds that none of 17 AI safety talent programmes publish counterfactual evidence of impact, and proposes a study design to test them",
   "explains": [

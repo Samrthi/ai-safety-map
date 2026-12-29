@@ -2,7 +2,7 @@
   "title": "Andrew Ng: Why \"Deep Learning\" Is a Mandate for Humans, Not Just Machines",
   "links": [
     {
-      "type": "article",
+      "platform": "WIRED",
       "url": "https://web.archive.org/web/20240220182048/https://www.wired.com/brandlab/2015/05/andrew-ng-deep-learning-mandate-humans-not-just-machines/",
       "words": 1121
     }
@@ -11,7 +11,6 @@
     "andrew-ng",
     "caleb-garling"
   ],
-  "platform": "WIRED",
   "published": "2015-05-05",
   "about": "Andrew Ng's views on near-term AI, deep learning's need for data, self-driving cars and jobs",
   "explains": [
