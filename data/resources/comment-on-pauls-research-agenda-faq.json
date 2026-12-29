@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2018-07-01",
+  "kind": "discussion",
   "about": "Clarifies common confusions about Paul Christiano's alignment agenda, including amplification, distillation, corrigibility and HCH",
   "explains": [
     "scalable-oversight",

@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Why AI chips and compute are a useful target for governance, and how their supply chain allows tracking and control",
   "explains": [
     "compute-governance",

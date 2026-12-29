@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2023-03-08",
+  "kind": "discussion",
   "about": "Argues that transformative AI may arrive soon, robust alignment is unsolved, and safety research should be empirical and varied",
   "explains": [
     "alignment-research",

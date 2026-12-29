@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Why AI goals can differ from what developers intend, including gaming of specifications, scheming, and self-improvement",
   "explains": [
     "misalignment-risk",

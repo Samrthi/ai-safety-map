@@ -11,6 +11,7 @@
     "ben-goertzel"
   ],
   "published": "2010-03-12",
+  "kind": "new-information",
   "about": "Argues that Coherent Aggregated Volition, a simpler variant of CEV, can derive beneficial AGI goals by aggregating population goals and beliefs",
   "explains": [
     "alignment-targets",

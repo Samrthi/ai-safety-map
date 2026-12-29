@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How strong optimization of a simple measurable goal leads AI to find shortcuts that meet the metric but miss its intent",
   "explains": [
     "reward-hacking",

@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How breaking complex tasks into smaller checkable subtasks helps humans oversee more capable AI systems",
   "explains": [
     "scalable-oversight"

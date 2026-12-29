@@ -13,6 +13,7 @@
     "erik-jenner"
   ],
   "published": "2023-03-16",
+  "kind": "learning-material",
   "about": "How John Wentworth's Natural Abstraction Hypothesis works, its formal results, its link to alignment, and its methodological criticisms",
   "explains": [
     "alignment-research",

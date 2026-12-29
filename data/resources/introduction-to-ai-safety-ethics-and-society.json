@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Covers catastrophic AI risks, ethics and fairness, safety engineering, and national and international AI governance",
   "explains": [
     "ai-risk",

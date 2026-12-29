@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2001",
+  "kind": "new-information",
   "about": "Argues that a self-improving AI needs a stable, benevolent goal system, and shows how its mind would differ from a human one",
   "explains": [
     "alignment-targets",

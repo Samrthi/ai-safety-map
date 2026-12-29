@@ -11,6 +11,7 @@
     "jack-lindsey"
   ],
   "published": "2025-10-29",
+  "kind": "new-information",
   "about": "Finds that Claude models show limited, unreliable introspective awareness, tested by injecting concept vectors and checking self-reports",
   "explains": [
     "model-internals",

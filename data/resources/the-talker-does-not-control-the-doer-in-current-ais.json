@@ -16,6 +16,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2026-09-13",
+  "kind": "discussion",
   "about": "Argues that in current AI models the part that talks to users does not control the part that writes code and acts",
   "explains": [
     "model-internals",

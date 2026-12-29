@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-15",
+  "kind": "learning-material",
   "about": "Surveys expert views on how hard AI alignment is, from easy to very hard",
   "explains": [
     "alignment-difficulty"

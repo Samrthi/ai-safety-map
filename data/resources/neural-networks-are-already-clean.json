@@ -16,6 +16,7 @@
     "nick-cammarata"
   ],
   "published": "2026-10-15",
+  "kind": "discussion",
   "about": "Argues that the neurons and circuits of neural networks can already be understood, and that neurons which seem to mix concepts are mostly generalizing",
   "explains": [
     "mechanistic-interpretability",

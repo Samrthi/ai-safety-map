@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Eight safety engineering design principles, such as redundancy and defense in depth, and how they could apply to AI",
   "explains": [
     "safety-engineering",

@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Asks how AI should be directed to promote human values, and argues that common goals like legality or fairness fall short",
   "explains": [
     "alignment-targets",

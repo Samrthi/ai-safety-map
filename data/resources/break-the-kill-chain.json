@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "How to use the kill chain method to split an AI threat into stages, find choke points and block them",
   "explains": [
     "risk-analysis"

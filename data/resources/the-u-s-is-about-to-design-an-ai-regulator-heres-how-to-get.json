@@ -13,6 +13,7 @@
     "kat-duffy"
   ],
   "published": "2026-07-23",
+  "kind": "discussion",
   "about": "How a US FINRA-style, industry-funded body could review frontier AI models before release, and the design questions it must answer",
   "explains": [
     "us-federal-ai-policy",

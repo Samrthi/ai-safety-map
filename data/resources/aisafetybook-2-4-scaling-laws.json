@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How model loss follows power laws with size, data and compute, including the Chinchilla result and the limits of these laws",
   "explains": [
     "scaling-laws",

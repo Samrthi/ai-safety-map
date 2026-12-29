@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "A guided research sprint for newcomers to technical AI safety, building research judgment through projects",
   "explains": [
     "field-building"

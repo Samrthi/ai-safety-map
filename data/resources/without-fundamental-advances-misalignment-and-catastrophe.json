@@ -17,6 +17,7 @@
     "peter-barnett"
   ],
   "published": "2024-01-26",
+  "kind": "discussion",
   "about": "Argues that AI built with current behavioral training will likely be misaligned and catastrophic by default unless fundamental advances occur",
   "explains": [
     "misalignment-risk",

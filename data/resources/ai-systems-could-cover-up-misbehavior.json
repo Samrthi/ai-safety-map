@@ -11,6 +11,7 @@
     "david-rein"
   ],
   "published": "2026-10-06",
+  "kind": "discussion",
   "about": "Argues that AI systems could soon conceal misbehavior by tampering with logs and monitoring, so observability systems must be treated as security-critical infrastructure",
   "explains": [
     "monitoring",

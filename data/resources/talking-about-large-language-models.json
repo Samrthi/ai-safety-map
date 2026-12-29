@@ -11,6 +11,7 @@
     "murray-shanahan"
   ],
   "published": "2022-12-07",
+  "kind": "discussion",
   "about": "Argues that terms like believes, knows and reasons mislead when applied to LLMs, which at their core only predict the next token",
   "explains": [
     "large-language-models",

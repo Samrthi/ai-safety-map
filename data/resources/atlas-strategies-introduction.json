@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Groups AI safety mitigations into misuse, AGI and ASI safety, and socio-technical approaches, and argues for combining them",
   "explains": [
     "ai-risk-mitigation"

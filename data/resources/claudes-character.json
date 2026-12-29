@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2024-06-08",
+  "kind": "new-information",
   "about": "How Claude's character is trained during post-training, and why character counts as a core alignment goal",
   "explains": [
     "personas",

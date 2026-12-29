@@ -15,6 +15,7 @@
     "kate-woolverton"
   ],
   "published": "2023-02-02",
+  "kind": "new-information",
   "about": "Argues that language models can be treated as predictive models, and that careful conditioning could safely elicit useful capabilities",
   "explains": [
     "alignment-research",

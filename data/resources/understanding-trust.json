@@ -13,6 +13,7 @@
     "paul-rapoport"
   ],
   "published": "2025-03-11",
+  "kind": "new-information",
   "about": "Argues that tiling theorems for updateless decision theory can show safety properties persist as agents modify themselves, and sketches results on trust and corrigibility",
   "explains": [
     "agent-foundations",

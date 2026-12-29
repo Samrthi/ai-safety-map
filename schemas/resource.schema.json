@@ -63,12 +63,20 @@
       }
     },
     "published": {
-      "description": "When it was published: YYYY, YYYY-MM or YYYY-MM-DD. null if unknown.",
+      "description": "When it was published, or last updated if it keeps changing: YYYY, YYYY-MM or YYYY-MM-DD. null if unknown.",
       "type": [
         "string",
         "null"
       ],
       "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+    },
+    "kind": {
+      "description": "Whether it brings out something new, discusses something or was made to teach. Left out if it does none of these.",
+      "enum": [
+        "new-information",
+        "discussion",
+        "learning-material"
+      ]
     },
     "about": {
       "description": "One sentence on what it is about.",

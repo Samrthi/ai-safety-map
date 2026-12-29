@@ -13,6 +13,7 @@
     "uzay-girit"
   ],
   "published": "2026-12-01",
+  "kind": "new-information",
   "about": "Reports lessons from investigating unusual agent runs as practice for incident response, including that widely used evaluation harnesses let agent code use the harness's own model access",
   "explains": [
     "rogue-agent-incidents",

@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How systemic factors such as competitive pressure and safety culture cause accidents, and why AI safety needs broad system-level interventions",
   "explains": [
     "organizational-risk",

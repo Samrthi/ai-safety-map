@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Introduces the technical basics of AI, machine learning, deep learning, and scaling laws behind AI risk",
   "explains": [
     "ai-fundamentals",

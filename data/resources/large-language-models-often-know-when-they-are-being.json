@@ -15,6 +15,7 @@
     "marius-hobbhahn"
   ],
   "published": "2025-05-28",
+  "kind": "new-information",
   "about": "Argues that frontier LLMs often recognize evaluation transcripts, which could make safety evaluations unreliable",
   "explains": [
     "situational-awareness",

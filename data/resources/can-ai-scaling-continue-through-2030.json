@@ -17,6 +17,7 @@
     "ege-erdil"
   ],
   "published": "2024-08-20",
+  "kind": "new-information",
   "about": "Forecasts whether AI training compute can keep growing about fourfold per year through 2030, concluding that very large training runs will likely be feasible",
   "explains": [
     "scaling-hypothesis",

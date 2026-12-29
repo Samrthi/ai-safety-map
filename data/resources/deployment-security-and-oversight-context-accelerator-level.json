@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-25",
+  "kind": "learning-material",
   "about": "A guide to securing frontier AI model weights, governing internal model use, safety cases, the US-China race and government AI safety institutes",
   "explains": [
     "internal-deployment",

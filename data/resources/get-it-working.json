@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Practical steps for getting an AI safety course project's code running once and asking for help early",
   "explains": [],
   "comments_on": [],

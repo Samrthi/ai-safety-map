@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Whether AI should satisfy people's revealed, stated, and idealized preferences, and how this relates to wellbeing, ethics, and training methods like RLHF",
   "explains": [
     "alignment-targets",

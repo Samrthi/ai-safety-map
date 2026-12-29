@@ -11,6 +11,7 @@
     "john-wentworth"
   ],
   "published": "2025-11-04",
+  "kind": "discussion",
   "about": "Argues that progress on legible AI safety problems often makes illegible ones worse, with RLHF as the main example",
   "explains": [],
   "comments_on": [

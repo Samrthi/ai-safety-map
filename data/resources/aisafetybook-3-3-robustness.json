@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How AI systems can be gamed or fooled through proxy gaming, adversarial examples, jailbreaks and backdoors",
   "explains": [
     "robustness",

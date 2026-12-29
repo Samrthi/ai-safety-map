@@ -42,6 +42,7 @@
     "dylan-hadfield-menell"
   ],
   "published": "2023-07-27",
+  "kind": "new-information",
   "about": "Surveys open problems and fundamental limits of reinforcement learning from human feedback for finetuning LLMs",
   "explains": [
     "reinforcement-learning-from-human-feedback",

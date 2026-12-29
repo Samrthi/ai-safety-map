@@ -12,6 +12,7 @@
     "thomas-kwa"
   ],
   "published": "2023-05-09",
+  "kind": "new-information",
   "about": "Asks when optimizing a flawed proxy stays useful or becomes catastrophic, depending on the error distribution",
   "explains": [
     "specification-gaming"

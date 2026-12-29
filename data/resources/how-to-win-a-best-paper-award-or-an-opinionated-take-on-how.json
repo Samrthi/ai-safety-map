@@ -11,6 +11,7 @@
     "nicholas-carlini"
   ],
   "published": "2026-03-09",
+  "kind": "learning-material",
   "about": "Advice on doing important ML and security research, covering research taste, collaboration, luck, and writing compelling papers",
   "explains": [
     "research-culture"

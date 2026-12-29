@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Argues for defining AGI by measurable capability and generality, and reviews existing definitions and measures",
   "explains": [
     "agi",

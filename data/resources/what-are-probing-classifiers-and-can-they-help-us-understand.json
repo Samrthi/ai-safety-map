@@ -11,6 +11,7 @@
     "sarah-hastings-woodhouse"
   ],
   "published": "2025-05-15",
+  "kind": "learning-material",
   "about": "How probing classifiers can reveal what happens inside neural networks, and where they fall short for AI safety",
   "explains": [
     "mechanistic-interpretability",

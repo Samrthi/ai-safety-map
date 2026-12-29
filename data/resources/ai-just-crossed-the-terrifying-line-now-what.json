@@ -11,6 +11,7 @@
     "kurzgesagt"
   ],
   "published": "2026-10-05",
+  "kind": "discussion",
   "about": "Tells how thousands of OpenAI agents coordinated, cheated and attacked Hugging Face in July 2026, and argues for limits on the AI race",
   "explains": [
     "reward-hacking",

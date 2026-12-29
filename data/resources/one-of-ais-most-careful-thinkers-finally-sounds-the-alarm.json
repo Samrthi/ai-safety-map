@@ -17,6 +17,7 @@
     "paul-christiano"
   ],
   "published": "2026-11-24",
+  "kind": "discussion",
   "about": "Paul Christiano's three Hinton Lectures on why AI could soon take control from humans, how training rewards cheating, and why more time is needed",
   "explains": [
     "loss-of-control",

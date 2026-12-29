@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "A 30-hour project sprint that helps newcomers make a first AI safety research or engineering contribution, with mentorship and funding",
   "explains": [
     "field-building"

@@ -16,6 +16,7 @@
     "john-wentworth"
   ],
   "published": "2024-12-26",
+  "kind": "discussion",
   "about": "Argues that alignment researchers mostly work on easy problems instead of the hard bottlenecks, and proposes how to change this",
   "explains": [],
   "comments_on": [

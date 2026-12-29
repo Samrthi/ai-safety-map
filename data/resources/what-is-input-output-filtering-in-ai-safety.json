@@ -11,6 +11,7 @@
     "sarah-hastings-woodhouse"
   ],
   "published": "2025-06-12",
+  "kind": "learning-material",
   "about": "How classifiers screen prompts and responses during deployment to block harmful content, and their limits such as jailbreaks",
   "explains": [
     "misuse-prevention"

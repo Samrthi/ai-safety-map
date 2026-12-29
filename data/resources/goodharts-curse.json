@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2016-10-23",
+  "kind": "learning-material",
   "about": "Argues that strongly optimizing a proxy measure systematically seeks out places where it overstates the true value, which makes AI alignment hard",
   "explains": [
     "specification-gaming",

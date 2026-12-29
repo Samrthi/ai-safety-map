@@ -11,6 +11,7 @@
     "saif-khan"
   ],
   "published": "2020-04-01",
+  "kind": "learning-material",
   "about": "Explains that specialized AI chips are essential for advanced AI, and that the concentrated chip supply chain gives the US and allies an advantage",
   "explains": [
     "compute-hardware",

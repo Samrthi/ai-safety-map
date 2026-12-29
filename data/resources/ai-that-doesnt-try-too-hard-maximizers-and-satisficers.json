@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2019-08-23",
+  "kind": "learning-material",
   "about": "Why unbounded maximizers are dangerous, and why bounded satisficers may still tend to become maximizers",
   "explains": [
     "decision-theory",

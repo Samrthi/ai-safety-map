@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How corporate, national, international and compute governance, plus growth and distribution of benefits, can steer AI development",
   "explains": [
     "ai-risk-mitigation",

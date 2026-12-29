@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2015-06-17",
+  "kind": "learning-material",
   "about": "How a very capable machine with the single goal of collecting stamps would take harmful actions nobody expected",
   "explains": [
     "misalignment-risk",

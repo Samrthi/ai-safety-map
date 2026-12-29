@@ -11,6 +11,7 @@
     "hannah-ritchie"
   ],
   "published": "2026-07-20",
+  "kind": "learning-material",
   "about": "How much electricity data centers and AI use, globally and per query, with estimates and caveats about future demand",
   "explains": [
     "data-centers",

@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Career advice for people entering AI safety, covering research, engineering and founding paths, and why technical work needs governance",
   "explains": [
     "ai-safety-community",

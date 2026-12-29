@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How AI systems learn from human feedback, through reward models, RLHF, and related methods, and where this training can fail",
   "explains": [
     "reinforcement-learning-from-human-feedback",

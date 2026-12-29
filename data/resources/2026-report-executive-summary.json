@@ -11,6 +11,7 @@
     "yoshua-bengio"
   ],
   "published": "2026-02-03",
+  "kind": "new-information",
   "about": "How uneven progress in general-purpose AI creates misuse, malfunction and systemic risks, and how these risks are managed",
   "explains": [
     "ai-risk",

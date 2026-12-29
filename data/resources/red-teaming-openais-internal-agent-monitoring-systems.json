@@ -12,6 +12,7 @@
     "adam-kaufman"
   ],
   "published": "2026-10-22",
+  "kind": "new-information",
   "about": "Reports that a pilot red-teaming exercise found novel vulnerabilities in OpenAI's internal misalignment monitoring, and estimates that 75–94% of agentic internal traffic was eligible for monitoring",
   "explains": [
     "red-teaming",

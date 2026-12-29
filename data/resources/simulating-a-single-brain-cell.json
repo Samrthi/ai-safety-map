@@ -11,6 +11,7 @@
     "justin-helps"
   ],
   "published": "2025-09-27",
+  "kind": "learning-material",
   "about": "Explains how a single artificial neuron works and learns by gradient descent, and why one neuron alone cannot solve problems such as XOR",
   "explains": [
     "neural-networks",

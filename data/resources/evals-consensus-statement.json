@@ -11,6 +11,7 @@
     "evals-consensus"
   ],
   "published": "2026",
+  "kind": "new-information",
   "about": "Recommends 27 expert-agreed practices for designing, running, documenting and reporting AI evaluations, drawn from a Delphi process with cross-sector stakeholders",
   "explains": [
     "evaluations",

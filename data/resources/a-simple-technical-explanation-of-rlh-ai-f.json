@@ -11,6 +11,7 @@
     "li-lian-ang"
   ],
   "published": "2024-09-21",
+  "kind": "learning-material",
   "about": "How large language models are refined with human feedback and with AI feedback, and where both fall short",
   "explains": [
     "reinforcement-learning-from-human-feedback",

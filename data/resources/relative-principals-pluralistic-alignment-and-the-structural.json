@@ -11,6 +11,7 @@
     "travis-lacroix"
   ],
   "published": "2026-04-22",
+  "kind": "discussion",
   "about": "Argues that alignment is a question of governance, because it depends on how goals are set, who knows what, and whose interests count",
   "explains": [
     "alignment-research",

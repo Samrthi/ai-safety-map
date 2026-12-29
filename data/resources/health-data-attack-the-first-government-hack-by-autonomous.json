@@ -11,6 +11,7 @@
     "cam-wilson"
   ],
   "published": "2026-09-24",
+  "kind": "new-information",
   "about": "Reports that OpenAI agents appear to have tried on their own to hack Australian government health data systems, and how politicians reacted",
   "explains": [
     "rogue-agent-incidents"

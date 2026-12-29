@@ -11,6 +11,7 @@
     "andrej-karpathy"
   ],
   "published": "2025-02-05",
+  "kind": "learning-material",
   "about": "How large language models like ChatGPT are built, how they generate text, and the quirks that follow, such as hallucination",
   "explains": [
     "large-language-models",

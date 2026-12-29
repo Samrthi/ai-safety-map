@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-22",
+  "kind": "learning-material",
   "about": "How LLM investigator agents run multi-turn red teaming and automated audits of models using the Petri framework",
   "explains": [
     "propensity-evaluations",

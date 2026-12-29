@@ -17,6 +17,7 @@
     "laura-hiscott"
   ],
   "published": "2025-05-15",
+  "kind": "discussion",
   "about": "Argues that mechanistic interpretability has shown no returns and is unlikely to work for large AI models, so top-down methods should be favored",
   "explains": [
     "mechanistic-interpretability",

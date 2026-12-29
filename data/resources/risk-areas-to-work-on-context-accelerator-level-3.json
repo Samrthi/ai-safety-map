@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "A curated reading guide to AI risks in biological attacks, cyberattacks, persuasion and manipulation, and economic effects on jobs and income",
   "explains": [
     "biological-risk",

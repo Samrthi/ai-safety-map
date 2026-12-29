@@ -20,6 +20,7 @@
     "neil-thompson"
   ],
   "published": "2024-08-14",
+  "kind": "new-information",
   "about": "Synthesizes 74 AI risk frameworks into a database of 1,725 risks, organized by causal origin and by harm domain",
   "explains": [
     "ai-risk",

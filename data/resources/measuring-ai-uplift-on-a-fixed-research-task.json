@@ -12,6 +12,7 @@
     "khalid-mahamud"
   ],
   "published": "2026-11-30",
+  "kind": "new-information",
   "about": "Pilots a method for measuring researcher uplift by randomly assigning AI models on one fixed task, finding a 1.8x speed-up with Fable 5 over Opus 4.6",
   "explains": [
     "ai-r-d-automation"

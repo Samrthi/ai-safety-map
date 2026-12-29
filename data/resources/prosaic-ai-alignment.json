@@ -11,6 +11,7 @@
     "paul-christiano"
   ],
   "published": "2018-11-20",
+  "kind": "discussion",
   "about": "Argues that prosaic AGI built from existing deep learning is a plausible near-term risk, and alignment for it should be the top priority",
   "explains": [
     "alignment-research"

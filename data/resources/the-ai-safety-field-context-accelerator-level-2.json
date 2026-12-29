@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-22",
+  "kind": "learning-material",
   "about": "A reading guide to the AI safety field, its organizations, careers, funding, and research venues",
   "explains": [
     "ai-safety-field",

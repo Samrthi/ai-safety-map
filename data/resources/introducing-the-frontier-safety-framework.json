@@ -13,6 +13,7 @@
     "allan-dafoe"
   ],
   "published": "2024-05-17",
+  "kind": "new-information",
   "about": "Describes how Google DeepMind's Frontier Safety Framework sets critical capability levels, early-warning evaluations, and mitigations",
   "explains": [
     "frontier-safety-frameworks"

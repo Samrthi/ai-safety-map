@@ -12,6 +12,7 @@
     "barath-raghavan"
   ],
   "published": "2026-04-26",
+  "kind": "discussion",
   "about": "How Anthropic's Claude Mythos Preview, which can find and exploit software flaws, changes cybersecurity, and how defenders should adapt",
   "explains": [
     "cyber-risk",

@@ -154,7 +154,7 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 
 <header>
   <a href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8.5L11.5 5l9 3.5L29 5v18.5L20.5 27l-9-3.5L3 27zM11.5 5v18.5M20.5 8.5V27"/></svg>AI safety map</a>
-  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a><a href="#people">Orgs &amp; People</a></nav>
+  <nav><a href="#">Map</a><a href="#resources/is:new-information,is:discussion">Resources</a><a href="#collections">Collections</a><a href="#people">Orgs &amp; People</a></nav>
   <button id="light" aria-label="Dark or light"></button>
 </header>
 <section id="tools">
@@ -399,6 +399,7 @@ const has = words => id => {
 // The texts can be filtered by every fact about them. A filter knows what a text has to offer: a key, a name and maybe
 // a page, other names to find it by and a rank in the list. What is chosen stands in the address: resources/KEY,KEY. The key of a topic is its ID.
 const filters = {
+  Kind: { of: id => [resources[id].kind].filter(Boolean).map(kind => ({ key: 'is:' + kind, name: { 'new-information': 'New information', discussion: 'Discussion', 'learning-material': 'Learning material' }[kind] })) },
   Topic: { of: id => topics(id).map(it => ({ key: it, name: entries[it].name, href: '#' + it, also: entries[it].also_known_as })) },
   Collection: { of: id => (chosen[id] ?? []).map(it => ({ key: 'in:' + it, name: lists[it].title, href: '#collections/' + it })) },
   Platform: { of: id => resources[id].links.map(({ platform }) => ({ key: 'on:' + plain(platform).trim().replaceAll(' ', '-'), name: platform })) },
@@ -450,7 +451,7 @@ const library = (words, place) => {
     } })
   }
   return Object.assign([
-    ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')), { className: 'chips' })] : []),
+    ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : []),
     ...table(place, found.map(textRow()), textRow()(texts[0]))
   ], { tools: [make('div', Object.keys(filters).map(panel), { className: 'filters' }), make('p', found.length.toLocaleString('en') + ' resources')] })
 }
@@ -500,7 +501,7 @@ const show = () => {
   const [, , target, nth = 1] = address.split('/'), place = target ? address.split('/', 2).join('/') : address
   const words = plain(typed).trim(), start = place.split('/')[0]
   tab = find[start] ? start : ''
-  for (const a of document.querySelectorAll('header nav a, footer a')) a.ariaCurrent = a.hash.slice(1) == (address == 'about' ? address : tab) ? 'page' : null
+  for (const a of document.querySelectorAll('header nav a, footer a')) a.ariaCurrent = a.hash.slice(1).split('/')[0] == (address == 'about' ? address : tab) ? 'page' : null
   search.value = typed
   // Of all searches only the last one is kept.
   if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: article(find[tab](words.split(' '), place)) }

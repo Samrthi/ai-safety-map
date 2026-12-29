@@ -11,6 +11,7 @@
     "rational-animations"
   ],
   "published": "2026-03-07",
+  "kind": "learning-material",
   "about": "How a weak AI model supervising a stronger one tests whether humans could align superhuman AI",
   "explains": [
     "weak-to-strong-generalization",

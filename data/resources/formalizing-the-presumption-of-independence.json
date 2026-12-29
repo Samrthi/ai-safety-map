@@ -13,6 +13,7 @@
     "mark-xu"
   ],
   "published": "2022-11-12",
+  "kind": "new-information",
   "about": "Argues that a formal heuristic estimator could capture the presumption of independence, allowing defeasible probability estimates for unprovable claims",
   "explains": [
     "alignment-research",

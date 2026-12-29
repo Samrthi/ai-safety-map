@@ -11,6 +11,7 @@
     "aisafety-info"
   ],
   "published": null,
+  "kind": "learning-material",
   "about": "Argues that an AI takeover where misaligned AI keeps control permanently could be irreversibly catastrophic, even causing extinction",
   "explains": [
     "existential-risk",

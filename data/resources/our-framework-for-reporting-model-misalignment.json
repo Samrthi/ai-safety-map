@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2026-12-23",
+  "kind": "new-information",
   "about": "Argues that AI developers should publicly disclose misalignment cases, and presents OpenAI's framework with six initial reports",
   "explains": [
     "incident-reporting",

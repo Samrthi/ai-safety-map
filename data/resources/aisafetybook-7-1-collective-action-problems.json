@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How self-interested agents, including AIs, can jointly produce outcomes none of them wants, and what this means for multi-agent AI risk",
   "explains": [
     "collective-action-problems",

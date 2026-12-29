@@ -16,6 +16,7 @@
     "dwarkesh-patel"
   ],
   "published": "2026-08-07",
+  "kind": "discussion",
   "about": "Predicts how continual learning would change AI, including why checks before deployment and frozen-weight alignment techniques may fail and why labs would deploy earlier",
   "explains": [
     "learning-paradigms"

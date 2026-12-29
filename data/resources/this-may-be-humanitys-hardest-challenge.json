@@ -11,6 +11,7 @@
     "rational-animations"
   ],
   "published": "2026-05-02",
+  "kind": "learning-material",
   "about": "Presents the argument from one book chapter that aligning superintelligence is extremely hard, using analogies to space probes, nuclear reactors and computer security",
   "explains": [
     "alignment-difficulty",

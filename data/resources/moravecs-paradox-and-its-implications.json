@@ -11,6 +11,7 @@
     "ege-erdil"
   ],
   "published": "2024-12-27",
+  "kind": "discussion",
   "about": "Uses Moravec's paradox and evolutionary optimization pressure to predict which human tasks AI will automate first",
   "explains": [
     "capabilities",

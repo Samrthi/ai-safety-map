@@ -11,6 +11,7 @@
     "samuel-marks"
   ],
   "published": "2025-08-04",
+  "kind": "discussion",
   "about": "Argues that alignment auditing should be a numbers-go-up field, measured by auditing agent performance on standard testbeds",
   "explains": [],
   "comments_on": [

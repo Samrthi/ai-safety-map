@@ -22,6 +22,7 @@
     "alyssa-worland"
   ],
   "published": "2025-11-25",
+  "kind": "new-information",
   "about": "Tests 39 frontier open-weight models on biology and chemistry knowledge to judge chemical and biological weapons risk",
   "explains": [
     "biological-risk"

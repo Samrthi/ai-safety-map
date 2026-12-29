@@ -54,6 +54,7 @@
     "iyad-rahwan"
   ],
   "published": "2025-02-19",
+  "kind": "new-information",
   "about": "A taxonomy of risks from multi-agent AI systems, covering miscoordination, conflict, collusion, and seven risk factors",
   "explains": [
     "multi-agent-risks"

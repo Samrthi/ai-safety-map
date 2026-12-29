@@ -14,6 +14,7 @@
     "arthur-conmy"
   ],
   "published": "2025-06-23",
+  "kind": "new-information",
   "about": "Introduces methods to find which sentences in a model's chain-of-thought most shape its reasoning and final answer",
   "explains": [
     "reasoning",

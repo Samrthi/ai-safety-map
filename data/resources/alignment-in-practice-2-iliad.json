@@ -11,6 +11,7 @@
     "garrett-baker"
   ],
   "published": "2026-09-16",
+  "kind": "learning-material",
   "about": "How LLMs are trained, the alignment failures this produces, and how evals and AI control detect and contain them",
   "explains": [
     "post-training",

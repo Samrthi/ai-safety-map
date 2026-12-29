@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-18",
+  "kind": "learning-material",
   "about": "A guided reading path on AI goals, gradual disempowerment, value lock-in, longtermism, s-risks, and AI welfare",
   "explains": [
     "gradual-disempowerment",

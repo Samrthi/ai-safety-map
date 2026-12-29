@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2008-06-23",
+  "kind": "discussion",
   "about": "Argues that intelligence is optimization power and that self-improving AI breaks past patterns, so Singularity growth should not be extrapolated from economic doubling-time graphs",
   "explains": [
     "recursive-self-improvement",

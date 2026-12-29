@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2025-04-15",
+  "kind": "new-information",
   "about": "How OpenAI's safety policy sets risk categories, capability thresholds, and safeguards against severe harms from frontier AI",
   "explains": [
     "frontier-safety-frameworks",

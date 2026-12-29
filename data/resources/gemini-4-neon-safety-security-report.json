@@ -11,6 +11,7 @@
     "google-deepmind"
   ],
   "published": "2026-11",
+  "kind": "new-information",
   "about": "Reports that Gemini 4 Neon matches or exceeds Hydrogen and performs comparably to Carbon on severe misuse and prompt injection, while improving alignment and agentic behavior",
   "explains": [
     "frontier-safety-frameworks",

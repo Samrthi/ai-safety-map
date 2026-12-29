@@ -18,6 +18,7 @@
     "reiner-pope"
   ],
   "published": "2026-04-29",
+  "kind": "learning-material",
   "about": "Reiner Pope works out on a blackboard how frontier language models are trained and served, and how batch size, memory and hardware set their price",
   "explains": [
     "large-language-models",

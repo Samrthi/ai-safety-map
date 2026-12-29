@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Summarizes three open problems in AI safety: instilling values, predicting capabilities, and evaluating AI reliably",
   "explains": [
     "alignment-difficulty",

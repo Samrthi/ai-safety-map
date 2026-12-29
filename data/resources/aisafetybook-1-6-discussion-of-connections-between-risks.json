@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How the four AI risk sources interact and amplify each other, and which mitigation options follow",
   "explains": [
     "ai-risk",

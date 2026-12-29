@@ -11,6 +11,7 @@
     "gary-klein"
   ],
   "published": "2021-01-14",
+  "kind": "learning-material",
   "about": "Describes the pre-mortem method, where a team imagines a plan has failed and lists why, and shows it reduces overconfidence",
   "explains": [
     "safety-engineering",

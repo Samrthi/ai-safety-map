@@ -11,6 +11,7 @@
     "john-wentworth"
   ],
   "published": "2020-08-08",
+  "kind": "discussion",
   "about": "Argues that AI safety cannot rely on humans asking the right questions, so tool AI is not inherently safe",
   "explains": [],
   "comments_on": [

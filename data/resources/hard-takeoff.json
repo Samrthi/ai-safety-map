@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2008-12-02",
+  "kind": "discussion",
   "about": "Argues that recursive self-improvement could make AI progress suddenly fast, a scenario known as AI go FOOM",
   "explains": [
     "ai-takeoff",

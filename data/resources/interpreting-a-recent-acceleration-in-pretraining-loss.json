@@ -13,6 +13,7 @@
     "tom-cunningham"
   ],
   "published": "2026-11-24",
+  "kind": "new-information",
   "about": "Finds that OpenAI's base-model loss has fallen roughly four to ten times faster since early 2026 than from 2022 through 2025, and asks what that implies",
   "explains": [
     "pre-training",

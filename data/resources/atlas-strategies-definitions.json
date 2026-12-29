@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Distinguishes AI safety, AI alignment, AI ethics, and AI control, and explains how each term is used",
   "explains": [
     "alignment-research",

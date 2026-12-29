@@ -34,6 +34,7 @@
     "mark-wildon"
   ],
   "published": "2024-11-07",
+  "kind": "new-information",
   "about": "Introduces a benchmark of unpublished research-level math problems, checked automatically, of which AI models solved less than 2 percent in 2024",
   "explains": [
     "benchmarks",

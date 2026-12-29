@@ -16,6 +16,7 @@
     "dan-mane"
   ],
   "published": "2016-06-21",
+  "kind": "new-information",
   "about": "Argues that accidents from wrong objectives, costly oversight, unsafe exploration and distributional shift are concrete research problems for ML safety",
   "explains": [
     "alignment-research",

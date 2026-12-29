@@ -16,6 +16,7 @@
     "edward-james-young"
   ],
   "published": "2026-11-10",
+  "kind": "discussion",
   "about": "Argues that pre-deployment alignment audits are failing because evaluation awareness and coverage gaps miss misalignment, calling for understanding how AIs are built",
   "explains": [],
   "comments_on": [

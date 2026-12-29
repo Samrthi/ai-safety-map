@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Why AI safety is hard, including opaque models, uncertain risks, difficult measurement, and safety washing that gives false security",
   "explains": [
     "alignment-difficulty",

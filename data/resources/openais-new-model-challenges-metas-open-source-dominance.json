@@ -11,6 +11,7 @@
     "matthew-s-smith"
   ],
   "published": "2025-08-14",
+  "kind": "discussion",
   "about": "Compares OpenAI's open-weight GPT-OSS model with Meta's Llama and Alibaba's Qwen, and argues that open weights are not fully open source",
   "explains": [
     "open-weight-models",

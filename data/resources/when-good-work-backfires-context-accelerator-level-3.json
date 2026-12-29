@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "A reading guide on how AI safety work and research can backfire by speeding up AI or causing harm",
   "explains": [
     "collective-action-problems",

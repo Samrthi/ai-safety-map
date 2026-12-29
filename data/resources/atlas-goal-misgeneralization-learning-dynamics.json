@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How training dynamics, such as loss landscapes and inductive biases, determine which goals a model learns",
   "explains": [
     "generalization",

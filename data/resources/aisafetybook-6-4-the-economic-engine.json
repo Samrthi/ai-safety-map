@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Argues that leaving AI development to market forces risks harmful side effects such as market failures and inequality, and that AI should serve broader human values",
   "explains": [
     "economic-disruption",

@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Prompts the reader to pick an action plan for helping AI safety, noting few people work full-time on steering AGI",
   "explains": [
     "ai-safety-community"

@@ -10,6 +10,7 @@
     "thomas-schelling"
   ],
   "published": "1978",
+  "kind": "new-information",
   "about": "Shows how small, individually reasonable choices add up to large unintended group outcomes, such as slight neighbour preferences producing full segregation",
   "explains": [
     "collective-action-problems"

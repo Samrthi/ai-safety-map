@@ -12,6 +12,7 @@
     "isabel-juniewicz"
   ],
   "published": "2026-10-27",
+  "kind": "new-information",
   "about": "Estimates how much AI compute reached each country from 2022 to 2026, using customs records and H100 equivalents",
   "explains": [
     "semiconductor-supply-chain"

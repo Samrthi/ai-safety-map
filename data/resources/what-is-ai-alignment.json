@@ -16,6 +16,7 @@
     "adam-jones"
   ],
   "published": "2024-03-01",
+  "kind": "learning-material",
   "about": "What AI alignment means, how outer and inner alignment differ, and how it relates to capabilities and governance",
   "explains": [
     "alignment-research",

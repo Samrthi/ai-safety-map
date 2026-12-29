@@ -18,6 +18,7 @@
     "jensen-huang"
   ],
   "published": "2026-04-15",
+  "kind": "discussion",
   "about": "Nvidia's chief argues against export controls on AI chips to China, answers Dwarkesh's cyber-offense concern, and discusses supply-chain bottlenecks and competition from TPUs",
   "explains": [
     "semiconductor-supply-chain",

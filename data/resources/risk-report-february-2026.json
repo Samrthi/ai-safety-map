@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-02",
+  "kind": "new-information",
   "about": "Anthropic's February 2026 risk report assesses catastrophic risks from its Claude models, including sabotage, automated AI R&D, and chemical and biological misuse",
   "explains": [
     "risk-assessment",

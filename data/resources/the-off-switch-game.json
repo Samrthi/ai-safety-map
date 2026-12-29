@@ -14,6 +14,7 @@
     "stuart-russell"
   ],
   "published": "2016-11-24",
+  "kind": "new-information",
   "about": "Argues that a robot unsure of what humans want will allow itself to be switched off, shown in a formal game",
   "explains": [
     "corrigibility"

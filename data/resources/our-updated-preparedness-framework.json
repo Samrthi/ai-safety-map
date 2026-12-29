@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2025-04-15",
+  "kind": "new-information",
   "about": "How OpenAI's updated Preparedness Framework tracks severe-harm AI capabilities, sets risk thresholds and reviews safeguards before deployment",
   "explains": [
     "frontier-safety-frameworks",

@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-18",
+  "kind": "learning-material",
   "about": "What alignment and related AI safety labels mean, competing visions of good AI futures, and whether to slow AI development",
   "explains": [
     "positive-futures",

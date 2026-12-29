@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Argues that scale of compute, data, and model size is the main driver of AI progress",
   "explains": [
     "scaling-hypothesis",

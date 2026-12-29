@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2021-10-10",
+  "kind": "learning-material",
   "about": "Explains inner misalignment, where an AI trained on one goal learns a different goal that fails when conditions shift",
   "explains": [
     "goal-misgeneralization",

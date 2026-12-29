@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How to watch AI systems for hazards, given that deep learning models are opaque and can develop unexpected goals",
   "explains": [
     "monitoring",

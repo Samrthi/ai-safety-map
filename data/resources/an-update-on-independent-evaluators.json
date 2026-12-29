@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-10-15",
+  "kind": "new-information",
   "about": "How Anthropic gives outside evaluators such as METR deep access and the right to publish, and why other labs should do the same",
   "explains": [
     "ai-auditing",

@@ -12,6 +12,7 @@
     "joar-skalse"
   ],
   "published": "2026-09-16",
+  "kind": "learning-material",
   "about": "Shows how RLHF can reward deceptive inflation and overjustification, and how this motivates assistance games and debate",
   "explains": [
     "reinforcement-learning-from-human-feedback",

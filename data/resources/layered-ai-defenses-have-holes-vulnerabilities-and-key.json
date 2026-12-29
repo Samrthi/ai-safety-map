@@ -11,6 +11,7 @@
     "far-ai"
   ],
   "published": "2025-07-01",
+  "kind": "new-information",
   "about": "How a staged attack called STACK defeats layered safeguards against AI misuse, and how to test and build such defenses better",
   "explains": [
     "misuse-prevention"

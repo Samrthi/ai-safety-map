@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2025-09-29",
+  "kind": "learning-material",
   "about": "How to curate the limited context an AI agent sees, using compaction, note-taking and sub-agents",
   "explains": [
     "scaffolding",

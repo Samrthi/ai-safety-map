@@ -11,6 +11,7 @@
     "samuel-r-bowman"
   ],
   "published": "2025-04-23",
+  "kind": "discussion",
   "about": "Argues that early AGI misalignment can be caught and corrected through iterated audits and monitoring, without fully solving alignment",
   "explains": [
     "alignment-research",

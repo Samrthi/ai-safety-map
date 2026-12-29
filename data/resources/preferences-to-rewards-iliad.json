@@ -11,6 +11,7 @@
     "fernando-e-rosas"
   ],
   "published": "2026-08-24",
+  "kind": "learning-material",
   "about": "How preferences over trajectories lead to utility and to the reward and discount form used in reinforcement learning",
   "explains": [
     "decision-theory",

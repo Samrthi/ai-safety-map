@@ -11,6 +11,7 @@
     "w-ross-ashby"
   ],
   "published": "1970-10",
+  "kind": "new-information",
   "about": "Proves that the simplest regulator that controls a system as well as possible must be a model of that system",
   "explains": [
     "agent-foundations"

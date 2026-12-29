@@ -11,6 +11,7 @@
     "larry-hardesty"
   ],
   "published": "2017-04-14",
+  "kind": "learning-material",
   "about": "How neural networks, the technique behind deep learning, work, their history, and their open problems",
   "explains": [
     "neural-networks",

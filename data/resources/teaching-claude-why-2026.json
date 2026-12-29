@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-05-08",
+  "kind": "new-information",
   "about": "Finds that training on the evaluation itself generalizes poorly, while teaching constitutional principles and ethical reasoning generalizes better and persists through RL",
   "explains": [
     "post-training",

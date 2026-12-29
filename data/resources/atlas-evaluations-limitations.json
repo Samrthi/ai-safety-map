@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Why AI evaluations can show risks but not prove their absence, and why negative results are hard to interpret",
   "explains": [
     "evaluation-validity",

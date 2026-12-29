@@ -11,6 +11,7 @@
     "zach-furman"
   ],
   "published": "2026-11-27",
+  "kind": "learning-material",
   "about": "Why deep networks work, covering approximation, generalization and optimization puzzles, and why understanding them matters for AI safety",
   "explains": [
     "neural-networks",

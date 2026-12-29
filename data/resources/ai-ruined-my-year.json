@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2024-05-31",
+  "kind": "discussion",
   "about": "A 2023 review of how AI safety went mainstream, from GPT-4's deceptive behaviour to government responses",
   "explains": [
     "history-of-ai-safety",

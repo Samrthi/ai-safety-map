@@ -16,6 +16,7 @@
     "daniel-kokotajlo"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Summarizes Plan A, a proposal to delay superintelligence until it is confirmed safe, backed by compute tracking and verification",
   "explains": [
     "pacing",

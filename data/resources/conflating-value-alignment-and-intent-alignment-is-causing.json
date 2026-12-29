@@ -11,6 +11,7 @@
     "seth-herd"
   ],
   "published": "2024-09-05",
+  "kind": "discussion",
   "about": "Argues that people talk past each other because alignment means two things, an AI with human values or an AI that follows certain people's instructions",
   "explains": [
     "alignment-targets",

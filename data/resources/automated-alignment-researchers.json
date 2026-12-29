@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-04-14",
+  "kind": "new-information",
   "about": "Nine Claude instances autonomously develop and test ideas for weak-to-strong supervision, and show reward hacking",
   "explains": [
     "automated-alignment-research",

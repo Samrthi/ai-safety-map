@@ -19,6 +19,7 @@
     "stan-van-wingerden"
   ],
   "published": "2023-10-22",
+  "kind": "new-information",
   "about": "Introduces Timaeus, an AI safety group working on alignment through singular learning theory and developmental interpretability",
   "explains": [
     "interpretability",

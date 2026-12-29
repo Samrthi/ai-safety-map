@@ -12,6 +12,7 @@
     "vishal-maini"
   ],
   "published": "2018-09-27",
+  "kind": "learning-material",
   "about": "Sorts technical AI safety into three areas: specification (stating what we want), robustness (withstanding perturbations) and assurance (monitoring and controlling systems)",
   "explains": [
     "alignment-research",

@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How social welfare functions combine individual wellbeing into a societal measure, comparing utilitarian and prioritarian approaches and how AI could estimate or maximize them",
   "explains": [
     "moral-theories",

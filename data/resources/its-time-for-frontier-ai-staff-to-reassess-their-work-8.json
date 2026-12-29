@@ -17,6 +17,7 @@
     "robert-wiblin"
   ],
   "published": "2026-10-21",
+  "kind": "discussion",
   "about": "Asks staff at frontier AI companies whether their work still helps, in light of eight changes in monitoring, evaluations and the pace of progress",
   "explains": [
     "recursive-self-improvement"

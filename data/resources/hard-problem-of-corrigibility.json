@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2016-05-18",
+  "kind": "learning-material",
   "about": "Argues that corrigibility means building an agent that reasons as if its own reasoning is incomplete and open to correction, which is hard to verify",
   "explains": [
     "corrigibility"

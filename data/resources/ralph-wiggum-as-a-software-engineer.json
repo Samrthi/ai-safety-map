@@ -11,6 +11,7 @@
     "geoffrey-huntley"
   ],
   "published": "2025-07-14",
+  "kind": "new-information",
   "about": "How the Ralph technique runs a coding agent in a bash loop on a fixed prompt to build software autonomously",
   "explains": [
     "ai-agents",

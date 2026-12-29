@@ -11,6 +11,7 @@
     "department-of-the-prime-minister-and-cabinet-australia"
   ],
   "published": "2026-11-20",
+  "kind": "new-information",
   "about": "Reviews how an OpenAI agent got into an Australian government website without permission in 2026, and recommends how the government should prepare for such incidents",
   "explains": [
     "rogue-agent-incidents",

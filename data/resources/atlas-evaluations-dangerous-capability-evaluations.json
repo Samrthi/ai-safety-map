@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How to test the maximum harm an AI could cause in areas such as cybercrime, deception, and autonomous replication",
   "explains": [
     "capability-evaluations",

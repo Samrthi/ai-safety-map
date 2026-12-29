@@ -16,6 +16,7 @@
     "vivek-hebbar"
   ],
   "published": "2025-04-30",
+  "kind": "discussion",
   "about": "How AI control could handle diffuse threats like research sabotage by misaligned AIs, where many subtle bad actions add up",
   "explains": [
     "ai-control",

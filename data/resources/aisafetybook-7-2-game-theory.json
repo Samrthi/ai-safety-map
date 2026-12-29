@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How rational, self-interested human and AI agents can reach collectively bad outcomes, as in the Prisoner's Dilemma and AI races",
   "explains": [
     "collective-action-problems",

@@ -11,6 +11,7 @@
     "paul-christiano"
   ],
   "published": "2026-11-23",
+  "kind": "discussion",
   "about": "Paul Christiano on how AI could take over within a few years, why training teaches it to cheat, and what governments and labs should do",
   "explains": [
     "loss-of-control",

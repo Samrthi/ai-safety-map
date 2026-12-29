@@ -16,6 +16,7 @@
     "ryan-greenblatt"
   ],
   "published": "2025-10-10",
+  "kind": "new-information",
   "about": "Proposes building weak schemers to test detection and mitigation, then raising their capability step by step",
   "explains": [
     "scheming",

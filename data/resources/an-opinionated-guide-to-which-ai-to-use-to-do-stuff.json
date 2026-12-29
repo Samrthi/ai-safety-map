@@ -11,6 +11,7 @@
     "ethan-mollick"
   ],
   "published": "2026-07-23",
+  "kind": "learning-material",
   "about": "How to choose AI tools for real work, comparing chatbots and agents, computer access, permissions, and prompt-injection risk",
   "explains": [
     "ai-agents",

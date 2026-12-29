@@ -18,6 +18,7 @@
     "noam-brown"
   ],
   "published": "2026-09-17",
+  "kind": "discussion",
   "about": "An OpenAI researcher discusses agent swarms, what math progress implies for automating AI research, degrading chains of thought, and how to tell when alignment is solved",
   "explains": [
     "recursive-self-improvement",

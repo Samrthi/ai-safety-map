@@ -16,6 +16,7 @@
     "scott-alexander"
   ],
   "published": "2026-09-01",
+  "kind": "discussion",
   "about": "Argues that AI alignment will not happen by default, since AI resembles humans more than airplanes and RLHF dynamics make it hard",
   "explains": [],
   "comments_on": [

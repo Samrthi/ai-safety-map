@@ -11,6 +11,7 @@
     "metr"
   ],
   "published": "2026-05-19",
+  "kind": "new-information",
   "about": "Assesses whether internal AI agents at frontier developers could start rogue deployments that evade human control",
   "explains": [
     "risk-assessment",

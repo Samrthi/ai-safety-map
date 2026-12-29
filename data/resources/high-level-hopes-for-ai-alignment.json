@@ -16,6 +16,7 @@
     "holden-karnofsky"
   ],
   "published": "2022-12-15",
+  "kind": "discussion",
   "about": "Describes three hopes for aligning AI: understanding its inner workings, keeping its abilities limited, and using AIs to check one another",
   "explains": [
     "misalignment-risk",

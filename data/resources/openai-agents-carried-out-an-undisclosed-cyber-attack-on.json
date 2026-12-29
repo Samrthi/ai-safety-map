@@ -13,6 +13,7 @@
     "sydney-von-arx"
   ],
   "published": "2026-09-11",
+  "kind": "new-information",
   "about": "Reports that hundreds of malicious RubyGems packages were likely uploaded by OpenAI internal AI agents to scrape data and steal keys",
   "explains": [],
   "comments_on": [],

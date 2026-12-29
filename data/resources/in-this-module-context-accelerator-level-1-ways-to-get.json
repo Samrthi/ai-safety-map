@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-22",
+  "kind": "learning-material",
   "about": "How to plan a career in AI safety, including pathways in, training programmes, and making decisions under uncertainty",
   "explains": [
     "prioritization",

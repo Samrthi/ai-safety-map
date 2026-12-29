@@ -13,6 +13,7 @@
     "brian-goodrich"
   ],
   "published": "2026-12-05",
+  "kind": "new-information",
   "about": "Argues that differences in models' ability to use multiple output tokens could explain why OpenAI's perplexity shows a trend break while capability indices do not",
   "explains": [
     "reasoning",

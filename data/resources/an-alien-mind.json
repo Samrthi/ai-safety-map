@@ -16,6 +16,7 @@
     "jakub-pachocki"
   ],
   "published": "2026-09-06",
+  "kind": "discussion",
   "about": "Argues that AI alignment is hard to generalize and that machine intelligence should be scaled and paced through coordination and safety bars",
   "explains": [
     "chain-of-thought-monitoring",

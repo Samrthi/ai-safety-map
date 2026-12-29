@@ -11,6 +11,7 @@
     "meta"
   ],
   "published": "2026-10",
+  "kind": "new-information",
   "about": "Meta's safety framework setting catastrophic-risk thresholds for frontier models and the evaluation and governance steps before release",
   "explains": [
     "frontier-safety-frameworks",

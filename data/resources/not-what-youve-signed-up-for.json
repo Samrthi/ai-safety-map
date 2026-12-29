@@ -16,6 +16,7 @@
     "mario-fritz"
   ],
   "published": "2023-02-23",
+  "kind": "new-information",
   "about": "Argues that attackers can hijack LLM-integrated applications through indirect prompt injection hidden in retrieved data, and maps the threats",
   "explains": [
     "prompt-injection",

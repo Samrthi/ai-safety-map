@@ -15,6 +15,7 @@
     "simon-osindero"
   ],
   "published": "2025-12-18",
+  "kind": "new-information",
   "about": "Argues that AGI may first appear as a patchwork of sub-AGI agents, and proposes a market-based sandbox to govern their interactions safely",
   "explains": [
     "multi-agent-alignment",

@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2024-12-19",
+  "kind": "learning-material",
   "about": "How to build effective LLM agents with composable patterns, and how workflows differ from autonomous agents",
   "explains": [
     "ai-agents",

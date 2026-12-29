@@ -11,6 +11,7 @@
     "john-wentworth"
   ],
   "published": "2023-03-09",
+  "kind": "discussion",
   "about": "Argues that outsourcing alignment research to AI is limited by the human's own lack of understanding, so people need alignment expertise first",
   "explains": [],
   "comments_on": [

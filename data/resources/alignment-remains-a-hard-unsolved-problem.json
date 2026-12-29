@@ -16,6 +16,7 @@
     "evan-hubinger"
   ],
   "published": "2025-11-27",
+  "kind": "discussion",
   "about": "Argues that alignment is still a hard unsolved problem, even though current models are fairly well aligned",
   "explains": [
     "alignment-difficulty",

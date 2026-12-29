@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2024-05-21",
+  "kind": "new-information",
   "about": "How dictionary learning found millions of interpretable features in Claude 3.0 Sonnet and changed model behavior",
   "explains": [
     "sparse-autoencoders",

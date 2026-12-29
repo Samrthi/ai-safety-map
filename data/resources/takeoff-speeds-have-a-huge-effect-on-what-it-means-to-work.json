@@ -11,6 +11,7 @@
     "buck-shlegeris"
   ],
   "published": "2022-04-13",
+  "kind": "discussion",
   "about": "Argues that whether AI is a major force before AGI changes what x-risk researchers should work on, including prosaic alignment",
   "explains": [
     "ai-takeoff"

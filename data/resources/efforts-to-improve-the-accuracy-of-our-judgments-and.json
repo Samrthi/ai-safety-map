@@ -11,6 +11,7 @@
     "luke-muehlhauser"
   ],
   "published": "2016-10-25",
+  "kind": "learning-material",
   "about": "How to improve the accuracy of human judgments and forecasts, through calibration and debiasing",
   "explains": [
     "forecasting",

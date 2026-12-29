@@ -11,6 +11,7 @@
     "josh-you"
   ],
   "published": "2025-10-10",
+  "kind": "new-information",
   "about": "Estimates how OpenAI's 2024 compute was split between inference and R&D, and how much R&D went to experiments rather than final training runs",
   "explains": [],
   "comments_on": [],

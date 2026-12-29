@@ -12,6 +12,7 @@
     "girish-sastry"
   ],
   "published": "2025-08-11",
+  "kind": "discussion",
   "about": "Argues that AI can cheaply translate C and C++ into memory-safe Rust, and proposes a funded nonprofit to harden open-source libraries",
   "explains": [
     "cyber-defense"

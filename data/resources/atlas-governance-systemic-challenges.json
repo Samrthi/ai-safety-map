@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "The systemic challenges facing AI governance, such as race dynamics, spreading capabilities, and power concentrated in few actors",
   "explains": [
     "ai-race-dynamics",

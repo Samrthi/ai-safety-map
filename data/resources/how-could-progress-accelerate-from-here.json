@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Asks whether AI automating AI research could create a feedback loop, an intelligence explosion, and how fast it could run",
   "explains": [
     "intelligence-explosion",

@@ -11,6 +11,7 @@
     "luke-muehlhauser"
   ],
   "published": "2017-12-01",
+  "kind": "learning-material",
   "about": "How analysts should write so readers can judge the evidence and update, including how to express confidence in claims",
   "explains": [
     "epistemics",

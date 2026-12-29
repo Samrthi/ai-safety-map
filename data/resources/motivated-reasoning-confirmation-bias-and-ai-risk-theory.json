@@ -11,6 +11,7 @@
     "seth-herd"
   ],
   "published": "2026-05-05",
+  "kind": "discussion",
   "about": "How motivated reasoning and confirmation bias distort expert thinking about AI alignment and risk, and how to remedy them",
   "explains": [
     "cognitive-biases"

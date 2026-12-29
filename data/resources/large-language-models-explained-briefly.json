@@ -16,6 +16,7 @@
     "grant-sanderson"
   ],
   "published": "2024-11-20",
+  "kind": "learning-material",
   "about": "Explains how large language models work, from next-word prediction and training on internet text to attention and RLHF",
   "explains": [
     "large-language-models",

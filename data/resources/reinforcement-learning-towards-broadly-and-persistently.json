@@ -18,6 +18,7 @@
     "karan-singhal"
   ],
   "published": "2026-06-22",
+  "kind": "new-information",
   "about": "Tests whether reinforcement learning on beneficial traits makes alignment generalize, resist harmful finetuning, and leave models monitorable",
   "explains": [
     "reinforcement-learning",

@@ -11,6 +11,7 @@
     "stephen-casper"
   ],
   "published": "2023-02-09",
+  "kind": "discussion",
   "about": "Argues that interpretability research should take an engineering approach, and critiques mechanistic interpretability and evaluation practices",
   "explains": [
     "interpretability",

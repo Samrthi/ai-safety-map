@@ -11,6 +11,7 @@
     "sophie-williams"
   ],
   "published": "2026-06-04",
+  "kind": "discussion",
   "about": "Argues that Google DeepMind's updated safety framework still has gaps in governance and external accountability",
   "explains": [
     "frontier-safety-frameworks",

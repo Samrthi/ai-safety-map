@@ -16,6 +16,7 @@
     "david-farhi"
   ],
   "published": "2025-03-10",
+  "kind": "new-information",
   "about": "Shows that an LLM monitor can catch reasoning models exploiting coding tasks by reading their chains of thought, and that penalizing bad thoughts hides intent",
   "explains": [
     "reward-hacking"

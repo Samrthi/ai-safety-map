@@ -10,6 +10,7 @@
     "yashvardhan-sharma"
   ],
   "published": null,
+  "kind": "learning-material",
   "about": "How the AI chip supply chain works, from design software to fabs and packaging, and who controls each stage",
   "explains": [
     "semiconductor-supply-chain",

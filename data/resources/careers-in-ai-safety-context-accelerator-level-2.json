@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "A reading list of accounts and advice on building a career in AI safety across research, policy, security, operations and training programs",
   "explains": [
     "field-building",

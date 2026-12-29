@@ -11,6 +11,7 @@
     "rational-animations"
   ],
   "published": "2025-11-15",
+  "kind": "discussion",
   "about": "Argues that AI benchmarks should be designed and reported like tests in cognitive science, with Clever Hans as a warning that scores can mislead",
   "explains": [
     "evaluation-validity",

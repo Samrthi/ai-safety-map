@@ -11,6 +11,7 @@
     "andy-jones"
   ],
   "published": "2021-11-23",
+  "kind": "discussion",
   "about": "Argues that AI safety labs lack great software engineers, and describes which engineers they need",
   "explains": [
     "field-building",

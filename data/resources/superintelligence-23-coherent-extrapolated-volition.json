@@ -11,6 +11,7 @@
     "katja-grace"
   ],
   "published": "2015-02-17",
+  "kind": "learning-material",
   "about": "Explains Coherent Extrapolated Volition, a proposal for AI to carry out what humanity would want after idealized reflection, and its critiques",
   "explains": [
     "alignment-targets",

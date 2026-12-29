@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2023-07-05",
+  "kind": "new-information",
   "about": "Argues that current alignment methods like RLHF cannot scale to superintelligence, and announces a team to build an automated alignment researcher",
   "explains": [
     "automated-alignment-research",

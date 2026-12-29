@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How deception, power-seeking, and techniques like RLHF and unlearning affect whether AI systems can be kept controllable",
   "explains": [
     "deception",

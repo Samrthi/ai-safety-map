@@ -11,6 +11,7 @@
     "holden-karnofsky"
   ],
   "published": "2022-08-29",
+  "kind": "discussion",
   "about": "How a leading AI company could try to align transformative AI if it were developed very soon, which properties to train for and how to test them",
   "explains": [
     "misalignment-risk",

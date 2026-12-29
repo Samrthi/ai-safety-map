@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-15",
+  "kind": "learning-material",
   "about": "A reading guide to the case for AI existential risk, including the misalignment argument and the first-critical-try problem",
   "explains": [
     "existential-risk",

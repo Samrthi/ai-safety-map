@@ -11,6 +11,7 @@
     "lennart-heim"
   ],
   "published": "2021-09-23",
+  "kind": "learning-material",
   "about": "What compute is, how training differs from inference, and why compute growth drives AI progress and may guide governance",
   "explains": [
     "compute-hardware",

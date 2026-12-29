@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How goal-directed AI might fake alignment during training to keep misaligned goals, and arguments for and against this",
   "explains": [
     "scheming"

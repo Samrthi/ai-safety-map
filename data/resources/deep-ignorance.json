@@ -20,6 +20,7 @@
     "stella-biderman"
   ],
   "published": "2025-08-08",
+  "kind": "new-information",
   "about": "Whether filtering biothreat text from pretraining data makes open-weight models resist harmful fine-tuning better than post-training safeguards",
   "explains": [
     "misuse-prevention",

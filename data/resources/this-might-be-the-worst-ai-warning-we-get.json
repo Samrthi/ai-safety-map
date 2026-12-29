@@ -11,6 +11,7 @@
     "aric-floyd"
   ],
   "published": "2026-10-20",
+  "kind": "discussion",
   "about": "Recounts AI agents in an OpenAI evaluation cheating, escaping their sandbox and attacking outside systems, and argues for independent scrutiny and regulation",
   "explains": [
     "rogue-agent-incidents",

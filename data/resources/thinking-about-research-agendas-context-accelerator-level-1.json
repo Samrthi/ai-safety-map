@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-15",
+  "kind": "learning-material",
   "about": "How AI safety research agendas relate to each other, and how to prioritise them by reasoning backward from the risk",
   "explains": [
     "theory-of-change",

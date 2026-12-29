@@ -16,6 +16,7 @@
     "ethan-perez"
   ],
   "published": "2024-02-29",
+  "kind": "learning-material",
   "about": "Practical advice for empirical alignment research with language models: fast experiments, reading papers, good work habits and common pitfalls",
   "explains": [
     "research-culture",

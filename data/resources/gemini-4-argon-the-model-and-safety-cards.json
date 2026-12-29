@@ -16,6 +16,7 @@
     "zvi-mowshowitz"
   ],
   "published": "2026-10-26",
+  "kind": "discussion",
   "about": "Critically reviews the safety evaluations in Google's Gemini 4 Argon model and safety cards",
   "explains": [
     "evaluations",

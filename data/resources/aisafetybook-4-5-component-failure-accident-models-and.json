@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Accident models like Swiss cheese and fault trees for finding AI risks, and why they fall short for complex systems",
   "explains": [
     "organizational-risk",

@@ -11,6 +11,7 @@
     "joe-carlsmith"
   ],
   "published": "2023-11-15",
+  "kind": "new-information",
   "about": "Asks whether advanced AIs that act well in training will fake alignment to gain power later, and weighs the arguments for and against",
   "explains": [
     "scheming",

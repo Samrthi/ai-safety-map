@@ -10,6 +10,7 @@
     "robert-axelrod"
   ],
   "published": "1984",
+  "kind": "new-information",
   "about": "How cooperation can emerge from selfish strategies, using the Prisoner's Dilemma tournament and Tit for Tat",
   "explains": [
     "collective-action-problems"

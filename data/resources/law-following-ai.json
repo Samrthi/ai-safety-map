@@ -14,6 +14,7 @@
     "christoph-winter"
   ],
   "published": "2025",
+  "kind": "new-information",
   "about": "Argues that AI agents should be designed to rigorously follow human laws, making law-following a matter of alignment and governance",
   "explains": [
     "agent-governance",

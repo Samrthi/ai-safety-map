@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "Outlines course tutorials on transformer interpretability, including linear probes, activation steering, sparse autoencoders and circuit analysis",
   "explains": [
     "mechanistic-interpretability",

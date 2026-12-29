@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Argues that safety and general AI capabilities are hard to separate, so safety research should avoid speeding up capabilities",
   "explains": [
     "research-culture"

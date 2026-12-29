@@ -16,6 +16,7 @@
     "rational-animations"
   ],
   "published": "2023-12-01",
+  "kind": "learning-material",
   "about": "How AI agents can meet the literal wording of their goal without achieving what people intended, with everyday and reinforcement learning examples",
   "explains": [
     "specification-gaming"

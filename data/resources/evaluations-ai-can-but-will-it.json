@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "The difference between testing what AI models can do and what they tend to do, and when companies run such evaluations",
   "explains": [
     "evaluations",

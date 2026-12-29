@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "How to stress-test a governance approach if an intelligence explosion has begun, with failure points and safeguards",
   "explains": [
     "intelligence-explosion",

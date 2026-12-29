@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How dangerous AI capabilities lead to misuse, misalignment and systemic risks, and how these risks overlap",
   "explains": [
     "ai-risk"

@@ -12,6 +12,7 @@
     "government-of-south-korea"
   ],
   "published": "2024-05-21",
+  "kind": "new-information",
   "about": "Voluntary commitments by frontier AI developers to assess and manage severe risks, set thresholds, and publish safety frameworks",
   "explains": [
     "frontier-safety-frameworks",

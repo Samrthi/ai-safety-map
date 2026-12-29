@@ -16,6 +16,7 @@
     "satya-nitta"
   ],
   "published": "2026-06-06",
+  "kind": "new-information",
   "about": "Argues that safety tests for autonomous agents must run over long horizons and in multi-agent groups, presenting a simulation platform",
   "explains": [
     "evaluations",

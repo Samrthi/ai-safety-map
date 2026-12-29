@@ -13,6 +13,7 @@
     "ness-shroff"
   ],
   "published": "2025-06-21",
+  "kind": "discussion",
   "about": "Defines AI safety and AI security as different risks, explores how they interact, and argues for one unified risk management approach",
   "explains": [
     "ai-security",

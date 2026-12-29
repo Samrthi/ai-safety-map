@@ -16,6 +16,7 @@
     "dwarkesh-patel"
   ],
   "published": "2025-10-04",
+  "kind": "discussion",
   "about": "Argues that imitation learning and RL are continuous, and that continual learning is a real gap in LLMs",
   "explains": [],
   "comments_on": [

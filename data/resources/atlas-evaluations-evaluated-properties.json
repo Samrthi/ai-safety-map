@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "What safety evaluations measure: dangerous capabilities, default propensities, and whether control measures hold",
   "explains": [
     "evaluations",

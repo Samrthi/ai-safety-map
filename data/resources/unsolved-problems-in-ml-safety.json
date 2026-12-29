@@ -14,6 +14,7 @@
     "jacob-steinhardt"
   ],
   "published": "2021-09-28",
+  "kind": "new-information",
   "about": "Argues that ML safety needs a research roadmap covering four problems: robustness, monitoring, alignment and systemic safety",
   "explains": [
     "ai-safety-field",

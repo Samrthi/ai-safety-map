@@ -12,6 +12,7 @@
     "ezra-hausdorff"
   ],
   "published": "2022-12-19",
+  "kind": "learning-material",
   "about": "Why security expertise matters for preventing catastrophic AI outcomes, and the roles and entry paths in AI security work",
   "explains": [
     "ai-security",

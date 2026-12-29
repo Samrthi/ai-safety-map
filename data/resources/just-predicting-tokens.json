@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2026-07-30",
+  "kind": "discussion",
   "about": "Argues that a very good next-token predictor would need real computational structure and would be radically superintelligent",
   "explains": [
     "large-language-models"

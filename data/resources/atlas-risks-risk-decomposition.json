@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "A way to sort AI risks by cause and by severity, as a base for the risk scenarios that follow",
   "explains": [
     "ai-risk",

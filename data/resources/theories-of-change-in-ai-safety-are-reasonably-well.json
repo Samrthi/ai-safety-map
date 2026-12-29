@@ -11,6 +11,7 @@
     "brenton-mayer"
   ],
   "published": "2026-12-05",
+  "kind": "discussion",
   "about": "Argues that AI safety already has many concrete theories of change, from advocacy wins to hardware verification and evaluators",
   "explains": [
     "theory-of-change",

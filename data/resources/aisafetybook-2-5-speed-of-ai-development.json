@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Argues that human-level AI may arrive sooner than many expect, based on expert estimates and compute, data and investment trends",
   "explains": [
     "ai-timelines",

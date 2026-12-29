@@ -11,6 +11,7 @@
     "ann-fernholm"
   ],
   "published": "2024-10-09",
+  "kind": "learning-material",
   "about": "How AlphaFold solved protein structure prediction and how computational methods like Rosetta enabled de novo protein design",
   "explains": [
     "ai-for-science"

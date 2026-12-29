@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How evolutionary pressures could make AI development favor selfish behavior and distorted goals in a future with many interacting AI agents",
   "explains": [
     "multi-agent-risks",

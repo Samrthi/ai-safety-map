@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-16",
+  "kind": "learning-material",
   "about": "A set of interpretability challenges where readers reverse-engineer small transformers that learn algorithmic tasks",
   "explains": [
     "mechanistic-interpretability"

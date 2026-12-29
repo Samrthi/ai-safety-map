@@ -11,6 +11,7 @@
     "cgp-grey"
   ],
   "published": "2017-12-18",
+  "kind": "learning-material",
   "about": "How algorithms are trained by building, testing and selecting, and why nobody understands how the resulting bots work",
   "explains": [
     "machine-learning",

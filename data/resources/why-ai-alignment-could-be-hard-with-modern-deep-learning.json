@@ -16,6 +16,7 @@
     "ajeya-cotra"
   ],
   "published": "2021-09-21",
+  "kind": "discussion",
   "about": "Argues that aligning advanced deep learning could be hard, as some models score well in training while pursuing unintended goals",
   "explains": [
     "goal-misgeneralization",

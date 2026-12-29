@@ -16,6 +16,7 @@
     "buck-shlegeris"
   ],
   "published": "2021-12-23",
+  "kind": "discussion",
   "about": "Argues that worst-case assumptions in AI alignment rest on distinct reasons, and that each reason calls for a different response",
   "explains": [
     "alignment-research",

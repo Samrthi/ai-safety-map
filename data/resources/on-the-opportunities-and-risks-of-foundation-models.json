@@ -124,6 +124,7 @@
     "percy-liang"
   ],
   "published": "2021-08-16",
+  "kind": "new-information",
   "about": "What foundation models are, what they can do, where they are used, and which technical and social risks they bring",
   "explains": [
     "foundation-model",

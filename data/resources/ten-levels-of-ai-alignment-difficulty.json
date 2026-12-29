@@ -11,6 +11,7 @@
     "sammy-martin"
   ],
   "published": "2023-07-03",
+  "kind": "discussion",
   "about": "Argues that alignment difficulty can be framed as a ten-level scale of techniques needed to align transformative AI, each with its failure modes",
   "explains": [
     "alignment-difficulty",

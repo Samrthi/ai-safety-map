@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How cooperation can arise among AIs and between AIs and humans, and whether it helps or backfires for AI safety",
   "explains": [
     "multi-agent-risks",

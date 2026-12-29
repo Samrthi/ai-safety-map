@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "What foundation models are, how pre-training and adaptation work, and what new safety challenges they raise",
   "explains": [
     "foundation-model",

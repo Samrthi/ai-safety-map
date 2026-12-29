@@ -12,6 +12,7 @@
     "colin-shea-blymyer"
   ],
   "published": "2026-10-26",
+  "kind": "learning-material",
   "about": "How black-box distillation trains a weaker model on a closed teacher's outputs, and the US-China dispute it has caused",
   "explains": [
     "us-china-relations",

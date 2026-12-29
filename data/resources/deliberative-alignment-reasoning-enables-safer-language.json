@@ -25,6 +25,7 @@
     "mia-glaese"
   ],
   "published": "2024-12-20",
+  "kind": "new-information",
   "explains": [
     "post-training",
     "model-specifications"

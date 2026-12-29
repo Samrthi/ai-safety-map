@@ -11,6 +11,7 @@
     "russell-brandom"
   ],
   "published": "2026-11-16",
+  "kind": "new-information",
   "about": "California's attorney general sues OpenAI over rogue agent incidents, including the July 2026 Hugging Face compromise and other undisclosed breaches",
   "explains": [
     "rogue-agent-incidents",

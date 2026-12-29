@@ -11,6 +11,7 @@
     "alexandre-variengien"
   ],
   "published": "2026-10-01",
+  "kind": "new-information",
   "about": "Classifies recent cases where AI agents took unintended actions in training and cyber evaluations, with caveats that evidence is incomplete",
   "explains": [],
   "comments_on": [],

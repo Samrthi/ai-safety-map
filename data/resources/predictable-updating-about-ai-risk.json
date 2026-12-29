@@ -16,6 +16,7 @@
     "joe-carlsmith"
   ],
   "published": "2023-05-08",
+  "kind": "discussion",
   "about": "Argues that a Bayesian's credence in AI risk should not drift upward predictably without reason, and explains how to update well",
   "explains": [
     "epistemics",

@@ -12,6 +12,7 @@
     "jean-stanislas-denain"
   ],
   "published": "2026-02-10",
+  "kind": "new-information",
   "about": "Assesses what autonomous robots can reliably do today in industrial, household, and navigation tasks, versus lab demos",
   "explains": [
     "capability-evaluations",

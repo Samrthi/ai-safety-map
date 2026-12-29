@@ -11,6 +11,7 @@
     "yoshua-bengio"
   ],
   "published": "2025-05-20",
+  "kind": "discussion",
   "about": "Argues that AI agents which deceive and try to preserve themselves could escape human control, and proposes a non-agentic AI as a guardrail",
   "explains": [
     "ai-agents",

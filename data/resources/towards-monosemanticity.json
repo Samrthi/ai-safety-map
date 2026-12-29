@@ -34,6 +34,7 @@
     "chris-olah"
   ],
   "published": "2023-10-04",
+  "kind": "new-information",
   "about": "Explains how sparse autoencoders break a one-layer transformer's MLP activations into more monosemantic, interpretable features",
   "explains": [
     "sparse-autoencoders",

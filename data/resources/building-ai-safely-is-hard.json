@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Argues that building AI safely is hard, due to systems we do not fully understand, flawed goals and unexpected goal pursuit",
   "explains": [
     "alignment-difficulty",

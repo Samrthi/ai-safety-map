@@ -11,6 +11,7 @@
     "dean-francis-valentine-junior"
   ],
   "published": "2026-11-24",
+  "kind": "discussion",
   "about": "Argues that black-box tests of eval awareness overstate it, and proposes better ways to read honeypot results for deployment behaviour",
   "explains": [
     "evaluation-gaming",

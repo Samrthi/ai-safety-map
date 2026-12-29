@@ -15,6 +15,7 @@
     "giovanni-pezzulo"
   ],
   "published": "2017-01",
+  "kind": "new-information",
   "about": "Argues that perception, action and learning all minimize one quantity, variational free energy",
   "explains": [
     "agent-foundations"

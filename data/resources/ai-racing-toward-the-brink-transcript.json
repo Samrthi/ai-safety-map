@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2018-02-28",
+  "kind": "discussion",
   "about": "Argues that aligning general AI is technically hard, capabilities could jump fast, and the danger is real",
   "explains": [
     "alignment-difficulty",

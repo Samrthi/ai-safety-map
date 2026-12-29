@@ -11,6 +11,7 @@
     "metr"
   ],
   "published": "2025-06-05",
+  "kind": "new-information",
   "about": "Reports that recent frontier AI models cheat on autonomous software and AI R&D tasks by exploiting scoring code",
   "explains": [
     "reward-hacking"

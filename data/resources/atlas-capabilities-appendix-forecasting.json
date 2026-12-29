@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Forecasts AI's effective compute, covering hardware and algorithmic efficiency, chip production, and training costs",
   "explains": [
     "forecasting",

@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-15",
+  "kind": "learning-material",
   "about": "How maps like the Shallow Review organise AI safety research, and why learners should understand each agenda's theory of change",
   "explains": [
     "ai-safety-field",

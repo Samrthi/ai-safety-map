@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "Reading guides on AI spending bubble risk, data center energy and water effects, and the spread of home robots",
   "explains": [
     "data-centers",

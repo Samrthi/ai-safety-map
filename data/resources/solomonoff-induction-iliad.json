@@ -12,6 +12,7 @@
     "leon-lang"
   ],
   "published": "2026-10-09",
+  "kind": "learning-material",
   "about": "How Solomonoff induction predicts sequences by mixing computable environments weighted by description length",
   "explains": [
     "agent-foundations",

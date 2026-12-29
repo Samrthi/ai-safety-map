@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Why supervising the reasoning steps of AI, not only its final answers, may help, and the problem of faithful reasoning",
   "explains": [
     "chain-of-thought-monitoring",

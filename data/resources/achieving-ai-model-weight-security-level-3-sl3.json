@@ -15,6 +15,7 @@
     "wesley-hurd"
   ],
   "published": "2026-08-25",
+  "kind": "new-information",
   "about": "Presents RAND's SL3 controls for guarding frontier AI model weights against organized crime and insiders, and argues they should stay voluntary",
   "explains": [
     "model-weight-security",

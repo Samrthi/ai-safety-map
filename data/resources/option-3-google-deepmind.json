@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Reflection questions on how a frontier AI developer handles dangerous capabilities, including scaling limits, protections, evaluations, pauses, and accountability",
   "explains": [
     "frontier-safety-frameworks"

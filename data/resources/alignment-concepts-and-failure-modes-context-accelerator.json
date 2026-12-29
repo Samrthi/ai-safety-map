@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-17",
+  "kind": "learning-material",
   "about": "A reading list on AI alignment failure modes, such as inner misalignment, sycophancy, corrigibility, and the sharp left turn",
   "explains": [
     "sycophancy",

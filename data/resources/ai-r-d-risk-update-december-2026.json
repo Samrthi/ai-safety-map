@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-12-10",
+  "kind": "new-information",
   "about": "Reports that an internal Anthropic model has crossed the company's threshold for automating AI research, with the evidence, the risks and the measures taken",
   "explains": [
     "ai-r-d-automation",

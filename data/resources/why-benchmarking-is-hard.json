@@ -12,6 +12,7 @@
     "jean-stanislas-denain"
   ],
   "published": "2025-12-23",
+  "kind": "new-information",
   "about": "Why AI benchmark scores are hard to compare and reproduce, since setup and model access add variance to results",
   "explains": [
     "benchmarks",

@@ -11,6 +11,7 @@
     "charles-simon"
   ],
   "published": "2025-08-19",
+  "kind": "discussion",
   "about": "Argues that artificial neural networks work very differently from the brain, which uses timed spikes, and suggests ways of learning closer to it",
   "explains": [
     "neural-networks"

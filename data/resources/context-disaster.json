@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2015-06-08",
+  "kind": "discussion",
   "about": "Why good behavior seen in a weak AI may not carry over to a smarter, less constrained AI",
   "explains": [
     "goal-misgeneralization",

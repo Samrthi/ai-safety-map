@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Presents a plan to delay superintelligence until it can be made safe, with compute tracking, a training pause, and safety-case rules",
   "explains": [
     "global-moratorium",

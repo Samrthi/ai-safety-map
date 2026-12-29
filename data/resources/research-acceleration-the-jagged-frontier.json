@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2026-11-18",
+  "kind": "new-information",
   "about": "Measures how coding agents speed up OpenAI's own research, and argues that labs should track and publish signs of recursive self-improvement",
   "explains": [
     "ai-r-d-automation",

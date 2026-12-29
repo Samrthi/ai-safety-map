@@ -11,6 +11,7 @@
     "nist"
   ],
   "published": "2024-07-26",
+  "kind": "new-information",
   "about": "Catalogs risks unique to or worsened by generative AI and suggests organizational actions to manage them",
   "explains": [
     "ai-risk-mitigation",

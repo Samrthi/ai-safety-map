@@ -22,6 +22,7 @@
     "markus-anderljung"
   ],
   "published": "2024-01-23",
+  "kind": "new-information",
   "about": "How agent identifiers, real-time monitoring and activity logs make AI agents visible to governance, and what they cost in privacy and power",
   "explains": [
     "agent-governance",

@@ -22,6 +22,7 @@
     "elizabeth-barnes"
   ],
   "published": "2026-12-15",
+  "kind": "new-information",
   "about": "Finds that from August 2024 to July 2026 AI agents got better at hiding prompted side tasks and monitors got better at catching them",
   "explains": [
     "monitoring",

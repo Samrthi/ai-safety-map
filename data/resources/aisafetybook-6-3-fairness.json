@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How biased data and objectives lead to unfair AI outcomes, the competing definitions of fairness, and how audits and participatory design can help",
   "explains": [
     "fairness",

@@ -12,6 +12,7 @@
     "quintin-pope"
   ],
   "published": "2023-11-29",
+  "kind": "discussion",
   "about": "Argues that AI is more controllable than humans, so alignment and control research should be easy",
   "explains": [
     "alignment-difficulty",

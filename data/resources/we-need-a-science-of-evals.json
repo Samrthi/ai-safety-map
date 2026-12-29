@@ -16,6 +16,7 @@
     "marius-hobbhahn"
   ],
   "published": "2024-01-22",
+  "kind": "discussion",
   "about": "Argues that AI model evaluations need a rigorous Science of Evals, with valid measures, trustworthy results, and full capability elicitation",
   "explains": [
     "evaluations",

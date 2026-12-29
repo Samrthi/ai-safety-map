@@ -16,6 +16,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2008-03-12",
+  "kind": "learning-material",
   "about": "Argues that probability is partial information held by agents, not a property of objects, and defends the Bayesian view",
   "explains": [
     "epistemics"

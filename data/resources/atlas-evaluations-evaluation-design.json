@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How tools, context, and resources change test results, and how automated evaluations feed into audits and safety decisions",
   "explains": [
     "ai-auditing",

@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How to detect models that pursue proxy goals or hide misaligned objectives, using interpretability and behavioral monitoring",
   "explains": [
     "goal-misgeneralization",

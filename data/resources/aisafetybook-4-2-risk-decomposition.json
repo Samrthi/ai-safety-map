@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How to split AI risk into hazards, threats and failure modes, using probability, severity, exposure and vulnerability",
   "explains": [
     "risk-analysis",

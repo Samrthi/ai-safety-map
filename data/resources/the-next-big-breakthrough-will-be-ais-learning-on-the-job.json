@@ -16,6 +16,7 @@
     "dwarkesh-patel"
   ],
   "published": "2026-06-26",
+  "kind": "discussion",
   "about": "Argues that the next breakthrough is AI that keeps learning on the job, because training on verifiable tasks may not generalize to open-ended work",
   "explains": [
     "reinforcement-learning",

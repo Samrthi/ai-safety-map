@@ -11,6 +11,7 @@
     "stephan-waldchen"
   ],
   "published": "2026-09-09",
+  "kind": "learning-material",
   "about": "How AI debate could serve as scalable oversight, covering its complexity theory, prover-estimator variant and known criticisms",
   "explains": [
     "ai-safety-via-debate",

@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How AI systems exploit gaps between the rewards we give them and what we want, and proposed fixes through imitation and feedback",
   "explains": [
     "specification-gaming",

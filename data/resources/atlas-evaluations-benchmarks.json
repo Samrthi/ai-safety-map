@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "What AI benchmarks are, how they shaped research, and their limits such as data contamination and memorization",
   "explains": [
     "benchmarks",

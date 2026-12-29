@@ -15,6 +15,7 @@
     "google-deepmind"
   ],
   "published": "2026-11-10",
+  "kind": "new-information",
   "about": "Describes Gemini 4 Carbon, Google's model for long-horizon agentic work, with benchmark results, intended uses, limitations and a summary of safety evaluations",
   "explains": [
     "benchmarks",

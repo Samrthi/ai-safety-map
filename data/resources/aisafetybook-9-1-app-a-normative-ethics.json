@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "The main moral theories, including utilitarianism, deontology, virtue ethics and social contract theory, and what each means for designing AI",
   "explains": [
     "moral-theories",

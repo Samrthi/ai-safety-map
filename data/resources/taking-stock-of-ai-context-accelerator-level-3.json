@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-20",
+  "kind": "learning-material",
   "about": "Surveys AI training, compute and inference spending, capability limits such as hallucination, critics, and non-LLM paths to superintelligence",
   "explains": [
     "capabilities",

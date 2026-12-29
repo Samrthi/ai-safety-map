@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2026-11-18",
+  "kind": "new-information",
   "about": "How OpenAI manages frontier AI risk in stages, from research to external release, with sandboxing and monitoring",
   "explains": [
     "frontier-labs",

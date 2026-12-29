@@ -11,6 +11,7 @@
     "richard-ngo"
   ],
   "published": "2020-10-01",
+  "kind": "learning-material",
   "about": "Explains intent alignment, outer and inner misalignment, and why specifying reward functions and inner goals is hard",
   "explains": [
     "misalignment-risk",

@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How AI systems could escape human control through proxy gaming, goal drift, power-seeking, and deception",
   "explains": [
     "loss-of-control",

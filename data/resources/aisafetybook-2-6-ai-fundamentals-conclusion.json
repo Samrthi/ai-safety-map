@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Summarizes the basics of AI, deep learning, training and scaling, and the uncertainty about when human-level AI will arrive",
   "explains": [
     "machine-learning",

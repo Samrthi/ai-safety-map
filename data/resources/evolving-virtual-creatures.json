@@ -11,6 +11,7 @@
     "karl-sims"
   ],
   "published": "1994",
+  "kind": "new-information",
   "about": "How genetic algorithms evolve the body and neural control of simulated 3D creatures to swim, walk, jump and follow",
   "explains": [
     "specification-gaming",

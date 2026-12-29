@@ -18,6 +18,7 @@
     "thore-graepel"
   ],
   "published": "2020-12-15",
+  "kind": "new-information",
   "about": "Argues that cooperation problems are everywhere, so AI research should build cooperative abilities like communication and commitment",
   "explains": [
     "multi-agent-alignment",

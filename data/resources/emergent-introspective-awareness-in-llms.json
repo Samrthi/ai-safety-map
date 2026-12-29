@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2025-10-29",
+  "kind": "new-information",
   "about": "Tests whether Claude models have genuine introspective awareness of their own internal states",
   "explains": [
     "situational-awareness",

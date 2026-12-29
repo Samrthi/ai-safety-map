@@ -11,6 +11,7 @@
     "hank-green"
   ],
   "published": "2025-10-31",
+  "kind": "learning-material",
   "about": "Explains why AI is hard to control, covering the black-box problem, RLHF, sycophancy, reward hacking, deceptive alignment and sandbagging, and calls for slower development",
   "explains": [
     "loss-of-control",

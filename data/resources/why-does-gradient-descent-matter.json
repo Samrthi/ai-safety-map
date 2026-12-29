@@ -12,6 +12,7 @@
     "nate-soares"
   ],
   "published": "2025-09-16",
+  "kind": "discussion",
   "about": "Why gradient descent matters, since AIs are grown by an optimizer rather than designed, leaving their inner workings poorly understood",
   "explains": [
     "interpretability",

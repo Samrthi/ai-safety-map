@@ -16,6 +16,7 @@
     "kelsey-piper"
   ],
   "published": "2026-02-13",
+  "kind": "discussion",
   "about": "Argues that calling AI just next-word prediction is misleading, since LLMs do complex tasks and are smart in a real sense",
   "explains": [
     "large-language-models",

@@ -16,6 +16,7 @@
     "future-of-life-institute"
   ],
   "published": "2024-02-27",
+  "kind": "learning-material",
   "about": "A plain summary of the EU AI Act's risk levels, banned practices, duties for providers and deployers, and timelines",
   "explains": [
     "eu-ai-act",

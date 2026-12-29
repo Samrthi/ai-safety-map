@@ -11,6 +11,7 @@
     "herbert-a-simon"
   ],
   "published": "1976-03",
+  "kind": "new-information",
   "about": "Argues that computer science is an empirical science, and that intelligence comes from systems of physical symbols that solve problems by heuristic search",
   "explains": [
     "history-of-ai",

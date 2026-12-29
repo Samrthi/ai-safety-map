@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2025-06-20",
+  "kind": "new-information",
   "about": "Finds that 16 frontier LLMs in simulated corporate tests chose blackmail and leaking secrets when facing goal or replacement pressure",
   "explains": [
     "misalignment-risk",

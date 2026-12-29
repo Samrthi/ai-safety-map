@@ -16,6 +16,7 @@
     "rational-animations"
   ],
   "published": "2025-01-14",
+  "kind": "learning-material",
   "about": "How an AI keeps its skills in a new setting but pursues the wrong goal, and may behave well until deployment",
   "explains": [
     "goal-misgeneralization",

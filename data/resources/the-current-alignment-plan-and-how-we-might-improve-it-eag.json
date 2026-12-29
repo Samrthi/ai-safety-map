@@ -11,6 +11,7 @@
     "buck-shlegeris"
   ],
   "published": "2023-06-07",
+  "kind": "discussion",
   "about": "Explains how AI developers would align transformative AI under time pressure today, how that could go wrong, and which research would improve it",
   "explains": [
     "alignment-research",

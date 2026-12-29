@@ -11,6 +11,7 @@
     "duncan-sabien"
   ],
   "published": "2022-06-30",
+  "kind": "learning-material",
   "about": "How Murphyjitsu, a step-by-step mental simulation, stress-tests plans against optimism bias and the planning fallacy",
   "explains": [
     "risk-analysis",

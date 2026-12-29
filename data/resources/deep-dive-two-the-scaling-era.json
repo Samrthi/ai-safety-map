@@ -11,6 +11,7 @@
     "one-hundred-year-study-on-artificial-intelligence-ai100"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "How the race for compute, data and data-center investment grew from scaling laws, and why efficiency and data quality may now matter more",
   "explains": [
     "scaling-laws",

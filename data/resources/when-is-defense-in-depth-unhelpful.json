@@ -11,6 +11,7 @@
     "oscar-delaney"
   ],
   "published": "2025-10-29",
+  "kind": "learning-material",
   "about": "Explains defense in depth, spreading resources across independent layers, and when this strategy backfires",
   "explains": [
     "ai-risk-mitigation",

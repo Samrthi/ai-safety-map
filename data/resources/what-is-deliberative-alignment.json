@@ -11,6 +11,7 @@
     "sarah-hastings-woodhouse"
   ],
   "published": "2025-05-23",
+  "kind": "learning-material",
   "about": "How OpenAI's deliberative alignment trains models on safety rules with AI judges, compared with other methods, and its limits",
   "explains": [
     "post-training"

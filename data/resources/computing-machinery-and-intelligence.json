@@ -10,6 +10,7 @@
     "alan-turing"
   ],
   "published": "1950-10-01",
+  "kind": "new-information",
   "about": "Replaces the question whether machines can think with the imitation game, answers nine objections and suggests building a machine that learns like a child",
   "explains": [
     "intelligence",

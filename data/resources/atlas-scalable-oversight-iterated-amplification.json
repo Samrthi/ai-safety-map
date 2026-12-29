@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "How Iterated Amplification uses AI helpers and task splitting to strengthen human oversight and turn it into training signals",
   "explains": [
     "scalable-oversight"

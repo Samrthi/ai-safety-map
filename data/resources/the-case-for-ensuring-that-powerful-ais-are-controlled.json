@@ -17,6 +17,7 @@
     "buck-shlegeris"
   ],
   "published": "2024-01-24",
+  "kind": "discussion",
   "about": "Argues that AI labs should ensure control over powerful models, with safety measures that work even if the AIs are scheming",
   "explains": [
     "ai-control",

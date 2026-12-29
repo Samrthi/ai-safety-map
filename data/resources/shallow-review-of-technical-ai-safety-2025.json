@@ -16,6 +16,7 @@
     "arb-research"
   ],
   "published": "2025-12-17",
+  "kind": "new-information",
   "about": "Sorts about 800 papers and other outputs of 2025 into the research agendas of technical AI safety, with the people and critiques of each",
   "explains": [
     "alignment-research",

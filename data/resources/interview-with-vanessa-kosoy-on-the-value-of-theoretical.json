@@ -12,6 +12,7 @@
     "vanessa-kosoy"
   ],
   "published": "2023-12-04",
+  "kind": "discussion",
   "about": "Argues that safe AI needs a mathematical theory of agents and learning, since trial and error and empirical work alone fall short",
   "explains": [
     "agent-foundations",

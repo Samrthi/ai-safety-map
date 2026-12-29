@@ -11,6 +11,7 @@
     "holden-karnofsky"
   ],
   "published": "2024-12-10",
+  "kind": "new-information",
   "about": "Proposes tripwire capabilities for if-then AI commitments, with criteria for choosing them and limit evals to test them",
   "explains": [
     "frontier-safety-frameworks",

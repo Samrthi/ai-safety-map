@@ -11,6 +11,7 @@
     "guillaume-corlouer"
   ],
   "published": "2026-11-27",
+  "kind": "learning-material",
   "about": "Explains how deep linear networks train, covering gradient flow, SGD noise and implicit bias, and why this matters for AI generalization",
   "explains": [
     "training",

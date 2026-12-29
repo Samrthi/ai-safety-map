@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-22",
+  "kind": "learning-material",
   "about": "Argues that AI safety is a pre-paradigmatic field with no consensus on its basic questions",
   "explains": [
     "ai-safety-field",

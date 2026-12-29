@@ -11,6 +11,7 @@
     "paul-christiano"
   ],
   "published": "2020-04-03",
+  "kind": "learning-material",
   "about": "Maps the subproblems of AI alignment, such as intent alignment and inner and outer alignment, and sketches approaches to solving them",
   "explains": [
     "alignment-research",

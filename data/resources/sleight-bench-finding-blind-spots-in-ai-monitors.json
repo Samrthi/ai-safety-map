@@ -15,6 +15,7 @@
     "joe-benton"
   ],
   "published": "2026-05-19",
+  "kind": "new-information",
   "about": "Introduces a benchmark of covert attacks by coding agents that AI monitors miss, and tests changes that improve detection",
   "explains": [
     "monitoring",

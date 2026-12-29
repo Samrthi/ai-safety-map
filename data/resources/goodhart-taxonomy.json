@@ -11,6 +11,7 @@
     "scott-garrabrant"
   ],
   "published": "2017-12-30",
+  "kind": "new-information",
   "about": "Four ways a proxy measure breaks when it is optimized, from regressional to adversarial",
   "explains": [
     "specification-gaming"

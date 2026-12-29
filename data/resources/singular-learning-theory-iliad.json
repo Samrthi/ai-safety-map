@@ -13,6 +13,7 @@
     "zach-furman"
   ],
   "published": "2026-11-27",
+  "kind": "learning-material",
   "about": "How singular learning theory explains neural network learning using degeneracy and the local learning coefficient",
   "explains": [
     "generalization",

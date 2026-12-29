@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How to make a single AI system safe through monitoring, robustness, alignment, and defensive uses of AI",
   "explains": [
     "alignment-research"

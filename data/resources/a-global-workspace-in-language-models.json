@@ -16,6 +16,7 @@
     "anthropic"
   ],
   "published": "2026-07-06",
+  "kind": "new-information",
   "about": "Finds a small set of internal patterns in Claude that works like a global workspace for silent reasoning, and what this means for monitoring and consciousness",
   "explains": [
     "interpretability",

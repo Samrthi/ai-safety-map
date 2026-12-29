@@ -15,6 +15,7 @@
     "google-deepmind"
   ],
   "published": "2026-12-18",
+  "kind": "new-information",
   "about": "Describes Gemini Helium, adapted from Gemini 4 Hydrogen for high-volume workloads and parallel subagents, with benchmark results, limitations and safety evaluation results",
   "explains": [],
   "comments_on": [],

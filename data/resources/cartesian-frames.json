@@ -13,6 +13,7 @@
     "josiah-lopez-wild"
   ],
   "published": "2021-09-22",
+  "kind": "new-information",
   "about": "Presents Cartesian frames, a formal way to model an agent's available acts and subagents, and argues it offers new tools for decision theory",
   "explains": [
     "agent-foundations",

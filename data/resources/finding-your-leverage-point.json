@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Asks the reader to write down their views on AI risk and what they personally should do, given their skills and resources",
   "explains": [
     "prioritization",

@@ -13,6 +13,7 @@
     "toni-sims"
   ],
   "published": "2025-05-23",
+  "kind": "discussion",
   "about": "Asks whether AI safety and AI welfare are in tension, examining common safety measures and their welfare implications",
   "explains": [
     "ai-welfare",

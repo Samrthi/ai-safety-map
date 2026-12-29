@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "Lists the math background an ML course needs, such as linear algebra, probability and calculus, plus tensor exercises that need no GPU",
   "explains": [
     "mathematics-for-machine-learning"

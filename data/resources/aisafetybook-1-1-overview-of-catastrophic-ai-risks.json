@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Why AI could be as destructive as nuclear weapons, and the four sources of catastrophic AI risk",
   "explains": [
     "ai-risk",

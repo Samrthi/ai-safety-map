@@ -11,6 +11,7 @@
     "neel-nanda"
   ],
   "published": "2021-12-25",
+  "kind": "learning-material",
   "about": "Which ways AI could go wrong, including power-seeking, inner misalignment, proxy goals and coordination failures, and the research proposed against each",
   "explains": [
     "misalignment-risk",

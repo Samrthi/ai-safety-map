@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How AI systems should handle conflicting ethical theories, comparing approaches such as My Favorite Theory and the Moral Parliament",
   "explains": [
     "moral-uncertainty",

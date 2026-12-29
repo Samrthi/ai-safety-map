@@ -12,6 +12,7 @@
     "adam-newgas"
   ],
   "published": "2026-09-07",
+  "kind": "learning-material",
   "about": "How to learn ML and LLM basics in PyTorch, set up compute for research, and use Claude Code for research tasks",
   "explains": [
     "machine-learning",

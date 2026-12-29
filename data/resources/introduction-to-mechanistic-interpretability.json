@@ -16,6 +16,7 @@
     "sarah-hastings-woodhouse"
   ],
   "published": "2024-08-19",
+  "kind": "learning-material",
   "about": "What mechanistic interpretability is, why it could help AI safety, and how sparse autoencoders address polysemanticity",
   "explains": [
     "mechanistic-interpretability",

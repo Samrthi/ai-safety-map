@@ -12,6 +12,7 @@
     "johannes-treutlein"
   ],
   "published": "2022-10-19",
+  "kind": "discussion",
   "about": "Argues that current alignment techniques are likely insufficient to prevent existential catastrophe from goal-directed superhuman AI, rebutting each objection",
   "explains": [
     "misalignment-risk"

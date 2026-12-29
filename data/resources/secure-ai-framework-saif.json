@@ -11,6 +11,7 @@
     "google"
   ],
   "published": "2023",
+  "kind": "new-information",
   "about": "Google's framework maps AI security risks and controls across model development, deployment and agents",
   "explains": [
     "ai-security",

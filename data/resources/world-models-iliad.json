@@ -11,6 +11,7 @@
     "fernando-e-rosas"
   ],
   "published": "2026-09-24",
+  "kind": "learning-material",
   "about": "Formalises world models for reinforcement learning agents, and how agents build abstractions as coarse-grainings of them",
   "explains": [
     "reinforcement-learning",

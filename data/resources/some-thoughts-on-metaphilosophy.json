@@ -11,6 +11,7 @@
     "wei-dai"
   ],
   "published": "2019-02-10",
+  "kind": "discussion",
   "about": "Argues that solving metaphilosophy is key to avoiding AI disasters, and that philosophy is slow general problem solving that machine learning struggles to copy",
   "explains": [
     "alignment-research",

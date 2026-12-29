@@ -13,6 +13,7 @@
     "phillip-morgan"
   ],
   "published": "2026-03-08",
+  "kind": "new-information",
   "about": "Appraises how safety cases from safety-critical industries are applied to frontier AI, using deceptive alignment as a case study",
   "explains": [
     "safety-cases",

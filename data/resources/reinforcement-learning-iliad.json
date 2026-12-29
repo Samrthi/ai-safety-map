@@ -12,6 +12,7 @@
     "david-quarel"
   ],
   "published": "2026-11-13",
+  "kind": "learning-material",
   "about": "Proofs of core reinforcement learning results in known Markov decision processes, including Bellman equations and Q-learning convergence",
   "explains": [
     "reinforcement-learning"

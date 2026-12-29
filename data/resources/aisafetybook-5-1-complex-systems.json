@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Argues that AI and its societies are complex systems, so AI safety needs holistic approaches rather than quick fixes",
   "explains": [
     "systemic-risk"

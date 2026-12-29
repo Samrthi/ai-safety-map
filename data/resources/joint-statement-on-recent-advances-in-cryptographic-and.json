@@ -13,6 +13,7 @@
     "cisa"
   ],
   "published": "2026-12-02",
+  "kind": "new-information",
   "about": "US cyber agencies warn that frontier models can solve hard math problems behind current encryption, and describe a joint response of government and industry",
   "explains": [
     "cyber-risk",

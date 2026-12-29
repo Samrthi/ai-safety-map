@@ -11,6 +11,7 @@
     "scott-alexander"
   ],
   "published": "2023-01-26",
+  "kind": "discussion",
   "about": "Argues that GPT-style language models are best seen as simulators that play characters, not as agents, oracles or genies",
   "explains": [
     "personas",

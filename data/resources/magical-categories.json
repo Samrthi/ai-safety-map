@@ -16,6 +16,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2008-08-24",
+  "kind": "discussion",
   "about": "Argues that teaching an AI values like good by induction from labeled examples fails, because training data cannot pin down the intended concept",
   "explains": [
     "alignment-difficulty",

@@ -17,6 +17,7 @@
     "dwarkesh-patel"
   ],
   "published": "2026-10-22",
+  "kind": "discussion",
   "about": "How the chip industry designs and makes its most advanced chips, what comes next, and which bottlenecks limit how fast AI compute can grow",
   "explains": [
     "compute-hardware",

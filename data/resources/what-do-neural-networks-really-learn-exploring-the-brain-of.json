@@ -16,6 +16,7 @@
     "rational-animations"
   ],
   "published": "2024-06-14",
+  "kind": "learning-material",
   "about": "How researchers study individual neurons and circuits in an image classifier, and why single neurons often mix several concepts",
   "explains": [
     "mechanistic-interpretability",

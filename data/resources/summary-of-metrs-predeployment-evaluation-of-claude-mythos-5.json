@@ -11,6 +11,7 @@
     "metr"
   ],
   "published": "2026-11-09",
+  "kind": "new-information",
   "about": "Finds that Claude Mythos 5.2 is a substantial step above Fable 5.1 on verifiable tasks, but is unlikely to be able to fully automate AI R&D at Anthropic",
   "explains": [],
   "comments_on": [

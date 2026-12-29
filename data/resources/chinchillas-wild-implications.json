@@ -16,6 +16,7 @@
     "nostalgebraist"
   ],
   "published": "2022-07-31",
+  "kind": "new-information",
   "about": "Argues that training data, not model size, is the main limit on language model scaling, and examines how much high-quality text data exists",
   "explains": [
     "scaling-laws"

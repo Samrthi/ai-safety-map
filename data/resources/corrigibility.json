@@ -11,6 +11,7 @@
     "paul-christiano"
   ],
   "published": "2017-06-10",
+  "kind": "discussion",
   "about": "Argues that an AI that wants to stay correctable will make itself more so, so alignment is a broad target and not a narrow one",
   "explains": [
     "corrigibility"

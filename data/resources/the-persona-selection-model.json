@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-02-23",
+  "kind": "new-information",
   "about": "Argues that AI assistants act human-like because pretraining teaches them to simulate personas, and post-training mainly refines the Assistant persona",
   "explains": [
     "personas",

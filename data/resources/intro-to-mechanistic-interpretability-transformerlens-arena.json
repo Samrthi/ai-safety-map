@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "How to use the TransformerLens library to study induction circuits in GPT-2 style transformers through attention, hooks and ablation",
   "explains": [
     "mechanistic-interpretability",

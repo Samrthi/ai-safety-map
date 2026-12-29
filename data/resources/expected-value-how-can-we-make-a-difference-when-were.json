@@ -11,6 +11,7 @@
     "benjamin-todd"
   ],
   "published": "2021-09-27",
+  "kind": "learning-material",
   "about": "How expected value guides decisions under uncertainty, and where it fails, such as with risk aversion and Pascal's wager",
   "explains": [
     "decision-theory"

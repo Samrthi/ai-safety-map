@@ -11,6 +11,7 @@
     "jan-leike"
   ],
   "published": "2022-12-05",
+  "kind": "discussion",
   "about": "Argues for optimism about OpenAI's alignment approach, which uses RLHF, AI-assisted evaluation and automated alignment research",
   "explains": [
     "automated-alignment-research",

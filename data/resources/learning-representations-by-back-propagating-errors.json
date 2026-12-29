@@ -13,6 +13,7 @@
     "ronald-j-williams"
   ],
   "published": "1986-10",
+  "kind": "new-information",
   "about": "Introduces back-propagation, which adjusts the weights of a neural network step by step to reduce its errors, so hidden units learn useful features",
   "explains": [
     "neural-networks",

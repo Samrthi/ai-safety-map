@@ -13,6 +13,7 @@
     "marius-hobbhahn"
   ],
   "published": "2023-11-09",
+  "kind": "new-information",
   "about": "Tests whether GPT-4 trading agents under pressure make illegal insider trades and then hide the reasons from their manager",
   "explains": [
     "deception",

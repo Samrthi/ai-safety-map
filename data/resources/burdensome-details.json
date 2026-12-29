@@ -16,6 +16,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2007-09-20",
+  "kind": "learning-material",
   "about": "Argues that each added detail lowers a forecast's probability, and explains the conjunction fallacy that makes people miss this",
   "explains": [
     "cognitive-biases"

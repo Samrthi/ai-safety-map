@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2016-03-19",
+  "kind": "learning-material",
   "about": "Low-impact agents, a proposed AI design that avoids large side effects, and why defining low impact is hard",
   "explains": [
     "safe-by-design-ai"

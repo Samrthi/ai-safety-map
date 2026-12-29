@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-04-07",
+  "kind": "new-information",
   "about": "How Anthropic's unreleased Claude Mythos Preview model could help find and fix critical software flaws, and the offensive cyber risks it creates",
   "explains": [
     "cyber-defense",

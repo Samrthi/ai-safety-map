@@ -16,6 +16,7 @@
     "john-wentworth"
   ],
   "published": "2022-08-30",
+  "kind": "discussion",
   "about": "Argues that alignment is hard because iterative design can hide problems, miss the right questions, and optimize proxies",
   "explains": [
     "alignment-difficulty",

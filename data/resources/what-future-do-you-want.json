@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "A writing exercise on the future you want from AI, and why building safe AI is technically hard",
   "explains": [
     "alignment-difficulty"

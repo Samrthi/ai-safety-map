@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "Introduces a course that teaches readers to critically assess claims about AI capabilities and risks using model cards and evaluations",
   "explains": [
     "ai-risk-mitigation",

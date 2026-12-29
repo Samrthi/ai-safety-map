@@ -12,6 +12,7 @@
     "jonas-freund"
   ],
   "published": "2026-03-05",
+  "kind": "discussion",
   "about": "Explains how Anthropic's revised Responsible Scaling Policy works, what changed, and its strengths and weaknesses",
   "explains": [
     "frontier-safety-frameworks",

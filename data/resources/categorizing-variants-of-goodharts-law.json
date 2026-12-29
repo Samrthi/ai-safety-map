@@ -12,6 +12,7 @@
     "scott-garrabrant"
   ],
   "published": "2018-03-13",
+  "kind": "new-information",
   "about": "How optimizing a proxy metric breaks its link to the true goal, sorting Goodhart's Law into four failure modes",
   "explains": [
     "specification-gaming"

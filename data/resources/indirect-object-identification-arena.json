@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-22",
+  "kind": "learning-material",
   "about": "How to study the indirect object identification circuit in GPT-2 small using attention inspection, logit attribution and activation patching",
   "explains": [
     "mechanistic-interpretability",

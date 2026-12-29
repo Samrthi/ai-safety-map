@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "Surveys strategies for making human-level AI safe, such as alignment research, monitoring and containment, and chain-of-thought transparency, with critiques of each",
   "explains": [
     "alignment-research",

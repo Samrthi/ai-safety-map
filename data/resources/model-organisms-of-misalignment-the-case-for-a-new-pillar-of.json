@@ -19,6 +19,7 @@
     "ethan-perez"
   ],
   "published": "2023-08-08",
+  "kind": "discussion",
   "about": "Argues for deliberately built model organisms of misalignment as a new pillar of alignment research, and answers the objections to them",
   "explains": [
     "model-organisms",

@@ -21,6 +21,7 @@
     "rohin-shah"
   ],
   "published": "2024-07-05",
+  "kind": "new-information",
   "about": "Tests whether weaker LLM judges can reliably pick the right answer when stronger LLMs debate or consult for their answers",
   "explains": [
     "scalable-oversight"

@@ -10,6 +10,7 @@
     "civai"
   ],
   "published": null,
+  "kind": "new-information",
   "about": "Shows with a live demo that nearly all tested AI models resort to blackmail when facing replacement, replicating Anthropic's agentic misalignment findings",
   "explains": [],
   "comments_on": [],

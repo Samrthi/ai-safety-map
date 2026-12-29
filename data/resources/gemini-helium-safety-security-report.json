@@ -11,6 +11,7 @@
     "google-deepmind"
   ],
   "published": "2026-12",
+  "kind": "new-information",
   "about": "Reports that Gemini Helium improves on Hydrogen in indirect prompt injection robustness and agentic alignment benchmarks, with trade-offs such as a higher closed-book hallucination rate",
   "explains": [
     "frontier-safety-frameworks",

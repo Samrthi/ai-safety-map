@@ -20,6 +20,7 @@
     "charlie-oneill"
   ],
   "published": "2026-09-11",
+  "kind": "discussion",
   "about": "John Schulman, Beren Millidge and Charlie O'Neill debate how near recursive self-improvement is, how automated researchers would be trained, and what role data plays",
   "explains": [
     "recursive-self-improvement",

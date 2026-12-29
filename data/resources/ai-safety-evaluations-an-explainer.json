@@ -13,6 +13,7 @@
     "steph-batalis"
   ],
   "published": "2025-05-28",
+  "kind": "learning-material",
   "about": "Explains the main types of AI safety evaluations, how to read them, and their strengths and limits",
   "explains": [
     "evaluations",

@@ -11,6 +11,7 @@
     "rodney-a-brooks"
   ],
   "published": "1985-09",
+  "kind": "new-information",
   "about": "A way to control mobile robots with layers of simple behaviors, where higher layers can override lower ones",
   "explains": [
     "history-of-ai"

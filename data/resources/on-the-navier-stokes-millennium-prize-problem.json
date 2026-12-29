@@ -11,6 +11,7 @@
     "openai"
   ],
   "published": "2026-09-08",
+  "kind": "new-information",
   "about": "Announces a proof, found by coordinated OpenAI agents and written in Lean, that smooth three-dimensional fluid flow can break down in finite time",
   "explains": [
     "ai-for-science",

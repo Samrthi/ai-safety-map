@@ -11,6 +11,7 @@
     "adam-jones"
   ],
   "published": "2024-03-18",
+  "kind": "learning-material",
   "about": "Explains why human feedback becomes unreliable on complex AI tasks and surveys scalable oversight methods meant to help humans judge AI better",
   "explains": [
     "scalable-oversight",

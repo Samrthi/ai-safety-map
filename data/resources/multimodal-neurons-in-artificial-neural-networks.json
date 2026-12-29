@@ -18,6 +18,7 @@
     "chris-olah"
   ],
   "published": "2021-03-04",
+  "kind": "new-information",
   "about": "How single neurons in the image model CLIP stand for people, places, emotions and words, and how written words can trick them",
   "explains": [
     "mechanistic-interpretability",

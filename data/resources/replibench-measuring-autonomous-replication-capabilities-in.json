@@ -11,6 +11,7 @@
     "uk-ai-security-institute"
   ],
   "published": "2025-04-22",
+  "kind": "new-information",
   "about": "A benchmark of 20 agentic tests that checks whether frontier AI agents have the skills needed to replicate autonomously",
   "explains": [
     "benchmarks",

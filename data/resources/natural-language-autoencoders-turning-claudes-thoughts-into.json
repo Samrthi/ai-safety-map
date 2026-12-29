@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2026-05-07",
+  "kind": "new-information",
   "about": "How Anthropic's Natural Language Autoencoders turn Claude's internal activations into readable text, revealing hidden evaluation awareness and motivations",
   "explains": [
     "representation-engineering",

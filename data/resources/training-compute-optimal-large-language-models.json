@@ -32,6 +32,7 @@
     "laurent-sifre"
   ],
   "published": "2022-03-29",
+  "kind": "new-information",
   "about": "Argues that compute-optimal training needs model size and training tokens scaled equally, and shows it with the 70B Chinchilla beating larger Gopher",
   "explains": [
     "scaling-laws",

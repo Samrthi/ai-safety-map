@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-26",
+  "kind": "learning-material",
   "about": "A reading guide on how compute, data and algorithms drive AI progress, and what current capabilities show",
   "explains": [
     "ai-progress",

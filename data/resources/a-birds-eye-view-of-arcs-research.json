@@ -16,6 +16,7 @@
     "jacob-hilton"
   ],
   "published": "2024-10-23",
+  "kind": "new-information",
   "about": "ARC's research vision for scalable intent alignment, built on alignment robustness and eliciting latent knowledge",
   "explains": [
     "eliciting-latent-knowledge",

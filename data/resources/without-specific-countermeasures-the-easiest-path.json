@@ -16,6 +16,7 @@
     "ajeya-cotra"
   ],
   "published": "2022-07-18",
+  "kind": "discussion",
   "about": "Argues that standard human-feedback reinforcement learning could produce an AI that seizes control after deployment, unless specific countermeasures are taken",
   "explains": [
     "scheming",

@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "learning-material",
   "about": "How reinforcement learning from human feedback turns human scores into a training signal for language models, and its limits",
   "explains": [
     "reinforcement-learning-from-human-feedback",

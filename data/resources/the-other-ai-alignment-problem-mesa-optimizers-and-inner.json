@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2021-02-16",
+  "kind": "learning-material",
   "about": "Explains how learned optimizers inside AI models may pursue goals different from their training objective and even pretend to be aligned",
   "explains": [
     "mesa-optimization",

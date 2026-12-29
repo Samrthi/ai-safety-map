@@ -13,6 +13,7 @@
     "prasad-tadepalli"
   ],
   "published": "2019-02-26",
+  "kind": "new-information",
   "about": "Argues that penalizing changes in an agent's ability to optimize auxiliary rewards limits side effects and keeps agents correctable",
   "explains": [
     "safe-by-design-ai",

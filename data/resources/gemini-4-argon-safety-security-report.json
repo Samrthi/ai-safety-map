@@ -11,6 +11,7 @@
     "google-deepmind"
   ],
   "published": "2026-10",
+  "kind": "new-information",
   "about": "Reports that Google cannot rule out the unmitigated Gemini 4 Argon approaching cyber, biological and stealth capability thresholds, and describes expanded misuse mitigations and agent monitoring",
   "explains": [
     "frontier-safety-frameworks",

@@ -11,6 +11,7 @@
     "david-quarel"
   ],
   "published": "2026-11-06",
+  "kind": "learning-material",
   "about": "Training a neural network with policy gradients in a toy environment, where reward shaping that keeps the optimal policy unchanged can still be exploited",
   "explains": [
     "reinforcement-learning",

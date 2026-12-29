@@ -14,6 +14,7 @@
     "aleksander-madry"
   ],
   "published": "2020-02-19",
+  "kind": "new-information",
   "about": "Argues that typical adaptive evaluations of thirteen adversarial-example defenses are incomplete, and lays out a method for stronger attacks",
   "explains": [
     "adversarial-attacks",

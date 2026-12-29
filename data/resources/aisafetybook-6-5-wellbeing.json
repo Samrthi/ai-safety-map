@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Theories of human wellbeing, such as hedonism and preference satisfaction, and how each would shape the goals of AI chatbots",
   "explains": [
     "alignment-targets",

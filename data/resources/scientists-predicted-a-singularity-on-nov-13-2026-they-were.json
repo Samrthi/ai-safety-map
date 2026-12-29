@@ -11,6 +11,7 @@
     "rational-animations"
   ],
   "published": "2026-10-31",
+  "kind": "learning-material",
   "about": "Explains how AI could restore hyperbolic growth through a software-only singularity and an industrial explosion, and why little time to align such systems would remain",
   "explains": [
     "intelligence-explosion",

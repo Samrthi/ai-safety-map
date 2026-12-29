@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2017-11-25",
+  "kind": "discussion",
   "about": "What the security mindset is, and what it teaches about designing AGI systems that stay safe as they improve",
   "explains": [
     "safety-engineering",

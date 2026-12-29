@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Summarizes how to manage risk in complex systems through decomposition, reliability metrics, safe design and tail events",
   "explains": [
     "organizational-risk",

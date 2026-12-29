@@ -12,6 +12,7 @@
     "mathlib-initiative"
   ],
   "published": "2026-11-21",
+  "kind": "new-information",
   "about": "States that Levent Alpöge's proof of the Riemann hypothesis, written in the proof language Lean, is correct, and explains how this was checked",
   "explains": [],
   "comments_on": [],

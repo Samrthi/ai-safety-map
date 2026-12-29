@@ -11,6 +11,7 @@
     "paul-christiano"
   ],
   "published": "2021-03-22",
+  "kind": "discussion",
   "about": "Argues that worst-case alignment research should find competitive ML algorithms with no plausible misalignment failure story",
   "explains": [
     "alignment-research",

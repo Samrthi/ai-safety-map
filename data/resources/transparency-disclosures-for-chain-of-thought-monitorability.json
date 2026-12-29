@@ -12,6 +12,7 @@
     "jacob-davies"
   ],
   "published": "2026-11-10",
+  "kind": "discussion",
   "about": "Argues that frontier AI developers should regularly disclose chain-of-thought monitorability indicators, since visible reasoning is weakening and oversight depends on it",
   "explains": [
     "chain-of-thought-monitoring"

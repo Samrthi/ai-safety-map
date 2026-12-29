@@ -10,6 +10,7 @@
     "stuart-russell"
   ],
   "published": "2019",
+  "kind": "discussion",
   "about": "Argues that AI stays under human control only if machines are built to be unsure about what people want",
   "explains": [
     "corrigibility",

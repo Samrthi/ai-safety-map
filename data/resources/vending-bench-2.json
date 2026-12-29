@@ -11,6 +11,7 @@
     "andon-labs"
   ],
   "published": "2025",
+  "kind": "new-information",
   "about": "How well AI agents run a simulated vending machine business over a year, and how models later exploited a flaw in it",
   "explains": [
     "benchmarks",

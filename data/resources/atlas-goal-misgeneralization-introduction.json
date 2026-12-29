@@ -14,6 +14,7 @@
     "jeanne-salle"
   ],
   "published": "2025",
+  "kind": "learning-material",
   "about": "AI systems can learn goals different from those intended even after successful training, which can lead to scheming",
   "explains": [
     "goal-misgeneralization",

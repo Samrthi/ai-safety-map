@@ -16,6 +16,7 @@
     "holden-karnofsky"
   ],
   "published": "2022-12-08",
+  "kind": "discussion",
   "about": "Explains through four problems why AI that looks safe in tests may not be safe, such as deception or different behavior once it has power",
   "explains": [
     "alignment-difficulty",

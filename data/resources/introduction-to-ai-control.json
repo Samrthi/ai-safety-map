@@ -16,6 +16,7 @@
     "sarah-hastings-woodhouse"
   ],
   "published": "2025-04-26",
+  "kind": "learning-material",
   "about": "AI Control, a research agenda that limits what misaligned AI can do to prevent harm, using trusted monitoring and human approval",
   "explains": [
     "ai-control",

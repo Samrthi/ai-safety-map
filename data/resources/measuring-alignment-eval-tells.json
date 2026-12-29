@@ -11,6 +11,7 @@
     "metr"
   ],
   "published": "2026-11-16",
+  "kind": "new-information",
   "about": "How investigator agents find the tells that let AI models recognize alignment tests, which may weaken what those evals measure",
   "explains": [
     "evaluation-validity",

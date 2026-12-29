@@ -12,6 +12,7 @@
     "lisa-thiergart"
   ],
   "published": "2024-11-26",
+  "kind": "discussion",
   "about": "Argues that AI capability evaluations can give lower bounds and some misuse evidence, but cannot show upper bounds or reliably forecast capabilities",
   "explains": [
     "evaluations",

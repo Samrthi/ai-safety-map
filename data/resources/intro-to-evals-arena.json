@@ -11,6 +11,7 @@
     "arena"
   ],
   "published": "2026-12-22",
+  "kind": "learning-material",
   "about": "How to design an evaluation for a model property, using power-seeking as an example, and how capability and alignment evals differ",
   "explains": [
     "evaluations",

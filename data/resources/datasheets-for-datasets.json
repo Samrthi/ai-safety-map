@@ -17,6 +17,7 @@
     "kate-crawford"
   ],
   "published": "2018-03-23",
+  "kind": "new-information",
   "about": "Argues that datasheets, documenting datasets at each lifecycle stage, improve transparency, accountability and bias mitigation in machine learning",
   "explains": [
     "data-governance"

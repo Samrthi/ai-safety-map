@@ -16,6 +16,7 @@
     "dario-amodei"
   ],
   "published": "2026-09-12",
+  "kind": "discussion",
   "about": "Argues that AI progress should be paced so safety keeps up, using embedded third-party evaluators and democratic and global coordination",
   "explains": [
     "pacing",

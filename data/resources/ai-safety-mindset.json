@@ -11,6 +11,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2015-12-23",
+  "kind": "discussion",
   "about": "Argues that AI safety needs a security mindset: assume designs fail, look for flaws, and build AIs that do not want to harm us",
   "explains": [
     "research-culture",

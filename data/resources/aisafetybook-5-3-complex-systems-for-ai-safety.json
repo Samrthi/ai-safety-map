@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Argues that AI safety needs trial and error, attention to emergent subgoals, cautious scaling, and systemic fixes",
   "explains": [
     "systemic-risk",

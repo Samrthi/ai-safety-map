@@ -18,6 +18,7 @@
     "dylan-patel"
   ],
   "published": "2026-03-13",
+  "kind": "discussion",
   "about": "Walks through the logic, memory and power bottlenecks limiting AI compute, the economics of labs and foundries, China's chip outlook, and Taiwan risk",
   "explains": [
     "semiconductor-supply-chain",

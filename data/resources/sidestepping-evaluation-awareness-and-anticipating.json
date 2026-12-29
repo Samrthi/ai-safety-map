@@ -13,6 +13,7 @@
     "micah-carroll"
   ],
   "published": "2025-12-18",
+  "kind": "new-information",
   "about": "How realistic alignment tests built from de-identified production traffic can reduce models' evaluation awareness",
   "explains": [
     "evaluation-methods",

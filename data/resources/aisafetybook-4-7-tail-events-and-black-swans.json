@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Why standard risk methods fail for rare, high-impact events, and how to uncover unknown risks from AI",
   "explains": [
     "uncertainty",

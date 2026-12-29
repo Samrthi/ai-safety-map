@@ -23,6 +23,7 @@
     "lewis-smith"
   ],
   "published": "2025-12-01",
+  "kind": "discussion",
   "about": "Argues for a pragmatic interpretability approach that picks problems by comparative advantage and prefers simple methods like probing and steering",
   "explains": [
     "mechanistic-interpretability",

@@ -11,6 +11,7 @@
     "anthropic"
   ],
   "published": "2023-09",
+  "kind": "new-information",
   "about": "Anthropic's policy page on safeguards against catastrophic misuse, model-weight theft, and its risk reports",
   "explains": [
     "frontier-safety-frameworks",

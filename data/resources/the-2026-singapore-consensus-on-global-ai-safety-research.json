@@ -130,6 +130,7 @@
     "soren-mindermann"
   ],
   "published": "2026-07-09",
+  "kind": "new-information",
   "about": "Sets out an international scientific consensus on AI safety research priorities, plus a companion on managing risks from autonomous AI agents",
   "explains": [
     "ai-safety-field",

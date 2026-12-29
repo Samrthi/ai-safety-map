@@ -18,6 +18,7 @@
     "eric-jang"
   ],
   "published": "2026-05-15",
+  "kind": "discussion",
   "about": "Researcher Eric Jang rebuilds AlphaGo step by step and compares its self-play and tree search with how language models learn by reinforcement",
   "explains": [
     "reinforcement-learning",

@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "Summarizes how emergence, feedback loops and wicked problems shape AI safety strategy and safe AI design",
   "explains": [],
   "comments_on": [

@@ -11,6 +11,7 @@
     "anokhy-desai"
   ],
   "published": "2023-08-23",
+  "kind": "learning-material",
   "about": "How AI model cards work as transparency tools, what they contain, and where they fall short, especially on training data",
   "explains": [
     "transparency"

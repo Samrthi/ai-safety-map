@@ -12,6 +12,7 @@
     "satya-benson"
   ],
   "published": "2026-09-14",
+  "kind": "learning-material",
   "about": "Explains how agents that can read each other's code can reach conditional cooperation, and the conflict risks this creates",
   "explains": [
     "decision-theory",

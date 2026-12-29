@@ -11,6 +11,7 @@
     "rob-miles"
   ],
   "published": "2024-11-15",
+  "kind": "learning-material",
   "about": "Explains AI control: using a trusted weaker model and limited human auditing to get useful work from a smarter, possibly misaligned model",
   "explains": [
     "ai-control",

@@ -13,6 +13,7 @@
     "georgios-piliouras"
   ],
   "published": "2023-11-23",
+  "kind": "new-information",
   "about": "Argues that debate between AI provers can let a limited human check complex outputs, and proves theorems on doubly-efficient debate",
   "explains": [
     "ai-safety-via-debate",

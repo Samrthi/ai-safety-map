@@ -11,6 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2024",
+  "kind": "learning-material",
   "about": "How rational agents, including future AIs, can end up in violent conflict, as explained by bargaining theory and examples like war and cyberwarfare",
   "explains": [
     "multi-agent-risks",

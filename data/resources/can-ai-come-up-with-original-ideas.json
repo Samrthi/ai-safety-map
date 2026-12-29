@@ -11,6 +11,7 @@
     "rational-animations"
   ],
   "published": "2026-07-17",
+  "kind": "learning-material",
   "about": "Argues AI can produce original ideas, using interpretability studies, reinforcement learning training and new math results to answer the stochastic-parrot objection",
   "explains": [
     "machine-understanding",

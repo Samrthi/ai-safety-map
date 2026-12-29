@@ -16,6 +16,7 @@
     "kyle-obrien"
   ],
   "published": "2026-01-15",
+  "kind": "new-information",
   "about": "Tests whether AI discourse in pretraining data makes models more or less misaligned, and whether these effects persist after training",
   "explains": [
     "pre-training",

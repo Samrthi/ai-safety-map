@@ -11,6 +11,7 @@
     "leon-lang"
   ],
   "published": "2026-09-30",
+  "kind": "learning-material",
   "about": "Formalizes power-seeking in Markov decision processes and proves when trained agents tend to seek power for most reward functions",
   "explains": [
     "power-seeking",

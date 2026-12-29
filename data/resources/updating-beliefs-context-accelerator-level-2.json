@@ -11,6 +11,7 @@
     "lens-academy"
   ],
   "published": "2026-12-23",
+  "kind": "learning-material",
   "about": "How to update beliefs on evidence, covering calibration, forecasting and biases such as motivated reasoning, with some AI risk sources",
   "explains": [
     "epistemics",

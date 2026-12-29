@@ -12,6 +12,7 @@
     "yafah-edelman"
   ],
   "published": "2025-11-04",
+  "kind": "learning-material",
   "about": "Explains AI data centers' huge power needs, why they need liquid cooling, and why they are hard to keep secret",
   "explains": [
     "data-centers"

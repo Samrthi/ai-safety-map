@@ -13,6 +13,7 @@
     "paul-riechers"
   ],
   "published": "2026-11-27",
+  "kind": "learning-material",
   "about": "Course module on computational mechanics, hidden Markov models and belief states, and whether transformers encode belief-state geometry",
   "explains": [
     "mechanistic-interpretability",

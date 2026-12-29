@@ -11,6 +11,7 @@
     "steven-byrnes"
   ],
   "published": "2025-04-24",
+  "kind": "discussion",
   "about": "Argues that the Era of Experience plan for steering reinforcement learning agents would fail, so their alignment problem is unsolved",
   "explains": [
     "reinforcement-learning",

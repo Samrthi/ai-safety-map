@@ -11,6 +11,7 @@
     "frontier-model-forum"
   ],
   "published": "2026-11-05",
+  "kind": "new-information",
   "about": "Proposes rating successful jailbreaks of frontier AI models by their capability gain, scope, and ease of deployment and discovery",
   "explains": [
     "jailbreaks",

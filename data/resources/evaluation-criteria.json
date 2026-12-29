@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026-11-25",
+  "kind": "learning-material",
   "about": "A three-part grading rubric for submitted projects, covering clarity, relevance to AI safety, and project quality",
   "explains": [],
   "comments_on": [],
