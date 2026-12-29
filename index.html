@@ -15,11 +15,15 @@ theme.theme = localStorage.theme ?? ''
 :root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --blue: light-dark(#0a58ca, #8ab4f8); --gray: light-dark(#595959, #adadad); --line: light-dark(#ddd, #444); --open: light-dark(#eaf2fd, #1c2738) }
 :root[data-theme=light] { color-scheme: light }
 :root[data-theme=dark] { color-scheme: dark }
+html { scrollbar-gutter: stable }
 body { margin: 1rem; overflow-wrap: break-word }
-header, article { max-width: 38rem; margin: auto }
+/* The header stays exactly where it is on every page, and what stands below begins at the same edge. Without a table the lines are shorter. */
+header, article, main > nav { max-width: 75rem; margin: auto }
+article:not(:has(> nav, > table)) > * { max-width: 38rem }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem }
 header nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-right: auto }
-[aria-current] { font-weight: 600; border-bottom: 3px solid var(--blue) }
+header nav a { border-bottom: 3px solid transparent }
+header nav [aria-current] { border-color: var(--blue) }
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
 button + button { margin-left: .75rem }
 input { flex: 1 100% }
@@ -59,7 +63,6 @@ td:has(> div, > details) { width: 100%; padding-block: 0; font-size: .9rem; colo
 td:nth-child(2):where(:nth-last-child(2)) { min-width: 7.2rem } /* so that the longest type of an organisation takes two lines, not four */
 th:nth-last-child(4), th:first-child:nth-last-child(3) { width: 100% } /* also without any rows the title or the name has all the room that is left */
 @media (min-width: 60rem) {
-  body:has(th:nth-child(4)) :is(header, article) { max-width: 75rem }
   th:nth-last-child(6) { min-width: 8.5rem }
   td:nth-last-child(n+5) { overflow-wrap: anywhere }
   th:nth-last-child(5) { min-width: 9.5rem }
@@ -72,7 +75,6 @@ td:last-child .opened { display: block; margin-top: .4rem }
 th button { border: 0; font-size: .85rem; text-align: left }
 article:empty::before { content: "Nothing found" }
 /* A collection: chapters are headings, texts are rows between thin lines. What is open has a color. */
-body:has(article > nav) :is(header, article) { max-width: 75rem }
 article > nav { margin-top: .5rem }
 .chapter { font-weight: 600 }
 .chapter > summary, div.chapter { padding: .25rem 0; font-size: 1rem }
