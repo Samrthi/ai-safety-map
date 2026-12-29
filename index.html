@@ -17,40 +17,42 @@ theme.theme = localStorage.theme ?? ''
 :root[data-theme=light] { color-scheme: light }
 :root[data-theme=dark] { color-scheme: dark }
 html { scrollbar-gutter: stable }
-body { display: flex; flex-direction: column; min-height: calc(100vh - 1rem); margin: 1rem 1rem 0; overflow-wrap: break-word }
-main { flex: 1 }
-footer { margin: 3rem -1rem 0; padding: .6rem 1rem; background: light-dark(#f4f4f6, #1c1c1f); border-top: 1px solid var(--line); font-size: .85rem }
-footer > div { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 1.5rem; max-width: 75rem; margin: auto; padding: 0 }
-footer a { color: var(--gray) }
-/* The header and the search field stay exactly where they are on every page. What needs less width than a table stands in the middle. */
-header, #tools, article, main > nav { box-sizing: border-box; width: 100%; max-width: 75rem; margin-inline: auto }
-article:not(:has(> nav, > table)) { max-width: 38rem }
-article:has(> .names) { max-width: 38rem }
-header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1rem }
-header nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-right: auto }
-header nav a { border-bottom: 3px solid transparent }
-header nav [aria-current] { border-color: var(--blue) }
+/* Header and footer go over the whole width. What stands between them begins at the same edge, and what needs less width than a table stands in the middle. */
+body { display: flex; flex-direction: column; min-height: 100svh; margin: 0; overflow-wrap: break-word; --side: max(20px, 50vw - 656px) }
+main { flex: 1; padding: 0 var(--side) 3rem }
+article:not(:has(> nav, > table)), article:has(> .names) { max-width: 38rem; margin: auto }
+header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 12px var(--side); background: light-dark(#f3f3f5, #242426); border: solid light-dark(#e2e2e4, #3d3d40); border-width: 0 0 1px; font-size: 16px; line-height: 1.45; --blue: light-dark(#1f5fad, #8fbcf5) }
+footer { border-width: 1px 0 0; padding-block: 20px; font-size: 14px }
+footer p { margin-right: auto }
+:is(header, footer) a { padding: 3px 0 }
+:is(header, footer) a:hover, header [aria-current] { text-decoration: underline 2px var(--blue); text-underline-offset: .3em }
+[aria-current] { -webkit-text-stroke: .45px } /* looks bold and takes no more room, so nothing moves */
+header > a { margin-right: auto; font-size: 18px; font-weight: 700 }
+header svg { width: 1.4em; margin-right: .45em; vertical-align: -.3em; fill: none; stroke: var(--blue); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
+header nav { display: flex; flex-wrap: wrap; gap: 0 24px }
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
 button + button { margin-left: .75rem }
 /* The search field, and to its right what a page has to choose from. */
-#tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; margin-bottom: 1.25rem }
+#tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; padding: 1.1rem var(--side) 1.25rem }
 #search { width: 17rem; box-sizing: border-box }
 #tools > p { margin-left: auto; font-size: .85rem }
 /* A sun and a moon in the same place, and only one of them has a color. */
-#light { display: grid; place-items: center; width: 2rem; height: 2rem; padding: 0; border-color: var(--line); border-radius: 50%; line-height: 1; cursor: pointer }
+#light { display: grid; place-items: center; width: 26px; height: 26px; padding: 0; border-color: light-dark(#e2e2e4, #3d3d40); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer }
 #light::before, #light::after { grid-area: 1 / 1 }
 #light::before { content: "☀\FE0E"; color: light-dark(var(--gray), transparent) }
 #light::after { content: "☾"; color: light-dark(transparent, var(--gray)) }
 @media (max-width: 40rem) { #search { width: 100% } }
-@media (max-width: 26rem) { header { flex-wrap: nowrap } header nav { font-size: .8em; column-gap: .5rem } }
+@media (max-width: 45rem) { header nav { order: 1; width: 100% } }
+@media (max-width: 26rem) { header nav { column-gap: 16px } }
 a { color: inherit; text-decoration: none; padding: .6rem 0 }
 a:hover { text-decoration: underline }
 article :is(h1, h2, div, summary, .by-hand) a, article a[href^="#resources/"] { color: var(--blue) }
 :is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text .does a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888; text-underline-offset: .2em } /* not blue, so that titles stand out */
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
+:is(h1, h2) small { font-size: 1rem; font-weight: normal; color: var(--gray) }
 p { margin: 0 }
-p, summary::before, header a:not([aria-current]) { color: var(--gray) }
+p, summary::before { color: var(--gray) }
 main > nav > * > summary { font-size: 1.15rem }
 main > nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
 article > nav, * + table { margin-top: 1rem }
@@ -113,7 +115,7 @@ nav .text > summary { padding: 0 }
   .line > :not(summary) { max-width: 40rem }
 }
 details.text > :not(summary), nav details.text > summary ~ * { margin: .5rem 0 0 1.5rem } /* further in than the title */
-@media (max-width: 59.99rem) { td .text > :not(summary) { width: min(36.5rem, 100vw - 3.5rem); margin-right: -40rem } } /* over all columns */
+@media (max-width: 59.99rem) { td .text > :not(summary) { width: min(36.5rem, 100vw - 3.9rem); margin-right: -40rem } } /* over all columns */
 .text .near { font-size: .85rem }
 .text .near > summary { padding: 0; font-weight: normal; color: var(--gray) }
 .text .near > p { margin: .4rem 0 0 1.9rem }
@@ -151,6 +153,7 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 </style>
 
 <header>
+  <a href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8.5L11.5 5l9 3.5L29 5v18.5L20.5 27l-9-3.5L3 27zM11.5 5v18.5M20.5 8.5V27"/></svg>AI safety map</a>
   <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a><a href="#people">Orgs &amp; People</a></nav>
   <button id="light" aria-label="Dark or light"></button>
 </header>
@@ -159,7 +162,7 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
   <span><button id="less">Less</button><button id="more">More</button></span>
 </section>
 <main id="page"></main>
-<footer><div><a href="https://github.com/Samrthi/ai-safety-map" target="_blank">GitHub</a></div></footer>
+<footer><p>Content mostly made by AI, partly reviewed.</p><a href="#about">About</a></footer>
 
 <script>
 // GitHub Pages puts in everything under data/ when it builds the site.
@@ -320,7 +323,8 @@ const personRow = id => ({ Name: [people[id].name, make('div', author(id))], Typ
 
 // The way from the tree down to an entry. An entry shows all its direct parents, and above each of them only one way up.
 const path = id => id ? [...path(entries[id].falls_under[0]), link(id), ' › '] : [make('a', 'Map', { href: '#' }), ' › ']
-const otherNames = id => make('p', entries[id].also_known_as.length ? 'Also called ' + entries[id].also_known_as.join(', ') : '')
+// The other names of an entry stand behind its name.
+const fullName = (id, name) => [name, ...(entries[id].also_known_as.length ? [make('small', ` (${entries[id].also_known_as.join(', ')})`)] : [])]
 const lines = id => entries[id].to_know.flatMap(list => list.items)
 const line = ({ text, explanation, mentions = [], resources = [] }) => row(
   [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
@@ -332,8 +336,7 @@ const organisations = id => {
 }
 const entry = id => [
   ...(entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent))),
-  make('h1', entries[id].name),
-  otherNames(id),
+  make('h1', fullName(id, entries[id].name)),
   ...under(id).map(child => make('div', link(child))),
   ...(textsOn[id] ? [make('div', inTable(id, textsOn[id].length))] : []),
   ...organisations(id),
@@ -385,7 +388,7 @@ const results = words => {
   const place = hit => hit.item ? hit.words.indexOf(' ' + words[0]) : -1
   const hits = findable.filter(hit => words.every(word => hit.words.includes(' ' + word))).sort((a, b) => place(a) - place(b))
   return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
-    list(link(id), hits.map(hit => hit.item ? line(hit.item) : otherNames(id))))
+    [make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(hit => line(hit.item))])
 }
 // A text is found by its title, authors, types, platform, year, entries and what it is about, a page of a collection also by its chapter.
 const has = words => id => {
@@ -481,7 +484,8 @@ const pages = {
   '': () => tree,
   resources: place => article(library([], place)),
   collections: () => article(make('nav', collections.map(id => make('div', [course(id), about(id)], { className: 'text' })))),
-  people: () => article(find.people([]))
+  people: () => article(find.people([])),
+  about: () => article([make('h1', 'About'), make('div', ['Code and data: ', make('a', 'ai-safety-map (GitHub)', { href: 'https://github.com/Samrthi/ai-safety-map' })])])
 }
 for (const id of ids) pages[id] = () => article(entry(id))
 for (const id of collections) pages['collections/' + id] = () => article(collection(id))
@@ -496,7 +500,7 @@ const show = () => {
   const [, , target, nth = 1] = address.split('/'), place = target ? address.split('/', 2).join('/') : address
   const words = plain(typed).trim(), start = place.split('/')[0]
   tab = find[start] ? start : ''
-  for (const a of document.querySelectorAll('header a')) a.ariaCurrent = a.hash.slice(1) == tab ? 'page' : null
+  for (const a of document.querySelectorAll('header nav a, footer a')) a.ariaCurrent = a.hash.slice(1) == (address == 'about' ? address : tab) ? 'page' : null
   search.value = typed
   // Of all searches only the last one is kept.
   if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: article(find[tab](words.split(' '), place)) }
