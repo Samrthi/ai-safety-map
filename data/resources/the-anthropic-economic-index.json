@@ -4,6 +4,11 @@
     {
       "platform": "Anthropic",
       "url": "https://www.anthropic.com/economic-index"
+    },
+    {
+      "platform": "Anthropic",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "words": 10500
     }
   ],
   "by": [

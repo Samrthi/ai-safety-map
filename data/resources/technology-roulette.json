@@ -5,6 +5,10 @@
       "platform": "CNAS",
       "url": "https://www.cnas.org/publications/reports/technology-roulette",
       "words": 25600
+    },
+    {
+      "platform": "CNAS",
+      "url": "https://s3.us-east-1.amazonaws.com/files.cnas.org/documents/CNASReport-Technology-Roulette-Final.pdf"
     }
   ],
   "by": [
