@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>AI safety map</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><style>path{fill:none;stroke:%230a58ca;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}@media(prefers-color-scheme:dark){path{stroke:%238ab4f8}}</style><path d='M3 8.5L11.5 5l9 3.5L29 5v18.5L20.5 27l-9-3.5L3 27zM11.5 5v18.5M20.5 8.5V27'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><style>path{fill:none;stroke:%2347795f;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}@media(prefers-color-scheme:dark){path{stroke:%2393cbb0}}</style><path d='M3 8.5L11.5 5l9 3.5L29 5v18.5L20.5 27l-9-3.5L3 27zM11.5 5v18.5M20.5 8.5V27'/></svg>">
 <script>
 // Dark or light: as the computer has it, until the button in the header says something else.
 const theme = document.documentElement.dataset
@@ -13,7 +13,7 @@ theme.theme = localStorage.theme ?? ''
 </script>
 
 <style>
-:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --blue: light-dark(#0a58ca, #8ab4f8); --gray: light-dark(#595959, #adadad); --line: light-dark(#ddd, #444); --open: light-dark(#eaf2fd, #1c2738) }
+:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --accent: light-dark(#47795f, #93cbb0); --gray: light-dark(#595959, #adadad); --line: light-dark(#ddd, #444); --open: light-dark(color-mix(in oklab, #47795f 11%, white), color-mix(in oklab, #93cbb0 15%, #161617)); --fill: light-dark(color-mix(in oklab, #47795f 27%, white), color-mix(in oklab, #93cbb0 33%, #1b1b1c)) }
 :root[data-theme=light] { color-scheme: light }
 :root[data-theme=dark] { color-scheme: dark }
 html { scrollbar-gutter: stable }
@@ -21,14 +21,14 @@ html { scrollbar-gutter: stable }
 body { display: flex; flex-direction: column; min-height: 100svh; margin: 0; overflow-wrap: break-word; --side: max(20px, 50vw - 656px) }
 main { flex: 1; padding: 0 var(--side) 3rem }
 article:not(:has(> nav, > table)), article:has(> .names) { max-width: 38rem; margin: auto }
-header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 12px var(--side); background: light-dark(#f3f3f5, #242426); border: solid light-dark(#e2e2e4, #3d3d40); border-width: 0 0 1px; font-size: 16px; line-height: 1.45; --blue: light-dark(#1f5fad, #8fbcf5) }
+header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 12px var(--side); background: light-dark(#f3f3f5, #242426); border: solid light-dark(#e2e2e4, #3d3d40); border-width: 0 0 1px; font-size: 16px; line-height: 1.45 }
 footer { border-width: 1px 0 0; padding-block: 20px; font-size: 14px }
 footer p { margin-right: auto }
 :is(header, footer) a { padding: 3px 0 }
-:is(header, footer) a:hover, header [aria-current] { text-decoration: underline 2px var(--blue); text-underline-offset: .3em }
+:is(header, footer) a:hover, header [aria-current] { text-decoration: underline 2px var(--accent); text-underline-offset: .3em }
 [aria-current] { -webkit-text-stroke: .45px } /* looks bold and takes no more room, so nothing moves */
 header > a { margin-right: auto; font-size: 18px; font-weight: 700 }
-header svg { width: 1.4em; margin-right: .45em; vertical-align: -.3em; fill: none; stroke: var(--blue); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
+header svg { width: 1.4em; margin-right: .45em; vertical-align: -.3em; fill: none; stroke: var(--accent); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round }
 header nav { display: flex; flex-wrap: wrap; gap: 0 24px }
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
 button + button { margin-left: .75rem }
@@ -48,8 +48,8 @@ button + button { margin-left: .75rem }
 @media (max-width: 26rem) { header nav { column-gap: 16px } }
 a { color: inherit; text-decoration: none; padding: .6rem 0 }
 a:hover { text-decoration: underline }
-article :is(h1, h2, div, summary, .by-hand) a, article a[href^="#resources/"] { color: var(--blue) }
-:is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text .does a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888; text-underline-offset: .2em } /* not blue, so that titles stand out */
+article :is(h1, h2, div, summary, .by-hand) a, article a[href^="#resources/"] { text-decoration: underline 1px var(--accent); text-underline-offset: .2em }
+:is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text .does a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888; text-underline-offset: .2em } /* a gray line, so that titles stand out */
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
 :is(h1, h2) small { font-size: 1rem; font-weight: normal; color: var(--gray) }
@@ -139,9 +139,9 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .filters summary { padding: 0; color: CanvasText }
 .filters summary::before, .filters [open] > summary::before { width: .85rem }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: 0; margin-bottom: 1rem; font-size: .85rem; color: var(--gray) }
-.chips > span { padding: .1rem .3rem .1rem .75rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--open); color: CanvasText }
+.chips > span { padding: .15rem .35rem .15rem .8rem; border-radius: 1rem; background: var(--fill); color: CanvasText }
 .chips a:not(.out) { color: inherit; text-decoration: underline #888; text-underline-offset: .2em }
-.filters [open] > summary { font-weight: normal; box-shadow: 0 2px var(--blue) }
+.filters [open] > summary { font-weight: normal; box-shadow: 0 2px var(--accent) }
 .filters details > div { position: absolute; z-index: 2; left: 0; width: min(24rem, 100%); padding: .4rem 0; background: Canvas }
 @media (min-width: 60rem) { .filters details > div { left: auto } }
 .filters input, .filters nav { display: block; width: 100%; box-sizing: border-box }
@@ -151,7 +151,7 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .filters nav div { padding: 0 }
 .filters nav a, .filters nav:empty { display: block; padding: .4rem .75rem; color: inherit }
 .filters nav a:hover { background: var(--open); text-decoration: none }
-.out { padding: .3rem .4rem }
+.chips .out { padding: .3rem .4rem; text-decoration: none }
 </style>
 
 <header>
