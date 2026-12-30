@@ -220,8 +220,11 @@ const link = id => make('a', entries[id].name, { href: '#' + id })
 const author = id => make('a', people[id].name, { href: '#people/' + id })
 const source = id => make('a', main(id).platform, { href: main(id).url, title: title(id) })
 const course = id => make('a', lists[id].title, { href: '#collections/' + id })
-// Links to every place where a text stands in a collection. The first one has the name of the collection, the others only a number.
-const spots = (id, course) => joined(places[id][course].map((path, i) => make('a', i ? i + 1 : lists[course].title, { href: `#collections/${course}/${id}/${i + 1}`, title: path.join(' › ') })), ', ')
+// The link to a text in a collection: to its first place that is not optional, or else to the first one.
+const spot = (id, course) => {
+  const paths = places[id][course], at = Math.max(0, paths.findIndex(path => !path.some(title => /optional/i.test(title))))
+  return make('a', lists[course].title, { href: `#collections/${course}/${id}/${at + 1}`, title: paths[at].join(' › ') })
+}
 const list = (title, rows) => rows.length ? [make('h2', title), ...rows] : []
 const joined = (parts, between) => parts.filter(Boolean).flatMap((part, i) => i ? [between, part] : part)
 // A row can be folded if there is something inside it.
@@ -276,7 +279,7 @@ const text = (id, head, courses = chosen[id] ?? [], kind = '') => row(head, [
   ...(resources[id].about ? [make('p', resources[id].about, { className: 'about' })] : []),
   ...group('Other formats', resources[id].links.slice(1).map(other => make('span', [make('a', other.platform, { href: other.url }), ' ' + howLong(other)]))),
   ...(home[id] && !kind ? group('Part of', [make('a', [lists[home[id].course].title, ...home[id].path].join(' › '), { href: `#collections/${home[id].course}/${id}` })]) : []),
-  ...group('Collections', courses.map(course => make('span', spots(id, course)))),
+  ...group('Collections', courses.map(course => spot(id, course))),
   ...group('Source of', (linesOf[id] ?? []).map(line => line.cloneNode(true))),
   ...(topics(id).length ? [make('details', [make('summary', topics(id).length + (topics(id).length > 1 ? ' topics' : ' topic')), ...Object.keys(does).flatMap(way => group(does[way], resources[id][way].map(link)))], { className: 'by-hand near' })] : [])
 ], { className: kind + 'by-hand text at-' + id, name: 'text' })
@@ -318,7 +321,7 @@ const textRow = (person, found = () => []) => id => {
     Title: [title(id), wide.matches ? text(id, [name, ...why], []) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name, ...why])],
     Date: [resources[id].published, date],
     Length: [size(id), length],
-    'Collec\u00adtions': [times(id), wide.matches ? make('span', [make('span', times(id), { className: 'closed' }), ...(chosen[id] ?? []).map(course => make('span', spots(id, course), { className: 'opened' }))]) : times(id)]
+    'Collec\u00adtions': [times(id), wide.matches ? make('span', [make('span', times(id), { className: 'closed' }), ...(chosen[id] ?? []).map(course => make('span', spot(id, course), { className: 'opened' }))]) : times(id)]
   }
 }
 const kinds = id => people[id].types.join(', ').replaceAll('-', ' ')
