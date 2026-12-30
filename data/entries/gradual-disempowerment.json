@@ -203,10 +203,7 @@
         {
           "id": "ais-without-principals",
           "text": "AIs without principals",
-          "explanation": "Jan Kulveit: capital and AI that no person owns or directs",
-          "resources": [
-            "post-on-better-questions-about-the-economics-of-agi"
-          ]
+          "explanation": "Jan Kulveit: capital and AI that no person owns or directs"
         },
         {
           "id": "ai-pets",

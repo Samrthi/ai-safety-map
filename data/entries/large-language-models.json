@@ -187,10 +187,7 @@
         {
           "id": "cognitive-core",
           "text": "Cognitive core",
-          "explanation": "Andrej Karpathy: small model that reasons well, looks facts up",
-          "resources": [
-            "post-on-the-race-for-a-cognitive-core"
-          ]
+          "explanation": "Andrej Karpathy: small model that reasons well, looks facts up"
         },
         {
           "id": "zipf-s-law",

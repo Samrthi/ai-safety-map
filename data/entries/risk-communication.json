@@ -76,10 +76,7 @@
         {
           "id": "missing-mood",
           "text": "Missing mood",
-          "explanation": "Nate Soares: whoever sees such danger should also sound worried",
-          "resources": [
-            "post-on-a-missing-mood"
-          ]
+          "explanation": "Nate Soares: whoever sees such danger should also sound worried"
         },
         {
           "id": "chernobyl-moment",
@@ -200,10 +197,7 @@
         {
           "id": "monsters-in-the-forest",
           "text": "Monsters in the forest",
-          "explanation": "Helen Toner: scouting party sent ahead to hold the monsters back",
-          "resources": [
-            "post-on-anthropics-worldview"
-          ]
+          "explanation": "Helen Toner: scouting party sent ahead to hold the monsters back"
         }
       ]
     }

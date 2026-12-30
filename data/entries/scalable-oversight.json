@@ -214,10 +214,7 @@
         {
           "id": "hold-down-the-fort",
           "text": "Hold down the fort",
-          "explanation": "Geoffrey Irving: plan to repair small faults until AI takes over research",
-          "resources": [
-            "post-on-the-ai-labs-plans"
-          ]
+          "explanation": "Geoffrey Irving: plan to repair small faults until AI takes over research"
         }
       ]
     }

@@ -288,10 +288,7 @@
         {
           "id": "soft-lindy-rule",
           "text": "Soft Lindy rule",
-          "explanation": "Daniel Kokotajlo: carry a trend as far ahead as it reaches back",
-          "resources": [
-            "post-on-how-to-forecast-ai-well"
-          ]
+          "explanation": "Daniel Kokotajlo: carry a trend as far ahead as it reaches back"
         }
       ]
     },
