@@ -17,7 +17,7 @@ theme.theme = localStorage.theme ?? ''
 :root[data-theme=light] { color-scheme: light }
 :root[data-theme=dark] { color-scheme: dark }
 html { scrollbar-gutter: stable }
-/* Header and footer go over the whole width. What stands between them begins at the same edge, and what needs less width than a table stands in the middle. */
+/* Header and footer go over the whole width. What stands between them begins at the same edge, and what needs less width than a table or a tree stands in the middle. */
 body { display: flex; flex-direction: column; min-height: 100svh; margin: 0; overflow-wrap: break-word; --side: max(20px, 50vw - 656px) }
 main { flex: 1; padding: 0 var(--side) 3rem }
 article:not(:has(> nav, > table)), article:has(> .names) { max-width: 38rem; margin: auto }
@@ -155,6 +155,50 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .filters nav a, .filters nav:empty { display: block; padding: .4rem .75rem; color: inherit }
 .filters nav a:hover { background: var(--open); text-decoration: none }
 .chips .out { padding: .3rem .4rem; text-decoration: none }
+/* The whole tree on one screen */
+.tree ul { list-style: none; margin: 0; padding: 0 }
+.tree a:hover { text-decoration: underline 1.5px var(--accent); text-underline-offset: .18em }
+.tree a { position: absolute; top: 0; left: 0; translate: 0 -50%; transform-origin: 0 50%; white-space: pre; line-height: 1.2; padding: .15em 0; border-radius: .2em }
+.tree svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--mid); pointer-events: none }
+.tree path { stroke-width: calc(1px / var(--zoom, 1)) }
+.tree path + path { stroke: var(--accent); stroke-width: calc(1.5px / var(--zoom, 1)) }
+.bold { font-weight: 600 }
+.tree { --mid: light-dark(#a9b1ad, #5d6863); position: relative; overflow: clip; margin-inline: calc(-1 * var(--side)); user-select: none }
+.tree > div { position: absolute; inset: 0; padding: 0; transform-origin: 0 0 }
+.zoomed { cursor: grab }
+.zoomed:active { cursor: grabbing }
+#tools button { min-width: 2.3rem }
+/* A window with a fixed place and size over the tree, at the right or left edge of the screen. The tree always has room for it beside two of its columns. */
+#preview { position: fixed; z-index: 3; top: 62px; bottom: 8px; width: min(47vw, 30rem); box-sizing: border-box; display: flex; flex-direction: column; padding: .8rem 1.25rem 1rem; border: 1px solid #888; border-radius: .6rem; background: Canvas; box-shadow: 0 .2rem 1.5rem light-dark(#0003, #000a); font-size: .75rem; line-height: 1.4; pointer-events: none }
+#preview[hidden] { display: none }
+#preview.left { left: 8px }
+#preview.right { right: 8px }
+#preview > b { font-size: 1.2rem; font-weight: 600 }
+#preview small { font-size: .85rem; color: var(--gray) }
+/* What has no room in the two columns would stand in a third one, out of sight. */
+#preview > div { flex: 1; min-height: 0; overflow: hidden; columns: 2; column-gap: 1.75rem; column-fill: auto; padding: 0; margin-top: .3rem }
+#preview > i { position: absolute; right: 1.25rem; bottom: .15rem; font-size: 1.1rem; font-style: normal; line-height: 1 }
+#preview h2 { font-size: .85rem; margin: .6rem 0 .1rem; break-inside: avoid }
+#preview h2:has(+ p) { break-after: avoid }
+#preview h2:first-child { margin-top: 0 }
+#preview p { color: inherit; font-size: inherit; line-height: inherit; break-inside: avoid; padding-left: .8em; text-indent: -.8em }
+/* The family of an entry stands above its content: the ancestors with their siblings, its own siblings, its children. One column for each level, always from A to Z. The entry and the way up to it are larger, the siblings of its ancestors smaller. */
+.family { position: relative; display: flex; align-items: start; overflow-x: auto; box-sizing: border-box; width: fit-content; max-width: 100%; margin: .4rem auto 1.8rem; padding-inline: .5rem; font-size: .9rem; line-height: 1.2; color: CanvasText }
+.family ul { list-style: none; margin: 0; padding: 0 }
+.family ul + ul { padding-left: 2.6rem }
+.family li { display: flex; align-items: center; min-height: 1.55rem }
+.family li > :where(:first-child) { white-space: pre; padding: .1rem 0 }
+.family .aunt { font-size: .78rem }
+.family .way { font-size: 1.1rem; font-weight: 600 }
+.family li > b { margin-inline: -.45rem; padding-inline: .45rem; border-radius: .8rem; background: var(--fill); -webkit-text-stroke: 0 }
+.family a:hover { text-decoration: underline 2px var(--accent) }
+.family ~ * { max-width: 38rem; margin-inline: auto }
+.family svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: light-dark(#a9b1ad, #5d6863); pointer-events: none }
+.family path + path { stroke: var(--accent); stroke-width: 1.5px }
+/* A line that fades: there is more below this name. */
+.family .more { width: 1.3rem; height: 1.2em; margin-left: .4rem; padding: 0; background: linear-gradient(90deg, color-mix(in oklab, CanvasText 60%, Canvas) 10%, transparent) center / 100% 1.5px no-repeat }
+.family .more:hover { background-image: linear-gradient(90deg, var(--accent) 10%, transparent) }
+@media (max-width: 77rem) { .family ul + ul { padding-left: 2rem } .family .way > :first-child { max-width: 10rem; white-space: normal } } /* so that the widest family still fits at 1100 px */
 </style>
 
 <header>
@@ -236,6 +280,340 @@ const row = (head, inside, props = { open: true }) => inside.length
 
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
+
+// The tree and the family of an entry need room. Where there is less, there is a list that can be folded instead of the tree, and the way up and the children instead of the family.
+const roomy = matchMedia('(min-width: 1100px) and (hover: hover)')
+roomy.onchange = () => renew(['', ...ids])
+const tops = ids.filter(id => !entries[id].falls_under.length)
+// The way from the top down to an entry
+const way = id => id ? [...way(entries[id].falls_under[0]), id] : []
+const idOf = a => a.hash.slice(1)
+const between = (low, value, high) => Math.max(low, Math.min(high, value))
+const rem = parseFloat(getComputedStyle(document.documentElement).fontSize), paper = make('canvas', []).getContext('2d')
+const calm = matchMedia('(prefers-reduced-motion: reduce)')
+// Words in n lines, as even as possible
+const split = (words, n) => n < 2 || words.length < 2 ? [words.join(' ')] : words.slice(1).map((_, i) => [words.slice(0, i + 1).join(' '), ...split(words.slice(i + 1), n - 1)]).reduce((a, b) => longest(b) < longest(a) ? b : a)
+const longest = lines => Math.max(...lines.map(line => line.length))
+// The value for which a growing function reaches a goal
+const solve = (value, goal) => { let low = 0, high = 40; for (let i = 0; i < 26; i++) { const mid = (low + high) / 2; value(mid) < goal ? low = mid : high = mid } return low }
+// The whole tree. Each name has a place (x, y: the middle of its left edge), a size, a width and its lines.
+// A name that has children is a group together with them. What grows is always a whole group: that of the name under the mouse or, if it has no children, that of its parent.
+const grove = () => {
+  const sprout = (id, up) => {
+    const node = { up, level: up ? up.level + 1 : 0, a: link(id), words: entries[id].name.split(' ') }
+    node.kids = under(id).map(kid => sprout(kid, node))
+    node.li = make('li', [node.a, ...node.kids.length ? [make('ul', node.kids.map(kid => kid.li))] : []])
+    if (node.level < 2) node.a.className = 'bold'
+    return node
+  }
+  const flat = node => [node, ...node.kids.flatMap(flat)]
+  const columns = tops.map(id => sprout(id)), nodes = columns.flatMap(flat), of = new Map(nodes.map((node, i) => [node.a, Object.assign(node, { i })])), chain = node => node ? [...chain(node.up), node] : []
+  const stage = make('div', make('ul', columns.map(({ li }) => li))), preview = make('aside', [], { id: 'preview' }), view = make('section', [stage, preview], { className: 'tree' })
+  stage.insertAdjacentHTML('afterbegin', '<svg><path/><path/></svg>')
+  const size = { title: 1.3 * rem, small: 1.9, grown: 13 }, spare = 28 // below the titles
+  let groups = [], held, zoom = 1, left = 0, top = 0, wide, high, head, room, air = 0, tight = 1, trail = [], crowded, loose, pointer, frame
+  const grown = node => groups.includes(node) || groups.includes(node.up)
+
+  // From left to right. A name takes more lines if there is no room for it otherwise, as few rows as possible in all. A name that does not grow keeps its lines.
+  // The name under the mouse keeps its left edge, and what stands in front of it has to do with the room that is there.
+  const measure = node => { paper.font = `${node.level < 2 ? 600 : 400} ${node.size}px system-ui`; return Math.max(...node.lines.map(line => paper.measureText(line).width)) }
+  const spread = (node, x, limit, lines = held && !grown(node) && !(node.up && grown(node.up)) ? node.n : 0) => {
+    if (!lines && node.level == 1) lines = node.kids.length && node.words.join(' ').length > 16 ? 2 : 1
+    if (!lines) {
+      const costs = node.words.map((_, i) => spread(node, x, limit, i + 1))
+      return spread(node, x, limit, costs.indexOf(Math.min(...costs)) + 1)
+    }
+    const { level, words, kids } = node, rest = level > 1 ? size.small : level ? size.grown : size.title
+    if (!held) node.n = lines
+    Object.assign(node, { x, lines: split(words, lines), size: grown(node) ? Math.max(rest, size.grown / zoom) : rest, gap: size.small * (!level ? 1.1 : level > 1 && (grown(node) || trail.includes(node)) ? 2.2 * tight : 2.2) })
+    node.arm = node.up ? node.up.gap / (level > 1 ? 2 : 1) : 0
+    node.w = measure(node)
+    let next = x + (level ? node.w : 0) + node.gap, over = Math.max(0, x + node.w - limit)
+    if (level && held?.up == node) {
+      const most = Math.max(held.now.x, pointer[0] - 4)
+      over += Math.max(0, next - held.now.x) / 100 + Math.max(0, next - most) / 15
+      // One long word gets smaller. Twice, because small letters are wider than they should be.
+      if (next > most) for (const _ of [1, 2]) { node.size *= (most - node.gap - x) / node.w; node.w = measure(node) }
+      next = Math.max(x + node.w + node.gap, loose ? 0 : held.now.x)
+    }
+    // The held name got shorter because it now has more lines: it goes to the right until the mouse is on it.
+    const far = node == held ? Math.max(0, pointer[0] + 3 - x - node.w) : 0
+    if (far) { node.x += far; node.arm += far; next += far; over += far / 5 }
+    // No room even with short lines
+    if (tight < .5 && !kids.length && node.x + node.w > limit) { node.size = Math.max(rest, node.size * (limit - node.x) / node.w); node.w = measure(node) }
+    node.high = (1.2 * node.lines.length + (level < 3 ? .3 : .16) + air) * node.size
+    node.least = (1.2 * node.lines.length - .18) * node.size
+    const costs = kids.map(kid => spread(kid, next, limit))
+    node.rows = Math.max(node.high, kids.reduce((sum, { rows }) => sum + rows, 0))
+    return node.rows + 100 * over + costs.reduce((sum, cost, i) => sum + cost - kids[i].rows, 0)
+  }
+  // From top to bottom, one name per row, with 16 px more empty space above and below a grown group, or less before other names get too small.
+  // Above and below the held name the rows can come closer. 3: as at rest, 2: the small names touch, 1: they are smaller, and the grown ones closer, 0: no room.
+  const lay = (column, from, above, below) => {
+    const tall = node => {
+      const t = trail.includes(node) ? 3 : node.i < held?.i ? above : below, { high, least } = node
+      const [two, one] = grown(node) ? [high, least * 1.1] : [least, least * .7]
+      node.row = t > 2 ? two + (high - two) * (t - 2) : t > 1 ? one + (two - one) * (t - 1) : one * t
+      node.sum = node.kids.reduce((sum, kid) => sum + tall(kid), 0)
+      node.own = Math.max(node.row, node.sum)
+      const [over, beneath] = [above, below].map(t => groups.includes(node) ? 16 * between(0, t - 1, 1) / zoom : 0)
+      node.over = over
+      return node.tall = over + node.own + beneath
+    }
+    const drop = (node, at) => {
+      node.y = at + node.over + node.own / 2
+      at = node.y - node.sum / 2
+      for (const kid of node.kids) { drop(kid, at); at += kid.tall }
+    }
+    for (const kid of column.kids) { tall(kid); drop(kid, from); from += kid.tall }
+    return from
+  }
+  const settle = column => {
+    const from = head + spare, floor = high - 14, rest = lay(column, from, 3, 3)
+    column.y = size.title * .68
+    if (!held) column.end = rest
+    if (held == column && rest > floor) lay(column, from, 3, solve(t => lay(column, from, 3, t), floor))
+    if (trail[0] != column || held == column) return
+    const { y } = held.now, block = () => held.y - held.own / 2, wish = y - held.own / 2
+    lay(column, from, 2, 3)
+    const start = from - between(0, block() - wish, spare - 2), end = lay(column, start, 2, 2), first = block()
+    // A single name can also go down a little, as long as the mouse is on it.
+    const goal = held.kids.length ? between(y + held.row / 2 - held.own, between(first, wish, first + Math.max(0, floor - end)), y - held.row / 2) : between(wish, first, Math.max(wish, pointer[1] - 3))
+    const above = solve(t => { lay(column, start, t, 3); return block() }, goal)
+    const last = between(column.end, lay(column, start, above, 2.5), Math.max(floor, column.end))
+    lay(column, start, above, solve(t => lay(column, start, above, t), last))
+    if (held.kids.length) held.y = between(block() + held.row / 2, y, block() + held.own - held.row / 2)
+  }
+  const arrange = () => {
+    trail = chain(held)
+    columns.forEach((column, i) => {
+      const own = column == trail[0], limit = !held ? column.from + room : i < 3 ? columns[i + 1].from - 10 : wide - 15
+      // If a grown name has no room, the lines to its children get shorter.
+      for (tight of own ? [1, .7, .4] : [1]) if (spread(column, column.from, limit) - column.rows < 50) break
+      if (own) crowded = Math.max(...flat(column).map(({ x, w }) => x + w)) > limit + 1
+      settle(column)
+      for (const node of flat(column)) if (node.row < node.least) { node.size *= node.row / node.least; node.w = measure(node) }
+    })
+  }
+  // At rest the columns share the width, and the small names get as large as the window allows.
+  const fit = () => {
+    const before = wide + ' ' + high
+    groups = []; held = null
+    wide = view.clientWidth
+    high = Math.max(420, innerHeight - view.getBoundingClientRect().top - scrollY)
+    if (before == wide + ' ' + high) { arrange(); go(0); return pan() }
+    head = size.title * 1.35
+    const side = Math.max(24, wide / 2 - 820), inner = wide - 2 * side - 42 // on the right, so that the last column can grow
+    room = (inner - 132) / 3.9
+    size.grown = between(.75 * rem, wide / 103, 15)
+    const fits = (small, more = 0) => {
+      size.small = small; air = more
+      const widths = columns.map(column => { spread(column, 0, room); return Math.max(...flat(column).map(({ x, w }) => x + w)) })
+      const gap = (inner - widths.reduce((sum, width) => sum + width)) / 3
+      columns.reduce((x, column, i) => { column.from = x; return x + widths[i] + gap }, side)
+      arrange()
+      return gap >= 44 && Math.max(...columns.map(({ end }) => end)) <= high - 24
+    }
+    const best = (fits, low, most) => { for (let i = 0; i < 9; i++) fits((low + most) / 2) ? low = (low + most) / 2 : most = (low + most) / 2; return low }
+    const small = best(fits, 3, 14)
+    fits(small, best(air => fits(small, air), 0, .3))
+    view.style.height = high + 'px'
+    go(0)
+    pan()
+  }
+  // The way from the places now to the new ones
+  const go = ms => {
+    const from = nodes.map(({ now }) => now), begin = performance.now(), keys = ['x', 'y', 'w', 'size', 'arm']
+    for (const node of nodes) {
+      const text = node.lines.join('\n')
+      if (node.a.textContent != text) node.a.textContent = text
+    }
+    const step = time => {
+      const t = ms && !calm.matches ? between(0, (time - begin) / ms, 1) : 1, part = t * (2 - t)
+      nodes.forEach((node, i) => node.now = Object.fromEntries(keys.map(key => [key, t < 1 ? from[i][key] + part * (node[key] - from[i][key]) : node[key]])))
+      draw()
+      if (t < 1) frame = requestAnimationFrame(step)
+    }
+    cancelAnimationFrame(frame)
+    step(begin)
+  }
+  const draw = () => {
+    const paths = ['', '']
+    for (const node of nodes) {
+      const { a, up, level, now: { x, y, w, size: s, arm } } = node
+      a.style.transform = `translate(${x}px, ${y}px)`
+      a.style.fontSize = s + 'px'
+      a.style.width = w + 'px' // so that a name that takes two lines from now on doesn't slip away from the mouse
+      if (!up) continue
+      const spine = x - arm, from = up.now, start = level > 1 ? [from.x + from.w + .3 * arm, from.y] : [from.x, head], away = y - start[1], r = Math.min(Math.abs(away), .55 * arm, 6)
+      paths[+(groups.includes(up) || trail.includes(node))] += `M${start}H${spine}V${y - Math.sign(away) * r}Q${spine} ${y} ${spine + r} ${y}H${x - .3 * arm}`
+    }
+    stage.querySelectorAll('path').forEach((path, i) => path.setAttribute('d', paths[i]))
+  }
+
+  const grow = (a, x, y) => {
+    const node = of.get(a), box = stage.getBoundingClientRect(), group = node.kids.length || !node.up ? node : node.up
+    if (!groups.includes(group)) {
+      // From a group down to a group inside it: both stay large.
+      const path = chain(group), at = path.findIndex(node => groups.includes(node) && node.up)
+      groups = at < 0 ? [group] : path.slice(at)
+    } else if (node.size > .9 * size.grown / zoom) return
+    held = node
+    pointer = [(x - box.left) / zoom, (y - box.top) / zoom]
+    loose = false
+    arrange()
+    // No room for both groups: only the inner one stays large. If that is not enough, the names under the mouse can go to the left, as long as the mouse is on the held one.
+    if (crowded && groups.length > 1) { groups = [group]; arrange() }
+    if (crowded) { loose = true; arrange() }
+    go(150)
+  }
+  const shrink = () => { if (held) { groups = []; held = null; arrange(); go(150) } }
+  // Is this point inside the grown group?
+  const inside = (x, y) => {
+    const boxes = nodes.filter(grown).map(({ a }) => a.getBoundingClientRect())
+    return boxes.length && x > Math.min(...boxes.map(box => box.left)) - 8 && x < Math.max(...boxes.map(box => box.right)) + 8 && y > Math.min(...boxes.map(box => box.top)) - 4 && y < Math.max(...boxes.map(box => box.bottom)) + 4
+  }
+  // From where to where the grown names and what hangs on them reach, as far as it can be seen
+  const reach = () => {
+    const box = stage.getBoundingClientRect(), names = flat(groups[0]).map(({ x, y, w }) => [box.left + x * zoom, box.left + (x + w) * zoom, box.top + y * zoom]).filter(([from, to, y]) => to > 0 && from < wide && y > box.top - top && y < innerHeight)
+    return [Math.min(...names.map(([from]) => from)), Math.max(...names.map(([, to]) => to))]
+  }
+
+  // Zoom: pinch, ctrl or cmd + wheel, the buttons, dragging
+  const pan = smooth => {
+    left = between(wide * (1 - zoom), left, 0)
+    top = between(high * (1 - zoom), top, 0)
+    stage.style.transition = smooth && !calm.matches ? 'transform .15s' : 'none'
+    stage.style.transform = `translate(${left}px, ${top}px) scale(${zoom})`
+    stage.style.setProperty('--zoom', zoom)
+    view.classList.toggle('zoomed', zoom > 1)
+    whole.hidden = zoom == 1
+    leave()
+  }
+  // The place x, y of the view stays where it is.
+  const zoomBy = (factor, x = wide / 2, y = high / 2, smooth = true) => {
+    const next = between(1, zoom * factor, 6)
+    left = x - (x - left) * next / zoom
+    top = y - (y - top) * next / zoom
+    zoom = next < 1.02 ? 1 : next
+    if (held) { arrange(); go(0) }
+    pan(smooth)
+  }
+  // With the keyboard the focus can go to a name that is outside of what is seen now.
+  const reveal = a => {
+    const box = a.getBoundingClientRect(), { left: x, top: y } = view.getBoundingClientRect()
+    if (zoom == 1 || box.left > x && box.right < x + wide && box.top > y && box.bottom < y + high) return
+    left += x + wide / 2 - box.left; top += y + high / 2 - box.top
+    pan()
+  }
+  let drag, moved
+  view.addEventListener('wheel', event => {
+    const { ctrlKey, metaKey, deltaX, deltaY, clientX, clientY } = event, box = view.getBoundingClientRect()
+    if (ctrlKey || metaKey) zoomBy(Math.exp(-between(-50, deltaY, 50) / 100), clientX - box.left, clientY - box.top, false)
+    else if (zoom > 1) { left -= deltaX; top -= deltaY; pan() }
+    else return
+    event.preventDefault()
+  }, { passive: false })
+  view.onpointerdown = ({ button, clientX, clientY }) => { moved = false; drag = zoom > 1 && !button && [clientX - left, clientY - top, clientX, clientY] }
+  view.onpointermove = ({ clientX, clientY, pointerId }) => {
+    if (!drag || !moved && Math.hypot(clientX - drag[2], clientY - drag[3]) < 4) return
+    if (!moved) view.setPointerCapture(pointerId)
+    moved = true
+    left = clientX - drag[0]; top = clientY - drag[1]
+    pan()
+  }
+  view.onpointerup = view.onpointercancel = () => drag = null
+  view.addEventListener('click', event => { if (moved) { event.preventDefault(); event.stopPropagation() } }, true)
+  view.ondragstart = () => false
+  view.ondblclick = ({ target }) => { if (!target.closest('a')) zoomBy(0) }
+
+  // The side where the window leaves these names free: as it is now, or else the side further away from them
+  const side = ([from, to]) => {
+    const wide = document.documentElement.clientWidth, need = Math.min(.47 * innerWidth, 30 * rem) + 14, free = { left: from > need, right: to < wide - need }
+    return [preview.className, from + to < wide ? 'right' : 'left', 'left', 'right'].find(side => free[side])
+  }
+  const peek = (id, names) => {
+    const { name, to_know } = entries[id], where = side(names)
+    preview.hidden = !where || !to_know.length
+    if (preview.hidden) return
+    const text = make('div', to_know.flatMap(({ list, items }) => [make('h2', list), ...items.map(({ text }) => make('p', text))]))
+    preview.className = where
+    preview.replaceChildren(...fullName(id, make('b', name)), text, make('i', '…', { hidden: true }))
+    preview.lastChild.hidden = text.scrollWidth <= text.clientWidth
+  }
+
+  // a: the name under the mouse or with the focus. It grows soon, and later its preview comes. While the mouse goes on through the names, the window stays, and only what it shows changes.
+  let spot, soon, later
+  const point = (a, x, y) => {
+    const within = inside(x, y)
+    if ((a ?? within) == spot) return
+    spot = a ?? within
+    clearTimeout(soon); clearTimeout(later)
+    if (a) {
+      soon = setTimeout(() => { grow(a, x, y); if (side(reach()) != preview.className) preview.hidden = true }, within ? 250 : 100)
+      later = setTimeout(() => peek(idOf(a), reach()), 600)
+    } else if (!within) soon = setTimeout(() => { shrink(); preview.hidden = true }, 150)
+  }
+  const leave = () => { spot = null; clearTimeout(soon); clearTimeout(later); preview.hidden = true }
+  view.onmousemove = ({ target, clientX, clientY, buttons }) => buttons ? leave() : point(target.closest('a'), clientX, clientY)
+  view.onmouseleave = () => point(null, -99, -99)
+  view.addEventListener('focusin', ({ target }) => {
+    if (!target.matches(':focus-visible')) return
+    reveal(target)
+    const { left, top } = target.getBoundingClientRect()
+    point(target, left + 5, top + 5)
+  })
+  view.addEventListener('focusout', view.onmouseleave)
+  addEventListener('keydown', ({ key }) => { if (key == 'Escape' && view.isConnected) { shrink(); zoomBy(0) } })
+  const button = (text, title, factor) => make('button', text, { title, onclick() { zoomBy(factor) } })
+  const whole = button('Whole tree', 'Back to the whole tree', 0)
+  return Object.assign(view, { fit, tools: [make('span', [button('−', 'Zoom out', 1 / 1.5), button('+', 'Zoom in', 1.5), whole])] })
+}
+
+// The family of an entry above its page: the ancestors with their siblings, its own siblings, its children
+const family = id => {
+  const path = way(id), levels = [tops, ...path.map(under)].filter(level => level.length), others = entries[id].falls_under.slice(1)
+  // A second parent stands in the column of the first one.
+  if (others.length) levels[path.length - 2] = [...new Set([...levels[path.length - 2], ...others])]
+  const cell = (it, aunt) => {
+    const { name } = entries[it], kids = under(it), text = split(name.split(' '), name.length > 30 ? 2 : 1).join('\n'), up = path.includes(it) || others.includes(it)
+    return make('li', [
+      it == id ? make('b', text, { ariaCurrent: 'page' }) : make('a', text, { href: '#' + it }),
+      // What shows that there is more below a name leads there, too.
+      ...kids.length && !up ? [make('a', '', { href: '#' + it, className: 'more', tabIndex: -1, ariaHidden: true })] : []
+    ], { className: path.includes(it) ? 'way' : up ? 'way other' : aunt ? 'aunt' : '', title: up ? '' : kids.map(kid => entries[kid].name).join(', ') })
+  }
+  const nav = make('nav', levels.map((level, i) => make('ul', level.map(it => cell(it, i < path.length - 1)))), { className: 'family', fit() { seat(this) } })
+  nav.insertAdjacentHTML('beforeend', '<svg><path/><path/></svg>')
+  return nav
+}
+// Gives each column its height and draws the lines.
+const seat = nav => {
+  const zero = nav.getBoundingClientRect(), paths = ['', '']
+  // edge: where the letters begin, also in the field behind the name of the entry
+  const box = it => { const { left, right, top, bottom } = it.getBoundingClientRect(); return { edge: Math.round(it.parentNode.getBoundingClientRect().left - zero.left), left: Math.round(left - zero.left), right: Math.round(right - zero.left), y: Math.round((top + bottom) / 2 - zero.top) + .5 } }
+  // round: with a round corner, as at both ends of a column
+  const line = (from, to, round) => {
+    const x = to.edge - 20.5, r = round ? between(-6, to.y - from.y, 6) : 0
+    return `M${from.right + 6} ${from.y}H${x}V${to.y - r}Q${x} ${to.y} ${x + Math.abs(r)} ${to.y}H${to.left - 4}`
+  }
+  let up, others = []
+  for (const column of nav.querySelectorAll('ul')) {
+    column.style.marginTop = 0
+    const names = [...column.children].map(li => li.firstChild), own = column.querySelector('.way:not(.other) > *')
+    if (up) {
+      // At the top, but the parent never stands below all its children. If a child is nearly beside it, it stands exactly there.
+      const { y } = box(up), all = names.map(name => box(name).y), down = Math.max(0, y - all.at(-1))
+      const jump = all.map(it => y - it - down).reduce((a, b) => Math.abs(b) < Math.abs(a) ? b : a)
+      column.style.marginTop = down + (Math.abs(jump) < 30 ? Math.max(-down, jump) : 0) + 'px'
+      names.forEach((name, i) => { if (name == own || !own || under(idOf(up)).includes(idOf(name))) paths[+(name == own || !own)] += line(box(up), box(name), !i || i == names.length - 1) })
+      for (const other of others) paths[1] += line(box(other), box(own))
+    }
+    up = own
+    others = column.querySelectorAll('.other > *')
+  }
+  nav.querySelectorAll('path').forEach((path, i) => path.setAttribute('d', paths[i]))
+}
 
 // The facts about a text. A page of a collection names its authors only if they are not those of the collection.
 const months = ' Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
@@ -344,12 +722,12 @@ const organisations = id => {
   return all.length ? [make('details', [make('summary', `Organisations (${all.length})`), ...all], { className: 'by-hand near' })] : []
 }
 const entry = id => [
-  ...(entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent))),
+  ...(roomy.matches ? [family(id)] : (entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent)))),
   make('h1', fullName(id, entries[id].name)),
-  ...under(id).map(child => make('div', link(child))),
+  ...(roomy.matches ? [] : under(id).map(child => make('div', link(child)))),
   ...(textsOn[id] ? [make('div', inTable(id, textsOn[id].length))] : []),
   ...organisations(id),
-  ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(line)))
+  ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(item => line(item))))
 ]
 
 // The link to the texts of an entry, a collection, a person or an organisation in the Resources tab.
@@ -548,7 +926,7 @@ more.onclick = () => fold(1)
 // Every address that has a page of its own. A page is made once and then kept as it was left. What it has to choose from stands beside the search field.
 const article = rows => Object.assign(make('article', rows), { tools: rows.tools ?? [] })
 const pages = {
-  '': () => tree,
+  '': () => roomy.matches ? grove() : tree,
   resources: place => article(library([], place)),
   collections: () => article(make('nav', collections.map(id => make('div', [course(id), about(id)], { className: 'text collection' })))),
   people: () => article(find.people([])),
@@ -559,6 +937,9 @@ for (const id of collections) pages['collections/' + id] = () => article(collect
 for (const id of everybody) pages['people/' + id] = () => article(person(id))
 const kept = {}
 let last = {}
+// The tree and the family of an entry need to know their place before they can be drawn.
+const fit = () => [page.firstChild, ...page.firstChild.children].forEach(part => part.fit?.())
+onresize = fit
 
 // The address says what to show, and after a question mark the words to search for in that tab. An address that is gone is searched for, too.
 // An address in a collection can go on with a text, and with the number of its place there if it has several: collections/COURSE/TEXT/2.
@@ -582,6 +963,7 @@ const show = () => {
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
   tools.hidden = tab == 'collections' || address == 'about' // there is nothing to search for
   fold(0)
+  fit()
   const spot = target && view.getElementsByClassName('at-' + target)[nth - 1]
   for (let node = spot; node && node != view; node = node.parentNode) node.open = true
   spot ? spot.firstElementChild.scrollIntoView({ block: 'center' }) : scrollTo(0, 0)
