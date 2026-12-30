@@ -34,6 +34,8 @@ button, input { font: inherit; color: inherit; background: none; border: 1px sol
 button + button { margin-left: .75rem }
 /* The search field, and to its right what a page has to choose from. */
 #tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; padding: 1.1rem var(--side) 1.25rem }
+#tools[hidden] { display: none }
+#tools[hidden] + main { margin-top: 1.5rem }
 #search { width: 17rem; box-sizing: border-box }
 #tools > p { margin-left: auto; font-size: .85rem }
 /* A sun and a moon in the same place, and only one of them has a color. */
@@ -462,14 +464,14 @@ const find = {
   people: words => table('people', everybody.filter(id => words.every(word => plain(people[id].name + ' ' + kinds(id)).includes(' ' + word))).map(personRow), personRow(everybody[0]))
 }
 
-// Less and More change how many levels are open. Remembered once for the tree and once for all collections.
+// Less and More change how many levels are open. Remembered once for the tree and once for what is found in the collections.
 let tab
 const fold = step => {
   const view = page.firstChild, kind = view == tree ? 'tree' : tab, all = view.querySelectorAll('details:not(.by-hand)')
   // The explanations in entries and search results are always closed at first. Less and More close or open all of them.
   if (!kind) return step && all.forEach(details => details.open = step > 0)
   const key = kind + '-levels', max = view == tree ? 5 : 4
-  const levels = localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
+  const levels = tools.hidden ? 2 : localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
   // What was opened by hand stays open on the way back, unless Less or More was used since.
   if (!step && view.dataset.levels == levels) return
   view.dataset.levels = levels
@@ -512,6 +514,7 @@ const show = () => {
     tools.append(...view.tools ?? [])
   }
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
+  tools.hidden = view == kept[place] && place.startsWith('collections/') // the page of a collection is only read, always with two levels open
   fold(0)
   const spot = target && view.getElementsByClassName('at-' + target)[nth - 1]
   for (let node = spot; node && node != view; node = node.parentNode) node.open = true
