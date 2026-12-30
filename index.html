@@ -103,6 +103,7 @@ article > nav > .chapter > summary, article > nav > div.chapter { font-size: 1.1
 .chapter:not([open]) > summary::after { content: "+"; margin-left: .6rem; font-weight: normal; color: var(--gray) }
 .chapter[open] + .chapter, .text + .chapter { margin-top: .5rem }
 nav .text { font-weight: normal; padding: .15rem .5rem; border-top: 1px solid var(--line) }
+nav .collection { padding-block: 1.1rem 1.3rem }
 nav .text > summary { padding: 0 }
 .text p { font-size: .85rem; line-height: 1.5; margin-top: .1rem }
 .text a { padding: .2rem 0 }
@@ -547,7 +548,7 @@ const article = rows => Object.assign(make('article', rows), { tools: rows.tools
 const pages = {
   '': () => tree,
   resources: place => article(library([], place)),
-  collections: () => article(make('nav', collections.map(id => make('div', [course(id), about(id)], { className: 'text' })))),
+  collections: () => article(make('nav', collections.map(id => make('div', [course(id), about(id)], { className: 'text collection' })))),
   people: () => article(find.people([])),
   about: () => article([make('h1', 'About'), make('div', ['Code and data: ', make('a', 'ai-safety-map (GitHub)', { href: 'https://github.com/Samrthi/ai-safety-map' })])])
 }
