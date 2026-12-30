@@ -13,15 +13,15 @@ theme.theme = localStorage.theme ?? ''
 </script>
 
 <style>
-:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --accent: light-dark(#47795f, #93cbb0); --gray: light-dark(#595959, #adadad); --line: light-dark(#ddd, #444); --open: light-dark(color-mix(in oklab, #47795f 11%, white), color-mix(in oklab, #93cbb0 15%, #161617)); --fill: light-dark(color-mix(in oklab, #47795f 27%, white), color-mix(in oklab, #93cbb0 33%, #1b1b1c)) }
+:root { color-scheme: light dark; font: 1.125rem/1.5 system-ui; --accent: light-dark(#47795f, #93cbb0); --gray: light-dark(#595959, #adadad); --back: light-dark(#fcfcfc, #1b1b1c); --line: light-dark(#e2e2e4, #3d3d40); --open: light-dark(color-mix(in oklab, #47795f 11%, white), color-mix(in oklab, #93cbb0 15%, #161617)); --fill: light-dark(color-mix(in oklab, #47795f 27%, white), color-mix(in oklab, #93cbb0 33%, #1b1b1c)) }
 :root[data-theme=light] { color-scheme: light }
 :root[data-theme=dark] { color-scheme: dark }
-html { scrollbar-gutter: stable }
+html { scrollbar-gutter: stable; background: var(--back) }
 /* Header and footer go over the whole width. What stands between them begins at the same edge, and what needs less width than a table or a tree stands in the middle. */
 body { display: flex; flex-direction: column; min-height: 100svh; margin: 0; overflow-wrap: break-word; --side: max(20px, 50vw - 656px) }
 main { flex: 1; padding: 0 var(--side) 3rem }
 article:not(:has(> nav, > table)), article:has(> .names) { max-width: 38rem; margin: auto }
-header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 12px var(--side); background: light-dark(#f3f3f5, #242426); border: solid light-dark(#e2e2e4, #3d3d40); border-width: 0 0 1px; font-size: 16px; line-height: 1.45 }
+header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; padding: 12px var(--side); background: light-dark(#f3f3f5, #242426); border: solid var(--line); border-width: 0 0 1px; font-size: 16px; line-height: 1.45 }
 footer { border-width: 1px 0 0; padding-block: 20px; font-size: 14px }
 footer p { margin-right: auto }
 :is(header, footer) a { padding: 3px 0 }
@@ -39,7 +39,7 @@ button + button { margin-left: .75rem }
 #search { width: 17rem; box-sizing: border-box }
 #tools > p { margin-left: auto; font-size: .85rem }
 /* A sun and a moon in the same place, and only one of them has a color. */
-#light { display: grid; place-items: center; width: 26px; height: 26px; padding: 0; border-color: light-dark(#e2e2e4, #3d3d40); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer }
+#light { display: grid; place-items: center; width: 26px; height: 26px; padding: 0; border-color: var(--line); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer }
 #light::before, #light::after { grid-area: 1 / 1 }
 #light::before { content: "☀\FE0E"; color: light-dark(var(--gray), transparent) }
 #light::after { content: "☾"; color: light-dark(transparent, var(--gray)) }
@@ -48,14 +48,16 @@ button + button { margin-left: .75rem }
 @media (max-width: 26rem) { header nav { column-gap: 16px } }
 a { color: inherit; text-decoration: none; text-underline-offset: .3em; padding: .6rem 0 }
 a:hover { text-decoration: underline }
-article :is(h1, h2, div, summary, .by-hand) a, article a[href^="#resources/"] { text-decoration: underline 1px var(--accent) }
-:is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text :is(.does, .formats) a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888 } /* a gray line, so that titles stand out */
-h1 { font-size: 1.5rem; margin: 0 }
-h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
+article a { text-decoration: underline 1px var(--accent) }
+article a:hover { text-decoration-thickness: 2px }
+:is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text :is(.does, .formats) a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0 }
+/* Headings have 28 and 23 pixels, the text below them at most 18. */
+h1 { font-size: 28px; margin: 0 }
+h2 { font-size: 23px; margin: 20px 0 4px }
 :is(h1, h2) small { font-size: 1rem; font-weight: normal; color: var(--gray) }
 p { margin: 0 }
 p, summary::before { color: var(--gray) }
-main > nav > * > summary { font-size: 1.15rem }
+main > nav > * > summary { font-size: 23px }
 main > nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem }
 article > nav, * + table { margin-top: 1rem }
 nav summary ~ * { margin-left: 1.25rem }
@@ -69,7 +71,7 @@ summary + p { margin: -.4rem 0 0 1.25rem }
 details > p:last-child { margin-bottom: .4rem }
 table { width: calc(100% + 1rem); margin-inline: -.5rem; border-spacing: 0 }
 th, td { padding: 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line) }
-th { position: sticky; top: 0; z-index: 1; background: Canvas; font-weight: normal } /* above every +, or Safari needs seconds to draw a long table */
+th { position: sticky; top: 0; z-index: 1; background: var(--back); font-weight: 600 } /* above every + and arrow, or Safari needs seconds to draw a long table */
 th button, td { padding: .4rem 0 .4rem .5rem }
 td { font-size: .85rem; line-height: 1.4; color: var(--gray) }
 td:has(> div, > details) { width: 100%; padding-block: 0; font-size: .9rem; color: CanvasText; overflow-wrap: anywhere } /* the title or the name */
@@ -81,16 +83,20 @@ th:nth-last-child(4), th:first-child:nth-last-child(3) { width: 100% } /* also w
   th:nth-last-child(5) { min-width: 9.5rem }
   th:nth-child(4) { min-width: 6.1rem }
   th:nth-child(5) { min-width: 6.2rem }
-  th:nth-child(6) { min-width: 12rem }
+  th:nth-child(6) { min-width: 7.6rem }
   th, td:nth-child(4) { white-space: nowrap }
 }
 td:nth-child(5) { white-space: pre-line } /* words and minutes below each other */
 td:last-child { padding-right: .5rem }
-td:last-child .opened { display: block; margin-bottom: .3rem }
+.short { display: flex; gap: .3rem; width: 5.6rem }
+.short > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
 /* A text opens with a click anywhere in its row, except on a link. */
 tr:has(details.text), .line > summary { cursor: pointer }
-tr:has(details.text:not([open])):hover, details.line:not([open]):hover { background: light-dark(#f4f7fc, #20252e) }
+tr:has(details.text:not([open])):hover, details.line:not([open]):hover { background: var(--open) }
 .text > summary::before { content: none }
+/* An arrow at the right edge of every row that opens */
+.line > summary::before, tr:has(details.text) > td:last-child::before { content: ""; float: right; width: 6.4px; height: 6.4px; padding: 0; margin: 6px 2px 0 .3rem; border: solid var(--accent); border-width: 0 2px 2px 0; rotate: 45deg }
+.line[open] > summary::before, tr:has(.text[open]) > td:last-child::before { rotate: 225deg; margin-top: 10px }
 th button { border: 0; font-size: .85rem; text-align: left }
 article:empty::before { content: "Nothing found" }
 /* A collection: chapters are headings, texts are rows between thin lines. What is open has a color. */
@@ -98,7 +104,7 @@ article > nav { margin-top: .5rem }
 .chapter { font-weight: 600 }
 .chapter > summary, div.chapter { padding: .25rem 0; font-size: 1rem }
 .chapter > p, .chapter > summary > p { display: inline; margin-left: .6rem; font-weight: normal; font-size: .85rem }
-article > nav > .chapter > summary, article > nav > div.chapter { font-size: 1.15rem }
+article > nav > .chapter > summary, article > nav > div.chapter { font-size: 23px }
 .chapter > summary::before { content: none }
 .chapter:not([open]) > summary::after { content: "+"; margin-left: .6rem; font-weight: normal; color: var(--gray) }
 .chapter[open] + .chapter, .text + .chapter { margin-top: .5rem }
@@ -113,7 +119,8 @@ nav .text > summary { padding: 0 }
 :is(div.line, .line > summary) > p:not(:last-child) { white-space: nowrap }
 .line p:empty { display: none }
 @media (min-width: 60rem) { /* title, date, length, authors and platform */
-  div.line, .line > summary { display: grid; grid-template-columns: minmax(0, 27rem) 5.8rem 10.5rem minmax(0, 1fr); column-gap: .75rem; align-items: baseline }
+  div.line, .line > summary { display: grid; grid-template-columns: minmax(0, 27rem) 5.8rem 10.5rem minmax(0, 1fr) auto; column-gap: .75rem; align-items: baseline }
+  .line > summary::before { grid-area: 1 / 5; align-self: start; translate: 0 3px }
   :is(div.line, .line > summary) > p { display: block; margin: 0 }
   .line > :not(summary) { max-width: 40rem }
 }
@@ -143,9 +150,8 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .filters summary::before, .filters [open] > summary::before { width: .85rem }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: 0; margin-bottom: 1rem; font-size: .85rem; color: var(--gray) }
 .chips > span { padding: .15rem .35rem .15rem .8rem; border-radius: 1rem; background: var(--fill); color: CanvasText }
-.chips a:not(.out) { color: inherit; text-decoration: underline #888 }
 .filters [open] > summary { font-weight: normal; box-shadow: 0 2px var(--accent) }
-.filters details > div { position: absolute; z-index: 2; left: 0; width: min(24rem, 100%); padding: .4rem 0; background: Canvas }
+.filters details > div { position: absolute; z-index: 2; left: 0; width: min(24rem, 100%); padding: .4rem 0; background: var(--back) }
 @media (min-width: 60rem) { .filters details > div { left: auto } }
 .filters input, .filters nav { display: block; width: 100%; box-sizing: border-box }
 .filters input { border-radius: .5rem .5rem 0 0 }
@@ -169,7 +175,7 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .zoomed:active { cursor: grabbing }
 #tools button { min-width: 2.3rem }
 /* A window with a fixed place and size over the tree, at the right or left edge of the screen. The tree always has room for it beside two of its columns. */
-#preview { position: fixed; z-index: 3; top: 62px; bottom: 8px; width: min(47vw, 30rem); box-sizing: border-box; display: flex; flex-direction: column; padding: .8rem 1.25rem 1rem; border: 1px solid #888; border-radius: .6rem; background: Canvas; box-shadow: 0 .2rem 1.5rem light-dark(#0003, #000a); font-size: .75rem; line-height: 1.4; pointer-events: none }
+#preview { position: fixed; z-index: 3; top: 62px; bottom: 8px; width: min(47vw, 30rem); box-sizing: border-box; display: flex; flex-direction: column; padding: .8rem 1.25rem 1rem; border: 1px solid #888; border-radius: .6rem; background: var(--back); box-shadow: 0 .2rem 1.5rem light-dark(#0003, #000a); font-size: .75rem; line-height: 1.4; pointer-events: none }
 #preview[hidden] { display: none }
 #preview.left { left: 8px }
 #preview.right { right: 8px }
@@ -191,12 +197,13 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .family .aunt { font-size: .78rem }
 .family .way { font-size: 1.1rem; font-weight: 600 }
 .family li > b { margin-inline: -.45rem; padding-inline: .45rem; border-radius: .8rem; background: var(--fill); -webkit-text-stroke: 0 }
+.family a { text-decoration: none }
 .family a:hover { text-decoration: underline 2px var(--accent) }
 .family ~ * { max-width: 38rem; margin-inline: auto }
 .family svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: light-dark(#a9b1ad, #5d6863); pointer-events: none }
 .family path + path { stroke: var(--accent); stroke-width: 1.5px }
 /* A line that fades: there is more below this name. */
-.family .more { width: 1.3rem; height: 1.2em; margin-left: .4rem; padding: 0; background: linear-gradient(90deg, color-mix(in oklab, CanvasText 60%, Canvas) 10%, transparent) center / 100% 1.5px no-repeat }
+.family .more { width: 1.3rem; height: 1.2em; margin-left: .4rem; padding: 0; background: linear-gradient(90deg, color-mix(in oklab, CanvasText 60%, var(--back)) 10%, transparent) center / 100% 1.5px no-repeat }
 .family .more:hover { background-image: linear-gradient(90deg, var(--accent) 10%, transparent) }
 @media (max-width: 77rem) { .family ul + ul { padding-left: 2rem } .family .way > :first-child { max-width: 10rem; white-space: normal } } /* so that the widest family still fits at 1100 px */
 </style>
@@ -691,7 +698,7 @@ const renew = addresses => {
   last = {}
   show()
 }
-// Where there is little room, platform and authors stand above the title, and the collections in the open part. The page of a person names authors only if there are others, too.
+// Where there is little room, platform and authors stand above the title, and of the collections only their number is seen until the row is open. The page of a person names authors only if there are others, too.
 const wide = matchMedia('(min-width: 60rem)')
 wide.onchange = () => renew(Object.keys(kept).filter(address => kept[address].querySelector('table')))
 const size = (id, { words, minutes } = length(id)) => words ?? (minutes && minutes * 200) // a minute of audio is about 200 words
@@ -699,10 +706,10 @@ const textRow = (person, found = () => []) => id => {
   const { by, date, platform, length } = facts(id), name = make('a', title(id), { href: main(id).url }), why = found(id).map(reason => make('p', reason, { className: 'closed' }))
   return {
     ...(wide.matches && { Platform: [main(id).platform], Authors: [names(resources[id].by).join(', ') || null, authors(id)] }),
-    Title: [title(id), wide.matches ? text(id, [name, ...why], []) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name, ...why])],
+    Title: [title(id), wide.matches ? text(id, [name, ...why]) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name, ...why])],
     Date: [resources[id].published, date],
     Length: [size(id), length.replace('\u00a0/ ', '\n')],
-    'Collec\u00adtions': [times(id), wide.matches ? make('span', [make('span', times(id), { className: 'closed' }), ...(chosen[id] ?? []).map(course => make('span', spot(id, course), { className: 'opened' }))]) : times(id)]
+    'Collec\u00adtions': [times(id), !wide.matches ? times(id) : times(id) ? make('span', [make('span', lists[chosen[id][0]].title), times(id) > 1 ? '+' + (times(id) - 1) : ''], { className: 'closed short' }) : '']
   }
 }
 const kinds = id => people[id].types.join(', ').replaceAll('-', ' ')
