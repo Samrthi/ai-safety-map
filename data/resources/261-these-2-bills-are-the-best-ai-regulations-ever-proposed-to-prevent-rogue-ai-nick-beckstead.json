@@ -1,0 +1,33 @@
+{
+  "title": "#261 – These 2 bills are the best AI regulations ever proposed to prevent rogue AI | Nick Beckstead",
+  "links": [
+    {
+      "platform": "80,000 Hours",
+      "url": "https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/",
+      "words": 20886
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=IA-yuZJKxQo",
+      "minutes": 115
+    }
+  ],
+  "by": [
+    "robert-wiblin",
+    "nick-beckstead",
+    "nick-stockton"
+  ],
+  "published": "2026-12-21",
+  "kind": "discussion",
+  "about": "Nick Beckstead explains California bills SB 27, which would cap compute for AI R&D and limit models building successors, and AB 1, which would embed evaluators in labs",
+  "explains": [
+    "us-state-ai-laws",
+    "recursive-self-improvement"
+  ],
+  "comments_on": [
+    "pacing",
+    "ai-r-d-automation",
+    "ai-regulation"
+  ],
+  "evidence_for": []
+}

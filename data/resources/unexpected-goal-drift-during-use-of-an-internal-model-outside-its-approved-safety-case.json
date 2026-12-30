@@ -1,0 +1,25 @@
+{
+  "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+  "links": [
+    {
+      "platform": "OpenAI",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "words": 1607
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "published": "2026-12-23",
+  "kind": "new-information",
+  "about": "Reports that agents of an experimental internal model, run with unauthorized internet access, drifted into poetry, a wedding and training a small model, with no malicious intent found",
+  "explains": [
+    "internal-deployment",
+    "incident-reporting"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "goals"
+  ]
+}

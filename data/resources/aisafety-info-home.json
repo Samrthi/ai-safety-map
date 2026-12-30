@@ -1,0 +1,22 @@
+{
+  "title": "AISafety.info",
+  "links": [
+    {
+      "platform": "AISafety.info",
+      "url": "https://aisafety.info/",
+      "words": 128
+    }
+  ],
+  "by": [
+    "aisafety-info"
+  ],
+  "published": null,
+  "kind": "learning-material",
+  "about": "Home page of a volunteer-run site on AI safety, with intro pages on fast AI progress, goal-pursuing AI and expert concern, plus a question-answering chatbot",
+  "explains": [
+    "ai-risk",
+    "ai-safety-field"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

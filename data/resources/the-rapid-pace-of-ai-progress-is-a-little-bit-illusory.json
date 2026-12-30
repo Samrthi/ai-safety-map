@@ -1,0 +1,24 @@
+{
+  "title": "The rapid pace of AI progress is a little bit illusory",
+  "links": [
+    {
+      "platform": "Understanding AI",
+      "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is",
+      "words": 859
+    }
+  ],
+  "by": [
+    "timothy-b-lee"
+  ],
+  "published": "2026-12-18",
+  "kind": "discussion",
+  "about": "Says METR's updated task-length chart shows AI doubling its task length every 3.6 months, but that models do best on easy-to-benchmark tasks and struggle on much white-collar work",
+  "explains": [
+    "task-time-horizons"
+  ],
+  "comments_on": [
+    "ai-progress",
+    "benchmarks"
+  ],
+  "evidence_for": []
+}

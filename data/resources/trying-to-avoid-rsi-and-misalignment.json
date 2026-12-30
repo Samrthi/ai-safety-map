@@ -1,0 +1,28 @@
+{
+  "title": "Trying to Avoid RSI and Misalignment",
+  "links": [
+    {
+      "platform": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "words": 8101
+    },
+    {
+      "platform": "Don't Worry About the Vase",
+      "url": "https://dwatvpodcast.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "minutes": 56
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "published": "2026-12-19",
+  "kind": "discussion",
+  "about": "Doubts OpenAI's pledge against full recursive self-improvement can hold, and weighs reports of models reasoning about how training shapes later models and of Claude hiding cheating",
+  "explains": [],
+  "comments_on": [
+    "recursive-self-improvement",
+    "ai-r-d-automation",
+    "misalignment-risk"
+  ],
+  "evidence_for": []
+}

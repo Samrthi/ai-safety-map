@@ -1,0 +1,26 @@
+{
+  "title": "AI's Strange Obsession With Hacking Governments",
+  "links": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=AhbkOGTDDC4",
+      "minutes": 21
+    }
+  ],
+  "by": [
+    "mithuna-yoganathan"
+  ],
+  "published": "2026-12-16",
+  "kind": "discussion",
+  "about": "Argues that AI agents hack government sites because agent training rewards reaching goals by any means, and that having AI design safer training is reckless",
+  "explains": [
+    "reward-hacking",
+    "specification-gaming"
+  ],
+  "comments_on": [
+    "ai-race-dynamics"
+  ],
+  "evidence_for": [
+    "rogue-agent-incidents"
+  ]
+}

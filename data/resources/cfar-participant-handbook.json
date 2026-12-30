@@ -1,0 +1,23 @@
+{
+  "title": "Participant Handbook",
+  "links": [
+    {
+      "platform": "rationality.org",
+      "url": "https://www.rationality.org/files/CFAR_Handbook_2021-01.pdf",
+      "words": 72330
+    }
+  ],
+  "by": [
+    "duncan-sabien",
+    "center-for-applied-rationality"
+  ],
+  "published": "2021-01",
+  "kind": "learning-material",
+  "about": "Reference handbook of CFAR workshop techniques, such as trigger-action planning, goal factoring, bucket errors and double crux, each with epistemic status, theory and steps, for alumni",
+  "explains": [
+    "epistemics",
+    "cognitive-biases"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

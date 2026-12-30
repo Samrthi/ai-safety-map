@@ -1,0 +1,32 @@
+{
+  "title": "How chip audits could verify an AI slowdown without waiting for governments to act",
+  "links": [
+    {
+      "platform": "80,000 Hours",
+      "url": "https://80000hours.org/podcast/episodes/verify-ai-slowdown-vcad/",
+      "words": 4064
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=zsZbB9F__oo",
+      "minutes": 14
+    }
+  ],
+  "by": [
+    "luisa-rodriguez",
+    "lou-moran"
+  ],
+  "published": "2026-12-17",
+  "kind": "discussion",
+  "about": "Explains a proposal to count the computing power each AI company spends on making AI smarter, verified by an independent auditor, so slowdown promises can be checked",
+  "explains": [
+    "pacing",
+    "verification",
+    "on-chip-controls"
+  ],
+  "comments_on": [
+    "compute-governance",
+    "ai-treaties"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Give Me 1 Hour, I'll Make Deep Learning Click Forever",
+  "links": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=wbc-oxFFV9c",
+      "minutes": 76
+    }
+  ],
+  "by": [
+    "zachary-huang"
+  ],
+  "published": "2026-10-18",
+  "kind": "learning-material",
+  "about": "Tutorial on 16 deep learning architectures, from the 1958 perceptron to LSTMs, transformers, GPT, mixture of experts and Mamba, with code runs of real models",
+  "explains": [
+    "neural-networks",
+    "transformers",
+    "machine-learning"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

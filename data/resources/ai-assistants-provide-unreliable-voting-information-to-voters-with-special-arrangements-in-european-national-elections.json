@@ -1,0 +1,28 @@
+{
+  "title": "AI Assistants Provide Unreliable Voting Information to Voters with Special Arrangements in European National Elections",
+  "links": [
+    {
+      "platform": "Apart Research",
+      "url": "https://apartresearch.com/research/voting-advice-for-eu-elections",
+      "words": 9672
+    }
+  ],
+  "by": [
+    "jaco-du-toit",
+    "lorenzo-pacchiardi",
+    "jerome-wynne",
+    "jason-hoelscher-obermaier",
+    "apart-research"
+  ],
+  "published": "2026-12-17",
+  "kind": "new-information",
+  "about": "Tests ChatGPT, Gemini and Claude on voting rules in Latvia, Estonia and Finland, finding few errors on basics but more on early, postal and home voting",
+  "explains": [],
+  "comments_on": [
+    "ai-regulation"
+  ],
+  "evidence_for": [
+    "hallucination",
+    "epistemics"
+  ]
+}

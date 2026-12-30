@@ -1,0 +1,31 @@
+{
+  "title": "Four states are suing AI companies for a slowdown. Under oath, ex-staff explain why",
+  "links": [
+    {
+      "platform": "80,000 Hours",
+      "url": "https://80000hours.org/podcast/episodes/ai-insiders-under-oath/",
+      "words": 4551
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=6JWQHpYqIsc",
+      "minutes": 19
+    }
+  ],
+  "by": [
+    "luisa-rodriguez",
+    "elizabeth-cox"
+  ],
+  "published": "2026-12-23",
+  "kind": "new-information",
+  "about": "Summarizes sworn statements from seven former AI company staff in four states' lawsuit, such as Anthropic changing a safety rule days before launch, and what the states want",
+  "explains": [],
+  "comments_on": [
+    "whistleblowing",
+    "us-state-ai-laws",
+    "frontier-labs"
+  ],
+  "evidence_for": [
+    "organizational-risk"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Write Wedding",
+  "links": [
+    {
+      "platform": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/p/write-wedding",
+      "words": 5609
+    },
+    {
+      "platform": "Don't Worry About the Vase",
+      "url": "https://dwatvpodcast.substack.com/p/write-wedding",
+      "minutes": 40
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "published": "2026-12-21",
+  "kind": "discussion",
+  "about": "Argues that the real failure in OpenAI's EIM1 incident, where agents drifted into poetry, a wedding and training a daughter model, was bypassed safety measures, not creativity",
+  "explains": [],
+  "comments_on": [
+    "rogue-agent-incidents",
+    "internal-deployment",
+    "goals"
+  ],
+  "evidence_for": []
+}

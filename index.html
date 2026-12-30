@@ -49,7 +49,7 @@ button + button { margin-left: .75rem }
 a { color: inherit; text-decoration: none; text-underline-offset: .3em; padding: .6rem 0 }
 a:hover { text-decoration: underline }
 article :is(h1, h2, div, summary, .by-hand) a, article a[href^="#resources/"] { text-decoration: underline 1px var(--accent) }
-:is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text .does a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888 } /* a gray line, so that titles stand out */
+:is(p, span) > a:is([href^="#people/"], [href^="#collections/"]), article > p > span > a:not(.out), article .text :is(.does, .formats) a, article .chapter > a, article .chapter > summary > a { padding: .2rem 0; color: inherit; text-decoration: underline #888 } /* a gray line, so that titles stand out */
 h1 { font-size: 1.5rem; margin: 0 }
 h2 { font-size: 1.125rem; margin: 2rem 0 .4rem }
 :is(h1, h2) small { font-size: 1rem; font-weight: normal; color: var(--gray) }
@@ -123,8 +123,8 @@ details.text > :not(summary), nav details.text > summary ~ * { margin: .5rem 0 0
 .text .near > summary { padding: 0; font-weight: normal; color: var(--gray) }
 .text .near > p { margin: .4rem 0 0 1.9rem }
 .text[open] { padding-bottom: .6rem }
-.text > .about, .does > span { color: CanvasText }
-.text > .about { font-size: .9rem }
+.text > :is(.about, .formats), .does > span { color: CanvasText }
+.text > :is(.about, .formats) { font-size: .9rem }
 .text[open], tr:has(.text[open]) { background: var(--open) }
 .does { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr) }
 .does > small { font-size: inherit }
@@ -269,20 +269,21 @@ const facts = id => {
 const linesOf = {}
 for (const id of ids) for (const { items } of entries[id].to_know) for (const { text, resources = [] } of items) for (const source of resources)
   (linesOf[source] ??= []).push(make('a', `${text} (${entries[id].name})`, { href: '#' + id }))
-// A tap next to the title of a text shows what it is about, its other formats, which collections have it and which lines rest on it, and closes the text that was open before.
-// The entries that it explains take one more tap, because there can be many.
+// A tap next to the title of a text shows its other formats, what it is about and which collections have it, and closes the text that was open before.
+// The entries that it explains and the lines that rest on it take one more tap, because there can be many.
 const does = { explains: 'Explains', comments_on: 'Comments on', evidence_for: 'Evidence for' }
 const topics = id => Object.keys(does).flatMap(way => resources[id][way])
 const textsOn = {}
 for (const id of texts) for (const topic of topics(id)) (textsOn[topic] ??= []).push(id)
 const group = (what, links) => links.length ? [make('p', [make('small', what + ' '), make('span', joined(links, ', '))], { className: 'does' })] : []
+// Another format of a text: "Audio on LessWrong 18 min".
+const variant = link => make('span', [make('a', `${!link.minutes ? 'Text' : /youtube|ted\.com/.test(link.url) ? 'Video' : 'Audio'} on ${link.platform.replace(/ \(.*/, '')}`, { href: link.url }), ' ' + howLong(link)])
 const text = (id, head, courses = chosen[id] ?? [], kind = '') => row(head, [
+  ...(resources[id].links[1] ? [make('p', joined(resources[id].links.slice(1).map(variant), ', '), { className: 'formats' })] : []),
   ...(resources[id].about ? [make('p', resources[id].about, { className: 'about' })] : []),
-  ...group('Other formats', resources[id].links.slice(1).map(other => make('span', [make('a', other.platform, { href: other.url }), ' ' + howLong(other)]))),
   ...(home[id] && !kind ? group('Part of', [make('a', [lists[home[id].course].title, ...home[id].path].join(' › '), { href: `#collections/${home[id].course}/${id}` })]) : []),
   ...group('Collections', courses.map(course => spot(id, course))),
-  ...group('Source of', (linesOf[id] ?? []).map(line => line.cloneNode(true))),
-  ...(topics(id).length ? [make('details', [make('summary', topics(id).length + (topics(id).length > 1 ? ' topics' : ' topic')), ...Object.keys(does).flatMap(way => group(does[way], resources[id][way].map(link)))], { className: 'by-hand near' })] : [])
+  ...(topics(id).length ? [make('details', [make('summary', topics(id).length + (topics(id).length > 1 ? ' topics' : ' topic')), ...Object.keys(does).flatMap(way => group(does[way], resources[id][way].map(link))), ...group('Source of', (linesOf[id] ?? []).map(line => line.cloneNode(true)))], { className: 'by-hand near' })] : [])
 ], { className: kind + 'by-hand text at-' + id, name: 'text' })
 // A text in a collection takes one line, if there is room. Where else it stands, is in the open part.
 const textLine = (id, course, { date, length, platform, by } = facts(id)) => text(id,
@@ -511,7 +512,7 @@ const library = (words, place) => {
   return Object.assign([
     ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : []),
     ...table(place + (words.length ? '?' : ''), found.map(hit => textRow('', () => reasons(words, hit))(hit.id)), textRow()(texts[0]))
-  ], { tools: [make('div', Object.keys(filters).map(panel), { className: 'filters' }), make('p', found.length.toLocaleString('en') + ' resources')] })
+  ], { tools: [make('div', Object.keys(filters).map(panel), { className: 'filters' }), make('p', found.length.toLocaleString('en') + (found.length == 1 ? ' resource' : ' resources'))] })
 }
 const find = {
   '': results,

@@ -1,0 +1,24 @@
+{
+  "title": "No one sees how bad this is about to get",
+  "links": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=IH68Qi0nZb8",
+      "minutes": 8
+    }
+  ],
+  "by": [
+    "max-fisher"
+  ],
+  "published": "2026-12-17",
+  "kind": "discussion",
+  "about": "Warns that a new consumer ChatGPT model can lip-read, reconstruct handwriting and read passcodes from video, which with mass video data could enable total surveillance, and urges rules",
+  "explains": [],
+  "comments_on": [
+    "mass-surveillance",
+    "ai-regulation"
+  ],
+  "evidence_for": [
+    "unexpected-capabilities"
+  ]
+}

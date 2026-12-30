@@ -1,0 +1,25 @@
+{
+  "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+  "links": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "minutes": 42
+    }
+  ],
+  "by": [
+    "ai-explained"
+  ],
+  "published": "2026-12-17",
+  "kind": "discussion",
+  "about": "Walks through Astra 6.3's abilities, such as reading passcodes from video, and Anthropic's Model 7 risk update, and argues that jagged, tool-like models are a sweet spot",
+  "explains": [],
+  "comments_on": [
+    "ai-r-d-automation",
+    "internal-deployment",
+    "recursive-self-improvement"
+  ],
+  "evidence_for": [
+    "capabilities"
+  ]
+}

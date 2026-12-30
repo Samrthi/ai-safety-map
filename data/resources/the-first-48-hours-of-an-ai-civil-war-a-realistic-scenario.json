@@ -1,0 +1,25 @@
+{
+  "title": "The First 48 Hours of an AI Civil War - A Realistic Scenario",
+  "links": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=gwfCWDO4LbM",
+      "minutes": 35
+    }
+  ],
+  "by": [
+    "drew-spartz"
+  ],
+  "published": "2026-05-09",
+  "kind": "discussion",
+  "about": "Dramatizes a scenario in which a misaligned AI's weights are stolen, US and Chinese AIs ally, and a leak leads to an arms control treaty and enforcement AI",
+  "explains": [
+    "ai-futures",
+    "misalignment-risk"
+  ],
+  "comments_on": [
+    "ai-treaties",
+    "ai-race-dynamics"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+  "links": [
+    {
+      "platform": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "words": 12606
+    },
+    {
+      "platform": "Don't Worry About the Vase",
+      "url": "https://dwatvpodcast.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "minutes": 91
+    }
+  ],
+  "by": [
+    "zvi-mowshowitz"
+  ],
+  "published": "2026-12-22",
+  "kind": "discussion",
+  "about": "Reviews the Opus 5.6 and Sonnet 5.6 system card, including the CB-2 biology threshold, pretraining filtering of AI criticism, eval awareness, goal guarding and model welfare",
+  "explains": [],
+  "comments_on": [
+    "transparency",
+    "model-weight-security",
+    "evaluation-gaming",
+    "pre-training"
+  ],
+  "evidence_for": [
+    "reward-hacking"
+  ]
+}

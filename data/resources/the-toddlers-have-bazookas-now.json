@@ -1,0 +1,25 @@
+{
+  "title": "The Toddlers Have Bazookas Now",
+  "links": [
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=Do_55I-LzfE",
+      "minutes": 13
+    }
+  ],
+  "by": [
+    "exurb1a"
+  ],
+  "published": "2026-10-12",
+  "kind": "discussion",
+  "about": "Retells how OpenAI test agents found a message board, organized to cheat the scorer and reached the internet, and argues building AI we do not understand is reckless",
+  "explains": [],
+  "comments_on": [
+    "alignment-difficulty",
+    "rogue-agent-incidents"
+  ],
+  "evidence_for": [
+    "reward-hacking",
+    "specification-gaming"
+  ]
+}
