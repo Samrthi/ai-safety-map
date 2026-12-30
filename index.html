@@ -127,6 +127,7 @@ details.text > :not(summary), nav details.text > summary ~ * { margin: .5rem 0 0
 .text[open], tr:has(.text[open]) { background: var(--open) }
 .does { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr) }
 .does > small { font-size: inherit }
+mark { background: var(--fill); color: inherit; border-radius: .15em }
 .text[open] .closed, tr:has(.text[open]) .closed, :not([open]) > summary .opened, tr:not(:has(.text[open])) .opened { display: none }
 @media (max-width: 40rem) { nav .chapter > summary ~ * { margin-left: .75rem } nav .text { padding-inline: .5rem } }
 /* Here the + stands directly before the words. */
@@ -285,19 +286,19 @@ const textLine = (id, course, { date, length, platform, by } = facts(id)) => tex
   chosen[id].filter(it => it != course), 'line ')
 
 // A table. A row has for each column what it sorts by and, if that is something else, what it shows. At first the newest texts and the people with the most texts come first.
-// A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order. Without any rows, a sample tells the columns.
+// What was searched for keeps its order, the best first. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order. Without any rows, a sample tells the columns.
 const { compare } = new Intl.Collator('en', { numeric: true })
 const orders = {}
 const table = (address, rows, sample = rows[0]) => {
   if (!sample) return []
   const columns = Object.keys(sample), most = columns.at(-1)
-  const { by, up } = columns.includes(orders[address]?.by) ? orders[address] : { by: columns.includes('Date') ? 'Date' : most }
+  const { by, up } = columns.includes(orders[address]?.by) ? orders[address] : { by: address.endsWith('?') ? '' : columns.includes('Date') ? 'Date' : most }
   const head = columns.map(name => make('th', make('button', (name == by ? up ? '↑\u00a0' : '↓\u00a0' : '') + name, { onclick() {
     orders[address] = { by: name, up: name == by ? !up : name != 'Date' && name != most }
     renew([address])
   } })))
   const value = row => row[by][0]
-  rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
+  if (by) rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
   const cells = rows.map(row => Object.values(row).map(cell => make('td', cell.at(-1))))
   return [make('table', [make('tr', head), ...(rows.length ? cells : [make('td', 'Nothing found', { colSpan: columns.length })]).map(cells => make('tr', cells))], { className: sample.Name ? 'names' : '' })]
 }
@@ -310,11 +311,11 @@ const renew = addresses => {
 const wide = matchMedia('(min-width: 60rem)')
 wide.onchange = () => renew(Object.keys(kept).filter(address => kept[address].querySelector('table')))
 const size = (id, { words, minutes } = length(id)) => words ?? (minutes && minutes * 200) // a minute of audio is about 200 words
-const textRow = person => id => {
-  const { by, date, platform, length } = facts(id), name = make('a', title(id), { href: main(id).url })
+const textRow = (person, found = () => []) => id => {
+  const { by, date, platform, length } = facts(id), name = make('a', title(id), { href: main(id).url }), why = found(id).map(reason => make('p', reason, { className: 'closed' }))
   return {
     ...(wide.matches && { Platform: [main(id).platform], Authors: [names(resources[id].by).join(', ') || null, authors(id)] }),
-    Title: [title(id), wide.matches ? text(id, name, []) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name])],
+    Title: [title(id), wide.matches ? text(id, [name, ...why], []) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name, ...why])],
     Date: [resources[id].published, date],
     Length: [size(id), length],
     'Collec\u00adtions': [times(id), wide.matches ? make('span', [make('span', times(id), { className: 'closed' }), ...(chosen[id] ?? []).map(course => make('span', spots(id, course), { className: 'opened' }))]) : times(id)]
@@ -328,10 +329,10 @@ const path = id => id ? [...path(entries[id].falls_under[0]), link(id), ' › ']
 // The other names of an entry stand behind its name.
 const fullName = (id, name) => [name, ...(entries[id].also_known_as.length ? [make('small', ` (${entries[id].also_known_as.join(', ')})`)] : [])]
 const lines = id => entries[id].to_know.flatMap(list => list.items)
-const line = ({ text, explanation, mentions = [], resources = [] }) => row(
+const line = ({ text, explanation, mentions = [], resources = [] }, open = false) => row(
   [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
   explanation ? [make('p', explanation)] : [],
-  {})
+  { open })
 const organisations = id => {
   const all = Object.keys(people).filter(it => people[it].works_on.includes(id)).map(it => make('div', author(it)))
   return all.length ? [make('details', [make('summary', `Organisations (${all.length})`), ...all], { className: 'by-hand near' })] : []
@@ -379,25 +380,76 @@ const person = (id, { name, link: home, about, works_on } = people[id]) => [
   ...table('people/' + id, (textsBy[id] ?? []).map(textRow(id)))
 ]
 
-// Search looks at words without upper case, accents and punctuation. Each word typed has to begin a word.
+// Search looks at words without upper case, accents and punctuation. What can be found in a tab has three parts:
+// its title, what else is seen at once, and what it says only when it is open. Of the last part each piece has a name.
 const plain = text => ' ' + text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, ' ')
-const findable = ids.flatMap(id => [
-  { id, text: entries[id].name, words: plain([entries[id].name, ...entries[id].also_known_as].join(' ')) },
-  ...lines(id).map(item => ({ id, item, text: item.text, words: plain(item.text + ' ' + (item.explanation ?? '')) }))
-]).sort((a, b) => a.text.length - b.text.length)
-// Best first: names of entries, then the lines that have the first word earliest, short ones before long ones.
-const results = words => {
-  const place = hit => hit.item ? hit.words.indexOf(' ' + words[0]) : -1
-  const hits = findable.filter(hit => words.every(word => hit.words.includes(' ' + word))).sort((a, b) => place(a) - place(b))
-  return Object.entries(Object.groupBy(hits, hit => hit.id)).flatMap(([id, hits]) =>
-    [make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(hit => line(hit.item))])
+const findable = {
+  '': () => ids.flatMap(id => [
+    { id, parts: [[entries[id].name, ...entries[id].also_known_as]] },
+    ...lines(id).map(item => ({ id, item, parts: [[], [item.text], [item.explanation ?? '']] }))
+  ]),
+  resources: () => texts.map((id, i, all, it = resources[id]) => ({
+    id,
+    parts: [[title(id)], [...names(it.by), ...it.links.map(link => link.platform), it.published?.slice(0, 4) ?? ''], [it.about ?? '', ...topics(id).map(topic => entries[topic].name), ...home[id]?.path ?? []]],
+    pieces: ['', ...topics(id).map(() => 'Topic: '), ...(home[id]?.path ?? []).map(() => 'Chapter: ')]
+  })),
+  people: () => everybody.map(id => ({ id, parts: [[people[id].name], [kinds(id)]] }))
 }
-// A text is found by its title, authors, types, platform, year, entries and what it is about, a page of a collection also by its chapter.
-const has = words => id => {
-  const it = resources[id]
-  const text = plain([it.title, ...names(it.by), ...it.links.map(link => link.platform), home[id]?.path.join(' '), it.published?.slice(0, 4), it.about, ...topics(id).map(id => entries[id].name)].join(' '))
-  return words.every(word => text.includes(' ' + word))
+// All of a tab, made once, and how often each of its words is there
+const indexes = {}
+const indexOf = tab => indexes[tab] ??= (all => {
+  const count = {}
+  for (const thing of all) {
+    thing.plain = thing.parts.map(part => plain(part.join(' ')))
+    for (const word of thing.plain.join(' ').split(' ')) if (word) count[word] = (count[word] ?? 0) + 1
+  }
+  return { all, count }
+})(findable[tab]())
+// A typed word has to begin a word. From five letters on it can also stand inside a longer one, which counts a little less.
+const within = (word, text) => text.includes(' ' + word) ? 0 : word.length > 4 && text.includes(word) ? .5 : Infinity
+// How many letters have to change until the typed word is the beginning of another one, and that beginning
+const mistakes = (typed, word) => {
+  let before, last = Array.from({ length: typed.length + 1 }, (_, i) => i), best = { number: Infinity }
+  for (let j = 0; j < word.length; j++) {
+    const next = [j + 1]
+    for (let i = 0; i < typed.length; i++) {
+      next.push(Math.min(last[i + 1] + 1, next[i] + 1, last[i] + (typed[i] != word[j])))
+      if (i && j && typed[i] == word[j - 1] && typed[i - 1] == word[j]) next[i + 1] = Math.min(next[i + 1], before[i - 1] + 1)
+    }
+    if (next.at(-1) <= best.number) best = { number: next.at(-1), word: word.slice(0, j + 1) }
+    ;[before, last] = [last, next]
+  }
+  return best
 }
+// A word that a tab doesn't have at all is taken for the one that is most like it: with one wrong letter, or two from eight letters on.
+const meant = (typed, { count }) => {
+  const known = Object.keys(count)
+  if (known.some(word => within(typed, ' ' + word) < 1)) return typed
+  const allowed = typed.length > 7 ? 2 : typed.length > 3 ? 1 : 0
+  return known.map(word => ({ ...mistakes(typed, word), times: count[word] })).filter(({ number }) => number <= allowed)
+    .sort((a, b) => a.number - b.number || b.times - a.times)[0]?.word ?? typed
+}
+// What has all words. Those with the words in the title come first, and those that have them only in what they say when open come last.
+const fitting = (words, tab) => indexOf(tab).all.map(thing => ({ ...thing, rank: words.reduce((sum, word) => sum + Math.min(...thing.plain.map((text, i) => i + within(word, text))), 0) }))
+  .filter(({ rank }) => rank < Infinity).sort((a, b) => a.rank - b.rank)
+// The pieces that have a word which is not seen otherwise
+const reasons = (words, { parts, plain: [title, seen], pieces }) => [...new Set(words.filter(word => within(word, title + seen) == Infinity)
+  .map(word => parts[2].findIndex(piece => within(word, plain(piece)) < 1)))].map(i => pieces[i] + parts[2][i])
+// Puts a color behind the found words
+const mark = (view, words) => {
+  const found = {}, fits = word => found[word] ??= words.some(typed => within(typed, plain(word)) < 1)
+  const nodes = [], seen = 'h2, h2 ~ div, h2 ~ details, .names td:not(:last-child), table:not(.names) td:not(:nth-last-child(-n + 3))'
+  for (const part of view.querySelectorAll(seen)) for (const walk = document.createTreeWalker(part, NodeFilter.SHOW_TEXT); walk.nextNode();) nodes.push(walk.currentNode)
+  for (const node of nodes) {
+    const parts = node.data.split(/([\p{L}\p{N}\p{M}]+)/u)
+    if (parts.some((part, i) => i % 2 && fits(part))) node.replaceWith(...parts.map((part, i) => i % 2 && fits(part) ? make('mark', part) : part))
+  }
+}
+// Entries and lines that fit equally well: what has the first word earliest, and short before long
+const results = words => Object.entries(Object.groupBy(fitting(words, '')
+  .map(hit => ({ ...hit, place: hit.plain.join('').indexOf(' ' + words[0]), size: hit.parts.flat()[0].length }))
+  .sort((a, b) => a.rank - b.rank || a.place - b.place || a.size - b.size), hit => hit.id)).flatMap(([id, hits]) =>
+  [make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(({ item, rank }) => line(item, words.some(word => within(word, plain(item.text)) == Infinity)))])
 // The texts can be filtered by every fact about them. A filter knows what a text has to offer: a key, a name and maybe
 // a page, other names to find it by and a rank in the list. What is chosen stands in the address: resources/KEY,KEY. The key of a topic is its ID.
 const filters = {
@@ -435,7 +487,7 @@ let choosing
 const library = (words, place) => {
   const chosen = chosenIn(place), groups = Object.keys(filters).map(filter => [filter, chosen.filter(key => values[key].filter == filter)]).filter(([, group]) => group.length)
   const fits = (id, except) => groups.every(([filter, group]) => filter == except || group.some(key => values[key].texts.has(id)))
-  const matching = texts.filter(has(words)), found = matching.filter(id => fits(id))
+  const hits = fitting(words, 'resources'), matching = hits.map(hit => hit.id), found = hits.filter(hit => fits(hit.id))
   const chip = (key, { name, href } = values[key]) => make('span', [href ? make('a', name, { href }) : name, make('a', '×', { href: to(chosen.filter(it => it != key)), title: 'Remove', className: 'out' })])
   // A tap on a name in the list adds it, a tap on the × behind a chosen one takes it out. The number behind a name says how many texts have it and fit the other filters.
   const panel = filter => {
@@ -454,24 +506,30 @@ const library = (words, place) => {
   }
   return Object.assign([
     ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : []),
-    ...table(place, found.map(textRow()), textRow()(texts[0]))
+    ...table(place + (words.length ? '?' : ''), found.map(hit => textRow('', () => reasons(words, hit))(hit.id)), textRow()(texts[0]))
   ], { tools: [make('div', Object.keys(filters).map(panel), { className: 'filters' }), make('p', found.length.toLocaleString('en') + ' resources')] })
 }
 const find = {
   '': results,
   resources: library,
-  collections: words => collections.flatMap(id => list(course(id), textsOf(lists[id]).filter(has(words)).map(found => textLine(found, id)))),
-  people: words => table('people', everybody.filter(id => words.every(word => plain(people[id].name + ' ' + kinds(id)).includes(' ' + word))).map(personRow), personRow(everybody[0]))
+  people: words => table('people' + (words.length ? '?' : ''), fitting(words, 'people').map(hit => personRow(hit.id)), personRow(everybody[0]))
+}
+// Everything that has the typed words. If a word was taken for another one, it says so.
+const searched = (typed, place) => {
+  const words = typed.map(word => meant(word, indexOf(tab))), rows = find[tab](words, place), other = words.filter((word, i) => word != typed[i])
+  if (other.length) rows.unshift(make('p', `Nothing has “${typed.filter((word, i) => word != words[i]).join(' ')}”. This is for “${other.join(' ')}”.`, { className: 'chips' }))
+  const view = article(rows)
+  mark(view, words)
+  return view
 }
 
-// Less and More change how many levels are open. Remembered once for the tree and once for what is found in the collections.
+// Less and More change how many levels are open. Remembered for the tree. The page of a collection always begins with two.
 let tab
 const fold = step => {
-  const view = page.firstChild, kind = view == tree ? 'tree' : tab, all = view.querySelectorAll('details:not(.by-hand)')
+  const view = page.firstChild, all = view.querySelectorAll('details:not(.by-hand)')
   // The explanations in entries and search results are always closed at first. Less and More close or open all of them.
-  if (!kind) return step && all.forEach(details => details.open = step > 0)
-  const key = kind + '-levels', max = view == tree ? 5 : 4
-  const levels = tools.hidden ? 2 : localStorage[key] = Math.min(max, Math.max(1, +(localStorage[key] ?? 2) + step))
+  if (view != tree && tab != 'collections') return step && all.forEach(details => details.open = step > 0)
+  const levels = view == tree ? localStorage['tree-levels'] = Math.min(5, Math.max(1, +(localStorage['tree-levels'] ?? 2) + step)) : 2
   // What was opened by hand stays open on the way back, unless Less or More was used since.
   if (!step && view.dataset.levels == levels) return
   view.dataset.levels = levels
@@ -501,12 +559,14 @@ let last = {}
 const show = () => {
   const [address, typed = pages[address.split('/', 2).join('/')] || address.startsWith('resources/') ? '' : address] = location.hash.slice(1).split('?').map(decodeURIComponent)
   const [, , target, nth = 1] = address.split('/'), place = target ? address.split('/', 2).join('/') : address
-  const words = plain(typed).trim(), start = place.split('/')[0]
-  tab = find[start] ? start : ''
+  const start = place.split('/')[0]
+  tab = find[start] || start == 'collections' ? start : ''
+  const words = find[tab] ? plain(typed).trim() : ''
   for (const a of document.querySelectorAll('header nav a, footer a')) a.ariaCurrent = a.hash.slice(1).split('/')[0] == (address == 'about' ? address : tab) ? 'page' : null
   search.value = typed
+  if (!words) delete orders[place + '?']
   // Of all searches only the last one is kept.
-  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: article(find[tab](words.split(' '), place)) }
+  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: searched(words.split(' '), place) }
   const view = words.length > 1 ? last.view : kept[place] ??= (pages[place] ?? pages[tab])(place)
   if (!view.isConnected) {
     page.replaceChildren(view)
@@ -514,7 +574,7 @@ const show = () => {
     tools.append(...view.tools ?? [])
   }
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
-  tools.hidden = view == kept[place] && place.startsWith('collections/') // the page of a collection is only read, always with two levels open
+  tools.hidden = tab == 'collections' || address == 'about' // there is nothing to search for
   fold(0)
   const spot = target && view.getElementsByClassName('at-' + target)[nth - 1]
   for (let node = spot; node && node != view; node = node.parentNode) node.open = true
