@@ -11,7 +11,7 @@
     "openai"
   ],
   "published": "2026-02-23",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that the SWE-bench Verified coding benchmark no longer measures frontier coding ability and recommends SWE-bench Pro instead",
   "explains": [],
   "comments_on": [

@@ -11,6 +11,7 @@
     "coefficient-giving"
   ],
   "published": "2025",
+  "kind": "primary-source",
   "about": "Describes 21 technical AI safety research areas the funder wants proposals on, from control evaluations and alignment faking to interpretability, unlearning and theory",
   "explains": [
     "alignment-research",

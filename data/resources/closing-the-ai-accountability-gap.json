@@ -19,7 +19,7 @@
     "parker-barnes"
   ],
   "published": "2020-01-03",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that internal algorithmic audits can catch AI harms before deployment, and proposes SMACTR, a five-stage audit framework",
   "explains": [
     "ai-auditing",

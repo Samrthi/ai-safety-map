@@ -12,7 +12,7 @@
     "byron-c-wallace"
   ],
   "published": "2019-02-26",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether attention weights in neural NLP models explain their predictions, and finds that they largely do not",
   "explains": [],
   "comments_on": [

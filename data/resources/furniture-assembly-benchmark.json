@@ -10,7 +10,7 @@
     "epoch-ai"
   ],
   "published": "2026-09",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether AI models can spot mistakes in photos of half-built IKEA furniture by using the manual",
   "explains": [
     "benchmarks"

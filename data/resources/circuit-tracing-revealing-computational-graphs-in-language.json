@@ -37,7 +37,7 @@
     "joshua-batson"
   ],
   "published": "2025-03-27",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Introduces circuit tracing, a method using cross-layer transcoders and attribution graphs to reveal computational steps inside language models",
   "explains": [
     "mechanistic-interpretability",

@@ -22,7 +22,7 @@
     "dan-hendrycks"
   ],
   "published": "2024-07-31",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that many AI safety benchmarks track general capabilities and training compute, enabling safetywashing, and urges reporting capability correlations",
   "explains": [
     "safety-benchmarks",

@@ -11,7 +11,7 @@
     "feng-wei"
   ],
   "published": "2026-12-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether LLM agents collude without instruction or a communication channel, and whether monitors catch the coordination",
   "explains": [
     "multi-agent-risks",

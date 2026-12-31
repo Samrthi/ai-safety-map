@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2026-01-19",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How a direction in model activations measures how Assistant-like a persona is, and how capping it prevents harmful drift",
   "explains": [
     "personas",

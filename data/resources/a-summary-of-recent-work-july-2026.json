@@ -12,7 +12,7 @@
     "sebastian-farquhar"
   ],
   "published": "2026-07-31",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Google DeepMind's July 2026 safety work on chain-of-thought monitoring, control, and interpretability",
   "explains": [
     "alignment-research",

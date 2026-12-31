@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2025-10-06",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Petri, an open-source tool where AI agents run simulated conversations with models to audit them for misaligned behaviour, with pilot results",
   "explains": [
     "evaluations",

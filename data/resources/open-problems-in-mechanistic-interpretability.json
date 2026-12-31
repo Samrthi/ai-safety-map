@@ -39,7 +39,7 @@
     "tom-mcgrath"
   ],
   "published": "2025-01-27",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Reviews open problems in mechanistic interpretability, which aims to understand the internal mechanisms of neural networks, and argues for research priorities",
   "explains": [
     "mechanistic-interpretability",

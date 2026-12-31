@@ -11,7 +11,7 @@
     "bobby-holley"
   ],
   "published": "2026-04-21",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How Mozilla used frontier AI models to find and fix 271 Firefox security flaws, and why this may favor defenders over attackers",
   "explains": [
     "cyber-defense"

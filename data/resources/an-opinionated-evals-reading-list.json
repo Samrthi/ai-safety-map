@@ -11,6 +11,7 @@
     "apollo-research"
   ],
   "published": "2024-08-15",
+  "kind": "lists-and-data",
   "about": "A commented reading list on AI evaluations, covering agents, benchmarks, the science of evals, red teaming and governance",
   "explains": [
     "evaluations",

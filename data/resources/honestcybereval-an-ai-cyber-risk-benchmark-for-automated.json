@@ -12,7 +12,7 @@
     "vasilios-mavroudis"
   ],
   "published": "2024-10-29",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How well leading LLMs find and exploit planted vulnerabilities in Nginx, and the cyber-offence risk this shows",
   "explains": [
     "benchmarks",

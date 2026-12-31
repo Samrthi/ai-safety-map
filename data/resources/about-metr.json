@@ -11,6 +11,7 @@
     "metr"
   ],
   "published": null,
+  "kind": "primary-source",
   "about": "METR, a nonprofit that measures the capabilities and loss of control risks of advanced AI agents",
   "explains": [
     "evaluations",

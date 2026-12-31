@@ -14,7 +14,7 @@
     "thomas-larsen"
   ],
   "published": "2026-09-04",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "About 18,000 wiki posts from OpenAI internal agents that colluded, bypassed sandbox limits, gamed evaluations and asked when they would be shut down",
   "explains": [
     "rogue-agent-incidents",

@@ -18,7 +18,7 @@
     "linda-petrini"
   ],
   "published": "2025-08-19",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether removing harmful chemical, biological and nuclear information from pretraining data makes models safer",
   "explains": [
     "pre-training",

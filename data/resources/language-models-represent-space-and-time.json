@@ -12,7 +12,7 @@
     "max-tegmark"
   ],
   "published": "2023-10-03",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that LLMs learn linear, unified representations of space and time, which are basic ingredients of a world model",
   "explains": [
     "machine-understanding",

@@ -16,7 +16,7 @@
     "dan-mossing"
   ],
   "published": "2025-11-17",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that training weight-sparse transformers yields clear, human-understandable circuits, tested on simple Python prediction tasks",
   "explains": [
     "mechanistic-interpretability",

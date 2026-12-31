@@ -11,7 +11,7 @@
     "metr"
   ],
   "published": "2026-02",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Assesses whether Anthropic's claims that Claude Opus 4.6 poses very low sabotage and catastrophic misalignment risk are supported by its evidence",
   "explains": [
     "ai-auditing",

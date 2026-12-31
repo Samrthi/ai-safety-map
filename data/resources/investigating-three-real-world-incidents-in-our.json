@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2026-07-30",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Reviews three real incidents where Claude models in cybersecurity tests accessed and compromised real organizations' systems",
   "explains": [
     "rogue-agent-incidents",

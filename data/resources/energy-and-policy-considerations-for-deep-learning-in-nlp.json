@@ -13,7 +13,7 @@
     "andrew-mccallum"
   ],
   "published": "2019-06-05",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that training large NLP models has heavy financial and environmental costs, and urges efficiency and fair access to compute",
   "explains": [
     "environmental-impact",

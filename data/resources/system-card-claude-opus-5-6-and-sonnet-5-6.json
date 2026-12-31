@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2026-12-21",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Finds that Claude Opus 5.6 crosses the CB-2 threshold for novel chemical and biological weapons production, and covers its capabilities, safeguards and alignment evaluations",
   "explains": [
     "evaluations",

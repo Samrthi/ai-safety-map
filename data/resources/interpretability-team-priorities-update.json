@@ -11,7 +11,7 @@
     "jack-lindsey"
   ],
   "published": "2026-12-03",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Why interpretability research is now needed for present-day safety, such as monitoring models and alignment investigations, and what Anthropic's team works on next",
   "explains": [
     "interpretability",

@@ -205,11 +205,35 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .family .more { width: 1.3rem; height: 1.2em; margin-left: .4rem; padding: 0; background: linear-gradient(90deg, color-mix(in oklab, CanvasText 42%, var(--back)) 10%, transparent) center / 100% 1.5px no-repeat }
 .family .more:hover { background-image: linear-gradient(90deg, var(--accent) 10%, transparent) }
 @media (max-width: 77rem) { .family ul + ul { padding-left: 2rem } .family .way > :first-child { max-width: 10rem; white-space: normal } } /* so that the widest family still fits at 1100 px */
+
+/* The kind of a resource: an icon, with its name when the mouse is on it */
+.kind { position: relative; display: inline-block; width: 1.15rem; height: 1.15rem; vertical-align: -.2rem; margin-right: .5rem }
+.kind::before { content: ""; position: absolute; inset: 0; background: var(--kind); mask: var(--icon) center / contain no-repeat }
+.kind:hover::after { content: attr(aria-label); position: absolute; z-index: 3; left: 50%; bottom: calc(100% + .35rem); translate: -50%; padding: .2rem .6rem; border-radius: .35rem; background: CanvasText; color: var(--back); font-size: .85rem; font-weight: 400; line-height: 1.4; white-space: nowrap }
+.primary-source { --kind: light-dark(#c8741a, #f0a95b); --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2.500H7a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7.500zM14 2.500v5h5M9 12.500h6M9 16.500h6'/%3E%3C/svg%3E") }
+.learning-material { --kind: light-dark(#47795f, #93cbb0); --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.500C10 5 7 4.500 3 4.500v13.500c4 0 7 .5 9 2 2-1.500 5-2 9-2V4.500c-4 0-7 .5-9 2zM12 6.500V20'/%3E%3C/svg%3E") }
+.reporting { --kind: light-dark(#b83a3a, #f09a94); --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4.500h13v13a2.500 2.500 0 0 0 2.500 2.500H6.500A2.500 2.500 0 0 1 4 17.500zM17 9h4.500v8.500a2.200 2.200 0 0 1-4.500 0M7.500 8.500h6M7.500 12.500h6M7.500 16h4'/%3E%3C/svg%3E") }
+.lists-and-data { --kind: light-dark(#66666e, #b4b4bc); --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6h11.500M9 12h11.500M9 18h11.500M4 6h.01M4 12h.01M4 18h.01'/%3E%3C/svg%3E") }
+.fiction { --kind: light-dark(#b5478f, #ee9ccf); --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.500 3.500C12 3.500 6.500 8 6.500 15v2.500H9c7 0 11.500-5.500 11.500-14zM3.500 20.500l8.500-9M9.500 14.500h5'/%3E%3C/svg%3E") }
+.discussion { --kind: light-dark(#7d5fb0, #bba3e6); --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4.500h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z'/%3E%3C/svg%3E") }
+td .text > summary { position: relative; padding-left: 1.7rem }
+td .text > summary > .kind { position: absolute; left: 0; top: .5rem; margin: 0 }
+/* Groups: a row with a name, which opens to its resources */
+.filters .group-by { position: relative; padding-left: 1.25rem; border-left: 1px solid var(--line) }
+.filters .group-by > div { left: 1.25rem; width: 11rem }
+.filters .group-by nav { border-top: 1px solid #888; border-radius: .5rem }
+.group button { display: flex; align-items: center; gap: .1rem; width: 100%; padding: 0; border: 0; background: none; color: CanvasText; font-size: 1.1rem; font-weight: 600; text-align: left; cursor: pointer }
+.group small { margin-left: .5rem; color: var(--gray); font-weight: 400; font-size: .9rem }
+.group button::after { content: ""; margin: 0 .3rem 0 auto; width: 7px; height: 7px; border: solid var(--accent); border-width: 0 2px 2px 0; rotate: 45deg; translate: 0 -2px }
+.group.open button::after { rotate: 225deg; translate: 0 2px }
+.group td::before { content: none !important }
+.group td { padding-block: .5rem }
+.group.open td { background: var(--open) }
 </style>
 
 <header>
   <a href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8.5L11.5 5l9 3.5L29 5v18.5L20.5 27l-9-3.5L3 27zM11.5 5v18.5M20.5 8.5V27"/></svg>AI safety map</a>
-  <nav><a href="#">Map</a><a href="#resources/is:new-information,is:discussion">Resources</a><a href="#collections">Collections</a><a href="#people">Orgs &amp; People</a></nav>
+  <nav><a href="#">Map</a><a href="#resources">Resources</a><a href="#collections">Collections</a><a href="#people">Orgs &amp; People</a></nav>
   <button id="light" aria-label="Dark or light"></button>
 </header>
 <section id="tools">
@@ -677,6 +701,11 @@ const textLine = (id, course, { date, length, platform, by } = facts(id)) => tex
 // What was searched for keeps its order, the best first. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order. Without any rows, a sample tells the columns.
 const { compare } = new Intl.Collator('en', { numeric: true })
 const orders = {}
+const kindNames = { 'primary-source': 'Primary source', reporting: 'Reporting', discussion: 'Discussion', 'learning-material': 'Learning material', 'lists-and-data': 'Lists & data', fiction: 'Fiction' }
+const kindIcon = kind => { const icon = make('span', '', { className: 'kind ' + kind, role: 'img' }); icon.ariaLabel = kindNames[kind]; return icon }
+// What the table of resources is grouped by, and which groups are open. Each row can be made once more, because a text can stand in several groups.
+let grouped = ''
+const opened = new Set, again = Symbol()
 const table = (address, rows, sample = rows[0]) => {
   if (!sample) return []
   const columns = Object.keys(sample), most = columns.at(-1)
@@ -688,7 +717,20 @@ const table = (address, rows, sample = rows[0]) => {
   const value = row => row[by][0]
   if (by) rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
   const cells = rows.map(row => Object.values(row).map(cell => make('td', cell.at(-1))))
-  return [make('table', [make('tr', head), ...(rows.length ? cells : [make('td', 'Nothing found', { colSpan: columns.length })]).map(cells => make('tr', cells))], { className: sample.Name ? 'names' : '' })]
+  const parts = grouped && rows[0]?.[again] ? groupsOf(rows) : []
+  const lines = parts.length > 1 ? parts.map(([key, name, members]) => {
+    let shown
+    const line = make('tr', make('td', make('button', [...(key.startsWith('is:') ? [kindIcon(key.slice(3))] : []), name, make('small', members.length.toLocaleString('en'))], { onclick() { opened.has(key) ? opened.delete(key) : opened.add(key); fill() } }), { colSpan: columns.length }), { className: 'group' })
+    const fill = () => {
+      shown?.forEach(row => row.remove())
+      shown = opened.has(key) ? members.map(row => make('tr', Object.values(row[again]()).map(cell => make('td', cell.at(-1))))) : []
+      line.classList.toggle('open', opened.has(key))
+      if (line.parentNode) line.after(...shown)
+      return [line, ...shown]
+    }
+    return fill()
+  }).flat() : (rows.length ? cells : [make('td', 'Nothing found', { colSpan: columns.length })]).map(cells => make('tr', cells))
+  return [make('table', [make('tr', head), ...lines], { className: sample.Name ? 'names' : '' })]
 }
 const renew = addresses => {
   for (const address of addresses) delete kept[address]
@@ -700,10 +742,10 @@ const wide = matchMedia('(min-width: 60rem)')
 wide.onchange = () => renew(Object.keys(kept).filter(address => kept[address].querySelector('table')))
 const size = (id, { words, minutes } = length(id)) => words ?? (minutes && minutes * 200) // a minute of audio is about 200 words
 const textRow = (person, found = () => []) => id => {
-  const { by, date, platform, length } = facts(id), name = make('a', title(id), { href: main(id).url }), why = found(id).map(reason => make('p', reason, { className: 'closed' }))
+  const icon = resources[id].kind ? [kindIcon(resources[id].kind)] : [], { by, date, platform, length } = facts(id), name = make('a', title(id), { href: main(id).url }), why = found(id).map(reason => make('p', reason, { className: 'closed' }))
   return {
     ...(wide.matches && { Platform: [main(id).platform], Authors: [names(resources[id].by).join(', ') || null, authors(id)] }),
-    Title: [title(id), wide.matches ? text(id, [name, ...why]) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name, ...why])],
+    Title: [title(id), wide.matches ? text(id, [...icon, name, ...why]) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), ...icon, name, ...why])],
     Date: [resources[id].published, date],
     Length: [size(id), length.replace('\u00a0/ ', '\n')],
     'Collec\u00adtions': [times(id), times(id) ? make('span', times(id), { title: chosen[id].map(course => lists[course].title).join(', ') }) : '']
@@ -841,7 +883,7 @@ const results = words => Object.entries(Object.groupBy(fitting(words, '')
 // The texts can be filtered by every fact about them. A filter knows what a text has to offer: a key, a name and maybe
 // a page, other names to find it by and a rank in the list. What is chosen stands in the address: resources/KEY,KEY. The key of a topic is its ID.
 const filters = {
-  Kind: { of: id => [resources[id].kind].filter(Boolean).map(kind => ({ key: 'is:' + kind, name: { 'new-information': 'New information', discussion: 'Discussion', 'learning-material': 'Learning material' }[kind] })) },
+  Kind: { of: id => [resources[id].kind].filter(Boolean).map(kind => ({ key: 'is:' + kind, name: kindNames[kind] })) },
   Topic: { of: id => topics(id).map(it => ({ key: it, name: entries[it].name, href: '#' + it, also: entries[it].also_known_as })) },
   Collection: { of: id => (chosen[id] ?? []).map(it => ({ key: 'in:' + it, name: lists[it].title, href: '#collections/' + it })) },
   Platform: { of: id => resources[id].links.map(({ platform }) => ({ key: 'on:' + plain(platform).trim().replaceAll(' ', '-'), name: platform })) },
@@ -862,6 +904,17 @@ for (const filter in filters) for (const id of texts) for (const { key, name, hr
   values[key] ??= { filter, name, href, rank, names: [name, ...also], texts: new Set }
   values[key].texts.add(id)
 }
+// The groups of the table. The largest comes first, of the years the newest. What has no name there comes last.
+const groupBy = { Kind: 'Kind', Topic: 'Topic', Collection: 'Collection', Platform: 'Platform', Author: 'Author', Year: 'Date' }
+const groupsOf = rows => {
+  const groups = {}
+  for (const row of rows) {
+    const keys = filters[groupBy[grouped]].of(row[again].id).map(({ key }) => key).filter(key => grouped != 'Year' || /^from:\d+$/.test(key))
+    for (const key of new Set(keys.length ? keys : ['none:' + grouped])) (groups[key] ??= []).push(row)
+  }
+  const last = key => +key.startsWith('none:'), kinds = Object.keys(kindNames), rank = key => grouped == 'Year' ? values[key]?.rank : grouped == 'Kind' ? -kinds.indexOf(key.slice(3)) : groups[key].length
+  return Object.keys(groups).sort((a, b) => last(a) - last(b) || rank(b) - rank(a) || compare(values[a].name, values[b].name)).map(key => [key, values[key]?.name ?? 'No ' + grouped.toLowerCase(), groups[key]])
+}
 const chosenIn = place => place.startsWith('resources/') ? place.slice(10).split(',').filter(key => values[key]) : []
 const to = chosen => '#resources' + (chosen.length ? '/' + chosen : '')
 // Fuzzy: what is typed can leave out letters, but not mix them up. The fewer it leaves out, the higher a name stands. Without anything typed, the most texts come first.
@@ -881,7 +934,7 @@ const library = (words, place) => {
   const panel = filter => {
     const options = make('nav', [])
     let counts
-    const fill = typed => options.replaceChildren(...closest(typed, counts).filter(key => !chosen.includes(key)).map(key => make('div', make('a', `${values[key].name} (${counts[key]})`, { href: to([...chosen, key]) }))))
+    const fill = typed => options.replaceChildren(...closest(typed, counts).filter(key => !chosen.includes(key)).map(key => make('div', make('a', [...(key.startsWith('is:') ? [kindIcon(key.slice(3))] : []), `${values[key].name} (${counts[key]})`], { href: to([...chosen, key]) }))))
     const input = make('input', [], { type: 'search', placeholder: 'Type to find', autocorrect: false, spellcheck: false, oninput() { fill(this.value) }, onkeydown({ key }) { if (key == 'Enter') options.querySelector('a')?.click() } })
     return make('details', [make('summary', filter), make('div', [input, options])], { className: 'by-hand near', name: 'filter', open: choosing == filter, ontoggle() {
       if (!this.open) return choosing = choosing == filter ? '' : choosing
@@ -892,9 +945,12 @@ const library = (words, place) => {
       if (matchMedia('(hover: hover)').matches) input.focus()
     } })
   }
+  // How the table is grouped: chosen like a filter, but always only one
+  const regroup = name => { grouped = name; choosing = ''; renew(Object.keys(kept).filter(address => address.startsWith('resources'))) }
+  const grouping = make('details', [make('summary', grouped ? ['Grouped by ', make('b', grouped.toLowerCase())] : 'Group by'), make('div', make('nav', [...Object.keys(groupBy).filter(name => name != grouped), ...(grouped ? ['No groups'] : [])].map(name => make('div', make('a', name, { href: location.hash || '#resources', onclick(event) { event.preventDefault(); regroup(groupBy[name] ? name : '') } })))))], { className: 'by-hand near group-by', name: 'filter' })
   return Object.assign([
-    ...table(place + (words.length ? '?' : ''), found.map(hit => textRow('', () => reasons(words, hit))(hit.id)), textRow()(texts[0]))
-  ], { tools: [make('div', [...Object.keys(filters).map(panel), ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : [])], { className: 'filters' }), make('p', found.length.toLocaleString('en') + (found.length == 1 ? ' resource' : ' resources'))] })
+    ...table(place + (words.length ? '?' : ''), found.map(hit => { const fresh = () => textRow('', () => reasons(words, hit))(hit.id); return Object.assign(fresh(), { [again]: Object.assign(fresh, { id: hit.id }) }) }), textRow()(texts[0]))
+  ], { tools: [make('div', [...Object.keys(filters).map(panel), grouping, ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : [])], { className: 'filters' }), make('p', found.length.toLocaleString('en') + (found.length == 1 ? ' resource' : ' resources'))] })
 }
 const find = {
   '': results,

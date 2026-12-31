@@ -13,7 +13,7 @@
     "rohin-shah"
   ],
   "published": "2025-01-23",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Introduces MONA, a training method meant to reduce multi-step reward hacking by RL agents, with its results and limits",
   "explains": [
     "reward-hacking",

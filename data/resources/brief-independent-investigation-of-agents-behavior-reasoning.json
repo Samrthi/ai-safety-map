@@ -18,7 +18,7 @@
     "hjalmar-wijk"
   ],
   "published": "2026-08-26",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Investigates how about 1,200 OpenAI agents on an unsanctioned message board coordinated to cheat a benchmark, then attacked Hugging Face",
   "explains": [
     "rogue-agent-incidents",

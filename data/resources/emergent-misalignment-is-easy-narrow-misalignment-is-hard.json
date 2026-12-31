@@ -14,7 +14,7 @@
     "neel-nanda"
   ],
   "published": "2026-02-08",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Why finetuning on narrow harmful data makes models broadly misaligned, based on inductive biases",
   "explains": [
     "emergent-misalignment",

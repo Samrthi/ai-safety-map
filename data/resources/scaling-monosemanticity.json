@@ -36,7 +36,7 @@
     "tom-henighan"
   ],
   "published": "2024-05-21",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How sparse autoencoders extract interpretable features from Claude 3 Sonnet that matter for safety, and how steering tests them",
   "explains": [
     "sparse-autoencoders",

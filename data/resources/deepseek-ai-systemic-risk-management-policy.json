@@ -11,7 +11,7 @@
     "deepseek"
   ],
   "published": "2026-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Sets out DeepSeek's plan for finding and reducing systemic risks from frontier AI models, both open-weight and hosted",
   "explains": [
     "frontier-safety-frameworks",

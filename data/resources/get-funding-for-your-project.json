@@ -11,6 +11,7 @@
     "bluedot-impact"
   ],
   "published": "2026",
+  "kind": "primary-source",
   "about": "A grant page offering small funds for compute and other costs of technical AI safety projects",
   "explains": [
     "field-building"

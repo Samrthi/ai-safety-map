@@ -11,7 +11,7 @@
     "google-deepmind"
   ],
   "published": "2026-11",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Finds that Gemini 4 Carbon shows no material capability change over Argon, so Google carries over its frontier safety determinations and focuses on hardening cyber misuse protections",
   "explains": [
     "frontier-safety-frameworks",

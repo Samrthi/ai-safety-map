@@ -19,7 +19,7 @@
     "owain-evans"
   ],
   "published": "2024-07-05",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether LLMs know they are LLMs and act on it, using a 13,000-question benchmark; models score above chance but below humans",
   "explains": [
     "situational-awareness",

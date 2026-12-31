@@ -12,7 +12,7 @@
     "peter-stone"
   ],
   "published": "2009-09",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Introduces TAMER, where a person teaches an agent by approving or disapproving what it does, so it learns in fewer tries",
   "explains": [
     "reinforcement-learning-from-human-feedback",

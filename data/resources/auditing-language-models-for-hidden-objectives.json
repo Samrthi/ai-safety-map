@@ -45,7 +45,7 @@
     "evan-hubinger"
   ],
   "published": "2025-03-14",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Compares eight techniques for uncovering a hidden objective in a language model, tested in a blind auditing game",
   "explains": [
     "model-organisms",

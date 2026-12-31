@@ -14,7 +14,7 @@
     "luciano-floridi"
   ],
   "published": "2023-02-16",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that LLMs need coordinated external audits at governance, model and application levels, and discusses the limits of auditing",
   "explains": [
     "ai-auditing",

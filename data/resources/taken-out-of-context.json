@@ -18,7 +18,7 @@
     "owain-evans"
   ],
   "published": "2023-09-01",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether LLMs can use facts learned in training to pass unseen tests, a building block for dangerous situational awareness",
   "explains": [
     "situational-awareness",

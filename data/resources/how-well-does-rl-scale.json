@@ -16,7 +16,7 @@
     "toby-ord"
   ],
   "published": "2025-10-20",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that reinforcement learning scales far less efficiently than inference or pre-training compute and is nearing its practical limit",
   "explains": [
     "reinforcement-learning",

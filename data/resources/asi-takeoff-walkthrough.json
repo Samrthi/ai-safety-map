@@ -10,6 +10,7 @@
     "intelligence-rising"
   ],
   "published": null,
+  "kind": "learning-material",
   "about": "Shows how a role-play works in which teams play two AI companies and two governments in four possible worlds of AI takeoff",
   "explains": [
     "ai-takeoff",

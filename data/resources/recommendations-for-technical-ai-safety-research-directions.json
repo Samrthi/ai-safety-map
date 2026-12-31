@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2025-01-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Open technical AI safety research directions, covering model cognition, chain-of-thought faithfulness, AI control and scalable oversight",
   "explains": [
     "alignment-research",

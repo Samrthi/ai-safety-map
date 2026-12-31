@@ -16,7 +16,7 @@
     "stuart-russell"
   ],
   "published": "2024-06-02",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that a chess network learns to look ahead internally, shown by probing its activations and ablating attention heads",
   "explains": [
     "mechanistic-interpretability",

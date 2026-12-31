@@ -11,7 +11,7 @@
     "sean-mcgregor"
   ],
   "published": "2020-11-17",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that AI failures need a shared incident database like aviation's, and describes the AI Incident Database's design",
   "explains": [
     "incident-reporting"

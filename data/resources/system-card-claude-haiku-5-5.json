@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2026-10-07",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Presents pre-deployment evaluations of Claude Haiku 5.5, which clearly outperforms Haiku 4.5 and in a few areas rivals Sonnet 5.5, in a condensed system card",
   "explains": [
     "evaluations",

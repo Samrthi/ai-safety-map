@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2026-01-09",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How Anthropic's Constitutional Classifiers++ block jailbreaks by monitoring inputs and outputs, and where they remain vulnerable to attacks",
   "explains": [
     "misuse-prevention",

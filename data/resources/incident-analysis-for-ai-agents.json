@@ -13,7 +13,7 @@
     "alan-chan"
   ],
   "published": "2025-08-19",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that investigating AI agent incidents needs a framework covering system, contextual, and cognitive causes, plus richer logs",
   "explains": [
     "incident-reporting",

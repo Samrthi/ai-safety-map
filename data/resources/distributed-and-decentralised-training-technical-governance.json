@@ -13,7 +13,7 @@
     "janet-egan"
   ],
   "published": "2025-07-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Distinguishes distributed from decentralised AI training and examines how each affects compute governance, shutdownability and power concentration",
   "explains": [
     "compute-governance",

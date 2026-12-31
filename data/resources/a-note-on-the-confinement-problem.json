@@ -11,7 +11,7 @@
     "butler-w-lampson"
   ],
   "published": "1973-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How to keep a program from leaking data, with the hidden channels it could use and rules to block them",
   "explains": [
     "agent-containment"

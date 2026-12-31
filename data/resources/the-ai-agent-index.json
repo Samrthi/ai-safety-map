@@ -25,7 +25,7 @@
     "noam-kolt"
   ],
   "published": "2025-02-03",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Documents 67 deployed agentic AI systems and finds developers disclose much about capabilities but little about safety and risk management",
   "explains": [
     "ai-agents"

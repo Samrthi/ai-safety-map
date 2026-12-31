@@ -11,7 +11,7 @@
     "juergen-schmidhuber"
   ],
   "published": "2003-09-25",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that a self-referential problem solver can provably rewrite its own code, yielding provably optimal self-improvements",
   "explains": [
     "recursive-self-improvement",

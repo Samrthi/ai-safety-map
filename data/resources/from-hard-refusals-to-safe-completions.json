@@ -17,7 +17,7 @@
     "saachi-jain"
   ],
   "published": "2025-08-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that safe-completion training, which scores output safety and helpfulness, beats binary refusal training on safety and helpfulness",
   "explains": [
     "misuse-prevention",

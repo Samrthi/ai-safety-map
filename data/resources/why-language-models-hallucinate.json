@@ -19,7 +19,7 @@
     "johannes-heidecke"
   ],
   "published": "2025-09-05",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that language models hallucinate because training and accuracy tests reward confident guessing over admitting uncertainty",
   "explains": [
     "hallucination",

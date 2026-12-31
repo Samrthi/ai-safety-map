@@ -11,7 +11,7 @@
     "metr"
   ],
   "published": "2024-11-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Describes the threat of uncontrolled AI agents that gain compute and money, copy themselves, and evade shutdown, plus evaluations to rule it out",
   "explains": [
     "loss-of-control",

@@ -27,7 +27,7 @@
     "joshua-tenenbaum"
   ],
   "published": "2024-05-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that guaranteed safe AI, pairing world models with formal specifications and verifiers, beats empirical testing",
   "explains": [
     "safe-by-design-ai"

@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2026-12-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Reports rising catastrophic misalignment risk and uncertain automated AI R&D risk, and describes new security steps",
   "explains": [
     "ai-r-d-automation",

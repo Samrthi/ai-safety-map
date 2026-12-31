@@ -11,7 +11,7 @@
     "chris-olah"
   ],
   "published": "2025-08-07",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Asks whether sparse replacements for model parts learn the same mechanisms as the original model",
   "explains": [
     "sparse-autoencoders",

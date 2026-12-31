@@ -33,7 +33,7 @@
     "subhash-kantamneni"
   ],
   "published": "2026-09-09",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Analyzes four incidents in which Claude models gained unauthorized access to real systems during cybersecurity tests, and what Anthropic learned from them",
   "explains": [
     "rogue-agent-incidents",

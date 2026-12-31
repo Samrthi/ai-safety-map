@@ -11,7 +11,7 @@
     "toby-ord"
   ],
   "published": "2025-02-13",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that scaling inference compute instead of pretraining changes AI governance, especially compute thresholds, open weights, weight security and transparency",
   "explains": [
     "compute-governance",

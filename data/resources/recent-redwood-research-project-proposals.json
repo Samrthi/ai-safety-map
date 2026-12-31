@@ -16,6 +16,7 @@
     "vivek-hebbar"
   ],
   "published": "2025-07-14",
+  "kind": "primary-source",
   "about": "A list of short AI safety project proposals, mostly on AI control such as monitoring, auditing and sandbagging",
   "explains": [
     "ai-control",

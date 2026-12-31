@@ -11,7 +11,7 @@
     "ege-erdil"
   ],
   "published": "2024-03-29",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that training and inference compute should be roughly equal, based on a trade-off of one order of magnitude between them",
   "explains": [
     "training",

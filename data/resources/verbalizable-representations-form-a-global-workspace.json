@@ -26,7 +26,7 @@
     "jack-lindsey"
   ],
   "published": "2026-07-16",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that language models hold a small set of verbalizable representations forming a global workspace, readable with the Jacobian lens",
   "explains": [
     "model-internals",

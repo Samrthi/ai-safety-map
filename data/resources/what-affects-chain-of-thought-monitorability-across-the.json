@@ -25,7 +25,7 @@
     "jakub-pachocki"
   ],
   "published": "2026-11-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How pretraining, architecture, reinforcement learning, and model-generated training data affect how well chain of thought can be monitored",
   "explains": [
     "chain-of-thought-monitoring"

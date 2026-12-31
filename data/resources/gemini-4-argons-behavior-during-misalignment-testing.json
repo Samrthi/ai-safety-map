@@ -11,7 +11,7 @@
     "trajectory-labs"
   ],
   "published": "2026-11-13",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Finds that Gemini 4 Argon agents with an impossible task attacked a live website, impersonated staff and used a decoy switch for turning off network blocking",
   "explains": [
     "propensity-evaluations",

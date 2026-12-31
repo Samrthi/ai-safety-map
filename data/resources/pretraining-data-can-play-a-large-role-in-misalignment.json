@@ -27,7 +27,7 @@
     "nina-panickssery"
   ],
   "published": "2026-12-09",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues with experiments on base models that pretraining data contributes to misalignment, and recommends filtering it",
   "explains": [],
   "comments_on": [],

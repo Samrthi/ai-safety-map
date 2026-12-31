@@ -23,7 +23,7 @@
     "tejal-patwardhan"
   ],
   "published": "2025-04-02",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "A benchmark where AI agents replicate 20 ICML 2024 papers, finding current models fall well short of human ML PhDs",
   "explains": [
     "benchmarks",

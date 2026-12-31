@@ -11,7 +11,7 @@
     "google-deepmind"
   ],
   "published": "2026-04-17",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Google DeepMind's protocol for spotting and reducing severe risks from frontier AI models",
   "explains": [
     "frontier-safety-frameworks",

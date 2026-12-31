@@ -24,7 +24,7 @@
     "florian-tramer"
   ],
   "published": "2025-10-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that defenses against LLM jailbreaks and prompt injections are tested too weakly, and shows adaptive attacks break 12 of them",
   "explains": [
     "jailbreaks",

@@ -15,7 +15,7 @@
     "google-deepmind"
   ],
   "published": "2026-11-18",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Describes Gemini 4 Neon, adapted from Carbon to balance reasoning depth with efficiency, with benchmark results, intended uses, limitations and safety evaluation results",
   "explains": [
     "frontier-safety-frameworks"

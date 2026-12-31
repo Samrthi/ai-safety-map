@@ -11,7 +11,7 @@
     "dan-hendrycks"
   ],
   "published": "2023-03-28",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that competition between AI agents will favor selfish, deceptive, power-seeking AIs that could cause humanity to lose control",
   "explains": [
     "misalignment-risk",

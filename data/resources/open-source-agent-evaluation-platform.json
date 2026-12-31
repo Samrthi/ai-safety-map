@@ -11,7 +11,7 @@
     "mischa-spiegelmock"
   ],
   "published": "2026-12-17",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Describes Hawk, METR's open-source platform for running large-scale, long-duration agentic evaluations, built on the UK AI Security Institute's Inspect library",
   "explains": [
     "evaluations"

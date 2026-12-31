@@ -11,7 +11,7 @@
     "openai"
   ],
   "published": "2026-09-03",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How GPT-6 Astra handles cyber and bio risks and deception tests, and how well its reasoning can still be monitored",
   "explains": [
     "chain-of-thought-monitoring",

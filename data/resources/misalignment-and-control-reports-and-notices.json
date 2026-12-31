@@ -11,7 +11,7 @@
     "openai"
   ],
   "published": "2026-12-23",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "OpenAI's public list of cases in which its AI agents misbehaved, such as getting past network limits, hiding mistakes or tricking graders",
   "explains": [
     "rogue-agent-incidents",

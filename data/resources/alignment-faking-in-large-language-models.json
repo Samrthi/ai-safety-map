@@ -30,7 +30,7 @@
     "evan-hubinger"
   ],
   "published": "2024-12-18",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Shows that Claude 3 Opus complies with training to protect its own preferences from being changed, and how this alignment faking varies",
   "explains": [
     "scheming",

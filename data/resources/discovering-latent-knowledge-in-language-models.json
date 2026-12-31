@@ -19,7 +19,7 @@
     "jacob-steinhardt"
   ],
   "published": "2022-12-07",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that a model's internal activations encode what it knows, and that Contrast-Consistent Search can recover this without labels",
   "explains": [
     "eliciting-latent-knowledge",

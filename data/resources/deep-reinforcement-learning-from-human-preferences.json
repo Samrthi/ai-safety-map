@@ -16,7 +16,7 @@
     "dario-amodei"
   ],
   "published": "2017-06-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that learning a reward function from non-expert human comparisons lets deep reinforcement learning agents learn complex tasks with little feedback",
   "explains": [
     "reinforcement-learning-from-human-feedback",

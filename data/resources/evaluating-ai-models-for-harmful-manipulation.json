@@ -28,7 +28,7 @@
     "nora-petrova"
   ],
   "published": "2026-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests three AI models with 19 evaluations of harmful manipulation, such as sycophancy, persuasion and political influence, and examines how valid these tests are",
   "explains": [
     "ai-persuasion",

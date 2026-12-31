@@ -10,7 +10,7 @@
     "yann-lecun"
   ],
   "published": "2022",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Proposes an architecture for autonomous agents that learn a model of the world by self-supervision and use it to predict, reason and plan",
   "explains": [
     "machine-understanding",

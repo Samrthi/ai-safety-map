@@ -26,7 +26,7 @@
     "chris-olah"
   ],
   "published": "2022-09-14",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that neural networks can store more features than neurons through superposition, and that interpretability and safety depend on solving it",
   "explains": [
     "mechanistic-interpretability",

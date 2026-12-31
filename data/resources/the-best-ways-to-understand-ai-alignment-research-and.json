@@ -11,6 +11,7 @@
     "ben-pace"
   ],
   "published": "2026-09-17",
+  "kind": "learning-material",
   "about": "How to judge AI alignment research by examining experiments and their setups before trusting the authors' interpretations",
   "explains": [
     "alignment-research"

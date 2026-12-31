@@ -14,7 +14,7 @@
     "stuart-armstrong"
   ],
   "published": "2015-09-22",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that AI systems should accept correction and shutdown, showing default utility maximizers resist it and no known design yet works",
   "explains": [
     "corrigibility"

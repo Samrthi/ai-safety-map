@@ -18,7 +18,7 @@
     "illia-polosukhin"
   ],
   "published": "2017-06-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Introduces the Transformer, a sequence model built only on self-attention, which beats recurrent and convolutional models on translation",
   "explains": [
     "transformers",

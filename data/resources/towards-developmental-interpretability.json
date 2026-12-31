@@ -14,7 +14,7 @@
     "stan-van-wingerden"
   ],
   "published": "2023-07-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Proposes developmental interpretability, which studies how network structure forms through phase transitions during training",
   "explains": [
     "interpretability",

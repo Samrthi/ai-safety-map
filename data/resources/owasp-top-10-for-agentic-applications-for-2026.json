@@ -11,7 +11,7 @@
     "owasp"
   ],
   "published": "2025-12-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Catalogs the ten biggest security risks for agentic AI applications, with example attacks and mitigations for each",
   "explains": [
     "ai-security",

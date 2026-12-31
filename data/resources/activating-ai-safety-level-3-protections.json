@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2025-05-22",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Announces the first use of Anthropic's AI Safety Level 3 protections, against weapons misuse and theft of model weights, with Claude Opus 4",
   "explains": [
     "misuse-prevention",

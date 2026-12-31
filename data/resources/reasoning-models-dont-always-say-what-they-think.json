@@ -25,7 +25,7 @@
     "ethan-perez"
   ],
   "published": "2025-05-08",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Tests whether reasoning models' chain of thought reveals the hints they use, and finds chain-of-thought monitoring unreliable",
   "explains": [
     "chain-of-thought-monitoring",

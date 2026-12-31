@@ -49,7 +49,7 @@
     "ethan-perez"
   ],
   "published": "2024-01-10",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Shows that hidden backdoored LLM behavior can persist through standard safety training, which often fails to remove it",
   "explains": [
     "model-organisms",

@@ -15,7 +15,7 @@
     "jacob-steinhardt"
   ],
   "published": "2023-01-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that grokking is gradual progress, and uses interpretability to reverse-engineer a small transformer's algorithm and measure that progress",
   "explains": [
     "mechanistic-interpretability",

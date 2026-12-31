@@ -10,7 +10,7 @@
     "ai-digest"
   ],
   "published": "2026-03",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How the length of tasks AI agents can finish has grown exponentially, and how AI research could speed up that growth",
   "explains": [
     "task-time-horizons",

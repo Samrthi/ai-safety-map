@@ -16,7 +16,7 @@
     "ryan-greenblatt"
   ],
   "published": "2025-04-09",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Surveys the areas of AI control research and engineering that seem useful, from evaluations and monitoring to human auditing and security",
   "explains": [
     "ai-control",

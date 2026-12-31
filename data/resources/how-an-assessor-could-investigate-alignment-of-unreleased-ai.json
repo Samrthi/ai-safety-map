@@ -11,7 +11,7 @@
     "metr"
   ],
   "published": "2026-10-14",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Proposes how an assessor could estimate the worst misaligned actions a developer's agents might take in plausible future situations, including by reviewing observed behaviors",
   "explains": [
     "ai-auditing",

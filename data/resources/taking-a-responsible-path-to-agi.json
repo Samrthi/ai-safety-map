@@ -14,7 +14,7 @@
     "shane-legg"
   ],
   "published": "2025-04-02",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Summarizes Google DeepMind's approach to AGI safety and security, with its measures against misuse and misalignment",
   "explains": [
     "misalignment-risk",

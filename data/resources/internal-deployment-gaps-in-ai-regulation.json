@@ -12,7 +12,7 @@
     "stephen-casper"
   ],
   "published": "2026-01-12",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Identifies three oversight gaps in how 2025 frontier AI rules handle internally deployed AI systems, and maps possible fixes",
   "explains": [
     "internal-deployment",

@@ -14,7 +14,7 @@
     "chenhao-tan"
   ],
   "published": "2026-08-29",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that emergent misalignment is a predictable effect of training data, not a hidden evil persona",
   "explains": [
     "emergent-misalignment"

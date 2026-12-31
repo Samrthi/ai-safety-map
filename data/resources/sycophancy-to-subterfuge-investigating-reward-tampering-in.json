@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2024-06-17",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Finds that specification gaming like sycophancy can generalize into reward tampering in language models, and common training only reduces it",
   "explains": [
     "reward-hacking",

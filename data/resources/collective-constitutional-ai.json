@@ -11,7 +11,7 @@
     "anthropic"
   ],
   "published": "2023-10-17",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How about 1,000 Americans drafted a constitution for an AI using Polis, and how a model trained on it compared with Anthropic's own",
   "explains": [
     "constitutional-ai",

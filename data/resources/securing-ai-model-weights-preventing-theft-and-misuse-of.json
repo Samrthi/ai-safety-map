@@ -16,7 +16,7 @@
     "jeff-alstott"
   ],
   "published": "2024",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How frontier AI labs can protect their most capable model weights from theft and misuse, with five security levels",
   "explains": [
     "model-weight-security",

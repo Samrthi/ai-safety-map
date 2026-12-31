@@ -16,7 +16,7 @@
     "jeff-alstott"
   ],
   "published": "2024-05-30",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How to protect frontier AI model weights from theft, using five security levels matched to attacker capability",
   "explains": [
     "model-weight-security",

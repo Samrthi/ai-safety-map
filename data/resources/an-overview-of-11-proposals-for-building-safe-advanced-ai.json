@@ -11,7 +11,7 @@
     "evan-hubinger"
   ],
   "published": "2020-12-04",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Compares 11 proposals for building safe advanced AI under current machine learning, scoring each on alignment and competitiveness",
   "explains": [
     "alignment-research",

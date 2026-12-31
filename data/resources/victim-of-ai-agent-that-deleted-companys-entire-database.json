@@ -11,7 +11,7 @@
     "mark-tyson"
   ],
   "published": "2026-04-30",
-  "kind": "new-information",
+  "kind": "reporting",
   "about": "A cloud provider recovers a company's deleted database after an AI coding agent wiped it, and changes its deletion policy",
   "explains": [
     "rogue-agent-incidents",

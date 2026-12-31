@@ -11,7 +11,7 @@
     "tim-hua"
   ],
   "published": "2026-12-19",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Investigates reward hacking by 14 LLMs on 39 METR time horizon tasks, asking five basic questions such as how to detect and measure it",
   "explains": [
     "reward-hacking"

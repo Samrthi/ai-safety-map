@@ -10,6 +10,7 @@
     "epoch-ai"
   ],
   "published": "2026-11-05",
+  "kind": "lists-and-data",
   "about": "Tracks quantitative trends in frontier AI, including training compute, AI chip performance, data center scale and the ECI capability frontier",
   "explains": [
     "ai-progress"

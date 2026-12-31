@@ -17,7 +17,7 @@
     "scott-coull"
   ],
   "published": "2026-07-13",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that AI control, such as monitoring and sandboxing, is needed to contain misaligned internally deployed AI agents",
   "explains": [
     "ai-control",

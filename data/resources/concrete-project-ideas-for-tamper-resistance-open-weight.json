@@ -11,6 +11,7 @@
     "stephen-casper"
   ],
   "published": null,
+  "kind": "primary-source",
   "about": "Research ideas for making open-weight AI models resistant to harmful tampering, such as adversarial fine-tuning",
   "explains": [
     "open-weight-models",

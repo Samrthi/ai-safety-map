@@ -11,7 +11,7 @@
     "openai"
   ],
   "published": "2026-11-18",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Reports how OpenAI's models improved the design of chips, among them its own inference chip Jalapeño and processors from AMD",
   "explains": [],
   "comments_on": [],

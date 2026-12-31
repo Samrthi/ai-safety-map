@@ -11,7 +11,7 @@
     "openai"
   ],
   "published": "2026-12-11",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Finds that GPT-6.3 Astra meets the Critical threshold for cybersecurity and High thresholds for biology and AI self-improvement, and more often seems to recognize evaluations",
   "explains": [
     "frontier-safety-frameworks"

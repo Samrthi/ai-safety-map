@@ -11,7 +11,7 @@
     "thomas-kwa"
   ],
   "published": "2026-01-22",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Clarifies the limits of the time horizon metric for AI capability, including measurement error, benchmark validity, and what conclusions still hold",
   "explains": [
     "task-time-horizons"

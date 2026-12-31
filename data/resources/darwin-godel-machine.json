@@ -15,7 +15,7 @@
     "jeff-clune"
   ],
   "published": "2025-05-29",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How a coding agent that rewrites its own code and keeps an archive of variants improves its scores on SWE-bench and Polyglot",
   "explains": [
     "recursive-self-improvement",

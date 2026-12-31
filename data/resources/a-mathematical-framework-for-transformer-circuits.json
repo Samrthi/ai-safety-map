@@ -35,7 +35,7 @@
     "chris-olah"
   ],
   "published": "2021-12-22",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that transformers can be reverse-engineered mathematically, showing with attention-only toy models that induction heads drive in-context learning",
   "explains": [
     "mechanistic-interpretability",

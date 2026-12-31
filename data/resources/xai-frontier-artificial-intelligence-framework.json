@@ -11,7 +11,7 @@
     "xai"
   ],
   "published": "2026-06-30",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How xAI assesses and reduces severe frontier AI risks, such as weapons, cyberattacks, loss of control and manipulation",
   "explains": [
     "frontier-safety-frameworks",

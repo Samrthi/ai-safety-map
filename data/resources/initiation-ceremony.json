@@ -16,6 +16,7 @@
     "eliezer-yudkowsky"
   ],
   "published": "2008-03-28",
+  "kind": "fiction",
   "about": "Narrates a fictional initiation into a Bayesian society, where a novice must solve a conditional-probability riddle",
   "explains": [
     "ai-safety-community"

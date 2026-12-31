@@ -21,7 +21,7 @@
     "micah-carroll"
   ],
   "published": "2026-07-08",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that replaying real production conversations with a candidate model predicts misbehavior after release better than standard tests",
   "explains": [
     "evaluations",

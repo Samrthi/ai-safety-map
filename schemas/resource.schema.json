@@ -71,11 +71,14 @@
       "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
     },
     "kind": {
-      "description": "Whether it brings out something new, discusses something or was made to teach. Left out if it does none of these.",
+      "description": "What kind of resource it is. Left out if none of these fits.",
       "enum": [
-        "new-information",
+        "primary-source",
+        "reporting",
         "discussion",
-        "learning-material"
+        "learning-material",
+        "lists-and-data",
+        "fiction"
       ]
     },
     "about": {

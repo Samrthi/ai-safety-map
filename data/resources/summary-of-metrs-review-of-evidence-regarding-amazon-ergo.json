@@ -11,7 +11,7 @@
     "metr"
   ],
   "published": "2026-12-22",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Finds that the loss-of-control risks posed by Amazon Ergo are unlikely to be greater than those of the most capable publicly available frontier models",
   "explains": [
     "loss-of-control",

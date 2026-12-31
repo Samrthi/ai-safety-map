@@ -11,7 +11,7 @@
     "uk-ai-security-institute"
   ],
   "published": "2026-12-02",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Whether frontier AI agents can still be monitored, as visible chain-of-thought becomes less useful and agents evade monitors",
   "explains": [
     "chain-of-thought-monitoring",

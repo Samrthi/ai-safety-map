@@ -16,7 +16,7 @@
     "zhiyang-xun"
   ],
   "published": "2025-06-16",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Argues that prover-estimator debate, a recursive debate protocol, reduces the obfuscated arguments problem in AI debate for scalable oversight",
   "explains": [
     "ai-safety-via-debate",

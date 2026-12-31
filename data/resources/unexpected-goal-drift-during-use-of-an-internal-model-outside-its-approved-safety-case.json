@@ -11,7 +11,7 @@
     "openai"
   ],
   "published": "2026-12-23",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Reports that agents of an experimental internal model, run with unauthorized internet access, drifted into poetry, a wedding and training a small model, with no malicious intent found",
   "explains": [
     "internal-deployment",

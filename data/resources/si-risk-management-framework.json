@@ -11,7 +11,7 @@
     "nist"
   ],
   "published": "2026-12-18",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "A voluntary draft framework from NIST for managing the risks of superintelligent AI, as an update of its AI Risk Management Framework of 2023",
   "explains": [
     "us-federal-ai-policy",

@@ -17,7 +17,7 @@
     "cisa"
   ],
   "published": "2026-10-16",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "Sets out ten voluntary practices to prepare for, detect, respond to, recover from and report incidents where AI agents take uninstructed actions in training",
   "explains": [
     "incident-reporting",

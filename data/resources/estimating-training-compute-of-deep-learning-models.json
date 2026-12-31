@@ -16,7 +16,7 @@
     "pablo-villalobos"
   ],
   "published": "2022-01-20",
-  "kind": "new-information",
+  "kind": "primary-source",
   "about": "How to estimate AI training compute in FLOP, either by counting architecture operations or from GPU time and utilization",
   "explains": [
     "compute-hardware",
