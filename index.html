@@ -718,13 +718,14 @@ const table = (address, rows, sample = rows[0]) => {
   if (by) rows.sort((a, b) => (value(a) == null) - (value(b) == null) || (up ? 1 : -1) * compare(value(a), value(b)))
   const cells = rows.map(row => Object.values(row).map(cell => make('td', cell.at(-1))))
   const parts = grouped && rows[0]?.[again] ? groupsOf(rows) : []
+  const open = address.endsWith('?') ? new Set(parts.map(([key]) => key)) : opened // a search shows everything it has found
   const lines = parts.length > 1 ? parts.map(([key, name, members]) => {
     let shown
-    const line = make('tr', make('td', make('button', [...(key.startsWith('is:') ? [kindIcon(key.slice(3))] : []), name, make('small', members.length.toLocaleString('en'))], { onclick() { opened.has(key) ? opened.delete(key) : opened.add(key); fill() } }), { colSpan: columns.length }), { className: 'group' })
+    const line = make('tr', make('td', make('button', [...(key.startsWith('is:') ? [kindIcon(key.slice(3))] : []), name, make('small', members.length.toLocaleString('en'))], { onclick() { open.has(key) ? open.delete(key) : open.add(key); fill() } }), { colSpan: columns.length }), { className: 'group' })
     const fill = () => {
       shown?.forEach(row => row.remove())
-      shown = opened.has(key) ? members.map(row => make('tr', Object.values(row[again]()).map(cell => make('td', cell.at(-1))))) : []
-      line.classList.toggle('open', opened.has(key))
+      shown = open.has(key) ? members.map(row => make('tr', Object.values(row[again]()).map(cell => make('td', cell.at(-1))))) : []
+      line.classList.toggle('open', open.has(key))
       if (line.parentNode) line.after(...shown)
       return [line, ...shown]
     }
@@ -835,8 +836,8 @@ const indexOf = tab => indexes[tab] ??= (all => {
   }
   return { all, count }
 })(findable[tab]())
-// A typed word has to begin a word. From five letters on it can also stand inside a longer one, which counts a little less.
-const within = (word, text) => text.includes(' ' + word) ? 0 : word.length > 4 && text.includes(word) ? .5 : Infinity
+// A typed word has to begin a word. From four letters on it can also stand inside a longer one, which counts a little less.
+const within = (word, text) => text.includes(' ' + word) ? 0 : word.length > 3 && text.includes(word) ? .5 : Infinity
 // How many letters have to change until the typed word is the beginning of another one, and that beginning
 const mistakes = (typed, word) => {
   let before, last = Array.from({ length: typed.length + 1 }, (_, i) => i), best = { number: Infinity }
@@ -854,17 +855,29 @@ const mistakes = (typed, word) => {
 // A word that a tab doesn't have at all is taken for the one that is most like it: with one wrong letter, or two from eight letters on.
 const meant = (typed, { count }) => {
   const known = Object.keys(count)
-  if (known.some(word => within(typed, ' ' + word) < 1)) return typed
+  if (known.some(word => within(typed, ' ' + word) < 1)) return { word: typed }
   const allowed = typed.length > 7 ? 2 : typed.length > 3 ? 1 : 0
-  return known.map(word => ({ ...mistakes(typed, word), times: count[word] })).filter(({ number }) => number <= allowed)
-    .sort((a, b) => a.number - b.number || b.times - a.times)[0]?.word ?? typed
+  return known.map(whole => ({ ...mistakes(typed, whole), whole, times: count[whole] })).filter(({ number }) => number <= allowed)
+    .sort((a, b) => a.number - b.number || b.times - a.times)[0] ?? { word: typed }
 }
 // What has all words. Those with the words in the title come first, and those that have them only in what they say when open come last.
-const fitting = (words, tab) => indexOf(tab).all.map(thing => ({ ...thing, rank: words.reduce((sum, word) => sum + Math.min(...thing.plain.map((text, i) => i + within(word, text))), 0) }))
-  .filter(({ rank }) => rank < Infinity).sort((a, b) => a.rank - b.rank)
+// If nothing has all words, what has most of them, and a rare word counts more than a common one.
+const fitting = (words, tab) => {
+  const all = indexOf(tab).all.map(thing => ({ ...thing, ranks: words.map(word => Math.min(...thing.plain.map((text, i) => i + within(word, text)))) })), sum = list => list.reduce((a, b) => a + b, 0)
+  const best = all.filter(({ ranks }) => sum(ranks) < Infinity).map(thing => ({ ...thing, rank: sum(thing.ranks) })).sort((a, b) => a.rank - b.rank)
+  if (best.length) return best
+  const weights = words.map((word, i) => Math.log(1 + all.length / all.filter(({ ranks }) => ranks[i] < Infinity).length)).map(weight => weight < Infinity ? weight : 0)
+  const some = all.map(thing => ({ ...thing, part: true, rank: -sum(weights.filter((weight, i) => thing.ranks[i] < Infinity)) })).sort((a, b) => a.rank - b.rank)
+  return some.filter(({ rank }) => rank < 0 && rank <= .7 * some[0].rank)
+}
+// An address in one form: without https, www and what only counts visitors. A PDF on arXiv is the same text as its page.
+const address = url => url.toLowerCase().replace(/^https?(:\/{0,2}|$)/, '').replace(/^www\./, '').replace(/#.*|[?&](utm_|ref=|t=|si=).*/, '').replace(/(arxiv\.org\/)(pdf|html)\//, '$1abs/').replace(/(\d{4}\.\d{5})(v\d+)?(\.pdf)?$/, '$1').replace('youtu.be/', 'youtube.com/watch?v=').replace(/\/$/, '')
+const isAddress = typed => /^(https?(:|$)|www\.)\S*$|^[\w-]+(\.[\w-]+)*\.[a-z]{2,}(\/\S*)?$/i.test(typed)
+const links = { resources: id => resources[id].links.map(({ url }) => url), people: id => people[id].link ? [people[id].link] : [] }
+const linked = (typed, tab) => indexOf(tab).all.map(thing => ({ ...thing, url: links[tab](thing.id).find(url => address(url).includes(address(typed))) })).filter(({ url }) => url)
 // The pieces that have a word which is not seen otherwise
-const reasons = (words, { parts, plain: [title, seen], pieces }) => [...new Set(words.filter(word => within(word, title + seen) == Infinity)
-  .map(word => parts[2].findIndex(piece => within(word, plain(piece)) < 1)))].map(i => pieces[i] + parts[2][i])
+const reasons = (words, { parts, plain: [title, seen], pieces, url }) => url ? ['Link: ' + url] : [...new Set(words.filter(word => within(word, title + seen) == Infinity)
+  .map(word => parts[2].findIndex(piece => within(word, plain(piece)) < 1)))].filter(i => i >= 0).map(i => pieces[i] + parts[2][i])
 // Puts a color behind the found words
 const mark = (view, words) => {
   const found = {}, fits = word => found[word] ??= words.some(typed => within(typed, plain(word)) < 1)
@@ -876,7 +889,7 @@ const mark = (view, words) => {
   }
 }
 // Entries and lines that fit equally well: what has the first word earliest, and short before long
-const results = words => Object.entries(Object.groupBy(fitting(words, '')
+const results = (words, place, hits) => Object.entries(Object.groupBy(hits
   .map(hit => ({ ...hit, place: hit.plain.join('').indexOf(' ' + words[0]), size: hit.parts.flat()[0].length }))
   .sort((a, b) => a.rank - b.rank || a.place - b.place || a.size - b.size), hit => hit.id)).flatMap(([id, hits]) =>
   [make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(({ item, rank }) => line(item, words.some(word => within(word, plain(item.text)) == Infinity)))])
@@ -925,10 +938,10 @@ const closest = (typed, counts) => {
 }
 // In one filter a text needs one of the chosen names, but it has to fit all filters.
 let choosing
-const library = (words, place) => {
+const library = (words, place, hits = fitting(words, 'resources')) => {
   const chosen = chosenIn(place), groups = Object.keys(filters).map(filter => [filter, chosen.filter(key => values[key].filter == filter)]).filter(([, group]) => group.length)
   const fits = (id, except) => groups.every(([filter, group]) => filter == except || group.some(key => values[key].texts.has(id)))
-  const hits = fitting(words, 'resources'), matching = hits.map(hit => hit.id), found = hits.filter(hit => fits(hit.id))
+  const matching = hits.map(hit => hit.id), found = hits.filter(hit => fits(hit.id))
   const chip = (key, { name, href } = values[key]) => make('span', [href ? make('a', name, { href }) : name, make('a', '×', { href: to(chosen.filter(it => it != key)), title: 'Remove', className: 'out' })])
   // A tap on a name in the list adds it, a tap on the × behind a chosen one takes it out. The number behind a name says how many texts have it and fit the other filters.
   const panel = filter => {
@@ -955,12 +968,22 @@ const library = (words, place) => {
 const find = {
   '': results,
   resources: library,
-  people: words => table('people' + (words.length ? '?' : ''), fitting(words, 'people').map(hit => personRow(hit.id)), personRow(everybody[0]))
+  people: (words, place, hits = fitting(words, 'people')) => table('people' + (words.length ? '?' : ''), hits.map(hit => personRow(hit.id)), personRow(everybody[0]))
 }
-// Everything that has the typed words. If a word was taken for another one, it says so.
+// Everything that has the typed words, or the typed address. If it shows something else than what was typed, it says so.
 const searched = (typed, place) => {
-  const words = typed.map(word => meant(word, indexOf(tab))), rows = find[tab](words, place), other = words.filter((word, i) => word != typed[i])
-  if (other.length) rows.unshift(make('p', `Nothing has “${typed.filter((word, i) => word != words[i]).join(' ')}”. This is for “${other.join(' ')}”.`, { className: 'chips' }))
+  let missing
+  if (isAddress(typed)) {
+    const there = linked(typed, tab || 'resources')
+    if (there.length) return article(tab ? find[tab]([typed], place, there) : [make('p', make('a', `${there.length} resource${there.length > 1 ? 's' : ''} with this link`, { href: '#resources?' + encodeURIComponent(typed) }), { className: 'chips' })])
+    // An unknown address can still have the title in its last part.
+    if (missing = typed.includes('/')) typed = typed.replace(/[?#].*|\/+$/g, '').split('/').pop()
+    if (missing && plain(typed).trim().split(' ').length < 3) return article([make('p', 'Nothing has this link', { className: 'chips' })])
+  }
+  const all = plain(typed).trim().split(' '), known = all.map(word => meant(word, indexOf(tab))), words = known.map(({ word }) => word), hits = fitting(words, tab), rows = find[tab](words, place, hits)
+  const other = known.map(({ whole }, i) => whole && [all[i], whole]).filter(Boolean), quoted = i => `“${other.map(pair => pair[i]).join(' ')}”`
+  const hint = missing ? hits.length ? 'Nothing has this link. These fit its words:' : 'Nothing has this link' : hits[0]?.part ? 'Nothing has all of these words. These have most of them:' : hits.length && other.length ? `No results for ${quoted(0)}. Showing results for ${quoted(1)}:` : ''
+  if (hint) rows.unshift(make('p', hint, { className: 'chips' }))
   const view = article(rows)
   mark(view, words)
   return view
@@ -1012,7 +1035,7 @@ const show = () => {
   search.value = typed
   if (!words) delete orders[place + '?']
   // Of all searches only the last one is kept.
-  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: searched(words.split(' '), place) }
+  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: searched(typed.trim(), place) }
   const view = words.length > 1 ? last.view : kept[place] ??= (pages[place] ?? pages[tab])(place)
   if (!view.isConnected) {
     page.replaceChildren(view)
