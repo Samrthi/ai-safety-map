@@ -141,12 +141,14 @@ mark { background: var(--fill); color: inherit; border-radius: .15em }
 .near > summary::before, .near[open] > summary::before { content: "+"; float: none; display: inline-block; width: 1.1rem; padding: 0 }
 .near[open] > summary::before { content: "–" }
 article > .near > div { margin-left: 2rem; padding: .2rem 0 }
-/* The filters stand to the right of the search field. A tap opens a box and its list, both hang together and lie on top of the table. What is chosen stands below. */
+/* The filters stand to the right of the search field. A tap opens a box and its list, both hang together and lie on top of the table. What is chosen stands right below them. */
 .filters { position: relative; display: flex; flex-wrap: wrap; gap: .2rem 1.25rem; padding: 0 }
 .filters, .filters input { font-size: .95rem }
 .filters summary { padding: 0; color: CanvasText }
 .filters summary::before, .filters [open] > summary::before { width: .85rem }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: 0; margin-bottom: 1rem; font-size: .85rem; color: var(--gray) }
+.filters .chips { width: 0; min-width: 100%; margin: .5rem 0 0 }
+#tools:has(.filters .chips) { align-items: baseline }
 .chips > span { padding: .15rem .35rem .15rem .8rem; border-radius: 1rem; background: var(--fill); color: CanvasText }
 .filters [open] > summary { font-weight: normal; box-shadow: 0 2px var(--accent) }
 .filters details > div { position: absolute; z-index: 2; left: 0; width: min(24rem, 100%); padding: .4rem 0; background: var(--back) }
@@ -891,9 +893,8 @@ const library = (words, place) => {
     } })
   }
   return Object.assign([
-    ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : []),
     ...table(place + (words.length ? '?' : ''), found.map(hit => textRow('', () => reasons(words, hit))(hit.id)), textRow()(texts[0]))
-  ], { tools: [make('div', Object.keys(filters).map(panel), { className: 'filters' }), make('p', found.length.toLocaleString('en') + (found.length == 1 ? ' resource' : ' resources'))] })
+  ], { tools: [make('div', [...Object.keys(filters).map(panel), ...(groups.length ? [make('div', groups.flatMap(([, group]) => joined(group.map(key => chip(key)), 'or')).concat(chosen.length > 1 ? make('a', 'Show all', { href: '#resources' }) : []), { className: 'chips' })] : [])], { className: 'filters' }), make('p', found.length.toLocaleString('en') + (found.length == 1 ? ' resource' : ' resources'))] })
 }
 const find = {
   '': results,
