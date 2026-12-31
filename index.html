@@ -83,13 +83,11 @@ th:nth-last-child(4), th:first-child:nth-last-child(3) { width: 100% } /* also w
   th:nth-last-child(5) { min-width: 9.5rem }
   th:nth-child(4) { min-width: 6.1rem }
   th:nth-child(5) { min-width: 6.2rem }
-  th:nth-child(6) { min-width: 7.6rem }
-  th, td:nth-child(4) { white-space: nowrap }
+  th:nth-child(6) { width: 4.2rem; white-space: normal; line-height: 1.15 }
+  th:not(:nth-child(6)), td:nth-child(4) { white-space: nowrap }
 }
 td:nth-child(5) { white-space: pre-line } /* words and minutes below each other */
 td:last-child { padding-right: .5rem }
-.short { display: flex; gap: .3rem; width: 5.6rem }
-.short > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
 /* A text opens with a click anywhere in its row, except on a link. */
 tr:has(details.text), .line > summary { cursor: pointer }
 tr:has(details.text:not([open])):hover, details.line:not([open]):hover { background: var(--open) }
@@ -706,7 +704,7 @@ const textRow = (person, found = () => []) => id => {
     Title: [title(id), wide.matches ? text(id, [name, ...why]) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), name, ...why])],
     Date: [resources[id].published, date],
     Length: [size(id), length.replace('\u00a0/ ', '\n')],
-    'Collec\u00adtions': [times(id), !wide.matches ? times(id) : times(id) ? make('span', [make('span', lists[chosen[id][0]].title), times(id) > 1 ? '+' + (times(id) - 1) : ''], { className: 'closed short' }) : '']
+    'Collec\u00adtions': [times(id), times(id) ? make('span', times(id), { title: chosen[id].map(course => lists[course].title).join(', ') }) : '']
   }
 }
 const kinds = id => people[id].types.join(', ').replaceAll('-', ' ')
