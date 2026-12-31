@@ -39,7 +39,7 @@ button + button { margin-left: .75rem }
 #search { width: 17rem; box-sizing: border-box }
 #tools > p { margin-left: auto; font-size: .85rem }
 /* A sun and a moon in the same place, and only one of them has a color. */
-#light { display: grid; place-items: center; width: 26px; height: 26px; padding: 0; border-color: var(--line); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer }
+#light { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border-color: var(--line); border-radius: 50%; font-size: 17px; line-height: 1; cursor: pointer }
 #light::before, #light::after { grid-area: 1 / 1 }
 #light::before { content: "☀\FE0E"; color: light-dark(var(--gray), transparent) }
 #light::after { content: "☾"; color: light-dark(transparent, var(--gray)) }
@@ -173,7 +173,6 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .tree > div { position: absolute; inset: 0; padding: 0; transform-origin: 0 0 }
 .zoomed { cursor: grab }
 .zoomed:active { cursor: grabbing }
-#tools button { min-width: 2.3rem }
 /* A window with a fixed place and size over the tree, at the right or left edge of the screen. The tree always has room for it beside two of its columns. */
 #preview { position: fixed; z-index: 3; top: 62px; bottom: 8px; width: min(47vw, 30rem); box-sizing: border-box; display: flex; flex-direction: column; padding: .8rem 1.25rem 1rem; border: 1px solid #888; border-radius: .6rem; background: var(--back); box-shadow: 0 .2rem 1.5rem light-dark(#0003, #000a); font-size: .75rem; line-height: 1.4; pointer-events: none }
 #preview[hidden] { display: none }
@@ -195,15 +194,15 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .family li { display: flex; align-items: center; min-height: 1.55rem }
 .family li > :where(:first-child) { white-space: pre; padding: .1rem 0 }
 .family .aunt { font-size: .78rem }
-.family .way { font-size: 1.1rem; font-weight: 600 }
-.family li > b { margin-inline: -.45rem; padding-inline: .45rem; border-radius: .8rem; background: var(--fill); -webkit-text-stroke: 0 }
+.family .way { font-size: 1.1rem; font-weight: 550 } /* the entry itself is a <b> in here, which would be 900 */
+.family li > b { font-weight: inherit; margin-inline: -.45rem; padding-inline: .45rem; border-radius: .8rem; background: var(--fill); -webkit-text-stroke: 0 }
 .family a { text-decoration: none }
 .family a:hover { text-decoration: underline 2px var(--accent) }
 .family ~ * { max-width: 38rem; margin-inline: auto }
 .family svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: light-dark(#a9b1ad, #5d6863); pointer-events: none }
 .family path + path { stroke: var(--accent); stroke-width: 1.5px }
 /* A line that fades: there is more below this name. */
-.family .more { width: 1.3rem; height: 1.2em; margin-left: .4rem; padding: 0; background: linear-gradient(90deg, color-mix(in oklab, CanvasText 60%, var(--back)) 10%, transparent) center / 100% 1.5px no-repeat }
+.family .more { width: 1.3rem; height: 1.2em; margin-left: .4rem; padding: 0; background: linear-gradient(90deg, color-mix(in oklab, CanvasText 42%, var(--back)) 10%, transparent) center / 100% 1.5px no-repeat }
 .family .more:hover { background-image: linear-gradient(90deg, var(--accent) 10%, transparent) }
 @media (max-width: 77rem) { .family ul + ul { padding-left: 2rem } .family .way > :first-child { max-width: 10rem; white-space: normal } } /* so that the widest family still fits at 1100 px */
 </style>
@@ -486,7 +485,7 @@ const grove = () => {
     return [Math.min(...names.map(([from]) => from)), Math.max(...names.map(([, to]) => to))]
   }
 
-  // Zoom: pinch, ctrl or cmd + wheel, the buttons, dragging
+  // Zoom: pinch, ctrl or cmd + wheel, dragging. A double click or Escape goes back to the whole tree.
   const pan = smooth => {
     left = between(wide * (1 - zoom), left, 0)
     top = between(high * (1 - zoom), top, 0)
@@ -494,7 +493,6 @@ const grove = () => {
     stage.style.transform = `translate(${left}px, ${top}px) scale(${zoom})`
     stage.style.setProperty('--zoom', zoom)
     view.classList.toggle('zoomed', zoom > 1)
-    whole.hidden = zoom == 1
     leave()
   }
   // The place x, y of the view stays where it is.
@@ -534,13 +532,14 @@ const grove = () => {
   view.ondragstart = () => false
   view.ondblclick = ({ target }) => { if (!target.closest('a')) zoomBy(0) }
 
-  // The side where the window leaves these names free: as it is now, or else the side further away from them
-  const side = ([from, to]) => {
-    const wide = document.documentElement.clientWidth, need = Math.min(.47 * innerWidth, 30 * rem) + 14, free = { left: from > need, right: to < wide - need }
+  // The side depends only on the column, so it never jumps while the mouse moves inside one. Zoomed in the names can be anywhere: then the side that is free wins, as it is now, or else the one further away.
+  const side = a => {
+    if (zoom == 1) return columns.indexOf(chain(of.get(a))[0]) < 2 ? 'right' : 'left'
+    const [from, to] = reach(), wide = document.documentElement.clientWidth, need = Math.min(.47 * innerWidth, 30 * rem) + 14, free = { left: from > need, right: to < wide - need }
     return [preview.className, from + to < wide ? 'right' : 'left', 'left', 'right'].find(side => free[side])
   }
-  const peek = (id, names) => {
-    const { name, to_know } = entries[id], where = side(names)
+  const peek = a => {
+    const id = idOf(a), { name, to_know } = entries[id], where = side(a)
     preview.hidden = !where || !to_know.length
     if (preview.hidden) return
     const text = make('div', to_know.flatMap(({ list, items }) => [make('h2', list), ...items.map(({ text }) => make('p', text))]))
@@ -557,8 +556,8 @@ const grove = () => {
     spot = a ?? within
     clearTimeout(soon); clearTimeout(later)
     if (a) {
-      soon = setTimeout(() => { grow(a, x, y); if (side(reach()) != preview.className) preview.hidden = true }, within ? 250 : 100)
-      later = setTimeout(() => peek(idOf(a), reach()), 600)
+      soon = setTimeout(() => { grow(a, x, y); if (side(a) != preview.className) preview.hidden = true }, within ? 250 : 100)
+      later = setTimeout(() => peek(a), 600)
     } else if (!within) soon = setTimeout(() => { shrink(); preview.hidden = true }, 150)
   }
   const leave = () => { spot = null; clearTimeout(soon); clearTimeout(later); preview.hidden = true }
@@ -572,9 +571,7 @@ const grove = () => {
   })
   view.addEventListener('focusout', view.onmouseleave)
   addEventListener('keydown', ({ key }) => { if (key == 'Escape' && view.isConnected) { shrink(); zoomBy(0) } })
-  const button = (text, title, factor) => make('button', text, { title, onclick() { zoomBy(factor) } })
-  const whole = button('Whole tree', 'Back to the whole tree', 0)
-  return Object.assign(view, { fit, tools: [make('span', [button('−', 'Zoom out', 1 / 1.5), button('+', 'Zoom in', 1.5), whole])] })
+  return Object.assign(view, { fit })
 }
 
 // The family of an entry above its page: the ancestors with their siblings, its own siblings, its children
@@ -968,7 +965,9 @@ const show = () => {
     tools.append(...view.tools ?? [])
   }
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
-  tools.hidden = tab == 'collections' || address == 'about' // there is nothing to search for
+  // The page of an entry has no search field, only Less and More. Words typed into the address still show their results.
+  search.hidden = ids.includes(place) && !words
+  tools.hidden = tab == 'collections' || address == 'about' || search.hidden && less.parentNode.hidden // there is nothing to search for
   fold(0)
   fit()
   const spot = target && view.getElementsByClassName('at-' + target)[nth - 1]
