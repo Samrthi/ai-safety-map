@@ -1,0 +1,23 @@
+{
+  "title": "The Safety Stack: Dataset explorer",
+  "links": [
+    {
+      "platform": "The Safety Stack",
+      "url": "https://thesafetystack.ai/explorer/"
+    }
+  ],
+  "by": [
+    "tomas-gavenciak",
+    "jacob-livingston-slosser",
+    "finn-hambly",
+    "dan-elton"
+  ],
+  "published": "2026-12-27",
+  "kind": "new-information",
+  "about": "Lets you browse more than 47,000 documents on AI safety by the models and safety techniques they discuss, as labeled by a language model",
+  "explains": [
+    "ai-risk-mitigation"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}
