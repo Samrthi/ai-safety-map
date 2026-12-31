@@ -701,7 +701,7 @@ const textLine = (id, course, { date, length, platform, by } = facts(id)) => tex
 // What was searched for keeps its order, the best first. A tap on a column sorts by it, one more tap turns the order around. What is not known comes last. Each address keeps its own order. Without any rows, a sample tells the columns.
 const { compare } = new Intl.Collator('en', { numeric: true })
 const orders = {}
-const kindNames = { 'primary-source': 'Primary source', reporting: 'Reporting', discussion: 'Discussion', 'learning-material': 'Learning material', 'lists-and-data': 'Lists & data', fiction: 'Fiction' }
+const kindNames = { 'learning-material': 'Learning material', 'primary-source': 'Primary source', discussion: 'Discussion', reporting: 'Reporting', 'lists-and-data': 'Lists & data', fiction: 'Fiction' }
 const kindIcon = kind => { const icon = make('span', '', { className: 'kind ' + kind, role: 'img' }); icon.ariaLabel = kindNames[kind]; return icon }
 // What the table of resources is grouped by, and which groups are open. Each row can be made once more, because a text can stand in several groups.
 let grouped = ''
@@ -917,7 +917,7 @@ for (const filter in filters) for (const id of texts) for (const { key, name, hr
   values[key] ??= { filter, name, href, rank, names: [name, ...also], texts: new Set }
   values[key].texts.add(id)
 }
-// The groups of the table. The largest comes first, of the years the newest. What has no name there comes last.
+// The groups of the table. The kinds have an order of their own, of the years the newest comes first, all others go from A to Z. What has no name there comes last.
 const groupBy = { Kind: 'Kind', Topic: 'Topic', Collection: 'Collection', Platform: 'Platform', Author: 'Author', Year: 'Date' }
 const groupsOf = rows => {
   const groups = {}
@@ -925,8 +925,8 @@ const groupsOf = rows => {
     const keys = filters[groupBy[grouped]].of(row[again].id).map(({ key }) => key).filter(key => grouped != 'Year' || /^from:\d+$/.test(key))
     for (const key of new Set(keys.length ? keys : ['none:' + grouped])) (groups[key] ??= []).push(row)
   }
-  const last = key => +key.startsWith('none:'), kinds = Object.keys(kindNames), rank = key => grouped == 'Year' ? values[key]?.rank : grouped == 'Kind' ? -kinds.indexOf(key.slice(3)) : groups[key].length
-  return Object.keys(groups).sort((a, b) => last(a) - last(b) || rank(b) - rank(a) || compare(values[a].name, values[b].name)).map(key => [key, values[key]?.name ?? 'No ' + grouped.toLowerCase(), groups[key]])
+  const last = key => +key.startsWith('none:'), kinds = Object.keys(kindNames), rank = key => grouped == 'Year' ? -values[key]?.rank : grouped == 'Kind' ? kinds.indexOf(key.slice(3)) : 0
+  return Object.keys(groups).sort((a, b) => last(a) - last(b) || rank(a) - rank(b) || compare(values[a]?.name, values[b]?.name)).map(key => [key, values[key]?.name ?? 'No ' + grouped.toLowerCase(), groups[key]])
 }
 const chosenIn = place => place.startsWith('resources/') ? place.slice(10).split(',').filter(key => values[key]) : []
 const to = chosen => '#resources' + (chosen.length ? '/' + chosen : '')
