@@ -855,10 +855,10 @@ const mistakes = (typed, word) => {
 // A word that a tab doesn't have at all is taken for the one that is most like it: with one wrong letter, or two from eight letters on.
 const meant = (typed, { count }) => {
   const known = Object.keys(count)
-  if (known.some(word => within(typed, ' ' + word) < 1)) return { word: typed }
+  if (known.some(word => within(typed, ' ' + word) < 1)) return typed
   const allowed = typed.length > 7 ? 2 : typed.length > 3 ? 1 : 0
-  return known.map(whole => ({ ...mistakes(typed, whole), whole, times: count[whole] })).filter(({ number }) => number <= allowed)
-    .sort((a, b) => a.number - b.number || b.times - a.times)[0] ?? { word: typed }
+  return known.map(word => ({ ...mistakes(typed, word), times: count[word] })).filter(({ number }) => number <= allowed)
+    .sort((a, b) => a.number - b.number || b.times - a.times)[0]?.word ?? typed
 }
 // What has all words. Those with the words in the title come first, and those that have them only in what they say when open come last.
 // If nothing has all words, what has most of them, and a rare word counts more than a common one.
@@ -867,7 +867,7 @@ const fitting = (words, tab) => {
   const best = all.filter(({ ranks }) => sum(ranks) < Infinity).map(thing => ({ ...thing, rank: sum(thing.ranks) })).sort((a, b) => a.rank - b.rank)
   if (best.length) return best
   const weights = words.map((word, i) => Math.log(1 + all.length / all.filter(({ ranks }) => ranks[i] < Infinity).length)).map(weight => weight < Infinity ? weight : 0)
-  const some = all.map(thing => ({ ...thing, part: true, rank: -sum(weights.filter((weight, i) => thing.ranks[i] < Infinity)) })).sort((a, b) => a.rank - b.rank)
+  const some = all.map(thing => ({ ...thing, rank: -sum(weights.filter((weight, i) => thing.ranks[i] < Infinity)) })).sort((a, b) => a.rank - b.rank)
   return some.filter(({ rank }) => rank < 0 && rank <= .7 * some[0].rank)
 }
 // An address in one form: without https, www and what only counts visitors. A PDF on arXiv is the same text as its page.
@@ -889,7 +889,7 @@ const mark = (view, words) => {
   }
 }
 // Entries and lines that fit equally well: what has the first word earliest, and short before long
-const results = (words, place, hits) => Object.entries(Object.groupBy(hits
+const results = (words, place, hits = fitting(words, '')) => Object.entries(Object.groupBy(hits
   .map(hit => ({ ...hit, place: hit.plain.join('').indexOf(' ' + words[0]), size: hit.parts.flat()[0].length }))
   .sort((a, b) => a.rank - b.rank || a.place - b.place || a.size - b.size), hit => hit.id)).flatMap(([id, hits]) =>
   [make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(({ item, rank }) => line(item, words.some(word => within(word, plain(item.text)) == Infinity)))])
@@ -970,21 +970,17 @@ const find = {
   resources: library,
   people: (words, place, hits = fitting(words, 'people')) => table('people' + (words.length ? '?' : ''), hits.map(hit => personRow(hit.id)), personRow(everybody[0]))
 }
-// Everything that has the typed words, or the typed address. If it shows something else than what was typed, it says so.
+// Everything that has the typed words, or the typed address
 const searched = (typed, place) => {
-  let missing
   if (isAddress(typed)) {
     const there = linked(typed, tab || 'resources')
     if (there.length) return article(tab ? find[tab]([typed], place, there) : [make('p', make('a', `${there.length} resource${there.length > 1 ? 's' : ''} with this link`, { href: '#resources?' + encodeURIComponent(typed) }), { className: 'chips' })])
     // An unknown address can still have the title in its last part.
-    if (missing = typed.includes('/')) typed = typed.replace(/[?#].*|\/+$/g, '').split('/').pop()
-    if (missing && plain(typed).trim().split(' ').length < 3) return article([make('p', 'Nothing has this link', { className: 'chips' })])
+    const whole = typed
+    if (typed.includes('/')) typed = typed.replace(/[?#].*|\/+$/g, '').split('/').pop()
+    if (whole != typed && plain(typed).trim().split(' ').length < 3) return article([make('p', 'Nothing has this link', { className: 'chips' })])
   }
-  const all = plain(typed).trim().split(' '), known = all.map(word => meant(word, indexOf(tab))), words = known.map(({ word }) => word), hits = fitting(words, tab), rows = find[tab](words, place, hits)
-  const other = known.map(({ whole }, i) => whole && [all[i], whole]).filter(Boolean), quoted = i => `“${other.map(pair => pair[i]).join(' ')}”`
-  const hint = missing ? hits.length ? 'Nothing has this link. These fit its words:' : 'Nothing has this link' : hits[0]?.part ? 'Nothing has all of these words. These have most of them:' : hits.length && other.length ? `No results for ${quoted(0)}. Showing results for ${quoted(1)}:` : ''
-  if (hint) rows.unshift(make('p', hint, { className: 'chips' }))
-  const view = article(rows)
+  const words = plain(typed).trim().split(' ').map(word => meant(word, indexOf(tab))), view = article(find[tab](words, place))
   mark(view, words)
   return view
 }
