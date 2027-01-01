@@ -33,19 +33,20 @@ header nav { display: flex; flex-wrap: wrap; gap: 0 24px }
 button, input { font: inherit; color: inherit; background: none; border: 1px solid #888; border-radius: .5rem; padding: .3rem .75rem }
 button + button { margin-left: .75rem }
 /* The search field, and to its right what a page has to choose from. */
-#tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; padding: 1.1rem var(--side) 1.25rem }
+#tools { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.5rem; padding: 1.1rem var(--side) 1.25rem }
 #tools[hidden] { display: none }
 #tools[hidden] + main { margin-top: 1.5rem }
 #search { width: 17rem; box-sizing: border-box }
+:focus-visible { outline: 2px solid var(--accent) }
+#erase { display: none } /* only for a phone */
 #tools > p { margin-left: auto; font-size: .85rem }
+#tools > .hint { position: absolute; left: var(--side); bottom: -.15rem; margin: 0 }
 /* A sun and a moon in the same place, and only one of them has a color. */
 #light { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border-color: var(--line); border-radius: 50%; font-size: 17px; line-height: 1; cursor: pointer }
 #light::before, #light::after { grid-area: 1 / 1 }
 #light::before { content: "☀\FE0E"; color: light-dark(var(--gray), transparent) }
 #light::after { content: "☾"; color: light-dark(transparent, var(--gray)) }
-@media (max-width: 40rem) { #search { width: 100% } }
 @media (max-width: 45rem) { header nav { order: 1; width: 100% } }
-@media (max-width: 26rem) { header nav { column-gap: 16px } }
 a { color: inherit; text-decoration: none; text-underline-offset: .3em; padding: .6rem 0 }
 a:hover { text-decoration: underline }
 article a { text-decoration: underline 1px var(--accent) }
@@ -66,6 +67,7 @@ div, summary { padding: .4rem 0 }
 :is(div, summary, .by-hand) > p a { padding: .2rem 0 }
 summary { list-style: none; cursor: pointer }
 :not([open]) > summary::before { content: "+"; float: right; padding: 0 .5rem; position: relative } /* above the title, so that a tap on it never hits the link */
+@media (hover: none) { [open] > summary::before { content: "–"; float: right; padding: 0 .5rem; position: relative; font-weight: normal } .chapter[open] > summary::after { content: "–"; margin-left: .6rem; font-weight: normal; color: var(--gray) } } /* no mouse shows here that it can be closed again */
 [open] > summary:not(:has(+ p)) { font-weight: 600 }
 summary + p { margin: -.4rem 0 0 1.25rem }
 details > p:last-child { margin-bottom: .4rem }
@@ -136,11 +138,9 @@ details.text > summary + .formats { margin-block: 0; margin-left: 0; color: var(
 .does > small { font-size: inherit }
 mark { background: var(--fill); color: inherit; border-radius: .15em }
 .text[open] .closed, tr:has(.text[open]) .closed, :not([open]) > summary .opened, tr:not(:has(.text[open])) .opened { display: none }
-@media (max-width: 40rem) { nav .chapter > summary ~ * { margin-left: .75rem } nav .text { padding-inline: .5rem } }
 /* Here the + stands directly before the words. */
 .near > summary::before, .near[open] > summary::before { content: "+"; float: none; display: inline-block; width: 1.1rem; padding: 0 }
 .near[open] > summary::before { content: "–" }
-article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 /* The filters stand to the right of the search field. A tap opens a box and its list, both hang together and lie on top of the table. What is chosen stands right below them. */
 .filters { position: relative; display: flex; flex-wrap: wrap; gap: .2rem 1.25rem; padding: 0 }
 .filters, .filters input { font-size: .95rem }
@@ -168,6 +168,13 @@ article > .near > div { margin-left: 2rem; padding: .2rem 0 }
 .tree svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--mid); pointer-events: none }
 .tree path { stroke-width: calc(1px / var(--zoom, 1)) }
 .tree path + path { stroke: var(--accent); stroke-width: calc(1.5px / var(--zoom, 1)) }
+/* A search: a name that fits has a color behind its typed letters. An entry in which only lines fit has a field and the number of lines. Names with no match, and the lines to them, are a little paler. */
+.tree.search a.pale { opacity: .68 }
+.tree.search a.pale:hover { opacity: 1 }
+.tree.search path + path + path { stroke: var(--mid); stroke-width: calc(1px / var(--zoom, 1)); opacity: .55 }
+.tree .lines { --here: color-mix(in srgb, var(--accent) 12%, transparent); background: var(--here); box-shadow: -.25em 0 var(--here), .25em 0 var(--here) }
+.tree mark { background: color-mix(in srgb, var(--accent) 30%, transparent) }
+.tree small { line-height: 0; position: relative; top: -.3em; margin-left: .4em; font-size: .9em; color: var(--gray) }
 .bold { font-weight: 600 }
 .tree { --mid: light-dark(#a9b1ad, #5d6863); position: relative; overflow: clip; margin-inline: calc(-1 * var(--side)); user-select: none }
 .tree > div { position: absolute; inset: 0; padding: 0; transform-origin: 0 0 }
@@ -229,6 +236,120 @@ td .text > summary > .kind { position: absolute; left: 0; top: .5rem; margin: 0 
 .group td::before { content: none !important }
 .group td { padding-block: .5rem }
 .group.open td { background: var(--open) }
+/* Less than a desktop: the number of resources stands beside the search field, and the filters get a line of their own. */
+@media (max-width: 59.99rem) {
+  #tools { gap: .3rem .75rem; padding-block: .8rem .6rem }
+  .filters { order: 1; width: 100%; gap: 0 .9rem }
+  .filters summary { padding: .5rem 0; font-size: .85rem }
+  .chips .out { padding: .6rem; margin: -.6rem -.35rem -.6rem -.2rem }
+  .chips > a { margin-block: -.5rem }
+  th { white-space: nowrap }
+  .text .near > summary { padding: .4rem 0 }
+  :is(.collection, .chapter, .chapter > summary) > a { padding-block: .5rem }
+}
+@media (min-width: 40.01rem) and (max-width: 59.99rem) { table:not(.names) td + td { white-space: pre } }
+/* A phone. A table has no column for the number of collections there, only the arrow: the open row names them. */
+@media (max-width: 40rem) {
+  body { --side: 16px }
+  header { padding-block: 8px 0; row-gap: 0 }
+  header nav { justify-content: space-between; column-gap: 8px }
+  :is(header, footer) a { padding: 8px 0 }
+  #light { width: 40px; height: 40px }
+  #light::before { font-size: 22px }
+  #search { width: calc(100% - 8.5rem) } /* on every page the same */
+  #tools > span { margin-left: auto }
+  #tools > span > button { padding-inline: .6rem }
+  #more { margin-left: .4rem }
+  #search { padding-right: 40px }
+  #search::-webkit-search-cancel-button { display: none }
+  #erase:not([hidden]) { display: block; width: 40px; height: 40px; margin: -10px 0 -10px calc(-40px - .75rem); padding: 0; border: 0; border-radius: 50%; color: var(--gray); font-size: 26px; line-height: 1 }
+  #erase::before { content: "×" }
+  p.up { margin: 20px 0 0; font-size: .85rem; line-height: 1.4 }
+  p.up a { padding: .3rem 0 }
+  p.up + h2 { margin-top: 0 }
+  /* The map: a line from each open name to its children, as in the tree of a desktop. It stands in the space left of the children, so no text moves. */
+  main > nav { --mid: light-dark(#a9b1ad, #5d6863) }
+  main > nav details > :not(summary) { position: relative }
+  main > nav details > :not(summary)::before, main > nav details > :not(summary):not(:last-child)::after { content: ""; position: absolute; left: -.65rem; border-left: 1px solid var(--mid) }
+  main > nav details > :not(summary)::before { top: 0; width: .5rem; height: 1.1rem; border-bottom: 1px solid var(--mid); border-bottom-left-radius: 6px }
+  main > nav details > :not(summary):not(:last-child)::after { top: 1.1rem; bottom: 0 }
+  /* The family of an entry is the picture of a desktop, made smaller until it fits. */
+  .family { width: max-content; max-width: none; overflow: visible; margin-inline: 0; transform-origin: 0 0 }
+  .family ul + ul { padding-left: 2.6rem }
+  .family .way > :first-child { max-width: none; white-space: pre }
+  h1, h2 { line-height: 1.3 }
+  p > a[href^="#resources/"] { white-space: nowrap }
+  .filters .group-by { margin-left: auto; padding: 0; border: 0 }
+  .filters .group-by > div { left: auto; right: 0 }
+  th button, td + td { font-size: .75rem }
+  :is(th, td):nth-child(4) > * { display: none }
+  th button { padding-block: .55rem }
+  td:nth-child(4) { padding-left: 0 }
+  th:nth-child(4) { min-width: 1.4rem }
+  .group td { padding-block: 0 }
+  .group button { padding-block: .5rem }
+  /* The title comes first, platform and authors below it. In a closed row only the title is a link, so a tap beside it opens the row. */
+  td:has(> details) { font-size: .85rem }
+  td .text > summary { display: flex; flex-direction: column; align-items: start; padding-left: 1.45rem; line-height: 1.35 }
+  td .text > summary > a { padding: .4rem 0; margin: -.4rem 0 }
+  td .text > summary > p { order: 2; font-size: .75rem }
+  td .text > summary > p:first-child { order: 1 }
+  td .text > :not(summary), td .text > summary + .formats { margin-left: 2.1rem; width: calc(100vw - 4.1rem) } /* further in than the title */
+  .does { grid-template-columns: 5.4rem minmax(0, 1fr) }
+  .text:not([open]) > summary p a { pointer-events: none; text-decoration: none }
+  /* The texts of a collection have the same columns. */
+  nav .chapter > summary ~ * { margin-left: .5rem }
+  .chapter > summary, div.chapter, nav .line { padding-block: .4rem }
+  nav details.text > summary ~ * { margin-left: .7rem }
+  div.line, .line > summary { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 2.6rem 2.6rem .7rem; column-gap: .5rem; font-size: .85rem; line-height: 1.35 }
+  .line > summary::before { grid-area: 1 / 4 }
+  :is(div.line, .line > summary) > p { margin: 0; font-size: .75rem; white-space: normal !important }
+  .line p:nth-of-type(1) { grid-area: 1 / 2 / span 2 }
+  .line p:nth-of-type(2) { grid-area: 1 / 3 / span 2 }
+  .line p:nth-of-type(3) { grid-area: 2 / 1 }
+}
+/* A finger can't rest on something: no color for a row that was just closed, and the name of a kind stands in the open row. */
+@media (hover: none) {
+  tr:has(details.text:not([open])):hover, details.line:not([open]):hover { background: none }
+  .kind:hover::after { content: none }
+}
+
+/* An entry: name, meaning and resources, then its lines in sections that fold. Only headings are larger than the names in the header. */
+article:has(> .entry) { max-width: none }
+.entry, .family ~ .entry, article:has(> .entry) > p { max-width: 54rem; margin-inline: auto }
+.entry { padding: 0; font-size: 14.5px; line-height: 1.45 }
+.entry div, .entry ul { margin: 0; padding: 0 } .entry ul { list-style: none }
+.entry > .top { display: flex; align-items: start; gap: 12px } .entry h1 { font-size: 26px; line-height: 1.25 } .entry h1 small { font-size: 16px }
+.by-kind { display: flex; gap: 1.5em; width: max-content; padding: 12px 0 0 !important; white-space: nowrap; font-size: 16px; line-height: 1.5 }
+.by-kind a { padding: .25em 0; text-decoration: none } .by-kind a:hover { text-decoration: underline 2px var(--accent) }
+.by-kind .kind { width: 1.15em; height: 1.15em; margin-right: .35em; vertical-align: -.22em } .by-kind b { font-weight: 600 } .by-kind small { color: var(--gray); font-size: .92em }
+.by-kind.short { gap: 1.3em } .by-kind.short span:not(.kind) { display: none }
+/* The heading of a section is a gray bar over the whole width, its lines stand further in. */
+.part { margin-top: 14px } .by-kind + .part { margin-top: 18px }
+.part > summary { display: flex; align-items: center; justify-content: space-between; padding: 7px 14px; border-radius: 8px; background: light-dark(#ededf0, #2b2b2e); font-size: 19px; font-weight: 700 !important; line-height: 1.35 }
+.part > summary::before { order: 1; content: "" !important; float: none !important; flex: none; width: 7px; height: 7px; padding: 0 !important; border: solid var(--accent); border-width: 0 2px 2px 0; rotate: 45deg; translate: 0 -2px }
+.part[open] > summary::before { rotate: 225deg; translate: 0 2px }
+.part > ul, .part > p { margin: 0 14px } .part > p { padding: 8px 0; color: CanvasText; font-size: inherit }
+.part > ul > li { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 0 20px; align-items: baseline; padding: 6px 0; border-top: 1px solid var(--line) } .part > ul > li:first-child { border: 0 }
+/* The terms are black and bold, what they mean is smaller and gray. */
+.part b { font-size: 15.5px; line-height: 1.35; font-weight: 650 } .part li > :last-child { color: var(--gray) } .part li > :last-child a { color: CanvasText }
+.part li a { padding: 0 } .part li li + li { padding-top: 5px } .part .task > ul { color: CanvasText !important }
+/* The closed eye: the meanings are covered until one clicks on a line. */
+.eye { position: relative; flex: none; margin-left: auto; display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border-color: var(--line); border-radius: 50%; cursor: pointer }
+.eye svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round } .eye[aria-pressed=true] { background: var(--fill) } .eye[aria-pressed=true] path:first-child, .eye[aria-pressed=false] path + path { display: none }
+@media (hover: hover) { .eye:hover::after { content: attr(aria-label); position: absolute; z-index: 3; right: 0; top: calc(100% + 6px); padding: 4px 10px; border-radius: 6px; background: CanvasText; color: var(--back); font-size: 13px; line-height: 1.4; white-space: nowrap } }
+.test .idea { cursor: pointer } .test .idea:not(.seen) > :last-child { color: transparent; background: var(--open); border-radius: 4px; user-select: none } .test .idea:not(.seen) > :last-child * { visibility: hidden }
+/* The name of the entry, and below it the heading of a section, stay in view while one scrolls. On a desktop the name and the line of resources stand in the middle. */
+main { box-sizing: border-box }
+.entry > .top { position: sticky; top: 0; z-index: 2; padding: 6px 0; background: var(--back) }
+.part > summary { position: sticky; top: var(--pin, 0px); z-index: 1; box-shadow: 0 0 0 4px var(--back) }
+@media (min-width: 40.01rem) { .entry h1 { flex: 1; text-align: center } .entry > .top:has(.eye) h1 { padding-left: 46px } .entry > .by-kind { margin-inline: auto } }
+@media (max-width: 40rem) {
+  .entry h1 { font-size: 24px } .entry h1 small { display: block; font-size: 15px }
+  .eye { width: 40px; height: 40px }
+  .part > summary { padding: 9px 12px; font-size: 18px } .part > ul, .part > p { margin: 0 4px 0 12px }
+  .part > ul > li { grid-template-columns: minmax(0, 1fr); gap: 1px; padding: 8px 0 } .part li > :last-child { padding-left: 14px } /* nothing stands right below a term */
+}
 </style>
 
 <header>
@@ -238,6 +359,7 @@ td .text > summary > .kind { position: absolute; left: 0; top: .5rem; margin: 0 
 </header>
 <section id="tools">
   <input id="search" type="search" placeholder="Search" autocorrect="off" spellcheck="false">
+  <button id="erase" aria-label="Clear" hidden></button>
   <span><button id="less">Less</button><button id="more">More</button></span>
 </section>
 <main id="page"></main>
@@ -245,7 +367,7 @@ td .text > summary > .kind { position: absolute; left: 0; top: .5rem; margin: 0 
 
 <script>
 // GitHub Pages puts in everything under data/ when it builds the site.
-const { entries, resources, lists, 'people-and-orgs': people } = {{ site.data | jsonify | replace: "<", "\u003c" }}
+const { entries, resources, lists, questions = {}, 'people-and-orgs': people } = {{ site.data | jsonify | replace: "<", "\u003c" }}
 const ids = Object.keys(entries).sort((a, b) => entries[a].name.localeCompare(entries[b].name))
 const under = id => ids.filter(child => entries[child].falls_under.includes(id))
 const collections = Object.keys(lists).sort((a, b) => lists[a].title.localeCompare(lists[b].title))
@@ -311,9 +433,10 @@ const row = (head, inside, props = { open: true }) => inside.length
 const branch = id => row(link(id), under(id).map(branch))
 const tree = make('nav', ids.filter(id => !entries[id].falls_under.length).map(branch))
 
-// The tree and the family of an entry need room. Where there is less, there is a list that can be folded instead of the tree, and the way up and the children instead of the family.
-const roomy = matchMedia('(min-width: 1100px) and (hover: hover)')
+// The tree and the family of an entry need room. Where there is less, there is a list that can be folded instead of the tree, and the way up and the children instead of the family. A phone has the family, but smaller.
+const roomy = matchMedia('(min-width: 1100px) and (hover: hover)'), phone = matchMedia('(max-width: 40rem)')
 roomy.onchange = () => renew(['', ...ids])
+phone.onchange = () => renew(ids)
 const tops = ids.filter(id => !entries[id].falls_under.length)
 // The way from the top down to an entry
 const way = id => id ? [...way(entries[id].falls_under[0]), id] : []
@@ -330,7 +453,7 @@ const solve = (value, goal) => { let low = 0, high = 40; for (let i = 0; i < 26;
 // A name that has children is a group together with them. What grows is always a whole group: that of the name under the mouse or, if it has no children, that of its parent.
 const grove = () => {
   const sprout = (id, up) => {
-    const node = { up, level: up ? up.level + 1 : 0, a: link(id), words: entries[id].name.split(' ') }
+    const node = { id, up, level: up ? up.level + 1 : 0, a: link(id), words: entries[id].name.split(' ') }
     node.kids = under(id).map(kid => sprout(kid, node))
     node.li = make('li', [node.a, ...node.kids.length ? [make('ul', node.kids.map(kid => kid.li))] : []])
     if (node.level < 2) node.a.className = 'bold'
@@ -339,9 +462,10 @@ const grove = () => {
   const flat = node => [node, ...node.kids.flatMap(flat)]
   const columns = tops.map(id => sprout(id)), nodes = columns.flatMap(flat), of = new Map(nodes.map((node, i) => [node.a, Object.assign(node, { i })])), chain = node => node ? [...chain(node.up), node] : []
   const stage = make('div', make('ul', columns.map(({ li }) => li))), preview = make('aside', [], { id: 'preview' }), view = make('section', [stage, preview], { className: 'tree' })
-  stage.insertAdjacentHTML('afterbegin', '<svg><path/><path/></svg>')
+  stage.insertAdjacentHTML('afterbegin', '<svg><path/><path/><path/></svg>')
   const size = { title: 1.3 * rem, small: 1.9, grown: 13 }, spare = 28 // below the titles
-  let groups = [], held, zoom = 1, left = 0, top = 0, wide, high, head, room, air = 0, tight = 1, trail = [], crowded, loose, pointer, frame
+  const found = new Map(), status = make('p', '', { className: 'hint' }), byId = Object.fromEntries(nodes.map(node => [node.id, node]))
+  let words = [], asked, alive = new Set, groups = [], held, zoom = 1, left = 0, top = 0, wide, high, head, room, air = 0, tight = 1, trail = [], crowded, loose, pointer, frame
   const grown = node => groups.includes(node) || groups.includes(node.up)
 
   // From left to right. A name takes more lines if there is no room for it otherwise, as few rows as possible in all. A name that does not grow keeps its lines.
@@ -451,12 +575,34 @@ const grove = () => {
     go(0)
     pan()
   }
+  // A name, with a color behind the typed letters if its title fits. If a word is only in another name of the entry, the whole name has the color and the other names are in its tooltip. Behind it the number of lines that fit.
+  const paint = node => {
+    const hit = found.get(node), text = node.lines.join('\n'), name = plain(entries[node.id].name)
+    node.a.title = hit?.title && !words.every(word => within(word, name) < Infinity) ? 'Also known as ' + entries[node.id].also_known_as.join(', ') : ''
+    node.a.replaceChildren(...!hit?.title ? [text] : words.every(word => within(word, name) < 1) ? lit(text, words, true) : [make('mark', text)], ...hit?.lines.length ? [make('small', hit.lines.length)] : [])
+  }
+  // The names that fit are found again. Nothing in the tree moves or grows, they are only painted.
+  const light = typed => {
+    if (typed == asked) return
+    asked = typed; found.clear()
+    words = typed ? plain(typed).trim().split(' ').map(word => meant(word, indexOf(''))) : []
+    const hits = words.length ? fitting(words, '') : []
+    for (const [id, same] of Object.entries(Object.groupBy(hits, hit => hit.id))) found.set(byId[id], { title: same.some(hit => !hit.item), lines: same.filter(hit => hit.item).map(hit => hit.item) })
+    alive = new Set([...found.keys()].flatMap(chain))
+    for (const node of nodes) {
+      node.shown = null
+      node.a.classList.toggle('pale', words.length > 0 && !alive.has(node))
+      node.a.classList.toggle('lines', !!found.get(node) && !found.get(node).title)
+    }
+    view.classList.toggle('search', words.length > 0)
+    status.textContent = words.length && !hits.length ? 'Nothing found' : ''
+  }
   // The way from the places now to the new ones
   const go = ms => {
     const from = nodes.map(({ now }) => now), begin = performance.now(), keys = ['x', 'y', 'w', 'size', 'arm']
     for (const node of nodes) {
       const text = node.lines.join('\n')
-      if (node.a.textContent != text) node.a.textContent = text
+      if (node.shown != text) paint(Object.assign(node, { shown: text }))
     }
     const step = time => {
       const t = ms && !calm.matches ? between(0, (time - begin) / ms, 1) : 1, part = t * (2 - t)
@@ -468,7 +614,7 @@ const grove = () => {
     step(begin)
   }
   const draw = () => {
-    const paths = ['', '']
+    const paths = ['', '', '']
     for (const node of nodes) {
       const { a, up, level, now: { x, y, w, size: s, arm } } = node
       a.style.transform = `translate(${x}px, ${y}px)`
@@ -476,7 +622,7 @@ const grove = () => {
       a.style.width = w + 'px' // so that a name that takes two lines from now on doesn't slip away from the mouse
       if (!up) continue
       const spine = x - arm, from = up.now, start = level > 1 ? [from.x + from.w + .3 * arm, from.y] : [from.x, head], away = y - start[1], r = Math.min(Math.abs(away), .55 * arm, 6)
-      paths[+(groups.includes(up) || trail.includes(node))] += `M${start}H${spine}V${y - Math.sign(away) * r}Q${spine} ${y} ${spine + r} ${y}H${x - .3 * arm}`
+      paths[groups.includes(up) || trail.includes(node) ? 1 : words.length && !alive.has(node) ? 2 : 0] += `M${start}H${spine}V${y - Math.sign(away) * r}Q${spine} ${y} ${spine + r} ${y}H${x - .3 * arm}`
     }
     stage.querySelectorAll('path').forEach((path, i) => path.setAttribute('d', paths[i]))
   }
@@ -566,7 +712,13 @@ const grove = () => {
     const id = idOf(a), { name, to_know } = entries[id], where = side(a)
     preview.hidden = !where || !to_know.length
     if (preview.hidden) return
-    const text = make('div', to_know.flatMap(({ list, items }) => [make('h2', list), ...items.map(({ text }) => make('p', text))]))
+    // The lines that fit come first, with the words marked. If a word is only in the explanation, this is shown, too.
+    const top = found.get(of.get(a))?.lines ?? []
+    const text = make('div', [
+      ...top.length ? [make('h2', `${top.length} ${top.length > 1 ? 'lines' : 'line'} with “${words.join(' ')}”`), ...top.map(({ text, explanation = '' }) =>
+        make('p', [...lit(text, words), ...words.some(word => within(word, plain(text)) == Infinity) ? [' – ', ...lit(explanation, words)] : []]))] : [],
+      ...to_know.flatMap(({ list, items }) => { const rest = items.filter(item => !top.includes(item)); return rest.length ? [make('h2', list), ...rest.map(({ text }) => make('p', text))] : [] })
+    ])
     preview.className = where
     preview.replaceChildren(...fullName(id, make('b', name)), text, make('i', '…', { hidden: true }))
     preview.lastChild.hidden = text.scrollWidth <= text.clientWidth
@@ -595,7 +747,7 @@ const grove = () => {
   })
   view.addEventListener('focusout', view.onmouseleave)
   addEventListener('keydown', ({ key }) => { if (key == 'Escape' && view.isConnected) { shrink(); zoomBy(0) } })
-  return Object.assign(view, { fit })
+  return Object.assign(view, { fit, light, tools: [status] })
 }
 
 // The family of an entry above its page: the ancestors with their siblings, its own siblings, its children
@@ -611,9 +763,19 @@ const family = id => {
       ...kids.length && !up ? [make('a', '', { href: '#' + it, className: 'more', tabIndex: -1, ariaHidden: true })] : []
     ], { className: path.includes(it) ? 'way' : up ? 'way other' : aunt ? 'aunt' : '', title: up ? '' : kids.map(kid => entries[kid].name).join(', ') })
   }
-  const nav = make('nav', levels.map((level, i) => make('ul', level.map(it => cell(it, i < path.length - 1)))), { className: 'family', fit() { seat(this) } })
+  const nav = make('nav', levels.map((level, i) => make('ul', level.map(it => cell(it, i < path.length - 1)))), { className: 'family', fit() { this.style.transform = ''; seat(this); shrink(this) } })
   nav.insertAdjacentHTML('beforeend', '<svg><path/><path/></svg>')
   return nav
+}
+// On a phone the family is the same picture, but so much smaller that it fits.
+const shrink = nav => {
+  const { style } = nav
+  style.marginLeft = style.marginBottom = ''
+  if (!phone.matches) return
+  const room = nav.parentNode.clientWidth, scale = Math.min(1, room / nav.offsetWidth)
+  style.transform = `scale(${scale})`
+  style.marginLeft = (room - nav.offsetWidth * scale) / 2 + 'px'
+  style.marginBottom = `calc(1.8rem - ${nav.offsetHeight * (1 - scale)}px)`
 }
 // Gives each column its height and draws the lines.
 const seat = nav => {
@@ -688,13 +850,14 @@ const variant = link => make('span', [make('a', `${!link.minutes ? 'Text' : /you
 const text = (id, head, courses = chosen[id] ?? [], kind = '') => row(head, [
   ...(resources[id].links[1] ? [make('p', joined(resources[id].links.slice(1).map(variant), ', '), { className: 'formats' })] : []),
   ...(resources[id].about ? [make('p', resources[id].about, { className: 'about' })] : []),
+  ...(kind || matchMedia('(hover: hover)').matches ? [] : group('Kind', [kindNames[resources[id].kind]])),
   ...(home[id] && !kind ? group('Part of', [make('a', [lists[home[id].course].title, ...home[id].path].join(' › '), { href: `#collections/${home[id].course}/${id}` })]) : []),
   ...group('Collections', courses.map(course => spot(id, course))),
   ...(topics(id).length ? [make('details', [make('summary', topics(id).length + (topics(id).length > 1 ? ' topics' : ' topic')), ...Object.keys(does).flatMap(way => group(does[way], resources[id][way].map(link))), ...group('Source of', (linesOf[id] ?? []).map(line => line.cloneNode(true)))], { className: 'by-hand near' })] : [])
 ], { className: kind + 'by-hand text at-' + id, name: 'text' })
 // A text in a collection takes one line, if there is room. Where else it stands, is in the open part.
 const textLine = (id, course, { date, length, platform, by } = facts(id)) => text(id,
-  [make('a', resources[id].title + (own(id, course) ? '' : '\u00a0↗'), { href: main(id).url }), ...[date, length, joined([by, platform], ' · ')].flatMap(fact => [' ', make('p', fact)])],
+  [make('a', resources[id].title + (own(id, course) ? '' : '\u00a0↗'), { href: main(id).url }), ...[date, length.replaceAll('\u00a0', ' '), joined([by, platform], ' · ')].flatMap(fact => [' ', make('p', fact)])],
   chosen[id].filter(it => it != course), 'line ')
 
 // A table. A row has for each column what it sorts by and, if that is something else, what it shows. At first the newest texts and the people with the most texts come first.
@@ -748,7 +911,7 @@ const textRow = (person, found = () => []) => id => {
     ...(wide.matches && { Platform: [main(id).platform], Authors: [names(resources[id].by).join(', ') || null, authors(id)] }),
     Title: [title(id), wide.matches ? text(id, [...icon, name, ...why]) : text(id, [make('p', joined([platform.replaceAll('.', '.\u200b'), String(resources[id].by) == person ? '' : by], ' · ')), ...icon, name, ...why])],
     Date: [resources[id].published, date],
-    Length: [size(id), length.replace('\u00a0/ ', '\n')],
+    Length: [size(id), (wide.matches ? length : length.replaceAll('\u00a0', ' ')).replace(/\s\/ /, '\n')],
     'Collec\u00adtions': [times(id), times(id) ? make('span', times(id), { title: chosen[id].map(course => lists[course].title).join(', ') }) : '']
   }
 }
@@ -764,18 +927,49 @@ const line = ({ text, explanation, mentions = [], resources = [] }, open = false
   [text, ...mentions.map(link), ...resources.map(source)].flatMap(part => [part, ' ']),
   explanation ? [make('p', explanation)] : [],
   { open })
-const organisations = id => {
-  const all = Object.keys(people).filter(it => people[it].works_on.includes(id)).map(it => make('div', author(it)))
-  return all.length ? [make('details', [make('summary', `Organisations (${all.length})`), ...all], { className: 'by-hand near' })] : []
+// The resources of an entry in one line: as large as there is room, on a phone without the names of the kinds
+const byKind = id => {
+  const all = textsOn[id], some = Object.keys(kindNames).map(kind => [kind, all.filter(it => resources[it].kind == kind).length]).filter(([, number]) => number)
+  return make('div', [make('a', [make('b', 'Resources'), ' ', make('small', all.length)], { href: '#resources/' + id }),
+    ...some.map(([kind, number]) => make('a', [kindIcon(kind), make('span', { 'primary-source': 'Primary sources', discussion: 'Discussions' }[kind] ?? kindNames[kind]), ' ', make('small', number)], { href: `#resources/is:${kind},${id}` }))], { className: 'by-kind' })
 }
-const entry = id => [
-  ...(roomy.matches ? [family(id)] : (entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent)))),
-  make('h1', fullName(id, entries[id].name)),
-  ...(roomy.matches ? [] : under(id).map(child => make('div', link(child)))),
-  ...(textsOn[id] ? [make('div', inTable(id, textsOn[id].length))] : []),
-  ...organisations(id),
-  ...entries[id].to_know.flatMap(({ list: title, items }) => list(title, items.map(item => line(item))))
-]
+const fill = line => {
+  const size = short => { line.classList.toggle('short', short); line.style.fontSize = '16px'; return Math.min(16, 15.7 * line.parentNode.clientWidth / line.offsetWidth) }
+  const long = size(false)
+  line.style.fontSize = (long < 12 ? size(true) : long) + 'px'
+}
+const part = (name, inside) => make('details', [make('summary', name), ...inside], { open: true, className: 'by-hand part' })
+const idea = (name, says) => make('li', [make('div', make('b', name)), make('div', says)], { className: 'idea', onclick({ target }) { if (!target.closest('a')) this.classList.toggle('seen') } })
+// A line: its first source is the link on its name, more sources and the entries that it mentions stand behind its meaning.
+const point = ({ text, explanation, mentions = [], resources: from = [] }) => idea(
+  from.length ? make('a', text, { href: main(from[0]).url, title: title(from[0]) }) : text,
+  [explanation, ...from.slice(1).flatMap(it => [' ', source(it)]), ...mentions.length ? [/[.?!]$/.test(explanation) ? ' See ' : '. See ', ...joined(mentions.map(link), ', ')] : []])
+// The questions about an entry
+const asked = id => {
+  const all = Object.values(questions).filter(it => it.belongs_to.includes(id)).map(it => make('li', it.prompt))
+  return all.length ? [part('Test yourself', [make('ul', make('li', [make('div', make('b', 'Discuss')), make('ul', all)], { className: 'task' }))])] : []
+}
+const entry = id => {
+  const eye = make('button', '', { className: 'eye', ariaPressed: 'false', ariaLabel: 'Hide the explanations, then click a line to see one', onclick() {
+    const on = this.closest('.entry').classList.toggle('test')
+    this.ariaPressed = '' + on
+    this.ariaLabel = on ? 'Show all explanations' : 'Hide the explanations, then click a line to see one'
+    if (on) for (const it of this.closest('.entry').querySelectorAll('.seen')) it.classList.remove('seen')
+  } })
+  eye.innerHTML = '<svg viewBox="0 0 24 24"><path d="M3 9.5c2.4 4 5.4 6 9 6s6.6-2 9-6M12 15.5v3.7M6.3 13.7l-2.1 2.9M17.7 13.7l2.1 2.9"/><path d="M2.5 12C5 7.7 8.2 5.5 12 5.5s7 2.2 9.5 6.5c-2.5 4.3-5.7 6.5-9.5 6.5S5 16.3 2.5 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>'
+  const family_ = roomy.matches || phone.matches, kids = under(id), works = Object.keys(people).filter(it => people[it].works_on.includes(id))
+  return [
+    ...(family_ ? [family(id)] : (entries[id].falls_under.length ? entries[id].falls_under : ['']).map(parent => make('p', path(parent)))),
+    make('div', [
+      make('div', [make('h1', fullName(id, entries[id].name)), ...entries[id].to_know.length ? [eye] : []], { className: 'top' }),
+      ...(textsOn[id] ? [byKind(id)] : []),
+      ...(family_ || !kids.length ? [] : [part('Entries', [make('p', joined(kids.map(link), ', '))])]),
+      ...entries[id].to_know.map(({ list, items }) => part(list, [make('ul', items.map(point))])),
+      ...(works.length ? [part('Organizations', [make('p', joined(works.map(author), ', '))])] : []),
+      ...asked(id)
+    ], { className: 'entry', fit() { const line = this.querySelector('.by-kind'); if (line) fill(line); this.style.setProperty('--pin', this.firstElementChild.offsetHeight + 'px') } })
+  ]
+}
 
 // The link to the texts of an entry, a collection, a person or an organisation in the Resources tab.
 const inTable = (filter, number) => make('a', `Resources (${number}) →`, { href: '#resources/' + filter })
@@ -878,21 +1072,33 @@ const linked = (typed, tab) => indexOf(tab).all.map(thing => ({ ...thing, url: l
 // The pieces that have a word which is not seen otherwise
 const reasons = (words, { parts, plain: [title, seen], pieces, url }) => url ? ['Link: ' + url] : [...new Set(words.filter(word => within(word, title + seen) == Infinity)
   .map(word => parts[2].findIndex(piece => within(word, plain(piece)) < 1)))].filter(i => i >= 0).map(i => pieces[i] + parts[2][i])
+// A text in pieces, with a color behind the found words, or behind the typed letters only
+const lit = (text, words, letters, found = {}) => text.split(/([\p{L}\p{N}\p{M}]+)/u).flatMap((part, i) => {
+  const typed = i % 2 && (found[part] ??= words.find(typed => within(typed, plain(part)) < 1) ?? '')
+  if (!typed) return part || []
+  const end = letters ? typed.length : part.length
+  return [make('mark', part.slice(0, end)), part.slice(end)].filter(Boolean)
+})
 // Puts a color behind the found words
 const mark = (view, words) => {
-  const found = {}, fits = word => found[word] ??= words.some(typed => within(typed, plain(word)) < 1)
+  const found = {}
   const nodes = [], seen = 'h2, h2 ~ div, h2 ~ details, .names td:not(:last-child), table:not(.names) td:not(:nth-last-child(-n + 3))'
   for (const part of view.querySelectorAll(seen)) for (const walk = document.createTreeWalker(part, NodeFilter.SHOW_TEXT); walk.nextNode();) nodes.push(walk.currentNode)
   for (const node of nodes) {
-    const parts = node.data.split(/([\p{L}\p{N}\p{M}]+)/u)
-    if (parts.some((part, i) => i % 2 && fits(part))) node.replaceWith(...parts.map((part, i) => i % 2 && fits(part) ? make('mark', part) : part))
+    const parts = lit(node.data, words, false, found)
+    if (parts.some(part => part.tagName)) node.replaceWith(...parts)
   }
 }
 // Entries and lines that fit equally well: what has the first word earliest, and short before long
-const results = (words, place, hits = fitting(words, '')) => Object.entries(Object.groupBy(hits
+const results = (words, place, hits = fitting(words, ''), before = '') => Object.entries(Object.groupBy(hits
   .map(hit => ({ ...hit, place: hit.plain.join('').indexOf(' ' + words[0]), size: hit.parts.flat()[0].length }))
-  .sort((a, b) => a.rank - b.rank || a.place - b.place || a.size - b.size), hit => hit.id)).flatMap(([id, hits]) =>
-  [make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(({ item, rank }) => line(item, words.some(word => within(word, plain(item.text)) == Infinity)))])
+  .sort((a, b) => a.rank - b.rank || a.place - b.place || a.size - b.size), hit => hit.id)).flatMap(([id, hits]) => {
+  // A phone shows where an entry stands: the parents above it, once for all entries in a row that have the same ones.
+  const up = way(id).slice(0, -1), same = String(up) == before
+  before = String(up)
+  return [...(phone.matches && up.length && !same ? [make('p', joined(up.map(link), ' › '), { className: 'up' })] : []),
+    make('h2', fullName(id, link(id))), ...hits.filter(hit => hit.item).map(({ item, rank }) => line(item, words.some(word => within(word, plain(item.text)) == Infinity)))]
+})
 // The texts can be filtered by every fact about them. A filter knows what a text has to offer: a key, a name and maybe
 // a page, other names to find it by and a rank in the list. What is chosen stands in the address: resources/KEY,KEY. The key of a topic is its ID.
 const filters = {
@@ -989,7 +1195,7 @@ const searched = (typed, place) => {
 let tab
 const fold = step => {
   const view = page.firstChild, all = view.querySelectorAll('details:not(.by-hand)')
-  // The explanations in entries and search results are always closed at first. Less and More close or open all of them.
+  // The explanations in search results are always closed at first. Less and More close or open all of them.
   if (view != tree && tab != 'collections') return step && all.forEach(details => details.open = step > 0)
   const levels = view == tree ? localStorage['tree-levels'] = Math.min(5, Math.max(1, +(localStorage['tree-levels'] ?? 2) + step)) : 2
   // What was opened by hand stays open on the way back, unless Less or More was used since.
@@ -1029,28 +1235,52 @@ const show = () => {
   const words = find[tab] ? plain(typed).trim() : ''
   for (const a of document.querySelectorAll('header nav a, footer a')) a.ariaCurrent = a.hash.slice(1).split('/')[0] == (address == 'about' ? address : tab) ? 'page' : null
   search.value = typed
+  erase.hidden = !typed
   if (!words) delete orders[place + '?']
   // Of all searches only the last one is kept.
-  if (words.length > 1 && last.hash != location.hash) last = { hash: location.hash, view: searched(typed.trim(), place) }
-  const view = words.length > 1 ? last.view : kept[place] ??= (pages[place] ?? pages[tab])(place)
+  // Where the tree stands, a search lights up names in it. Elsewhere, and where there is no room for the tree, it makes a list of results. An address is searched for in the list.
+  const lights = words.length > 1 && !place && roomy.matches && !isAddress(typed.trim())
+  if (words.length > 1 && !lights && last.hash != location.hash) last = { hash: location.hash, view: searched(typed.trim(), place) }
+  const view = words.length > 1 && !lights ? last.view : kept[place] ??= (pages[place] ?? pages[tab])(place)
+  view.light?.(lights ? typed.trim() : '')
   if (!view.isConnected) {
     page.replaceChildren(view)
-    for (const old of [...tools.children].slice(2)) old.remove() // the search field stays, or it would lose the cursor
+    for (const old of [...tools.children].slice(3)) old.remove() // the search field stays, or it would lose the cursor
     tools.append(...view.tools ?? [])
   }
   less.parentNode.hidden = !view.querySelector('details:not(.by-hand)')
-  // The page of an entry has no search field, only Less and More. Words typed into the address still show their results.
+  // The page of an entry has no search field. Words typed into the address still show their results.
   search.hidden = ids.includes(place) && !words
   tools.hidden = tab == 'collections' || address == 'about' || search.hidden && less.parentNode.hidden // there is nothing to search for
+  page.style.minHeight = ''
   fold(0)
   fit()
   const spot = target && view.getElementsByClassName('at-' + target)[nth - 1]
   for (let node = spot; node && node != view; node = node.parentNode) node.open = true
   spot ? spot.firstElementChild.scrollIntoView({ block: 'center' }) : scrollTo(0, 0)
 }
-search.oninput = () => location[location.hash.includes('?') ? 'replace' : 'assign'](`${tab == 'resources' ? to(chosenIn(location.hash.slice(1).split('?')[0])) : '#' + tab}?` + encodeURIComponent(search.value))
+const ask = () => location[location.hash.includes('?') ? 'replace' : 'assign'](`${tab == 'resources' ? to(chosenIn(location.hash.slice(1).split('?')[0])) : '#' + tab}?` + encodeURIComponent(search.value))
+// On the Map a search is a lot of work: from five letters on it starts at once, with four and with three after a wait, with fewer not at all. Enter does not wait. Deleting everything does not wait either.
+let wait
+search.oninput = () => {
+  clearTimeout(wait)
+  const typed = search.value.trim().length
+  if (tab || !roomy.matches || typed > 4 || !typed) ask()
+  else if (typed > 2) wait = setTimeout(ask, typed > 3 ? 350 : 700)
+}
+search.onkeydown = ({ key }) => { if (key == 'Enter') { clearTimeout(wait); ask() } }
+erase.onclick = () => { search.value = ''; search.oninput() }
 onpopstate = show
+// Empty space that a closed section has left at the end of the page goes away as soon as it is out of sight.
+addEventListener('scroll', () => {
+  const spare = Math.floor(document.documentElement.scrollHeight - innerHeight - scrollY)
+  if (spare > 0 && page.style.minHeight) page.style.minHeight = Math.max(0, parseFloat(page.style.minHeight) - spare) + 'px'
+})
 onclick = ({ target }) => {
+  // A row or a heading stays where it was tapped, also if the text that was open closes above it. At the end of the page it can only stay there if the page keeps its height.
+  const row = target.closest('tr, .line, summary:not(.filters *)'), top = row?.getBoundingClientRect().top
+  if (row?.closest('[open]')) page.style.minHeight = page.offsetHeight + 'px'
+  requestAnimationFrame(() => { if (row?.isConnected) scrollBy(0, row.getBoundingClientRect().top - top) })
   if (!target.closest('.filters')) document.querySelectorAll('.filters [open]').forEach(panel => panel.open = false)
   const text = target.closest('tr')?.querySelector('details.text')
   if (text && !target.closest('a, button, .text') && getSelection().isCollapsed) text.open = !text.open
