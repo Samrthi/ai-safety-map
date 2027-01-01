@@ -181,10 +181,8 @@ mark { background: var(--fill); color: inherit; border-radius: .15em }
 .zoomed { cursor: grab }
 .zoomed:active { cursor: grabbing }
 /* A window over the tree, at the right or left edge of the screen: the page of an entry in short, without the explanations. It is as high as its content, and the tree always has room for it beside two of its columns. */
-#preview { position: fixed; z-index: 3; top: 62px; width: min(47vw, 60rem); max-height: calc(100vh - 70px); box-sizing: border-box; display: flex; flex-direction: column; padding: 14px 18px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--back); box-shadow: 0 6px 32px light-dark(#0003, #000a); pointer-events: none }
+#preview { position: fixed; z-index: 3; max-height: calc(100vh - 70px); box-sizing: border-box; display: flex; flex-direction: column; padding: 14px 18px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--back); box-shadow: 0 6px 32px light-dark(#0003, #000a); pointer-events: none }
 #preview[hidden] { display: none }
-#preview.left { left: 8px }
-#preview.right { right: 8px }
 #preview > p { padding: 0; color: CanvasText; font-size: 15px; line-height: 1.3; text-align: center }
 #preview > p b { font-size: 21px; font-weight: 700 }
 #preview > p small { font-size: 15px; color: var(--gray) }
@@ -651,11 +649,6 @@ const grove = () => {
     const boxes = nodes.filter(grown).map(({ a }) => a.getBoundingClientRect())
     return boxes.length && x > Math.min(...boxes.map(box => box.left)) - 8 && x < Math.max(...boxes.map(box => box.right)) + 8 && y > Math.min(...boxes.map(box => box.top)) - 4 && y < Math.max(...boxes.map(box => box.bottom)) + 4
   }
-  // From where to where the grown names and what hangs on them reach, as far as it can be seen
-  const reach = () => {
-    const box = stage.getBoundingClientRect(), names = flat(groups[0]).map(({ x, y, w }) => [box.left + x * zoom, box.left + (x + w) * zoom, box.top + y * zoom]).filter(([from, to, y]) => to > 0 && from < wide && y > box.top - top && y < innerHeight)
-    return [Math.min(...names.map(([from]) => from)), Math.max(...names.map(([, to]) => to))]
-  }
 
   // Zoom: pinch, ctrl or cmd + wheel, dragging. A double click or Escape goes back to the whole tree.
   const pan = smooth => {
@@ -704,15 +697,9 @@ const grove = () => {
   view.ondragstart = () => false
   view.ondblclick = ({ target }) => { if (!target.closest('a')) zoomBy(0) }
 
-  // The side depends only on the column, so it never jumps while the mouse moves inside one. Zoomed in the names can be anywhere: then the side that is free wins, as it is now, or else the one further away.
-  const side = a => {
-    if (zoom == 1) return columns.indexOf(chain(of.get(a))[0]) < 2 ? 'right' : 'left'
-    const [from, to] = reach(), wide = document.documentElement.clientWidth, need = Math.min(.47 * innerWidth, 60 * rem) + 14, free = { left: from > need, right: to < wide - need }
-    return [preview.className, from + to < wide ? 'right' : 'left', 'left', 'right'].find(side => free[side])
-  }
   const peek = a => {
-    const id = idOf(a), { name, to_know } = entries[id], where = side(a)
-    preview.hidden = !where || !to_know.length && !textsOn[id]
+    const id = idOf(a), { name, to_know } = entries[id]
+    preview.hidden = !to_know.length && !textsOn[id]
     if (preview.hidden) return
     // The lines that fit come first, with the words marked. If a word is only in the explanation, this is shown, too.
     const top = found.get(of.get(a))?.lines ?? [], group = (name, lines, props) => make('section', [make('h2', name), make('ul', lines.map(line => make('li', line)))], props)
@@ -721,7 +708,9 @@ const grove = () => {
         [...lit(text, words), ...words.some(word => within(word, plain(text)) == Infinity) ? [' – ', ...lit(explanation, words)] : []]), { className: 'found' })] : [],
       ...to_know.flatMap(({ list, items }) => { const rest = items.filter(item => !top.includes(item)); return rest.length ? [group(list, rest.map(({ text }) => text), { className: rest.length > 9 ? 'long' : '' })] : [] })
     ], { className: 'parts' }), all = textsOn[id] ? [make('div', byKind(id), { className: 'all' })] : []
-    preview.className = where
+    // It stands right next to the name, on the right if there is room, and in the middle of its height, as far as the window allows.
+    const at = a.getBoundingClientRect(), full = document.documentElement.clientWidth, best = Math.min(.47 * innerWidth, 60 * rem), right = full - at.right - 20, room = right >= best || right > at.left - 20 ? right : at.left - 20, width = Math.min(best, room)
+    Object.assign(preview.style, { width: width + 'px', left: (room == right ? at.right + 12 : at.left - 12 - width) + 'px', top: 0 })
     preview.replaceChildren(make('p', fullName(id, make('b', name))), ...all, text, make('i', '…', { hidden: true }))
     all.forEach(({ firstChild }) => fill(firstChild))
     // A column for each list, or more for a long one. If there is a lot, the letters get smaller, the columns are filled to the bottom, and at last the lines move together.
@@ -733,19 +722,21 @@ const grove = () => {
       return fits() || (Object.assign(text.style, { columnFill: 'auto', height: text.clientHeight + 'px' }), fits())
     }
     preview.lastChild.hidden = [14, 13, 12, 12].some(fitsAt)
+    preview.style.top = between(62, (at.top + at.bottom - preview.offsetHeight) / 2, innerHeight - 8 - preview.offsetHeight) + 'px'
   }
 
-  // a: the name under the mouse or with the focus. It grows soon, and later its preview comes. While the mouse goes on through the names, the window stays, and only what it shows changes.
+  // a: the name under the mouse or with the focus. It grows soon, and later its preview comes, which goes as soon as the mouse leaves the name.
   let spot, soon, later
   const point = (a, x, y) => {
     const within = inside(x, y)
     if ((a ?? within) == spot) return
     spot = a ?? within
     clearTimeout(soon); clearTimeout(later)
+    preview.hidden = true
     if (a) {
-      soon = setTimeout(() => { grow(a, x, y); if (side(a) != preview.className) preview.hidden = true }, within ? 250 : 100)
+      soon = setTimeout(() => grow(a, x, y), within ? 250 : 100)
       later = setTimeout(() => peek(a), 600)
-    } else if (!within) soon = setTimeout(() => { shrink(); preview.hidden = true }, 150)
+    } else if (!within) soon = setTimeout(shrink, 150)
   }
   const leave = () => { spot = null; clearTimeout(soon); clearTimeout(later); preview.hidden = true }
   view.onmousemove = ({ target, clientX, clientY, buttons }) => buttons ? leave() : point(target.closest('a'), clientX, clientY)
