@@ -1,0 +1,19 @@
+{
+  "title": "A Statement from Cryptography Researchers",
+  "links": [
+    {
+      "platform": "cryptography-letter.ai",
+      "url": "https://cryptography-letter.ai",
+      "words": 2267
+    }
+  ],
+  "by": [],
+  "published": "2026-12-11",
+  "kind": "primary-source",
+  "about": "Open letter asking Anthropic and OpenAI to give cryptographers access to the strongest models instead of blocking research on breaking codes",
+  "explains": [],
+  "comments_on": [
+    "cyber-risk"
+  ],
+  "evidence_for": []
+}

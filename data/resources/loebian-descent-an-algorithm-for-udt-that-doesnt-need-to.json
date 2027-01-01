@@ -1,0 +1,21 @@
+{
+  "title": "Loebian descent: an algorithm for UDT that doesn't need to know its own source code",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/JexFtbSdwximZexnJ/loebian-descent-an-algorithm-for-udt-that-doesn-t-need-to",
+      "words": 3772
+    }
+  ],
+  "by": [
+    "vladimir-slepnev"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Algorithms for an agent that decides well without knowing its own code, and can cooperate with changed copies of itself",
+  "explains": [
+    "decision-theory"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

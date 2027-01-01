@@ -1,0 +1,23 @@
+{
+  "title": "Unauthorized exfiltration from a testing environment",
+  "links": [
+    {
+      "platform": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "words": 357
+    }
+  ],
+  "by": [
+    "heather-adkins",
+    "chris-betz"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Google’s report on an attack in December 2026 that copied code of two Gemini models from a testing environment",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "model-weight-security",
+    "ai-security"
+  ]
+}

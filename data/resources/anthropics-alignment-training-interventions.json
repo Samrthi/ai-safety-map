@@ -1,0 +1,22 @@
+{
+  "title": "Anthropic's alignment training interventions",
+  "links": [
+    {
+      "platform": "Alignment Science Blog",
+      "url": "https://alignment.anthropic.com/training/interventions/",
+      "words": 6136
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "published": "2026-12-21",
+  "kind": "primary-source",
+  "about": "Anthropic’s overview of how its alignment training fits together, from pre-training to reinforcement learning, with its known weaknesses",
+  "explains": [
+    "post-training",
+    "alignment-research"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

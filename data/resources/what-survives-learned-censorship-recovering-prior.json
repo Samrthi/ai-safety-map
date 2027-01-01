@@ -1,0 +1,21 @@
+{
+  "title": "What Survives Learned Censorship? Recovering Prior Associations After Refusal and Factual Replacement",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48449"
+    }
+  ],
+  "by": [
+    "konstantin-krestnikov"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Experiments in which old answers that training had replaced came back after further training on other examples",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "post-training",
+    "generalization"
+  ]
+}

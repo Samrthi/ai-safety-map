@@ -1,0 +1,21 @@
+{
+  "title": "Zero-training reward hack detection with 60× fewer rollouts",
+  "links": [
+    {
+      "platform": "AI21 Labs",
+      "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+      "words": 2030
+    }
+  ],
+  "by": [
+    "assaf-gerner"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Method in which one AI agent looks for ways to cheat a task’s grader and another repairs the grader, before any training",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

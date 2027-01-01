@@ -1,0 +1,27 @@
+{
+  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+  "links": [
+    {
+      "platform": "NIST",
+      "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "words": 633
+    }
+  ],
+  "by": [
+    "office-of-the-director-of-national-intelligence",
+    "office-of-the-national-cyber-director",
+    "national-security-agency-nsa",
+    "cisa",
+    "nist"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Five US agencies name the encryption to replace first, because discoveries by AI labs put some of today’s methods at risk",
+  "explains": [
+    "cyber-defense"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "unexpected-capabilities"
+  ]
+}

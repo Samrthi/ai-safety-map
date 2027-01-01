@@ -1,0 +1,25 @@
+{
+  "title": "Could Chinese IP theft destroy the US AI lead?",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead",
+      "words": 9274
+    }
+  ],
+  "by": [
+    "buck-shlegeris",
+    "robbie-thompson",
+    "james-lucassen"
+  ],
+  "published": "2026-12-30",
+  "kind": "discussion",
+  "about": "Redwood Research estimate of how far stolen code, ideas and chats could close the gap between Chinese and American AI companies",
+  "explains": [
+    "model-weight-security"
+  ],
+  "comments_on": [
+    "us-china-relations"
+  ],
+  "evidence_for": []
+}

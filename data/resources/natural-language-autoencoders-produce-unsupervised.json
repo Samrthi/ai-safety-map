@@ -1,0 +1,40 @@
+{
+  "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+  "links": [
+    {
+      "platform": "Transformer Circuits",
+      "url": "https://transformer-circuits.pub/2026/nla",
+      "words": 23959
+    }
+  ],
+  "by": [
+    "kit-fraser-taliente",
+    "subhash-kantamneni",
+    "euan-ong",
+    "dan-mossing",
+    "christina-lu",
+    "paul-c-bogdan",
+    "emmanuel-ameisen",
+    "james-chen",
+    "dzmitry-kishylau",
+    "adam-pearce",
+    "julius-tarng",
+    "alex-wu",
+    "jeffrey-wu",
+    "yang-zhang",
+    "daniel-m-ziegler",
+    "evan-hubinger",
+    "joshua-batson",
+    "jack-lindsey",
+    "samuel-zimmerman",
+    "samuel-marks"
+  ],
+  "published": "2026-05-07",
+  "kind": "primary-source",
+  "about": "Anthropic method that trains two language models to put a model's activations into words and to rebuild them from those words",
+  "explains": [
+    "interpretability"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

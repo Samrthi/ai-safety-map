@@ -1,0 +1,24 @@
+{
+  "title": "LoRA Cramming: You can hide 100 behaviours in one LoRA at different strengths",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/Hx83RWiEdsBwRjpDG/lora-cramming-you-can-hide-100-behaviours-in-one-lora-at",
+      "words": 3997
+    }
+  ],
+  "by": [
+    "juliana-li",
+    "david-africa"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Experiment that hides 100 behaviors in one small add-on to a model, each visible only at its own strength",
+  "explains": [
+    "model-organisms"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "evaluation-validity"
+  ]
+}

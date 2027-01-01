@@ -1,0 +1,27 @@
+{
+  "title": "DeepSeek V4 Pro 0813 Systemic Risk Assessment",
+  "links": [
+    {
+      "platform": "Concordia AI",
+      "url": "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/",
+      "words": 795
+    }
+  ],
+  "by": [
+    "weibing-wang",
+    "jinge-wang",
+    "yuan-cheng",
+    "jingxin-zhang",
+    "brian-tse"
+  ],
+  "published": "2026-11-26",
+  "kind": "primary-source",
+  "about": "Test of an open DeepSeek model in five risk areas, paid for by DeepSeek and run independently by Concordia AI in Beijing",
+  "explains": [
+    "risk-assessment"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "open-weight-models"
+  ]
+}

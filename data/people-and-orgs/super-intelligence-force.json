@@ -1,0 +1,13 @@
+{
+  "name": "Super Intelligence Force",
+  "types": [
+    "government-or-international-body"
+  ],
+  "link": "https://www.whitehouse.gov/",
+  "picture": null,
+  "works_on": [],
+  "about": "Group in the White House that coordinates how US agencies apply the law to AI",
+  "sources": [
+    "https://whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
+  ]
+}

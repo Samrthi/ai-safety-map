@@ -1,0 +1,22 @@
+{
+  "title": "Quantifying the mathocalypse",
+  "links": [
+    {
+      "platform": "Defenses in Depth",
+      "url": "https://defensesindepth.bio/quantifying-the-mathocalypse",
+      "words": 4634
+    }
+  ],
+  "by": [
+    "damon-binder"
+  ],
+  "published": "2026-12-02",
+  "kind": "primary-source",
+  "about": "Ranking of open math problems by how often papers mention them, with 32 of the top 100 solved in six months, mostly with AI",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-for-science",
+    "ai-progress"
+  ]
+}

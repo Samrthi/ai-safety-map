@@ -1,0 +1,30 @@
+{
+  "title": "Subliminal learning: Language models transmit behavioral traits via hidden signals in data",
+  "links": [
+    {
+      "platform": "Alignment Science Blog",
+      "url": "https://alignment.anthropic.com/2025/subliminal-learning",
+      "words": 1354
+    }
+  ],
+  "by": [
+    "alex-cloud",
+    "minh-le",
+    "james-chua",
+    "jan-betley",
+    "anna-sztyber-betley",
+    "jacob-hilton",
+    "samuel-marks",
+    "owain-evans"
+  ],
+  "published": "2025-07-22",
+  "kind": "primary-source",
+  "about": "Study that shows that a model can pass on traits to another one through data that never mentions them, such as plain numbers",
+  "explains": [
+    "generalization"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "emergent-misalignment"
+  ]
+}

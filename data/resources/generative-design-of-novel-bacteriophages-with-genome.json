@@ -1,0 +1,29 @@
+{
+  "title": "Generative design of novel bacteriophages with genome language models",
+  "links": [
+    {
+      "platform": "bioRxiv",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.09.12.675911.full.pdf",
+      "words": 24968
+    }
+  ],
+  "by": [
+    "samuel-h-king",
+    "claudia-l-driscoll",
+    "david-b-li",
+    "daniel-guo",
+    "aditi-t-merchant",
+    "garyk-brixi",
+    "max-e-wilkinson",
+    "brian-l-hie"
+  ],
+  "published": "2025-09-17",
+  "kind": "primary-source",
+  "about": "First complete virus genomes designed by AI that worked, made to infect bacteria",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "biological-risk",
+    "ai-for-science"
+  ]
+}

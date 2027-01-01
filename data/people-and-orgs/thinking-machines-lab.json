@@ -1,0 +1,13 @@
+{
+  "name": "Thinking Machines Lab",
+  "types": [
+    "frontier-lab"
+  ],
+  "link": "https://thinkingmachines.ai/",
+  "picture": null,
+  "works_on": [],
+  "about": "AI company that wants to make AI systems easier to understand and to adapt",
+  "sources": [
+    "https://thinkingmachines.ai/"
+  ]
+}

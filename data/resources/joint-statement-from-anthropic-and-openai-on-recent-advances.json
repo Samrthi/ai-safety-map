@@ -1,0 +1,22 @@
+{
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "links": [
+    {
+      "platform": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "words": 340
+    }
+  ],
+  "by": [
+    "anthropic",
+    "openai"
+  ],
+  "published": "2026-12-05",
+  "kind": "primary-source",
+  "about": "Both companies say that unreleased models found weaknesses in some cryptography that protects the internet, and that the methods are being withheld",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

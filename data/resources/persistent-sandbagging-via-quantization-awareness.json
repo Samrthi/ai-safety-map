@@ -1,0 +1,24 @@
+{
+  "title": "Persistent Sandbagging via Quantization Awareness",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1",
+      "words": 5309
+    }
+  ],
+  "by": [
+    "kartikay-luthra",
+    "david-africa"
+  ],
+  "published": "2026-12-28",
+  "kind": "primary-source",
+  "about": "Models trained to write bad code only after their weights were rounded, without any sign of it in the text",
+  "explains": [
+    "model-organisms"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "evaluation-gaming"
+  ]
+}

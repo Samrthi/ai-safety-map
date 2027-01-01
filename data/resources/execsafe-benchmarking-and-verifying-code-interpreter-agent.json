@@ -1,0 +1,25 @@
+{
+  "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46545",
+      "words": 14091
+    }
+  ],
+  "by": [
+    "zhiyu-shen",
+    "wujun-shi",
+    "jiyuan-liu",
+    "bowen-song",
+    "yanghui-rao"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Benchmark of 400 harmless coding tasks that checks whether agents stay within what they are allowed to do",
+  "explains": [
+    "safety-benchmarks"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

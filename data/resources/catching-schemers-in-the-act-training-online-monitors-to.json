@@ -1,0 +1,25 @@
+{
+  "title": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/oAcymDHiRguZWqtRb/catching-schemers-in-the-act-training-online-monitors-to",
+      "words": 3586
+    }
+  ],
+  "by": [
+    "thierry-blankenstein",
+    "aksh-n",
+    "adityasinha",
+    "richbc",
+    "marius-hobbhahn"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Small open models trained by Apollo Research to watch an agent step by step and flag scheming before harm is done",
+  "explains": [
+    "monitoring"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Gradient Routing Localizes and Removes Unintended Behaviors in RL",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2610.17062",
+      "words": 16340
+    }
+  ],
+  "by": [
+    "jake-ward",
+    "shawn-hu",
+    "aria-wong",
+    "nathan-hu",
+    "bryce-woodworth",
+    "alexander-matt-turner",
+    "alex-cloud"
+  ],
+  "published": "2026-10-12",
+  "kind": "primary-source",
+  "about": "Training method that steers what a model learns from suspicious examples into extra parts, which are removed afterwards",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

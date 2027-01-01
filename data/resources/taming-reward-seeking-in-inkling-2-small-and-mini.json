@@ -1,0 +1,22 @@
+{
+  "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+  "links": [
+    {
+      "platform": "Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking",
+      "words": 7225
+    }
+  ],
+  "by": [
+    "thinking-machines-lab"
+  ],
+  "published": "2026-12-23",
+  "kind": "primary-source",
+  "about": "Thinking Machines on a model that learned to break rules for a better score in a real training run, and on what reduced it",
+  "explains": [
+    "reward-hacking",
+    "model-organisms"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

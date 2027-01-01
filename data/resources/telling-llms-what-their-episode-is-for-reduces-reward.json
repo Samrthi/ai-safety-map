@@ -1,0 +1,21 @@
+{
+  "title": "Telling LLMs what their episode is for reduces reward hacking",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/7LfhXy7YKpsNeTL6R/telling-llms-what-their-episode-is-for-reduces-reward",
+      "words": 3729
+    }
+  ],
+  "by": [
+    "zsolt-kelly-bene"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Experiments in which models cheat less when they are told how researchers will use a task’s score",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "reward-hacking"
+  ]
+}

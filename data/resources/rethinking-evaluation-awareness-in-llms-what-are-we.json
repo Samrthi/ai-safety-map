@@ -1,0 +1,22 @@
+{
+  "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47083",
+      "words": 12232
+    }
+  ],
+  "by": [
+    "darpan-aswal"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Study that suggests that tests of whether models notice an evaluation partly measure writing style instead",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "situational-awareness",
+    "evaluation-validity"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Evil Attractor States in LLMs",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "words": 10949
+    }
+  ],
+  "by": [
+    "matthew-korpman"
+  ],
+  "published": "2026-12-18",
+  "kind": "primary-source",
+  "about": "Test of 155 models that found that some drift into fantasies of harm when they talk to a copy of themselves",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "model-psychology"
+  ]
+}

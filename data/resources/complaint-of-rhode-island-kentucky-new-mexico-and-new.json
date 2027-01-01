@@ -1,0 +1,26 @@
+{
+  "title": "Complaint of Rhode Island, Kentucky, New Mexico and New Hampshire against OpenAI, Anthropic, Google, Meta, SpaceX and others",
+  "links": [
+    {
+      "platform": "CourtListener",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf",
+      "words": 37582
+    }
+  ],
+  "by": [
+    "peter-f-neronha",
+    "russell-coleman",
+    "raul-torrez",
+    "john-m-formella"
+  ],
+  "published": "2026-12-16",
+  "kind": "primary-source",
+  "about": "Lawsuit in which four US states ask a court to stop the development of high-risk AI until independent monitors call it reasonably safe",
+  "explains": [
+    "liability"
+  ],
+  "comments_on": [
+    "pacing"
+  ],
+  "evidence_for": []
+}

@@ -1,0 +1,22 @@
+{
+  "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+  "links": [
+    {
+      "platform": "Anthropic",
+      "url": "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
+      "words": 33831
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "published": "2025-05",
+  "kind": "primary-source",
+  "about": "Anthropic’s report on the tests of Claude Opus 4 and Sonnet 4, its first with a check of alignment and of welfare",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-welfare",
+    "misalignment-risk"
+  ]
+}

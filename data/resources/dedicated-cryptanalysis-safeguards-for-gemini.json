@@ -1,0 +1,23 @@
+{
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "links": [
+    {
+      "platform": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "words": 485
+    }
+  ],
+  "by": [
+    "google-deepmind"
+  ],
+  "published": "2026-12-27",
+  "kind": "primary-source",
+  "about": "Google DeepMind on new filters that keep Gemini from helping to break widely used encryption",
+  "explains": [
+    "misuse-prevention"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

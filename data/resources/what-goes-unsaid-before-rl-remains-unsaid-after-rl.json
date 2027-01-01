@@ -1,0 +1,24 @@
+{
+  "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.48528",
+      "words": 25363
+    }
+  ],
+  "by": [
+    "yoav-gur-arieh",
+    "ana-marasovic",
+    "aaron-mueller",
+    "mor-geva"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Finds that models trained with reinforcement learning rarely mention learned misbehavior in the chain of thought, and that monitors rarely catch it",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "chain-of-thought-monitoring"
+  ]
+}

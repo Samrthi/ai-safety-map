@@ -1,0 +1,21 @@
+{
+  "title": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis",
+  "links": [
+    {
+      "platform": "alpo.ge",
+      "url": "https://alpo.ge/remark.pdf",
+      "words": 2122
+    }
+  ],
+  "by": [
+    "levent-alpoge"
+  ],
+  "published": "2026-11",
+  "kind": "primary-source",
+  "about": "Short note that announces a proof of the Riemann hypothesis, found with Claude and published as a proof that a computer can check",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-for-science"
+  ]
+}

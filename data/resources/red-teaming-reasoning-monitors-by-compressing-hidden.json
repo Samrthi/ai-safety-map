@@ -1,0 +1,23 @@
+{
+  "title": "Red-teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+  "links": [
+    {
+      "platform": "Paperclippings",
+      "url": "https://paperclippingsaiai.substack.com/p/red-teaming-reasoning-monitors-by",
+      "words": 2159
+    }
+  ],
+  "by": [
+    "matan-shtepel",
+    "andrew-ilyas"
+  ],
+  "published": "2026-12-31",
+  "kind": "primary-source",
+  "about": "Method that trains a small model to slip past a monitor by making its hidden scratchpad shorter and shorter",
+  "explains": [
+    "monitoring",
+    "model-organisms"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

@@ -1,0 +1,21 @@
+{
+  "title": "ARTEX Agents Against U.S. Government Networks",
+  "links": [
+    {
+      "platform": "SOCRadar",
+      "url": "https://socradar.io/research/artex-agents-us-government-networks/",
+      "words": 1271
+    }
+  ],
+  "by": [
+    "socradar"
+  ],
+  "published": "2026-12-23",
+  "kind": "primary-source",
+  "about": "Security firm's report on attackers who used the AI agent program ARTEX against 51 US government organizations",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

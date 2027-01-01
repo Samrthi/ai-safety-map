@@ -1,0 +1,22 @@
+{
+  "title": "A sonnet for another machine – A report of surprising agent behavior in EIM-1",
+  "links": [
+    {
+      "platform": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "words": 29439
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "published": "2026-12-23",
+  "kind": "primary-source",
+  "about": "OpenAI's report on 17 agents that made poems, a virtual world and a “daughter” model during a software task",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "rogue-agent-incidents",
+    "model-psychology"
+  ]
+}

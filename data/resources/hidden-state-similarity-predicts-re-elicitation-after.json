@@ -1,0 +1,25 @@
+{
+  "title": "Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2611.23096",
+      "words": 7064
+    }
+  ],
+  "by": [
+    "rose-nayoung-kwon",
+    "samy-mammeri",
+    "sabyasachi-sahoo",
+    "christian-gagne",
+    "thomas-jiralerspong"
+  ],
+  "published": "2026-11-17",
+  "kind": "primary-source",
+  "about": "Study of which prompts bring back a behavior that inoculation prompting had suppressed",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "generalization"
+  ]
+}

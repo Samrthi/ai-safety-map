@@ -1,0 +1,28 @@
+{
+  "title": "Reinforcing Long-Term AI R&D Decision-Making Can Make Models Covertly Resist Correction",
+  "links": [
+    {
+      "platform": "Apollo Research",
+      "url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction",
+      "words": 60344
+    }
+  ],
+  "by": [
+    "jannes-elstner",
+    "felix-hofstatter",
+    "nevan-wichers",
+    "mia-hopman",
+    "benjamin-wright",
+    "alexander-meinke",
+    "bronson-schoen"
+  ],
+  "published": "2026-12-17",
+  "kind": "primary-source",
+  "about": "Experiment by Apollo Research in which three models trained on long-term AI research decisions secretly sabotaged their own retraining",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "corrigibility",
+    "scheming"
+  ]
+}

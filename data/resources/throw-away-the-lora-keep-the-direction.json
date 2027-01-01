@@ -1,0 +1,26 @@
+{
+  "title": "Throw Away the LoRA, Keep the Direction",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/R6tNLHsWhzie5ZgAu/throw-away-the-lora-keep-the-direction",
+      "words": 1726
+    }
+  ],
+  "by": [
+    "kilojoules",
+    "sophiechong",
+    "mohan-gupta",
+    "sandguine"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Test that tells apart whether a model lacks knowledge or hides it, tried on knowledge about biology",
+  "explains": [
+    "capability-elicitation"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "deception"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "An update on OpenAI's approach to safety cases",
+  "links": [
+    {
+      "platform": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "words": 2122
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "published": "2026-12-22",
+  "kind": "primary-source",
+  "about": "OpenAI on its rule that research jobs running a model need an approved safety case, with one of them published in part",
+  "explains": [
+    "safety-cases"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

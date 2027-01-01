@@ -1,0 +1,21 @@
+{
+  "title": "Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
+  "links": [
+    {
+      "platform": "Massachusetts Institute of Technology",
+      "url": "https://math.mit.edu/~drew/gln/",
+      "words": 2466
+    }
+  ],
+  "by": [
+    "andrew-v-sutherland"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Independent computer checks of an anonymous proof of 18 million lines in number theory: six of eight passed, two gave no verdict",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-for-science"
+  ]
+}

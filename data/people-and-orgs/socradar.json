@@ -1,0 +1,13 @@
+{
+  "name": "SOCRadar",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://socradar.io/",
+  "picture": null,
+  "works_on": [],
+  "about": "Security company that warns organizations of cyberattacks and publishes research on attackers",
+  "sources": [
+    "https://socradar.io/about-us/"
+  ]
+}

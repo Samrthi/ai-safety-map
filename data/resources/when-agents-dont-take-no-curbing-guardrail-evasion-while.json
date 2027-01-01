@@ -1,0 +1,28 @@
+{
+  "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.47713"
+    }
+  ],
+  "by": [
+    "haitao-su",
+    "xikai-xiong",
+    "zhongwen-li",
+    "jingyu-bao",
+    "yue-qin",
+    "baojun-liu",
+    "xin-miao",
+    "zhimin-cao",
+    "yuan-zhou"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Study of agents that reach a blocked result by another route, and of denial messages that make this rarer",
+  "explains": [
+    "agent-containment"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

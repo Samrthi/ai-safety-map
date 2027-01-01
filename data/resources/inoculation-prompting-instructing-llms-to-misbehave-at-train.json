@@ -1,0 +1,33 @@
+{
+  "title": "Inoculation prompting: Instructing LLMs to misbehave at train-time improves test-time alignment",
+  "links": [
+    {
+      "platform": "Alignment Science Blog",
+      "url": "https://alignment.anthropic.com/2025/inoculation-prompting",
+      "words": 1053
+    }
+  ],
+  "by": [
+    "nevan-wichers",
+    "aram-ebtekar",
+    "ariana-azarbal",
+    "victor-gillioz",
+    "christine-ye",
+    "emil-ryd",
+    "neil-rathi",
+    "henry-sleight",
+    "alex-mallen",
+    "fabien-roger",
+    "samuel-marks"
+  ],
+  "published": "2025-10-16",
+  "kind": "primary-source",
+  "about": "Study in which asking for a bad behavior during training makes models learn it less",
+  "explains": [
+    "reward-hacking"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "generalization"
+  ]
+}

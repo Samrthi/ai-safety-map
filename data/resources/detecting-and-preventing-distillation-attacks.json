@@ -1,0 +1,23 @@
+{
+  "title": "Detecting and preventing distillation attacks",
+  "links": [
+    {
+      "platform": "Anthropic",
+      "url": "https://anthropic.com/news/detecting-and-preventing-distillation-attacks",
+      "words": 1365
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "published": "2026-02-23",
+  "kind": "primary-source",
+  "about": "Anthropic’s report that three Chinese companies copied Claude’s abilities through about 24,000 fake accounts",
+  "explains": [
+    "ai-security"
+  ],
+  "comments_on": [
+    "us-china-relations"
+  ],
+  "evidence_for": []
+}

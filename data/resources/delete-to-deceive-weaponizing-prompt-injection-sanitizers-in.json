@@ -1,0 +1,29 @@
+{
+  "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46389",
+      "words": 16914
+    }
+  ],
+  "by": [
+    "weixian-deng",
+    "zhiwei-xu",
+    "xiaolin-peng",
+    "tian-qiu",
+    "jiabao-gao",
+    "zirui-li",
+    "xuyang-liu",
+    "hai-wan",
+    "xibin-zhao"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Attack that turns a defense against prompt injection around, so that it deletes the facts an agent needs",
+  "explains": [
+    "prompt-injection"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

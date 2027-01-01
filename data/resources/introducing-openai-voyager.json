@@ -1,0 +1,21 @@
+{
+  "title": "Introducing OpenAI Voyager",
+  "links": [
+    {
+      "platform": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "words": 4311
+    }
+  ],
+  "by": [
+    "openai"
+  ],
+  "published": "2026-12-21",
+  "kind": "primary-source",
+  "about": "OpenAI program that gives a few invited companies and labs early access to its most capable models, starting with GPT-Ada",
+  "explains": [
+    "release-strategy"
+  ],
+  "comments_on": [],
+  "evidence_for": []
+}

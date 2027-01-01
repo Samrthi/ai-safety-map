@@ -1,0 +1,24 @@
+{
+  "title": "Political Cycles in AI Safety Research",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.46833",
+      "words": 29949
+    }
+  ],
+  "by": [
+    "philine-widmer",
+    "oliver-vanden-eynde",
+    "dominic-rohner"
+  ],
+  "published": "2026-12-29",
+  "kind": "primary-source",
+  "about": "Study that finds that the share of AI safety in the AI research of US universities fell after the change of government in 2025",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-safety-field",
+    "ai-politics"
+  ]
+}
