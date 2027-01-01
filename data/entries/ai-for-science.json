@@ -77,8 +77,8 @@
         },
         {
           "id": "proof-of-the-riemann-hypothesis-with-claude-2026",
-          "text": "Proof of the Riemann hypothesis with Claude (2026)",
-          "explanation": "A mathematician at Anthropic and Claude presented a proof of a problem open since 1859; so far only a computer has checked it",
+          "text": "Millennium Prize Problems claimed by AI (2026)",
+          "explanation": "In 2026 OpenAI and a mathematician at Anthropic presented AI-made proofs for three of the seven most famous open problems: Navier–Stokes, the Riemann hypothesis, and Birch and Swinnerton-Dyer; a prize needs years and the agreement of experts",
           "resources": [
             "lean-verification-of-the-riemann-hypothesis"
           ]
@@ -97,6 +97,10 @@
           "id": "whether-human-research-mathematics-is-ending",
           "text": "Whether human research mathematics is ending",
           "explanation": "In 2026 AI solved some open problems; people may turn to choosing questions and explaining results"
+        },
+        {
+          "id": "whether-a-proof-that-nobody-understands-is-enough",
+          "text": "Whether a proof that nobody understands is enough"
         }
       ]
     },
@@ -107,6 +111,16 @@
           "id": "eroom-s-law",
           "text": "Eroom's law",
           "explanation": "Drug research gets costlier over time, Moore's law backwards"
+        },
+        {
+          "id": "leiden-declaration-on-ai-and-mathematics-2026",
+          "text": "Leiden Declaration on AI and Mathematics (2026)",
+          "explanation": "Statement of 2 June 2026 on AI in mathematics, endorsed by the International Mathematical Union; it asks mathematicians and their organizations to disclose use of AI tools, keep human authors responsible for correctness and credit, and guard mathematics' standards of review and attribution"
+        },
+        {
+          "id": "a-severe-misalignment-of-ai-in-mathematics-2026",
+          "text": "A Severe Misalignment of AI in Mathematics (2026)",
+          "explanation": "Declaration by 28 winners of the Fields Medal: AI companies harm mathematics when they use open problems as a contest, because its goal is understanding"
         }
       ]
     }

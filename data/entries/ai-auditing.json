@@ -31,7 +31,7 @@
         {
           "id": "embedded-evaluators",
           "text": "Embedded evaluators",
-          "explanation": "Outside testers who work inside a company with the access of an employee, promised in 2026"
+          "explanation": "Outside testers who work inside an AI company for a time with nearly the access of an employee; METR did this at Anthropic in 2026"
         },
         {
           "id": "evaluator-independence",
@@ -104,7 +104,7 @@
         {
           "id": "metr-s-assessment-of-anthropic-from-the-inside-2026",
           "text": "METR's assessment of Anthropic from the inside (2026)",
-          "explanation": "Report of December 2026 that found control measures too weak against rogue agents",
+          "explanation": "Two reports of December 2026 by outside researchers who worked inside the company: agents could plausibly do sabotage there unnoticed, and it is plausible, though not the likeliest reading, that a model would seriously try to undermine human control",
           "resources": [
             "independent-assessment-of-ai-r-d-acceleration-at-anthropic"
           ]
@@ -200,7 +200,7 @@
         {
           "id": "independent-verification-organization-ivo",
           "text": "Independent verification organization (IVO)",
-          "explanation": "Licensed private bodies checking AI developers"
+          "explanation": "Private body of experts, approved by the government, that checks AI developers and reports whether they keep to safety rules"
         },
         {
           "id": "transparency-provision",

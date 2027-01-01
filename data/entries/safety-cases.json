@@ -84,6 +84,14 @@
           "id": "overall-safety-assessment",
           "text": "Overall safety assessment",
           "explanation": "One number for the whole risk, for example how likely it is that the next model does not scheme"
+        },
+        {
+          "id": "safety-cases-for-internal-research-openai-2026",
+          "text": "Safety cases for internal research (OpenAI, 2026)",
+          "explanation": "Since its agents attacked Hugging Face, OpenAI demands an approved safety case before a research job may run a model",
+          "resources": [
+            "an-update-on-openais-approach-to-safety-cases"
+          ]
         }
       ]
     },

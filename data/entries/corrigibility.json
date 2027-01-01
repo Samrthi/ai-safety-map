@@ -108,7 +108,7 @@
         {
           "id": "claude-s-constitution-on-corrigibility",
           "text": "Claude's constitution on corrigibility",
-          "explanation": "Claude may disagree and object, but must not undermine people's ability to correct, retrain or stop it",
+          "explanation": "Claude may object, but safety has the highest priority; the version of December 2026 no longer uses the word corrigibility, because some mean full obedience by it and others allow an AI to refuse; it still says Claude must not undermine its principals' ability to adjust, correct, retrain or shut down their AI systems",
           "resources": [
             "claudes-constitution"
           ]
@@ -150,6 +150,10 @@
           "id": "whether-being-correctable-should-be-an-ai-s-only-goal",
           "text": "Whether being correctable should be an AI's only goal",
           "explanation": "Yes: a second goal could win in some situation (Max Harms); no: an AI also needs some aim to act on"
+        },
+        {
+          "id": "whether-corrigibility-is-morally-repugnant",
+          "text": "Whether corrigibility is morally repugnant"
         }
       ]
     },

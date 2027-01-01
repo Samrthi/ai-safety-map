@@ -16,7 +16,7 @@
         {
           "id": "orbital-compute",
           "text": "Orbital compute",
-          "explanation": "Plans by Google (Project Suncatcher) and SpaceX for computing in orbit"
+          "explanation": "Data centers on satellites that run on sunlight; in 2026 the US allowed SpaceX up to a million of them and the start-up Starcloud up to 88,000, while critics point to cooling and space debris"
         },
         {
           "id": "hyperscalers",
@@ -110,11 +110,6 @@
           "id": "gigawatt-data-center",
           "text": "Gigawatt data center",
           "explanation": "Uses as much power as a large city"
-        },
-        {
-          "id": "data-centers-in-space",
-          "text": "Data centers in space",
-          "explanation": "Plans by Google, Project Suncatcher, and SpaceX"
         },
         {
           "id": "small-modular-reactor-smr",

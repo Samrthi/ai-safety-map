@@ -81,7 +81,10 @@
         {
           "id": "inoculation-prompting",
           "text": "Inoculation prompting",
-          "explanation": "Asking for the bad behavior during training so that the model does not make it part of its character"
+          "explanation": "Asking for the bad behavior during training so that the model does not make it part of its character; Anthropic gave up its general use in 2026 because it did not hold in new situations",
+          "resources": [
+            "inoculation-prompting-instructing-llms-to-misbehave-at-train"
+          ]
         },
         {
           "id": "model-spec-midtraining-msm",

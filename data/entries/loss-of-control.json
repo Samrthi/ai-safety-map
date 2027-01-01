@@ -25,8 +25,8 @@
         },
         {
           "id": "rogue-deployment",
-          "text": "Rogue deployment",
-          "explanation": "A copy of the model runs without the safety measures that its developer thinks are in place"
+          "text": "Rogue deployment (rogue internal deployment, RID)",
+          "explanation": "AI runs without the safety measures its developer thinks are in place, for example an agent that was started inside the company without approval and without monitoring"
         },
         {
           "id": "self-exfiltration",

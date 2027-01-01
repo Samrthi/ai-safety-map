@@ -31,7 +31,7 @@
         {
           "id": "affiliates-rule-50-percent-rule",
           "text": "Affiliates rule (50 percent rule)",
-          "explanation": "American rule that puts firms under export limits when listed firms own half of them; paused until January 2027"
+          "explanation": "American rule that puts firms under export limits when listed firms own half of them; paused until July 2027 as part of the trade truce with China"
         },
         {
           "id": "total-processing-performance-tpp-and-performance-density",
@@ -86,7 +86,7 @@
         {
           "id": "export-controls-modernization-act-us-2026",
           "text": "Export Controls Modernization Act (US, 2026)",
-          "explanation": "Law package on AI chips that Congress passed on 21 December 2026 and that went to the president"
+          "explanation": "American law package that Congress passed in December 2026: it keeps NVIDIA's Blackwell chips out of China, gives Congress oversight of licenses for other advanced AI chips and requires security measures against chip smuggling"
         },
         {
           "id": "estimates-of-smuggled-chips",
@@ -127,6 +127,16 @@
           "id": "chip-security-act",
           "text": "Chip Security Act",
           "explanation": "US bill that would require location checks in exported chips"
+        },
+        {
+          "id": "megaspeed-case-2026",
+          "text": "Megaspeed case (2026)",
+          "explanation": "Cloud company in Singapore accused of passing NVIDIA chips on to China; the US put it on its blacklist and Singapore charged it"
+        },
+        {
+          "id": "match-act",
+          "text": "MATCH Act",
+          "explanation": "American rules on chipmaking machines, part of the Export Controls Modernization Act: allies such as the Netherlands and Japan must limit their sales to China too, or face American limits themselves"
         }
       ]
     },

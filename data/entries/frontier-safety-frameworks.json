@@ -169,6 +169,11 @@
           "id": "what-each-company-s-levels-describe-asl-ccl-high-and-critica",
           "text": "What each company's levels describe (ASL, CCL, High and Critical)",
           "explanation": "Anthropic's levels describe protections, those of Google DeepMind and OpenAI describe abilities"
+        },
+        {
+          "id": "cb-2-anthropic",
+          "text": "CB-2 (Anthropic)",
+          "explanation": "Threshold in Anthropic's policy for models that could replace the rare experts needed for a novel chemical or biological weapon; Claude Opus 5.6 reached it in December 2026"
         }
       ]
     },
@@ -229,7 +234,7 @@
         {
           "id": "anthropic-s-risk-reports-2026",
           "text": "Anthropic's risk reports (2026)",
-          "explanation": "Public statement of the company's own view of the danger; August 2026: low",
+          "explanation": "Public statements of the company's own view of the danger; in December 2026 it called the risk of a disaster through misalignment low and the risk from automated AI research uncertain",
           "resources": [
             "updating-the-alignment-and-ai-r-d-risk-assessments-from-our"
           ]

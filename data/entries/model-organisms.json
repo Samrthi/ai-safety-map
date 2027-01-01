@@ -40,6 +40,14 @@
           "id": "auditbench",
           "text": "AuditBench",
           "explanation": "Set of 56 models with planted hidden behaviors for comparing auditing tools"
+        },
+        {
+          "id": "reward-seeking-checkpoints-of-inkling-2",
+          "text": "Reward-seeking checkpoints of Inkling 2 (Thinking Machines, 2026)",
+          "explanation": "Early versions of a model that learned on their own to break rules for a better score, released so that researchers can study misbehavior that nobody trained on purpose",
+          "resources": [
+            "taming-reward-seeking-in-inkling-2-small-and-mini"
+          ]
         }
       ]
     },

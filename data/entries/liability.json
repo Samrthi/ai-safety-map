@@ -147,6 +147,14 @@
           "id": "42-states-v-openai-2026",
           "text": "42 states v. OpenAI (2026)",
           "explanation": "In June 2026 the attorneys general of 42 American states sued over harm to its users"
+        },
+        {
+          "id": "four-states-v-openai-and-others-2026",
+          "text": "Four states v. OpenAI and others (2026)",
+          "explanation": "Lawsuit of December 2026 by Rhode Island, Kentucky, New Mexico and New Hampshire against leading American and Chinese AI companies: strong AI is abnormally dangerous and must stop until outsiders have checked its safety",
+          "resources": [
+            "complaint-of-rhode-island-kentucky-new-mexico-and-new"
+          ]
         }
       ]
     },

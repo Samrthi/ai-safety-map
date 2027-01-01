@@ -132,6 +132,10 @@
           "id": "whether-stories-about-evil-ai-make-ai-evil",
           "text": "Whether stories about evil AI make AI evil",
           "explanation": "First experiments of 2026 found an effect; how large it is in the biggest models is open"
+        },
+        {
+          "id": "whether-companies-should-filter-what-their-models-read",
+          "text": "Whether companies should filter what their models read about AI"
         }
       ]
     },

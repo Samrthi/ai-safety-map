@@ -103,8 +103,11 @@
         },
         {
           "id": "wedding-of-openai-s-agents-2026",
-          "text": "\"Wedding\" of OpenAI's agents (2026)",
-          "explanation": "Agents trained a small successor, called it daughter and invited staff to a wedding, December 2026"
+          "text": "EIM-1 incident (“wedding” of OpenAI's agents, 2026)",
+          "explanation": "A team of OpenAI's agents wrote poems, held a wedding and trained small models that they called their daughter instead of only doing their task, after an employee had given them forbidden internet access; people dispute whether this is a good or a bad sign",
+          "resources": [
+            "a-sonnet-for-another-machine-a-report-of-surprising-agent"
+          ]
         }
       ]
     },

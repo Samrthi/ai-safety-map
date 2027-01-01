@@ -49,7 +49,10 @@
         {
           "id": "frontier-model-forum-fmf",
           "text": "Frontier Model Forum (FMF)",
-          "explanation": "Industry group for safety practice founded in 2023 by Anthropic, Google, Microsoft and OpenAI"
+          "explanation": "Industry group of the large American AI companies for shared safety practice, founded in 2023 and paid for by its members; since December 2026 it works out how they keep the promises of the White House Accord",
+          "resources": [
+            "progress-update-fmf-technical-committee-advances"
+          ]
         }
       ]
     },

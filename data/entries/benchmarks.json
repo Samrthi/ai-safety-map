@@ -187,6 +187,11 @@
           "id": "saturated-vs-solved",
           "text": "Saturated vs solved",
           "explanation": "A test at 100 percent can no longer tell models apart; that does not mean that the ability is mastered"
+        },
+        {
+          "id": "epoch-capabilities-index-eci",
+          "text": "Epoch Capabilities Index (ECI)",
+          "explanation": "Single score by the research group Epoch AI that combines the results of many tests, so that models can be compared over time; a statistical model (item response theory) sets each model's score and each test's difficulty together, so models that took different tests can be compared"
         }
       ]
     },

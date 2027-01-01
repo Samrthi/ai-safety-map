@@ -27,8 +27,8 @@
         },
         {
           "id": "ai-led-work-levels-al4-al5-anthropic",
-          "text": "AI-led work levels (AL4, AL5, Anthropic)",
-          "explanation": "Levels of AI-led work used by Anthropic: at AL4 no person is needed during a task"
+          "text": "AI-led work levels (AL0 to AL5, Epoch AI)",
+          "explanation": "Epoch AI's scale, also used by Anthropic, from AL0 (no AI involvement) to AL5 (fully autonomous, no human in the loop); at AL4 the AI leads: it completes most of the task from a high-level prompt while a person supervises"
         },
         {
           "id": "drastic-ai-r-d-acceleration-metr",

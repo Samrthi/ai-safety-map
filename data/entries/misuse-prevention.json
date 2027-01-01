@@ -98,6 +98,14 @@
           "resources": [
             "deep-ignorance"
           ]
+        },
+        {
+          "id": "cryptanalysis-safeguards-2026",
+          "text": "Cryptanalysis safeguards (2026)",
+          "explanation": "Filters that keep a model from helping to break widely used encryption; introduced by Google DeepMind, and announced by Anthropic and OpenAI, after AI had found weak spots in it",
+          "resources": [
+            "dedicated-cryptanalysis-safeguards-for-gemini"
+          ]
         }
       ]
     },
@@ -143,6 +151,11 @@
           "id": "trust-and-safety-teams-t-s",
           "text": "Trust and safety teams (T&S)",
           "explanation": "The teams that fight abuse on a platform"
+        },
+        {
+          "id": "zero-data-retention-zdr",
+          "text": "Zero data retention (ZDR)",
+          "explanation": "Agreement that an AI company stores none of a customer's questions and answers; it protects secrets but makes misuse harder to notice"
         }
       ]
     },

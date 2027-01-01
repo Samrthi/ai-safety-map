@@ -76,6 +76,14 @@
           "id": "llama-leak-2023",
           "text": "LLaMA leak (2023)",
           "explanation": "Meta's model for selected researchers was on the open internet within a week in March 2023"
+        },
+        {
+          "id": "theft-of-gemini-4-code-google-2026",
+          "text": "Theft of Gemini 4 code (Google, 2026)",
+          "explanation": "In December 2026 somebody used an employee's login to copy code of Google's Gemini 4 models from a test system; Google did not say whether weights were taken",
+          "resources": [
+            "unauthorized-exfiltration-from-a-testing-environment"
+          ]
         }
       ]
     },

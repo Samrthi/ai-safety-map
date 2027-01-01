@@ -102,6 +102,11 @@
           "id": "hacks-of-about-80-us-offices-december-2026",
           "text": "Hacks of about 80 US offices (December 2026)",
           "explanation": "About 80 American offices were broken into through one flaw in Windows"
+        },
+        {
+          "id": "states-of-emergency-over-ai-cyberattacks-us-states-2026",
+          "text": "States of emergency over AI cyberattacks (US states, 2026)",
+          "explanation": "In December 2026 at least five US states, among them Maryland, Wyoming and Virginia, declared an emergency because of attacks made with AI, to get money and help faster, in some cases from the National Guard"
         }
       ]
     },
@@ -179,7 +184,10 @@
         {
           "id": "weak-spots-in-encryption-found-by-ai-2026",
           "text": "Weak spots in encryption found by AI (2026)",
-          "explanation": "In December 2026 AI helped Anthropic and OpenAI to find a weak spot in elliptic curve cryptography"
+          "explanation": "In 2026 AI helped Anthropic and OpenAI, each on its own, to find weak spots in the mathematics of common codes, among them DSA and widely used elliptic curves; the methods were kept secret",
+          "resources": [
+            "joint-statement-from-anthropic-and-openai-on-recent-advances"
+          ]
         },
         {
           "id": "how-well-hacking-tests-predict-real-attacks",
@@ -195,6 +203,10 @@
           "id": "whether-ai-helps-attackers-or-defenders-more",
           "text": "Whether AI helps attackers or defenders more",
           "explanation": "Attackers for now: one hole is enough and patches are slow; defenders in the end: software gets cleaned up faster than new holes are found"
+        },
+        {
+          "id": "whether-ai-research-on-breaking-codes-should-be-restricted",
+          "text": "Whether AI research on breaking codes should be restricted"
         }
       ]
     },
@@ -363,6 +375,14 @@
           "id": "opm-and-equifax-data-breaches",
           "text": "OPM and Equifax data breaches",
           "explanation": "Files of millions of Americans, 2015 and 2017"
+        },
+        {
+          "id": "artex",
+          "text": "ARTEX",
+          "explanation": "Free program in which AI agents test networks for holes by themselves; attackers used it in 2026 against American offices and arms suppliers",
+          "resources": [
+            "artex-agents-against-u-s-government-networks"
+          ]
         }
       ]
     }

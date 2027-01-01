@@ -26,7 +26,7 @@
         {
           "id": "post-quantum-cryptography",
           "text": "Post-quantum cryptography",
-          "explanation": "Codes that should also resist quantum computers; the change became urgent through AI"
+          "explanation": "Codes that should also resist quantum computers; the change became urgent when AI found weak spots in older codes, which the US wants to retire by the end of 2032"
         },
         {
           "id": "operational-technology-ot",

@@ -82,6 +82,11 @@
           "id": "test-for-models-loyalty-to-their-makers",
           "text": "Test for models' loyalty to their makers",
           "explanation": "Study of 2026: several models play down scandals of their own company"
+        },
+        {
+          "id": "corrigibility-benchmarks",
+          "text": "Corrigibility benchmarks (ROGUE, ShutdownMod, HaltBench, SurvAIval)",
+          "explanation": "Tests of 2026 for whether a model lets itself be stopped and corrected; they only measure a narrow, surface-level kind of this"
         }
       ]
     },

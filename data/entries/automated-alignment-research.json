@@ -140,6 +140,11 @@
           "id": "not-losing-and-winning",
           "text": "Not losing and winning",
           "explanation": "Avoid catastrophe first, then let AI solve deep questions"
+        },
+        {
+          "id": "task-agi",
+          "text": "Task AGI",
+          "explanation": "AI that earnestly does the task it is given and nothing else; in one plan, people use such AIs to build ever better ones until AGI is strictly regulated"
         }
       ]
     }

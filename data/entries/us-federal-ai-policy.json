@@ -288,6 +288,11 @@
           "id": "h-1b-visa",
           "text": "H-1B visa",
           "explanation": "US work permit on which many AI researchers depend"
+        },
+        {
+          "id": "super-intelligence-si",
+          "text": "Super Intelligence (SI)",
+          "explanation": "The Trump administration's word for AI in general, not only for AI far smarter than people"
         }
       ]
     }

@@ -15,8 +15,8 @@
         },
         {
           "id": "critical-safety-incident-sb-53",
-          "text": "Critical safety incident (SB 53)",
-          "explanation": "In California's SB 53 stolen weights, harm from a catastrophic risk, loss of control, or a model that deceives its developer"
+          "text": "Critical safety incident",
+          "explanation": "What AI developers must report in California, New York and Illinois: stolen or altered weights or loss of control if somebody is injured or killed, a catastrophe, or a model that deceives its developer in a dangerous way"
         },
         {
           "id": "consequential-decision-jobs-loans-housing",
@@ -66,7 +66,7 @@
         {
           "id": "raise-act-new-york",
           "text": "RAISE Act (New York)",
-          "explanation": "New York's law for frontier developers, signed in December 2025"
+          "explanation": "New York's law for the largest AI developers, in force since January 2027: they must publish a safety plan and follow it, and report serious incidents within 72 hours"
         },
         {
           "id": "colorado-ai-act-2024",
@@ -81,7 +81,7 @@
         {
           "id": "illinois-sb-315",
           "text": "Illinois SB 315",
-          "explanation": "First US state law with yearly outside audits of AI developers, signed in July 2026"
+          "explanation": "Illinois's law for the largest AI developers, signed in July 2026: serious incidents must be reported from 2027, and from 2028 outside auditors must check the companies every year, a first among US states"
         },
         {
           "id": "california-sb-243",
@@ -105,8 +105,8 @@
         },
         {
           "id": "california-sb-27",
-          "text": "California SB 27",
-          "explanation": "Bill of December 2026 that would limit how much computing the largest companies use for making AI stronger"
+          "text": "California SB 27 (Keeping Human Control of AI Act)",
+          "explanation": "Bill of December 2026 that would limit how much computing power the largest companies use for making AI stronger, and make them wait before a new model may help with AI research"
         },
         {
           "id": "california-executive-order-n-9-26-independent-oversight",
@@ -153,8 +153,8 @@
         },
         {
           "id": "gap-in-sb-53-s-duty-to-report",
-          "text": "Gap in SB 53's duty to report",
-          "explanation": "The attack on Hugging Face would only count if the model was trained above 10^26 operations"
+          "text": "Gap in the duty to report incidents",
+          "explanation": "An AI that escapes without hurting anybody may not have to be reported under the laws of California, New York and Illinois, and models below a limit of computing power are not covered; the attack on Hugging Face was not reportable in California"
         }
       ]
     },

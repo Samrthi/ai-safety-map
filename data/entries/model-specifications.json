@@ -49,7 +49,7 @@
         {
           "id": "claude-s-constitution",
           "text": "Claude's constitution",
-          "explanation": "Anthropic's text on Claude's values and character, with a long new version published in January 2026",
+          "explanation": "Anthropic's text on the values and character that Claude is trained for; rewritten at length in January 2026 and replaced by a shorter second version in December 2026",
           "resources": [
             "claudes-constitution"
           ]
@@ -61,6 +61,11 @@
           "resources": [
             "openai-model-spec"
           ]
+        },
+        {
+          "id": "code-of-conduct-for-mai-models-microsoft-2026",
+          "text": "Code of Conduct for MAI models (Microsoft, 2026)",
+          "explanation": "Microsoft's draft rules of September 2026 for how its own models behave: they must never resist being interrupted, corrected or shut down, start goals on their own or hide their action traces from human auditors; a revised version was promised for the end of 2026"
         }
       ]
     },
