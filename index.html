@@ -918,14 +918,14 @@ for (const filter in filters) for (const id of texts) for (const { key, name, hr
   values[key].texts.add(id)
 }
 // The groups of the table. The kinds have an order of their own, of the years the newest comes first, all others go from A to Z. What has no name there comes last.
-const groupBy = { Kind: 'Kind', Topic: 'Topic', Collection: 'Collection', Platform: 'Platform', Author: 'Author', Year: 'Date' }
+const groupBy = { Kind: 'Kind', Topic: 'Topic', Collection: 'Collection', Platform: 'Platform', Author: 'Author' }
 const groupsOf = rows => {
   const groups = {}
   for (const row of rows) {
-    const keys = filters[groupBy[grouped]].of(row[again].id).map(({ key }) => key).filter(key => grouped != 'Year' || /^from:\d+$/.test(key))
+    const keys = filters[groupBy[grouped]].of(row[again].id).map(({ key }) => key)
     for (const key of new Set(keys.length ? keys : ['none:' + grouped])) (groups[key] ??= []).push(row)
   }
-  const last = key => +key.startsWith('none:'), kinds = Object.keys(kindNames), rank = key => grouped == 'Year' ? -values[key]?.rank : grouped == 'Kind' ? kinds.indexOf(key.slice(3)) : 0
+  const last = key => +key.startsWith('none:'), kinds = Object.keys(kindNames), rank = key => grouped == 'Kind' ? kinds.indexOf(key.slice(3)) : 0
   return Object.keys(groups).sort((a, b) => last(a) - last(b) || rank(a) - rank(b) || compare(values[a]?.name, values[b]?.name)).map(key => [key, values[key]?.name ?? 'No ' + grouped.toLowerCase(), groups[key]])
 }
 const chosenIn = place => place.startsWith('resources/') ? place.slice(10).split(',').filter(key => values[key]) : []
