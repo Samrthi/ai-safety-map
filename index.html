@@ -164,7 +164,7 @@ mark { background: var(--fill); color: inherit; border-radius: .15em }
 /* The whole tree on one screen */
 .tree ul { list-style: none; margin: 0; padding: 0 }
 .tree a:hover { text-decoration: underline 1.5px var(--accent); text-underline-offset: .18em }
-.tree a { position: absolute; top: 0; left: 0; translate: 0 -50%; transform-origin: 0 50%; white-space: pre; line-height: 1.2; padding: .15em 0; border-radius: .2em }
+.tree li > a { position: absolute; top: 0; left: 0; translate: 0 -50%; transform-origin: 0 50%; white-space: pre; line-height: 1.2; padding: .15em 0; border-radius: .2em }
 .tree svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--mid); pointer-events: none }
 .tree path { stroke-width: calc(1px / var(--zoom, 1)) }
 .tree path + path { stroke: var(--accent); stroke-width: calc(1.5px / var(--zoom, 1)) }
@@ -174,26 +174,28 @@ mark { background: var(--fill); color: inherit; border-radius: .15em }
 .tree.search path + path + path { stroke: var(--mid); stroke-width: calc(1px / var(--zoom, 1)); opacity: .55 }
 .tree .lines { --here: color-mix(in srgb, var(--accent) 12%, transparent); background: var(--here); box-shadow: -.25em 0 var(--here), .25em 0 var(--here) }
 .tree mark { background: color-mix(in srgb, var(--accent) 30%, transparent) }
-.tree small { line-height: 0; position: relative; top: -.3em; margin-left: .4em; font-size: .9em; color: var(--gray) }
+.tree li small { line-height: 0; position: relative; top: -.3em; margin-left: .4em; font-size: .9em; color: var(--gray) }
 .bold { font-weight: 600 }
 .tree { --mid: light-dark(#a9b1ad, #5d6863); position: relative; overflow: clip; margin-inline: calc(-1 * var(--side)); user-select: none }
 .tree > div { position: absolute; inset: 0; padding: 0; transform-origin: 0 0 }
 .zoomed { cursor: grab }
 .zoomed:active { cursor: grabbing }
-/* A window with a fixed place and size over the tree, at the right or left edge of the screen. The tree always has room for it beside two of its columns. */
-#preview { position: fixed; z-index: 3; top: 62px; bottom: 8px; width: min(47vw, 30rem); box-sizing: border-box; display: flex; flex-direction: column; padding: .8rem 1.25rem 1rem; border: 1px solid #888; border-radius: .6rem; background: var(--back); box-shadow: 0 .2rem 1.5rem light-dark(#0003, #000a); font-size: .75rem; line-height: 1.4; pointer-events: none }
+/* A window over the tree, at the right or left edge of the screen: the page of an entry in short, without the explanations. It is as high as its content, and the tree always has room for it beside two of its columns. */
+#preview { position: fixed; z-index: 3; top: 62px; width: min(47vw, 60rem); max-height: calc(100vh - 70px); box-sizing: border-box; display: flex; flex-direction: column; padding: 14px 18px 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--back); box-shadow: 0 6px 32px light-dark(#0003, #000a); pointer-events: none }
 #preview[hidden] { display: none }
 #preview.left { left: 8px }
 #preview.right { right: 8px }
-#preview > b { font-size: 1.2rem; font-weight: 600 }
-#preview small { font-size: .85rem; color: var(--gray) }
-/* What has no room in the two columns would stand in a third one, out of sight. */
-#preview > div { flex: 1; min-height: 0; overflow: hidden; columns: 2; column-gap: 1.75rem; column-fill: auto; padding: 0; margin-top: .3rem }
-#preview > i { position: absolute; right: 1.25rem; bottom: .15rem; font-size: 1.1rem; font-style: normal; line-height: 1 }
-#preview h2 { font-size: .85rem; margin: .6rem 0 .1rem; break-inside: avoid }
-#preview h2:has(+ p) { break-after: avoid }
-#preview h2:first-child { margin-top: 0 }
-#preview p { color: inherit; font-size: inherit; line-height: inherit; break-inside: avoid; padding-left: .8em; text-indent: -.8em }
+#preview > p { padding: 0; color: CanvasText; font-size: 15px; line-height: 1.3; text-align: center }
+#preview > p b { font-size: 21px; font-weight: 700 }
+#preview > p small { font-size: 15px; color: var(--gray) }
+#preview > .all { padding: 0 } #preview .by-kind { gap: 1.1em; margin-inline: auto; padding-top: 4px !important }
+#preview > .parts { min-height: 0; overflow: hidden; column-width: 12.5em; column-gap: 1em; padding: 0; margin-top: 12px; line-height: 1.35 }
+#preview section { break-inside: avoid; padding-bottom: .7em } #preview section.long { break-inside: auto }
+#preview h2 { margin: 0 0 .1em; padding: .3em .65em; border-radius: 6px; background: light-dark(#ededf0, #2b2b2e); font-size: 1em; font-weight: 700; line-height: 1.35; break-after: avoid }
+#preview li { padding: .25em .65em; border-top: 1px solid var(--line); break-inside: avoid } #preview li:first-child { border: 0 }
+#preview .tight { line-height: 1.25 } #preview .tight li { padding-block: .08em; border: 0 } #preview .tight section { padding-bottom: .45em } #preview .tight h2 { padding-block: .15em }
+#preview .found h2 { background: color-mix(in srgb, var(--accent) 22%, transparent) }
+#preview > i { position: absolute; right: 18px; bottom: 2px; font-size: 18px; font-style: normal; line-height: 1 }
 /* The family of an entry stands above its content: the ancestors with their siblings, its own siblings, its children. One column for each level, always from A to Z. The entry and the way up to it are larger, the siblings of its ancestors smaller. */
 .family { position: relative; display: flex; align-items: start; overflow-x: auto; box-sizing: border-box; width: fit-content; max-width: 100%; margin: .4rem auto 1.8rem; padding-inline: .5rem; font-size: .9rem; line-height: 1.2; color: CanvasText }
 .family ul { list-style: none; margin: 0; padding: 0 }
@@ -461,7 +463,7 @@ const grove = () => {
   }
   const flat = node => [node, ...node.kids.flatMap(flat)]
   const columns = tops.map(id => sprout(id)), nodes = columns.flatMap(flat), of = new Map(nodes.map((node, i) => [node.a, Object.assign(node, { i })])), chain = node => node ? [...chain(node.up), node] : []
-  const stage = make('div', make('ul', columns.map(({ li }) => li))), preview = make('aside', [], { id: 'preview' }), view = make('section', [stage, preview], { className: 'tree' })
+  const stage = make('div', make('ul', columns.map(({ li }) => li))), preview = make('aside', [], { id: 'preview', inert: true }), view = make('section', [stage, preview], { className: 'tree' })
   stage.insertAdjacentHTML('afterbegin', '<svg><path/><path/><path/></svg>')
   const size = { title: 1.3 * rem, small: 1.9, grown: 13 }, spare = 28 // below the titles
   const found = new Map(), status = make('p', '', { className: 'hint' }), byId = Object.fromEntries(nodes.map(node => [node.id, node]))
@@ -705,23 +707,32 @@ const grove = () => {
   // The side depends only on the column, so it never jumps while the mouse moves inside one. Zoomed in the names can be anywhere: then the side that is free wins, as it is now, or else the one further away.
   const side = a => {
     if (zoom == 1) return columns.indexOf(chain(of.get(a))[0]) < 2 ? 'right' : 'left'
-    const [from, to] = reach(), wide = document.documentElement.clientWidth, need = Math.min(.47 * innerWidth, 30 * rem) + 14, free = { left: from > need, right: to < wide - need }
+    const [from, to] = reach(), wide = document.documentElement.clientWidth, need = Math.min(.47 * innerWidth, 60 * rem) + 14, free = { left: from > need, right: to < wide - need }
     return [preview.className, from + to < wide ? 'right' : 'left', 'left', 'right'].find(side => free[side])
   }
   const peek = a => {
     const id = idOf(a), { name, to_know } = entries[id], where = side(a)
-    preview.hidden = !where || !to_know.length
+    preview.hidden = !where || !to_know.length && !textsOn[id]
     if (preview.hidden) return
     // The lines that fit come first, with the words marked. If a word is only in the explanation, this is shown, too.
-    const top = found.get(of.get(a))?.lines ?? []
+    const top = found.get(of.get(a))?.lines ?? [], group = (name, lines, props) => make('section', [make('h2', name), make('ul', lines.map(line => make('li', line)))], props)
     const text = make('div', [
-      ...top.length ? [make('h2', `${top.length} ${top.length > 1 ? 'lines' : 'line'} with “${words.join(' ')}”`), ...top.map(({ text, explanation = '' }) =>
-        make('p', [...lit(text, words), ...words.some(word => within(word, plain(text)) == Infinity) ? [' – ', ...lit(explanation, words)] : []]))] : [],
-      ...to_know.flatMap(({ list, items }) => { const rest = items.filter(item => !top.includes(item)); return rest.length ? [make('h2', list), ...rest.map(({ text }) => make('p', text))] : [] })
-    ])
+      ...top.length ? [group(`${top.length} ${top.length > 1 ? 'lines' : 'line'} with “${words.join(' ')}”`, top.map(({ text, explanation = '' }) =>
+        [...lit(text, words), ...words.some(word => within(word, plain(text)) == Infinity) ? [' – ', ...lit(explanation, words)] : []]), { className: 'found' })] : [],
+      ...to_know.flatMap(({ list, items }) => { const rest = items.filter(item => !top.includes(item)); return rest.length ? [group(list, rest.map(({ text }) => text), { className: rest.length > 9 ? 'long' : '' })] : [] })
+    ], { className: 'parts' }), all = textsOn[id] ? [make('div', byKind(id), { className: 'all' })] : []
     preview.className = where
-    preview.replaceChildren(...fullName(id, make('b', name)), text, make('i', '…', { hidden: true }))
-    preview.lastChild.hidden = text.scrollWidth <= text.clientWidth
+    preview.replaceChildren(make('p', fullName(id, make('b', name))), ...all, text, make('i', '…', { hidden: true }))
+    all.forEach(({ firstChild }) => fill(firstChild))
+    // A column for each list, or more for a long one. If there is a lot, the letters get smaller, the columns are filled to the bottom, and at last the lines move together.
+    text.style.columnCount = Math.min(4, Math.max(text.childElementCount, Math.ceil(to_know.flatMap(({ items }) => items).length / 8)))
+    const fits = () => text.scrollWidth <= text.clientWidth && text.scrollHeight <= text.clientHeight
+    const fitsAt = (size, step) => {
+      text.classList.toggle('tight', step > 2)
+      Object.assign(text.style, { fontSize: size + 'px', columnFill: 'balance', height: '' })
+      return fits() || (Object.assign(text.style, { columnFill: 'auto', height: text.clientHeight + 'px' }), fits())
+    }
+    preview.lastChild.hidden = [14, 13, 12, 12].some(fitsAt)
   }
 
   // a: the name under the mouse or with the focus. It grows soon, and later its preview comes. While the mouse goes on through the names, the window stays, and only what it shows changes.
