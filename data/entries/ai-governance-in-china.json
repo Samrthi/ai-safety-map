@@ -22,6 +22,11 @@
           "id": "operational-loss-of-control",
           "text": "Operational loss of control",
           "explanation": "Chinese policy term: the maker must see, stop and undo what an agent does"
+        },
+        {
+          "id": "critical-ai",
+          "text": "Critical AI",
+          "explanation": "Class of AI systems in China's draft AI law of 2026 with the strictest duties, such as a safety team, human oversight and tests before launch; the internet regulator and the state planning agency decide which systems belong to it"
         }
       ]
     },
@@ -71,8 +76,8 @@
         },
         {
           "id": "artificial-intelligence-law-china-proposed",
-          "text": "Artificial Intelligence Law (China, proposed)",
-          "explanation": "One general AI law was planned for years and then taken off the agenda"
+          "text": "Artificial Intelligence Law (China, draft of 2026)",
+          "explanation": "China's first general AI law, published as a draft in December 2026: AI must stay under human control, makers must guard against loss of control, weapons of mass destruction and AI cyberattacks, the strictest duties apply to \"critical AI\", and authorities may have a system shut down or destroyed"
         },
         {
           "id": "global-ai-governance-initiative",

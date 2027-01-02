@@ -106,6 +106,11 @@
           "resources": [
             "dedicated-cryptanalysis-safeguards-for-gemini"
           ]
+        },
+        {
+          "id": "blocks-on-ai-research-with-claude-anthropic-2026",
+          "text": "Blocks on AI research with Claude (Anthropic, 2026)",
+          "explanation": "Anthropic's safeguard that stops its strongest Claude models from helping customers with research on pretraining language models and passes such requests to an older model"
         }
       ]
     },

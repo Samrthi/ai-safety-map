@@ -1,10 +1,29 @@
 {
-  "title": "From the daily debrief",
+  "title": "Reading list from the daily debrief",
   "link": "https://samrthi.github.io/ai-safety-map/#collections/from-the-daily-debrief",
   "by": [],
-  "checked_on": "2027-01-01",
+  "checked_on": "2027-01-02",
   "resources": [],
   "chapters": [
+    {
+      "title": "2 January 2027",
+      "resources": [
+        "artificial-intelligence-law-of-the-peoples-republic-of-china",
+        "behind-the-prompts-what-agentic-attackers-own-conversations",
+        "updating-claudes-constitution",
+        "risk-report-august-2026",
+        "chain-of-thought-controllability-evaluations-are",
+        "verifying-the-verifiers-a-calibrated-audit-of-15-agent",
+        "ai-assisted-programming-and-labor-demand",
+        "2026-in-ai-predictions",
+        "score-seeking-without-reward-hacking",
+        "the-delegation-dilemma-ai-control-across-intelligence-gaps",
+        "curbing-reward-hacking-in-ai-agent-swarms-performing",
+        "back-from-the-future-simulation-grounded-foresight-for",
+        "targeted-adversarial-attacks-on-flow-matching-vision"
+      ],
+      "chapters": []
+    },
     {
       "title": "1 January 2027",
       "resources": [

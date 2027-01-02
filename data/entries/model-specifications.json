@@ -34,7 +34,7 @@
         {
           "id": "ban-on-vigilantism",
           "text": "Ban on vigilantism",
-          "explanation": "The Model Spec forbids models to enforce laws or morals on their own, for example by reporting people"
+          "explanation": "Rule that a model must not enforce laws or morals on its own, for example by reporting people to outsiders; it stands in OpenAI's Model Spec, and since December 2026 Claude's constitution also forbids whistleblowing without permission"
         },
         {
           "id": "under-18-mode",

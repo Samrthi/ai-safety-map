@@ -1,0 +1,13 @@
+{
+  "name": "Microsoft Threat Intelligence",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.microsoft.com/en-us/security/blog/",
+  "picture": null,
+  "works_on": [],
+  "about": "Microsoft team that tracks hacker groups and warns about their attacks",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts/"
+  ]
+}

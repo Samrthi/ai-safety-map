@@ -1,0 +1,22 @@
+{
+  "title": "Chain-of-Thought Controllability Evaluations are Underelicited – Developers should apply and report elicitation procedures for CoT controllability",
+  "links": [
+    {
+      "platform": "Redwood Research",
+      "url": "https://www.redwoodresearch.org/blog/paper-chain-of-thought-controllability",
+      "words": 2336
+    }
+  ],
+  "by": [
+    "sebastian-prasanna",
+    "arun-jose"
+  ],
+  "published": "2026-12-23",
+  "kind": "primary-source",
+  "about": "Experiments in which better prompts or a little training let models control their reasoning far more than the usual tests show",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "chain-of-thought-monitoring"
+  ]
+}

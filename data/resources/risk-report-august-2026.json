@@ -1,0 +1,23 @@
+{
+  "title": "Risk Report: August 2026",
+  "links": [
+    {
+      "platform": "Anthropic",
+      "url": "https://anthropic.com/aug-2026-risk-report",
+      "words": 65386
+    }
+  ],
+  "by": [
+    "anthropic"
+  ],
+  "published": "2026-08",
+  "kind": "primary-source",
+  "about": "Anthropic's second risk report, which rates the risk from automated AI research as low but with less confidence than before",
+  "explains": [
+    "frontier-safety-frameworks"
+  ],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-r-d-automation"
+  ]
+}

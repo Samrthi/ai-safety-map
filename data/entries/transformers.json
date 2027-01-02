@@ -52,8 +52,8 @@
         },
         {
           "id": "recurrent-depth-looped-transformers",
-          "text": "Recurrent depth (looped transformers)",
-          "explanation": "Letting a model loop through its layers, which hides part of its reasoning"
+          "text": "Looped transformer (looped language model, recurrent depth)",
+          "explanation": "Model that runs some of its layers several times for each token: it computes more without having more parameters, and more of its reasoning can happen in inner numbers that nobody can read"
         }
       ]
     },

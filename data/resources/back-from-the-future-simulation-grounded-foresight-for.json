@@ -1,0 +1,25 @@
+{
+  "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/pdf/2612.50913v1",
+      "words": 20397
+    }
+  ],
+  "by": [
+    "gaole-he",
+    "yifan-zhang",
+    "tianle-ren",
+    "ying-huang",
+    "brian-y-lim"
+  ],
+  "published": "2026-12-31",
+  "kind": "primary-source",
+  "about": "Tool that shows people the simulated outcome before an agent acts, tested in a study with 281 participants",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "human-oversight"
+  ]
+}

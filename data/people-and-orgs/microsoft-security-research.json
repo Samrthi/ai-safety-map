@@ -1,0 +1,13 @@
+{
+  "name": "Microsoft Security Research",
+  "types": [
+    "research-organisation"
+  ],
+  "link": "https://www.microsoft.com/en-us/security/blog/",
+  "picture": null,
+  "works_on": [],
+  "about": "Microsoft team that studies security problems and publishes what it finds",
+  "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts/"
+  ]
+}

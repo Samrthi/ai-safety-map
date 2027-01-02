@@ -1,0 +1,25 @@
+{
+  "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50941",
+      "words": 731
+    }
+  ],
+  "by": [
+    "dingjie-song",
+    "yaoyao-qian",
+    "lichao-sun",
+    "tianyu-shi",
+    "eric-yang"
+  ],
+  "published": "2026-12-31",
+  "kind": "primary-source",
+  "about": "Audit of 15 agent benchmarks by an AI agent, which finds serious grading flaws in 17% to 96% of the tasks, depending on the benchmark",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "benchmarks"
+  ]
+}

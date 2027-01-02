@@ -1,0 +1,22 @@
+{
+  "title": "Score-seeking without reward-hacking",
+  "links": [
+    {
+      "platform": "LessWrong",
+      "url": "https://www.lesswrong.com/posts/HxPJzg8NPBbrAATi2/score-seeking-without-reward-hacking",
+      "words": 1363
+    }
+  ],
+  "by": [
+    "aansh-samyani",
+    "arun-jose"
+  ],
+  "published": "2027-01-01",
+  "kind": "primary-source",
+  "about": "Experiment in which a model learns to please the grader although no reward hack was ever rewarded",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "reward-hacking"
+  ]
+}

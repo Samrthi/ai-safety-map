@@ -182,6 +182,11 @@
           "id": "safe-ai-act-monitor-act-and-frontier-2-0",
           "text": "SAFE AI Act, MONITOR Act and FRONTIER 2.0",
           "explanation": "Three serious frontier AI bills of 2026, all of which create an office that can stop models"
+        },
+        {
+          "id": "independent-ai-examiner-act",
+          "text": "Independent AI Examiner Act",
+          "explanation": "Bill by Senator Mark Kelly of December 2026 that would put government examiners inside the leading AI companies, with the power to stop the training or internal use of a model for 72 hours"
         }
       ]
     },
@@ -218,6 +223,11 @@
           "id": "two-camps-in-the-white-house",
           "text": "Two camps in the White House",
           "explanation": "Scott Bessent and Susie Wiles want guardrails, David Sacks and the companies few rules"
+        },
+        {
+          "id": "ai-bill-of-rights-of-the-house-democrats-2026",
+          "text": "AI Bill of Rights of the House Democrats (2026)",
+          "explanation": "Plan of the Democrats in the House of Representatives for AI laws: a mandatory check of the strongest models before release, independent tests and audits, and rules for AI that improves itself; not the same as the White House Blueprint of 2022"
         }
       ]
     },

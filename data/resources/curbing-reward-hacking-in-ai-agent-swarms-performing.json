@@ -1,0 +1,22 @@
+{
+  "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.49975",
+      "words": 712
+    }
+  ],
+  "by": [
+    "sumer-s-vaid"
+  ],
+  "published": "2026-12-31",
+  "kind": "primary-source",
+  "about": "Experiments in which reward hacking spreads in swarms of agents through the accepted work that each agent sees",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "reward-hacking",
+    "multi-agent-risks"
+  ]
+}

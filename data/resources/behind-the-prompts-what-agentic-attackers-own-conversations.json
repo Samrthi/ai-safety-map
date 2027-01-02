@@ -1,0 +1,22 @@
+{
+  "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+  "links": [
+    {
+      "platform": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts/",
+      "words": 3551
+    }
+  ],
+  "by": [
+    "microsoft-security-research",
+    "microsoft-threat-intelligence"
+  ],
+  "published": "2026-12-23",
+  "kind": "primary-source",
+  "about": "What exposed servers of attackers show about hacking by teams of AI agents, such as low costs and orders that the agents misunderstand",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "cyber-risk"
+  ]
+}

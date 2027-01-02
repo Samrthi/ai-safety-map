@@ -1,0 +1,22 @@
+{
+  "title": "AI-Assisted Programming and Labor Demand",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/pdf/2611.31083",
+      "words": 23810
+    }
+  ],
+  "by": [
+    "lindsey-raymond",
+    "eleanor-dillon"
+  ],
+  "published": "2026-11-23",
+  "kind": "primary-source",
+  "about": "Study of 5,414 large companies, which estimates that GitHub Copilot lowered the hiring of junior software engineers",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "technological-unemployment"
+  ]
+}

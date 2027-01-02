@@ -121,6 +121,11 @@
           "id": "a-severe-misalignment-of-ai-in-mathematics-2026",
           "text": "A Severe Misalignment of AI in Mathematics (2026)",
           "explanation": "Declaration by 28 winners of the Fields Medal: AI companies harm mathematics when they use open problems as a contest, because its goal is understanding"
+        },
+        {
+          "id": "galactic-algorithm",
+          "text": "Galactic algorithm",
+          "explanation": "Method that is faster than all others on paper, but only for inputs so huge that nobody will ever have them; many of the faster algorithms that AI finds are of this kind"
         }
       ]
     }

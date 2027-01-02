@@ -1,0 +1,22 @@
+{
+  "title": "The Delegation Dilemma: AI Control Across Intelligence Gaps",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.49595",
+      "words": 607
+    }
+  ],
+  "by": [
+    "tim-rudolph"
+  ],
+  "published": "2026-12-30",
+  "kind": "primary-source",
+  "about": "Formal experiments in which explanations by a stronger adviser make a weaker controller accept hostile proposals almost as often as helpful ones",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "ai-control",
+    "scalable-oversight"
+  ]
+}

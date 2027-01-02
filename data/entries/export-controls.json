@@ -85,8 +85,8 @@
         },
         {
           "id": "export-controls-modernization-act-us-2026",
-          "text": "Export Controls Modernization Act (US, 2026)",
-          "explanation": "American law package that Congress passed in December 2026: it keeps NVIDIA's Blackwell chips out of China, gives Congress oversight of licenses for other advanced AI chips and requires security measures against chip smuggling"
+          "text": "Export Controls Modernization Act (ECMA, US)",
+          "explanation": "American law due to take effect in January 2027 without the president's signature: it bans licenses for the most advanced AI chips, such as NVIDIA's Blackwell, to China and some other countries, limits the sale of chipmaking machines and the remote use of American computing power, and demands that exported chips can be checked for smuggling"
         },
         {
           "id": "estimates-of-smuggled-chips",

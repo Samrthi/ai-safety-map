@@ -22,6 +22,11 @@
           "id": "time-to-exploit",
           "text": "Time to exploit",
           "explanation": "Days between news of a software hole and the first attack; AI makes it shorter"
+        },
+        {
+          "id": "agentic-offensive-framework-aof",
+          "text": "Agentic offensive framework (AOF)",
+          "explanation": "Program in which a team of AI agents does the hacking: a person sets a goal, and the agents plan, divide the work and attack by themselves; examples are ARTEX and CyberStrikeAI"
         }
       ]
     },

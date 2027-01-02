@@ -104,6 +104,11 @@
           "id": "tau-bench",
           "text": "Tau-bench",
           "explanation": "Test in which an agent serves a customer, uses tools and must follow the company's rules"
+        },
+        {
+          "id": "frontierrsi",
+          "text": "FrontierRSI",
+          "explanation": "Test by Abundant AI of how well models do tasks from AI research, such as making programs for AI chips faster; used as a sign of how far AI can help to improve AI"
         }
       ]
     },

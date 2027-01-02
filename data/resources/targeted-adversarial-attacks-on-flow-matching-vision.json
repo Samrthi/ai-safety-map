@@ -1,0 +1,24 @@
+{
+  "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+  "links": [
+    {
+      "platform": "arXiv",
+      "url": "https://arxiv.org/abs/2612.49921",
+      "words": 629
+    }
+  ],
+  "by": [
+    "weiming-song",
+    "ruiping-yin",
+    "zhen-yang",
+    "xuan-xie"
+  ],
+  "published": "2026-12-31",
+  "kind": "primary-source",
+  "about": "Attacks with stickers and printed text that steer robot models to what an attacker wants",
+  "explains": [],
+  "comments_on": [],
+  "evidence_for": [
+    "adversarial-attacks"
+  ]
+}
